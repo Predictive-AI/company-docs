@@ -1,0 +1,283 @@
+Feldmann.)
+
+Figure 3–30 Proteolytic cleavage in insulin assembly.
+The polypeptide hormone insulin cannot spontaneously re-form efficiently if its disulfide bonds are disrupted.
+It is synthesized as a larger protein (proinsulin) that is cleaved by a proteolytic enzyme after the protein chain has folded into a specific shape.
+Excision of part of the proinsulin polypeptide chain removes some of the information needed for the protein to fold spontaneously into its normal conformation.
+Once insulin has been denatured and its two polypeptide chains have separated, its ability to reassemble is lost.
+Assembly Factors Often Aid the Formation of Complex Biological Structures
+
+Not all cellular structures held together by noncovalent bonds self-assemble.
+This is even the case for some small protein assemblies, including the structural protein collagen and the hormone insulin (Figure 3–30).
+From these relatively simple examples, it seems certain that the assembly of a structure as complex as a cilium will involve a temporal and spatial ordering that is imparted by numerous other components.
+A special class of protein structures, utilized for some normal cell functions, can also contribute to human diseases when not controlled.
+These are self-propagating, stable β-sheet aggregates called amyloid fibrils.
+These fibrils are built from a series of identical polypeptide chains that become layered one over the other to create a continuous stack of β sheets, with the β strands oriented perpendicular to the fibril axis to form a cross-beta filament (Figure 3–31).
+Typically, hundreds of monomers will aggregate to form an unbranched fibrous structure that is several micrometers long and 5 to 15 nm in width.
+They have attained special notoriety because, unlike Parkinson’s or Alzheimer’s, prion diseases can spread from one organism to another, providing that the second organism eats a
+
+S S S S S S SH SH SH SH SH SH specifc folding stabilized by disulfde bonds connecting peptide removed, leaving complete two-chain insulin molecule reduction irreversibly separates the two chains
+
+Figure 3–31 Detailed structure of the core of an amyloid fibril.
+The insulin-like growth factor-2 (Igf 2) gene in the mouse provides a well-studied example of imprinting.
+Mice that do not express Igf 2 at all are born half the size of normal mice.
+However, only the paternal copy of Igf 2 is transcribed, and only this gene copy matters for the phenotype.
+As a result, mice with a mutated paternally derived Igf 2 gene are stunted, while mice with a mutated maternally derived Igf 2 gene are normal.
+And this approach can also be used to produce large quantities of human proteins (such as insulin, or interferon, or blood-clotting proteins) for use as human pharmaceuticals.
+As we will see later in this chapter, it is also possible for scientists to alter an isolated gene and transfer it back into the germ line of an animal or plant, so as to become a functional and heritable part of the organism’s genome.
+In this way, the biological roles of any gene can be assessed by observing—in the whole organism—the results of modifying it.
+This technology is also used to make large amounts of many medically useful proteins, including hormones (such as insulin and growth factors) used as human pharmaceuticals, and viral coat proteins for use in vaccines.
+Expression vectors also allow scientists to produce many proteins of biological interest in large enough amounts for detailed structural studies.
+Many human pharmaceuticals in routine use (insulin, human growth hormone, blood-clotting factors, and interferon, for example) are based on cloning human genes and expressing the encoded proteins in large amounts.
+As DNA sequencing continues to drop in cost, more and more individuals will elect to have their genome sequenced; this information can be used to predict susceptibility to diseases (often with the option of minimizing this possibility by appropriate behavior) or to predict the way an individual will respond to a given drug.
+The genomes of tumor cells from an individual can be sequenced to determine the best type of anticancer treatment.
+And mutations that cause or greatly increase the risk of disease continue to be identified at an unprecedented pace.
+Using the recombinant DNA technologies discussed in this chapter, these mutations can then be introduced into animals, such as mice, that can be studied in the laboratory.
+The resulting transgenic animals, which often mimic some of the phenotypic abnormalities associated with the condition in patients, can be used to explore the cellular and molecular basis of the disease and to screen for drugs that could potentially be used therapeutically in humans.
+number of sequence reads
+
+Figure 8–67 Results of several chromatin immunoprecipitations showing proteins bound to the control region that control expression of the Oct4 gene.
+In this series of chromatin immunoprecipitation experiments, antibodies directed against a transcription regulator (first three panels) or a particular histone modification (fourth panel) were used to precipitate bound, cross-linked DNA.
+Precipitated DNA was sequenced, and the positions across the genome were mapped.
+(Only the small part of the mouse genome containing the Oct4 gene is shown.) The results show that, in the embryonic stem cells analyzed in these experiments, Oct4 binds upstream of its own gene and that Sox2 and Nanog are bound in close proximity.
+Oct4, Sox2, and Nanog are key regulators in embryonic stem cells (discussed in Chapter 22) and this experiment reveals the position on the genome through which they exert their effects on Oct4 expression.
+In the fourth panel, the positions of a histone modification associated with actively transcribed genes is shown (see Figure 4–39).
+Finally, the bottom panel shows the RNA produced from the Oct4 gene under the same conditions used for the chromatin immunoprecipitations.
+Note that the introns and exons are relatively easy to identify from these RNA-seq data.
+Figure 8–68 Ribosome profiling.
+RNA
+
+AUG UGA AAAAAAAAAAAA is purified from cells and digested with an RNAse to leave only those portions AUG of the mRNAs that are protected by a bound ribosome.
+8–15 Discuss the following statement: “We would have no idea today of the importance of insulin as a regulatory hormone if its absence were not associated with the human disease diabetes.
+It is the dramatic consequences of its absence that focused early efforts on the identification of insulin and the study of its normal role in physiology.” 8–16 You have just gotten back the results from an RNA-seq analysis of mRNAs from liver.
+You had anticipated counting the number of reads of each mRNA to determine the relative abundance of different mRNAs.
+But you are puzzled because many of the mRNAs have given you results like those shown in Figure Q8–4.
+How is it that different parts of an mRNA can be represented at different levels?
+8–17 Examine the network motifs in Figure Q8–5.
+Decide which ones are negative feedback loops and which are positive.
+Explain your reasoning.
+8–18 Imagine that a random perturbation positions a bistable system precisely at the boundary between two stable states (at the orange dot in Figure Q8–6).
+How would the system respond?
+Cells lining the ducts of exocrine glands (as found, for example, in the pancreas and liver, and in mammary, sweat, and salivary glands) secrete large volumes of body fluids.
+In liver and pancreatic cells, for example, the
+
+Figure 12–1 The major intracellular compartments of an animal cell.
+The cytosol (gray), endoplasmic reticulum, Golgi apparatus, nucleus, mitochondrion, endosome, lysosome, and peroxisome are distinct compartments isolated from the rest of the cell by at least one selectively permeable membrane (see movie 9.2).
+(a) an electron micrograph of the rough er in a pancreatic exocrine  cell that makes and secretes large amounts of digestive enzymes every day.
+The cytosol is filled with closely packed sheets of er membrane that is studded with ribosomes.
+sequence comparisons show that signal sequences for an individual protein such as insulin are quite conserved across species, much more so than would be expected from our current understanding that all that matters for their function are general structural features such as hydrophobicity.
+What other functions might signal sequences have that could account for their evolutionary sequence conservation?
+how are polyribosomes on the endoplasmic reticulum membrane arranged so that the next initiating ribosome will find an unoccupied translocator?
+Why does the signal-recognition particle have an indispensable rna subunit?
+Which statements are true?
+Explain why or why not.
+12–1 Like the lumen of the ER, the interior of the nucleus is topologically equivalent to the outside of the cell.
+12–2 ER-bound and free ribosomes, which are structurally and functionally identical, differ only in the proteins they happen to be making at a particular time.
+These membrane transport proteins are stored in specialized recycling endosomes until the hormone insulin stimulates the cell to increase its rate of glucose uptake.
+In response to the insulin signal, transport vesicles rapidly bud from the recycling endosome and deliver large numbers of glucose transporters to the plasma membrane, thereby greatly increasing the rate of glucose uptake into the cell (Figure 13–59).
+In the example shown, insulin binding to the insulin receptor triggers an intracellular signaling pathway that causes the rapid insertion of glucose transporters into the plasma membrane of a fat or muscle cell, greatly increasing its glucose intake.
+Phagocytosis is important in most animals for purposes other than nutrition, and it is carried out mainly by specialized cells—so-called professional phagocytes.
+(b) This electron micrograph shows secretory vesicles forming from the Tgn in an insulin-secreting β cell of the pancreas.
+anti-clathrin antibodies conjugated to gold spheres (black dots) have been used to locate clathrin molecules.
+The immature secretory vesicles, which contain insulin precursor protein (proinsulin), contain clathrin patches, which are no longer seen on the mature secretory vesicle.
+(b, courtesy of lelio orci.) as well as many secreted hydrolytic enzymes, are synthesized as inactive precursors.
+Proteolysis is necessary to liberate the active molecules from these precursor proteins.
+The cleavages occur in the secretory vesicles and sometimes in the extracellular fluid after secretion.
+Additionally, many of the precursor proteins have an N-terminal pro-peptide that is cleaved off to yield the mature protein.
+The process is illustrated schematically (top) and in an electron micrograph that shows the release of insulin from a secretory vesicle of a pancreatic β cell.
+(courtesy of lelio  orci, from l.
+orci, J.-d.
+vassalli and a.
+perrelet, sci.
+am.
+The amount of secretory vesicle membrane that is temporarily added to the plasma membrane can be enormous: in a pancreatic acinar cell discharging digestive enzymes for delivery to the gut lumen, about 900 μm2 of vesicle membrane is inserted into the apical plasma membrane (whose area is only 30 μm2) when the cell is stimulated to secrete.
+Control of membrane traffic thus has a major role in maintaining the composition of the various membranes of the cell.
+To maintain each membrane-enclosed compartment in the secretory and endocytic pathways at a constant size, the balance between the outward and inward flows of membrane needs to be precisely regulated.
+For cells to grow, however, the forward flow needs to be greater than the retrograde flow, so that the membrane can increase in area.
+For cells to maintain a constant size, the forward and retrograde flows must be equal.
+We still know very little about the mechanisms that coordinate these flows.
+As an example, Figure 15–11 illustrates how some interaction domains mediate the formation of a large signaling complex around the receptor for the hormone insulin.
+Another way of bringing receptors and intracellular signaling proteins together is to concentrate them in a specific region of the cell.
+This example is based on the insulin receptor, which is an enzyme-coupled receptor (a receptor tyrosine kinase, discussed later).
+First, the activated receptor phosphorylates itself on tyrosines, and one of the phosphotyrosines then recruits a docking protein called insulin receptor substrate-1 (IRS1) via a PTB domain of IRS1; the PH domain of IRS1 also binds to specific phosphoinositides on the inner surface of the plasma membrane.
+Then, the activated receptor phosphorylates IRS1 on tyrosines, and one of these phosphotyrosines binds the SH2 domain of the adaptor protein Grb2.
+Next, Grb2 uses one of its two SH3 domains to bind to a proline-rich region of a protein called Sos, which relays the signal downstream by acting as a GEF (see Figure 15–8) to activate a monomeric GTPase called Ras (not shown).
+It is unlikely, however, that a conformational change could propagate across the lipid bilayer
+
+EGF receptor SS SS SS insulin receptor, NGF receptor FGF receptor CYTOSOL cysteine-immunoglobulin-like domain Eph receptor kinase insert region fbronectin-type-III-like domain
+
+IGF1 PDGF VEGF receptor receptor, receptor MCSF receptor through a single transmembrane α helix.
+Instead, for most RTKs, ligand binding causes the receptors to dimerize, bringing the two cytoplasmic kinase domains together and thereby promoting their activation (Figure 15–44).
+Dimerization stimulates kinase activity by a variety of mechanisms.
+In many cases, such as the insulin receptor, dimerization simply brings the kinase domains close to each other in an orientation that allows them to phosphorylate each other on specific tyrosines in the kinase active sites, thereby promoting conformational changes that fully activate both kinase domains.
+In other cases, such as the receptor for epidermal growth factor (EGF), the kinase is not activated by phosphorylation but by conformational changes brought about by interactions between the two kinase domains outside their active sites (Figure 15–45).
+Figure 15–43 Some subfamilies of RTKs.
+Only one or two members of each subfamily are indicated.
+Note that in some cases, the tyrosine kinase domain is interrupted by a “kinase insert region” that is an extra segment emerging from the folded kinase domain.
+The functions of most of the cysteine-rich, immunoglobulinlike, and fibronectin-type-III-like domains are not known.
+Some of the ligands for the receptors shown are listed in Table 15–4, along with some representative responses that they mediate.
+Figure 15–44 Activation of RTKs by dimerization.
+In the absence of extracellular signals, most RTKs exist as monomers in which the internal kinase domain is inactive.
+Binding of ligand brings two monomers together to form a dimer.
+In most cases, the close proximity in the dimer leads the two kinase domains to phosphorylate each other, which has two effects.
+First, phosphorylation at some tyrosines in the kinase domains promotes the complete activation of the domains.
+Second, phosphorylation at tyrosines in other parts of the receptors generates docking sites for intracellular signaling proteins, resulting in the formation of large signaling complexes that can then broadcast signals along multiple signaling pathways.
+Mechanisms of dimerization vary widely among different RTK family members.
+In some cases, as shown here, the ligand itself is a dimer and brings two receptors together by binding them simultaneously.
+In other cases, a monomeric ligand can interact with two receptors simultaneously to bring them together, or two ligands can bind independently on two receptors to promote dimerization.
+In some RTKs—notably those in the insulin receptor family—the receptor is always a dimer (see Figure 15–43), and ligand binding causes a conformational change that brings the two internal kinase domains closer together.
+Although many RTKs are activated by transautophosphorylation as shown here, there are some important exceptions, including the EGF receptor illustrated in Figure 15–45.
+Phosphorylated Tyrosines on RTKs Serve as Docking Sites for Intracellular Signaling Proteins
+
+Once the kinase domains of an RTK dimer are activated, they phosphorylate multiple additional sites in the cytosolic parts of the receptors, typically in disordered regions outside the kinase domain (see Figure 15–44).
+This phosphorylation creates high-affinity docking sites for intracellular signaling proteins.
+Each signaling protein binds to a particular phosphorylated site on the activated receptors because it contains a specific phosphotyrosine-binding domain that recognizes surrounding features of the polypeptide chain in addition to the phosphotyrosine.
+Once bound to the activated RTK, a signaling protein may become phosphorylated on tyrosines and thereby activated.
+Insulin and IGF1 receptor signaling, for example, depend on a specialized docking protein called insulin receptor substrate 1 (IRS1).
+IRS1 associates with phosphorylated tyrosines on the activated receptor and is then phosphorylated at multiple sites, thereby creating many more docking sites than could be accommodated on the receptor alone (see Figure 15–11).
+Proteins with SH2 Domains Bind to Phosphorylated Tyrosines
+
+A whole menagerie of intracellular signaling proteins can bind to the phosphotyrosines on activated RTKs (or on docking proteins such as IRS1).
+The PI-3-kinase–Akt signaling pathway is the major pathway activated by the hormone insulin.
+Members of the insulin-like growth factor (IGF) family of signal proteins, for example, stimulate many types of animal cells to survive and grow.
+They bind to specific RTKs (see Figure 15–43), which activate PI 3-kinase to produce PI(3,4,5)P3.
+the figure compares these two proteoglycans with a typical secreted glycoprotein molecule, pancreatic ribonuclease B.
+all three are drawn to scale.
+the core proteins of both aggrecan and decorin contain oligosaccharide chains as well as the GaG chains, but these are not shown.
+aggrecan typically consists of about 100 chondroitin sulfate chains and about 30 keratan sulfate chains linked to a serine-rich core protein of almost 3000 amino acids.
+Decorin “decorates” the surface of collagen fibrils, hence its name.
+Other proteins contain domains, such as the insulin-like growth factor-binding protein (IGFBp) repeat, that bind and regulate the function of soluble growth factors.
+to add more structural diversity, many of these proteins are encoded by rNa transcripts that can be spliced in different ways, adding or removing exons, such as those in fibronectin.
+Finally, the scaffolding and regulatory functions of many matrix proteins are further expanded by assembly into multimeric forms, as shown at the right: fibronectin forms dimers linked at the C-termini, whereas tenascin and thrombospondin form N-terminally linked hexamers and trimers, respectively.
+Other domains include four repeats from thrombospondin (tSpN, tSp1, tSp3, tSp_C).
+VWC, von Willebrand type C; FBG, fibrinogen-like.
+(adapted from r.O.
+hynes and a.
+Naba, Cold Spring Harb.
+Perspect.
+Biol.
+4:a004903, 2012.) as tracks along which cells can migrate or as repellents that keep cells out of forbidden areas.
+Systematic surveys of the pro-tein-coding genes in common solid tumors—such as those of the breast, colon, brain, or pancreas—have revealed that an average of 33 to 66 genes have undergone somatic mutation affecting the sequence of their protein product.
+Mutations in noncoding regions of the genome are much more numerous, as one would expect from the much larger fraction of the genome that noncoding DNA represents.
+But they are considerably more difficult to interpret.
+The high frequency of mutations testifies to the genetic instability of many cancer cells, but it leaves us with a difficult problem.
+How can we discover which of the mutations are drivers of cancer—that is, causal factors in the development of the disease—and which are merely passengers—mutations that happen to have occurred in the same cell as the driver mutations, thanks to genetic instability, but are irrelevant to the development of the disease?
+A simple criterion is based on frequency of occurrence.
+Driver mutations affecting a gene that plays a part in the disease will be seen repeatedly, in many different patients.
+In contrast, passenger mutations, occurring at more-or-less random locations in the genome and conferring no selective advantage on the cancer cell, are unlikely to be found in the same genes in different patients.
+Figure 20–25 shows the results of an analysis of this sort for a large sample of colorectal cancers.
+The different sites in the genome are laid out on a two-dimensional array, with chromosome serial number along one axis and position within each chromosome along the other.
+The frequency with which mutations are encountered is shown by height above this plane, creating a mutation “landscape” with mountains (sites where mutations are found in a large proportion of the tumors in the sample), hills (where mutations are found less frequently but still more often than would be expected for a random scattering over the genome), and hillocks (sites of occasional mutations, occurring at a frequency no higher than would be expected for mutations scattered at random in each individual tumor).
+The mountains and the hills are strong candidates to be the sites of driver mutations—in other words, sites of cancer-critical genes; the hillocks are likely to correspond to passengers.
+Indeed, many of the mountains and hills turn out to be sites of known oncogenes or tumor suppressor genes, whereas the hillocks mostly correspond to genes that have no known or probable role in causation of cancer.
+Of course, some hillocks may correspond to genes that are mutated in only a few rare patients but are nevertheless cancer-critical for them.
+About One Percent of the Genes in the human Genome Are Cancer-Critical
+
+From studies such as the one just described, it is estimated that the number of driver mutations for an individual case of cancer (the sum of meaningful epigenetic and genetic changes in both coding sequences and regulatory regions) is typically on the order of 10, explaining why cancer progression generally involves an increase in genetic and/or epigenetic instability that enhances the rate of such changes.
+Figure 20–25 The mutation landscape in colorectal cancer.
+In this two-dimensional representation of the human genome, the green surface depicts the 22 human autosomes plus the X sex chromosome as being laid out side-by-side in numerical order from left to right, with the DNA sequence of each chromosome running from back to front.
+The mountains represent the locations of genes mutated with high frequency in different, independent tumors.
+As indicated, these are suspected driver mutations in the adenomatous polyposis coli (APC), K-Ras, p53, phosphoinositide 3-kinase (PIK3CA), and ubiquitin ligase (FBXW7) proteins.
+(Adapted from L.D.
+Wood et al., Science 318:1108–1113, 2007.)
+
+By compiling the data for different types of cancer, each with its own range of identified driver mutations, we can develop a comprehensive catalog of genes that are strongly suspected to be cancer-critical.
+Current estimates put the total number of such genes at about 300, about 1% of the genes in the human genome.
+These cancer-critical genes are amazingly diverse.
+Their products include secreted signal proteins, transmembrane receptors, GTP-binding proteins, protein kinases, transcription regulators, chromatin modifiers, DNA repair enzymes, cell–cell adhesion molecules, cell-cycle controllers, apoptosis regulators, scaffold proteins, metabolic enzymes, components of the RNA splicing machinery, and more besides.
+As described in Chapter 15, various extracellular signal proteins, including insulin and insulin-like growth factors,
+
+Figure 20–26 Cells seem to require two types of signals to proliferate.
+(A) In order to multiply successfully, most normal cells are suspected to require both extracellular signals that drive cell-cycle progression (shown here as blue mitogen) and extracellular signals that drive cell growth (shown here as red growth factor).
+how mitogens activate the Rb pathway to drive entry into the cell cycle is described in Figure 17–61.
+(B) Diagram of the signaling system containing Akt that drives cell growth through greatly stimulating glucose uptake and utilization, including a conversion of the excess citric acid produced from sugar intermediates in mitochondria into the acetyl CoA that is needed in the cytosol for lipid synthesis and new membrane production.
+As indicated, protein synthesis is also increased.
+Of course, mutation is not the only way to overactivate the pathway: high levels of insulin in the circulation can have a similar effect.
+This may explain why the risk of cancer is significantly increased, by a factor of two or more, in people who are obese or have type 2 diabetes.
+Their insulin levels are abnormally high, driving cancer cell growth without need of mutation in the PI 3-kinase/Akt/mTOR pathway.
+Mutations in the p53 Pathway Enable Cancer Cells to Survive and Proliferate Despite Stress and DNA Damage
+
+That cancer cells must break the normal rules governing cell growth and cell division is obvious: that is part of the definition of cancer.
+It is not so obvious why cancer cells should also be abnormal in their response to stress and DNA damage, and yet this too is an almost universal feature.
+The gene that lies at the center of this response, the p53 gene, is mutated in about 50% of all cases of cancer— a higher proportion than for any other known cancer-critical gene.
+When we include with p53 the other genes that are closely involved in its function, we find that most cases of cancer harbor mutations in the p53 pathway.
+Why should this be?
+To answer, we must first consider the normal function of this pathway.
+In contrast to Rb, most cells in the body have very little p53 protein under normal conditions: although the protein is synthesized, it is rapidly degraded.
+Moreover, p53 is not essential for normal development.
+Pancreatic cancers generally have mutations in the transforming growth factor-β (TGFβ) signaling pathway.
+Recent reductions in deaths per 100,000 populationdeaths per 100,000 population0 20 40 60 80 0 20 40 60 80stomach breast lung and bronchus uterus ovary pancreas stomach prostate lung and bronchus leukemia liver pancreas treatment.
+Age-adjusted data like these are needed to compensate for the inevitable increase in cancer as people live longer, on average.
+(Adapted from Cancer Facts and Figures, 2012.
+Data from U.S.
+Mortality Volumes 1930 to 1959, U.S.
+Mortality Data 1960 to 2008, National Center for health Statistics, Centers for Disease Control and
+
+Prevention.
+Some cells of the blastula remain external, constituting the ectoderm, which will give rise to the epidermis and the nervous system; other cells invaginate, forming the endoderm, which will give rise to the gut tube and its appendages, such as lung, pancreas, and liver.
+the salivary glands, liver, pancreas, trachea, and lungs, for example, all develop from the wall of the digestive tract and grow to become systems of branching tubes that open into the gut or pharynx.
+the endoderm forms only the epithelial components of these structures— the lining of the gut and the secretory cells of the pancreas, for example.
+the supporting muscular and fibrous elements arise from the mesoderm.
+The pluripotency is lost as gastrulation proceeds: a cell located in the endodermal germ layer, for example, can give rise to the cell types that will line the gut or form gut-derived organs such as the liver or pancreas, but it no longer has the potential to form mesoderm-derived structures such as skeleton, heart, or kidney.
+Such a cell is said to be determined for an endodermal fate.
+Under the influence of signaling molecules and gene regulatory factors, cells acquire more restricted fates until they differentiate into highly specialized cell types, such as the pancreatic β-islet cells that secrete the hormone insulin.
+Genes Involved in cell–cell communication and transcriptional control are especially Important for animal Development
+
+What are the genes that animals share with one another but not with other kingdoms of life?
+These would be expected to include genes required specifically for animal development but not needed for unicellular existence.
+Comparison of animal genomes with the genome of budding yeast—a unicellular eukaryote— suggests that three classes of genes are especially important for multicellular organization.
+The first class includes genes that encode proteins used for cell–cell adhesion and cell signaling; hundreds of human genes encode signal proteins, cell-surface receptors, cell adhesion proteins, or ion channels that are either not present in yeast or present in much smaller numbers.
+The second class includes genes encoding proteins that regulate transcription and chromatin structure: more than 1000 human genes encode transcription regulators, but only about 250 yeast genes do so.
+As we shall see, the development of animals is dominated by cell–cell interactions and by differential gene expression.
+The third class of non-coding RNAs has a more uncertain status: it includes genes that encode microR-NAs (miRNAs); there are at least 500 of these in humans.
+Similar organ-selector proteins are known for foregut, heart, pancreas, and other organs.
+They are all master transcription regulators that directly regulate hundreds of target genes, the products of which then specify and construct the different elements of the appropriate organ.
+Growth hormone stimulates growth largely by inducing the liver and other organs to produce insulin-like growth factor 1 (IGF1), which acts mainly as a local signal within many tissues to increase cell survival, cell growth, cell proliferation, or some combination of these, depending on the cell type.
+Large breeds of dogs such as Great Danes owe their great size to high levels of IGF1, while miniature breeds such as Chihuahuas have low levels (see Figure 21–57).
+Not all growth-regulating extracellular signals stimulate growth; some inhibit it, by promoting cell death or inhibiting cell growth, cell division, or both.
+berlin: Springer-verlag, 1979.) tissue Renewal that does not depend on Stem Cells: insulin-Secreting Cells in the pancreas and hepatocytes in the liver
+
+Some types of cells can divide even though fully differentiated, allowing for renewal and regeneration without the use of stem cells.
+The insulin-secreting cells (β cells) of the pancreas are one example.
+Lineage tracing studies, similar to those described above for the gut, show that the renewal of this population normally occurs by simple duplication of the existing insulin-expressing cells, and not by means of stem cells.
+Both the pancreas and the liver contain small populations of stem cells that can be called into play as a backup mechanism for production of the differentiated cell types in more extreme circumstances.
+This imparts resilience to the mechanisms of renewal and repair.
+Thus, the population of insulin-producing cells in the pancreas is enlarged and renewed by simple duplication of existing insulin-producing cells.
+electron micrograph (left) of a cross section of a small capillary in the pancreas.
+These phenomena encourage the hope that human cells might be coaxed by artificial measures into similar feats of repair and regeneration, so as to replace the skeletal muscle fibers that degenerate in victims of muscular dystrophy, the nerve cells that die in patients with Parkinson’s disease, the insulin-secreting cells that are lacking in type 1 diabetics, the heart muscle cells that die in a heart attack, and so on.
+retinoic acid insulin, thyroid hormone
+
+Figure 22–44 Factors that have been observed to enhance reprogramming efficiency.
+emphasized here are those factors that can alter chromatin states, with those in the top three rows having the most direct effects.
+an up arrow indicates that reprogramming is increased when the activity of the indicated factor is increased; a down arrow indicates that reprogramming is increased when the activity of the indicated factor is decreased.
+thus, for example, increased activity of histone acetyl transferases and increased activity of histone deacetylases have opposite effects, as expected from their biochemical activities (see p.
+196).
+Figure 22–45 Production of differentiated cells from eS or iPS cells in culture.
+these cells can be cultured indefinitely as pluripotent cells when attached as a monolayer to a dish.
+alternatively they can be detached and allowed to form aggregates called embryoid bodies, which causes the cells to begin to specialize.
+Cells from embryoid bodies, cultured in media with different factors added, can then be driven to differentiate in various ways.
+(based on e.
+Fuchs and J.a.
+Segre, Cell 100:143–155, 2000.
+22–7 The origin of new β cells of the pancreas—from stem cells or from preexisting β cells—was not resolved until a decade ago, when the technique of lineage tracing was used to decide the issue.
+Using transgenic mice that expressed a tamoxifen-activated form of Cre recombinase under the control of the insulin promoter, which is active only in β cells, investigators could remove an inhibitory segment of DNA and thereby allow expression of human placental alkaline phosphatase (HPAP), which can be detected by histochemical staining.
+with permission from elsevier.) cells that express HPAP, the investigators followed the percentage of labeled β cells for a year, during which time the total number of β cells in the pancreas increased by 6.5fold.
+How do you suppose the percentage of β cells would change over time if new β cells were derived from stem cells?
+What if new β cells were derived from preexisting β cells?
+Which hypothesis do the results in Figure Q22–2 support?
+Figure Q22–2 percentage of labeled β cells in pancreatic islets of mice at different ages (problem 22–7).
+all mice were injected with a pulse of tamoxifen at 6 to 8 weeks of age and then stained for human placental 1 alkaline phosphatase (hpap) at various times afterward.
+error bars 101 102 103 104 105 106 represent standard deviations.
+number of cells injected
+
+Fawcett dw & Jensh R (2002) bloom and Fawcett’s Concise histology, 2nd ed.
+new york/london: arnold.
+Stanger bZ, tanaka aJ & melton da (2007) organ size is limited by the number of embryonic progenitor cells in the pancreas but not the liver.
+Nature 445, 886–891.
+Similarly, in juvenile (type 1) diabetes, adaptive immune reactions against insulin-secreting β cells in the pancreas kill these cells, leading to severe insulin deficiency.
+As an example, it would not be expected to produce insulin, and yet it is crucial to delete thymocytes with TCRs that could recognize insulin-derived peptides bound to MHC
+
+DEATH BY DEFAULT NEGATIVE SELECTION (signaled death) DEATH BY DEFAULT apoptotic cell TH POSITIVE SELECTION (signaled survival) SURVIVAL, MATURATION, and EMIGRATION TH TC TC Treg Treg proteins on the surface of insulin-secreting β cells in the pancreas.
+Any failure to do so would result in the T-cell-dependent destruction of the β cells and, as a consequence, cause type 1 (or juvenile) diabetes.
+By a poorly understood mechanism, the AIRE protein promotes the production of small amounts of mRNA from many genes that encode such “organ-specific” proteins, including the insulin gene.
+When the peptides derived from the proteins encoded by these genes are bound by MHC proteins and displayed on the surface of the epithelial cells in the thymus medulla, this is sufficient to provoke the deletion of the potentially self-reactive thymocytes.

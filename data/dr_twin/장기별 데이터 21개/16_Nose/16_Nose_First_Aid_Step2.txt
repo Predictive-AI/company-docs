@@ -1,0 +1,875 @@
+Look for sinus rhythm (P before every QRS and QRS after every P), irregular rhythms, junctional or ventricular rhythms (no P before a QRS), and ectopic beats.
+Normal: An upright (positive) QRS in leads I and II (–30 degrees to +105 degrees).
+Left-axis deviation: An upright QRS in lead I and a downward (negative) QRS in lead II (< –30 degrees).
+Right-axis deviation: A downward QRS in lead I and an upright QRS in lead II (> +105 degrees).
+II aVRI III aVL aVF V1 V2 V3 V4 V5 V6 F IGU R E 2.1 -1.
+Normal electrocardiogram from a healthy subject.
+Sinus rhythm is present with a heart rate of 75 bpm.
+The PR interval is 0.16 sec; the QRS interval (duration) is 0.08 sec; the QT interval is 0.36 sec; QTc is 0.40 sec; and the mean QRS axis is about +70 degrees.
+The precordial leads show normal R-wave progression with the transition zone (R wave = S wave) in lead V3.
+(Reproduced, with permission, from Fauci AS et al.
+Harrison’s Principles of Internal Medicine, 17th ed.
+New York: McGraw-Hill, 2008: Fig.
+221-7.)
+
+Time (s) 1.0 0.5 0 -0.5 0 0.2 0.4 0.6 P T S Q U Isoelectric line ST segment PR interval QT interval Potential (mV) Action potential QRS P T 0.2 0.4 0.6 Time (s)
+
+SA node "pacemaker" inherent dominance with slow phase of upstroke AV node 100-msec delay atrioventricular delay
+
+F IGU R E 2.1 -2.
+Electrocardiogram measurements.
+WiLLiaM MaRRoW:
+
+W pattern of QRS in V1–V2 and M pattern of QRS in V3–V6 for LBBB
+
+M pattern of QRS in V1–V2 and W pattern of QRS in V3–V6 for RBBB
+
+Normal: PR interval between 120 and 200 msec and QRS < 100 msec.
+Atrioventricular (AV) block: PR interval > 200 msec, or P with no QRS afterward.
+Left bundle branch block (LBBB): QRS duration > 120 msec; no R wave in V1; wide, tall R waves in I, V5, and V6.
+An underdiagnosed congenital disorder that predisposes to ventricular tachyarrhythmias.
+Ischemia: Inverted T waves; poor R-wave progression in precordial leads; ST-segment changes (elevation or depression).
+Transmural infarct: Significant Q waves (> 40 msec or more than one-third of the QRS amplitude).
+ST elevation; T-wave inversion; the presence of possible impending infarction based on plaque instability.
+■Atrial hypertrophy: Right atrial abnormality if P-wave amplitude in lead II is < 2.5 mm; left atrial abnormality if P-wave width in lead II is > 120 msec, or if terminal negative deﬂ ection in V1 is > 1 mm in amplitude and > 40 msec in duration.
+F IGU R E 2.1 -3.
+Left ventricular hypertrophy.
+Shown are leads V1, V2, V5, and V6.
+S wave in V2 + R wave in V5 = 55 mm.
+Note ST changes and T-wave inversion in V5 and V6, suggesting strain.
+(Reproduced, with permission, from Gomella LG et al.
+Clinician’s Pocket Reference, 11th ed.
+New York: McGraw-Hill, 2006: Fig.
+19-27.)
+
+Left ventricular hypertrophy (LVH; see Figure 2.1-3):
+
+Cornell criteria: Amplitude of R in aVL + S in V3 > 28 mm in men or > 20 mm in women.
+Sokolow-Lyon criteria: S in V1 + R in V5 or V6 > 35 mm.
+Right ventricular hypertrophy (RVH): Right-axis deviation and an R wave in V1 > 7 mm.
+Bradyarrhythmias and Conduction Abnormalities
+
+Sinus bradycardia Normal response to cardiovascular conditioning; can also result from sinus node dysfunction or from β-blocker or calcium channel blocker (CCB) excess.
+May be asymptomatic, but may also present with lightheadedness, syncope, chest pain, or hypotension.
+Ventricular rate < 60 bpm; normal P wave before every QRS complex.
+Sick sinus syndrome (SSS)/ tachycardia-bradycardia syndrome A heterogeneous disorder consisting of abnormalities in supraventricular impulse generation and conduction that lead to intermittent supraventricular tachy-and bradyarrhythmias.
+2° to tachycardia or bradycardia; may include syncope, palpitations, dyspnea, chest pain, TIA, and stroke.
+The most common indication for pacemaker placement.
+T AB LE 2.1 -2.
+Supraventricular Tachyarrhythmias
+
+Atrial Sinus tachycardia Normal physiologic response to fear, pain, and exercise.
+Paroxysmal atrial tachycardia Rapid ectopic pacemaker in the atrium (not sinus node).
+Palpitations, shortness of breath, angina, syncope, lightheadedness.
+Rate > 100 bpm; P wave with an unusual axis before each normal QRS.
+Adenosine can be used to unmask underlying atrial activity.
+T AB LE 2.1 -3.
+Ventricular Tachyarrhythmias
+
+Premature ventricular contraction (PVC) Ectopic beats arise from ventricular foci.
+ECG may show nonspecific ST-T changes, low-voltage QRS, sinus tachycardia, and ectopy.
+LBBB is common.
+Angina may be diagnosed from the history alone, but significant ST-segment changes on exercise stress test with ECG monitoring is diagnostic of CAD.
+Women and diabetics classically experience “silent” ischemic events and present “atypically”; for this reason, it is necessary to maintain a high index of suspicion in this patient population.
+Treat acute symptoms with ASA, O2 and/or IV nitroglycerin, and IV morphine, and consider IV β-blockers.
+The efficacy of nondihydropyridine CCBs (diltiazem, verapamil) and ACEIs has also been validated.
+NSTEMI is diagnosed by serial cardiac enzymes and ECG.
+Acute treatment of symptoms is the same as that for stable angina.
+Clopidogrel, unfractionated heparin or enoxaparin, and glycoprotein IIb/IIIa inhibitors (e.g., eptifibatide, tirofiban, abciximab) should also be considered.
+Hypertensive crises are diagnosed on the basis of the extent of end-organ damage, not BP measurement.
+Rule out 2° causes of hypertension, particularly in younger patients.
+Begin with lifestyle modifications (e.g., weight loss, smoking cessation, salt reduction).
+Weight loss is the single most effective lifestyle modification.
+The BP goal in otherwise healthy patients is < 140/< 90.
+Hypertensive urgency: Diagnosed on the basis of an elevated BP with only mild to moderate symptoms (headache, chest pain, syncope) and without end-organ damage.
+Hypertensive emergency: Diagnosed by a significantly elevated BP with signs or symptoms of impending end-organ damage such as ARF, intracra-
+
+T AB LE 2.1 -1 4.
+Diagnose with MRA or renal artery Doppler ultrasound.
+May be treated with angioplasty or stenting.
+Consider ACEIs as adjunctive or temporary therapy in unilateral disease.
+Diagnose with urinary metanephrines and catecholamine levels or plasma metanephrine.
+Surgical removal of tumor after treatment with both α-blockers and β-blockers.
+■Malignant hypertension: Diagnosed on the basis of progressive renal failure and/or encephalopathy with papilledema.
+Hypertensive urgencies: Can be treated with oral antihypertensives (e.g., β-blockers, clonidine, ACEIs) with the goal of gradually lowering BP over 24–48 hours (see Tables 2.1-16 and 2.1-17).
+Causes of pericarditis—
+
+Beck’s triad can diagnose acute cardiac tamponade:
+
+F IGU R E 2.1 -7.
+Acute pericarditis.
+Diffuse ST-segment elevations in multiple leads not consistent with any discrete coronary vas cular territory and PR-segment depressions.
+(Reproduced, with permission, from Gomella LG et al.
+Clinician’s Pocket Reference, 11th ed.
+New York: McGraw-Hill, 2006: Fig.
+Diagnosed by clinical impression.
+A patch test can be used to establish the causative allergen after the acute-phase rash has been treated.
+Diagnosed by clinical impression.
+Rule out contact dermatitis and psoriasis.
+Treatment consists of selenium sulfide or zinc pyrithione shampoos for the scalp, and topical antifungals and/or topical corticosteroids for other areas.
+Low-concentration coal tar shampoos are still available despite concerns about carcinogenicity.
+A T-cell-mediated inﬂammatory dermatosis characterized by erythematous patches and silvery scales due to dermal inﬂammation and epidermal hyperplasia.
+Five percent of patients also have a seronegative arthritis.
+The condition usually starts in puberty or young adulthood, and its incidence is 2–4%.
+The typical lesion is a round, sharply bordered erythematous patch with silvery scales (see Figure 2.2-4A).
+Lesions are classically found on the extensor surfaces, including the elbows, knees, scalp, and lumbosacral regions.
+Diagnosed by clinical impression and patient report.
+Diagnosed by clinical impression.
+Patients may have eosinophilia and eosinophils on histopathology.
+Discontinue the offending agent; treat symptoms with antihistamines.
+Diagnosed by clinical impression.
+A history of recurrent labial herpes should be sought in all cases with multiple recurrences.
+Symptomatic treatment is all that is necessary; systemic corticosteroids are of no benefit.
+Minor cases can be treated with antipruritics; major cases should be treated as burns.
+In patients with HSV, suppressive acyclovir may ↓ the frequency of rashes.
+FIGURE 2.2-5.
+Erythema multiforme.
+Stamford, CT: Appleton & Lange, 1998: 132.)
+
+Diagnosed by clinical impression.
+Histology shows nonspecific septal panniculitis.
+Workup should include an ASO titer, a PPD test in patients who are high risk, a CXR to rule out sarcoid, and a small bowel series to rule out IBD in patients with GI symptoms.
+Remove the triggering factor and treat the underlying disease where possible.
+NSAIDs can be used but may lead to erythema multiforme.
+Diagnosed according to the clinical picture.
+Diagnosed primarily by the clinical picture.
+Diagnosed by the clinical picture.
+Varicella is self-limited in healthy children.
+A vaccine is available for infants, children, and adults and is routinely used for disease prevention.
+Adults should be treated with systemic acyclovir.
+Diagnosed by the clinical picture, and confirmed by expressing and staining the contents of the papules.
+Giemsa or Wright’s stain allows for the identification of large inclusion or molluscum bodies.
+Any local destructive method is effective, including curetting, freezing, or applying trichloroacetic acid to the lesions.
+Diagnosed by the clinical picture.
+Acetowhitening can be helpful in visualizing mucosal lesions.
+Dried pustules with a superficial golden-brown crust are most commonly found around the nose and mouth.
+(Reproduced, with permission, from Hurwitz RM.
+Diagnosed by the clinical picture.
+Treat with antibiotics with antistaphylococcal activity.
+Topical antibiotics are often sufficient, but systemic agents can hasten recovery and prevent spread to other patients.
+Diagnosed by the clinical picture; wound culture may aid in diagnosis and help determine antibiotic sensitivities for treatment.
+Diagnosed by the clinical picture.
+Fournier gangrene is a form of necrotizing fasciitis that is localized to the scrotum and perineal area.
+leads to “hot tub folliculitis.”
+
+Ironically, erythromycin does not cause erythema with sun exposure.
+It is tetracycline and doxycycline that can cause serious photosensitivity!
+Topical antibiotics can be used to treat mild disease, but severe cases require systemic antibiotics.
+Large lesions must be incised, drained, and cultured to rule out MRSA.
+Patients who are prone to ingrown hairs should be advised not to shave.
+Diagnosed by the clinical picture.
+Treat comedones with topical tretinoin (Retin-A) and benzoyl peroxide.
+Inﬂammatory lesions should be treated with topical antibiotics (e.g., erythromycin, clindamycin) or systemic agents (e.g., tetracycline, erythromycin).
+Isotretinoin (Accutane) leads to marked improvement in > 90% of acne patients and has greatly improved the treatment of severe acne.
+Isotretinoin is, however, a teratogen and may cause transient elevations in cholesterol, triglycerides, and LFTs, and it may also be associated with depression.
+Diagnosed by the clinical picture.
+Rule out perirectal and anal abscess.
+Treatment consists of incision and drainage of the abscess under local anesthesia followed by sterile packing of the wound.
+Abscesses should be allowed to heal by 2° intention.
+Antibiotics are not needed unless cellulitis is present; if they are prescribed, both aerobic and anaerobic coverage is required.
+Diagnosed by clinical impression, and confirmed by potassium hydroxide (KOH) preparation of scale that reveals a “spaghetti and meatballs” pattern of hyphae and spores.
+Treat lesions with topical selenium sulfide daily for one week, followed by application once weekly for prophylaxis.
+Diagnosed by the clinical picture.
+Confirmed by KOH preparation of a scraping or swab of the affected area.
+Diagnosed by the clinical picture; confirmed by scales prepared in KOH showing hyphae.
+Patients can be treated with topical or systemic antifungals.
+Tinea capitis must be treated with systemic drugs.
+Diagnosed by the history and clinical appearance.
+Prevention is key and involves routinely moving bedridden patients and using special beds that distribute pressure.
+Once an ulcer has developed, low-grade lesions can be treated with routine wound care, including hydrocolloid dressings.
+High-grade lesions require surgical debridement.
+Defined as necrosis of body tissue.
+There are three subtypes: dry, wet, and gas.
+The presence of one subtype does not exclude the others.
+Diagnosed by clinical impression.
+Surgical debridement, with amputation if necessary, is the mainstay of treatment.
+Associated findings include ocular keratitis and rhinophyma (sebaceous gland hyperplasia of the nose).
+FIGURE 2.2-13.
+Lichen planus.
+Flat-topped, polygonal, sharply defined papules of violaceous color are grouped and conﬂ uent.
+The surface is shiny and reveals fine white lines (Wickham’s striae).
+(Reproduced, with permis sion, from Wolff K et al.
+Fitzpatrick’s Color Atlas & Synopsis of Clinical Dermatology, 5th ed.
+New York: McGraw-Hill, 2005: 125.)
+
+Diagnosed by the clinical picture.
+Rosacea can be confused with acne but is not follicular in origin and involves an older age group.
+Diagnosed by clinical impression and confirmed by KOH exam to rule out fungus (the herald patch may be mistaken for tinea corporis).
+The differential also includes 2° syphilis (RPR should be ordered), guttate psoriasis, and drug eruptions.
+Diagnosed by the history and clinical picture, with histology demonstrating total absence of melanocytes.
+Conditions to rule out include postinﬂ ammatory hypopigmentation, scleroderma, piebaldism, and toxic exposure (pheno-lated cleansers are toxic to melanocytes).
+Topical or systemic psoralens and exposure to sunlight or PUVA may be helpful.
+Diagnosed by the clinical picture; can be confirmed by histology showing hyperplasia of benign, basaloid epidermal cells with horn pseudocysts (prominent follicular openings).
+Rule out actinic keratosis, lentigo (focal ↑ in melanocytes), squamous cell carcinoma (SCC), and basal cell carcinoma (BCC).
+Cryotherapy or curettage is curative.
+A precursor of SCC in situ.
+Lesions are caused by exposure to sunlight.
+FIGURE 2.2-15.
+Seborrheic keratoses.
+Diagnosed by clinical impression.
+UV light is the most common causative factor, but exposure to chemical carcinogens, prior radiation therapy, and the presence of chronically draining infectious sinuses (as in osteomyelitis) also predispose patients to developing SCC.
+Diagnosed by clinical suspicion and confirmed by biopsy, which is necessary for accurate diagnosis and appropriate therapeutic planning.
+Stamford, CT: Appleton & Lange, 1998: 362.)
+
+Diagnosed by clinical impression; confirmed by biopsy showing islands of proliferating epithelium resembling the basal layer of the epidermis.
+The differential includes benign tumors, hypopigmented melanocytic nevi, melanoma, dermatitis, psoriasis, and Paget’s disease.
+Options include excision, curettage and electrodesiccation/cautery, deep cryotherapy, superficial radiation therapy, and Mohs’ surgery.
+Cure rates are > 95%.
+The most common life-threatening dermatologic disease; incidence has been increasing throughout the world.
+Diagnosed by history and clinical impression, which are confirmed by biopsy showing spindle cells (elongated tumor cells) with  HHV-8 staining.
+The presence of the viral protein LANA in tumor cells can also be detected for diagnostic confirmation.
+Treatment is technically palliative.
+Local lesions may be treated with radiation or cryotherapy; surgery is not recommended.
+Widespread or internal disease is treated with systemic chemotherapy (anthracyclines, paclitaxil, or IFN-α).
+Not a fungus, but rather a slow, progressive neoplastic proliferation of T cells.
+Diagnosed by clinical features and histology, with immunologic characterization and electron microscopy showing the typical Sézary or Lutzner cells (cerebriform lymphocytes).
+Exam reveals warm, moist skin, goiter, sinus tachycardia or atrial f brillation, fine tremor, lid lag, and hyperactive reﬂ exes.
+Bisphosphonates (e.g., alendronate, risedronate, ibandronate, zoledronic acid), selective estrogen receptor modulators (e.g., raloxifene), and intranasal calcitonin may be used to prevent resorption and stabilize bone mineral density.
+Central DI: Administer DDAVP intranasally or orally.
+Nephrogenic DI: Salt restriction and water intake are the 1° treatment.
+Thiazide diuretics are used to promote mild volume depletion and to stimulate proximal reabsorption of salt and water.
+A common cause of euvolemic hyponatremia that results from stimulated ADH release independent of serum osmolality.
+Diagnose on the basis of a urine osmolality > 50–100 mOsm/kg with concurrent serum hyposmolarity in the absence of a physiologic reason for ↑ADH (e.g., CHF, cirrhosis, hypovolemia).
+Diagnosed by high levels of cortisol precursors and androgens found in blood and urine.
+Medical: Immediate fuid resuscitation and salt repletion.
+Cases should be newly diagnosed using explicit criteria for diagnosis.
+Exposures should be assessed in as unbiased a fashion as possible.
+Confounding may be ↓ by matching subjects or through the stratif cation of subjects.
+Multivariable analysis may be helpful in this context.
+Advantages of such studies are as follows:
+
+Studies use small groups, thereby reducing expense.
+They can be used to study rare diseases and can easily examine multiple risk factors.
+Disadvantages include the following:
+
+Studies cannot calculate disease prevalence, incidence, or relative risk, because the numbers of subjects with and without a disease are determined artifcially by the investigator rather than by nature (an odds ratio can be used to estimate relative risk).
+Retrospective data may be inaccurate owing to recall or survivorship biases.
+Types of Vaccinations
+
+Live attenuated Measles, mumps, rubella, polio (Sabin), yellow fever, inﬂuenza (nasal spray).
+Inactivated (killed) Cholera, inﬂuenza, HAV, polio (Salk), rabies, inﬂuenza (injection).
+Toxoid Diphtheria, tetanus.
+Subunit HBV, pertussis, Streptococcus pneumoniae, HPV, meningococcus.
+Conjugate Hib, S.
+pneumoniae.
+Prevention may be accomplished by a combination of immunization, chemoprevention, behavioral counseling, and screening.
+A good screening test has the following characteristics:
+
+It has high sensitivity and specifcity.
+It has a high PPV.
+It is inexpensive, easy to administer, and safe.
+Treatment after screening is more effective than subsequent treatment without screening.
+Zoonoses Tularemia, psittacosis, brucellosis, rabies.
+Miscellaneous TB, leprosy, toxic shock syndrome, SARS, West Nile virus, VRSA, coccidioidomycosis, cryptosporidiosis.
+Confidentiality 149 Conﬂict of Interest 149 Malpractice 150
+
+Respect for autonomy: Clinicians are obligated to respect patients as individuals and to honor their preferences in medical care.
+Example: A surgeon presents the risks and benefits of tumor resection to her patient before consent is given to proceed with the procedure.
+Beneficence: Physicians have a responsibility to act in the patient’s best interest.
+As a fiduciary, the physician stands in a special relationship of trust and responsibility to patients.
+Respect for patient autonomy may conﬂ ict with beneficence.
+Example: An elderly woman is adamant that she does not want to go to a rehabilitation facility and thus refuses amputation of a potentially gangrenous foot.
+The procedure is necessary to prevent life-threatening complications.
+The physician has a responsibility to act in the patient’s best interest.
+Nonmaleficence: “Do no harm.” The responsibility to avert avoidable harms is a strong duty.
+However, if the potential benefits of an intervention outweigh the risks, an autonomous patient may make an informed decision to consent and proceed.
+Example: A patient may choose to undergo dialysis, accepting that his discomfort would be outweighed by the greater good of sustaining life.
+Justice: With regard to individual patients, fairness is expressed as the notion that equal persons should be treated equally.
+Health care is an important resource, and access to quality health care gives individuals a greater chance for a healthy and productive life.
+Fair distribution of this resource is an ongoing challenge for health policy and in the clinical arena.
+Defined as willing acceptance (without coercion) of a medical intervention by a patient after adequate discussion with a physician about the nature of the intervention along with its indications, risks, benefits, and potential alternatives (including no treatment).
+Patients may change their minds at any time.
+Informed consent is required for significant procedures unless:
+
+Emergency treatment is required.
+Dx: Commonly an incidental finding on CXR; also frequently diagnosed by barium swallow or EGD.
+Tx:
+
+Sliding hernias: Medical therapy and lifestyle modifications to ↓ GERD symptoms.
+If diagnosed soon after onset, early cholecystectomy is indicated.
+For stable patients or those with significant medical problems, surgery can be delayed for 4–6 weeks.
+F IGU R E 2.6-7.
+Acute cholecystitis, ultrasound.
+Serum-Ascites Albumin Gradient
+
+SAAG > 1.1 SAAG < 1.1
+
+Ascites is due to protein leakage: ■Nephrotic syndrome ■Tuberculosis ■Malignancy (e.g., ovarian cancer)
+
+Ascites is related to portal hypertension:
+
+Presinusoidal: Splenic or portal vein thrombosis, schistosomiasis
+
+Sinusoidal: Cirrhosis, massive hepatic metastases
+
+Postsinusoidal: Right heart failure, constrictive pericarditis, Budd-Chiari syndrome
+
+Spontaneous bacterial peritonitis is diagnosed by > 250 PMNs/mL or > 500 WBCs in the ascitic ﬂ uid.
+Under ideal circumstances, patients should be diagnosed before they are symptomatic, but this rarely occurs.
+Prior to workup for hereditary causes, acquired causes of abnormal coagulation values should be ruled out.
+Confrmation of a hereditary abnormality requires two abnormal values that are obtained while the patient is asymptomatic and untreated, with similar values obtained in two other family members.
+Diagnosed as outlined in Table 2.7-3.
+Once anemia has been diagnosed by a low hemoglobin/hematocrit, the approach starts with the MCV.
+An MCV < 80 fL indicates microcytic anemia; between 80 fL and 100 fL is normocytic; and > 100 fL is macrocytic.
+A condition in which iron loss exceeds intake.
+Diagnosed by the history and clinical presentation.
+High LDH, elevated indirect bilirubin, and ↓ haptoglobin levels are consistent with a diagnosis of hemolytic anemia.
+Also obtain a reticulocyte count.
+Diagnosed by clinical presentation and CBC; verifed by a bone marrow biopsy revealing hypocellularity and space occupied by fat.
+The differential includes megaloblastic anemia, as both diseases feature an elevated MCV.
+The classic case of G6PD deficiency is an African-American male soldier in Vietnam who took quinine.
+Indirect Coombs’ tests detect antibodies to RBCs in the patient’s serum.
+Diagnosed by hemoglobin electrophoresis evaluation (but note that this is normal in α-thalassemia) and DNA studies.
+Most patients do not require treatment, but those with β-thalassemia major and hemoglobin H disease are commonly transfusion dependent and should be given iron chelators (deferoxamine) to prevent overload.
+Erythrocytosis is diagnosed clinically and by cell counts, with ABGs used to assess hypoxia or imaging to demonstrate neoplasia.
+Diagnosed by clinical impression.
+Nonhemolytic febrile reactions: Stop the transfusion and control fever with acetaminophen.
+Diagnosed by a combination of the history and physical along with labs showing elevated blood, urine, and stool porphyrins.
+Enzyme assays may also be helpful.
+Avoidance of triggers of acute attacks; symptomatic treatment during acute episodes.
+High doses of glucose may be administered to ↓ heme synthesis during mild attacks, and IV hematin can be given for severe attacks (provides feedback to the heme synthetic pathway).
+Heme is necessary for the production of hemoglobin, myoglobin, and cytochrome molecules.
+The telltale sign of porphyria is pink urine.
+The classic case of porphyria involves a college student who consumes alcohol and barbiturates at a party, and then has an acute episode of abdominal pain and brown urine the next day.
+Malignant proliferations of hematopoietic cells, categorized by the type of cell involved and their level of differentiation.
+Diagnosed by the clinical picture; may be confirmed by f ow cytometry demonstrating the presence of CD5—normally found only on T cells—on leukemic cells with the characteristic B-cell antigens CD20 and CD21.
+With routine blood testing, many patients are diagnosed while asymptomatic.
+However, typical signs and symptoms are those of anemia.
+■Diagnosed by the clinical picture, including labs; cytogenetic analysis usually reveals the Philadelphia chromosome.
+TAB LE 2.7 -7.
+Clinical Staging of CLL (Rai Staging)
+
+CBwC shows a very high WBC—often > 100,000 at diagnosis, and sometimes reaching > 500,000.
+Differential shows granulocytes in all stages of maturation.
+Rarely, the WBC count will be so elevated as to cause a hyperviscosity syndrome.
+Diagnosed by the history, physical exam, and labs; confirmed through the identification of hairy cells in the blood, marrow, or spleen.
+Diagnosed by the clinical picture; confirmed by tissue biopsy with Congo red staining showing apple-green birefringence under polarized light.
+1° amyloidosis is treated with experimental chemotherapy to reduce protein burden; in 2° amyloidosis, the underlying condition should be addressed.
+Chronic and autoimmune neutropenia: Presents with recurrent sinusitis, stomatitis, gingivitis, and perirectal infections rather than sepsis.
+Some chronic neutropenias are accompanied by splenomegaly (e.g., Felty’s syndrome, Gaucher’s disease, sarcoidosis).
+The history and physical exam are the cornerstones of diagnosis.
+CBC with ANC may be used to follow neutropenia.
+■LTBI (i.e., previous exposure): Diagnose with a PPD test (see Figure 2.8-4).
+Immunocompromised individuals with LTBI may not mount a PPD (anergy).
+Interferon-gamma release assays are now available to diagnose LTBI as well.
+All cases of LTBI should be evaluated (e.g., with a CXR) to rule out active disease.
+All cases should be reported to local and state health departments.
+Always consider occult sinusitis in febrile ICU patients.
+Diagnosed by clinical evaluation, rapid GAS antigen detection, and throat culture.
+Suppurative: Cervical lymphadenitis, mastoiditis, sinusitis, otitis media, retropharyngeal or peritonsillar abscess, and, rarely, thrombophlebitis of the jugular vein (Lemierre’s syndrome) due to Fusobacterium, an oral anaerobe.
+Peritonsillar abscess may present with odynophagia, trismus (“lockjaw”), a muffed voice, unilateral tonsillar enlargement, and erythema, with the uvula and soft palate deviated away from the affected side.
+Culture abscess fuid and localize the abscess via intraoral ultrasound or CT.
+Treat with antibiotics and surgical drainage.
+Refers to infammation of the paranasal sinuses.
+The maxillary sinuses are most commonly affected.
+Can be classifed by site, organism, or chronicity.
+Subtypes include the following:
+
+Acute sinusitis (symptoms lasting < 1 month): Most commonly associated with viruses, S.
+pneumoniae, H.
+inﬂ uenzae, and M.
+catarrhalis.
+Bacterial causes are rare and are characterized by symptoms lasting < 1 week.
+Chronic sinusitis (symptoms persisting > 3 months): Represents a chronic infammatory process.
+Often due to obstruction of sinus drainage and ongoing low-grade anaerobic infections.
+In diabetic patients, mucormycosis should be considered.
+Presents with fever, facial pain/pressure, headache, nasal congestion, and discharge.
+Exam may reveal tenderness, erythema, and swelling over the affected area.
+High fever, leukocytosis, and a purulent nasal discharge are suggestive of acute bacterial sinusitis.
+A clinical diagnosis.
+Culture and radiography are generally not required for acute sinusitis but may guide the management of chronic cases.
+Transillumination shows opacifcation of the sinuses (low sensitivity).
+CT is the test of choice for sinus imaging (see Figure 2.8-5) but is usually necessary only if symptoms persist after treatment.
+MRI is useful for differentiating soft tissue (as in a tumor) from mucus.
+FIGURE 2.8-5.
+Sinusitis.
+Compare the opacifed left maxillary sinus and normal air-flled right sinus on this coronal CT scan.
+(Reproduced, with permission, from Lalwani AK.
+Current Diagnosis & Treatment in Oto laryngology: Head and Neck Surgery, 2nd ed.
+New York: McGraw-Hill, 2008: Fig.
+14-2.) ■Bacterial culture by sinus tap is the gold standard for diagnosis but is not routinely performed because of discomfort.
+Endoscopically guided cultures from the middle meatus are gaining popularity.
+Most cases of acute sinusitis are viral and/or self-limited and can thus be treated with symptomatic therapy (decongestants, antihistamines, pain relief).
+Acute bacterial sinusitis (usually < 7 days): Consider amoxicillin/clavulanate 500 mg PO TID × 10 days or, alternatively, clarithromycin, azithromycin, TMP-SMX, fuoroquinolone, or a second-generation cephalosporin × 10 days.
+Chronic sinusitis (4–12 weeks): Adjuvant therapy with intranasal corticosteroids, decongestants, and antihistamines may be useful in combating the allergic/infammatory component of the disease.
+Antibiotics given are similar to those used for acute disease, although a longer course (3–6 weeks) may be necessary.
+Surgical intervention may also be required.
+Potential complications of sinusitis include meningitis, frontal bone osteomyelitis, cavernous sinus thrombosis, and abscess formation.
+Severe 1° viral pneumonia, 2° bacterial pneumonia, sinusitis, bronchitis, and exacerbation of COPD and asthma can occur.
+A live attenuated, nasally delivered inﬂ uenza vaccine is available for healthy people 2–49 years of age who are not pregnant or severely immunocompromised.
+Risk factors for meningitis include recent ear infection, sinusitis, immunodef ciencies, recent neurosurgical procedures, and sick contacts.
+Causes are listed in Table 2.8-3.
+Patients present with fever, malaise, headache, neck stiffness, photophobia, altered mental status, nausea/vomiting, seizures, or signs of meningeal irritation ( Kernig’s and Brudzinski’s signs).
+CT or MRI to rule out other diagnoses.
+CBC may reveal leukocytosis; CSF fndings vary (see Table 2.8-4).
+TAB LE 2.8-3.
+Causes of Meningitisa,b
+
+GBS E.
+coli/GNRs Listeria S.
+pneumoniae Neisseria meningitidis H.
+inﬂ uenzae type b Enteroviruses N.
+meningitidis Enteroviruses S.
+pneumoniae HSV S.
+pneumoniae GNRs Listeria N.
+When fever is absent, 1° and metastatic brain tumors become the major differential diagnoses.
+Modes of transmission include the following:
+
+Direct spread: Due to paranasal sinusitis (10% of cases; frequently affects young males; often due to Streptococcus milleri), otitis media or mastoiditis (33%), or dental infection (2%).
+Diagnosed by cytology of induced sputum or bronchoscopy specimen with silver stain and immunofuorescence.
+Obtain an ABG to check PaO2.
+The two most likely differential diagnoses of ring-enhancing lesions in AIDS patients are toxoplasmosis and CNS lymphoma.
+The most common bacterial STD in the United States.
+Diagnosed by clinical symptoms.
+Patients who present with pharyngitis as their 1° symptom may be misdiagnosed as having streptococcal pharyngitis (30% of patients with infectious mononucleosis are asymptomatic carriers of group A strep in their oropharynx).
+Diagnosed by the heterophil antibody (Monospot) test (may be in the frst few weeks after symptoms begin).
+Fever of Unknown Origin (FUO)
+
+A temperature of > 38.3°C of at least three weeks’ duration that remains undiagnosed following three outpatient visits or three days of hospitalization.
+Presents with fever, headache, myalgia, and malaise.
+■ Undiagnosed (10–15%).
+Commonly due to infection of the paranasal sinuses; can lead to endophthalmitis and blindness.
+Usually caused by streptococci, staphylococci (including MRSA), and H.
+inﬂ uenzae (in children).
+In diabetic and immunocompromised patients, mucormycosis and Rhizopus are in the differential.
+Look for a history of ocular trauma or sinusitis.
+Pala
+
+T AB LE 2.8-9.
+Common Causes of Infectious Conjunctivitis
+
+Bacterial Staphylococci, streptococci, Haemophilus, Pseudomonas, Moraxella Foreign body sensation, purulent discharge.
+Gram stain and culture if severe.
+Antibiotic drops/ ointment.
+N.
+gonorrhoeae An emergency!
+tal or nasal mucosal ulceration with coexisting maxillary and/or ethmoid sinusitis suggests mucormycosis or Rhizopus.
+Dx: Mostly clinical.
+Diabetic and immunocompromised patients should be treated with amphotericin B and surgical debride ment (often associated with cavernous sinus thrombosis) if Mucor or Rhizopus is diagnosed.
+Long-standing chronic osteomyelitis with a draining sinus tract may eventually lead to squamous cell carcinoma (Marjolin’s ulcer).
+Table 2.9-1 outlines the presentation and treatment of orthopedic injuries that commonly affect adults.
+Volkmann’s contracture of the wrist and f ngers is caused by compartment syndrome due to supracondylar fractures.
+Phalen’s maneuver: placing the wrists in f exion reproduces aching and numbness in < 60 seconds.
+Tinel’s sign: tapping over the median nerve at the wrist elicits tingling in the median nerve distribution.
+Note the malar rash across the bridge of the nose.
+(Reproduced, with permission, from Hurwitz RM.
+Olfactory I Smell Sensory Some Optic II Sight Sensory Say Oculomotor III Eye movement, pupillary constriction, lens accommodation, eyelid opening Motor Marry Trochlear IV Eye movement Motor Money Trigeminal V Mastication, facial sensation (including orbits, sinuses, tongue, teeth, and buccal mucosa), intracranial sensation (including meninges and blood vessels) Both But Abducens VI Eye movement Motor My Facial VII Facial movement, taste from the anterior two-thirds of the tongue, lacrimation, salivation (submandibular and sublingual glands), eyelid closing Both Brother Vestibulocochlear VIII Hearing, balance Sensory Says Glossopharyngeal IX Taste from the posterior third of the tongue, oropharyngeal sensation, swallowing (stylopharyngeus), salivation (parotid gland), monitoring carotid body and sinus chemoand baroreceptors Both Big Vagus X Taste from the epiglottic region, swallowing, palatal elevation, talking, thoracoabdominal viscera, monitoring aortic arch chemoand baroreceptors.
+LMN Signs
+
+Pattern of weakness Pyramidal (arm extensors, leg f exors) Variable Tone Spastic (↑); initially f accid (↓) Flaccid (↓) DTRs ↑ (initially ↓ or normal) ↓Miscellaneous signs Babinski’s, other CNS signs Atrophy, fasciculations ■ Other causes: Venous sinus thrombosis, sickle cell anemia, vasculitis (e.g., giant cell arteritis).
+Treat fever and hyperglycemia, as both are associated with worse prognoses in the setting of acute stroke.
+Prevent and treat post-stroke complications such as aspiration pneumonia, UTI, and DVT.
+Causes of headache include the following:
+
+Acute (new; onset seconds to minutes): New migraine/cluster headache, aneurysmal SAH, acutely ↑ ICP (e.g., colloid cyst, obstructive hydrocephalus), acute ocular disease (e.g., angle-closure glaucoma), cerebral venous thrombosis, cavernous sinus thrombosis, craniocervical dissection, pituitary apoplexy, acute severe hypertension (e.g., pheochromocytoma), angina (rare), ischemic stroke/intraparenchymal hemorrhage (headache is usually not the presenting manifestation).
+Subacute (new; onset hours to days): New migraine/tension-type headache or viral syndrome vs.
+meningitis, other cranial infections (acute sinusitis, dental infections, orbital infections, cavernous sinus infections, otitis media/mastoiditis), temporal arteritis, subacutely ↑ ICP (e.g., large tumor, progressive hydrocephalus, altitude sickness, pseudotumor cerebri), sub-acute ocular disease (e.g., keratitis, iritis, scleritis, orbital infection), sub-acute severe hypertension (e.g., hypertensive encephalopathy, eclampsia), intracranial hypotension (e.g., spontaneous, post-LP), subdural hematoma, carbon monoxide, lead poisoning in children (rare), encephalitis.
+Chronic/episodic: Migraine, cluster headache, tension-type headache, medication overuse headaches (e.g., caffeine withdrawal, “rebound” headaches from NSAID or analgesic overuse), trigeminal or other neuralgias (e.g., glossopharyngeal, postherpetic), TMJ disease, cervical arthritis, chronic sinusitis.
+Associated symptoms include ipsilateral lacrimation of the eye, conjunctival injection, Horner’s syndrome, and nasal stuffiness.
+Dx: Classic presentations with a history of repeated attacks over an extended period of time require no evaluation.
+First episodes require a workup to exclude disorders associated with Horner’s syndrome (e.g., carotid artery dissection or cavernous sinus infection).
+Tx:
+
+Acute therapy: High-ﬂ ow O2 (100% non-rebreather), dihydroergotamine, octreotide, sumatriptan or zolmitriptan.
+Prophylactic therapy: Transitional (prednisone, ergotamine), maintenance (verapamil, methysergide, lithium, valproic acid, topiramate).
+Considered by some to be a milder form of migraine headache.
+More common in females than in males.
+Hx/PE: Presents with tight, bandlike pain that is not associated with sensory phobia, nausea/vomiting, or auras and is brought on by fatigue or stress.
+Nonspecific symptoms (e.g., anxiety, poor concentration, difficulty sleeping) may also be seen.
+May be generalized or most intense in the frontal, occipital, and neck regions.
+Usually occurs at the end of the day.
+Dx: A diagnosis of exclusion.
+The usual etiology involves a suppurative process of the orbit, nasal sinuses, or central face that leads to septic thrombosis of the cavernous sinus.
+Non-septic thrombosis is rare; S.
+aureus is the most common causative agent.
+The syndrome can also be seen with nonbacterial agents, particularly fungi (Mucor or Aspergillus species).
+Current antibiotics have greatly ↓ both incidence and mortality.
+Headache is the most common presenting symptom.
+Patients may present with orbital pain, edema, diplopia (2° to oculomotor, abducens, or trochlear nerve involvement), or visual disturbances and may describe a recent history of sinusitis or facial infection.
+Tension-type headaches are the most common type of headache diagnosed in adults.
+Biopsy of paranasal sinuses or other affected tissue is often necessary in fungal cases for organism identification by histology and culture.
+Potential anaerobic infection from sinus or dental sources should be covered with metronidazole.
+Vancomycin can be added to address potential MRSA involvement.
+Antifungal therapy is required for fungal cases.
+IV antibiotics are recommended for at least 3–4 weeks.
+If you see a 27-year-old male who presents with vertigo and vomiting for one week after having been diagnosed with a viral infection, think acute vestibular neuritis.
+Without auditory or aural symptoms (more common), the condition is known as “vestibular neuritis.”
+
+Dx:
+
+Acute peripheral vestibulopathy demonstrates the following:
+
+An abnormal vestibulo-ocular reﬂex (VOR) as determined by a bedside head impulse test (i.e., rapid head rotation from lateral to center while staring at the examiner’s nose).
+A predominantly horizontal nystagmus that always beats in one direction, opposite the lesion.
+Also diagnosed by autoantibodies to presynaptic calcium channels and a chest CT indicative of a lung neoplasm.
+A diagnosis of exclusion that can be defnitively diagnosed only on autopsy; suggested by clinical features and by an insidiously progressive cognitive course without substantial motor impairment.
+Some of these disorders are diagnosed on the basis of failure of levodopa/carbidopa to produce a clinical response.
+Other skin manifestations include sebaceous adenomas (small red nodules on the nose and cheeks in the shape of a butterﬂy) and a shagreen patch (a rough papule in the lumbosacral region with an orange-peel consistency).
+Conduct thorough medical and neurologic exams, including assessments of mental status, spontaneous motor activity, muscular tone, breathing pattern, funduscopy, pupillary response, eye movements (including the doll’seye maneuver if the neck has been cleared from fracture), corneal reﬂ ex, cold-water caloric testing, gag reﬂex, and motor or autonomic responses to noxious stimuli applied to limbs, trunk and face (e.g., retromandibular pressure, nasal tickle).
+The earliest visual defect is seen in the peripheral nasal fields.
+Cupping of the optic nerve head is seen on funduscopic exam.
+Dx: Tonometry, ophthalmoscopic visualization of the optic nerve, and visual field testing are most important.
+17-2A.)
+
+The goal of prenatal care is to prevent, diagnose, and treat conditions that can lead to adverse outcomes in pregnancy.
+Expected weight gain, nutrition, and exercise recommendations are outlined in Table 2.11-1.
+Get a quantitative β-hCG:
+
+To diagnose and follow ectopic pregnancy.
+To monitor trophoblastic disease.
+To screen for fetal aneuploidy.
+Still UNDERage at 18: trisomy 18 = ↓ AFP, ↓ estriol, ↓β-hCG, ↓ inhibin A.
+Table 2.11-2 outlines a typical prenatal diagnostic testing schedule by week.
+The sections that follow describe each recommended screening modality in further detail.
+The standard for diagnosing pregnancy.
+Produced by the placenta; peaks at 100,000 mIU/mL by 10 weeks of gesta tion.
+■↓ throughout the second trimester; levels off in the third trimester.
+This is often used to diagnose ectopic pregnancy when doubling is abnormal.
+Maternal serum α-fetoprotein (MSAFP), which is produced by the fetus, crosses the placenta in small amounts and enters the maternal circulation.
+Measurement results are reported as multiples of the median (MoMs) and depend on accurate gestational dating.
+Elevated MSAFP (> 2.5 MoMs): Associated with open neural tube defects (anencephaly, spina bifda), abdominal wall defects (gastroschisis, omphalocele), multiple gestation, incorrect gestational dating, fetal death, and placental abnormalities (e.g., placental abruption).
+Decreased MSAFP (< 0.5 MoM): Associated with trisomy 21 and 18, fetal demise, and inaccurate gestational dating.
+MSAFP is now rarely performed alone because its sensitivity for detecting chromosomal abnormalities is ↑ by adding inhibin A to estriol, β-hCG, and MSAFP (quad screening).
+Results of quad screening are as follows: gradually increases an addi   tional 10% by 28 weeks.
+Peripheral venous Progressive increase to term.
+Warfarin (wages war on the fetus) Nasal hypoplasia and stippled bone epiphyses, developmental delay, IUGR, ophthalmologic abnormalities.
+T AB LE 2.1 1 -5.
+In childhood, late congenital syphilis is characterized by saber shins, saddle nose, CNS involvement, and Hutchinson’s triad: peg-shaped upper central incisors, deafness, and interstitial keratitis (photophobia, lacrimation).
+Defned as loss of products of conception (POC) prior to the 20th week of pregnancy.
+Approximately 60% of chemically evident pregnancies and 15– 20% of clinically diagnosed pregnancies terminate in a SAB.
+More than 80% will occur in the frst trimester.
+Risk factors are as follows:
+
+Chromosomal abnormalities: A factor in approximately 50% of SABs in the frst trimester, 20–30% in second-trimester losses, and 5–10% in third-trimester losses.
+Sinusoidal variability: Points to serious fetal anemia; may also occur during maternal meperidine use.
+FIGURE 2.11-4.
+Stages of labor.
+Cervical dilation, level of descent, and orientation of occipitoanterior presentation during various stages of labor.
+(Reproduced, with permission, from DeCherney AH.
+Current Obstetric & Gynecologic Diagnosis & Treatment, 8th ed.
+Stamford, CT: Appleton & Lange, 1994: 211.)
+
+F IGU R E 2.1 1 -5.
+Carbohydrate intolerance of variable severity that is frst diagnosed during pregnancy.
+Occurs in 3–5% of all pregnancies, usually in late pregnancy.
+Typically asymptomatic.
+Edema, polyhydramnios, or a large-for-GA infant (> 90th percentile) may be warning signs.
+First step: Diagnose by confrming serial fundal height measurements with ultrasound.
+Second step: Ultrasound the fetus for EFW (although as pregnancy advances, ultrasound fetal weight estimates become increasingly unreliable).
+First step: Explore the underlying etiology and correct if possible.
+Dx: Diagnose by weighing the newborn at birth (prenatal diagnosis is imprecise).
+Diagnosed by a prolonged second stage of labor, recoil of the perineum (“turtle sign”), and lack of spontaneous restitution.
+In the event of dystocia, be the mother’s HELPER:
+
+Help reposition.
+Episiotomy.
+Leg elevated (McRoberts’ maneuver).
+Pressure (suprapubic).
+Enter the vagina and attempt rotation (Wood’s screw).
+Reach for the fetal arm.
+Failure to Progress
+
+Associated with chorioamnionitis, occiput posterior position, nulliparity, and elevated birth weight.
+First-stage protraction or arrest: Labor that fails to produce adequate rates of progressive cervical change.
+Prolonged second-stage arrest:
+
+Nulliparous: Inadequate cervical dilation after > 3 hours with regional anesthesia; > 2 hours without.
+Multiparous: Inadequate cervical dilation after > 2 hours with regional anesthesia; > 1 hour without.
+See Table 2.11-16.
+Diagnose with blood cultures and CT looking for a pelvic abscess.
+Treat with broad-spectrum antibiotics and anticoagulation with heparin × 7–10 days.
+Defned as pituitary ischemia and necrosis that leads to anterior pituitary insuffciency 2° to massive obstetric hemorrhage and shock.
+Hx/PE:
+
+The 1° cause of anterior pituitary insuffciency in adult females.
+The most common presenting syndrome is failure to lactate (due to ↓ prolactin levels).
+Diagnosed by the presence of acute lower abdominal or pelvic pain plus one of the following:
+
+A WBC count > 10,000 has poor positive and negative predictive value for PID.
+Order a β-hCG and ultrasound to rule out pregnancy and to evaluate for the possibility of tubo-ovarian abscess.
+Ultrasound is a noninvasive means of diagnosing PID.
+Look for:
+
+Thickening or dilation of the fallopian tubes
+
+Fluid in the cul-de-sac
+
+Antibiotic treatment should not be delayed while awaiting culture results.
+All sexual partners should be examined and treated appropriately.
+Outpatient regimens:
+
+Regimen A: Of oxacin or levof oxacin × 14 days +/– metronidazole × 14 days.
+Regimen B: Ceftriaxone IM × 1 dose or cefoxitin plus probenecid plus doxycycline × 14 days +/– metronidazole × 14 days.
+Inpatient antibiotic regimens:
+
+Cefoxitin or cefotetan plus doxycycline × 14 days.
+Clindamycin plus gentamicin × 14 days.
+Surgery:
+
+Drainage of a tubo-ovarian/pelvic abscess is appropriate if the mass persists after antibiotic treatment; the abscess is > 4–6 cm; or the mass is in the cul-de-sac in the midline and drainable through the vagina.
+If the abscess is dissecting the rectovaginal septum and is fxed to the vaginal membrane, colpotomy drainage is appropriate.
+If the patient’s condition deteriorates, perform exploratory laparotomy.
+Surgery may range from TAH/BSO with lysis of adhesions in severe cases to conservative surgery for women who desire to maintain fertility.
+Squamous cell carcinoma usually occurs in postmenopausal woman, whereas other histologic types (rhabdosarcoma, endodermal sinus tumor, adenocarcinoma, and clear cell adenocarcinoma from DES) usually affect younger women.
+Risk factors include immunosuppression, chronic irritation (e.g., long-term pessary use or prolapse of female organs), low socioeconomic status, radiation for cervical cancer, hysterectomy for dysplasia, multiple sexual partners, and DES exposure.
+Ovarian Tumor Markers
+
+Epithelial CA-125 Endodermal sinus AFP Embryonal carcinoma AFP, hCG Choriocarcinoma hCG Dysgerminoma LDH Granulosa cell Inhibin ■Benign neoplasms warrant tumor removal or unilateral oophorectomy.
+aureus) with subsequent cyanosis, digital clubbing, cough, dyspnea, bronchiectasis, hemoptysis, chronic sinusitis, rhonchi, rales, hyperresonance to percussion, and nasal polyposis.
+Fifteen percent of infants present with meconium ileus.
+Patients usually have greasy stools and ﬂatulence; other prominent GI symptoms include pancreatitis, rectal prolapse, hypoproteinemia, biliary cirrhosis, jaundice, and esophageal varices.
+No man PICKs (Niemann-PICK) his nose with his sphinger.
+Tay-Sachs disease An absence of hexosaminidase that leads to GM2 ganglioside accumulation.
+Diagnosed by clinical impression; often based on the degree of stridor and respiratory distress.
+AP neck film may show the classic “steeple sign” from subglottic narrowing (see Figure 2.13-2), but the finding is neither sensitive nor specif c.
+Table 2.13-5 differentiates croup from epiglottitis and tracheitis.
+FIGURE 2.13-2.
+Croup.
+The x-ray shows marked subglottic narrowing of the airway (“steeple sign”).
+(Reproduced, with permission, from Saunders CE.
+Current Emergency Diagnosis & Treatment, 4th ed.
+Stamford, CT: Appleton & Lange, 1992: 448.)
+
+T AB LE 2.1 3-5.
+Diagnosed by clinical impression.
+The differential diagnosis must include diffuse and localized causes of airway obstruction (see Tables 2.13-5 and 2.13-6).
+The airway must be secured before def nitive diagnosis.
+In light of potential laryngospasm and airway compromise, do not examine the throat unless an anesthesiologist or otolaryngologist is present.
+Definitive diagnosis is made via direct fiberoptic visualization of a cherry-red, swollen epiglottis and arytenoids.
+Lateral x-ray shows a swollen epiglottis obliterating the valleculae (“thumbprint sign”; see Figure 2.13-3).
+This disease is a true emergency.
+Keep the patient (and parents) calm, call anesthesia, and transfer the patient to the OR.
+Treat with endotracheal intubation or tracheostomy and IV antibiotics (ceftriaxone or cefuroxime).
+Presentation: Polyhydramnios in utero; often premature; associated with GI stenoses or atresia.
+Treatment: A surgical emergency!
+Single-stage closure is possible in only 10% of cases.
+Omphalocele Herniation of abdominal viscera through the abdominal wall at the umbilicus into a sac covered by peritoneum and amniotic membrane.
+Presents in the first 48–72 hours of life with a respiratory rate > 60/min, progressive hypoxemia, cyanosis, nasal ﬂaring, intercostal retractions, and expiratory grunting.
+Diagnosed by clinical impression.
+Ultrasound or CT may be useful in infants to identify intracranial hemorrhage or structural malformations.
+MRI is diagnostic in older children.
+EEG may be useful in patients with seizures.
+Some controversy exists regarding the prevalence of PTSD, which some clinicians feel is overdiagnosed.
+It is therefore prudent to carefully consider other diagnoses in the differential—e.g., major depressive disorder, personality disorder, or adjustment disorder.
+Tx:
+
+SSRIs are frst line; buspirone, TCAs, and MAOIs may be helpful (see Table 2.14-1).
+Short-term agents targeting anxiety include β-blockers and α2-agonists (e.g., clonidine).
+Benzodiazepines are also used but should be avoided in light of their addictive potential, as there is a high incidence of substance abuse among individuals with PTSD.
+Psychotherapy and support groups are useful.
+Affect memory, orientation, judgment, and attention.
+An impairment in cognitive functioning with global deficits.
+Level of consciousness is stable.
+Hx/PE: Diagnosed as follows (see also Table 2.14-11):
+
+Body weight is < 85% of that expected.
+Dx: Diagnosed when a patient complains of excessive daytime sleepiness or nighttime sleep that occurs for > 1 month.
+The excessive somnolence cannot be attributable to medical or mental illness, medications, poor sleep hygiene, insuffcient sleep, or narcolepsy.
+Tx:
+
+First-line therapy includes stimulant drugs such as amphetamines.
+Antidepressants such as SSRIs may be useful in some patients.
+May affect up to 0.16% of the population.
+Onset typically occurs by young adulthood, generally before the age of 30.
+Some forms of narcolepsy may have a genetic component.
+Dx:
+
+Manifestations include excessive daytime somnolence and ↓REM sleep latency on a daily basis for at least three months.
+Sleep attacks are the classic symptom; patients cannot avoid falling asleep.
+Factitious disorders and malingering are distinct from somatoform disorders in that they involve conscious and intentional processes.
+Risk factors include male gender, obesity, prior upper airway surgeries, a deviated nasal septum, a large uvula or tongue, and retrognathia (recession of the mandible).
+In both forms, arousal results in cessation of the apneic event.
+Tx:
+
+OSA: Nasal continuous positive airway pressure (CPAP).
+Weight loss if obese.
+In children, most cases are due to tonsillar/adenoidal hypertrophy, which is corrected surgically.
+CSA: Mechanical ventilation (e.g., BPAP) with a backup rate for severe cases.
+A spectrum of disorders characterized by a misalignment between desired and actual sleep periods.
+Subtypes include jet-lag type, shift-work type, delayed sleep-phase type, and unspecif ed.
+Tx:
+
+Jet-lag type usually resolves within 2–7 days without specific treatment.
+Shift-work type may respond to light therapy.
+Oral melatonin may be useful if given 5½ hours prior to the desired bedtime.
+Patients often present with medically unexplained somatic symptoms, generally with varying etiologies.
+Somatoform disorders: Patients have no conscious control over symptoms.
+The fve main categories are outlined in Table 2.14-14.
+Factitious disorders: Patients fabricate symptoms or cause self-injury to assume the sick role (1° gain).
+More common in males.
+Munchausen’s syndrome: Common among health care workers.
+Munchausen’s syndrome by proxy: A “caregiver” makes someone else ill and enjoys taking on the role of concerned onlooker.
+Malingering: Patients intentionally cause or feign symptoms for 2° gain of financial benefit or housing.
+ECG: Not diagnostic; most commonly reveals sinus tachycardia.
+Fever, weight loss, hematuria, hearing disturbances, respiratory and sinus symptoms.
+Renal biopsy is used to definitively diagnose the underlying etiology.
+■ Treat with protein and salt restriction, judicious diuretic therapy, and antihyperlipidemics.
+Immunosuppressant medications may be useful for certain etiologies.
+α-fetoprotein (AFP) is often elevated in nonseminomatous germ cell tumors, particularly endodermal sinus (yolk sac) tumors.
+Airway:
+
+Start with supplemental O2 by nasal cannula or face mask for conscious patients.
+Use a jaw-thrust maneuver to reposition the tongue in an unconscious patient.
+Massive hemothorax is diagnosed through chest tube placement and is defined as > 1000 cc of immediate blood return or > 200/hour for > 2–4 hours.
+The treatment for massive hemothorax is volume resuscitation followed by surgery to repair the site of bleeding.
+The treatment for ﬂail chest is supportive, followed by surgical fixation of the chest wall.
+Circulation:
+
+Apply direct pressure to any actively bleeding wounds.
+Place a 16-gauge IV in each antecubital fossa.
+This can be diagnosed with bedside ultrasound.
+If tamponade is diagnosed, an immediate pericardiocentesis is necessary.
+Disability/Exposure:
+
+Disability (CNS dysfunction) is assessed and quantified with the GCS.
+Exposure requires that the patient be completely disrobed and assessed for injury and temperature status on both the front and back of the body.
+Hypothermia is a common problem in trauma and can worsen bleeding; once the exam is done, the patient should be covered with warm blankets.
+Once the patient is stable, conduct a full examination.
+For unstable patients with suspected hemoperitoneum or tamponade, do a focused abdominal sonography for trauma (FAST) scan.
+It is difficult to diagnose and often missed.
+Kehr’s sign may be present; radio-graphs may demonstrate abdominal viscera in the thorax.
+In hemodynamically stable patients, abdominal blunt trauma can be diagnosed with FAST scan (see the 2° Survey section), CT scan, and serial abdominal exams.
+In hemodynamically unstable patients, abdominal blunt trauma should be treated with immediate exploratory laparotomy to look for organ injury or intra-abdominal bleeding.
+Most commonly occur after high-speed traumas such as motor vehicle accidents or falls from heights.
+Require immediate attention by the orthopedist owing to their life-threatening potential.
+May present with an unstable pelvis upon compression.
+Pelvic x-rays may confirm the fracture; in a stable patient, a CT scan of the pelvis will better define the extent of injury.
+If hypotension and shock are present, an exsanguinating hemorrhage is likely.
+In the field, MAST (military antishock trousers; rarely used today) can be used to maintain adequate BP and organ perfusion.
+Consider embolization of bleeding vessels, emergent external pelvic fixation, or, in a hemodynamically stable patient, internal fixation.
+If stable, control rate with vagal maneuvers (Valsalva maneuver, carotid sinus massage, or cold stimulus).
+If resistant to maneuvers, give up to three doses of adenosine followed by other AV-nodal blocking agents (calcium channel blockers [CCBs] or β-blockers).
+If unstable, perform synchronized electrical cardioversion starting at 100 J.
+If stable, control rate with diltiazem or β-blockers and anticoagulate if duration is > 48 hours.
+Elective cardioversion may be performed if duration is < 48 hours; otherwise, the clinician must anticoagulate or perform TEE prior to conversion.
+Do not give nodal blockers if there is evidence of Wolff-Parkinson-White syndrome (δ waves) on ECG.
+If symptomatic, give atropine and consider dopamine, epinephrine, and glucagon.
+CT is used to diagnose appendicitis, diverticulitis, abscess, renal stones, AAA, obstruction, and other pathology.
+Ultrasound is the best tool for diagnosing gallstones and gynecologic pathology.
+Bedside ultrasound (FAST and aortic views) can diagnose hemoperitoneum and AAA in unstable patients.
+Hemodynamically unstable patients must have emergent surgical management.
+In stable patients, expectant management may include NPO status, NG tube placement, IV ﬂuids, placement of a Foley catheter (to monitor urine output and ﬂuid status), and vital sign monitoring with serial abdominal exams and serial labs.
+Give broad-spectrum antibiotics to all patients with perforation or signs of sepsis.
+Antibiotics may also be indicated for patients with infectious processes such as cholecystitis, diverticulitis, and pyelonephritis.
+Type and cross all unstable patients.
+Diagnosed by clinical impression.
+Look for fever, mild leukocytosis (11,000–15,000 cells/μL) with left shift, and UA with a few RBCs and/or WBCs.
+If the clinical diagnosis is unequivocal, no imaging studies are necessary.
+Otherwise, studies include the following:
+
+KUB: Fecalith or loss of psoas shadow.
+Ultrasound: Enlarged, noncompressible appendix.
+CT scan with contrast (95–98% sensitive): Periappendiceal stranding or ﬂuid; enlarged appendix.
+The patient should be NPO and should receive IV hydration and antibiotics with anaerobic and gram-coverage.
+Immediate open or laparoscopic appendectomy is the definitive treatment.
+If appendicitis is not found, complete exploration of the abdomen is performed.
+Perforation: Administer antibiotics until the patient is afebrile with a normalized WBC count; the wound should be closed by delayed 1° closure.
+Suspect smoke inhalation in the presence of singed nose hairs, facial burns, hoarseness, wheezing, or carbonaceous sputum.
+Check an ABG and serum carboxyhemoglobin level (normal is < 5% in nonsmokers and < 10% in smokers).
+The number of bacteria on a clean-catch specimen to diagnose a UTI.
+Which healthy population is susceptible to UTIs?
+A patient from California or Arizona presents with fever, malaise, cough, and night sweats.
+Diagnosis?
+Treatment?
+Nonpainful chancre.
+May be administered to a symptomatic patient to diagnose myasthenia gravis.
+Guillain-Barré syndrome (↑ protein in CSF without a significant ↑ in cell count).
+Normal.
+How to diagnose and follow a leiomyoma.
+Natural history of a leiomyoma.
+A patient has ↑ vaginal discharge and petechial patches in the upper vagina and cervix.
+Treatment for bacterial vaginosis.
+A 55-year-old man is diagnosed with prostate cancer.
+Treatment options?
+Low urine specific gravity in the presence of high serum osmolality.
+Treatment of SIADH?
+Hematuria, ﬂank pain, and palpable ﬂank mass.
+Testicular cancer associated with β-hCG, AFP.
+The most common type of testicular cancer.
+Gives clinical pearls that help differentiate and diagnose common clinical presentations.
+Cons: Contains no clinical vignettes; simply lists questions that might be posed on the wards.
+Does not follow Step 2 CK format.
+Expensive.
+Content overlaps with that of other books by Brochert.
+Summary: An excellent book to page through during brief periods of “downtime.” Does not substitute for a formal review or practice tests.
+A portable book that stresses relevant topics in a quick, easy format.
+$39.95 Review $35.95 Test/750 q $39.95 Review
+
+First Aid Cases for the USMLE Step 2 CK $41.95 Review
+
+LE McGraw-Hill, 2006, 1st ed., 272 pages, ISBN 9780071464116 A review of high-yield clinical vignettes for the Step 2 CK exam.
+Pros: Cases provide detailed answers to high-yield topics and are arranged in an easy-to-follow format.
+Emphasizes the most likely diagnosis, the next step, and initial management answers.
+Cons: Some topics are either not covered or given only brief treatment.
+Summary: A good review with emphasis on vignette-style case presentations and boardsrelevant answers, but not sufficient as a stand-alone text for review.
+B+Crush Step 2 BROCHERT Mosby, 2007, 3rd ed., 352 pages, ISBN 9781416029762 A comprehensive review of many high-yield topics, organized by spe-cialty.
+Pros: Places good emphasis on key points.
+The conversational style is easy to read.
+Makes good use of charts and diagrams.
+Covers surgical topics in more depth than similar books.
+Cons: Not compre-hensive.
+Contains no practice questions or vignettes.
+Not sufficiently detailed to be used alone for Step 2 CK preparation.
+Summary: A solid review of key points and frequently tested topics.
+Should probably be supplemented with other review material and practice tests.
+$39.95 Review B+Lange Q&A: USMLE Step 2 CHAN McGraw-Hill, 2008, 6th ed., 440 pages, ISBN 9780071494007 Review questions organized by specialty along with two comprehen-sive practice exams.
+Pros: Overall question content is good, with broad coverage of high-yield topics.
+Well illustrated.
+Cons: Vignettes are brief, with short explanations.
+Some questions are more detailed than actual Step 2 CK questions.
+Summary: Well suited to focused spe-cialty review by virtue of overall review questions on high-yield topics.
+A good buy for the number of questions.
+$44.95 Test/1000+ q B+Lange Practice Tests: USMLE Step 2 GOLDBERG McGraw-Hill, 2005, 3rd ed., 288 pages, ISBN 9780071446167 Comprehensive test questions.
+Pros: A great source of high-yield ques-tions covering all topics.
+Many questions include clinically relevant ra-diographs and photographs of pathology.
+Offers adequate explanations.
+Cons: Some questions are not vignette style and do not reﬂ ect boards format.
+Summary: A good compilation of test questions that focus on high-yield material, but some questions still do not reﬂect boards style.
+A good source of supplemental questions.
+$44.95 Test/900 q
+
+NMS Review for USMLE Step 2 CK $46.95 Test/900 q
+
+Lippincott Williams & Wilkins, 2006, 3rd ed., 654 pages, ISBN 9780781765220 A comprehensive review book in question-and-answer format.
+Differential diagnoses for symptoms are helpful.
+Contains good charts and diagrams.
+Cons: Offers few illustrations.
+Contains some superﬂuous details, and some areas are too broad and simplistic to be useful for testing purposes.
+Summary: Poorly illustrated, but a good primary boards review for internal medicine.
+$38.95 Review/Test/100 q
+
+PreTest Medicine $26.95 Test/500 q
+
+McGraw-Hill, 2006, 11th ed., 356 pages, ISBN 9780071455534 A question-and-answer format organized by medical subspecialty.
+Pros: Organization by subspecialty helps readers pinpoint weak areas.
+Offers a substantial number of vignette-style questions with detailed explanations.
+Box 31479 Palm Beach Gardens, FL 33420 (800) 645-3985 Fax: (561) 622-4858 info@youelsprep.com www.youelsprep.com
+
+A-a alveolar-arterial (oxygen gradient) AAA abdominal aortic aneurysm AAMC Association of American Medical
+
+Colleges ABG arterial blood gas ABI ankle-brachial index ABVD Adriamycin (doxorubicin), bleomycin, vinblastine, dacarbazine AC abdominal circumference ACA anterior cerebral artery ACC American College of Cardiology ACE angiotensin-converting enzyme ACEI angiotensin-converting enzyme (protocol) ACTH adrenocorticotropic hormone AD Alzheimer’s disease ADA American Diabetes Association,
+
+Americans with Disabilities Act ADH antidiuretic hormone ADHD attention-defcit hyperactivity disorder ADPKD autosomal-dominant polycystic disease 5-aminosalicylic acid acetylsalicylic acid atypical squamous cells atypical squamous cells suspicious of high-grade dysplasia atypical squamous cells of tachycardia abdominal x-ray British anti-Lewisite (dimercaprol), cytoplasmic antibody CBC complete blood count CBT cognitive-behavioral therapy, computer-based testing CCB calcium channel blocker CCS computer-based case simulation CD cluster of differentiation CEA carcinoembryonic antigen CF cystic f brosis CFU colony-forming unit CGD chronic granulomatous disease cGMP cyclic guanosine monophosphate CHF congestive heart failure CHOP cyclophosphamide (Cytoxan), hydroxydaunorubicin (Adriamycin), Oncovin (vincristine), prednisone
+
+CI conf dence interval CIN candidate identif cation number, cervical intraepithelial neoplasia CJD Creutzfeldt-Jakob disease CK clinical knowledge, creatine kinase CKD chronic kidney disease CK-MB creatine kinase, MB fraction CLL chronic lymphocytic leukemia CML chronic myelogenous leukemia CMP comprehensive metabolic panel CMV cytomegalovirus CN cranial nerve CNS central nervous system CO carbon monoxide COGME Council on Graduate Medical disease continuous positive airway pressure cardiopulmonary resuscitation child protective services creatinine crown-rump length C-reactive protein clinical skills central sleep apnea combined system disease cerebrospinal f uid contraction stress test computed tomography carpal tunnel syndrome cerebrovascular accident central venous pressure chorionic villus sampling chest x-ray dilation and curettage dilation and evacuation developmental age diastolic blood pressure desmopressin acetate diethylstilbestrol dual-energy x-ray absorptiometry direct f uorescent antibody dehydroepiandrosterone dehydroepiandrosterone sulfate Department of Homeland Security diabetes insipidus disseminated intravascular coagulation distal interphalangeal (joint) diabetic ketoacidosis diffusion capacity of carbon monoxide diabetes mellitus disease-modifying antirheumatic drug Duchenne muscular dystrophy dimercaptosuccinic acid deoxyribonucleic acid do not intubate do not resuscitate durable power of attorney for health acid Diagnostic and Statistical Manual (of mental disorders) diphtheria, tetanus, acellular pertussis (vaccine) deep tendon ref exes
+
+ENT ear, nose, and throat
+
+ER emergency room, estrogen receptor
+
+FeNa fractional excretion of sodium
+
+FiO2 fraction of inspired oxygen
+
+FSMB Federation of State Medical Boards
+
+FTT failure to thrive
+
+HHV 5-HIAA Hib 5-f uorouracil fever of unknown origin forced vital capacity glucose-6-phosphate dehydrogenase gestational age gamma-aminobutyric acid global assessment of functioning group A streptococcus glioblastoma multiforme, glomerular basement membrane group B streptococcus, Guillain- stimulating factor gram-negative rod gonadotropin-releasing hormone gestational trophoblastic disease genitourinary graft-versus-host disease hematoxylin and eosin highly active antiretroviral therapy hepatitis A virus hemoglobin A1c hepatitis B core antibody hepatitis B core antigen hepatitis B surface antibody hepatitis B surface antigen hepatitis B virus human chorionic gonadotropin hairy cell leukemia hydrochlorothiazide hepatitis C virus Huntington’s disease, Hodgkin’s nonketotic (coma) hyperosmolar hyperglycemic state,
+
+Joint National Committee on Prevention, Detection, Evaluation, and Treatment of High Blood Pressure juvenile rheumatoid arthritis jugular venous distention jugular venous pulse potassium hydroxide Kaposi’s sarcoma Kaposi’s sarcoma–related herpesvirus kidney, ureter, bladder left anterior descending (artery) left atrial enlargement left bundle branch block large bowel obstruction low back pain lateral collateral ligament lactate dehydrogenase low-density lipoprotein loop electrosurgical excision procedure lower esophageal sphincter liver function test lymphogranuloma venereum luteinizing hormone left lower quadrant lower motor neuron last menstrual period low-molecular-weight heparin lumbar puncture lactated Ringer’s, likelihood ratio low-grade squamous intraepithelial lesion latent tuberculosis infection left upper quadrant left ventricular hypertrophy membrane attack complex, concentration medial collateral ligament metacarpophalangeal (joint) mean corpuscular volume,
+
+MgSO4 magnesium sulfate MGUS monoclonal gammopathy of undetermined signif cance MHPSA Mental Health Professional Shortage
+
+Area MI myocardial infarction MIBG metaiodobenzylguanidine (scan) MMA methylmalonic acid MMF mycophenolate mofetil MMR measles, mumps, rubella (vaccine) MoM multiple of the median MOPP mechlorethamine, Oncovin (vincristine), procarbazine, prednisone MPTP 1-methyl-4-phenyl-1,2,3,6 cholangiopancreatography MRI magnetic resonance imaging MRSA methicillin-resistant S.
+aureus MS multiple sclerosis MSAFP maternal serum α-fetoprotein MSSA methicillin-susceptible S.

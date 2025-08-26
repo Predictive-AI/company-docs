@@ -1,0 +1,596 @@
+However, two notable exceptions to this general rule exist: (1) Renin secretion by the juxtaglomerular cells of the kidney occurs with a decrease in intracellular Ca++ (see ), as does (2) the secretion of parathyroid hormone by the parathyroid gland (see
+
+Basic Principles of Solute and Water Transport
+
+As already noted, the plasma membrane, with its hydrophobic core, is an effective barrier to the movement of virtually all biologically important molecules into or out of the cell.
+Thus membrane transport proteins provide the pathway that allows transport to occur into and out of cells.
+However, the presence of a pathway is not sufficient for transport to occur; an appropriate driving force is also required.
+In this section, the basic principles of diffusion, active and passive transport, and osmosis are presented.
+These topics are discussed in greater depth, as appropriate, in the other sections of the book.
+Diffusion is the process by which molecules move spontaneously from an area of high concentration to one of low concentration.
+Thus wherever a concentration gradient exists, diffusion of molecules from the region of high concentration to the region of low concentration dissipates the gradient (as discussed later, the establishment of concentration gradients for molecules requires the expenditure of energy).
+Diffusion is a random process driven by the thermal motion of the molecules.
+Fick’s first law of diffusion quantifies the rate at which a molecule diffuses from point A to point B:
+
+Equation 1.1 where J = the flux or rate of diffusion per unit time D = the diffusion coefficient A = area across which the diffusion is occurring ΔC = the concentration difference between point A and B ΔX = the distance along which diffusion is occurring
+
+The diffusion coefficient takes into account the thermal energy of the molecule, its size, and the viscosity of the medium through which diffusion is taking place.
+For spherical molecules, D is approximated by the Stokes-Einstein equation:
+
+Equation 1.2 where k = Boltzmann’s constant T = temperature in degrees Kelvin r = radius of the molecule η= viscosity of the medium
+
+According to eqs.
+1.1 and 1.2 , the rate of diffusion will be faster for small molecules than for large molecules.
+In addition, diffusion rates are high at elevated temperatures, in the presence of large concentration gradients, and when diffusion occurs in a low-viscosity medium.
+How do steroid and thyroid hormones, cyclic adenosine monophosphate, and receptor tyrosine kinases regulate gene expression?
+he human body is composed of billions of cells, each with a distinct function.
+Monomeric G proteins Receptor guanylyl cyclase Receptor serine/threonine kinase Receptor tyrosine kinase Tyrosine kinase–associated receptor Bind to regulatory sequences in DNA and increase or
+
+Bind to regulatory sequences in DNA and increase or decrease gene transcription
+
+ACh, acetylcholine; ANP, atrial natriuretic peptide; ATP, adenosine triphosphate; cAMP, cyclic adenosine monophosphate; cGMP, cyclic guanosine monophosphate; EGF, epidermal growth factor; GABA, gamma-aminobutyric acid; InsP3, inositol 1,4,5-triphosphate; NMDA, N-methyl-D-aspartate; PTH, parathyroid hormone; TGF, transforming growth factor.
+All signaling molecules bind to specific receptors that act as signal transducers, thereby converting a ligand-receptor binding event into intracellular signals that affect cellular function.
+Nuclear receptors are small hydrophobic molecules, including steroid hormones, thyroid hormones, retinoids, and vitamin D, that have a long biological half-life (hours to days), diffuse across the plasma membrane, and bind to nuclear receptors or to cytoplasmic receptors that, once bound to their ligand, translocate to the nucleus (see
+
+Fig.
+3.5 ).
+New York: Garland Science; 2015.) and aldosterone, are located in the cytosol and enter the nucleus after binding to hormone, whereas other receptors, including the thyroid hormone receptor, are located in the nucleus.
+In many cases, activation is achieved by reversing inhibition: For example, the thyroid hormone receptor is bound to an inhibitory protein in the absence of signal.
+Signaling complexes, composed of multiple proteins that interact physically, enhance the speed, efficiency, and specificity of signaling.
+Many proteins, usually enzymes or ion channels, transduce the signal into a different chemical form and simultaneously amplify the signal either by producing large amounts of additional signaling molecules or by activating a large number of downstream signaling proteins.
+For example, adenylyl cyclase, the enzyme that makes cAMP, transduces a signal (receptor activation of G proteins) and amplifies the signal by generating large amounts of cAMP.
+Other types of signaling proteins include those that integrate multiple signals.
+Other proteins carry the signal from one region of the cell to another: for example, by translocating from the cytosol to the nucleus.
+Cells can adjust rapidly to changing signals.
+Regulation of Gene Expression by Signal Transduction Pathways
+
+Steroid and thyroid hormones, cAMP, and receptor tyrosine kinases are transcription factors that regulate gene expression and thereby participate in signal transduction pathways.
+This section discusses the regulation of gene expression by steroid and thyroid hormones, cAMP, and receptor tyrosine kinases.
+The family of nuclear receptors includes more than 30 genes and has been divided into two subfamilies on the basis of structure and mechanism of action: (1) steroid hormone receptors and (2) receptors that bind retinoic acid, thyroid hormones (iodothyronines), and vitamin D.
+When ligands bind to these receptors, the ligand-receptor complex activates transcription factors that bind to DNA and regulate the expression of genes (see
+
+Figs.
+Estrogen and progesterone receptors are located primarily in the nucleus, and thyroid hormone and retinoic acid receptors are located in the nucleus bound to DNA.
+Heat production is increased by mechanisms that include shivering thermogenesis (asynchronous contractions of skeletal muscle that increases heat production) and brown adipose tissue (BAT) thermogenesis (in BAT thermogenesis, oxidative phosphorylation is uncoupled from ATP synthesis, which allows the energy released by the reaction to be dissipated as heat instead), and increased thyroid hormone levels lead to increased metabolism.
+The activity of the thyroid gland diminishes, which leads to reduced metabolic activity and less heat production.
+Inapatientwithhyperthyroidism(Graves’ disease), basalmetabolismiselevatedandoftenassociatedwitharteriolarvasodilation.Thisreductioninarteriolarresistancediminishesthedampingeffectonpulsatilearterialpressureandismanifestedaspulsatileflowinthecapillaries,asobservedinthefingernailbedsofpatientswiththisailment.
+Upon completion of this chapter, the student should be able to answer the following questions: 1.
+2001;534:547.)
+
+Thyroid hormones enhance myocardial contractility.
+Rates of ATP hydrolysis and Ca++ uptake by the sarcoplasmic reticulum are increased in hyperthyroidism; the opposite effects occur in hypothyroidism.
+Thyroid hormones increase cardiac protein synthesis, and this response leads to cardiac hypertrophy.
+By increasing isoenzymes with the greatest ATPase activity, thyroid hormones enhance myocardial contractility.
+Cardiovascularproblemsarecommoninpatientswithadrenocorticalinsufficiency(Addison’sdisease).Bloodvolume
+
+The cardiovascular changes in thyroid dysfunction also depend on indirect mechanisms.
+Thyroid hyperactivity tendstofall,whichmayleadtoseverehypotensionandcardiovascularcollapse,theso-calledaddisoniancrisis(see
+
+Thyroidhormoneexertsitscardiacactionsbytwopaths:genomicandnongenomic.Thegenomicrouteinvolvesinteractionofthyroxine(T3)withnuclearreceptorsthatregulatethetranscriptionofT3-responsivegenes.Inhyperthyroidism,messengermRNAforcardiacmyocyteproteinsinvolvedinregulatingintracellular[Ca++](e.g.,sarcoplasmicendoplasmicreticulumcalcium-ATPase[SERCA],ryanodinechannel)isincreased,asareamountsofcontractileproteins(e.g.,myosinheavychain,actin,troponinI).Consequently,theratesofcontractionandrelaxationincreaseasATPhydrolysisandO2consumptionincrease.Inthehyperthyroidstate,theuseofATPislessefficient,andthefractionallossofheatisgreater.Ifuntreated,severehyperthyroidismcanresultinheartfailure.
+Cardiacactivityisdepressedinpatientswithinadequatethyroidfunction(hypothyroidism).Theconverseistrueinpatientswithoveractivethyroidglands(hyperthyroidism).Characteristically,patientswithhyperthyroidismexhibittachycardia,highcardiacoutput,andarrhythmiassuchasatrialfibrillation.Insuchpatients,sympatheticneuralactivitymaybeincreased,orthesensitivityofthehearttosuchactivitymaybeenhanced.Studieshaveshownthatthyroidhormoneincreasesthedensityofβ-adrenergicreceptorsincardiactissue(seealso ).Inexperimentalanimals,thecardiovascularmanifestationsofhyperthyroidismmaybesimulatedbytheadministrationofexcessthyroxine.
+increases the body’s metabolic rate, which in turn results in arteriolar vasodilation.
+The cardiovascular derangements in hypopituitarism are related principally to the associated deficiencies in adrenocortical and thyroid function.
+Certain hormones—such as epinephrine, adrenocortical steroids, thyroid hormones, insulin, glucagon, and anterior pituitary hormones—regulate myocardial performance.
+Thenumberscorrespondtothosein
+
+Fig.20.2 :1,apical;2,posterior;3,anterior;4,lateral(superior);5,medial(inferior);6,superior;7,medialbasal;8,anteriorbasal;9,lateralbasal;10,posteriorbasal.Themedialbasalregions(7)arelocatedintheupperregionoftheposteriorbasalregions(10)in
+
+Fig.20.2 .Upper lobe Middle lobe Lower lobe Upper lobe Lingula Thyroid cartilage Cricoid cartilage Trachea Left main stem bronchus Right main stem bronchus 12 3 4 8 9 10 5 1 2 3 4 8 77 6 6 9 10 5 •Fig.
+PTH, parathyroid hormone.
+(From Koeppen BM, Stanton BA.
+Plasma [Ca++] is regulated within a very narrow range, primarily by parathyroid hormone (PTH), calcitriol (1,25-dihydroxyvitamin D), the active metabolite of vitamin D3, and plasma Ca++ , and this regulation will be discussed next.
+Within cells, Ca++ is sequestered in the endoplasmic reticulum and mitochondria, or it is bound to proteins.
+Thus the free intracellular [Ca++] is very low (≈100 nM).
+The large concentration gradient for [Ca++] across cell membranes is maintained by a Ca++-ATPase pump (PMCa1b) in all cells and by a 3Na+/Ca++ exchanger (NCX1) in some cells.
+PTH is secreted by the parathyroid glands, and its secretion is stimulated by a decline in plasma [Ca++] (i.e., hypocalcemia).
+Plasma Ca++ is an agonist of the calcium sensing receptor (CaSR), which is located in the plasma membrane of chief cells in parathyroid glands (discussed later).
+Hypercalcemia activates the CaSR, which decreases PTH release, whereas hypocalcemia reduces CaSR activity that in turn increases PTH release.
+In addition, cCalcitonin is secreted by thyroid C cells (parafollicular cells), and its secretion is stimulated by hypercalcemia.
+Conditions that lower PTH levels (i.e., hypoparathyroidism after parathyroidectomy for an adenoma) reduce plasma [Ca++], which can cause hypocalcemic tetany (intermittent muscular contractions).
+In severe cases, hypocalcemic tetany can cause death by asphyxiation.
+Clinically the most common causes of hypercalcemia are primary hyperparathyroidism and malignancy-associated hypercalcemia.
+Primary hyperparathyroidism results most often from overproduction of PTH caused by a benign tumor of the parathyroid glands.
+In contrast, malignancy-associated hypercalcemia, which occurs in 10% to 20% of all patients with cancer, is caused by secretion of parathyroid hormone–related peptide (PTHrP), a PTH-like hormone secreted by carcinomas in various organs.
+Increased levels of PTH and PTHrP cause hypercalcemia and hypercalciuria.
+Ca++ binds to CaSR receptors in PTH-secreting cells of the parathyroid gland and calcitriol-producing cells of the proximal tubule.
+Autosomal-dominant hypoparathyroidism is caused by an activating mutation in CaSR.
+Chronic hyperparathyroidism (i.e., elevated PTH levels due the fall in plasma [Ca++]) during chronic renal failure can lead to metastatic calcifications in which Ca++ and Pi precipitate in arteries, soft tissues, and viscera.
+Prevention and treatment of hyperparathyroidism and Pi retention include a low-Pi diet or administration of a “phosphate binder” (i.e., an agent that forms insoluble Pi salts and thereby renders Pi unavailable for absorption by the intestinal tract) in the diet.
+FGF-23, fibroblast growth factor 23; PTH, parathyroid hormone.
+Dashed lines indicate negative feedback.
+(From Koeppen BM, Stanton BA.
+FGF-23, fibroblast growth factor 23; PTH, parathyroid hormone.
+(From Koeppen BM, Stanton BA.
+Philadelphia: Elsevier; 2013.)
+
+Integrative Review of Parathyroid Hormone and Calcitriol on Ca++ and Pi Homeostasis
+
+Fig.
+36.21 , PTH has numerous effects on Ca++ and Pi homeostasis.
+Hypocalcemia is the major stimulus of PTH secretion.
+Acidosis also stimulates secretion of parathyroid hormone (PTH).
+PTH inhibits phosphate (Pi) reabsorption by the proximal tubule (see ).
+37.9 Responseofthenephrontoacidosis.Pi,phosphate;PTH,parathyroidhormone;Rhbg&Rhcg,rhesusglycoproteins;RNAE,renalnetacidexcretion;TA,titratableacid;V,urineflowrate.
+HARRISON
+
+Chapter 39 Hormonal Regulation of Energy Metabolism
+
+Introduction to the Endocrine System
+
+Chapter 40 Hormonal Regulation of Calcium and Phosphate Metabolism
+
+Chapter 41 The Hypothalamus and Pituitary Gland
+
+The Thyroid Gland
+
+The Adrenal Gland
+
+Chapter 44 The Male and Female Reproductive Systems
+
+Upon completion of this chapter, the student should be able to answer the following questions: 1.
+Explain the chemical nature and the characteristics of protein/peptide hormones, catecholamine hormones, steroid hormones, and iodothyronines (thyroid hormones).
+38.1
+
+Endocrine tissues of the pancreas Parathyroid glands
+
+Pituitary gland (in association with hypothalamic nuclei)
+
+Gonads (testes or ovaries) These endocrine glands synthesize and secrete bioactive hormones and, with the exception of gonads, which perform both endocrine and gametogenic functions, are dedicated to hormone production (
+
+Table 38.1 ).
+The response-driven feedback loop is observed in endocrine glands that control blood glucose levels (pancreatic islet cells), blood Ca++ and Pi levels (parathyroid glands, kidneys), blood osmolarity and volume (hypothalamus/posterior pituitary gland), and blood Na+ , K+ , and H+ levels (zona glomerulosa of the adrenal cortex and atrial cells).
+The peripherally produced hormones—namely, thyroid hormone, cortisol, sex steroids, and IGF-1—typically have pleiotropic actions (e.g., multiple phenotypic effects) on numerous cell types.
+From a clinical perspective, endocrine diseases are described as primary, secondary, or tertiary diseases (e.g., secondary hyperthyroidism, tertiary hypogonadism).
+Thyroid hormones are iodothyronines (Fig.
+38.11 ) that are made by the coupling of iodinated tyrosine residues through an ether linkage.
+Their specificity is determined by the thyronine structure, as well as by where the thyronine is iodinated.
+Thyroid hormones cross cell membranes by •Fig.
+38.11 Structureofthyroidhormones,whichareiodothyronines.
+transport systems.
+They are stored extracellularly in the thyroid as an integral part of the glycoprotein molecule thyroglobulin.
+Thyroid hormones are sparingly soluble in blood and aqueous fluids and are transported in blood that is bound (>99%) to serum-binding proteins.
+A major transport protein is thyroid hormone–binding globulin.
+Thyroid hormones have long half-lives (7 days for thyroxine; 18 hours for triiodothyronine).
+Thyroid hormones are similar to steroid hormones in that the thyroid hormone receptor is intracellular and acts as a transcription factor.
+In fact, the thyroid hormone receptor belongs to the same gene family that includes steroid hormone receptors and vitamin D receptor.
+Thyroid hormones can be administered orally; the amount absorbed intact is sufficient for this to be an effective mode of therapy.
+Transport of Hormones in the Circulation
+
+A significant fraction of steroid and thyroid hormones is transported in blood that is bound to plasma proteins that are produced in a regulated manner by the liver.
+The endocrine system is composed of the endocrine tissue of the pancreas, the parathyroid glands, the pituitary gland, the thyroid gland, the adrenal glands, and the gonads (testes or ovaries).
+3.
+Thyroid hormones are synthesized in follicular cells and stored in follicular colloid as thyroglobulin.
+Peroxisome proliferation activator receptors (PPARs) belongtothenuclearhormonereceptorsuperfamilythatalsoincludessteroidhormonereceptorsandthyroidhormonereceptors.PPARsheterodimerizewiththeretinoid X receptors (RXRs).
+Unlikesteroidandthyroidhormonereceptors,PPARsbindtoligandsinthemicromolarrange(i.e.,withloweraffinity).PPARsbindsaturatedandunsaturatedfattyacidsaswellasnaturalandsyntheticprostanoids.PPARγ ishighlyexpressedinadiposetissueandatalowerlevelinskeletalmuscleandliver.Itsnaturalligandsincludeseveralpolyunsaturatedfattyacids.PPARγ regulatesgenesthatpromotefatstorage.ItalsosynergizeswithSREBP1Ctopromotedifferentiationofadipocytesfrompreadipocytes.Tissue-specificknockoutofPPARγ inmiceandPPARγ-dominantnegativemutationsinhumansgiverisetolipodystrophy (i.e.,lackofwhiteadiposetissue),whichleadstodepositsofTGinmuscleandliver(calledsteatosis),insulinresistance,diabetes,andhypertension.
+referred to as an adipocytokine.
+Circulating levels of leptin have a direct relationship with adiposity and nutritional status.
+In activity (especially sympathetic outflow) with diverse endo crine actions on thyroid gland function, reproduction, and growth.
+Discuss the role of the parathyroid gland in the regulation of serum calcium and explain the role of the calcium-sensing receptor in the regulation of parathyroid hormone (PTH) secretion.
+3.
+Two hormones, 1,25-dihydroxyvitamin D (also called calcitriol) and parathyroid hormone (PTH), regulate intestinal absorption of Ca and Pi and release of Ca and Pi into the circulation after bone resorption.
+Physiological Regulation of Calcium and Phosphate: Parathyroid Hormone and 1,25-Dihydroxyvitamin D C
+
+PTH and 1,25-dihydroxyvitamin D are the two physiologically most important hormones dedicated to mainte- nance of normal blood Ca and Pi in humans.
+The predominant parenchymal cell type in the parathyroid B gland is the principal (also called chief) cell (
+
+Fig.
+40.2 AandB,Histologyofparathyroidglands.A,adiposetissuewithinparathyroidglands;C,capillaries;O,oxyphilcells;P,principalorchiefcells.(FromYoungBetal.Wheater’s Functional Histology.
+5thed.Philadelphia:ChurchillLivingstone;2006.)
+
+Structure, Synthesis, and Secretion
+
+PTH is secreted as an 84–amino acid polypeptide and is synthesized as a prepro-PTH, which is proteolytically processed to pro-PTH in the endoplasmic reticulum and then to PTH in the Golgi and secretory vesicles.
+This hormone plays a critical role in Ca absorption
+
+Extracellular[Ca++]issensedbytheparathyroidchiefcellthroughaplasmamembranecalcium-sensing receptor (CaSR).
+InadditiontoinhibitingPTHsecretion,activationoftheCaSRalsopromotesdegradationofstoredPTHintheparathyroidchiefcell.Asaresult,biologicallyinactivecarboxyterminalPTHfragmentsaresecretedfromtheparathyroidglandandarealsoproducedbyperipheralmetabolismofPTHbytheliverandkidney.ThereforecurrentPTHassaysusetwoantibodiesthatrecognizeepitopesfrombothendsofthemoleculetoaccuratelymeasureintactPTH[1-84].
+Overalongertimeframe,PTHproductionisalsoregulatedatthelevelofmRNAstabilityandgenetranscription(see
+
+Fig.
+3rded.Philadelphia:Mosby;2007.)Gq + Gi PTH PTH CaSR Downstream signaling pathway 1,25 Vitamin D CaSR Ca++ proPTH preproPTH preCaSR CaSR mRNA (+) (–) (–) (–) PTH mRNA Parathyroid cell membrane Nucleus CaSR gene PTH gene •Fig.
+Parathyroid hormone–related peptide (PTHrP) isapeptideparacrinehormoneproducedbyseveraladulttissues(skin,hair,breast),whereitmayregulateproliferationanddifferentiation.Italsoplaysaroleinrelaxationofsmoothmuscleinresponsetostretchinbloodvessels,uterus,andbladder.Duringlactation,PTHrPpromotesmaternalboneresorptionandthetransportofcalciumintomilk.Duringdevelopment,PTHrPregulatescalciumtransportacrosstheplacentaandisakeyregulatorofchondrocyteproliferationanddifferentiationinthegrowthplateoflongbones.The30aminoacidsattheN-terminusofPTHrPhavesignificantstructuralhomologywithPTH.PTHrPisnotregulatedbycirculatingCa++ andnormallydoesnotplayaroleinCa/Pihomeostasisinadults.However,certaintumorssecretehighlevelsofPTHrP,whichcauseshypercalcemia of malignancy andsymptomsthatresemblehyperparathyroidism.
+Hormonal Regulation of Calcium and Phosphate Metabolism 1,25-(OH)2D3 24,25-(OH)2D3 •Fig.
+Thus the primary action of 1,25-dihydroxyvitamin D is to regulate gene expression in its target tissues, including the small intestine, bone, kidneys, and parathyroid gland.
+The genomic actions of 1,25-dihydroxyvitamin D mediated by the VDR occur over a period of hours to days.
+1,25-Dihydroxyvitamin D also has rapid effects (seconds to minutes).
+Regulation of [Ca++] and [Pi] by Small Intestine and Bone
+
+An overview of the regulation of [Ca++] and Pi] by the action of PTH and 1,25-dihydroxyvitamin D on the small intestine, bone, and parathyroid glands is summarized in
+
+Table 40.2 and in the following paragraphs.
+Calcitonin isapeptidehormoneproducedbythemedullarycells,orC-cells,ofthethyroidgland.Calcitoninsecretionispositivelyregulatedbyserum[Ca++]viatheCaSR.Thecalcitoninreceptorisexpressedinosteoclasts,wherecalcitoninactsrapidlyanddirectlytoinhibitboneresorption.However,inhumans,calcitonindoesnotappeartoplayamajorroleinregulatingserumCa.Insupportofthisview,productionofexcesscalcitoninorcompleteabsenceofcalcitonin(e.g.,followingthyroidectomy)doesnotperturbserumCalevels.Morepotentformsofthehormone(e.g.,salmoncalcitonin)havebeenusedtherapeuticallyasanantiresorptiveinthetreatmentofPaget’s disease (characterizedbyexcessiveosteoclasticboneresorption)andinosteoporosis.Calcitoninisalsoausefulhistochemicalmarkerofmedullarythyroidcancer.
+Dietary intake of Ca can vary widely among individuals and from day to day.
+Assuming an intake of 1000 mg (the RDA for ages 19–50), 350 mg would typically be absorbed, counterbalanced by 150 mg secreted by the intestine, for a net intake of 200 mg.
+The Na+/Ca++ exchanger (NCX) also contributes to the
+
+CASR,calcium-sensingreceptor;M-CSF,monocytecolony-stimulatingfactor;NPT2,Na+/Picotransporter;OPG,osteoprotegerin;PTH,parathyroidhormone;
+
+RANKL,receptoractivatorofnuclearfactorκ-B.
+•Fig.
+Fig.40.10C )producesahypocalcemicchallengebydecreasinggastrointestinalabsorptionofCa++ andPi.Adropinserum[Ca++]increasescompensatoryPTH geneexpression,PTHsecretion,parathyroidcellproliferation,andPTH-mediatedupregulationofrenal1-hydroxylase.Intheabsenceofsufficient25-hydroxyvitaminDprecursor,however,1,25-dihydroxyvitaminDlevelsfall.ThesecondaryelevationofPTHmobilizesCa++ fromboneandkidneybutpromotesrenalexcretionofPi,causinghypophosphatemia.BecausetheCa++ × Piproductinserumislow,bonemineralizationisimpaired.Inchildrenthisleadstorickets, inwhichthegrowthoflongbonesisabnormalandimpaired.Theribcage,wrists,andanklesshowcharacteristicbonedeformities,andtheimpairedmineralizationcausesbowingofthelegs.Inadults,vitaminDdeficiencyleadstoosteomalacia, whichischaracterizedbypoormineralizationofnewlyformedosteoid,visibleonradiographsaspseudofractures.Inseverecases,osteomalaciaresultsinweakness,bonepain,andincreasedriskoffracture.
+A decrease in serum [Ca++] detected by the CaSR on parathyroid chief cells stimulates secretion of PTH.
+40.10C
+
+Primary hyperparathyroidism iscausedbyexcessiveproductionofPTHbytheparathyroidglands.Itismostfrequentlycausedbyasingleadenoma confinedtooneoftheparathyroids.OwingtoelevatedPTH,patientswithprimaryhyperparathyroidismhavehighserum[Ca++]and,inmostcases,lowserum[Pi].Hypercalcemia isaresultofboneresorption,increasedgastrointestinalCaabsorption(mediatedby1,25-dihydroxyvitaminD),andincreasedrenalCa++ reabsorption.Themajorsymptomsofthedisorderarerelatedtoincreasedboneresorption,hypercalcemia,andhypercalciuria.
+Fortunately,routinebloodchemistryscreeningoverthepastseveraldecadeshasresultedinearlierdetectionofprimaryhyperparathyroidism,precludingdevelopmentofseveresymptomsinmostcases.
+1.
+Serum [Ca++] is determined by the rate of Ca 2.
+TheseindividualsdisplaydwarfismduetolackofGH,cognitivedeficitssecondarytohypothyroidism,andinfertilityduetolackofgonadotropins.Asubsequentlyexpressedpituitary-specifichomeodomaintranscriptionfactorcalledPOU1F1 (formerlyknownasPit-1)isrequiredfordifferentiationofthyrotropes,somatotropes,andlactotropes,anditdirectlystimulatestranscriptionandexpressionofTSH,GH,andprolactin.AffectedindividualswithPOU1F1 mutationshavedwarfismandintellectualdisability.Thenuclearhormonereceptor–relatedtranscriptionfactorsteroidogenic factor-1 (SF-1) wasoriginallyidentifiedintheadrenalcortexandgonadsasaregulatorofsteroidogenicenzymegeneexpression.SF-1isalsoexpressedinGnRHneuronsinthehypothalamusandinpituitarygonadotropes,whereitregulatestranscriptionofLHandFSH.MutationsintheSF1 genedisruptadrenalandgonadalfunction,includinglossofgonadotropesinthepituitarygland.TPIT isatranscriptionfactorinvolvedinthedifferentiationofcorticotropes.TPIT,actingwithothertranscriptionfactors,promotesdifferentiationofcorticotropesandexpressionofthePOMC gene(seeCorticotropessection).MutationsinthehumanTPIT generesultinisolated ACTH deficiency.
+The adenohypophysis secretes protein hormones that are referred to as tropic hormones—adrenocorticotropic hormone (ACTH, also called corticotropin), thyroid-stimulating hormone (TSH), follicle-stimulating hormone (FSH), luteinizing hormone (LH), growth hormone (GH), and prolactin (PRL) (see
+
+Table 41.1).
+This configuration means a peripheral hormone (e.g., thyroid hormone) can regulate multiple organ systems without these organ systems exerting competing negative-feedback regulation of the hormone.
+Clinically this partial autonomy means that multiple aspects of a patient’s physiology are at the mercy of whatever derangements might exist within a specific axis.
+2.
+Philadelphia: Saunders; 2003.)
+
+X Primary Endocrine Disease (Thyroid, adrenal cortex, gonads, liver) •Fig.
+Abnormally low or high levels of a peripheral hormone (e.g., thyroid hormone) may be due to a defect at the level of the peripheral endocrine gland (e.g., thyroid), the pituitary gland, or the hypothalamus.
+Thyrotropes regulate thyroid function by secreting the hormone TSH (thyrotropin) as part of the hypothalamic-pituitary-thyroid axis.
+TSH binds to the TSH receptor on thyroid follicle cells (see
+
+Chapter 42).
+As discussed in
+
+Chapter 42, production of thyroid hormones is a complex multistep process, and TSH stimulates essentially every aspect of thyroid function.
+TSH also has a strong tropic effect and stimulates hypertrophy, hyperplasia, and survival of thyroid epithelial cells.
+In geographical regions where the availability of iodide is limited (iodide is required for the synthesis of thyroid hormone), TSH levels are elevated because of reduced negative feedback.
+Elevated TSH levels can produce striking growth of the thyroid, producing a bulge in the neck called a goiter.
+•Fig.
+41.12 Pituitaryglycoproteinhormones.hCGismadebytheplacenta(see )andbindstotheLHreceptor.FSH,follicle-stimulatinghormone;hCG,humanchorionicgonadotropin;LH,luteinizinghormone;TSH,thyroid-stimulatinghormone.˜-TSH subunit ˜-FSH subunit ˜-LH subunit ˜-hCG subunit TSH FSH LH hCG TSH receptor FSH receptor LH receptor LH receptor Plus °-glycoprotein subunit (°-GSU)
+
+Ca++ and PKC TSH synthesis TSH secretion TSH PKA • All aspects of thyroid  hormone synthesis and secretion • Cell growth CNS inputs Diurnal rhythm T3 (−) T4, T 3 T3 (−) TRH TRH receptor TSH receptor Pituitary thyrotrope Thyroid epithelial cell •Fig.
+41.13 Hypothalamic-pituitary-thyroidaxis.PKA,proteinkinaseA;PKC,proteinkinaseC;T3,triiodothyronine(activeformofthyroidhormone);T4,thyroxine;TRH,thyrotropin-releasinghormone;TSH,thyroid-stimulatinghormone.(ModifiedfromPorterfieldSP,WhiteBA.Endocrine Physiology.
+Thyroid hormone represses both β-TSH expression and the sensitivity of pituitary thyrotropes to TRH while also inhibiting TRH production and secretion by parvocellular neurons.
+Thyroid hormone also enhances GH and IGF-I secretion to support bone growth and maturation.
+Adults continue to produce GH, consistent with its role in metabolism, before levels fall during senescence.
+Hormones such as parathyroid hormone (PTH) and estradiol are also effective stimuli for IGF-I production by osteoblasts.
+At the same time, GH exerts stimulatory effects on the growth plate that are independent of IGF-I.
+41.20 BiologicaleffectsofGHandIGF-I.Anabolicgrowth-promotingeffectsthatoccurwhennutritionalstatusisfavorableareindicatedbygreenarrowheads.MetaboliceffectsofGHthatmobilizefatwhilesparingglucoseandproteinduringfastingaredenotedbyredarrowheads.IGFBP,insulinlikegrowthfactor–bindingprotein.Adipose tissue GH Liver Muscle ˜ Lean body mass ˛ Adiposity ˛ Glucose uptake ˜ Lipolysis ˜ RNA synthesis ˜ Protein synthesis ˜ Gluconeogenesis ˜ IGFBP ˜ IGFs ˛ Glucose uptake ˜ Amino acid uptake ˜ Protein synthesis IGF-I fed state fasted state Kidney Pancreas Intestine Islets Parathyroids Skin Connective tissue Bone, heart, lung ˜ Protein synthesis ˜ RNA synthesis ˜ DNA synthesis ˜ Cell size and number ˜ Amino acid uptake ˜ Protein synthesis ˜ RNA synthesis ˜ DNA synthesis ˜ Collagen ˜ Chondroitin sulfate ˜ Cell size and number ˜ Linear growth Chondrocytes ˜ Organ size ˜ Organ function ˜ Caloric mobilization (e.g., lipids) •Fig.
+Describe the anatomy and histology of the thyroid gland, including the structure of the thyroid follicle.
+2.
+Explain how thyroid hormones are synthesized within the thyroid gland, including the processes of iodine uptake, iodination of tyrosine residues in thyroglobulin by thyroid peroxidase/dual oxidase, and coupling to form T4 and T3.
+3.
+Describe the process of endocytosis by which thyroglobulin is retrieved from the follicle lumen and processed to yield T3 and T4, which are secreted into the circulation.
+4.
+Diagram the hypothalamic-pituitary-thyroid axis to show how TSH regulates thyroid function and how thyroid hormones feed back to regulate the axis.
+List examples of how central input can alter the set point of the axis.
+5.
+Discuss the role of thyroid-binding proteins in the transport and stability of thyroid hormones, and the role of peripheral deiodinases in the activation of T4 to T3 or inactivation to reverse T3.
+Contrast the cellular location and function of the D1 and D2 deiodinases.
+6.
+Describe the mechanisms of thyroid hormone action, including the nature and location of the thyroid hormone receptor and its ability to either repress or activate target gene transcription.
+7.
+Discuss the actions of thyroid hormone during development, especially on the central nervous system (CNS) and skeleton, including the consequences of severe hypothyroidism.
+8.
+Describe the effects of thyroid hormone on basal metabolic rate and thermogenesis, on the cardiovascular system (heart rate, cardiac output, systemic vascular resistance), and on other organ systems (skin, skeletal muscle, digestive tract).
+he thyroid gland produces the prohormone tetraiodothyronine (T4, also called thyroxine) and the active hormone triiodothyronine (T3).
+Synthesis of T4 and T3 requires iodine, which can be a limiting factor in some parts of the world.
+Much of T3 is also made by peripheral conversion of T4 to T3.
+Thyroid hormone acts primarily through a nuclear receptor that regulates gene transcription.
+Anatomy and Histology of the Thyroid Gland
+
+The thyroid gland is composed of right and left lobes that sit anterolateral to the trachea (
+
+Fig.
+42.1).
+Typically the two lobes are connected by a midventral isthmus.
+The thyroid gland receives a rich blood supply.
+It is drained by three sets of veins on each side: the superior, middle, and inferior thyroid veins.
+The thyroid gland receives sympathetic innervation that is vasomotor but not secretomotor.
+The functional unit of the thyroid gland is the thyroid follicle, a spherical structure about 200 to 300 µm in diameter that is surrounded by a single layer of thyroid epithelial cells (
+
+Fig.
+42.2 ).
+This large (660 kDa) protein is secreted into the lumen and iodinated by the thyroid epithelial cells, serving as a scaffold for production of thyroid hormones.
+The size of the epithelial cells and the amount of colloid are dynamic features that change with activity of the gland.
+The thyroid gland contains another type of cell in addition to follicular cells.
+Scattered within the gland are parafollicular cells, or C cells, which are the source of the polypeptide hormone calcitonin (see
+
+Production of Thyroid Hormones
+
+The secretory products of the thyroid gland are iodothyronines (
+
+Fig.
+Approximately 90% of the thyroid output is 3,5,3′,5′-tetraiodothyronine (thyroxine, or T4).
+About 10% is 3,5,3′-triiodothyronine (T3), which is the active form of thyroid hormone.
+Less than 1% of thyroid output is 3,3′,5′-triiodothyronine (reverse T3, or rT3), which is inactive.
+Normally these three products are secreted in the same proportions at which they are stored in the gland.
+Because the primary product of the thyroid gland is T4, yet the active form of thyroid hormone is T3, the thyroid axis relies heavily on peripheral conversion through the action of thyronine-specific deiodinases (see
+
+Fig.
+42.3 ).
+Most • Fig.
+42.1 A and B, Anatomy of the thyroid gland.
+C, Image of pertechnetate uptake by a normal thyroid gland.
+(Modified from Drake RL et al.
+Gray’s Anatomy for Students.
+D1 is also expressed in the thyroid (again, where T4 is abundant) and has relatively low affinity (i.e., a Km of 1 µM) for T4.
+Levels of D1 are paradoxically increased in hyperthyroidism and contribute to the elevated circulating T3 levels in this disease.
+There, D2 acts as a “thyroid axis sensor” that mediates the ability of circulating T4 to feed back on secretion of thyroid stimulating hormone (TSH).
+Expression of D2 is increased during hypothyroidism, which helps maintain constant T3 levels in the brain.
+There is also an “inactivating” deiodinase called type 3 deiodinase (D3).
+D3 is a high-affinity inner ring deiodinase that converts T4 to the inactive rT3.
+Type 3 deiodinase is increased during hyperthyroidism, which helps blunt overproduction of T4.
+All forms of iodothyronines are eventually further deiodinated to noniodinated thyronine.
+Because iodide plays a unique role in thyroid physiology, a description of thyroid hormone synthesis requires some understanding of iodide turnover (
+
+Fig.
+42.4 ).
+An average of 400 µg of iodide per person is ingested daily in the United States, versus a minimum daily requirement of 150 µg for adults, 90 to 120 µg for children, and 200 µg for pregnant women.
+In the steady state, the same amount, 400 µg, is excreted in urine.
+Iodide is actively concentrated in the thyroid gland, salivary glands, gastric glands, lacrimal glands, mammary glands, and choroid plexus.
+About 70 to 80 µg of iodide is taken up daily by the thyroid gland from a circulating pool that contains approximately 250 to 750 µg of iodide.
+The total iodide content of the thyroid gland averages 7500 µg, virtually all of which is in the form of stored iodothyronine in colloid thyroglobulin.
+In the steady state, 70 to 80 µg of iodide, or about 1% of the total, is released from the gland daily.
+Of this amount, 75% is secreted as thyroid hormone and the remainder as free iodide.
+42.2 Histologyofthethyroidglandatlow(upper panel) andhigh(lower panel) magnification.C,colloid;F,thyroidfollicles;S,connectivetissuesepta.(FromYoungBetal.Wheater’s Functional Histology.
+5thed.Philadelphia:ChurchillLivingstone;2006.)
+
+CHAPTER 42 The Thyroid Gland
+
+Overview of Thyroid Hormone Synthesis
+
+To understand thyroid hormone synthesis and secretion, one must appreciate the directionality of each process as it relates to the polarized thyroid epithelial cell (
+
+Fig.
+42.5 ).
+Synthesis of thyroid hormone requires two precursors: iodide and thyroglobulin.
+Iodide is transported across cells from the basal (vascular) side to the apical (follicular luminal) side of the thyroid epithelium.
+Thyroglobulin is synthesized and secreted across the apical membrane into the follicular lumen.
+Thus synthesis involves a basal-to-apical movement of these precursors into the follicular lumen (see
+
+Fig.
+42.5 ).
+Actual synthesis of iodothyronines occurs enzymatically within the follicular lumen close to the apical membrane of the epithelial cells (see
+
+Synthesis of Iodothyronines on ).
+Secretion of thyroid hormone involves endocytosis of iodinated thyroglobulin and apicalto-basal movement of the endocytotic vesicles, which fuse with lysosomes.
+Thyroglobulin is enzymatically degraded by lysosomal enzymes, resulting in release of thyroid hormones from the thyroglobulin backbone.
+Finally, thyroid hormones move across the basolateral membrane, probably through a specific transporter, and ultimately into the blood.
+Thus secretion involves apical-to-basal movement (see
+
+Fig.
+42.5
+
+Synthesis of Iodothyronines on a Thyroglobulin Backbone
+
+Iodide is actively transported into the gland against chemical and electrical gradients by a sodium-iodide symporter (NIS) located in the basolateral membrane of thyroid epithelial cells (see
+
+Fig.
+42.5 ).
+NIS is highly expressed in the thyroid gland, but it is also expressed at lower levels in the placenta, salivary glands, and actively lactating breast.
+One iodide ion is transported uphill against an iodide gradient while two sodium ions move down their electrochemical gradient from extracellular fluid into the thyroid cell.
+When dietary iodide intake is low, the percentage of thyroid uptake of iodide can reach 80% to 90%.
+The steps in thyroid hormone synthesis are shown in
+
+Fig.
+42.6 .
+42.4 Iodinedistributionandturnoverinhumans.HI,hormone-associatediodine.Stool 10 µg HIUrine 390 µg ITissues Thyroid Extracellular fluid 10 µg HI60 µg HI80 µg I400 µg IDiet 320 µg I20 µg I50 µg I thyroglobulin.
+This entire sequence of reactions is catalyzed by thyroid peroxidase (TPO), an enzyme complex that spans the apical membrane.
+The immediate oxidant (electron acceptor) for the reaction is hydrogen peroxide (H2O2).
+The proportion of T3 also increases when the thyroid gland is hyperstimulated by TSH or other activators.
+Secretion of Thyroid Hormones
+
+Once thyroglobulin has been iodinated, it is stored in the lumen of the follicle as colloid (see
+
+Fig.
+42.2 ).
+Amino acids from the digestion of thyroglobulin reenter the intrathyroidal amino acid pool and can be reused for protein synthesis.
+Only minor amounts of intact thyroglobulin leave the follicular cell under normal circumstances.
+42.5 Synthesisandsecretionofthyroidhormonesbythethyroidepithelialcell.
+I I I I 3,5,3¢ 5¢ -Tetraiodothyronine (thyroxine, or T4) NH2 CH2CHCOOHHO O I I NH2 CH2CHCOOHHO O I NH2 CH2CHCOOHHO I NH2 CH2CHCOOH + I I DIT DIT NH2 CH2CHCOOH + I I NH2 CH2CHCOOHHO I Diiodotyrosine (DIT) or NH2 CH2CHCOOHHO Monoiodotyrosine (MIT) NH2 CH2CHCOOHHO Tyrosine NH2 CH2CHCOOHI2 + HO
+
+DIT MIT 3,5,3¢ -Triiodothyronine (T3) •Fig.
+42.6 Reactionsinvolvedinthegenerationofiodide,MIT,DIT,T3,andT4.
+Transport and Metabolism tissues in addition to exerting negative feedback on the pituitary and hypothalamus.
+Normally only about 0.03% of circulating T4 and T3 is bound to TBG; 10% to 15% of total plasma T4 and 0.3% of total plasma T3 exist in is bound to another specific thyroid-binding protein called the free state (
+
+Fig.
+42.8 ).
+Free T3 is biologically active and transthyretin (TTR).
+Albumin binds 15% to 20%, and mediates the effects of thyroid hormone on peripheral 3% is bound to lipoproteins.
+Ordinarily only alterations in ).CirculatingthyroidhormonesfeedbackonthepituitaryglandtodecreaseTSHsecretion,primarilybyrepressingTSHβ subunitgeneexpression.Thepituitaryglandexpressesthehigh-affinityD2,whichconvertsT4enteringthesecellstoT3.ThusfeedbackinthyrotropesmediatedbyintracellularT3representsanintegratedmeasureofcirculatingfreeT4andT3(see ).BecausethediurnalvariationinTSHsecretionissmall,thyroidhormonesecretionandplasmaconcentrationsarerelativelyconstant.OnlysmallnocturnalincreasesinsecretionofTSHandreleaseofT4occur.Thyroidhormonesalsofeedbackonhypothalamicthyroid-releasinghormone(TRH)secretingneurons.Intheseneurons,T3inhibitsexpressionoftheprepro-TRHgene.
+Autoregulationofthyroidglandfunctioniscausedbyiodideitself,whichhasabiphasicaction.Atrelativelylowlevelsofiodideintake,therateofthyroidhormonesynthesisisdirectlyrelatedtotheavailabilityofiodide.However,iftheintakeofiodideexceeds2mg/day,theintraglandularconcentrationofiodidereachesalevelthatparadoxicallysuppressesTPOactivity,blockinghormonebiosynthesis.ThisphenomenonisknownastheWolff-Chaikoff effect.
+AdaptationtohighiodideintakenormallyoccursbyreducingexpressionofNIS,whichcausestheintrathyroidaliodideleveltofall.TPOactivitythenreturnstonormal,andthyroidhormonesynthesisresumeswithindaystoweeks.Inunusualinstances,failureofNIStodownregulateleadstoprolongedinhibitionofhormonesynthesisbyiodideandresultanthypothyroidism.Thetemporaryreductioninhormonesynthesisbyexcessiodidehasalsobeenusedtherapeuticallyinhyperthyroidism.
+Becauseofitsabilitytotrap andincorporateiodineintothyroglobulin(calledorganification),theactivityofthethyroidcanbeassessedbyradioactive iodine uptake (RAIU).
+Inthistestatracerdoseof123IisadministeredandRAIUismeasuredbyplacingagammadetectorontheneckat4to6hoursandat24hours.IntheUnitedStates,wherethedietisrelativelyrichiniodine,RAIUistypicallyaround15%after6hoursand25%after24hours(
+
+Fig.42.9 ).AbnormallyhighRAIU(>60%)after24hoursindicateshyperthyroidism.AbnormallylowRAIU(<5%)after24hoursindicateshypothyroidism.Inindividualswithextremechronicstimulationofthethyroid(Gravesdisease–associatedthyrotoxicosis),iodideistrapped,organified,andreleasedashormoneveryrapidly.Inthesecasesofelevatedturnover,6-hourRAIUwillbeveryhighbut24-hourRAIUwillbelower(see
+
+Fig.42.8 ).Anumberofanions,suchasthiocyanate(CNS−),perchlorate(HClO4−),andpertechnetate(TcO4−),arecompetitiveornoncompetitiveinhibitorsofiodidetransportviaNIS.Ifiodidecannotberapidlyincorporatedintotyrosine(organification defect) afteritsuptakebythecell,administrationofoneoftheseanionswill,byblockingfurtheriodideuptake,causerapidreleaseofiodidefromthegland(see
+
+Fig.42.9
+
+Thisreleaseoccursasaresultofthehighthyroid-plasmaconcentrationgradient.
+Thethyroidcanbeimagedwitharectilinearscannerorgammacameraafteradministrationofatracer,123I,131I,ortheiodine-mimicpertechnetate(99mTc).Imagingcandisplaythesizeandshapeofthethyroid(see
+
+Fig.42.1C )aswellasheterogeneitiesofactiveversusinactivetissuewithinthethyroidgland.Suchheterogeneitiesareoftenduetothedevelopmentofthyroid nodules, whichareregionsofenlargedfollicleswithevidenceofregressivechangesduetocyclesofstimulationandinvolution.“Hot” nodules (i.e.,nodulesthatdisplayhighRAIUonimaging)arenotusuallycancerousbutmayleadtothyrotoxicosis(hyperthyroidism).“Cold” nodules are10timesmorelikelytobecancerous.Suchnodulescanbesampledforpathologicalanalysisbyfine-needle aspiration biopsy.
+Thethyroidcanalsobeimagedbyultrasonography, whichissuperiorinresolutiontoRAIUimaging.Ultrasonographyisusedtoguidethephysicianduringfine-needleaspirationbiopsyofanodule.Thehighestresolutionofthethyroidisachievedwithmagnetic resonance imaging (MRI).
+A B Colloid in endocytic vesicles Colloid in lumen of thyroid follicle •Fig.
+First, it maintains a large circulating reservoir of T4 that buffers any acute changes in thyroid gland function.
+TTR transports T4 in cerebrospinal fluid and provides thyroid hormones to the CNS.
+Regulation of Thyroid Function
+
+The most important regulator of thyroid gland function and growth is the hypothalamic-pituitary thyroid releasing •Fig.
+42.8 TransportofT4andT3inserumbytransportproteinsandpercentagesofboundandfreehormone.Thyroid secretion Protein-Bound T4 (99.98%) & T3 (99.7%) Thyroid-binding globulin (TBG) Transthyretin (TTR) Albumin • Feedback • Activation to T3 • Inactivation • Excretion • Tissue actions • Feedback • Inactivation • Excretion Free T4 (0.02%) & T3 (0.3%) Total T4 8 µg/dL Total T3 0.14 µg/dL Free T4 1.6 ng/dl Free T3 – 0.42 ng/dl T3 T4 123I Uptake (% of dose) •Fig.
+42.9 Thyroidglandiodothyronineuptakedefectiveorganificationstates.
+).
+TSH stimulates every aspect of thyroid function.
+TSH has immediate, intermediate, and long-term actions on the thyroid epithelium.
+Rapid actions of TSH include pinocytosis of colloid droplets in the cytoplasm, which represent thyroglobulin within endocytic vesicles (see
+
+Fig.
+42.7 ).
+TSH stimulates the proteolysis of thyroglobulin and release of T4 and T3 from the gland.
+Iodide uptake and TPO activity increase.
+TSH also stimulates entry of glucose into the hexose monophosphate shunt pathway, which generates the reduced nicotinamide adenine dinucleotide phosphate (NADPH) needed for the peroxidase reaction.
+Intermediate effects of TSH on the thyroid gland occur after hours to days and involve protein synthesis and expression of numerous genes, including those encoding NIS, thyroglobulin, and TPO.
+Sustained TSH stimulation leads to the long-term effects of hypertrophy and hyperplasia of follicular cells.
+Capillaries proliferate and thyroid blood flow increases.
+These actions, which underlie the growth-promoting effects of TSH on the gland, are supported by local production of growth factors.
+A noticeably enlarged thyroid gland is called a goiter (
+
+Fig.
+42.10 ).
+Endemic goiter is due to lack of adequate iodine in the diet, which results in low thyroid hormone and elevated TSH levels.
+Physiological Effects of Thyroid Hormone
+
+Thyroid hormone acts on essentially all cells and tissues, and imbalances in thyroid function constitute some of the most common endocrine diseases.
+Thyroid hormone has many direct actions, but it also acts in more subtle ways to optimize the actions of several other hormones and neurotransmitters.
+curvesfornormal,hypothyroid,hyperthyroid,and •Fig.
+42.10 Thethyroidglandislocatedintheanterioraspectoftheneck,whereitiseasilyvisualizedwhenenlarged(goiter).
+42.11 Mechanismsbywhichthyroidhormoneincreasescardiacoutput.Theindirectmechanismsareprobablyquantitativelymoreimportant.
+Graves disease isthemostcommonformofhyperthyroidism.
+Itoccursmostfrequentlybetweentheagesof20and50andis10timesmorecommoninwomenthaninmen.GravesdiseaseisanautoimmunedisorderinwhichactivatingautoantibodiesareproducedagainsttheTSHreceptor.Hyperthyroidismdrivenbytheantibodyisoftenaccompaniedbyadiffusegoiterasaresultofhyperplasiaandhypertrophyofthegland.Thefollicularepithelialcellsbecometallcolumnarcells,andthecolloidshowsascallopedperipheryindicativeofrapidturnover.
+TheprimaryclinicalstatefoundinGravesdiseaseisthyrotoxicosis—thestateofexcessivethyroidhormoneinbloodandtissues.Apatientwiththyrotoxicosispresentsoneofthemoststrikingpicturesinclinicalmedicine.Thelargeincreaseinmetabolicrateismanifestedasweightlossdespiteincreasedfoodintake.Excessheatproductioncausesdiscomfortinwarmenvironments,sweating,andgreaterintakeofwater.Theincreaseinadrenergicactivityproducesarapidheartrate,hyperkinesis,tremor,nervousness,andawide-eyedstare.Weaknessiscausedbyalossofmusclemassaswellasimpairedmusclefunction.Othersymptomsincludealabileemotionalstate,breathlessnessduringexercise,anddifficultyswallowingorbreathingbecauseofcompressionoftheesophagusortracheabytheenlargedthyroidgland.Themostcommoncardiovascularsignissinustachycardia.There
+
+Perhaps the most clinically important actions of thyroid hormone are those on cardiovascular physiology.
+GravesdiseaseisusuallydiagnosedbyelevatedserumfreeandtotalT4andT3andtheclinicalsignsofdiffusegoiterandophthalmopathy.SerumTSHlevelsarelowbecausethehypothalamusandpituitaryareinhibitedbythehighlevelsofT4andT3.Inmostcases,radioiodineuptakebythethyroidisexcessiveanddiffuse.AssayofTSHlevelsandthepresenceofcirculatingthyroidstimulatingimmunoglobulinwilldistinguishGravesdisease(aprimarydisorder)fromarareadenomaofpituitarythyrotrophs(asecondarydisorder)thatproduceshighlevelsofTSH.
+TreatmentofGravesdiseaseisusuallyremovalofthethyroidtissue,followedbylifelongreplacementtherapywithT4.Thyroidtissuecanberemovedeitherbyradioablationwith131Iorbysurgery.Withsurgicalremovalofthegland,precautionsmustbetakentoavoidamassive,potentiallylife-threateningreleaseofthyroidhormonesknownasthyroid storm.
+Analternativetoremovalofthyroidtissueisadministrationofantithyroid drugs thatinhibitTPOactivity.
+time is shortened (positive lusitropic effect).
+These effects in turn are partly due to the increase in tissue production of heat and CO2 that thyroid hormone induces (see on Basal Metabolic Rate and Thermogenesis).
+In addition, however, thyroid hormone decreases systemic resistance by dilating arterioles in the peripheral circulation.
+Thyroidhormonelevelsinthenormalrangearenecessaryforoptimumcardiacperformance.Adeficiencyofthyroidhormoneinhumansreducesstrokevolume,leftventricularejectionfraction,cardiacoutput,andtheefficiencyofcardiacfunction.Thelatterdefectisshownbythefactthatthestrokeworkindex[(strokevolume/leftventricularmass)× peaksystolicbloodpressure]isdecreasedtoagreaterextentthanmyocardialoxidativemetabolism.Theriseinsystemicvascularresistancemaycontributetothiscardiacdebility.Incontrast,excessthyroidhormoneenhancescardiacoutputbyincreasingbothheartrateandstrokevolume.Pulsepressureiswidenedbyincreasedsystolicpressureanddecreaseddiastolicpressureduetodecreasedsystemicvascularresistance.Thyrotoxicosisisassociatedwithpalpitations,atrialfibrillation,andmitralvalveprolapse(see
+
+Increased O2 use ultimately depends on an increased supply of substrates for oxidation.
+T3 augments glucose absorption from the gastrointestinal tract and increases glucose turnover (glucose uptake, oxidation, and synthesis).
+In adipose tissue, thyroid hormone induces enzymes for the synthesis of fatty acids, including acetyl-CoA carboxylase and fatty acid synthase, and enhances lipolysis by increasing the number of β-adrenergic receptors (see the Autonomic Nervous System ).
+Thyroid hormone also enhances the clearance of chylomicrons.
+Thus lipid turnover (free fatty acid release from adipose tissue and oxidation) is augmented.
+T3 potentiates the respective stimulatory effects of epinephrine, norepinephrine, glucagon, cortisol, and growth hormone on gluconeogenesis,
+
+CHAPTER 42 The Thyroid Gland lipolysis, ketogenesis, and proteolysis of the labile protein pool.
+The overall metabolic effect of thyroid hormone has been aptly described as accelerating the physiological response to starvation.
+In addition, thyroid hormone stimulates synthesis of bile acids from cholesterol and promotes biliary secretion.
+Metabolic clearance of adrenal and gonadal steroid hormones, some B vitamins, and certain administered drugs is also increased by thyroid hormone.
+Thyroid hormones stimulate thermogenesis by affecting both adenosine triphosphate (ATP) utilization and the efficiency of ATP synthesis.
+UCP1 is regulated by thyroid hormone, and brown fat expresses D2, providing intracellular conversion of T4 to T3.
+Brown fat thermogenesis involves a synergistic interaction between thyroid hormones and the sympathetic nervous system.
+Catecholamines promote lipolysis and upregulate expression of D2.
+T3 in turn upregulates adrenergic receptors and enhances catecholamine responsiveness.
+Hyperthyroidism is accompanied by heat intolerance, whereas hypothyroidism is accompanied by cold intolerance.
+Thyroid hormone stimulates O2 utilization and enhances O2 delivery.
+Normal function of skeletal muscles also requires optimal amounts of thyroid hormone.
+This requirement may be related to regulation of energy production and storage.
+Glycolysis and glycogenolysis are increased, whereas glycogen and creatine phosphate are reduced by thyroid hormone excess.
+Effects on the Autonomic Nervous System and Catecholamine Action
+
+As already mentioned, there is important synergism between catecholamines and thyroid hormones.
+Thyroid hormones are synergistic with catecholamines in increasing the metabolic rate, heat production, heart rate, motor activity, and excitation of the CNS.
+A major effect of thyroid hormone is to promote growth and maturation.
+A small but crucial amount of thyroid hormone crosses the placenta, and the fetal thyroid axis becomes functional at midgestation.
+Thyroid hormone is extremely important for normal neurological development and proper bone formation in the fetus.
+In infants, insufficient fetal thyroid hormone causes congenital hypothyroidism, characterized by irreversible intellectual disability and short stature (see In the Clinic box).
+Effects on Bone, Hard Tissue, and Dermis
+
+Thyroid hormone promotes endochondral ossification, linear bone growth, and maturation of the epiphyseal bone centers.
+The progression of tooth development and eruption depends on thyroid hormone, as does the normal cycle of growth and maturation of the epidermis, its hair follicles, and nails.
+The normal degradative processes in these structural and integumentary tissues are stimulated by thyroid hormone.
+Thus either too much or too little thyroid hormone can lead to hair loss and abnormal nail formation.
+Thyroid hormone regulates the structure of subcutaneous tissue by inhibiting synthesis and increasing degradation of mucopolysaccharides (glycosaminoglycans) and fibronectin in the extracellular connective tissue (see later description of myxedema).
+Effects on the Nervous System
+
+Thyroid hormone regulates the timing and pace of development of the CNS.
+Thyroid hormone deficiency in utero and in early infancy inhibits growth of the cerebral and cerebellar cortex, proliferation of axons and branching of dendrites, synaptogenesis, myelination, and cell migration.
+Irreversible CNS impairment results when neonatal thyroid hormone deficiency is not recognized and treated promptly.
+These morphological defects are paralleled by biochemical abnormalities.
+Decreased thyroid hormone levels reduce cell size, RNA and protein content, tubulinand microtubuleassociated protein, protein and lipid content of myelin, local production of critical growth factors, and rates of protein synthesis.
+Thyroid hormone also enhances wakefulness, alertness, responsiveness to various stimuli, auditory sense, awareness of hunger, memory, and learning capacity.
+In addition, normal emotional tone depends on proper thyroid hormone availability.
+Furthermore the speed and amplitude of peripheral nerve reflexes are increased by thyroid hormone, as is motility of the gastrointestinal tract.
+In both women and men, thyroid hormone plays an important permissive role in regulation of reproductive function.
+The normal ovarian cycle of follicular development, maturation, and ovulation, the homologous testicular process of spermatogenesis, and maintenance of the healthy pregnant state are all disrupted by significant deviations in thyroid hormone levels from the normal range.
+For example, thyroid hormone stimulates hepatic synthesis and release of sex steroid–binding globulin.
+Hypothyroidism referstoinsufficientproductionofthyroidhormonesandcanoccurasprimary,secondary,ortertiaryendocrinedisease(see ).Inprimaryhypothyroidism,T4andT3levelsareabnormallylowandTSHishigh.Insecondaryandtertiaryhypothyroidism,boththyroidhormonesandTSHarelow.TheresponseofTSHlevelstosyntheticTRHcanbeusedtodistinguishbetweenpituitaryandhypothalamicdisease.
+Fig.42.12 ]).Affectedindividualshavesevereintellectualdisability,shortstaturewithincompleteskeletaldevelopment,coarsefacialfeatures,andaprotrudingtongue.Themostcommoncauseofhypothyroidisminchildrenworldwideisiodidedeficiency.Historically,iodidedeficiencywasviewedasamajorcauseofhypothyroidismincertainmountainousregionsofSouthAmerica,Africa,andAsia,butrecentevidencesuggeststhattheproblemisevenmorewidespread.Thistragicformofendemic hypothyroidism canbepreventedbypublichealthprogramsthataddiodidetotablesaltorprovideyearlyinjectionsofaslowlyabsorbediodidepreparation.Congenital defects arealesscommoncauseofneonatal/childhypothyroidism.Inmostcasesthethyroidglandsimplydoesnotdevelop(thyroid gland dysgenesis).
+Lessfrequentcausesofchildhood •Fig.
+42.12 A,Normal6-year-oldchild(left) andacongenitallyhypothyroid17-year-old(right) fromthesamevillageinanareaofendemichypothyroidism.Notetheshortstature,obesity,malformedlegs,anddullexpressionoftheintellectuallydisabledhypothyroidchild.Otherfeaturesareaprominentabdomen,aflatbroadnose,ahypoplasticmandible,dryscalyskin,delayedpuberty,andmuscleweakness.Radiographsofthehandcomparinganormal13-year-old(B)tothatofa13-year-oldsufferingfromhypothyroidism(C).Notethatthepatientwithhypothyroidismhasamarkeddelayindevelopmentofthesmallbonesofthehands,ingrowthplatesateitherendofthefingers,andinthegrowthplateofthedistalradius.(A,FromDelangeFM.In:BravermanLE,UtigerRD[eds].Werner and Ingbar’s The Thyroid.
+7thed.Philadelphia:Lippincott-Raven;1996.B,FromTannerJMetal.
+Philadelphia:Saunders;1975.) hypothyroidismaremutationsingenesinvolvedinthyroidhormoneproduction(e.g.NIS,TPO,thyroglobulin,pendrin)orblockingantibodiestotheTSHreceptor.Theseverityoftheneurologicalandskeletaldefectsiscloselylinkedtothetimingofdiagnosisandthyroidhormone(T4)replacement,withearlytreatmentresultinginanormalcognitiveabilityandsubtleneurologicaldeficits.Ontheotherhand,ifhypothyroidismatbirthremainsuntreatedforonly2to4weeks,theCNSwillnotmaturenormallyinthefirstyearoflife.Developmentalmilestonessuchassitting,standing,andwalkingwillbelate,andsevereirreversiblecognitivedeficitscanresult.Hypothyroidbabiesusuallyappearnormalatbirthbecauseofprotectionbymaternalthyroidhormones.Neonatal screening (T4andTSHlevels)hasthereforeplayedacriticalroleindiagnosisandpreventionofcongenitalhypothyroidism.
+HypothyroidisminadultswhoarenotiodidedeficientmostoftenresultsfromanotherautoimmunedisorderknownasHashimoto’s disease (formerlycalledlymphocytic thyroiditis).IncontrasttothestimulatoryeffectofautoantibodiesseeninGravesdisease,thyroidautoantibodiesinHashimoto’sdisease(againstTPO,thyroglobulin,orTSHreceptor)causeapoptosisofthyroidcellsanddestructionofthyroidfollicles.Theseantibodiesfixcomplementandpromotelysisofthyroidcells,causingreleaseofthyroglobulinintothecirculation.ThethyroidglandbecomesinfiltratedbybothBandTlymphocytes,whichmaycauseenlargementofthegland.
+Othercausesofhypothyroidismincludeiatrogeniccauses(e.g.,radiochemicaldamageorsurgicalremovalfortreatmentofhyperthyroidism),nodulargoiters,andpituitaryorhypothalamicdisease.Treatmentofpatientswiththeantiarrhythmicdrugamiodarone,whichcontainsalargeamountofiodine,maycauseeitherhypo-orhyperthyroidism.Thyroidfunctionmustbecarefullymonitoredinpatientstakingthismedication.
+Theclinicalpictureofhypothyroidisminadultsisinmanyrespectstheexactoppositeofthatseeninhyperthyroidism.Thelower-than-normalmetabolicrateleadstoweightgainwithoutanappreciableincreaseincaloricintake.Thedecreasedthermogenesislowersbodytemperatureandcausesintolerancetocold,decreasedsweating,anddryskin.Adrenergicactivityisdecreased,andthereforebradycardiamayoccur.Movement,speech,andthoughtareallslowed,andlethargy,sleepiness,andloweringoftheuppereyelids(ptosis)occur.Accumulationofnegativelychargedmucopolysaccharidesinconnectivetissuesattractssodiumandfluid.Theresultingnonpittingmyxedema producespuffyfeatures,anenlargedtongue,hoarseness,jointstiffness,effusionsinthepleural,pericardial,andperitonealspaces,andpressureonperipheralandcranialnervesentrappedbyexcessgroundsubstance.Constipation,lossofhair,menstrualdysfunction,andanemiaareothersigns.Inadultslackingthyroidhormone,positronemissiontomographydemonstratesageneralizedreductionincerebralbloodflowandglucosemetabolism.Thisabnormalitymayexplainthepsychomotorimpairmentanddepressedaffectofhypothyroidindividuals.
+Thyroidhormonealsohassignificanteffectsonotherpartsoftheendocrinesystem.Pituitaryproductionofgrowthhormoneisincreasedbythyroidhormone,whereasthatofprolactinisdecreased.Adrenocorticalsecretionofcortisol(see )aswellasmetabolicclearanceofthishormoneisstimulated,butplasmafreecortisollevelsremainnormal.Theratioofestrogenstoandrogens(see )isincreasedinmen(inwhombreastenlargementmayoccurwithhyperthyroidism).Decreasesinbothparathyroidhormoneand1,25-(OH)2-vitaminDproductionarecompensatoryconsequencesoftheeffectsofthyroidhormoneonboneresorption(see
+
+Chapter40).Kidneysize, renalplasmaflow,glomerularfiltrationrate,andtransportratesforanumberofsubstancesarealsoincreasedbythyroidhormone.
+Non-thyroidal illness syndrome (NTIS), also known as euthyroid sick syndrome, occurs frequently in severely ill patients who require hospitalization.
+NTIS is characterized by decreased levels of both circulating thyroid hormone and TSH caused by CNS-mediated suppression of the hypothalamic-pituitary-thyroid axis.
+In addition, peripheral metabolism of T4 to inactive rT3 is also increased.
+A similar pattern is seen upon prolonged fasting.
+Although it remains incompletely understood, NTIS has been proposed to represent a physiological energy-sparing adaptation to chronic illness or starvation.
+Mechanism of Thyroid Hormone Action
+
+Formanyyearsitwasthoughtthatthyroidhormonesdiffusepassivelyacrosscellmembranes,butthisisnowknowntorequiretransportproteins.TheseincludethemonocarboxylatetransportersMCT8andMCT10,whicharecapableoftransportingbothT4andT3acrosstheplasmamembrane(
+
+Fig.
+ManybutnotallT3actionsaremediatedthroughitsbindingtooneofthemembersofthethyroid hormone receptor (TR) family.
+TheTRfamilybelongstothenuclearhormonereceptorsuperfamilyoftranscriptionfactors(seealso ).Inhumanstherearetwothyroidhormonereceptorgenes,THRA andTHRB, locatedonchromosomes17and3,respectively,thatencodethenuclearthyroidhormonereceptors.THRAencodesTRα, whichisalternativelysplicedtoformtwomainisoforms.TRα1isabonafideTR,whereastheotherisoformdoesnotbindT3.THRBencodesTRβ1 andTRβ2, whicharehigh-affinityreceptorsforT3.ThetissuedistributionofTRα1andTRβ1iswidespread.TRα1isstronglyexpressedincardiacandskeletalmuscle.TRα1istheprimarymediatorofthyroidhormoneactionontheheart.Incontrast,TRβ1isexpressedmainlyinbrain,liver,andkidney.TRβ2expressionisrestrictedtothepituitaryandcriticalareasofthehypothalamus,aswellasthecochleaandretina.T3actingviaTRβ2isresponsibleforinhibitingexpressionoftheprepro-TRHgeneintheparaventricularneuronsofthehypothalamusandtheβ subunitTSHgeneinpituitarythyrotropes.Thusthenegative-feedbackeffectsofthyroidhormoneonbothTRHandTSHsecretionarelargelymediatedbyTRβ2.
+•Fig.
+42.13 Mechanismsofthyroidhormoneaction,includingtheroleofMCTtransporters,D2deiodinase,andTR-RXRheterodimers.CoA,coactivator;CoR,co-repressor;RXR,retinoidXreceptor.
+Fig.42.13 ).UnligandedTR-RXRbindstothyroidresponseelementsintargetgenesandrecruitsco-repressorsthatinhibitgenetranscription.UponT3binding,theco-repressorsarereleased,andcoactivatorsarerecruitedtothehormone-receptorcomplex,inducinggenetranscription.
+AnunderstandingofTRsubtypesisimportantbecauseinactivatingTRmutationshavebeenfoundtocausethyroid hormone resistance syndromes.ThemostcommonmutationsoccurintheTRβ2subtype,resultinginincompletenegativefeedbackatthehypothalamic-pituitarylevel.ThusT4levelsareelevated,butTSHisnotsuppressed.Whenresistanceispredominantlyatthehypothalamic-pituitarylevel,thepatientmayexhibitsignsofhyperthyroidismduetoeffectsofelevatedthyroidhormonelevelsonperipheraltissues,particularlyontheheart,mediatedbyTRα1.TRisoformsmayalsoofferpotentialtherapeutictargets.Forexample,researchisunderwaytodevelopTRβ-specificagoniststhathavebeneficialeffectsonlipidandcholesterolmetabolismwithouttheriskofadversecardiovascularsideeffects.
+ThereisemergingevidencefornongenomicactionsofT3andT4thataremediatedbyreceptorsactingintheplasmamembrane,mitochondria,orcytoplasm.Insomecasesthesearemodifiedversionsofthenuclearthyroidreceptors.Forexample,truncatedisoformsofTRα1havebeenreportedthatbindT3intheplasmamembranetomediatenongenomiceffectsinboneorthatbindT4inthecytoplasmtoregulatemicrofilamentorganization.Ithasalsobeenreportedthatanintegrin,αvβ3,canactasaT4receptoratthecellsurfacetoregulatecellularproliferationandangiogenesisbyanongenomicmechanism.Theinterplaybetweentheclassicalgenomicandnongenomicactionsofthyroidhormonesislikelytobeanotheractiveareaoffutureresearch.
+1.
+The thyroid gland is situated in the ventral aspect of the neck and is composed of right and left lobes anterolateral to the trachea and connected by an isthmus.
+2.
+The thyroid gland is the source of tetraiodothyronine (thyroxine, T4) and triiodothyronine (T3).
+3.
+Iodide is taken up into thyroid cells by a sodium-iodide symporter in the basolateral plasma membrane.
+5.
+T4 and T3 are synthesized from tyrosine and iodide by the enzyme complex of dual oxidase and thyroid peroxidase.
+Tyrosine residues in thyroglobulin undergo iodination, after which two iodotyrosine molecules are coupled to yield the iodothyronines.
+6.
+Secretion of stored T4 and T3 requires retrieval of thyroglobulin from the follicle lumen by endocytosis.
+Thyroglobulin is then degraded in endolysosomes to liberate T4 and T3.
+Iodide is conserved by recycling any iodotyrosine molecules that did not undergo coupling within thyroglobulin.
+7.
+TSH acts on the thyroid gland via its plasma membrane receptor to stimulate all steps in the production of T4 and T3.
+These steps include iodide uptake, iodination and coupling, and retrieval from thyroglobulin.
+TSH also stimulates glucose oxidation, protein synthesis, and growth of epithelial cells.
+8.
+More than 99.5% of T4 and T3 circulates bound to the following proteins: thyroid-binding globulin,
+
+Bernal J, et al.
+Thyroid hormone transporters–functions and clinical implications.
+Nat Rev Endocrinol.
+2015;11:406-417.
+Bianco AC.
+Minireview: cracking the metabolic code for thyroid hormone signaling.
+Endocrinology.
+2011;152:3306-3311.
+transthyretin, and albumin.
+Only the free fractions of T4 and T3 are biologically active.
+9.
+Proportioning of T4 between T3 and reverse T3 regulates the availability of active thyroid hormone.
+10.
+Thyroid hormone is a major positive regulator of the basal metabolic rate and thermogenesis.
+Other important actions of thyroid hormone are increased heart rate, cardiac output, and ventilation and decreased systemic vascular resistance.
+Substrate mobilization and disposal of metabolic products are enhanced.
+11.
+Thyroid hormone action on the CNS and skeleton are crucial for normal growth and development.
+Absence of the hormone causes congenital hypothyroidism, characterized by poor brain development, short stature, and immature skeletal development.
+In adults, thyroid hormone supports bone remodeling and degradation of skin and hair.
+12.
+T3 binds to thyroid hormone receptor subtypes responsible for the various actions of thyroid hormone.
+The thyroid hormone receptor heterodimerizes with RXR to regulate thyroid response elements on target genes, resulting in induction or repression in the presence or absence of T3, respectively.
+Brent GA.
+Mechanisms of thyroid hormone action.
+J Clin Invest.
+2012;122:3035-3043.
+de Vries EM, et al.
+The molecular basis of the non-thyroidal illness syndrome.
+J Endocrinol.
+2015;225:R67-R81.
+Krude H, et al.
+Treatment of congenital thyroid dysfunction: achievements and challenges.
+Best Pract Res Clin Endocrinol Metab.
+2015;29:399-413.
+Upon completion of this chapter the student should be able to answer the following questions: 1.
+As serum [Ca++] drops, secretion of parathyroid hormone (PTH) increases, and PTH mobilizes Ca++ from bone by stimulating resorption of bone.
+Numerous factors that perturb hypothalamic and pituitary output during the follicular phase, including heavy exercise, starvation, high prolactin levels, and abnormal thyroid function, can lead to luteal phase deficiency and infertility.
+Follicular atresia refers to the demise of an ovarian follicle.
+During atresia the granulosa cells and oocytes undergo apoptosis.
+Estrogen regulates hepatic production of several transport proteins, including cortisol-binding protein, thyroid hormone–binding protein, and SHBG.
+Lactogenesis and maintenance of milk production (galactopoiesis) require stimulation by pituitary PRL in the presence of normal levels of other hormones, including insulin, cortisol, and thyroid hormone.

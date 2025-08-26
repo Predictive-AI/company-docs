@@ -1,0 +1,1188 @@
+Specify if: With onset during intoxication, With onset during withdrawal, 293.84 (F06.4) Anxiety Disorder Due to Another Medical Condition (230) 300.09 (F41.8) \ Other Specified Anxiety Disorder (233) 300.00 (F41.9) Unspecified Anxiety Disorder (233)
+
+The following specifier applies to Obsessive-Compulsive and Related Disorders where indicated: aSpecz'fy if: With good or fair insight, With poor insight, With absent insight/delusional beliefs 300.3 (F42) Obsessive-Compulsive Disordera (237)
+
+Specify if: Tic-related 300.7 (F4522) Body Dysmorphic Disordera (242)
+
+Specify if: With muscle dysmorphia 300.3 (F42) Hoarding Disordera (247)
+
+Specify if: With excessive acquisition 312.39 (F632) Trichotillomania (Hair-Pulling Disorder) (251) 698.4 (L98.1) Excoriation (Skin-Picking) Disorder (254)
+
+Note: See the criteria set and corresponding recording procedures for substance-specific codes and ICD—9—CM and ICD—lO-CM coding.
+Specify it: With onset during intoxication, With onset during withdrawal, 294.8 (F06.8) Obsessive-Compulsive and Related Disorder Due to Another
+
+Specify if: With obsessive-compulsive disorder—like symptoms, With appearance preoccupations, With hoarding symptoms, With hair- pulling symptoms, With skin-picking symptoms 300.3 (F42) Other Specified Obsessive-Compulsive and Related Disorder 300.3 (F42) Unspecified Obsessive-Compulsive and Related Disorder (264) 313.89 (F94.1) Reactive Attachment Disorder (265)
+
+Specify if: Persistent
+
+Specify current severity: Severe 313.89 (F94.2) Disinhibited Social Engagement Disorder (268)
+
+Specify if: Persistent
+
+Specify current severity: Severe 309.81 (F43.10) Posttraumatic Stress Disorder (includes Posttraumatic Stress
+
+Specify whether: With dissociative symptoms
+
+Specify if: With delayed expression 308.3 (F43.0) Acute Stress Disorder (280) _-2 (#2.) 309.0 (F4321) 309.24 (F4322) 309.28 (F4323) 309.3 (F43.24) 309.4 (F43.25) 309.9 (F43.20) 309.89 (F43.8) 309.9 (F43.9)
+
+Specify whether:
+
+With disturbance of conduct
+
+With mixed disturbance of emotions and conduct 300.14 (F44.81) 300.12 (F44.0) 300.13 (F44.1) 300.6 (F48.1) 300.15 (F44.89) 300.15 (F44.9)
+
+Specify if: 300.82 (F45.1) 300.7 (F4521) 300.11 (_._) (F44.4) (F44.4) (F44.4) (F44.4) (F44.5) (F44.6) (F44.6) (F44.7)
+
+Specify if: With predominant pain
+
+Specify if: Persistent
+
+Specify current severity: Mild, Moderate, Severe
+
+Specify whether: Care seeking type, Care avoidant type
+
+Specify symptom type:
+
+Specify if: Acute episode, Persistent
+
+Specify if: With psychological stressor (specify stressor), Without psycho-
+
+Specify current severity: Mild, Moderate, Severe, Extreme 300.19 (F68.10) Factitious Disorder (includes Factitious Disorder Imposed 011 Self,
+
+Specify Single episode, Recurrent episodes 300.89 (F458) Other Specified Somatic Symptom and Related Disorder (327) 300.82 (F45.9) Unspecified Somatic Symptom and Related Disorder (327)
+
+The following specifiers apply to Feeding and Eating Disorders where indicated: aSpecify if: In remission bSpeczfy if: In partial remission, In full remission
+
+CSpecify current severity: Mild, Moderate, Severe, Extreme 307.52 (i.i) Picaa (329) (F50.8) In adults 307.53 (F9821) Rumination Disordera (332) 307.59 (F50.8) Avoidant/ Restrictive Food Intake Disordera (334) 307.1 (_._) Anorexia Nervosab' c (338)
+
+Specify whether: (F50.01) Restricting type (F50.02) Binge-eating /purging type 307.51 (F502) Bulimia Nervosab' C (345) 307.51 (F50.8) Binge-Eating Disorderb' c (350) 307.59 (F50.8) Other Specified Feeding or Eating Disorder (353) 307.50 (F503) Unspecified Feeding 01' Eating Disorder (354) 307.6 (F98.0) Enuresis (355)
+
+Specify whether: Nocturnal only, Diurnal only, Nocturnal and diurnal 307.7 (F98.1) Encopresis (357)
+
+Specify whether: With constipation and overﬂow incontinence, Without _._ (_._) Other Specified Elimination Disorder (359) 788.39 (N39.498) With urinary symptoms 787.60 (R15.9) With fecal symptoms _._ (_.;) Unspecified Elimination Disorder (360) 788.30 (R32) With urinary symptoms 787.60 (R159) With fecal symptoms
+
+The following specifiers apply to Sleep—Wake Disorders where indicated: aSpecify if: Episodic, Persistent, Recurrent bSpecify if: Acute, Subacute, Persistent
+
+CSpeczfy current severity: Mild, Moderate, Severe 780.52 (G47.00) 780.54 (647.10) 347.00 (647.419) 347.01 (G47.411) 347.00 (647.419) 347.00 (647.419) 347.10 (647.429)
+
+Specify if: With non—sleep disorder mental comorbidity, With other medical comorbidity, With other sleep disorder
+
+Specify if: With mental disorder, With medical condition, With another
+
+Specify whether:
+
+Narcolepsy without cataplexy but with hypocretin deficiency
+
+Narcolepsy with cataplexy but without hypocretin deficiency
+
+Autosomal dominant cerebellar ataxia, deafness, and
+
+Autosomal dominant narcolepsy, obesity, and type 2 diabetes
+
+Narcolepsy secondary to another medical condition 
+
+Specify whether:
+
+Central sleep apnea comorbid with opioid use
+
+Note: First code opioid use disorder, if present.
+Trichotillomania (hair-pulling disorder) and excoria- tion (skin-picking) disorder are characterized by body-focused repetitive behaviors (i.e., hair pulling and skin picking) that may be seemingly driven but that are not apparently purposeless, and that may not be patterned or rhythmical.
+The diagnosis of stereotypic movements requires the exclusion of habits, mannerisms, paroxysmal dyskinesias, and benign he- reditary chorea.
+For example, repetitive, stereotypic movements in tardive dyskinesia can be distinguished by a history of chronic neuroleptic use and characteristic oral or facial dyskinesia or irregular trunk or limb movements.
+These types of movements do not result in self-injury.
+A diagnosis of stereotypic movement disorder is not appropriate for repet- itive skin picking or scratching associated with amphetamine intoxication or abuse (e.g., patients are diagnosed with substance/medication-induced obsessive-compulsive and re- lated disorder) and repetitive choreoathetoid movements associated with other neurolog- ical disorders.
+Stereotypic movement disorder may occur as a primary diagnosis or secondary to another disorder.
+Substance-induced and paroxysmal dyskinesias.
+Paroxysmal dyskinesias usually oc- cur as dystonic or choreoathetoid movements that are precipitated by voluntary move- ment or exertion and less commonly arise from normal background activity.
+Myoclonus.
+Myoclonus is characterized by a sudden unidirectional movement that is often nonrhythmic.
+It may be worsened by movement and occur during sleep.
+Myoclonus is differentiated from tics by its rapidity, lack of suppressibility, and absence of a premon- itory urge.
+Obsessive-compulsive and related disorders.
+Differentiating obsessive-compulsive behaviors from tics may be difficult.
+Impulse-control problems and other repetitive be- haviors, including persistent hair pulling, skin picking, and nail biting, appear more goal directed and complex than tics.
+Many medical and psychiatric conditions have been described as co—occurring with tic disor— ders, with ADHD and obsessive-compulsive and related disorders being particularly com- mon.
+The obsessive-compulsive symptoms observed in tic disorder tend to be characterized by more aggressive symmetry and order symptoms and poorer response to pharmacotherapy with selective serotonin reuptake inhibitors.
+Most common is the belief that the individual emits a foul odor; that there is an in- festation of insects on or in the skin; that there is an internal parasite; that certain parts of the body are misshapen or ugly; or that parts of the body are not functioning.
+The essential feature of delusional disorder is the presence of one or more delusions that persist for at least 1 month (Criterion A).
+A diagnosis of delusional disorder is not given if the individual has ever had a symptom presentation that met Criterion A for schizophre- nia (Criterion B).
+Apart from the direct impact of the delusions, impairments in psychoso- such as schizophrenia, and behavior is not obviously bizarre or odd (Criterion C).
+If mood episodes occur concurrently with the delusions, the total duration of these mood episodes is brief relative to the total duration of the delusional periods (Criterion D).
+The delusions are not attributable to the physiological effects of a substance (e.g., cocaine) or another medical condition (e.g., Alzheimer’s disease) and are not better explained by another men- tal disorder, such as body dysmorphic disorder or obsessive-compulsive disorder (Crite- rion E).
+In addition to the five symptom domain areas identified in the diagnostic criteria, the assessment of cognition, depression, and mania symptom domains is vital for making crit- ically important distinctions between the various schizophrenia spectrum and other psy- chotic disorders.
+Social, marital, or work problems can result from the delusional beliefs of delusional dis- order.
+Individuals with delusional disorder may be able to factually describe that others view their beliefs as irrational but are unable to accept this themselves (i.e., there may be ”factual insight” but no true insight).
+Many individuals develop irritable or dysphoric mood, which can usually be understood as a reaction to their delusional beliefs.
+Anger and violent behavior can occur with persecutory, jealous, and erotomanic types.
+The individ- ual may engage in litigious or antagonistic behavior (e.g., sending hundreds of letters of protest to the government).
+Legal difficulties can occur, particularly in jealous and eroto- manic types.
+The lifetime prevalence of delusional disorder has been estimated at around 0.2%, and the most frequent subtype is persecutory.
+Delusional disorder, jealous type, is probably more common in males than in females, but there are no major gender differences in the overall frequency of delusional disorder.
+On average, global function is generally better than that observed in schizophrenia.
+Al- though the diagnosis is generally stable, a proportion of individuals go on to develop schizophrenia.
+Delusional disorder has a significant familial relationship with both schizophrenia and schizotypal personality disorder.
+Although it can occur in younger age groups, the condition may be more prevalent in older individuals.
+ing the possible presence of delusional disorder.
+The content of delusions also varies across cultural contexts.
+Functional Consequences of Delusional Disorder
+
+The functional impairment is usually more circumscribed than that seen with other psy- chotic disorders, although in some cases, the impairment may be substantial and include poor occupational functioning and social isolation.
+When poor psychosocial functioning is present, delusional beliefs themselves often play a significant role.
+The hallucination of bugs or vermin crawling in or un- der the skin (formication) can lead to scratching and extensive skin excoriations.
+Cannabis- involves persecutory delusions, marked anxiety, emotional lability, and depersonalization.
+The disorder usually remits within a day but in some cases may persist for a few days.
+Substance/medication-induced psychotic disorder may at times persist when the offend- ing agent is removed, such that it may be difficult initially to distinguish it from an indepen- dent psychotic disorder.
+Psychomotor changes include agitation (e.g., the inability to sit still, pacing, hand- wringing; or pulling or rubbing of the skin, clothing, or other objects) or retardation (e.g., slowed speech, thinking, and body movements; increased pauses before answering; speech that is decreased in volume, inﬂection, amount, or variety of content, or muteness) (Criterion A5).
+The psychomotor agitation or retardation must be severe enough to be ob- servable by others and not represent merely subjective feelings.
+Decreased energy, tiredness, and fatigue are common (Criterion A6).
+A person may re- port sustained fatigue without physical exertion.
+Even the smallest tasks seem to require substantial effort.
+The efficiency with which tasks are accomplished may be reduced.
+For example, an individual may complain that washing and dressing in the morning are ex- hausting and take twice as long as usual.
+The sense of worthlessness or guilt associated with a major depressive episode may in- clude unrealistic negative evaluations of one’s worth or guilty preoccupations or rumina- tions over minor past failings (Criterion A7).
+Such individuals often misinterpret neutral or trivial day-to—day events as evidence of personal defects and have an exaggerated sense of responsibility for untoward events.
+The sense of worthlessness or guilt may be of delu- sional proportions (e.g., an individual who is convinced that he or she is personally re- sponsible for world poverty).
+Blaming oneself for being sick and for failing to meet occupational or interpersonal responsibilities as a result of the depression is very common and, unless delusional, is not considered sufficient to meet this criterion.
+Many individuals report impaired ability to think, concentrate, or make even minor decisions (Criterion A8).
+In school settings, these children may suffer academic impairment, because often they do not communicate with teachers re- garding their academic or personal needs (e.g., not understanding a class assignment, not asking to use the restroom).
+Severe impairment in school and social functioning, including that resulting from teasing by peers, is common.
+In certain instances, selective mutism may serve as a compensatory strategy to decrease anxious arousal in social encounters.
+Communication disorders.
+Selective mutism should be distinguished from speech dis- turbances that are better explained by a communication disorder, such as language disorder, speech sound disorder (previously phonological disorder), childhood-onset ﬂuency disorder (stuttering), or pragmatic (social) communication disorder.
+Unlike selec- tive mutism, the speech disturbance in these conditions is not restricted to a specific social situation.
+W disorder (OCD), body dysmorphic disorder, hoarding disorder, trichotillomania (hair- pulling disorder), excoriation (skin—picking) disorder, substance/medication-induced ob- sessive-compulsive and related disorder, obsessive-compulsive and related disorder due to another medical condition, and other specified obsessive—compulsive and related dis— order and unspecified obsessive-compulsive and related disorder (e.g., body-focused re- petitive behavior disorder, obsessional jealousy).
+OCD is characterized by the presence of obsessions and / or compulsions.
+Obsessions are recurrent and persistent thoughts, urges, or images that are experienced as intrusive and unwanted, whereas compulsions are repetitive behaviors or mental acts that an indi- vidual feels driven to perform in response to an obsession or according to rules that must be applied rigidly.
+Some other obsessive-compulsive and related disorders are also char- acterized by preoccupations and by repetitive behaviors or mental acts in response to the preoccupations.
+Other obsessive-compulsive and related disorders are characterized pri- marily by recurrent body-focused repetitive behaviors (e.g., hair pulling, skin picking) and repeated attempts to decrease or stop the behaviors.
+The inclusion of a chapter on obsessive-compulsive and related disorders in DSM-5 re- ﬂects the increasing evidence of these disorders’ relatedness to one another in terms of a range of diagnostic validators as well as the clinical utility of grouping these disorders in the same chapter.
+Clinicians are encouraged to screen for these conditions in individuals who present with one of them and be aware of overlaps between these conditions.
+At the same time, there are important differences in diagnostic validators and treatment ap- proaches across these disorders.
+Moreover, there are close relationships between the anx- iety disorders and some of the obsessive-compulsive and related disorders (e.g., 0CD), which is reﬂected in the sequence of DSM-5 chapters, with obsessive—compulsive and re- lated disorders following anxiety disorders.
+The obsessive-compulsive and related disorders differ from developmentally norma- appropriate periods.
+The distinction between the presence of subclinical symptoms and a clinical disorder requires assessment of a number of factors, including the individual’s level of distress and impairment in functioning.
+The chapter begins with 0CD.
+Body dysmorphic disorder is characterized by preoccupation with one or more per- ceived defects or ﬂaws in physical appearance that are not observable or appear only slight to others, and by repetitive behaviors (e.g., mirror checking, excessive grooming, skin picking, or reassurance seeking) or mental acts (e.g., comparing one’s appearance with that of other people) in response to the appearance concerns.
+Excoriation (skin-picking) disorder is characterized by recurrent picking of one’s skin re- sulting in skin lesions and repeated attempts to decrease or stop skirt picking.
+The body- focused repetitive behaviors that characterize these two disorders are not triggered by ob- sessions or preoccupations; however, they may be preceded or accompanied by various emotional states, such as feelings of anxiety or boredom.
+They may also be preceded by an increasing sense of tension or may lead to gratification, pleasure, or a sense of relief when the hair is pulled out or the skin is picked.
+Individuals with these disorders may have vary- ing degrees of conscious awareness of the behavior while engaging in it, with some indi- viduals displaying more focused attention on the behavior (with preceding tension and subsequent relief) and other individuals displaying more automatic behavior (with the be- haviors seeming to occur without full awareness).
+symptoms that are due to substance intoxication or withdrawal or to a medication.
+Obses- sive-compulsive and related disorder due to another medical condition involves symptoms characteristic of obsessive-compulsive and related disorders that are the direct pathophysio- logical consequence of a medical disorder.
+as in generalized anxiety disorder; preoccupation with ap- pearance, as in body dysmorphic disorder; difficulty discarding or parting with posses- sions, as in hoarding disorder; hair pulling, as in trichotillomania [hair-pulling disorder]; skin picking, as in excoriation [skin-picking] disorder; stereotypies, as in stereotypic movement disorder; ritualized eating behavior, as in eating disorders; preoccupation with substances or gambling, as in substance-related and addictive disorders; preoc- cupation with having an illness, as in illness anxiety disorder; sexual urges or fantasies, as in paraphilic disorders; impulses, as in disruptive, impulse-control, and conduct dis- orders; guilty ruminations, as in major depressive disorder; thought insertion or delu- sional preoccupations, as in schizophrenia spectrum and other psychotic disorders; or repetitive patterns of behavior, as in autism spectrum disorder).
+Specify it:
+
+With good or fair insight: The individual recognizes that obsessive-compulsive dis- order beliefs are definitely or probably not true or that they may or may not be true.
+With poor insight: The individual thinks obsessive-compulsive disorder beliefs are probably true.
+With absent insightldeiuslonai beiiets: The individual is completely convinced that obsessive-compulsive disorder beliefs are true.
+Specify it:
+
+Tic-related: The individual has a current or past history of a tie disorder.
+Many individuals with obsessive-compulsive disorder (OCD) have dysfunctional beliefs.
+These beliefs can include an inﬂated sense of responsibility and the tendency to overesti- mate threat; perfectionism and intolerance of uncertainty; and over—importance of thoughts (e.g., believing that having a forbidden thought is as bad as acting on it) and the need to control thoughts.
+Individuals with OCD vary in the degree of insight they have about the accuracy of the beliefs that underlie their obsessive-compulsive symptoms.
+Many individuals have good or fair insight (e.g., the individual believes that the house definitely will not, probably will not, or may or may not burn down if the stove is not checked 30 times).
+Some have poor insight (e.g., the individual believes that the house will probably burn down if the stove is not checked 30 times), and a few (4% or less) have absent insight/delusional beliefs (e.g., the in- dividual is convinced that the house will burn down if the stove is not checked 30 times).
+Insight can vary within an individual over the course of the illness.
+Poorer insight has been linked to worse long-term outcome.
+Up to 30% of individuals with OCD have a lifetime tic disorder.
+This is most common in males with onset of 0CD in childhood.
+These individuals tend to differ from those with- out a history of tic disorders in the themes of their 0CD symptoms, comorbidity, course, and pattern of familial transmission.
+The characteristic symptoms of 0CD are the presence of obsessions and compulsions (Cri- terion A).
+Obsessions are repetitive and persistent thoughts (e.g., of contamination), images (e.g., of violent or horrific scenes), or urges (e.g., to stab someone).
+Importantly, obsessions are not pleasurable or experienced as voluntary: they are intrusive and unwanted and cause marked distress or anxiety in most individuals.
+The individual attempts to ignore or suppress these obsessions (e.g., avoiding triggers or using thought suppression) or to neu- tralize them with another thought or action (e.g., performing a compulsion).
+Compulsions (or rituals) are repetitive behaviors (e.g., washing, checking) or mental acts (e.g., counting, repeating words silently) that the individual feels driven to perform in response to an obsession or according to rules that must be applied rigidly.
+Most individuals with OCD have both obsessions and compulsions.
+Compulsions are typically performed in response to an obsession (e.g., thoughts of contamination leading to washing rituals or that some- thing is incorrect leading to repeating rituals until it feels "just right”).
+For example, individuals with contamination concerns may avoid doctors’ offices and hospitals (e.g., because of fears of exposure to germs) or develop dermatological problems (e.g., skin lesions due to excessive washing).
+Sometimes the symptoms of the disorder interfere with its own treatment (e.g., when medications are con- sidered contaminated).
+When the disorder starts in childhood or adolescence, individuals may experience developmental difficulties.
+For example, adolescents may avoid socializ- ing with peers; young adults may struggle when they leave home to live independently.
+The result can be few significant relationships outside the family and a lack of autonomy and financial independence from their family of origin.
+Disorders that occur more frequently in individuals with OCD than in those without the disorder include several obsessive-compulsive and related disorders such as body dysmorphic disorder, trichotillomania (hair-pulling disorder), and excoriation (skin—pick- ing) disorder.
+Finally, an association between OCD and some disorders characterized by impulsivity, such as oppositional defiant disorder, has been reported.
+At some point during the course of the disorder, the individual has performed repetitive behaviors (e.g., mirror checking, excessive grooming, skin picking, reassurance seek- ing) or mental acts (e.g., comparing his or her appearance with that of others) in re- sponse to the appearance concerns.
+C.
+The preoccupation causes clinically significant distress or impairment in social, occu- pational, or other important areas of functioning.
+D.
+Concerns range from looking ”unattractive" or "not right” to looking ”hideous" or ”like a monster.” Preoccu- pations can focus on one or many body areas, most commonly the skin (e.g., perceived acne, scars, lines, wrinkles, paleness), hair (e.g., ”thinning" hair or ”excessive” body or fa— cial hair), or nose (e.g., size or shape).
+Some individuals excessively tan (e.g., to darken ”pale” skin or diminish per- ceived acne), repeatedly change their clothes (e.g., to camouﬂage perceived defects), or compulsively shop (e.g., for beauty products).
+Compulsive skin picking intended to improve perceived skin defects is common and can cause skin damage, infections, or ruptured blood vessels.
+The preoccupation must cause clinically significant distress or im- pairment in social, occupational, or other important areas of functioning (Criterion C); usually both are present.
+Body dysmorphic disorder must be differentiated from an eating disorder.
+They may also be preoccupied with other body areas, such as skin or hair.
+A majority (but not all) diet, exercise, and/ or lift weights excessively, sometimes causing bodily damage.
+Some use potentially dangerous anabolic- androgenic steroids and other substances to try to make their body bigger and more mus- cular.
+However, skin picking as a symptom of body dysmorphic disorder can cause noticeable skin lesions and scarring; in such cases, body dys- morphic disorder should be diagnosed.
+Eating disorders.
+In an individual with an eating disorder, concerns about being fat are considered a symptom of the eating disorder rather than body dysmorphic disorder.
+However, weight concerns may occur in body dysmorphic disorder.
+When skin picking is intended to improve the appearance of perceived skin defects, body dysmorphic disorder, rather than excoria- tion (skin-picking) disorder, is diagnosed.
+The majority of individuals with trichotillomania also have one or more other body-focused repetitive behaviors, including skin picking, nail biting, and lip chewing.
+In the general population, the 12—month prevalence estimate for trichotillomania in adults and adolescents is 1%—2%.
+Females are more frequently affected than males, at a ratio of approximately 10:1.
+Skin biopsy and dermoscopy (or trichoscopy) of trichotillo- mania are able to differentiate the disorder from other causes of alopecia.
+In trichotil- lomania, dermoscopy shows a range of characteristic features, including decreased hair density, short vellus hair, and broken hairs with different shaft lengths.
+Trichotillomania is associated with distress as well as with social and occupational impair- ment.
+There may be irreversible damage to hair growth and hair quality.
+Trichotillomania is not diagnosed if the hair pulling or hair loss is attributable to another medical condition (e.g., inﬂammation of the skin 01‘ other der- matological conditions).
+Other causes of scarring alopecia (e.g., alopecia areata, androgenic alopecia, telogen efﬂuvium) or nonscarring alopecia (e.g., chronic discoid lupus erythema- tosus, lichen planopilaris, central centrifugal cicatricial alopecia, pseudopelade, folliculitis decalvans, dissecting folliculitis, acne keloidalis nuchae) should be considered in individu- als with hair loss who deny hair pulling.
+Skirt biopsy or dermoscopy can be used to differ- entiate individuals with trichotillomania from those with dermatological disorders.
+Substance-related disorders.
+Hair-pulling symptoms may be exacerbated by certain substances—for example, stimulants—but it is less likely that substances are the primary cause of persistent hair pulling.
+Trichotillomania is often accompanied by other mental disorders, most commonly major depressive disorder and excoriation (skin-picking) disorder.
+Repetitive body-focused symptoms other than hair pulling or skin picking (e.g.
+nail biting) occur in the majority of individuals with trichotillomania and may deserve an additional diagnosis of other spec- ified obsessive-compulsive and related disorder (i.e., body-focused repetitive behavior disorder).
+Diagnostic Criteria 698.4 (L98.1)
+
+A.
+Recurrent skin picking resulting in skin lesions.
+B.
+Repeated attempts to decrease or stop skin picking.
+C.
+The skin picking causes clinically significant distress or impairment in social, occupa- tional, or other important areas of functioning.
+D.
+The skin picking is not attributable to the physiological effects of a substance (e.g., co- caine) or another medical condition (e.g., scabies).
+E.
+The skin picking is not better explained by symptoms of another mental disorder (e.g., delusions or tactile hallucinations in a psychotic disorder, attempts to improve a per- ceived detect or flaw in appearance in body dysmorphic disorder, stereotypies in ste- reotypic movement disorder, or intention to harm oneself in nonsuicidal self-injury).
+The essential feature of excoriation (skin-picking) disorder is recurrent picking at one’s own skin (Criterion A).
+The most commonly picked sites are the face, arms, and hands, but many individuals pick from multiple body sites.
+Individuals may pick at healthy skin, at minor skin irregularities, at lesions such as pimples or calluses, or at scabs from previous picking.
+Most individuals pick with their fingernails, although many use tweezers, pins, or other objects.
+In addition to skin picking, there may be skin rubbing, squeezing, lancing, and biting.
+Individuals with excoriation disorder often spend significant amounts of time on their picking behavior, sometimes several hours per day, and such skin picking may endure for months or years.
+Criterion A requires that skin picking lead to skin lesions, al- though individuals with this disorder often attempt to conceal or camouﬂage such lesions (e.g., with makeup or clothing).
+Individuals with excoriation disorder have made repeated attempts to decrease or stop skin picking (Criterion B).
+ment in social, occupational, or other important areas of functioning.
+The term distress in- cludes negative affects that may be experienced by individuals with skin picking, such as feeling a loss of control, embarrassment, and shame.
+Significant impairment may occur in several different areas of functioning (e.g., social, occupational, academic, and leisure), in part because of avoidance of social situations.
+Skin picking may be accompanied by a range of behaviors or rituals involving skin or scabs.
+Thus, individuals may search for a particular kind of scab to pull, and they may examine, play with, or mouth or swallow the skin after it has been pulled.
+Skin picking may also be pre- ceded or accompanied by various emotional states.
+Skin picking may be triggered by feelings of anxiety or boredom, may be preceded by an increasing sense of tension (either immedi- ately before picking the skin or when attempting to resist the urge to pick), and may lead to gratification, pleasure, or a sense of relief when the skin or scab has been picked.
+Some indi- viduals report picking in response to a minor skin irregularity or to relieve an uncomfortable bodily sensation.
+Pain is not routinely reported to accompany skin picking.
+Some individuals engage in skin picking that is more focused (i.e., with preceding tension and subsequent re- lief), whereas others engage in more automatic picking (i.e., when skin picking occurs with- out preceding tension and without full awareness), and many have a mix of both behavioral styles.
+Skin picking does not usually occur in the presence of other individuals, except im- mediate family members.
+Some individuals report picking the skin of others.
+In the general population, the lifetime prevalence for excoriation disorder in adults is 1.4% or somewhat higher.
+Three-quarters or more of individuals with the disorder are female.
+Although individuals with excoriation disorder may present at various ages, the skin pick- ing most often has onset during adolescence, commonly coinciding with or following the onset of puberty.
+The disorder frequently begins with a dermatological condition, such as acne.
+Sites of skin picking may vary over time.
+The usual course is chronic, with some waxing and waning if untreated.
+Most individuals with excoriation disorder admit to skin picking; therefore, dermato- pathological diagnosis is rarely required.
+However, the disorder may have characteristic features on histopathology.
+Excoriation disorder is associated with distress as well as with social and occupational im- pairment.
+The majority of individuals with this condition spend at least 1 hour per day picking, thinking about picking, and resisting urges to pick.
+Many individuals report avoiding social or entertainment events as well as going out in public.
+A majority of indi- viduals with the disorder also report experiencing work interference from skin picking on at least a daily or weekly basis.
+A significant proportion of students with excoriation disor- der report having missed school, having experienced difficulties managing responsibilities at school, or having had difficulties studying because of skin picking.
+Medical complica- tions of skin picking include tissue damage, scarring, and infection and can be life-threaten- ing.
+Rarely, synovitis of the wrists due to chronic picking has been reported.
+Skin picking often results in significant tissue damage and scarring.
+Skin picking may occur in response to a delusion (i.e., parasitosis) or tactile hallucination (i.e., formication) in a psychotic disorder.
+Excessive washing compulsions in response to contamination obsessions in individuals with 0CD may lead to skin lesions, and skin picking may occur in individuals with body dysmorphic disorder who pick their skin solely because of appearance concerns; in such cases, excoriation disorder should not be diagnosed.
+The description of body-focused repetitive behavior disorder in other spec- meet diagnostic criteria for excoriation disorder.
+For example, individuals with the neurogenetic condition Prader-Willi syndrome may have early onset of skin picking, and their symptoms may meet criteria for stereotypic movement disorder.
+While tics in individuals with Tourette’s disorder may lead to self- injury, the behavior is not tic-like in excoriation disorder.
+Somatic symptom and related disorders.
+Excoriation disorder is not diagnosed if the skin lesion is primarily attributable to deceptive behaviors in factitious disorder.
+Other disorders.
+Excoriation disorder is not diagnosed if the skin picking is primarily attributable to the intention to harm oneself that is characteristic of nonsuicidal self-injury.
+Other medical conditions.
+Excoriation disorder is not diagnosed if the skin picking is primarily attributable to another medical condition.
+For example, scabies is a dermatolog- ical condition invariably associated with severe itching and scratching.
+However, excori- condition.
+For example, acne may lead to some scratching and picking, which may also be associated with comorbid excoriation disorder.
+The differentiation between these two clinical situations (acne with some scratching and picking vs.
+acne with comorbid excori- ation disorder) requires an assessment of the extent to which the individual’s skin picking has become independent of the underlying dermatological condition.
+Substance/medication-induced disorders.
+Skin-picking symptoms may also be induced by certain substances (e.g., cocaine), in which case excoriation disorder should not be di- agnosed.
+If such skin picking is clinically significant, then a diagnosis of substance/med- ication-induced obsessive-compulsive and related disorder should be considered.
+Excoriation disorder is often accompanied by other mental disorders.
+Such disorders in- clude OCD and trichotillomania (hair-pulling disorder), as well as major depressive dis- order.
+Repetitive body-focused symptoms other than skin picking and hair pulling (e.g., nail biting) occur in many individuals with excoriation disorder and may deserve an ad- ditional diagnosis of other specified obsessive-compulsive and related disorder (i.e., body-focused repetitive behavior disorder).
+A.
+Obsessions, compulsions.
+skin picking, hair pulling, other body-tocused repetitive be- haviors, or other symptoms characteristic of the obsessive-compulsive and related dis- orders predominate in the clinical picture.
+B.
+There is evidence from the history, physical examination, or laboratory findings of both (1) and (2): 1.
+The symptoms in Criterion A developed during or soon after substance intoxication or withdrawal or after exposure to a medication.
+2.
+The involved substance/medication is capable of producing the symptoms in Crite- rion A.
+C.
+The disturbance is not better explained by an obsessive-compulsive and related disor- der that is not substance/medication-induced.
+Such evidence of an independent ob- sessive-compulsive and related disorder could include the following:
+
+The symptoms precede the onset of the substance/medication use; the symptoms persist for a substantial period of time (e.g., about 1 month) after the cessation of acute withdrawal or severe intoxication; or there is other evidence suggesting the exis- tence of an independent non-substance/medication-induced obsessive-compul- sive and related disorder (e.g., a history of recurrent non-substance/medication- related episodes).
+D.
+The disturbance does not occur exclusively during the course of a delirium.
+E.
+The disturbance causes clinically significant distress or impairment in social, occupa- tional, or other important areas of functioning.
+Note: This diagnosis should be made in addition to a diagnosis of substance intoxication or substance withdrawal only when the symptoms in Criterion A predominate in the clinical picture and are sufficiently severe to warrant clinical attention.
+Coding note: The lCD-Q-CM and ICD-10-CM codes for the [specific substance/medica- tion]-induced obsessive-compulsive and related disorders are indicated in the table below.
+Note that the |CD-10-CM code depends on whether or not there is a comorbid substance use disorder present for the same class of substance.
+If a mild substance use disorder is comorbid with the substance-induced obsessive-compulsive and related disorder, the 4th position character is “1’ and the clinician should record “mild [substance] use disorder" before the substance-induced obsessive-compulsive and related disorder (e.g., “mild co- caine use disorder with cocaine-induced obsessive-compulsive and related disorder").
+It a moderate or severe substance use disorder is comorbid with the substance-induced ob- sessive-compulsive and related disorder, the 4th position character is ‘,"2 and the clinician should record “moderate [substance] use disorder” or “severe [substance] Use disorder," depending on the severity of the comorbid substance use disorder.
+If there is no comorbid substance use disorder (e.g., after a one—time heavy use of the substance), then the 4th position character is “9,” and the clinician should record only the substance-induced ob- sessive-oompulsive and related disorder.
+The substance/ medication-induced ob- sessive-compulsive and related disorder diagnosis should be made in addition to a diagnosis of substance intoxication only when the symptoms in Criterion A predominate in the clinical picture and are sufficiently severe to warrant independent clinical attention
+
+Obsessions, compulsions, hair pulling, skin picking, or other body-focused repetitive be- haviors can occur in association with intoxication with the following classes of substances: stimulants (including cocaine) and other (or unknown) substances.
+Heavy metals and tox- ins may also cause obsessive-compulsive and related disorder symptoms.
+Laboratory as- sessments (e.g., urine toxicology) may be useful to measure substance intoxication as part of an assessment for obsessive-compulsive and related disorders.
+In the general population, the very limited data that are available indicate that substance- induced obsessive-compulsive and related disorder is very rare.
+Substance intoxication.
+Obsessive-compulsive and related disorder symptoms may oc~ cur in substance intoxication.
+The diagnosis of the substance-specific intoxication will usu- ally suffice to categorize the symptom presentation.
+A diagnosis of an obsessive-compulsive and related disorder should be made in addition to substance intoxication when the symp- toms are judged to be in excess of those usually associated with intoxication and are suf- ficiently severe to warrant independent clinical attention.
+Obsessive-compulsive and related disorder (i.e., not induced by a substance).
+Sub- stance/ medication-induced obsessive-compulsive and related disorder is judged to be etiologically related to the substance/medication.
+Substance/medication-induced obses- sive-compulsive and related disorder is distinguished from a primary obsessive-compul- sive and related disorder by considering the onset, course, and other factors with respect to substances/ medications.
+For drugs of abuse, there must be evidence from the history, physical examination, or laboratory findings for use or intoxication.
+Substance/medica— tion-induced obsessive-compulsive and related disorder arises only in association with in- toxication, whereas a primary obsessive-compulsive and related disorder may precede the onset of substance/medication use.
+The presence of features that are atypical of a primary obsessive-compulsive and related disorder, such as atypical age at onset of symptoms, may suggest a substance-induced etiology.
+A primary obsessive-compulsive and related disorder diagnosis is warranted if the symptoms persist for a substantial period of time (about 1 month or longer) after the end of the substance intoxication or the individual has a history of an obsessive-compulsive and related disorder.
+Obsessive-compulsive and related disorder due to another medical condition.
+preoccupations with appearance, hoarding, skin picking, hair pulling, other body-focused repetitive behaviors, or other symptoms characteristic of obsessive-compulsive and related disorder predominate in the clinical picture.
+B.
+There is evidence from the history, physical examination, or laboratory findings that the disturbance is the direct pathophysiological consequence of another medical condition.
+C.
+The disturbance is not better explained by another mental disorder.
+Obsessive-Compulsive and Related Disorder Due to Another Medical Condition 261
+
+D.
+The disturbance does not occur exclusively during the course of a delirium.
+E.
+The disturbance causes clinically significant distress or impairment in social, occupa- tional, or other important areas of functioning.
+Specify it:
+
+With obsessive-compulsive disorder—like symptoms: It obsessive-compulsive dis- order—like symptoms predominate in the clinical presentation.
+With skin-picking symptoms: It skin picking predominates in the clinical presenta- tion.
+Symptoms can include prominent obsessions, compulsions, preoccu- pations with appearance, hoarding, hair pulling, skin picking, or other body-focused repetitive behaviors (Criterion A).
+The judgment that the symptoms are best explained by the associated medical condition must be based on evidence from the history, physical ex- amination, or laboratory findings (Criterion B).
+Additionally, it must be judged that the symptoms are not better explained by another mental disorder (Criterion C).
+The diagno- sis is not made if the obsessive-compulsive and related symptoms occur only during the course of a delirium (Criterion D).
+The obsessive—compulsive and related symptoms must cause clinically significant distress or impairment in social, occupational, or other impor- tant areas of functioning (Criterion E).
+In determining whether the obsessive-compulsive and related symptoms are attribut— able to another medical condition, a relevant medical condition must be present.
+Further- more, it must be established that obsessive-compulsive and related symptoms can be etiologically related to the medical condition through a pathophysiological mechanism and that this best explains the symptoms in the individual.
+These symptoms cause clinically significant distress or impairment in social, occupational, or other important areas of functioning and are not better explained by trichotillomania (hair-pulling disorder), excoriation (skin- picking) disorder.
+stereotypic movement disorder, or nonsuicidal self-injury.
+4.
+Obsessional iealousy: This is characterized by nondelusional preoccupation with a partner’s perceived infidelity.
+The preoccupations may lead to repetitive behaviors or mental acts in response to the infidelity concerns; they cause clinically significant dis- tress or impairment in social, occupational, or other important areas of functioning; and they are not better explained by another mental disorder such as delusional disorder, jealous type, or paranoid personality disorder.
+5.
+Sensory symptoms include altered, reduced, or absent skin sensation, vision, or hearing.
+Episodes of abnor- mal generalized limb shaking with apparent impaired or loss of consciousness may resem- ble epileptic seizures (also called psychogenic or non-epileptic seizures).
+There may be episodes of unresponsiveness resembling syncope or coma.
+Other symptoms include re- duced or absent speech volume (dysphonia/aphonia), altered articulation (dysarthria), a sensation of a lump in the throat (globus), and diplopia.
+Pica can be associated with trichotillomania (hair— pulling disorder) and excoriation (skin-picking) disorder.
+In comorbid presentations, the hair or skin is typically ingested.
+Pica can also be associated with avoidant/ restrictive food intake disorder, particularly in individuals with a strong sensory component to their pre- sentation.
+Some individ- uals evidence a yellowing of the skin associated with hypercarotenemia.
+As may be seen in individuals with bulimia nervosa, individuals with anorexia nervosa who self-induce vomiting may have hypertrophy of the salivary glands, particularly the parotid glands, as well as dental enamel erosion.
+Some individuals may have scars or calluses on the dorsal surface of the hand from repeated contact with the teeth while inducing vomiting.
+The latter may be determined by asking whether nightmares were a problem before onset of the other disorder and whether they continued after other symptoms had remitted.
+Relationshlp to International Ciassification of
+
+The International Classification of Sleep Disorders, 2nd Edition (ICSD-Z), presents similar di- agnostic criteria for nightmare disorder.
+Diagnostic Criteria 327.42 (647.52)
+
+A.
+Repeated episodes of arousal during sleep associated with vocalization and/or com- plex motor behaviors.
+B.
+A number of neurobiological markers (e.g., lower heart rate and skin conductance reactivity; reduced basal cortisol reactivity; abnormalities in the pre- frontal cortex and amygdala) have been associated with oppositional defiant disorder.
+However, the vast majority of studies have not separated children with oppositional de- fiant disorder from those with conduct disorder.
+Reduced autonomic fear conditioning, particularly low skin conductance, is also well documented.
+However, these psychophysiological find- ings are not diagnostic of the disorder.
+Craving is queried by asking if there has ever been a time when they had such strong urges to take the drug that they could not think of anything else.
+Current craving is of- ten used as a treatment outcome measure because it may be a signal of impending relapse.
+Social impairment is the second grouping of criteria (Criteria 5—7).
+Recurrent substance use may result in a failure to fulfill major role obligations at work, school, or home (Crite- rion 5).
+The individual may continue substance use despite having persistent or recurrent social or interpersonal problems caused or exacerbated by the effects of the substance (Cri- terion 6).
+Important social, occupational, or recreational activities may be given up or re- duced because of substance use (Criterion 7).
+The individual may withdraw from family activities and hobbies in order to use the substance.
+Risky use of the substance is the third grouping of criteria (Criteria 8—9).
+This may take the form of recurrent substance use in situations in which it is physically hazardous (Cri- terion 8).
+The individual may continue substance use despite knowledge of having a per- sistent or recurrent physical or psychological problem that is likely to have been caused or exacerbated by the substance (Criterion 9).
+The key issue in evaluating this criterion is not the existence of the problem, but rather the individual’s failure to abstain from using the substance despite the difficulty it is causing.
+Pharmacological criteria are the final grouping (Criteria 10 and 11).
+Tolerance (Crite- rion 10) is signaled by requiring a markedly increased dose of the substance to achieve the desired effect or a markedly reduced effect when the usual dose is consumed.
+Among the low-risk phenotypes are the acute alcohol-related skin ﬂush (seen most prominently in
+
+Asians).
+High vulnerability is associated with preexisting schizophrenia or bipolar disor- der, as well as impulsivity (producing enhanced rates of all substance use disorders and gambling disorder), and a high risk specifically for alcohol use disorder is associated with a low level of response (low sensitivity) to alcohol.
+A number of gene variations may ac- count for low response to alcohol or modulate the dopamine reward systems; it is impor- tant to note, however, that any one gene variation is likely to explain only 1%—2% of the risk for these disorders.
+Course modifiers.
+Cardiovascular and neurological tox- icities (e.g., seizures, dystonias, dyskinesias, catalepsy, hypothermia or hyperthermia) may result from intoxication with phencyclidine.
+Functional Consequences of Phencyclidine Intoxication
+
+Phencyclidine intoxication produces extensive cardiovascular and neurological (e.g., sei- zures, dystonias, dyskinesias, catalepsy, hypothermia or hyperthermia) toxicity.
+In particular, in the absence of intact reality testing (i.e., without insight into any percep- tual abnormalities), an additional diagnosis of phencyclidine-induced psychotic disorder should be considered.
+Other substance intoxication.
+Phencyclidine intoxication should be differentiated from intoxication due to other substances, including other hallucinogens; amphetamine, co- caine, or other stimulants; and anticholinergics, as well as withdrawal from benzodiaze- pines.
+Nystagmus and bizarre and violent behavior may distinguish intoxication due to phencyclidine from that due to other substances.
+Toxicological tests may be useful in mak- ing this distinction, since phencyclidine is detectable in urine for up to 8 days after use.
+However, there is a weak correlation between quantitative toxicology levels of phencycli- dine and clinical presentation that diminishes the utility of the laboratory findings for pa- tient management.
+Other conditions.
+When these veins become unusable, individuals often inject directly into their subcutaneous tissue ("skin-popping"), resulting in cellulit‘is, abscesses, and circular-appearing scars from healed skin lesions.
+Tuberculosis is a particularly serious problem among individuals who use drugs in- travenously, especially those who are dependent on heroin; infection is usually asymptom- atic and evident only by the presence of a positive tuberculin skin test.
+However, many cases of active tuberculosis have been found, especially among those who are infected with HIV.
+Emergency department visits are common for stimulant-re— lated mental disorder symptoms, injury, skin infections, and dental pathology.
+Primary mental disorders.
+Stimulant-induced disorders may resemble primary mental disorders (e.g., major depressive disorder) (for discussion of this differential diagnosis, see ”Stimulant Withdrawal").
+The mental disturbances resulting from the effects of stimulants should be distinguished from the symptoms of schizophrenia; depressive and bipolar dis- orders; generalized anxiety disorder; and panic disorder.
+Phencyclidine intoxication.
+seizures, dyskinesias, dystonias, or come.
+D.
+The signs or symptoms are not attributable to another medical condition and are not better explained by another mental disorder, including intoxication with another sub- stance.
+Specify the specific intoxicant (i.e., amphetamine-type substance, cocaine, or other stimulant).
+These be- havioral and psychological changes are accompanied by two or more of the following signs and symptoms that develop during or shortly after stimulant use: tachycardia or bra- nausea or vomiting; evidence of weight loss; psychomotor agitation or retardation; mus- cular weakness, respiratory depression, chest pain, or cardiac arrhythmias; and confu- sion, seizures, dyskinesias, dystonias, or coma (Criterion C).
+Intoxication, either acute or chronic, is often associated with impaired social or occupational functioning.
+Serious medical conditions, such as lung and other cancers, cardiac and pulmonary disease, perinatal problems, cough, shortness of breath, and accelerated skin aging, often occur.
+Cigarettes are the most commonly used tobacco product, representing over 90% of to- bacco/nicotine use.
+In the United States, 57% of adults have never been smokers, 22% are former smokers, and 21% are current smokers.
+Approximately 20% of current US.
+smok- ers are nondaily smokers.
+The prevalence of smokeless tobacco use is less than 5%, and the prevalence of tobacco use in pipes and cigars is less than 1%.
+DSM-IV nicotine dependence criteria can be used to estimate the prevalence of tobacco use disorder, but since they are a subset of tobacco use disorder criteria, the prevalence of tobacco use disorder will be somewhat greater.
+Gambling involves risking something of value in the hopes of obtaining something of greater value.
+In many cultures, individuals gamble on games and events, and most do so without experiencing problems.
+However, some individuals develop substantial impair- ment related to their gambling behaviors.
+The essential feature of gambling disorder is persistent and recurrent maladaptive gambling behavior that disrupts personal, family, and / or vocational pursuits (Criterion A).
+Gambling disorder is defined as a cluster of four or more of the symptoms listed in Criterion A occurring at any time in the same 12-month period.
+A pattern of ”chasing one’s losses” may develop, with an urgent need to keep gam- bling (often with the placing of larger bets or the taking of greater risks) to undo a loss or series of losses.
+The individual may abandon his or her gambling strategy and try to win back losses all at once.
+Although many gamblers may ”chase” for short periods of time, it is the frequent, and often long-term, ”chase” that is characteristic of gambling disorder (Criterion A6).
+Individuals may lie to family members, therapists, or others to conceal the extent of involvement with gambling; these instances of deceit may also include, but are not limited to, covering up illegal behaviors such as forgery, fraud, theft, or embez- zlement to obtain money with which to gamble (Criterion A7).
+Individuals may also en- gage in “bailout” behavior, turning to family or others for help with a desperate financial situation that was caused by gambling (Criterion A9).
+Distortions in thinking (e.g., denial, superstitions, a sense of power and control over the outcome of chance events, overconfidence) may be present in individuals with gambling disorder.
+Many individuals with gambling disorder believe that money is both the cause of and the solution to their problems.
+Some individuals with gambling disorder are im- pulsive, competitive, energetic, restless, and easily bored; they may be overly concerned with the approval of others and may be generous to the point of extravagance when win- ning.
+Other individuals with gambling disorder are depressed and lonely, and they may gamble when feeling helpless, guilty, or depressed.
+Up to half of individuals in treatment for gambling disorder have suicidal ideation, and about 17% have attempted suicide.
+Huntington’s disease must also be differentiated from other disorders or conditions associated with chorea, such as Wilson’s disease, drug-induced tardive dyskinesia, Sydenham’s chorea, systemic lupus erythematosus, or senile chorea.
+Rarely, individuals may present with a course similar to that of Huntington’s disease but without positive genetic testing; this is considered to be a Huntington’s disease pheno- copy that results from a variety of potential genetic factors.
+Due to Another Medical Condition
+
+A.
+333.85 (624.01) Tardive Dyskinesia the tongue, lower face and jaw, and extremities (but sometimes involving the pharyngeal, diaphragmatic, or trunk muscles) developing in association with the use of a neuroleptic medication for at least a few months.
+Symptoms may develop after a shorter period of medication use in older persons.
+In some patients, movements of this type may appear after discontinuation, or after change or reduction in dosage, of neuroleptic medications, in which case the condition is called neuroleptic withdrawal—emergent dyskinesia.
+Because withdrawal-emergent dyskinesia is usually time-limited, lasting less than 4—8 weeks, dyskinesia that persists beyond this win- dow is considered to be tardive dyskinesia.
+ex- coriation [skin-picking] disorder).
+The essential feature of nonsuicidal self-injury is that the individual repeatedly inﬂicts shallow, yet painful injuries to the surface of his or her body.
+Most commonly, the purpose is to reduce negative emotions, such as tension, anxiety, and self—reproach, and / or to re- solve an interpersonal difficulty.
+In some cases, the injury is conceived of as a deserved self—punishment.
+The individual will often report an immediate sensation of relief that oc- curs during the process.
+When the behavior occurs frequently, it might be associated with a sense of urgency and craving, the resultant behavioral pattern resembling an addiction.
+The inﬂicted wounds can become deeper and more numerous.
+The injury is most often inﬂicted with a knife, needle, razor, or other sharp object.
+Other methods used include stabbing an area, most often the upper arm, with a needle or sharp, pointed knife; inﬂicting a superficial burn with a lit cigarette end; or burning the skin by repeated rubbing with an eraser.
+Engagement in nonsuicidal self—injury with mul- tiple methods is associated with more severe psychopathology, including engagement in suicide attempts.
+The great majority of individuals Who engage in nonsuicidal self—injury do not seek clinical attention.
+It is not known if this reﬂects frequency of engagement in the disorder, because accurate reporting is seen as stigmatizing, or because the behaviors are experi- enced positively by the individual who engages in them, who is unmotivated to receive treatment.
+Young Children might experiment with these behaviors but not experience re- lief.
+In such cases, youths often report that the procedure is painful or distressing and might then discontinue the practice.
+Excoriation (skin-picking) disorder.
+Excoriation disorder occurs mainly in females and is usually directed to picking at an area of the skin that the individual feels is unsightly or a blemish, usually on the face or the scalp.
+As in nonsuicidal self-injury, the picking is often preceded by an urge and is experienced as pleasurable, even though the individual real- izes that he or she is harming himself or herself.
+It is not associated with the use of any im- plement.
+Highlights of Changes From DSM-IV to DSM-5 ...................
+809
+
+Glossary of Technical Terms ..................................
+817
+
+Glossary of Cultural Concepts of Distress .......................
+New disor- ders include hoarding disorder, excoriation (skin-picking) disorder, substance/medica- tion-induced obsessive-compulsive and related disorder, and obsessive-compulsive and related disorder due to another medical condition.
+The DSM-IV diagnosis of trichotillo- mania is now termed trichotillomania (hair-pulling disorder) and has been moved from a
+
+DSM—IV classification of impulse—control disorders not elsewhere classified to obsessive- compulsive and related disorders in DSM-5.
+The DSM-IV ”with poor insight” specifier for obsessive-compulsive disorder has been refined to allow a distinction between individuals with good or fair insight, poor insight, and "absent insight/delusional” obsessive-compul- sive disorder beliefs (i.e., complete conviction that obsessive-compulsive disorder beliefs are true).
+Analogous "insight” specifiers have been included for body dysmorphic disorder and hoarding disorder.
+A "tic-related" specifier for obsessive-compulsive disorder has also been added, because presence of a comorbid tic disorder may have important clinical im- plications.
+dyskinesia Distortion of voluntary movements with involuntary muscle activity.
+of depression, discontent, and in some cases indifference to the world around them.
+dyssomnias Primary disorders of sleep or wakefulness characterized by INSOMNIA or
+
+HYPERSOMNIA as the major presenting symptom.
+Dyssomnias are disorders of the amount, quality, or timing of sleep.
+Compare with PARASOMNIAS.
+dysthymia Presence, while depressed, of two or more of the following: 1) poor appetite or overeating, 2) insomnia or hypersomnia, 3) low energy or fatigue, 4) low self—esteem, 5) poor concentration or difficulty making decisions, or 6) feelings of hopelessness.
+tactile A hallucination involving the perception of being touched or of something being under one’s skin.
+The most common tactile hallucinations are the sensation
+
+Glossary of Technical Terms 823 of electric shocks and formication (the sensation of something creeping or crawl- ing on or under the skin).
+visual A hallucination involving sight, which may consist of formed images, such as of people, or of unformed images, such as ﬂashes of light.
+Visual hallucinations should be distinguished from ILLUSIONS, which are misperceptions of real external stimuli.
+hostility Persistent or frequent angry feelings; anger or irritability in response to minor slights and insults; mean, nasty, or vengeful behavior.
+Hostility is a facet of the broad personality trait domain ANTAGONISM.
+or problem 333.92 307.47
+
+V15.81 307.46 300.3 301.4 294.8 327.23 292.89 292.84 292.89 292.85 292.89 292.81 305.50 304.00 304.00 621.0
+
+F51.5 291.19
+
+F51.4 647.33
+
+F11.188
+
+F11.288
+
+F11.988
+
+F11.921
+
+F1 1.14
+
+F11.24
+
+F1 1.94
+
+F11.181
+
+F11.281
+
+F11.981
+
+F1 1.182
+
+F11.282
+
+F11.982
+
+F11.122
+
+F11.222
+
+F11.922
+
+F11.129
+
+F1 1.229
+
+F11.929
+
+F11.121
+
+F11.221
+
+F11.921
+
+F11.10
+
+Nonadherence to medical treatment
+
+Obsessive-compulsive and related disorder due to another
+
+Opioid intoxication, With perceptual disturbances
+
+Opioid intoxication, Without perceptual disturbances
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM and ICD-10-CM)
+
+ICD-9-CM ICD-10-CM Disorder, condition, or problem 292.0 292.0 313.81 995.20 995.20 995.20
+
+V62.83
+
+V65.49
+
+V62.83
+
+V61.21
+
+V61.21
+
+V15.42
+
+V62.83
+
+V61.22
+
+V61.21
+
+V61.21
+
+V15.41
+
+V62.83
+
+V61.22
+
+V61.21
+
+V61.21
+
+V15.42
+
+V62.83
+
+V61.22
+
+T50.905A
+
+T50.905D 269.82 269.81 269.021 269.011 269.010 269.020 262.812 269.021 269.011 269.010 269.020 262.810 269.021 269.011 269.010 269.020 262.811 269.021 269.011
+
+Other adverse effect of medication
+
+Other circumstances related to adult abuse by nonspouse or nonpartner
+
+Encounter for mental health services for victim of nonspousal
+
+Other circumstances related to child neglect
+
+Encounter for mental health services for perpetrator of parental
+
+Encounter for mental health services for victim of child neglect by
+
+Encounter for mental health services for victim of nonparental
+
+Personal history (past history) of neglect in childhood
+
+Other circumstances related to child physical abuse
+
+Encounter for mental health services for perpetrator of parental
+
+Encounter for mental health services for victim of child abuse by
+
+Encounter for mental health services for victim of nonparental
+
+Personal history (past history) of physical abuse in childhood
+
+Other circumstances related to child psychological abuse
+
+Encounter for mental health services for perpetrator of parental
+
+Encounter for mental health services for victim of child
+
+Encounter for mental health services for Victim of nonparental
+
+Personal history (past history) of psychological abuse in childhood
+
+Other circumstances related to child sexual abuse
+
+Encounter for mental health services for perpetrator of parental
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM and |CD-10-CM) 853
+
+ICD-9-CM |CD-10-CM Disorder, condition, or problem
+
+V61.21
+
+V61.21
+
+V15.41
+
+V61.12
+
+V61.11
+
+V15.42
+
+V61.12
+
+V61.11
+
+V15.42
+
+V61.12
+
+V61.11
+
+V15.41
+
+V61.12
+
+V61.11
+
+V15.41 292.89 292.84 292.84 269.010 269.020 269.12 269.11 291.411 269.12 269.11 291.412 269.12 269.11 291.410 269.12 269.81 291.410 271.9
+
+F16.180
+
+F16.280
+
+F16.980
+
+Encounter for mental health services for victim of child sexual
+
+Encounter for mental health services for victim of nonparental
+
+Personal history (past history) of sexual abuse in childhood
+
+Other circumstances related to spouse or partner abuse, Psychological
+
+Encounter for mental health services for perpetrator of spouse or
+
+Encounter for mental health services for victim of spouse or
+
+Personal history (past history) of spouse or partner
+
+Other circumstances related to spouse or partner neglect
+
+Encounter for mental health services for perpetrator of spouse or
+
+Encounter for mental health services for victim of spouse or
+
+Personal history (past history) of spouse or partner neglect
+
+Other circumstances related to spouse or partner violence, Physical
+
+Encounter for mental health services for perpetrator of spouse or partner violence, Physical
+
+Encounter for mental health services for victim of spouse or partner violence, Physical
+
+Personal history (past history) of spouse or partner violence,
+
+Other circumstances related to spouse or partner violence, Sexual
+
+Encounter for mental health services for perpetrator of spouse or partner violence, Sexual
+
+Encounter for mental health services for victim of spouse or partner violence, Sexual
+
+Personal history (past history) of spouse or partner violence, 854 Alphabetical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM and |CD-10-CM)
+
+ICD-9-CM lCD-10-CM Disorder, condition, or problem 292.9 292.89 292.81 305.30 304.50 304.50 333.99 332.1
+
+V15.49
+
+V15.89
+
+V62.89 300.09 314.01 296.89 780.09 312.89 300.15 787.60 788.39 307.59 302.6 780.54 780.52 300.9 294.8 315.8 300.3 302.89 301.89 298.8 302.79
+
+F16.159
+
+F16.259
+
+F16.959
+
+F16.129
+
+F16.229
+
+F16.929
+
+F16.121
+
+F16.221
+
+F16.921 625.79 621.19 291.49 291.89 256.9 265.8
+
+F91.8
+
+N39.498 647.19 647.09
+
+Other personal history of psychological trauma
+
+Other problem related to employment
+
+Other problem related to psychosocial circumstances
+
+Other specified disruptive, impulse-control, and conduct disorder
+
+Other specified mental disorder due to another medical condition
+
+Alphabetical Listing of DSM—5 Diagnoses and Codes (lCD-9-CM and |CD-10-CM) 855 |CD-9-CM ICD—10-CM Disorder, condition, or problem 780.59 300.89 307.20 309.89 292.89 292.84 292.84 292.82 292.89 292.89 292.9 292.89 292.85 647.8
+
+F19.180
+
+F19.280
+
+F19.980
+
+F19.14
+
+F19.921
+
+F19.17
+
+F19.188
+
+F19.288
+
+F19.988
+
+F19.188
+
+F19.288
+
+F19.988
+
+F19.159
+
+F19.259
+
+F19.959
+
+F19.181
+
+F19.281
+
+F19.981
+
+F19.182
+
+F19.282
+
+F19.982 856 Alphabetical Listing of DSM-5 Diagnoses and Codes (|CD-9—CM and |CD-10-CM)
+
+ICD-9-CM ICD-10-CM Disorder, condition, or problem 292.89 Other (or unknown) substance intoxication
+
+F19.129 With mild use disorder
+
+F19.229 With moderate or severe use disorder
+
+F19.929 Without use disorder 292.81 Other (or unknown) substance intoxication delirium
+
+F19.121 With mild use disorder
+
+F19.221 With moderate or severe use disorder
+
+F19.921 Without use disorder 305.90 F19.10 Mild 304.90 F1920 Moderate 304.90 F1920 Severe 292.0 F19.239 Other (or unknown) substance withdrawal 292.0 F19.231 Other (or unknown) substance withdrawal delirium 305.70 F15.10 Mild 304.40 F15.20 Moderate 304.40 F15.20 Severe 278.00 E669 Overweight or obesity 300.01 F41.0 Panic disorder 301.0 F60.0 Paranoid personality disorder
+
+V61.20 262.820 Parent-child relational problem 302.2 F65.4 Pedophilic disorder 307.22 F95.1 Persistent (chronic) motor or vocal tic disorder 300.4 F341 Persistent depressive disorder (dysthymia)
+
+V6222 291.82 Personal history of military deployment
+
+V1559 291.5 Personal history of self-harm 310.1 F07.0 Personality change due to another medical condition
+
+V62.89 260.0 Phase of life problem 292.89 Phencyclidine-induced anxiety disorder
+
+F16.180 With mild use disorder
+
+F16.280 With moderate or severe use disorder
+
+F16.980 Without use disorder 292.84 Phencyclidine-induced bipolar and related disorder
+
+F16.14 With mild use disorder
+
+F16.24 With moderate or severe use disorder 292.84 Phencyclidine-induced depressive disorder
+
+F16.14 With mild use disorder
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (ICD-9-CM and |CD-10-CM) 857 lCD-9-CM |CD-10-CM Disorder, condition, or problem 292.9 Phencyclidine-induced psychotic disorder
+
+F16.159 With mild use disorder
+
+F16.259 With moderate or severe use disorder
+
+F16.959 Without use disorder 292.89 Phencyclidine intoxication
+
+F16.129 With mild use disorder
+
+F16.229 With moderate or severe use disorder
+
+F16.929 Without use disorder 292.81 Phencyclidine intoxication delirium
+
+F16.121 With mild use disorder
+
+F16.221 With moderate or severe use disorder
+
+F16.921 Without use disorder 305.90 F1610 Mild 304.60 F1620 Moderate 304.60 F1620 Severe 307.52 Pica 309.81 F43.10 Posttraumatic stress disorder 302.75 F52.4 Premature (early) ejaculation 625.4 N943 Premenstrual dysphoric disorder
+
+V62.21 256.82 Problem related to current military deployment status
+
+V69.9 272.9 Problem related to lifestyle
+
+V60.3 260.2 Problem related to living alone
+
+V60.6 259.3 Problem related to living in a residential institution
+
+V61.5 264.1 Problems related to multiparity
+
+V62.5 265.3 Problems related to other legal circumstances
+
+V62.5 265.2 Problems related to release from prison
+
+V61.7 264.0 Problems related to unwanted pregnancy 307.21 F95.0 Provisional tic disorder
+
+Psychotic disorder due to another medical condition 293.82 F060 With hallucinations 312.33 F63.1 Pyromania 327.42 647.52 Rapid eye movement sleep behavior disorder 313.89 F94.1 Reactive attachment disorder
+
+V61.10 263.0 Relationship distress with spouse or intimate partner
+
+V62.89 265.8 Religious or spiritual problem 333.94 625.81 Restless legs syndrome 307.53 F9821 Rumination disorder 858 Alphabetical Listing of DSM-5 Diagnoses and Codes (lCD-9-CM and lCD-10—CM) |CD-9-CM |CD-10-CM Disorder, condition, or problem 295.70 295.70 301.20 295.90 295.40 301.22 292.89 292.84 292.84 292.82 292.89 292.9 292.89 292.85 292.89
+
+F13.180
+
+F13.280
+
+F13.980
+
+F13.14
+
+F13.921
+
+F13.14
+
+F13.288
+
+F13.988
+
+F13.159
+
+F13.259
+
+F13.959
+
+F13.181
+
+F13.281
+
+F13.981
+
+F13.182
+
+F13.282
+
+F13.982
+
+F13.129
+
+F13.229
+
+F13.929
+
+Sedative-, hypnotic-, or anxiolytic-induced anxiety disorder
+
+Sedative-, hypnotic-, or anxiolytic-induced bipolar and related
+
+Sedative-, hypnotic-, or anxiolytic-induced delirium
+
+Sedative-, hypnotic-, or anxiolytic-induced depressive disorder
+
+Sedative-, hypnotic-, or anxiolytic-induced major neurocognitive
+
+Sedative-, hypnotic-, or anxiolytic-induced mild neurocognitive
+
+Sedative-, hypnotic-, or anxiolytic-induced psychotic disorder
+
+Sedative-, hypnotic-, or anxiolytic-induced sexual dysfunction
+
+Sedative-, hypnotic-, or anxiolytic-induced sleep disorder
+
+Sedative, hypnotic, or anxiolytic intoxication
+
+Alphabetical Listing of DSM—5 Diagnoses and Codes (|CD-9—CM and |CD-10-CM) 859 lCD-9—CM ICD-10-CM Disorder, condition, or problem 292.81 Sedative, hypnotic, or anxiolytic intoxication delirium
+
+F13.121 With mild use disorder
+
+F13.221 With moderate or severe use disorder
+
+F13.921 Without use disorder
+
+Sedative, hypnotic, or anxiolytic use disorder 305.40 F13.10 Mild 304.10 F1320 Moderate 304.10 F13.20 Severe 292.0 Sedative, hypnotic, or anxiolytic withdrawal
+
+F13.232 With perceptual disturbances
+
+F13.239 Without perceptual disturbances 292.0 F13.231 Sedative, hypnotic, or anxiolytic withdrawal delirium 312.23 F940 Selective mutism 309.21 F930 Separation anxiety disorder
+
+V65.49 270.9 Sex counseling 302.83 F6551 Sexual masochism disorder 302.84 F6552 Sexual sadism disorder
+
+V61.8 262.891 Sibling relational problem 327.26 647.36 Comorbid sleep-related hypoventilation 327.25 647.35 Congenital central alveolar hypoventilation 327.24 647.34 Idiopathic hypoventilation 300.23 F4010 Social anxiety disorder (social phobia)
+
+V62.4 260.4 Social exclusion or rejection 315.39 F8089 Social (pragmatic) communication disorder 300.82 F451 Somatic symptom disorder 315.1 F81.2 With impairment in mathematics 315.00 F81.0 With impairment in reading 315.2 F8181 With impairment in written expression 300.29 F40.218 Animal 300.29 Blood-injection-injury
+
+F40.230 Fear of blood
+
+F40.231 Fear of injections and transfusions
+
+F40.233 Fear of injury
+
+F40.232 Fear of other medical care 300.29 F40.228 Natural environment 300.29 F40.298 Other 300.29 F40.248 Situational 315.39 F800 Speech sound disorder
+
+Spouse or partner abuse, Psychological, Confirmed 995.82 T74.31XA Initial encounter 995.82 T74.31XD Subsequent encounter
+
+Alphabetical Listing of DSM-S Diagnoses and Codes (|CD-9-CM and |CD-10-CM) lCD-9-CM |CD-10-CM Disorder, condition, or problem 995.82 995.82 995.85 995.85 995.85 995.85 995.81 995.81 995.81 995.81 995.83 995.83 995.83 995.83 307.3
+
+T76.31XA
+
+T76.31XD
+
+T74.01XA
+
+T74.01XD
+
+T76.01XA
+
+T76.01XD
+
+T74.11XA
+
+T74.11XD
+
+T76.11XA
+
+T76.11XD
+
+T74.21XA
+
+T74.21XD
+
+T76.21XA
+
+T76.21XD
+
+Spouse or partner abuse, Psychological, Suspected
+
+Spouse or partner neglect, Confirmed
+
+Spouse or partner neglect, Suspected
+
+Spouse or partner violence, Physical, Confirmed
+
+Spouse or partner violence, Physical, Suspected
+
+Spouse or partner violence, Sexual, Confirmed
+
+Spouse or partner violence, Sexual, Suspected
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (lCD-9-CM and |CD-10-CM) 861 |CD-9-CM ICD-10-CM Disorder, condition, or problem 333.99 625.71 Tardive akathisia 333.85 624.01 Tardive dyskinesia 333.72 624.09 Tardive dystonia
+
+V62.4 2605 Target of (perceived) adverse discrimination or persecution 292.85 Tobacco—induced sleep disorder
+
+F17.208 With moderate or severe use disorder 305.1 272.0 Mild 305.1 F17.200 Moderate 305.1 F17.200 Severe 292.0 F17.203 Tobacco withdrawal 307.23 F952 Tourette’s disorder 312.39 F632 Trichotillomania (hair-pulling disorder)
+
+V639 275.3 Unavailability or inaccessibility of health care facilities
+
+V63.8 275.4 Unavailability or inaccessibility of other helping agencies
+
+V62.82 263.4 Uncomplicated bereavement 291.9 F10.99 Unspecified alcohol-related disorder 300.00 F41.9 Unspecified anxiety disorder 314.01 F90.9 Unspecified attention-deficit/hyperactivity disorder 296.80 F319 Unspecified bipolar and related disorder 292.9 F1599 Unspecified caffeine-related disorder 292.9 F12.99 Unspecified cannabis-related disorder 293.89 F061 Unspecified catatonia (codefirst 781.99 [R29.818] other symptoms 307.9 F809 Unspecified communication disorder 780.09 R41.0 Unspecified delirium 312.9 F919 Unspecified disruptive, impulse-control, and conduct disorder 300.15 F449 Unspecified dissociative disorder 787.60 R159 With fecal symptoms 788.30 R32 With urinary symptoms 307.50 F50.9 Unspecified feeding or eating disorder 302.6 F649 Unspecified gender dysphoria 292.9 F1699 Unspecified hallucinogen-related disorder
+
+V60.9 259.9 Unspecified housing or economic problem 780.54 647.10 Unspecified hypersomnolence disorder 292.9 F1899 Unspecified inhalant—related disorder 780.52 647.00 Unspecified insomnia disorder 300.9 F99 Unspecified mental disorder 294.9 F09 Unspecified mental disorder due to another medical condition 799.59 R419 Unspecified neurocognitive disorder
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (ICD-9-CM and ICD-10-CM) |CD-9-CM ICD-10-CM Disorder, condition, or problem 315.9 300.3 292.9 292.9 302.9 301.9 292.9
+
+V62.9
+
+V62.9 298.9 292.9 302.70 780.59 300.82 292.9 307.20 292.9 309.9
+
+V61.8
+
+V62.89
+
+V62.89 302.82
+
+V40.31
+
+F1 1.99
+
+F19.99
+
+F16.99 260.9 265.9 647.9
+
+F17.209 262.29 265.4 265.4 291.83
+
+Unspecified problem related to social environment
+
+Unspecified problem related to unspecified psychosocial
+
+Unspecified sedative-, hypnotic-, or anxiolytic-related disorder
+
+Victim of crime
+
+Victim of terrorism or torture
+
+Wandering associated with a mental disorder
+
+ICD-9-CM codes are to be used for coding purposes in the United States through
+
+September 30, 2014.
+Philip Muskin, M.D.
+Joachim Nitschke, M.D.
+Abraham Nussbaurn, M.D.
+Ann Olincy, M.D.
+\
+
+Mark Onslow, Ph.D.
+Sally Ozonoff, Ph.D.
+John R.
+Peteet, M.D.
+Ismene L.
+Petrakis, M.D.
+Christophe M.
+Pfeiffer, M.D.
+Karen Pierce, M.D.
+Belinda Plattner, M.D.
+Franklin Putnam, M.D.
+Stuart F.
+Quan, M.D.
+John Racy, M.D.
+Phillip Resnick, M.D.
+Michele Riba, M.D.
+Ierold Rosenbaum, M.D.
+Stephen Ross, M.D.
+Lawrence Scahill, M.S.N., Ph.D.
+Daniel Schechter, M.D.
+Mary V.
+Seeman, M.D.
+Alessandro Serretti, M.D.
+Iianhua Shen, M.D.
+Ravi Kumar R.
+Singareddy, M.D.
+Ingmar Skoog, M.D., Ph.D.
+Gary Small, M.D.
+Paul Soloff, M.D.
+Christina Stadler, M.D., Ph.D.
+Nada Stotland, M.D.
+Neil Swerdlow, M.D.
+Kim Tillery, Ph.D.
+David Tolin, Ph.D.
+Jayne Trachman, M.D.
+Luke Tsai, M.D.
+Ming T.
+Tsuang, M.D., Ph.D.
+Richard Tuch, M.D.
+Johan Verhulst, M.D.
+B.
+Timothy Walsh, M.D.
+Michael Weissberg, M.D.
+Codehard Weniger, M.D.
+Keith Widaman, Ph.D.
+Thomas Wise, M.D.
+George E.
+Woods, M.D.
+Kimberly A.
+Yonkers, M.D.
+Alexander Young, M.D.
+David Geffen School of Medicine, University of California, Los Angeles
+
+Helen Lavretsky, M.D., Principal Investigator
+
+Jessica Brommelhoff, Ph.D.
+Xavier Cagigas, Ph.D.
+Paul Cemin, Ph.D.
+Linda Ercoli, Ph.D.
+Randall Espinoza, M.D.
+Helen Lavretsky, M.D.
+Jeanne Kim, Ph.D.
+David Merrill, M.D.
+Karen Miller, Ph.D.
+Christopher Nunez, Ph.D.
+Natalie St.
+Joel Baskin, M.D.
+John Black, Ph.D.
+Jeffrey Dodds, Ph.D.
+Gloria Emmett, Ph.D.
+Karma Hudson, M.D.
+Iamylah Jackson, Ph.D., A.B.P.P.
+Lynda Kirkland-Culp, Ph.D., A.B.P.P.
+Heidi Koehler, Ph.D., A.B.P.P.
+Elizabeth Lewis, Psy.D.
+Aashish Parikh, M.D.
+Reed Robinson, Ph.D.
+Iheel Shah, M.D.
+Geetha Shivakumar, M.D.
+Sarah Spain, Ph.D., A.B.P.P.
+Lisa Thoman, Ph.D.
+Lia Thomas, M.D.
+Jamie Zabukovec, Psy.D.
+Mustafa Zaidi, M.D.
+Andrea 2artman, Ph.D.
+Robert Blake, L.M.S.W.
+Evelyn Gibbs, L.M.S.W.
+Michelle King-Thompson, L.M.S.W.
+Jeannie B.
+Clare Gaskins, Ph.D.
+Alice Greenfield, L.C.S.W.
+Liora Hoffman, M.D.

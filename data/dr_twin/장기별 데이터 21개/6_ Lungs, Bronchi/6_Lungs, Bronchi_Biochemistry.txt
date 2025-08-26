@@ -1,0 +1,769 @@
+Hemoglobin structure and function
+
+Hemoglobin is found exclusively in red blood cells (RBC), where its main function is to transport O2 from the lungs to the capillaries of the tissues.
+Hemoglobin A, the major hemoglobin in adults, is composed of four polypeptide chains (two α chains and two β chains) held together by noncovalent interactions (Fig.
+3.3).
+Each chain (subunit) has stretches of αhelical structure and a hydrophobic heme-binding pocket similar to that described for myoglobin.
+However, the tetrameric hemoglobin molecule is structurally and functionally more complex than myoglobin.
+For example, hemoglobin can transport protons (H+) and carbon dioxide (CO2) from the tissues to the lungs and can carry four molecules of O2 from the lungs to the cells of the body.
+Furthermore, the oxygen-binding properties of hemoglobin are regulated by interaction with allosteric effectors (see p.
+29).
+Obtaining O2 from the atmosphere solely by diffusion greatly limits the size of organisms.
+This can be seen in Figure 3.6, which indicates pO2 in the alveoli of the lung and the capillaries of the tissues.
+For example, in the lung, oxygen concentration is high, and hemoglobin becomes virtually saturated (or “loaded”) with O2.
+In contrast, in the peripheral tissues, oxyhemoglobin releases (or “unloads”) much of its O2 for use in the oxidative metabolism of the tissues (Fig.
+3.8).
+b.
+Significance of the sigmoidal oxygen-dissociation curve: The steep slope of the oxygen-dissociation curve over the range of oxygen concentrations that occur between the lungs and the tissues permits hemoglobin to carry and deliver O2 efficiently from sites of high to sites of low pO2.
+A molecule with a hyperbolic oxygen-dissociation curve, such as myoglobin, could not achieve the same degree of O2 release within this range of pO2.
+Source of the protons that lower pH: The concentration of both H+ and
+
+CO2 in the capillaries of metabolically active tissues is higher than that observed in alveolar capillaries of the lungs, where CO2 is released into the expired air.
+This differential pH gradient (that is, lungs having a higher pH and tissues a lower pH) favors the unloading of O2 in the peripheral tissues and the loading of O2 in the lung.
+Thus, the oxygen affinity of the hemoglobin molecule responds to small shifts in pH between the lungs and oxygen-consuming tissues, making hemoglobin a more efficient transporter of O2.
+b.
+Mechanism of the Bohr effect: The Bohr effect reflects the fact that the deoxy form of hemoglobin has a greater affinity for H+ than does oxyhemoglobin.
+This is caused by ionizable groups such as specific histidine side chains that have a higher pKa (see p.
+6) in deoxyhemoglobin than in oxyhemoglobin.
+Therefore, an increase in the concentration of H+ (resulting in a decrease in pH) causes these groups to become protonated (charged) and able to form ionic bonds (salt bridges).
+These bonds preferentially stabilize the deoxy form of hemoglobin, producing a decrease in oxygen affinity.
+2,3-BPG levels in chronic hypoxia or anemia: The concentration of 2,3-BPG in the RBC increases in response to chronic hypoxia, such as that observed in chronic obstructive pulmonary disease (COPD) like emphysema, or at high altitudes, where circulating hemoglobin may have difficulty receiving sufficient O2.
+Intracellular levels of 2,3-BPG are also elevated in chronic anemia, in which fewer than normal RBC are available to supply the body’s oxygen needs.
+Elevated 2,3-BPG levels lower the oxygen affinity of hemoglobin, permitting greater unloading of O2 in the capillaries of tissues (see Fig.
+3.12).
+e.
+In the lungs, CO2 dissociates from the hemoglobin and is released in the breath.
+5.
+CO binding: Carbon monoxide (CO) binds tightly (but reversibly) to the hemoglobin iron, forming carboxyhemoglobin.
+When CO binds to one or more of the four heme sites, hemoglobin shifts to the R conformation, causing the remaining heme sites to bind O2 with high affinity.
+This shifts the oxygen-dissociation curve to the left and changes the normal sigmoidal shape toward a hyperbola.
+As a result, the affected hemoglobin is unable to release O2 to the tissues (Fig.
+3.13).
+[Note: The affinity of hemoglobin for CO is 220 times greater than for O2.
+Basement membranes are thin, sheet-like structures that provide mechanical support for adjacent cells and function as a semipermeable filtration barrier to macromolecules in organs such as the kidney and the lung.
+3.
+Fibril-associated collagens: Types IX and XII bind to the surface of collagen fibrils, linking these fibrils to one another and to other components in the ECM (see Fig.
+4.2).
+B.
+Structure
+
+Unlike most globular proteins that are folded into compact structures, collagen, a fibrous protein, has an elongated, triple-helical structure that is stabilized by interchain hydrogen bonds.
+1.
+Amino acid sequence: Collagen is rich in proline and glycine, both of which are important in the formation of the triple-stranded helix.
+Proline facilitates the formation of the helical conformation of each α chain because its ring structure causes “kinks” in the peptide chain.
+[Note: The presence of proline dictates that the helical conformation of the α chain cannot be an α helix (see p.
+16).] Glycine, the smallest amino acid, is found in every third position of the polypeptide chain.
+It fits into the restricted spaces where the three chains of the helix come together.
+The glycine residues are part of a repeating sequence, −Gly–X–Y–, where X is frequently proline, and Y is often hydroxyproline (but can be hydroxylysine, Fig.
+4.5).
+Thus, most of the α chain can be regarded as a polytripeptide whose sequence can be represented as (−Gly–Pro– Hyp–)333.
+2.
+Hydroxyproline and hydroxylysine: Collagen contains hydroxyproline and hydroxylysine, which are nonstandard amino acids (see p.
+1) not present in most other proteins.
+They result from the hydroxylation of some of the proline and lysine residues after their incorporation into polypeptide chains (Fig.
+4.6).
+Therefore, the hydroxylation is a posttranslational modification (see p.
+460).
+[Note: Generation of hydroxyproline maximizes formation of interchain hydrogen bonds that stabilize the triple-helical structure.] 3.
+Glycosylation: The hydroxyl group of the hydroxylysine residues of collagen may be enzymatically glycosylated.
+Most commonly, glucose and galactose are sequentially attached to the polypeptide chain prior to triple-helix formation (Fig.
+4.7).
+C.
+Type II, the most severe form, is typically lethal in the perinatal period as a result of pulmonary complications.
+In utero fractures are seen (see Fig.
+4.11).
+Elastic fibers composed of elastin and glycoprotein microfibrils are found in the lungs, the walls of large arteries, and elastic ligaments.
+They can be stretched to several times their normal length but recoil to their original shape when the stretching force is relaxed.
+A.
+Structure
+
+Elastin is an insoluble protein polymer generated from a precursor, tropoelastin, which is a soluble polypeptide composed of ~700 amino acids that are primarily small and nonpolar (for example, glycine, alanine, and valine).
+Elastin is also rich in proline and lysine but contains scant hydroxyproline and hydroxylysine.
+Tropoelastin is secreted by the cell into the ECM.
+There, it interacts with specific glycoprotein microfibrils, such as fibrillin, which function as a scaffold onto which tropoelastin is deposited.
+Some of the lysyl side chains of the tropoelastin polypeptides are oxidatively deaminated by lysyl oxidase, forming allysine residues.
+Three of the allysyl side chains plus one unaltered lysyl side chain from the same or neighboring polypeptides form a desmosine cross-link (Fig.
+4.12).
+This produces elastin, an extensively interconnected, rubbery network that can stretch and bend in any direction when stressed, giving connective tissue elasticity (Fig.
+4.13).
+α1-Antitrypsin in the lungs: In the normal lung, the alveoli are chronically exposed to low levels of neutrophil elastase released from activated and degenerating neutrophils.
+The proteolytic activity of elastase can destroy the elastin in alveolar walls if unopposed by the action of AAT, the most important inhibitor of neutrophil elastase (see Fig.
+4.14).
+Because lung tissue cannot regenerate, the destruction of the connective tissue of alveolar walls caused by an imbalance between the protease and its inhibitor results in pulmonary disease.
+2.
+α1-Antitrypsin deficiency and emphysema: In the United States, ~2%– 5% of patients with emphysema are predisposed to the disease by inherited defects in AAT.
+A number of different mutations in the gene for AAT are known to cause a deficiency of the protein, but one single purine base mutation (GAG to AAG, resulting in the substitution of lysine for glutamic acid at position 342 of the protein) is clinically the most widespread and severe.
+Consequently, blood levels of AAT are reduced, decreasing the amount that gets to the lung.
+In a heterozygote, with one normal and one defective gene, the levels of AAT are sufficient to protect the alveoli from damage.
+[Note: Methionine 358 in AAT is required for the binding of the inhibitor to its target proteases.
+Smoking causes the oxidation and subsequent inactivation of the methionine, thereby rendering the inhibitor powerless to neutralize elastase.
+Smokers with AAT deficiency, therefore, have a considerably elevated rate of lung destruction and a poorer survival rate than nonsmokers with the deficiency.] The deficiency of elastase inhibitor can be treated by weekly augmentation therapy, that is, intravenous administration of AAT.
+The AAT diffuses from the blood into the lung, where it reaches therapeutic levels in the fluid surrounding the lung epithelial cells.
+IV.
+CHAPTER SUMMARY
+
+Collagen and elastin are structural fibrous proteins of the extracellular matrix (Fig.
+4.15).
+Collagen contains an abundance of proline, lysine, and glycine, the latter occurring at every third position in the primary structure.
+It also contains hydroxyproline, hydroxylysine, and glycosylated hydroxylysine, each formed by posttranslational modification.
+Fibrillar collagen has a long, rigid structure, in which three collagen polypeptide α chains are wound around one another in a rope-like triple helix stabilized by interchain hydrogen bonds.
+Elastin is a connective tissue protein with rubber-like properties in tissues such as the lung.
+Family history reveals that her sister also has problems with her lungs.
+Which one of the following etiologies most likely explains this patient’s pulmonary symptoms?
+A.
+Deficiency in dietary vitamin C
+
+B.
+Deficiency of α1-antitrypsin
+
+C.
+Deficiency of prolyl hydroxylase
+
+D.
+Decreased elastase activity
+
+E.
+Increased collagenase activity
+
+Correct answer = B.
+α1-Antitrypsin (AAT) deficiency is a genetic disorder that can cause pulmonary damage and emphysema even in the absence of cigarette use.
+A deficiency of AAT permits increased elastase activity to destroy elastin in the alveolar walls.
+AAT deficiency should be suspected when chronic obstructive pulmonary disease develops in a patient younger than age 45 years who does not have a history of chronic bronchitis or tobacco use or when multiple family members develop obstructive lung disease at an early age.
+Choices A, C, and E refer to collagen, not elastin.
+.3.
+A 7-month-old child “fell over” while crawling and now presents with a swollen leg.
+Pulmonary problems are not seen in this child.
+What is the differential basis of the liver and lung pathology seen in α1antitrypsin deficiency?
+The alveolar damage is due to the retention-based deficiency of AAT (a serine protease inhibitor) in the lung such that elastase (a serine protease) is unopposed.
+.4.
+How and why is proline hydroxylated in collagen?
+Proline is hydroxlyated by prolyl hydroxylase, an enzyme of the endoplasmic reticulum that requires oxygen, ferrous iron, and vitamin C.
+Hydroxylation increases interchain hydrogen bond formation, strengthening the triple helix of collagen.
+Vitamin C deficiency impairs hydroxylation.
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+OVERVIEW
+
+Virtually all reactions in the body are mediated by enzymes, which are protein catalysts that increase the rate of reactions without being changed in the overall process.
+Among the many biologic reactions that are energetically possible, enzymes selectively channel reactants (called substrates) into useful pathways.
+Thus, enzymes direct all metabolic events.
+This chapter examines the nature of these catalytic molecules and their mechanisms of action.
+II.
+NOMENCLATURE
+
+Each enzyme is assigned two names.
+The first is its short, recommended name, convenient for everyday use.
+The second is the more complete systematic name, which is used when an enzyme must be identified without ambiguity.
+A.
+Recommended name
+
+Most commonly used enzyme names have the suffix “-ase” attached to the substrate of the reaction (for example, glucosidase and urease) or to a description of the action performed (for example, lactate dehydrogenase and adenylyl cyclase).
+[Note: Some enzymes retain their original trivial names, which give no hint of the associated enzymic reaction, for example, trypsin and pepsin.]
+
+B.
+Systematic name
+
+In the systematic naming system, enzymes are divided into six major classes (Fig.
+5.1), each with numerous subgroups.
+For a given enzyme, the suffix ase is attached to a fairly complete description of the chemical reaction catalyzed, including the names of all the substrates, for example, lactate:nicotinamide adenine dinucleotide (NAD+) oxidoreductase.
+[Note: Each enzyme is also assigned a classification number.
+Lactate:NAD+ oxidoreductase is 1.1.1.27.] The systematic names are unambiguous and informative but are frequently too cumbersome to be of general use.
+inorganic phosphate.
+Potentially confusing enzyme nomenclature includes synthetase (requires ATP), synthase (no ATP required), phosphatase (uses water to remove a phosphate group), phosphorylase (uses inorganic phosphate to break a bond and generate a phosphorylated product), dehydrogenase (NAD+ or flavin adenine dinucleotide [FAD] is an electron acceptor in a redox reaction), oxidase (oxygen is the acceptor, and oxygen atoms are not incorporated into substrate), and oxygenase (one or both oxygen atoms are incorporated).
+III.
+PROPERTIES
+
+Enzymes are protein catalysts that increase the velocity of a chemical reaction and are not consumed during the reaction.
+[Note: Some ribonucleic acids (RNA) can catalyze reactions that affect phosphodiester and peptide bonds.
+RNAs with catalytic activity are called ribozymes (see p.
+434) and are much less common than protein catalysts.]
+
+A.
+Active site
+
+Enzyme molecules contain a special pocket or cleft called the active site.
+The active site, formed by folding of the protein, contains amino acid side chains that participate in substrate binding and catalysis (Fig.
+5.2).
+The substrate binds the enzyme noncovalently, forming an enzyme–substrate (ES) complex.
+Binding is thought to cause a conformational change in the enzyme (induced fit model) that allows catalysis.
+ES is converted to an enzyme–product (EP) complex that subsequently dissociates to enzyme and product.
+B.
+Efficiency
+
+Enzyme-catalyzed reactions are highly efficient, proceeding from 103 to 108 times faster than uncatalyzed reactions.
+The number of substrate molecules converted to product per enzyme molecule per second is called the turnover number, or kcat, and typically is 102–104 s−1 .
+[Note: kcat is the rate constant for the conversion of ES to E + P (see p.
+58).]
+
+C.
+Specificity
+
+Enzymes are highly specific, interacting with one or a few substrates and catalyzing only one type of chemical reaction.
+The set of enzymes made in a cell determines which reactions occur in that cell.
+D.
+Holoenzymes, apoenzymes, cofactors, and coenzymes
+
+Some enzymes require nonproteins for enzymic activity.
+The term holoenzyme refers to the active enzyme with its nonprotein component, whereas the enzyme without its nonprotein moiety is termed an apoenzyme and is inactive.
+If the nonprotein moiety is a metal ion, such as zinc (Zn2+) or iron (Fe2+), it is called a cofactor (see Chapter 29).
+If it is a small organic molecule, it is termed a coenzyme.
+Coenzymes that only transiently associate with the enzyme are called cosubstrates.
+Cosubstrates dissociate from the enzyme in an altered state (NAD+ is an example; see p.
+101).
+If the coenzyme is permanently associated with the enzyme and returned to its original form, it is called a prosthetic group (FAD is an example; see p.
+110).
+Coenzymes commonly are derived from vitamins.
+For example, NAD+ contains niacin, and FAD contains riboflavin (see Chapter 28).
+E.
+Regulation
+
+Enzyme activity can be regulated, that is, increased or decreased, so that the rate of product formation responds to cellular need.
+F.
+Location within the cell
+
+Many enzymes are localized in specific organelles within the cell (Fig.
+5.3).
+Such compartmentalization serves to isolate the reaction substrate or product from other competing reactions.
+This provides a favorable environment for the reaction and organizes the thousands of enzymes present in the cell into purposeful pathways.
+IV.
+MECHANISM OF ENZYME ACTION
+
+The mechanism of enzyme action can be viewed from two different perspectives.
+The first treats catalysis in terms of energy changes that occur during the reaction.
+That is, enzymes provide an alternate, energetically favorable reaction pathway different from the uncatalyzed reaction.
+The second perspective describes how the active site chemically facilitates catalysis.
+A.
+Energy changes occurring during the reaction
+
+Virtually all chemical reactions have an energy barrier separating the reactants and the products.
+This barrier, called the activation energy (Ea), is the energy difference between that of the reactants and a high-energy intermediate, the transition state (T*), which is formed during the conversion of reactant to product.
+Figure 5.4 shows the changes in energy during the conversion of a molecule of reactant A to product B as it proceeds through the transition state.
+1.
+Activation energy: The peak of energy in Figure 5.4 is the difference in free energy between the reactant and T*, in which the high-energy, short-lived intermediate is formed during the conversion of reactant to product.
+Because of the high Ea, the rates of uncatalyzed chemical reactions are often slow.
+2.
+Rate of reaction: For molecules to react, they must contain sufficient energy to overcome the energy barrier of the transition state.
+In the absence of an enzyme, only a small proportion of a population of molecules may possess enough energy to achieve the transition state between reactant and product.
+The rate of reaction is determined by the number of such energized molecules.
+In general, the lower the Ea, the more molecules have sufficient energy to pass through the transition state and, therefore, the faster the rate of the reaction.
+3.
+Alternate reaction pathway: An enzyme allows a reaction to proceed rapidly under conditions prevailing in the cell by providing an alternate reaction pathway with a lower Ea (see Fig.
+5.4).
+The enzyme does not change the free energies of the reactants (substrates) or products and, therefore, does not change the equilibrium of the reaction (see p.
+70).
+It does, however, accelerate the rate by which equilibrium is reached.
+B.
+Active site chemistry
+
+The active site is not a passive receptacle for binding the substrate but, rather, is a complex molecular machine employing a diversity of chemical mechanisms to facilitate the conversion of substrate to product.
+A number of factors are responsible for the catalytic efficiency of enzymes, including the following examples.
+1.
+Transition-state stabilization: The active site often acts as a flexible molecular template that binds the substrate and initiates its conversion to the transition state, a structure in which the bonds are not like those in the substrate or the product (see T* at the top of the curve in Fig.
+5.4).
+By stabilizing the transition state, the enzyme greatly increases the concentration of the reactive intermediate that can be converted to product and, thus, accelerates the reaction.
+[Note: The transition state cannot be isolated.] 2.
+Catalysis: The active site can provide catalytic groups that enhance the probability that the transition state is formed.
+In some enzymes, these groups can participate in general acid–base catalysis in which amino acid residues provide or accept protons.
+In other enzymes, catalysis may involve the transient formation of a covalent ES complex.
+[Note: The mechanism of action of chymotrypsin, an enzyme of protein digestion in the intestine, includes general base, general acid, and covalent catalysis.
+A histidine at the active site of the enzyme gains (general base) and loses (general acid) protons, mediated by the pK of histidine in proteins being close to physiologic pH.
+Serine at the active site forms a transient covalent bond with the substrate.] 3.
+Transition-state visualization: The enzyme-catalyzed conversion of substrate to product can be visualized as being similar to removing a sweater from an uncooperative infant (Fig.
+5.5).
+The process has a high Ea because the only reasonable strategy for removing the garment (short of ripping it off) requires that the random flailing of the baby results in both arms being fully extended over the head, an unlikely posture.
+However, we can envision a parent acting as an enzyme, first coming in contact with the baby (forming ES) and then guiding the baby’s arms into an extended, vertical position, analogous to the transition state.
+This posture (conformation) of the baby facilitates the removal of the sweater, forming the disrobed baby, which here represents product.
+[Note: The substrate bound to the enzyme (ES) is at a slightly lower energy than unbound substrate (S) and explains the small dip in the curve at ES.]
+
+V.
+FACTORS AFFECTING REACTION VELOCITY
+
+Enzymes can be isolated from cells and their properties studied in a test tube (that is, in vitro).
+Different enzymes show different responses to changes in substrate concentration, temperature, and pH.
+This section describes factors that influence the reaction velocity of enzymes.
+Enzymic responses to these factors give us valuable clues as to how enzymes function in living cells (that is, in vivo).
+A.
+Substrate concentration 1.
+Maximal velocity: The rate or velocity of a reaction (v) is the number of substrate molecules converted to product per unit time.
+Velocity is usually expressed as µmol of product formed per minute.
+The rate of an enzyme-catalyzed reaction increases with substrate concentration until a maximal velocity (Vmax) is reached (Fig.
+5.6).
+The leveling off of the reaction rate at high substrate concentrations reflects the saturation with substrate of all available binding sites on the enzyme molecules present.
+2.
+Shape of the enzyme kinetics curve: Most enzymes show Michaelis-Menten kinetics (see p.
+58), in which the plot of initial reaction velocity (vo) against substrate concentration is hyperbolic (similar in shape to that of the oxygen-dissociation curve of myoglobin; see p.
+29).
+In contrast, allosteric enzymes do not follow Michaelis-Menten kinetics and show a sigmoidal curve (see Fig.
+5.6) that is similar in shape to the oxygen-dissociation curve of hemoglobin (see p.
+29).
+B.
+Temperature 1.
+Velocity increase with temperature: The reaction velocity increases with temperature until a peak velocity is reached (Fig.
+5.7).
+This increase is the result of the increased number of substrate molecules having sufficient energy to pass over the energy barrier and form the products of the reaction.
+2.
+Velocity decrease with higher temperature: Further elevation of the temperature causes a decrease in reaction velocity as a result of temperature-induced denaturation of the enzyme (see Fig.
+5.7).
+The optimum temperature for most human enzymes is between 35°C and 40°C.
+Human enzymes start to denature (see p.
+20) at temperatures above 40°C, but thermophilic bacteria found in hot springs have optimum temperatures of 70°C.
+C.
+pH 1.
+pH effect on active site ionization: The concentration of protons ([H+]) affects reaction velocity in several ways.
+First, the catalytic process usually requires that the enzyme and substrate have specific chemical groups in either an ionized or unionized state in order to interact.
+For example, catalytic activity may require that an amino group of the enzyme be in the protonated form (−NH3+).
+Because this group is deprotonated at alkaline pH, the rate of the reaction declines.
+2.
+pH effect on enzyme denaturation: Extremes of pH can also lead to denaturation of the enzyme, because the structure of the catalytically active protein molecule depends on the ionic character of the amino acid side chains.
+3.
+Variable pH optimum: The pH at which maximal enzyme activity is achieved is different for different enzymes and often reflects the [H+] at which the enzyme functions in the body.
+This requirement for O2 makes the electron transport process the respiratory chain, which accounts for the greatest portion of the body’s use of O2.
+C.
+Reactions
+
+With the exception of CoQ, which is a lipid-soluble quinone, all members of the ETC are proteins.
+These may function as enzymes as is the case with the flavin-containing dehydrogenases, may contain iron as part of an iron-sulfur (Fe-S) center, may contain iron as part of the porphyrin prosthetic group of heme as in the cytochromes, or may contain copper (Cu) as does the cytochrome a + a3 complex.
+1.
+NADH formation: NAD+ is reduced to NADH by dehydrogenases that remove two hydrogen atoms from their substrate.
+[Note: For examples of these reactions, see the discussion of the dehydrogenases of the TCA cycle, p.
+112.] Both electrons but only one H+ (that is, a hydride ion [:H−]) are transferred to the NAD+, forming NADH plus a free H+.
+2.
+NADH dehydrogenase: The free H+ plus the hydride ion carried by NADH are transferred to NADH dehydrogenase, a protein complex (Complex I) embedded in the inner mitochondrial membrane.
+Complex I has a tightly bound molecule of flavin mononucleotide (FMN), a coenzyme structurally related to FAD (see Fig.
+28.15, p.
+384) that accepts the two hydrogen atoms (2 electrons + 2 H+), becoming FMNH2.
+NADH dehydrogenase also contains peptide subunits with Fe-S centers (Fig.
+6.9).
+At Complex I, electrons move from NADH to FMN to the iron of the Fe-S centers and then to CoQ.
+As electrons flow, they lose energy.
+This energy is used to pump four H+ across the inner mitochondrial membrane, from the matrix to the intermembrane space.
+3.
+Succinate dehydrogenase: At Complex II, electrons from the succinate dehydrogenase–catalyzed oxidation of succinate to fumarate move from the coenzyme, FADH2, to an Fe-S protein, and then to CoQ.
+[Note:
+
+Because no energy is lost in this process, no H+ are pumped at Complex II.] 4.
+Coenzyme Q: CoQ is a quinone derivative with a long, hydrophobic isoprenoid tail.
+It is made from an intermediate of cholesterol synthesis (see p.
+221).
+These respiratory inhibitors prevent the passage of electrons by binding to a component of the chain, blocking the oxidation-reduction reaction.
+Therefore, all electron carriers before the block are fully reduced, whereas those located after the block are oxidized.
+[Note: Inhibition of the ETC inhibits ATP synthesis because these processes are tightly coupled (see p.
+78).]
+
+NaN3 = sodium azide.
+Leakage of electrons from the ETC produces reactive oxygen species (ROS), such as superoxide (O2−·), hydrogen peroxide (H2O2), and hydroxyl radicals (OH·).
+ROS damage DNA and proteins and cause lipid peroxidation.
+Enzymes such as superoxide dismutase (SOD), catalase, and glutathione peroxidase are cellular defenses against ROS (see p.
+148).
+D.
+Free energy release during electron transport
+
+The free energy released as electrons are transferred along the ETC from an electron donor (reducing agent or reductant) to an electron acceptor (oxidizing agent or oxidant) is used to pump H+ at Complexes I, III, and IV.
+[Note: The electrons can be transferred as hydride ions to NAD+; as hydrogen atoms to FMN, CoQ, and FAD; or as electrons to cytochromes.] 1.
+Redox pairs: Oxidation (loss of electrons) of one substance is always accompanied by reduction (gain of electrons) of a second.
+For example, Figure 6.11 shows the oxidation of NADH to NAD+ by NADH dehydrogenase at Complex I, accompanied by the reduction of FMN, the prosthetic group, to FMNH2.
+Such redox reactions can be written as the sum of two separate half reactions, one an oxidation and the other a reduction (see Fig.
+6.11).
+NAD+ and NADH form a redox pair, as do FMN and FMNH2.
+Redox pairs differ in their tendency to lose electrons.
+This tendency is a characteristic of a particular redox pair and can be quantitatively specified by a constant, E0 (the standard reduction potential), with units in volts.
+2.
+Standard reduction potential: The E0 of various redox pairs can be ordered from the most negative E0 to the most positive.
+The more negative the E0 of a redox pair, the greater the tendency of the reductant member of that pair to lose electrons.
+The more positive the E0, the greater the tendency of the oxidant member of that pair to accept electrons.
+Therefore, electrons flow from the pair with the more negative
+
+E0 to that with the more positive E0.
+The E0 values for some members of the ETC are shown in Figure 6.12.
+[Note: The components of the chain are arranged in order of increasingly positive E0 values.] 3.
+Relationship of ∆G0 to ∆E0: The ∆G0 is related directly to the magnitude of the change in E0: where n = number of electrons transferred (1 for a cytochrome, 2 for NADH, FADH2, and CoQ)
+
+F = Faraday constant (23.1 kcal/volt mol) ∆E0 = E0 of the electron-accepting pair minus the E0 of the electron-donating pair ∆G0 = change in the standard free energy 4.
+∆G0 of ATP: The ∆G0 for the phosphorylation of ADP to ATP is +7.3 kcal/mol.
+The transport of a pair of electrons from NADH to O2 through the ETC releases 52.6 kcal.
+Therefore, more than sufficient energy is available to produce three ATP from three ADP and three Pi (3 × 7.3 = 21.9 kcal/mol), sometimes expressed as a P/O ratio (ATP made per O atom reduced) of 3:1.
+The remaining calories are used for ancillary reactions or released as heat.
+[Note: The P:O for FADH2 is 2:1 because
+
+Complex I is bypassed.]
+
+VI.
+PHOSPHORYLATION OF ADP TO ATP
+
+The transfer of electrons down the ETC is energetically favored because NADH is a strong electron donor and O2 is an avid electron acceptor.
+However, the flow of electrons does not directly result in ATP synthesis.
+A.
+Chemiosmotic hypothesis
+
+The chemiosmotic hypothesis (also known as the Mitchell hypothesis) explains how the free energy generated by the transport of electrons by the ETC is used to produce ATP from ADP + Pi.
+1.
+Proton pump: Electron transport is coupled to ADP phosphorylation by the pumping of H+ across the inner mitochondrial membrane, from the matrix to the intermembrane space, at Complexes I, III, and IV.
+For each pair of electrons transferred from NADH to O2, 10 H+ are pumped.
+This creates an electrical gradient (with more positive charges on the cytosolic side of the membrane than on the matrix side) and a pH (chemical) gradient (the cytosolic side of the membrane is at a lower pH than the matrix side), as shown in Figure 6.13.
+The energy (proton-motive force) generated by these gradients is sufficient to drive ATP synthesis.
+Thus, the H+ gradient serves as the common intermediate that couples oxidation to phosphorylation.
+2.
+ATP synthase: The multisubunit enzyme ATP synthase ([Complex V] Fig.
+6.14) synthesizes ATP using the energy of the H+ gradient.
+This dependency of cellular respiration on the ability to phosphorylate ADP to ATP is known as respiratory control and is the consequence of the tight coupling of these processes.
+c.
+Uncoupling proteins: Uncoupling proteins (UCP) occur in the inner mitochondrial membrane of mammals, including humans.
+These proteins form channels that allow H+ to reenter the mitochondrial matrix without energy being captured as ATP (Fig.
+6.15).
+The energy is released as heat, and the process is called nonshivering thermogenesis.
+UCP1, also called thermogenin, is responsible for heat production in the mitochondria-rich brown adipocytes of mammals.
+[Note: Cold causes catecholamine-dependent activation of UCP1 expression.] In brown fat, unlike the more abundant white fat, ~90% of its respiratory energy is used for thermogenesis in infants in response to cold.
+Thus, brown fat is involved in energy expenditure, whereas white fat is involved in energy storage.
+[Note: Brown fat depots have recently been shown to be present in adults.] d.
+Synthetic uncouplers: Electron transport and phosphorylation of ADP can also be uncoupled by compounds that shuttle H+ across the inner mitochondrial membrane, dissipating the gradient.
+The classic example is 2,4-dinitrophenol, a lipophilic H+ carrier (ionophore) that readily diffuses through the mitochondrial membrane (Fig.
+6.16).
+This uncoupler causes electron transport to proceed at a rapid rate without establishing a H+ gradient, much as do the UCP.
+Again, energy is released as heat rather than being used to synthesize ATP.
+[Note: In high doses, aspirin and other salicylates uncouple oxidative phosphorylation.
+This explains the fever that accompanies toxic overdoses of these drugs.]
+
+B.
+Membrane transport systems
+
+The inner mitochondrial membrane is impermeable to most charged or hydrophilic substances.
+However, it contains numerous transport proteins that permit passage of certain molecules from the cytosol to the mitochondrial matrix.
+1.
+ATP and ADP transport: The inner membrane requires specialized carriers to transport ADP and Pi from the cytosol (where ATP is hydrolyzed to ADP in many energy-requiring reactions) into mitochondria, where ATP can be resynthesized.
+An adenine nucleotide antiporter imports one ADP from the cytosol into the matrix, while exporting one ATP from the matrix into the cytosol (see Fig.
+6.13).
+A symporter cotransports Pi and H+ from the cytosol into the matrix.
+2.
+Reducing equivalent transport: The inner mitochondrial membrane lacks an NADH transporter, and NADH produced in the cytosol (for example, in glycolysis; see p.
+101) cannot directly enter the mitochondrial matrix.
+However, reducing equivalents of NADH are transported from the cytosol into the matrix using substrate shuttles.
+In the glycerol 3phosphate shuttle (Fig.
+6.17A), two electrons are transferred from NADH to dihydroxyacetone phosphate by cytosolic glycerol 3-phosphate dehydrogenase.
+The glycerol 3-phosphate produced is oxidized by the mitochondrial isozyme as FAD is reduced to FADH2.
+CoQ of the ETC oxidizes the FADH2.
+Therefore, the glycerol 3-phosphate shuttle results in the synthesis of two ATP for each cytosolic NADH oxidized.
+This contrasts with the malate-aspartate shuttle (Fig.
+6.17B), which produces NADH (rather than FADH2) in the mitochondrial matrix, thereby yielding three ATP for each cytosolic NADH oxidized by malate dehydrogenase as oxaloacetate is reduced to malate.
+A transport protein moves malate into the mitochondrial matrix.
+inner mitochondrial membrane.
+A.
+Glycerol 3-phosphate shuttle.
+B.
+Malate aspartate shuttle.
+DHAP = dihydroxyacetone phosphate; NAD(H) = dinucleotide; CoQ = coenzyme Q.
+C.
+What effect, if any, should this respiratory inhibitor have on phosphorylation of adenosine diphosphate (ADP) to ATP?
+Inhibition of electron transport by respiratory inhibitors such as CO results in an inability to maintain the proton (H+) gradient.
+Therefore, phosphorylation of ADP to ATP is inhibited, as are ancillary reactions such as calcium uptake by mitochondria, because they also require the H+ gradient.
+Introduction to Carbohydrates 7
+
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+OVERVIEW
+
+Carbohydrates (saccharides) are the most abundant organic molecules in nature.
+They have a wide range of functions, including providing a significant fraction of the dietary calories for most organisms, acting as a storage form of energy in the body, and serving as cell membrane components that mediate some forms of intercellular communication.
+Carbohydrates also serve as a structural component of many organisms, including the cell walls of bacteria, the exoskeleton of insects, and the fibrous cellulose of plants.
+[Note: The full set of carbohydrates produced by an organism is its glycome.] The empiric formula for many of the simpler carbohydrates is (CH2O)n, where n ≥3, hence the name “hydrate of carbon.”
+
+II.
+CLASSIFICATION AND STRUCTURE
+
+Monosaccharides (simple sugars) can be classified according to the number of carbon atoms they contain.
+Examples of some monosaccharides commonly found in humans are listed in Figure 7.1.
+They can also be classified by the type of carbonyl group they contain.
+Carbohydrates with an aldehyde as their carbonyl group are called aldoses, whereas those with a keto as their carbonyl group are called ketoses (Fig.
+7.2).
+For example, glyceraldehyde is an aldose, whereas dihydroxyacetone is a ketose.
+Carbohydrates that have a free carbonyl group have the suffix -ose.
+[Note: Ketoses have an additional “ul” in their suffix such as xylulose.
+There are exceptions, such as fructose, to this rule.] Monosaccharides can be linked by glycosidic bonds to create larger structures (Fig.
+7.3).
+Disaccharides contain two monosaccharide units, oligosaccharides contain three to ten monosaccharide units, and polysaccharides contain more than ten monosaccharide units and can be hundreds of sugar units in length.
+A.
+Isomers and epimers
+
+Compounds that have the same chemical formula but have different structures are called isomers.
+With whooping cough, Gαi is inactivated in respiratory tract cells.
+2.
+Protein kinases: The next step in the cAMP second messenger system is the activation of a family of enzymes called cAMP-dependent protein kinases such as protein kinase A (PKA), as shown in Figure 8.8.
+cAMP activates PKA by binding to its two regulatory subunits, causing the release of its two catalytically active subunits.
+These subunits transfer phosphate from ATP to specific serine or threonine residues of protein substrates.
+The phosphorylated proteins may act directly on the cell’s ion channels or, if enzymes, may become activated or inhibited.
+[Note: Several types of protein kinases are not cAMP dependent, for example, protein kinase C, described on p.
+205.] 3.
+Protein phosphatases: The phosphate groups added to proteins by protein kinases are removed by protein phosphatases, enzymes that hydrolytically cleave phosphate esters (see Fig.
+8.8).
+This insures that changes in protein activity induced by phosphorylation are not permanent.
+4.
+cAMP hydrolysis: cAMP is rapidly hydrolyzed to 5ʹ-AMP by cAMP phosphodiesterase that cleaves the cyclic 3ʹ,5ʹ-phosphodiester bond.
+5ʹAMP is not an intracellular signaling molecule.
+Lactic acidosis: Elevated concentrations of lactate in the plasma, termed lactic acidosis (a type of metabolic acidosis), occur when there is a collapse of the circulatory system, such as with myocardial infarction, pulmonary embolism, and uncontrolled hemorrhage, or when an individual is in shock.
+The failure to bring adequate amounts of O2 to the tissues results in impaired oxidative phosphorylation and decreased ATP synthesis.
+To survive, the cells rely on anaerobic glycolysis for generating ATP, producing lactic acid as the end product.
+This occurs in cells such as RBC that lack mitochondria and in tissues such as exercising muscle, where production of NADH exceeds the oxidative capacity of the respiratory chain.
+In the case of dietary supplementation with β-carotene, the rate of lung cancer in smokers increased rather than decreased.
+Thus, the health-promoting effects of dietary fruits and vegetables likely reflect a complex interaction among many naturally occurring compounds, which has not been duplicated by consumption of isolated antioxidant compounds.
+C.
+Cytochrome P450 monooxygenase system
+
+Monooxygenases (mixed-function oxidases) incorporate one atom from O2 into a substrate (creating a hydroxyl group), with the other atom being reduced to water (H2O).
+In the cytochrome P450 (CYP) monooxygenase system, NADPH provides the reducing equivalents required by this series of reactions (Fig.
+13.7).
+This system performs different functions in two separate locations in cells.
+The overall reaction catalyzed by a CYP enzyme is where R may be a steroid, drug, or other chemical.
+[Note: CYP enzymes are actually a superfamily of related, heme-containing monooxygenases that participate in a broad variety of reactions.
+The P450 in the name reflects the absorbance at 450 nm by the protein.] 1.
+The rapid consumption of O2 that accompanies formation of is referred to as the respiratory burst.
+210), it is termed a mucolipidosis (type II).] Currently, there is no cure, and death from cardiopulmonary complications usually occurs in early childhood.
+IX.
+LYSOSOMAL GLYCOPROTEIN DEGRADATION
+
+Degradation of glycoproteins is similar to that of the GAG (see p.
+163).
+The lysosomal acid hydrolases are each generally specific for the removal of one component of the glycoprotein.
+They are primarily exoenzymes that remove their respective groups in the reverse order of their incorporation (last on, first off).
+If any one degradative enzyme is missing, degradation by the other exoenzymes cannot continue.
+A group of very rare autosomal-recessive diseases called the glycoprotein storage diseases (oligosaccharidoses), caused by a deficiency of any one of the degradative enzymes, results in accumulation of partially degraded structures in the lysosomes.
+For example, α-mannosidosis type 3 is a severe, progressive, fatal deficiency of the enzyme α-mannosidase.
+CF is an autosomal-recessive disorder caused by mutations to the gene for the CF transmembrane conductance regulator (CFTR) protein that functions as a chloride channel on epithelium in the pancreas, lungs, testes, and sweat glands.
+Defective CFTR results in decreased secretion of chloride and increased uptake of sodium and water.
+[Note: CF also causes chronic lung infections with progressive pulmonary disease and male infertility.]
+
+C.
+Nonmembrane phospholipids serve additional functions in the body, for example, as components of lung surfactant and essential components of bile, where their detergent properties aid cholesterol solubilization.
+II.
+In eukaryotes, cardiolipin is virtually exclusive to the inner mitochondrial membrane, where it maintains the structure and function of certain respiratory complexes of the electron transport chain.
+Phosphatidylcholine in lung surfactant: The pathway described above is the principal pathway for the synthesis of dipalmitoylphosphatidylcholine (DPPC or, dipalmitoyl lecithin).
+In DPPC, positions 1 and 2 on the glycerol are occupied by palmitate, a saturated LCFA.
+DPPC, made and secreted by type II pneumocytes, is a major lipid component of lung surfactant, which is the extracellular fluid layer lining the alveoli.
+Surfactant serves to decrease the surface tension of this fluid layer, reducing the pressure needed to reinflate alveoli, thereby preventing alveolar collapse (atelectasis).
+[Note: Surfactant is a complex mixture of lipids (90%) and proteins (10%), with DPPC being the major component for reducing surface tension.]
+
+Fetal lung maturity can be gauged by determining the DPPC/sphingomyelin ratio, usually written as L (for lecithin)/S, in amniotic fluid.
+A value ≥2 is evidence of maturity, because it reflects the shift from sphingomyelin to DPPC synthesis that occurs in pneumocytes at ~32 weeks’ gestation.
+c.
+Lung maturity: Respiratory distress syndrome (RDS) in preterm infants is associated with insufficient surfactant production and/or secretion and is a significant cause of all neonatal deaths in Western countries.
+Lung maturation can be accelerated by giving the mother glucocorticoids shortly before delivery to induce expression of specific genes.
+Postnatal administration of natural or synthetic surfactant (by intratracheal instillation) is also used.
+[Note: Acute RDS, seen in all age groups, is the result of alveolar damage (due to infection, injury, or aspiration) that causes fluid to accumulate in the alveoli, impeding the exchange of oxygen (O2) and carbon dioxide (CO2).] 2.
+This mechanism is used as one way to create the unique lung surfactant DPCC (see p.
+204) and to insure that carbon 2 of PI (and sometimes of PC) is bound to arachidonic acid.
+A less severe variant (type B, which shows up to 10% of normal activity) with a later age of onset and a longer survival time causes little to no damage to neural tissue, but lungs, spleen, liver, and bone marrow are affected, resulting in a chronic form of the disease.
+Although Niemann-Pick disease occurs in all ethnic groups, type A occurs with greater frequency in the Ashkenazi Jewish population.
+type A.]
+
+V.
+GLYCOLIPID OVERVIEW
+
+Glycolipids are molecules that contain both carbohydrate and lipid components.
+Like the phospholipid sphingomyelin, glycolipids are derivatives of ceramides in which a LCFA is attached to the amino alcohol sphingosine.
+Therefore, they are more precisely called glycosphingolipids.
+[Note: Thus, ceramides are the precursors of both phosphorylated and glycosylated sphingolipids.] Like the phospholipids, glycosphingolipids are essential components of all membranes in the body, but they are found in greatest amounts in nerve tissue.
+Aspirin-exacerbated respiratory disease is a response to LT overproduction with NSAID use in ~10% of individuals with asthma.]
+
+IX.
+CHAPTER SUMMARY
+
+Phospholipids are polar, ionic compounds composed of an alcohol (for example, choline or ethanolamine) attached by a phosphodiester bond either to diacylglycerol (DAG), producing phosphatidylcholine or phosphatidylethanolamine, or to the amino alcohol sphingosine (Fig.
+17.25).
+Addition of a long-chain fatty acid to sphingosine produces a ceramide.
+Addition of phosphorylcholine produces the phospholipid sphingomyelin.
+Phospholipids are the predominant lipids of cell membranes.
+Nonmembrane phospholipids serve as components of lung surfactant and bile.
+Dipalmitoylphosphatidylcholine, also called dipalmitoyl lecithin, is the major lipid component of lung surfactant.
+Insufficient surfactant production causes respiratory distress syndrome.
+Phosphatidylinositol (PI) serves as a reservoir for arachidonic acid in membranes.
+The phosphorylation of membrane-bound PI produces phosphatidylinositol 4,5-bisphosphate (PIP2).
+Aspirin-exacerbated respiratory disease (AERD) is a severe reaction to nonsteroidal anti-inflammatory drugs (NSAID) characterized by bronchoconstriction 30 minutes to several hours after ingestion.
+Which of the following statements best explains the symptoms seen in patients with AERD?
+NSAID:
+
+A.
+inhibit the activity of the cystic fibrosis transmembrane conductance regulator protein, resulting in thickened mucus that block airways.
+B.
+inhibit cyclooxygenase but not lipoxygenase, resulting in the flow of arachidonic acid to leukotriene synthesis.
+C.
+activate the cyclooxygenase activity of prostaglandin H2 synthase, resulting in increased synthesis of prostaglandins that promote vasodilation.
+D.
+activate phospholipases, resulting in decreased amounts of dipalmitoylphosphatidylcholine and alveolar collapse (atelectasis).
+Correct answer = B.
+NSAID inhibit cyclooxygenase but not lipoxygenase, so any arachidonic acid available is used for the synthesis of bronchoconstricting leukotrienes.
+NSAID have no effect on the cystic fibrosis (CF) transmembrane conductance regulator protein, defects in which are the cause of CF.
+Steroids, not NSAID, inhibit phospholipase A2.
+Cyclooxygenase is inhibited by NSAID, not activated.
+NSAID have no effect on phospholipases.
+7.2.
+An infant, born at 28 weeks’ gestation, rapidly gave evidence of respiratory distress.
+Clinical laboratory and imaging results supported the diagnosis of infant respiratory distress syndrome.
+Which of the following statements about this syndrome is true?
+A.
+It is unrelated to the baby’s premature birth.
+B.
+It is a consequence of too few type II pneumocytes.
+C.
+The lecithin/sphingomyelin ratio in the amniotic fluid is likely to be high (>2).
+D.
+The concentration of dipalmitoylphosphatidylcholine in the amniotic fluid would be expected to be lower than that of a full-term baby.
+E.
+It is an easily treated disorder with low mortality.
+F.
+It is treated by administering surfactant to the mother just before she gives birth.
+Correct answer = D.
+Dipalmitoylphosphatidylcholine (DPPC or, dipalmitoyl lecithin) is the lung surfactant found in mature, healthy lungs.
+Respiratory distress syndrome (RDS) can occur in lungs that make too little of this compound.
+If the lecithin/sphingomyelin (L/S) ratio in amniotic fluid is ≥2, a newborn’s lungs are considered to be sufficiently mature (premature lungs would be expected to have a ratio <2).
+The RDS would not be due to too few type II pneumocytes, which would simply be secreting sphingomyelin rather than DPPC at 28 weeks’ gestation.
+The mother is given a glucocorticoid, not surfactant, prior to giving birth (antenatally).
+Surfactant would be administered to the baby postnatally to reduce surface tension.
+7.3.
+In addition to Tangier disease, defects in specific ABC proteins result in sitosterolemia, cystic fibrosis, X-linked adrenoleukodystrophy, respiratory distress syndrome due to decreased surfactant secretion, and liver disease due to decreased bile salt secretion.
+F.
+Ang-II (an octapeptide) is produced from angiotensin I ([Ang-I] a decapeptide) by angiotensinconverting enzyme (ACE), an enzyme found predominantly in the lungs but also distributed widely in the body.
+In addition, physical activity increases cardiopulmonary fitness and reduces the risk of CVD, independent of weight loss.
+Persons who combine caloric restriction and exercise with behavioral treatment may expect to lose ~5%–10% of initial body weight over a period of 4–6 months.
+Studies show that individuals who maintain their exercise program regain less weight after their initial weight loss.
+C.
+Pharmacologic treatment
+
+The U.S.
+Food and Drug Administration has approved several weight-loss medications for use in adults.
+They include orlistat (decreases absorption of dietary fat), lorcaserin and phentermine in combination with topiramate (promote satiety through serotonin signaling), liraglutide (decreases appetite by activating the glucagon-like peptide 1 receptor), and buproprion in combination with naltrexone (increase metabolism by increasing norepinephrine).
+Their effects on weight reduction tend to be modest.
+[Note: Pharmacologic activation of brown adipocytes (see p.
+79) is being explored.]
+
+D.
+Surgical treatment
+
+Gastric bypass and restriction surgeries are effective in causing weight loss in severely obese individuals.
+Through mechanisms that remain poorly understood, these operations greatly improve glycemic control in morbidly obese diabetic individuals.
+[Note: Implantation of a device that electrically stimulates the vagus nerve to decrease food intake has been approved.]
+
+VIII.
+CHAPTER SUMMARY
+
+Obesity, the accumulation of excess body fat, results when energy (caloric) intake exceeds energy expenditure (Fig.
+26.10).
+Obesity is increasing in industrialized countries because of a reduction in daily energy expenditure and an increase in energy intake resulting from the increasing availability of palatable, inexpensive foods.
+The body mass index (BMI) is easy to determine and highly correlated to body fat.
+[Note: The ratio of CO2 to O2 is the respiratory quotient (RQ).
+It reflects the substrate being oxidized for energy (Fig.
+Milk is frequently given because it is rich in phosphate.]
+
+Cachexia, a wasting disorder characterized by loss of appetite and muscle atrophy (with or without increased lipolysis) that cannot be reversed by conventional nutritional support, is seen with a number of chronic diseases, such as cancer and chronic pulmonary and renal disease.
+It is associated with decreased treatment tolerance and response and decreased survival time.
+VIII.
+NUTRITION TOOLS
+
+A set of tools has been developed that gives consumers information about what (and how much) they should eat as well as the nutritional content of the foods they do eat.
+Additional tools allow medical professionals to assess whether or not the nutritional needs of an individual are being met.
+A.
+MyPlate
+
+MyPlate was designed by the U.S.
+Department of Agriculture (USDA) to graphically illustrate its recommendations as to what food groups and how much of each should be consumed daily.
+In MyPlate, the relative amounts of each of five food groups (vegetables, grains, protein, fruit, and dairy) are represented by the relative size of their section on the plate (Fig.
+27.23).
+The number of servings depends on variables that include age and sex.
+[Note: MyPlate replaced MyPyramid in 2011.]
+
+B.
+Nutrition facts label
+
+Most types of packaged goods are required to have a Nutrition Facts label, or “food label” (Fig.
+27.24), that includes the size of a single serving, the Cal it provides, and the number of servings per container.
+In addition, a percent daily value (%DV) is shown for most nutrients listed.
+[Note: The %DV is based on a 2,000-Cal diet for healthy adults.] 1.
+Percent daily value: The %DV compares the amount of a given nutrient in a single serving of a product to the recommended daily intake for that nutrient.
+For example, the %DV for the micronutrients listed, as well as for total carbohydrates and fiber, are based on their recommended minimum daily intake.
+Thus, if the label lists 20% for calcium, one serving provides 20% of the minimum recommended amount of calcium needed each day.
+In contrast, the %DV for saturated fat, cholesterol, and sodium are based on their recommended maximum daily intake, and the %DV reflects what percentage of this maximum a serving provides.
+There is no %DV for protein because the recommended intake depends on body weight (see p.
+367).
+[Note: “Sugars” represents mono-and disaccharides.
+The remainder of the carbohydrate (total carbohydrate – [fiber + sugars]) is the oligo-and polysaccharides.] 2.
+Proposed revisions: In 2014, the USDA proposed the following changes to the Nutrition Facts label for implementation by 2018: Added sugars, vitamin D, and potassium are to be included; vitamins A and C, total fat, and Cal from fat are to be removed; and serving size is to be adjusted to reflect the amounts people are now consuming.
+Additionally, design changes to highlight key parts of the label were proposed (Fig.
+27.25).
+[Note: The proposed addition/removal of certain micronutrients is based on newer data on the risk for underingestion.]
+
+C.
+Nutrition assessment
+
+Nutrition assessment evaluates nutritional status based on clinical information.
+It includes (but is not limited to) dietary history, anthropometric measures, and laboratory data.
+[Note: Assessment findings may result in medical nutrition therapy, which is the treatment of medical conditions through changes in diet (for example, replacement of long-chain TAG with medium-chain TAG in malabsorption disorders) and/or the method of intake (for example, enteral [tube] or parenteral [IV] feeding).] 1.
+Dietary history: This is a record of food intake over a period of time.
+For a food diary, the specific types and exact amounts of food eaten are recorded in “real time” (as soon as possible after eating) for a period of 3–7 days.
+Retrospective approaches include a food frequency questionnaire (for example, what fruits were eaten and how often they were eaten in a typical day, week, or month) and a 24-hour recall of the specific foods and the amounts eaten in the last 24 hours.
+2.
+Anthropometric measures: These are physical measures of the body.
+They include (but are not limited to) weight, height, body mass index (an indicator of obesity, see p.
+Why might a high-fat, low-carbohydrate diet be recommended for a patient with chronic obstructive pulmonary disease caused by chronic bronchitis?
+A.
+Fat contains more oxygen atoms relative to carbon or hydrogen atoms than do carbohydrates.
+B.
+Fat is calorically less dense than carbohydrates.
+C.
+Fat metabolism generates less carbon dioxide.
+D.
+The respiratory quotient (RQ) for fat is higher than the RQ for carbohydrates.
+Correct answer = C.
+A treatment goal for the chronic obstructive pulmonary disease (COPD) caused by acute bronchitis is to insure appropriate nutrition without increasing the respiratory quotient (RQ), which is the ratio of carbon dioxide (CO2) produced to oxygen consumed, thereby minimizing the production of CO2.
+Less CO2 is produced from the metabolism of fat (RQ = 0.7) than from the catabolism of carbohydrate (RQ =1.0).
+Fat contains fewer oxygen atoms.
+Fat is calorically denser than is carbohydrate.
+[Note: RQ is determined by indirect calorimetry.] 7.7.
+For example, cystic fibrosis (CF), a chronic, progressive, inherited disease that primarily affects the pulmonary and digestive systems, is most commonly caused by deletion of three nucleotides from the coding region of a gene, resulting in the loss of phenylalanine (Phe, or F; see p.
+5) at the 508th position (∆F508) in the CF transmembrane conductance regulator (CFTR) protein encoded by that gene.
+This ∆F508 mutation prevents normal folding of CFTR, leading to its destruction by the proteasome (see p.
+247).
+CFTR normally functions as a chloride channel in epithelial cells, and its loss results in the production of thick, sticky secretions in the lungs and pancreas, leading to lung damage and digestive deficiencies (see p.
+174).
+The incidence of CF is highest (1 in 3,300) in those of Northern European origin.
+In >70% of individuals with CF, the ∆F508 mutation is the cause of the disease.
+= guanine; U = uracil.
+III.
+COMPONENTS REQUIRED FOR TRANSLATION
+
+A large number of components are required for the synthesis of a protein.
+These include all the amino acids that are found in the finished product, the mRNA to be translated, transfer RNA (tRNA) for each of the amino acids, functional ribosomes, energy sources, and enzymes as well as noncatalytic protein factors needed for the initiation, elongation, and termination steps of polypeptide chain synthesis.
+A.
+α1-Antitrypsin (AAT) deficiency can result in emphysema, a lung pathology, because the action of elastase, a serine protease, is unopposed.
+Deficiency of AAT in the lungs is the consequence of impaired secretion from the liver, the site of its synthesis.
+Proteins such as AAT that are destined to be secreted are best characterized by which of the following statements?
+A.
+Their synthesis is initiated on the smooth endoplasmic reticulum.
+B.
+[Note: A thrombus that forms in the deep veins of the leg (deep venous thrombosis, or DVT) can cause a pulmonary embolism (PE) if the clot (or a piece of it) breaks off, travels to the lungs, and blocks circulation.]
+
+B.
+Fibrinolysis
+
+Clots are temporary patches that must be removed once wound repair has begun.
+The fibrin clot is cleaved by the protein plasmin to fibrin degradation products (Fig.
+35.19).
+[Note: Measurement of D-dimer, a fibrin degradation product containing two cross-linked D domains released by the action of plasmin, can be used to assess the extent of clotting (see Fig.
+35.12).] Plasmin is a serine protease that is generated from plasminogen by plasminogen activators.
+Blood pressure and respiratory rate are elevated.
+His respiratory rate is elevated.
+His temperature is normal.
+[Note: The decrease in Pi reduces the activity of glycogen phosphorylase, resulting in increased storage of glycogen with a normal structure.] Lactate is elevated because the decrease in phosphorylation of ADP to ATP results in a decrease in cellular respiration (respiratory control) as a result of these processes being coupled.
+As a consequence, reduced nicotinamide adenine dinucleotide (NADH) from glycolysis cannot be oxidized by Complex I of the electron transport chain.
+Instead, it is oxidized by cytosolic lactate dehydrogenase with its coenzyme NADH as pyruvate is reduced to lactate.
+[Note: Pyruvate is increased as a result of the increase in glycolysis.] The lactate ionizes, releasing protons (H+) and leading to a metabolic acidosis (low pH caused here by increased production of acid).
+Respiratory compensation causes an increased respiratory rate.
+[Note: Urea in the urine is reported as urinary urea nitrogen.] TQ5.The Kussmaul respiration seen in MW is a respiratory response to the metabolic acidosis.
+HbA, a tetramer of 2 α and 2 β globin chains, delivers O2 from the lungs to the tissues and protons and CO2 from the tissues to the lungs.
+Pertinent Findings: Respiratory alkalosis (increased pH, decreased CO2 [hypocapnia]), increased ammonia, and decreased blood urea nitrogen were found.
+An amino acid screen revealed that argininosuccinate was increased >60fold over baseline, and citrulline was increased 4-fold.
+Glutamine was elevated, and arginine (Arg) was decreased relative to normal.
+Diagnosis: RL has a urea cycle enzyme defect with neonatal onset.
+Treatment: Hemodialysis was performed to remove ammonia.
+Sodium phenylacetate and sodium benzoate were administered to aid in excretion of waste nitrogen, as was Arg.
+Long-term treatment will include lifelong limitation of dietary protein; supplementation with essential amino acids; and administration of Arg, sodium phenylacetate, and sodium phenylbutyrate.
+Prognosis: Survival into adulthood is possible.
+The result is pulmonary and gastrointestinal problems such as respiratory infection and impaired exocrine and endocrine pancreatic functions (pancreatic insufficiency).
+The elevated NH3 drives respiration, and the hyperventilation causes a rise in pH (respiratory alkalosis).
+[Note: Hyperammonemia is toxic to the nervous system.

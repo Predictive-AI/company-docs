@@ -1,0 +1,264 @@
+For example, collagen and elastin are found as components of skin, connective tissue, blood vessel walls, and the sclera and cornea of the eye.
+Each fibrous protein exhibits special mechanical properties, resulting from its unique structure, which is obtained by combining specific amino acids into regular, secondary structural elements.
+This is in contrast to globular proteins (discussed in Chapter 3), whose shapes are the result of complex interactions between secondary, tertiary, and, sometimes, quaternary structural elements.
+II.
+COLLAGEN
+
+Collagen is the most abundant protein in the human body.
+A typical collagen molecule is a long, rigid structure in which three polypeptides (referred to as α chains) are wound around one another in a rope-like triple helix (Fig.
+4.1).
+Although these molecules are found throughout the body, their types and organization are dictated by the structural role collagen plays in a particular organ.
+In some tissues, collagen may be dispersed as a gel that gives support to the structure, as in the ECM or the vitreous humor of the eye.
+In other tissues, collagen may be bundled in tight, parallel fibers that provide great strength, as in tendons.
+In the cornea of the eye, collagen is stacked so as to transmit light with a minimum of scattering.
+Type I collagen fibers (composed of collagen fibrils) are found in supporting elements of high tensile strength (for example, tendons and corneas), whereas fibers formed from type II collagen molecules are restricted to cartilaginous structures.
+Mutations in the fibrillin-1 protein are responsible for Marfan syndrome, a connective tissue disorder characterized by impaired structural integrity in the skeleton, the eye, and the cardiovascular system.
+With this disease, abnormal fibrillin protein is incorporated into microfibrils along with normal fibrillin, inhibiting the formation of functional microfibrils.
+[Note: Patients with Marfan syndrome, OI, or EDS may have blue sclerae due to tissue thinning that allows underlying pigment to show through.]
+
+B.
+Individuals with Marfan syndrome have impaired structural integrity of the skeleton, eyes, and cardiovascular system.
+Mutations in mtDNA are responsible for several diseases, including some cases of mitochondrial myopathies, and Leber hereditary optic neuropathy, a disease in which bilateral loss of central vision occurs as a result of neuroretinal degeneration, including damage to the optic nerve.
+[Note: mtDNA is maternally inherited because mitochondria from the sperm cell do not enter the fertilized egg.]
+
+D.
+Mitochondria and apoptosis
+
+The process of apoptosis (programmed cell death) may be initiated through the intrinsic (mitochondrial-mediated) pathway by the formation of pores in the outer mitochondrial membrane.
+These pores allow cytochrome c to leave the intermembrane space and enter the cytosol.
+There, cytochrome c, in association with proapoptotic factors, activates a family of proteolytic enzymes (the caspases), causing cleavage of key proteins and resulting in the morphologic and biochemical changes characteristic of apoptosis.
+VII.
+CHAPTER SUMMARY
+
+The change in free energy (∆G) occurring during a reaction predicts the direction in which that reaction will spontaneously proceed.
+If ∆G is negative (that is, the product has a lower free energy than the substrate), then the reaction is spontaneous as written.
+If ∆G is positive, then the reaction is not spontaneous.
+If ∆G = 0, then the reaction is in equilibrium.
+The ∆G of the forward reaction is equal in magnitude but opposite in sign to that of the back reaction.
+The ∆G are additive in any sequence of consecutive reactions, as are the standard free energy changes (∆G0).
+Therefore, reactions or processes that have a large, positive ∆G are made possible by coupling with those that have a large, negative ∆G such as ATP hydrolysis.
+The reduced coenzymes nicotinamide adenine dinucleotide (NADH) and flavin adenine dinucleotide (FADH2) each donate a pair of electrons to a specialized set of electron carriers, consisting of flavin mononucleotide (FMN), iron-sulfur centers, coenzyme Q, and a series of heme-containing cytochromes, collectively called the electron transport chain.
+This pathway is present in the inner mitochondrial membrane (impermeable to most substances) and is the final common pathway by which electrons derived from different fuels of the body flow to oxygen (O2), which has a large, positive reduction potential (E0), reducing it to water.
+The terminal cytochrome, cytochrome c oxidase, is the only cytochrome able to bind O2.
+Electron transport results in the pumping of protons (H+) across the inner mitochondrial membrane from the matrix to the intermembrane space, 10 H+ per NADH oxidized.
+This process creates electrical and pH gradients across the inner mitochondrial membrane.
+After H+ have been transferred to the cytosolic side of the membrane, they reenter the matrix by passing through the Fo H+ channel in ATP synthase (Complex V), dissipating the pH and electrical gradients and causing conformational changes in the F1 β subunits of the synthase that result in the synthesis of ATP from ADP + inorganic phosphate.
+Electron transport and phosphorylation are tightly coupled in oxidative phosphorylation ([OXPHOS] Fig.
+6.18).
+Inhibition of one process inhibits the other.
+These processes can be uncoupled by uncoupling protein-1 of the inner mitochondrial membrane of brown adipocytes and by synthetic compounds such as 2,4-dinitrophenol and aspirin, all of which dissipate the H+ gradient.
+In uncoupled mitochondria, the energy produced by electron transport is released as heat rather than being used to synthesize ATP.
+His eyes were sunken, and the physician noted additional signs of dehydration.
+The patient’s temperature was normal.
+He explained that the episode had occurred following a birthday party at which he had participated in an ice cream–eating contest.
+The patient reported prior episodes of a similar nature following ingestion of a significant amount of dairy products.
+This clinical picture is most probably due to a deficiency in the activity of:
+
+A.
+isomaltase.
+B.
+lactase.
+C.
+Anaerobic glycolysis allows the production of ATP in tissues that lack mitochondria (for example, red blood cells [RBC] and parts of the eye) or in cells deprived of sufficient O2 (hypoxia).
+IV.
+GLUCOSE TRANSPORT INTO CELLS
+
+Glucose cannot diffuse directly into cells but enters by one of two transport systems: a sodium (Na+)-and ATP-independent transport system or a Na+-and ATP-dependent cotransport system.
+A.
+Sodium-and ATP-independent transport system
+
+This passive system is mediated by a family of 14 glucose transporter (GLUT) isoforms found in cell membranes.
+They are designated GLUT-1 to GLUT-14.
+These monomeric protein transporters exist in the membrane in two conformational states (Fig.
+8.10).
+Extracellular glucose binds to the transporter, which then alters its conformation, transporting glucose across the cell membrane via facilitated diffusion.
+Because GLUT transport one molecule at a time, they are uniporters.
+1.
+Tissue specificity: GLUT display a tissue-specific pattern of expression.
+Reduction to lactate is the major fate for pyruvate in tissues that are poorly vascularized (for example, the lens and cornea of the eye and the kidney medulla) or in RBC that lack mitochondria.
+1.
+OVERVIEW
+
+Some tissues, such as the brain, red blood cells (RBC), kidney medulla, lens and cornea of the eye, testes, and exercising muscle, require a continuous supply of glucose as a metabolic fuel.
+This enzyme is found in many tissues, including the retina, lens, kidneys, peripheral nerves, ovaries, and seminal vesicles.
+Hyperglycemia and sorbitol metabolism: Because insulin is not required for the entry of glucose into cells of the retina, lens, kidneys, and peripheral nerves, large amounts of glucose may enter these cells during times of hyperglycemia (for example, in uncontrolled diabetes).
+Elevated intracellular glucose concentrations and an adequate supply of reduced nicotinamide adenine dinucleotide phosphate (NADPH) cause aldose reductase to produce a significant increase in the amount of sorbitol, which cannot pass efficiently through cell membranes and, therefore, remains trapped inside the cell (see Fig.
+12.4).
+This is exacerbated when sorbitol dehydrogenase is low or absent (for example, in cells of the retina, lens, kidneys, and peripheral nerves).
+As a result, sorbitol accumulates in these cells, causing strong osmotic effects and cell swelling due to water influx and retention.
+Glucose can be reduced to sorbitol (glucitol) by aldose reductase in many tissues, including the lens, retina, peripheral nerves, kidneys, ovaries, and seminal vesicles.
+In the lens of the eye, galactose is reduced by aldose reductase to galactitol, a sugar alcohol, which causes osmotic effects that result in cataract formation.
+This property contributes to the resilience of synovial fluid and the vitreous humor of the eye (Fig.
+14.3).
+B.
+Classification
+
+The six major types of GAG are divided according to monomeric composition, type of glycosidic linkages, and degree and location of sulfate units.
+The structure of the GAG and their distribution in the body is illustrated in Figure 14.4.
+All GAG, except for hyaluronic acid, are sulfated and are found covalently attached to protein, forming proteoglycan monomers.
+C.
+Proteoglycans
+
+Proteoglycans are found in the ECM and on the outer surface of cells.
+1.
+An infant with corneal clouding has dermatan sulfate and heparan sulfate in his urine.
+Decreased activity of which of the enzymes listed below would confirm the suspected diagnosis of Hurler syndrome?
+A.
+α-L-Iduronidase
+
+B.
+α-Glucuronidase
+
+C.
+Glycosyltransferase
+
+D.
+Iduronate sulfatase
+
+Correct answer = A.
+Hurler syndrome, a defect in the lysosomal degradation of glycosaminoglycans (GAG) with corneal clouding, is due to a deficiency in αL-iduronidase.
+β-Glucuronidase is deficient in Sly syndrome, and iduronate sulfatase is deficient in Hunter syndrome.
+Glycosyltransferases are enzymes of GAG synthesis.
+4.5.
+Distinguish between glycoproteins and proteoglycans.
+Glycoproteins are proteins to which short, branched, structurally diverse oligosaccharide chains (glycans) are attached.
+Proteoglycans consist of a core protein to which long, unbranched, glycosaminoglycan (GAG) chains are attached.
+GAG are large complexes of negatively charged heteropolysaccharides composed of repeating [acidic sugar-amino sugar]n disaccharide units.
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+OVERVIEW
+
+Lipids are a heterogeneous group of water-insoluble (hydrophobic) organic molecules (Fig.
+15.1).
+Chylomicrons follow the lymphatic system to the thoracic duct and are then conveyed to the left subclavian vein, where they enter the blood.
+The steps in the production of chylomicrons are summarized in Figure 15.6.
+Hypopigmentation: Patients with untreated PKU may show a deficiency of pigmentation (fair hair, light skin color, and blue eyes).
+The hydroxylation of tyrosine by copper-requiring tyrosinase, which is the first step in the formation of the pigment melanin, is decreased in PKU because tyrosine is decreased.
+2.
+These defects result in the partial or full absence of pigment from the skin, hair, and eyes.
+Total absence of pigment from the hair, eyes, and skin (Fig.
+In addition to hypopigmentation, affected individuals have vision defects and photophobia (sunlight hurts their eyes).
+A deficiency in tyrosinase results in decreased formation of melanin from tyrosine in the skin, hair, and eyes.
+A sweaty feet– like odor is characteristic of isovaleryl coenzyme A dehydrogenase deficiency.
+Jaundice
+
+Jaundice (or, icterus) refers to the yellow color of skin, nail beds, and sclerae (whites of the eyes) caused by bilirubin deposition, secondary to increased bilirubin levels in the blood (hyperbilirubinemia) as shown in Figure 21.11.
+Although not a disease, jaundice is usually a symptom of an underlying disorder.
+Melanin
+
+Melanin is a pigment that occurs in several tissues, particularly the eye, hair, and skin.
+For example, hepatocytes, erythrocytes, and cells of the nervous system, intestinal mucosa, renal tubules, and cornea do not require insulin for glucose uptake.
+4.
+Some individuals with alcoholism develop Wernicke-Korsakoff syndrome, a thiamine-deficiency state characterized by mental confusion, gait ataxia, nystagmus (a to-and-fro motion of the eyeballs), and ophthalmoplegia (weakness of eye muscles) with Wernicke encephalopathy as well as memory problems and hallucinations with Korsakoff dementia.
+The syndrome is treatable with thiamine supplementation, but recovery of memory is typically incomplete.
+VII.
+NIACIN (VITAMIN B3)
+
+Niacin, or nicotinic acid, is a substituted pyridine derivative.
+The biologically active coenzyme forms are nicotinamide adenine dinucleotide (NAD+) and its phosphorylated derivative, nicotinamide adenine dinucleotide phosphate (NADP+), as shown in Figure 28.13.
+Nicotinamide, a derivative of nicotinic acid that contains an amide instead of a carboxyl group, also occurs in the diet.
+Nicotinamide is readily deaminated in the body and, therefore, is nutritionally equivalent to nicotinic acid.
+NAD+ and NADP+ serve as coenzymes in oxidation–reduction reactions in which the coenzyme undergoes reduction of the pyridine ring by accepting two electrons from a hydride ion, as shown in Figure 28.14.
+The reduced forms of NAD+ and NADP+ are NADH and NADPH, respectively.
+[Note: A metabolite of tryptophan, quinolinate, can be converted to NAD(P).
+In comparison, 60 mg of tryptophan = 1 mg of niacin.] to NADH.
+[Note: The hydride ion consists of a hydrogen (H) atom plus an electron.] = phosphate.
+A.
+Retinoic acid, derived from oxidation of retinol, mediates most of the actions of the retinoids, except for vision, which depends on retinal, the aldehyde derivative of retinol.
+A.
+Structure
+
+The retinoids include the natural forms of vitamin A, retinol and its metabolites (Fig.
+28.18), and synthetic forms (drugs).
+1.
+Retinol: A primary alcohol containing a β-ionone ring with an unsaturated side chain, retinol is found in animal tissues as a retinyl ester with long-chain FA.
+It is the storage form of vitamin A.
+2.
+Retinal: This is the aldehyde derived from the oxidation of retinol.
+Retinal and retinol can readily be interconverted.
+3.
+Retinoic acid: This is the acid derived from the oxidation of retinal.
+Retinoic acid cannot be reduced in the body and, therefore, cannot give rise to either retinal or retinol.
+4.
+β-Carotene: Plant foods contain β-carotene (provitamin A), which can be oxidatively and symmetrically cleaved in the intestine to yield two molecules of retinal.
+In humans, the conversion is inefficient, and the vitamin A activity of β-carotene is only about 1/12 that of retinol.
+B.
+Retinol derived from esters and from the reduction of retinal from β-carotene cleavage is reesterified to long-chain FA within the enterocytes and secreted as a component of chylomicrons into the lymphatic system.
+Rhodopsin, the visual pigment of the rod cells in the retina, consists of 11-cis retinal bound to the protein opsin (see Fig.
+28.19).
+When rhodopsin, a G protein–coupled receptor, is exposed to light, a series of photochemical isomerizations occurs, which results in the bleaching of rhodopsin and release of all-trans retinal and opsin.
+Regeneration of rhodopsin requires isomerization of all-trans retinal back to 11-cis retinal.
+All-trans retinal is reduced to all-trans retinol, esterified, and isomerized to 11-cis retinol that is oxidized to 11-cis retinal.
+The latter combines with opsin to form rhodopsin, thus completing the cycle.
+Similar reactions are responsible for color vision in the cone cells.
+2.
+Reproduction: Retinol and retinal are essential for normal reproduction, supporting spermatogenesis in the male and preventing fetal resorption in the female.
+Retinoic acid is inactive in maintaining reproduction and in the visual cycle but promotes growth and differentiation of epithelial cells.
+F.
+Severe deficiency leads to xerophthalmia, a pathologic dryness of the conjunctiva and cornea, caused, in part, by increased keratin synthesis.
+If untreated, xerophthalmia results in corneal ulceration and, ultimately, in blindness because of the formation of opaque scar tissue.
+The condition is most commonly seen in children in developing tropical countries.
+Rod cells in the retina detect white and black images and work best in low light, for example, at night.
+Rhodopsin, the visual pigment of the rod cells, consists of 11-cis retinal bound to the protein opsin.
+Vitamin C is required for the hydroxylation of proline and lysine during collagen synthesis.
+Cu accumulates in the liver; leaks into the blood; and is deposited in the brain, eyes, kidneys, and skin.
+Kayser-Fleischer rings (corneal deposits of Cu) may be present (Fig.
+29.7).
+Life-long use of Cu-chelating agents, such as penicillamine, is the treatment.
+The bioavailability (percent of the amount ingested that is able to be absorbed) of a mineral can be influenced by other minerals.
+For example, excess Zn decreases the absorption of Cu, and Cu is needed for the absorption of Fe.
+B.
+Iron
+
+The adult body typically contains 3–4 g of Fe.
+It is a component of many proteins, both catalytic (for example, hydroxylases such as prolyl hydroxylase, see p.
+47) and noncatalytic.
+Iron can be linked to sulfur (S) as seen in the Fe–S proteins of the electron transport chain (see p.
+75), or it can be part of the heme prosthetic group (see p.
+25) in proteins such as hemoglobin (~70% of all Fe), myoglobin, and the cytochromes.
+[Note: Free ionic Fe is toxic because it can cause production of the hydroxyl radical, a reactive oxygen species (ROS).] Dietary Fe is available as Fe2+ in heme (animal sources) and Fe3+ in nonheme sources (plants).
+Heme iron is less abundant, but it is better absorbed.
+Meat, poultry, some shellfish, ready-toeat cereals, lentils, and molasses are good dietary sources of Fe.
+About 10% of ingested Fe is absorbed.
+This amount, ~1−2 mg/day, is sufficient to replace Fe lost from the body primarily by the sloughing of cells.
+1.
+Absorption, storage, and transport: Intestinal uptake of heme is by a heme carrier protein (Fig.
+29.8).
+Within the enterocytes, heme oxygenase releases Fe2+ from heme (see p.
+282).
+Nonheme Fe is taken up via the apical membrane protein divalent metal ion transporter-1 (DMT-1).
+This can cause nervousness, weight loss, increased perspiration and heart rate, protruding eyes (exophthalmos, Fig.
+29.16), and goiter.
+B.
+Selenium
+
+Se is present in ~25 human proteins (selenoproteins) as a constituent of the amino acid selenocysteine, which is derived from serine (see p.
+268).
+Selenoproteins include glutathione peroxidase that oxidizes glutathione in the reduction of hydrogen peroxide, a ROS, to water (see p.
+148); thioredoxin reductase that reduces thioredoxin, a coenzyme of ribonucleotide reductase (see p.
+Ophthalmology consult revealed Kayser-Fleischer rings in the cornea.
+The patient was started on penicillamine and zinc.
+Correct answer = H.
+Some copper leaks into the blood and is deposited in the brain, eyes, kidney, and skin.
+This results in liver and kidney damage, neurologic effects, and corneal changes caused by the excess copper.
+Administration of the metal chelator penicillamine is the treatment.
+The first clinical trial of RNAi-based therapy involved the neovascular form of age-related macular degeneration (AMD), which is triggered by overproduction of vascular endothelial growth factor (VEGF), leading to the sprouting of excess blood vessels behind the retina.
+Lipid deposits are noted on the periphery of his corneas (corneal arcus; see left image) and under the skin on and around his eyelids (xanthelasmas; see right image).
+No deposits on his tendons (xanthomas) are detected.
+Pertinent Test Results: BJ’s electrocardiogram is consistent with a myocardial infarction (MI).
+Angiography reveals areas of severe stenosis (narrowing) of several coronary arteries.
+Initial results from the clinical laboratory include the following:
+
+H = High; L = Low.
+Eye movement was normal.
+Neither icterus (jaundice) nor edema (swelling due to fluid retention) was seen.
+Pertinent Findings: The physical examination is remarkable for the presence of a red, circular, flat lesion ~11 cm in size that resembles a bullseye (erythema migrans) (see image at right).
+KL also has a low-grade fever.
+Diagnosis: KL has Lyme disease caused by the bacterium Borrelia burgdorferi, which is transmitted by the bite of a tick in the genus Ixodes.
+Infected ticks are endemic in the Northeast region of the United States.
+Treatment: KL is prescribed doxycycline, an antibiotic in the tetracycline family.
+Monitoring of KL will continue until all symptoms have completely resolved.
+His skin turns red (erythema) and his eyes hurt (photophobia) if he is exposed to the sun for any period of time.
+Frequent skin and eye examinations are recommended.
+Last night, his mother noticed that his eyes had a yellow tint.
+JF says he feels as though he has no energy.

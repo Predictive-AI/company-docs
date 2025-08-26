@@ -1,0 +1,498 @@
+These transposable DNA elements (transposons) are parasitic DNA sequences that can spread within the genomes they colonize.
+In the process, they often disrupt the function or alter the regulation of existing genes.
+On occasion, they have created altogether novel genes through fusions between transposon sequences and segments of existing genes.
+4–13 Look at the two yeast colonies in Figure Q4–3.
+Each of these colonies contains about 100,000 cells descended from a single yeast cell, originally somewhere in the middle of the clump.
+A white colony arises when the Ade2 gene is expressed from its normal chromosomal location.
+When the Ade2 gene is moved to a location near a telomere, it is packed into heterochromatin and inactivated in most cells, giving rise to colonies that are mostly red.
+In these largely red colonies, white sectors fan out from the middle of the colony.
+In both the red and white sectors, the Ade2 white colony of yeast cells red colony of yeast cells with white sectors
+
+Figure Q4–3 Position effect on expression of the yeast Ade2 gene (Problem 4–13).
+The Ade2 gene codes for one of the enzymes of adenosine biosynthesis, and the absence of the Ade2 gene product leads to the accumulation of a red pigment.
+Therefore a colony of cells that express Ade2 is white, and one composed of cells in which the Ade2 gene is not expressed is red.
+Explain why white sectors have formed near the rim of the red colony.
+Based on the patterns observed, what can you conclude about the propagation of the transcriptional state of the Ade2 gene from mother to daughter cells in this experiment?
+For example, in a type of colon cancer called hereditary nonpolyposis colon cancer (HNPCC), spontaneous mutation of the one functional gene produces a clone of somatic cells that, because they are deficient in mismatch proofreading, accumulate mutations unusually rapidly.
+Most cancers arise in cells that have accumulated multiple mutations (see pp.
+1096–1097), and cells deficient in mismatch proofreading therefore have a greatly enhanced chance of becoming cancerous.
+Fortunately, most of us inherit two good copies of each gene that encodes a mismatch proofreading protein; this protects us, because it is highly unlikely for both copies to become mutated in the same cell.
+As a replication fork moves along double-strand DNA, it creates what has been called the “winding problem.” The two parental strands, which are wound around each other, must be unwound and separated for replication to occur.
+For every 10 nucleotide pairs replicated at the fork, one complete turn of the parental double helix must be unwound.
+In principle, this unwinding can be achieved by rapidly rotating the entire chromosome ahead of a moving fork; however, this is energetically highly unfavorable (particularly for long chromosomes) and, instead, the DNA in front of a replication fork becomes overwound (Figure 5–20).
+The over-winding, in turn, is continually relieved by proteins known as DNA topoisomerases.
+Thus, we saw previously that defects in a human gene whose product normally functions to repair the mismatched base pairs resulting from DNA replication errors can lead to an inherited predisposition to cancers of the colon and some other organs, reflecting an increased mutation rate.
+In another human disease, xeroderma pigmentosum (XP), the afflicted individuals have an extreme sensitivity to ultraviolet radiation because they are unable to repair certain DNA photo-products.
+Because the DNA fragments were derived directly from the chromosomal DNA of the organism of interest, the resulting collection—called a genomic library—will represent the entire genome of that organism (Figure 8–30), spread out over tens of thousands of individual bacterial colonies.
+An alternative strategy, one that enriches for protein-coding genes, is to begin the cloning process by selecting only those DNA sequences that are transcribed into mRNA and thus correspond to protein-encoding genes.
+This is done by extracting the mRNA from cells and then making a DNA copy of each mRNA
+
+Figure 8–30 Human genomic libraries containing DNA fragments that represent the whole human genome can be constructed using restriction nucleases and DNA ligase.
+Such a genomic library consists of a set of bacteria, each carrying a different fragment of human DNA.
+For simplicity, only the colored DNA fragments are shown in the library; in reality, all of the different gray fragments will also be represented.
+Figure 8–29 A DNA fragment can be replicated inside a bacterial cell.
+To clone a particular fragment of DNA, it is first inserted into a plasmid vector, as shown in Figure 8–27.
+The resulting recombinant plasmid DNA is then introduced into a bacterium, where it is replicated many millions of times as the bacterium multiplies.
+For simplicity, the genome of the bacterial cell is not shown.
+millions of genomic DNA fragments molecule present—a so-called complementary DNA, or cDNA.
+The copying reaction is catalyzed by the reverse transcriptase enzyme of retroviruses, which synthesizes a complementary DNA chain on an RNA template.
+The single-stranded cDNA molecules synthesized by the reverse transcriptase are converted by DNA polymerase into double-stranded cDNA molecules, and these molecules are inserted into a plasmid or virus vector and cloned (Figure 8–31).
+Each clone obtained in this way is called a cDNA clone, and the entire collection of clones derived from one mRNA preparation constitutes a cDNA library.
+Figure 8–32 illustrates some important differences between genomic DNA clones and cDNA clones.
+Genomic clones represent a random sample of all of the DNA sequences in an organism—both coding and noncoding—and, with very rare exceptions, are the same regardless of the cell type used to prepare them.
+By contrast, cDNA clones contain only those regions of the genome that have been transcribed into mRNA.
+Because the cells of different tissues produce distinct sets of mRNA molecules, a distinct cDNA library is obtained for each type of cell used to prepare the library.
+The resulting genomic library consisted of tens of thousands of bacterial colonies, each containing a different human DNA insert.
+The nucleotide sequence of each insert was determined separately and the sequence of the entire genome was stitched together from the pieces.
+The most important advantage of cDNA clones, over genomic clones, is that they contain the uninterrupted coding sequence of a gene.
+When the aim of the cloning, for example, is to produce the protein in large quantities by expressing the cloned gene in a bacterial or yeast cell, it is more preferable to start with cDNA.
+Genomic and cDNA libraries are inexhaustible resources, which are widely shared among investigators.
+Today, many such libraries are also available from commercial sources.
+With permission from Elsevier.) mutant cells proliferate and form a colony at the permissive temperature mutant cells fail to proliferate and form a colony at the nonpermissive conditional mutations.
+The mutant individuals function normally as long as “permissive” conditions prevail, but demonstrate abnormal gene function when subjected to “nonpermissive” (restrictive) conditions.
+In organisms with temperature-sensitive mutations, for example, the abnormality can be switched on and off experimentally simply by changing the ambient temperature; thus, a cell containing a temperature-sensitive mutation in a gene essential for survival will die at a nonpermissive temperature but proliferate normally at the permissive temperature (Figure 8–46).
+The temperature-sensitive gene in such a mutant usually contains a point mutation that causes a subtle change in its protein product; for example, the mutant protein may function normally at low temperatures but unfold at higher temperatures.
+Temperature-sensitive mutations were crucial to find the bacterial genes that encode the proteins required for DNA replication.
+The mutants were identified by screening populations of mutagen-treated bacteria for cells that stop making DNA when they are warmed from 30°C to 42°C.
+These mutants were later used to identify and characterize the corresponding DNA replication proteins (discussed in Chapter 5).
+Similarly, screens for temperature-sensitive mutations led to the identification of many proteins involved in regulating the cell cycle, as well as many proteins involved in moving proteins through the secretory pathway in yeast.
+Related screening approaches demonstrated the function of enzymes involved in the principal metabolic pathways of bacteria and yeast (discussed in Chapter 2) and identified many of the gene products responsible for the orderly development of the Drosophila embryo (discussed in Chapter 21).
+Mutations Can Cause Loss or Gain of Protein Function
+
+Gene mutations are generally classed as “loss of function” or “gain of function.” A loss-of-function mutation results in a gene product that either does not work or works too little; thus, it can reveal the normal function of the gene.
+A gain-of-function mutation results in a gene product that works too much, works at the wrong time or place, or works in a new way (Figure 8–47).
+They divide and form colonies, which are transferred to two identical Petri dishes by replica plating.
+One of these plates is incubated at the permissive temperature, the other at the nonpermissive temperature.
+Cells containing a temperature-sensitive mutation in a gene essential for proliferation can divide at the normal, permissive temperature but fail to divide at the elevated, nonpermissive temperature.
+Temperature-sensitive mutations of this type were especially useful for identifying genes needed for DNA replication, an essential process.
+Figure 8–47 Gene mutations that affect their protein product in different ways.
+In this example, the wild-type protein has a specific cell function denoted by the red rays.
+Mutations that eliminate this function or inactivate it at higher temperatures are shown.
+The conditional mutant protein carries an amino acid substitution (red) that prevents its proper folding at 37ºC, but allows the protein to fold and function normally at 25ºC.
+Such temperature-sensitive conditional mutations are especially useful for studying essential genes; the organism can be grown under the permissive condition and then be moved to the nonpermissive condition to study the consequences of losing the gene product.
+of function.
+It is easy to determine if a mutation is dominant or recessive.
+One simply mates a mutant with a wild type to obtain diploid cells or organisms.
+The progeny from the mating will be heterozygous for the mutation.
+If the mutant phenotype is no longer observed, one can conclude that the mutation is recessive and is very likely to be a loss-of-function mutation (see Panel 8–2).
+Complementation Tests Reveal Whether Two Mutations Are in the Same Gene or Different Genes
+
+A large-scale genetic screen can turn up many different mutations that show the same phenotype.
+These defects might lie in different genes that function in the same process, or they might represent different mutations in the same gene.
+Alternative forms of the same gene are known as alleles.
+TRANSGENIC MOUSE WITH ONE COPY OF TARGET GENE REPLACED BY ALTERED GENE IN GERM LINE SOMATIC CELLS OF OFFSPRING TESTED FOR PRESENCE OF ALTERED GENE, AND SELECTED MICE BRED TO TEST FOR GENE IN GERM-LINE CELLS BIRTH MATE AND HARVEST EARLY EMBRYOS HYBRID EARLY EMBRYO PARTLY FORMED FROM ES CELLS INTRODUCE HYBRID EARLY EMBRYO INTO PSEUDOPREGNANT MOUSE isolated early embryo in culture altered version of target gene constructed by genetic engineering INTRODUCE A DNA FRAGMENT CONTAINING ALTERED GENE INTO MANY CELLS TEST FOR THE RARE COLONY IN WHICH THE DNA FRAGMENT HAS REPLACED ONE COPY OF THE NORMAL GENE LET EACH CELL PROLIFERATE TO FORM A COLONY ES cells with one copy of target gene replaced by mutant gene INJECT ES CELLS INTO EARLY EMBRYO
+
+The ability to prepare transgenic mice lacking a known normal gene has been a major advance, and the technique has been used to determine the functions of many mouse genes (Figure 8–54).
+(2003) Mitochondrial DNa mutations in human colonic crypt stem cells.
+J.
+Clin.
+Invest.
+112, 1351–60.
+Wallace DC (1999) Mitochondrial diseases in man and mouse.
+Science 283, 1482–1488.
+Williams ta, Foster pG, Cox CJ & Embley tM (2014) an archaeal origin of eukaryotes supports only two primary domains of life.
+Nature 504, 231–36.
+When things change, cells respond.
+Every cell, from the humble bacterium to the most sophisticated eukaryotic cell, monitors its intracellular and extracellular environment, processes the information it gathers, and responds accordingly.
+Unicellular organisms, for example, modify their behavior in response to changes in environmental nutrients or toxins.
+The cells of multicellular organisms detect and respond to countless internal and extracellular signals that control their growth, division, and differentiation during development, as well as their behavior in adult tissues.
+APC gets its name from the finding that the gene encoding it is often mutated in a type of benign tumor (adenoma) of the colon; the tumor projects into the lumen as a polyp and can eventually become malignant.
+(This APC should not be confused with the anaphase-promoting complex, or APC/C, that plays a central part in selective protein degradation during the cell cycle—see Figure 17–15A.)
+
+Wnt proteins regulate β-catenin proteolysis by binding to both a Frizzled protein and a co-receptor that is related to the low-density lipoprotein (LDL) receptor (discussed in Chapter 13) and is therefore called an LDL-receptor-related protein (LRP).
+In a poorly understood process, the activated receptor complex recruits the Dishevelled scaffold and promotes the phosphorylation of the LRP receptor by the two protein kinases, GSK3 and CK1.
+Axin is brought to the receptor complex and inactivated, thereby disrupting the β-catenin degradation complex in the cytoplasm.
+In this way, the phosphorylation and degradation of β-catenin are prevented, enabling unphosphorylated β-catenin to accumulate and translocate to the nucleus, where it alters the pattern of gene transcription (Figure 15–60B).
+Figure 15–60 The Wnt/β-catenin signaling pathway.
+(A) In the absence of a Wnt signal, β-catenin that is not bound to cell–cell adherens junctions (not shown) interacts with a degradation complex containing APC, axin, GSK3, and CK1.
+In this complex, β-catenin is phosphorylated by CK1 and then by GSK3, triggering its ubiquitylation and degradation in proteasomes.
+Wnt-responsive genes are kept inactive by the Groucho co-repressor protein bound to the transcription regulator LEF1/TCF.
+(B) Wnt binding to Frizzled and LRP clusters the two co-receptors together, and the cytosolic tail of LRP is phosphorylated by GSK3 and then by CK1.
+Axin binds to the phosphorylated LRP and is inactivated and/or degraded, resulting in disassembly of the degradation complex.
+The phosphorylation of β-catenin is thereby prevented, and unphosphorylated β-catenin accumulates and translocates to the nucleus, where it binds to LEF1/ TCF, displaces the co-repressor Groucho, and acts as a coactivator to stimulate the transcription of Wnt target genes.
+The scaffold protein Dishevelled is required for the signaling pathway to operate; it binds to Frizzled and becomes phosphorylated (not shown), but its precise role is unknown.
+In the absence of Wnt signaling, Wnt-responsive genes are kept silent by an inhibitory complex of transcription regulatory proteins.
+The complex includes proteins of the LEF1/TCF family bound to a co-repressor protein of the Groucho family (see Figure 15–60A).
+In response to a Wnt signal, β-catenin enters the nucleus and binds to the LEF1/TCF proteins, displacing Groucho.
+The β-catenin now functions as a coactivator, inducing the transcription of the Wnt target genes (see Figure 15–60B).
+Thus, as in the case of Notch signaling, Wnt/β-catenin signaling triggers a switch from transcriptional repression to transcriptional activation.
+Among the genes activated by β-catenin is Myc, which encodes a protein (Myc) that is an important regulator of cell growth and proliferation (discussed in Chapter 17).
+Mutations of the Apc gene occur in 80% of human colon cancers (discussed in Chapter 20).
+These mutations inhibit the protein’s ability to bind β-catenin, so that β-catenin accumulates in the nucleus and stimulates the transcription of c-Myc and other Wnt target genes, even in the absence of Wnt signaling.
+The resulting uncontrolled cell growth and proliferation promote the development of cancer.
+Various secreted inhibitory proteins regulate Wnt signaling in development.
+Some bind to the LRP receptors and promote their down-regulation, whereas others compete with Frizzled receptors for secreted Wnts.
+In Drosophila at least, Wnts activate negative feedback loops, in which Wnt target genes encode proteins that help shut the response off; some of these proteins inhibit Dishevelled, and others are secreted inhibitors.
+Hedgehog Proteins Bind to Patched, Relieving Its Inhibition of Smoothened
+
+Hedgehog proteins and Wnt proteins act in similar ways.
+In a study of 35 primary lung and colon tumors, half the tumors were found to have amplified and overexpressed a gene for a secreted protein that binds to Fas ligand.
+How do you suppose that overexpression of this protein might contribute to the survival of these tumor cells?
+Explain your reasoning.
+18–4 Development of the nematode Caenorhabditis elegans generates exactly 959 somatic cells; it also produces an additional 131 cells that are later eliminated by apoptosis.
+Classical genetic experiments in C.
+elegans isolated mutants that led to the identification of the first genes involved in apoptosis.
+Of the many mutations affecting apoptosis in the nematode, none have ever been found in the gene for cytochrome c.
+Why do you suppose that such a central effector molecule in apoptosis was not found in the many genetic screens for “death” genes that have been carried out in C.
+elegans?
+18–5 Imagine that you could microinject cytochrome c into the cytosol of wild-type mammalian cells and of cells that were doubly defective for Bax and Bak.
+Would you expect one, both, or neither type of cell to undergo apoptosis?
+Explain your reasoning.
+They are also present in the choanoflagellates, which can exist either as free-living unicellular organisms or as multicellular colonies and are thought to be representatives of the group of protists from which all animals evolved.
+Other eukaryotes, including fungi and plants, lack cadherins, and they are also absent from bacteria and archaea.
+Cadherins therefore seem to be part of the essence of what it is to be an animal.
+The cadherins take their name from their dependence on Ca2+ ions: removing Ca2+ from the extracellular medium causes adhesions mediated by cadherins to come apart.
+Cancer cells are defined by two heritable properties: (1) they reproduce in defiance of the normal restraints on cell growth and division, and (2) they invade and colonize territories normally reserved for other cells.
+It is the combination of these properties that makes cancers particularly dangerous.
+An abnormal cell that grows (increases in mass) and proliferates (divides) out of control will give rise to a tumor, or neoplasm—literally, a new growth.
+As long as the neoplastic cells have not yet become invasive, however, the tumor is said to be benign.
+For most types of such neoplasms, removing or destroying the mass locally usually achieves a complete cure.
+A tumor is considered a true cancer if it is malignant; that is, when its cells have acquired the ability to invade surrounding tissue.
+Invasiveness is an essential characteristic of cancer cells.
+In the world as a whole, the five most common cancers are those of the lung, stomach, breast, colon/rectum, and uterine cervix (included in the figure under the heading of reproductive tract), and the total number of new cancer cases recorded per year is just over 6 million.
+The number of newly 180 diagnosed cases of colon cancer in women in England and Wales in 1 year is plotted as a function of age at diagnosis, relative to the total number of individuals in each age group.
+The incidence of cancer rises steeply as a function of age.
+If only a single mutation were required to trigger the cancer and this mutation had an equal chance of occurring at any time, the incidence of this cancer would be the same at all ages.
+Analyses of this type suggest that the development of a solid tumor instead requires five to eight independent accidents (“hits”) that occur randomly over time.
+This calculation incidence rate per 100,000 assumes that the mutation rate remains constant as a cancer evolves, where in fact it often increases (see p.
+1097).
+(Data from C.
+Muir et al., Cancer
+
+Incidence in Five Continents, Vol.
+V.
+These may coexist in the same mass of tumor tissue; or they may migrate and colonize separate environments suited to their individual quirks, where they settle, thrive, and progress as independently evolving metastases.
+As new mutations arise within each tumor mass, different subclones may gain an advantage and come to predominate, only to be overtaken by others or outgrown by their own sub-subclones.
+The increasing genetic diversity as a cancer progresses is one of the chief factors that make cures difficult.
+Figure 20–8 Stages of progression in the development of cancer of the epithelium of the uterine cervix.
+Pathologists use standardized terminology to classify the types of disorders they see, so as to guide the choice of treatment.
+(A) In a stratified squamous epithelium, dividing cells are confined to the basal layer.
+(B) In this low-grade intraepithelial neoplasia (right half of image), dividing cells can be found throughout the lower third of the epithelium; the superficial cells are still flattened and show signs of differentiation, but this is incomplete.
+(C) In high-grade intraepithelial neoplasia, cells in all the epithelial layers are proliferating and exhibit defective differentiation.
+(D) True malignancy begins when the cells move through or destroy the basal lamina that underlies the basal layer of epithelium and invade the underlying connective tissue.
+(Photographs courtesy of Andrew J.
+Connolly.)
+
+Figure 20–9 Clonal evolution.
+In this schematic diagram, a tumor develops through repeated rounds of mutation and proliferation, giving rise eventually to a clone of fully malignant cancer cells.
+At each step, a single cell undergoes a mutation that either enhances cell proliferation or decreases cell death, so that its progeny become the dominant clone in the tumor.
+Proliferation of each clone hastens the occurrence of the next step of tumor progression by increasing the size of the cell population that is at risk of undergoing an additional mutation.
+The final step depicted here is invasion through the basement membrane, an initial step in metastasis.
+In reality, there are more than the three steps shown here, and a combination of genetic and epigenetic changes are involved.
+Not shown here is the fact that, over time, a variety of competing subclones will often arise in a tumor.
+As we will discuss later, this heterogeneity complicates cancer therapies (see Figure 20–30).
+Most human cancer cells accumulate genetic changes at an abnormally rapid rate and are said to be genetically unstable.
+The extent of this instability and its molecular origins differ from cancer to cancer and from patient to patient, as we shall discuss in a later section.
+The basic phenomenon was evident even before modern molecular analyses.
+For example, the cells of many cancers show grossly abnormal sets of chromosomes, with duplications, deletions, and translocations that are visible at mitosis (Figure 20–10).
+When the cells are maintained in culture, these patterns of chromosomal disruption can often be seen to evolve rapidly and in a seemingly haphazard way.
+Figure 20–14Cross-section of a colon adenocarcinoma that has metastasized to the lung.
+Metastasis is itself a multi-step process: the cancer cells first have to invade local tissues and vessels, move through the circulation, leave the vessels, and then establish new cellular colonies at distant sites (Figure 20–16).
+The next step in metastasis—the establishment of colonies in distant organs— begins with entry into the circulation: the invasive cancer cells must penetrate the
+
+Figure 20–15 The tumor microenvironment plays a role in tumorigenesis.
+1102 Chapter 20: Cancer normal epithelium cells grow as benign tumor in epithelium cells become invasive and enter capillary (fewer than 1 in 1000 cells will survive to form metastases) adhere to blood vessel escape from blood vessel colonize liver, forming wall in liver to form micrometastasis full-blown metastasis
+
+Figure 20–16Steps in the process of metastasis.
+Studies in animals show that typically far fewer than one in every thousand malignant tumor cells that enter the bloodstream will colonize a new tissue so as to produce a detectable tumor at a new site.
+The final step of colonization seems to be the most difficult: like the Vikings who landed on the inhospitable shores of Greenland, the migrant cells may fail to survive in the alien environment; or they may only thrive there for a short while to found a little colony—a micrometastasis—that then dies out (Movie 20.3).
+Many cancers are discovered before they have managed to found metastatic colonies and can be cured by destruction of the primary tumor.
+Cancer cells, by definition, grow and proliferate in defiance of normal controls (that is, they are neoplastic) and are able to invade surrounding tissues and colonize distant organs (that is, they are malignant).
+By giving rise to secondary tumors, or metastases, they become difficult to eradicate by surgery or local irradiation.
+Cancers are thought to originate from a single cell that has experienced an initial mutation, but the progeny of this cell must undergo many further changes, requiring additional mutations and epigenetic events, to become cancerous.
+All of these changes increase the ability of cancer cells to survive, grow, and divide in their original tissue and then to metastasize, founding new colonies in foreign environments.
+The evolution of a tumor also depends on other cells present in the tumor microenvironment, collectively called stromal cells, that the cancer attracts and manipulates.
+Since many changes are needed to confer this collection of asocial behaviors, it is not surprising that most cancer cells are genetically and/or epigenetically unstable.
+This instability is thought to be selected for in the clones of aberrant cells that are able to produce tumors, because it greatly accelerates the accumulation of the further genetic and epigenetic changes that are required for tumor progression.
+CANCER-CRITICAL GENES: hOW ThEY ARE FOUND AND WhAT ThEY DO
+
+As we have seen, cancer depends on the accumulation of inherited changes in somatic cells.
+To understand it at a molecular level we need to identify the mutations and epigenetic changes involved and to discover how they give rise to cancerous cell behavior.
+Finding the relevant cells is often easy; they are favored by natural selection and call attention to themselves by giving rise to tumors.
+But how do we identify those genes with the cancer-promoting changes among all the other genes in the cancerous cells?
+A typical cancer depends on a whole set of mutations and epigenetic changes—usually a somewhat different set in each individual patient.
+In addition, a given cancer cell will also contain a large number of somatic mutations that are accidental by-products—so-called passengers rather than drivers—of its genetic instability, and it can be difficult to distinguish these meaningless changes from those changes that have a causative role in the disease.
+We shall end the section by discussing colon cancer as an extended example, showing how a succession of changes in cancer-critical genes enables a tumor to evolve from one pattern of bad behavior to another that is worse.
+The Identification of Gain-of-Function and Loss-of-Function Cancer Mutations has Traditionally Required Different Methods
+
+Cancer-critical genes are grouped into two broad classes, according to whether the cancer risk arises from too much activity of the gene product or too little.
+Genes of the first class, in which a gain-of-function mutation can drive a cell toward cancer, are called proto-oncogenes; their mutant, overactive or overexpressed forms are called oncogenes.
+Genes of the second class, in which a loss-of-function mutation can contribute to cancer, are called tumor suppressor genes.
+In either case, the mutation may lead toward cancer directly (by causing cells to proliferate when they should not) or indirectly—for example, by causing genetic or epigenetic instability and so hastening the occurrence of other inherited changes that directly stimulate tumor growth.
+Those genes whose alteration results in genomic instability represent a subclass of cancer-critical genes that are sometimes called genome maintenance genes.
+As we shall see, mutations in oncogenes and tumor suppressor genes can have similar effects in promoting the development of cancer; overproduction of a signal for cell proliferation, for example, can result from either kind of mutation.
+Thus, from the point of view of a cancer cell, oncogenes and tumor suppressor genes—and the mutations that affect them—are flip sides of the same coin.
+The techniques that led to the discovery of these two categories of genes, however, are quite different.
+The mutation of a single copy of a proto-oncogene that converts it to an oncogene has a dominant, growth-promoting effect on a cell (Figure 20–17A).
+When DNA was extracted from the human tumor cells, broken into fragments, and introduced into the cultured cells, occasional colonies of abnormally proliferating cells began to appear in the culture dish.
+These cells showed a transformed phenotype, outgrowing the untransformed cells in the culture and piling up in layer upon layer (see Figure 20–11).
+Each colony was a clone originating from a single cell that had incorporated a DNA fragment that drove cancerous behavior.
+This fragment, which carried markers of its human origin, could be isolated from the transformed cultured mouse cells.
+And once isolated and sequenced, it could be recognized: it contained a human version of a gene already known from study of a retrovirus that caused tumors in rats—an oncogene called v-Ras.
+Systematic surveys of the pro-tein-coding genes in common solid tumors—such as those of the breast, colon, brain, or pancreas—have revealed that an average of 33 to 66 genes have undergone somatic mutation affecting the sequence of their protein product.
+Mutations in noncoding regions of the genome are much more numerous, as one would expect from the much larger fraction of the genome that noncoding DNA represents.
+But they are considerably more difficult to interpret.
+The high frequency of mutations testifies to the genetic instability of many cancer cells, but it leaves us with a difficult problem.
+How can we discover which of the mutations are drivers of cancer—that is, causal factors in the development of the disease—and which are merely passengers—mutations that happen to have occurred in the same cell as the driver mutations, thanks to genetic instability, but are irrelevant to the development of the disease?
+A simple criterion is based on frequency of occurrence.
+Driver mutations affecting a gene that plays a part in the disease will be seen repeatedly, in many different patients.
+In contrast, passenger mutations, occurring at more-or-less random locations in the genome and conferring no selective advantage on the cancer cell, are unlikely to be found in the same genes in different patients.
+Figure 20–25 shows the results of an analysis of this sort for a large sample of colorectal cancers.
+The different sites in the genome are laid out on a two-dimensional array, with chromosome serial number along one axis and position within each chromosome along the other.
+The frequency with which mutations are encountered is shown by height above this plane, creating a mutation “landscape” with mountains (sites where mutations are found in a large proportion of the tumors in the sample), hills (where mutations are found less frequently but still more often than would be expected for a random scattering over the genome), and hillocks (sites of occasional mutations, occurring at a frequency no higher than would be expected for mutations scattered at random in each individual tumor).
+The mountains and the hills are strong candidates to be the sites of driver mutations—in other words, sites of cancer-critical genes; the hillocks are likely to correspond to passengers.
+Indeed, many of the mountains and hills turn out to be sites of known oncogenes or tumor suppressor genes, whereas the hillocks mostly correspond to genes that have no known or probable role in causation of cancer.
+Of course, some hillocks may correspond to genes that are mutated in only a few rare patients but are nevertheless cancer-critical for them.
+About One Percent of the Genes in the human Genome Are Cancer-Critical
+
+From studies such as the one just described, it is estimated that the number of driver mutations for an individual case of cancer (the sum of meaningful epigenetic and genetic changes in both coding sequences and regulatory regions) is typically on the order of 10, explaining why cancer progression generally involves an increase in genetic and/or epigenetic instability that enhances the rate of such changes.
+Figure 20–25 The mutation landscape in colorectal cancer.
+In this two-dimensional representation of the human genome, the green surface depicts the 22 human autosomes plus the X sex chromosome as being laid out side-by-side in numerical order from left to right, with the DNA sequence of each chromosome running from back to front.
+The mountains represent the locations of genes mutated with high frequency in different, independent tumors.
+As indicated, these are suspected driver mutations in the adenomatous polyposis coli (APC), K-Ras, p53, phosphoinositide 3-kinase (PIK3CA), and ubiquitin ligase (FBXW7) proteins.
+(Adapted from L.D.
+Wood et al., Science 318:1108–1113, 2007.)
+
+By compiling the data for different types of cancer, each with its own range of identified driver mutations, we can develop a comprehensive catalog of genes that are strongly suspected to be cancer-critical.
+Current estimates put the total number of such genes at about 300, about 1% of the genes in the human genome.
+These cancer-critical genes are amazingly diverse.
+Their products include secreted signal proteins, transmembrane receptors, GTP-binding proteins, protein kinases, transcription regulators, chromatin modifiers, DNA repair enzymes, cell–cell adhesion molecules, cell-cycle controllers, apoptosis regulators, scaffold proteins, metabolic enzymes, components of the RNA splicing machinery, and more besides.
+Diversification accelerates as they metastasize and colonize new territories, where they encounter new selection pressures.
+The longer the evolutionary process continues, the harder it becomes to catch them all in the same net and kill them.
+The Changes in Tumor Cells That Lead to Metastasis Are Still Largely a Mystery
+
+Perhaps the most significant gap in our understanding of cancer concerns invasiveness and metastasis.
+The remaining steps in metastasis, involving exit from a blood or lymphatic vessel and the effective colonization of remote sites, are much harder to study.
+Colorectal cancers arise from the epithelium lining the colon (the large intestine) and rectum (the terminal segment of the gut).
+For both the small and large intestine, the epithelium is renewed at an extraordinarily rapid rate, taking about a week to completely replace most of the epithelial sheet.
+In both regions, the renewal depends on stem cells that lie in deep pockets of the epithelium, called intestinal crypts.
+The signals that maintain the stem cells and control the normal organization and renewal of the epithelium are beginning to be quite well understood, as explained in Chapter 22.
+Mutations that disrupt these signals begin the process of tumor progression for most colorectal cancers (Movie 20.6).
+However, routine examination of normal adults with a colonoscope (a fiber
+
+Figure 20–33 An immunodeficient mouse, as used in transplantation assays to test human cancer cells for their ability to found new tumors.
+This nude mouse has a mutation that blocks development of the thymus and, as a side effect, robs it of hair.
+Because it has practically no T cells, it tolerates grafts of cells even from other species.
+(Courtesy of harlan Sprague Dawley.) optic device for viewing the interior of the colon and rectum) often reveals a small benign tumor, or adenoma, of the gut epithelium in the form of a protruding mass of tissue called a polyp (see Figure 22–4).
+These adenomatous polyps are believed to be the precursors of a large proportion of colorectal cancers.
+Thus, when people are screened by colonoscopy in their fifties and the polyps are removed through the colonoscope—a quick and easy surgical procedure—the subsequent incidence of colorectal cancer is much lower: according to some studies, less than a quarter of what it would be otherwise.
+Others are involved in smaller numbers of colon cancers, and some of these are listed in Table 20–1.
+The role of Apc first came to light through study of certain families showing a rare type of hereditary predisposition to colorectal cancer, called familial
+
+Figure 20–34 Colon of familial adenomatous polyposis coli patient compared with normal colon.
+(A) The normal colon wall is a gently undulating but smooth surface.
+(B) The polyposis colon is completely covered by hundreds of projecting polyps, each resembling a tiny cauliflower when viewed with the naked eye.
+(Courtesy of Andrew Wyllie and Mark Arends.) adenomatous polyposis coli (FAP).
+In this syndrome, hundreds or thousands of polyps develop along the length of the colon (Figure 20–34).
+In addition to the hereditary disease (FAP) associated with Apc mutations, there is a second, more common kind of hereditary predisposition to colon carcinoma in which the course of events differs from the one we have described for FAP.
+In this more common condition, called hereditary nonpolyposis colorectal cancer (HNPCC), the probability of colon cancer is increased without any increase in the number of colorectal polyps (adenomas).
+Moreover, the cancer cells are unusual, in that they have a normal (or almost normal) karyotype.
+The majority of colorectal tumors in non-HNPCC patients, in contrast, have gross chromosomal abnormalities, with multiple translocations, deletions, and other aberrations, as well as having many more chromosomes than normal (Figure 20–35).
+The mutations that predispose HNPCC individuals to colorectal cancer occur in one of several genes that code for central components of the DNA mismatch repair system.
+These genes are homologous in structure and function to the MutL and MutS genes in bacteria and yeast (see Figure 5–19).
+Only one of the two copies of the involved gene is defective, so the repair system is still able to remove the inevitable DNA replication errors that occur in the patient’s cells.
+However, as discussed previously, these individuals are at risk, because the accidental loss or inactivation of the remaining good gene copy will immediately elevate the spontaneous mutation rate by a hundredfold or more (discussed in Chapter 5).
+These genetically unstable cells then can presumably speed through the standard processes of mutation and natural selection that allow clones of cells to progress to malignancy.
+This particular type of genetic instability produces invisible changes in the chromosomes—most notably changes in individual nucleotides and short expansions and contractions of monoand dinucleotide repeats such as AAAA… or CACACA….
+Once the defect in HNPCC patients was recognized, the epigenetic silencing or mutation of mismatch repair genes was found in about 15% of the colorectal cancers occurring in people with no inherited predisposing mutation.
+Thus, the genetic instability found in many colorectal cancers can be acquired in at least two ways.
+The majority of the cancers display a form of chromosomal instability that leads to visibly altered chromosomes, whereas in the others the instability occurs on a much smaller scale and reflects a defect in DNA mismatch repair.
+Indeed, many carcinomas show either chromosomal instability or defective mismatch repair—but rarely both.
+Additionally, loss of p53 is related to the heightened activation
+
+Figure 20–35 Chromosome complements (karyotypes) of colon cancers showing different kinds of genetic instability.
+(A) The karyotype of a typical cancer shows many gross abnormalities in chromosome number and structure.
+Considerable variation can also exist from cell to cell (not shown).
+(B) The karyotype of a tumor that has a stable chromosome complement with few chromosomal anomalies; the genetic abnormalities are mostly invisible, having been created by defects in DNA mismatch repair.
+All of the chromosomes in this figure were stained as in Figure 4–10, the DNA of each human chromosome being marked with a different combination of fluorescent dyes.
+(Courtesy Wael Abdel-Rahman and Paul Edwards.) acquisition of increased genetic and epigenetic instability of oncogenes such as Ras.
+Experiments in mice show that an initial low level of oncogene activation can give rise to a slowly growing tumor even while p53 is functional: genes such as Ras are, after all, part of the normal machinery of growth control, and moderate activation is not stressful for a cell and does not call the p53 protein into play.
+Progression of a tumor from slow to rapid, malignant growth, however, involves activation of oncogenes beyond normal physiological limits to a higher, stressful level.
+If the p53 protein is present and functional, this should lead to cell-cycle arrest or death.
+Only by losing p53 function can the cancer cells with hyperactive oncogenes survive and progress.
+The steps we have just described are only part of the picture.
+It is important to emphasize that each case of colorectal cancer is different, with its own detailed combination of mutations, and that even for the mutations that are commonly shared, the sequence of occurrence may vary.
+The same is true for cancers in general.
+Advances in molecular biology have recently provided the tools to find out precisely which genes are amplified, deleted, mutated, or misregulated by epigenetic mechanisms in the tumor cells of any given patient.
+As we discuss in the next section, such information promises to become as important for the diagnosis and treatment of cancer as was the breakthrough of being able to identify microorganisms for the treatment of infectious diseases.
+The molecular analysis of cancer cells reveals two classes of cancer-critical genes: oncogenes and tumor suppressor genes.
+A set of these genes becomes altered by a combination of genetic and epigenetic accidents to drive tumor progression.
+Many cancer-critical genes code for components of the social control pathways that regulate when cells grow, divide, differentiate, or die.
+In addition, a subclass of tumor suppressors can be categorized as “genome maintenance genes,” because their normal role is to help maintain genome integrity.
+We can often correlate the steps of tumor progression with mutations that activate specific oncogenes and inactivate specific tumor suppressor genes, with colon cancer providing a good example.
+But different combinations of mutations and epigenetic changes are found in different types of cancer, and even in different patients with the same type of cancer, reflecting the random way in which these inherited changes arise.
+Nevertheless, many of the same changes are encountered repeatedly, suggesting that there are a limited number of ways to breach our defenses against cancer.
+Figure 20–36 Suggested typical sequence of genetic changes underlying the development of a colorectal carcinoma.
+This oversimplified diagram provides a general idea of the way mutation and tumor development are related.
+But many other mutations are generally involved, and different colon cancers can progress through different sequences of mutations (and/or epigenetic changes).
+CANCER PREVENTION AND TREATMENT: PRESENT AND FUTURE
+
+We can apply the growing understanding of the molecular biology of cancer to sharpen our attack on the disease at three levels: prevention, diagnosis, and treatment.
+Prevention is always better than cure, and indeed many cancers can be prevented, especially by avoiding smoking.
+Examples include a range
+
+SOUTH AMERICA NORTH AMERICA HAWAII JAPAN CHINA AFRICA prostate, colon, breast prostate, colon, breast stomach naso-pharyngeal Burkitt’s lymphoma Burkitt’s lymphoma (A) EASTERN EUROPE Hodgkin’s disease
+
+Figure 20–37 Cancer incidence is related to environmental influences.
+This map of the world shows the rates of cancer increasing (red arrows) or decreasing (blue arrows) when specific populations move from one location to another.
+Such observations suggest the importance of environmental factors, including diet, in dictating cancer risk.
+(B) Some estimated effects of environment and lifestyle on cancer in the United States (US).
+20–2 In the cellular regulatory pathways that control 20–5 In contrast to colon cancer, whose incidence cell growth and proliferation, the products of oncogenes increases dramatically with age, incidence of osteosarare stimulatory components and the products of tumor coma—a tumor that occurs most commonly in the long suppressor genes are inhibitory components.
+as colon cancer?
+Nguyen DX, Bos PD & Massagué J (2009) Metastasis: from dissemination to organ-specific colonization.
+Nat.
+Rev.
+Cancer 9, 274–284.
+Radtke F & Clevers h (2005) Self-renewal and cancer of the gut: two sides of a coin.
+Science 307, 1904–1909.
+Rowley JD (2001) Chromosome translocations: dangerous liaisons revisited.
+Nat.
+Rev.
+Cancer 1, 245–250.
+Shaw RJ & Cantley LC (2006) Ras, PI(3)K and mTOR signalling controls tumour cell growth.
+Nature 441, 424–430.
+Suvà ML, Riggi N & Bernstein BE (2013) Epigenetic reprogramming in cancer.
+Science 339, 1567–1570.
+Weinberg RA (1995) The retinoblastoma protein and cell cycle control.
+Cell 81, 323–330.
+Cancer Prevention and Treatment: Present and Future
+
+Al-hajj M, Becker MW, Wicha M et al.
+(2004) Therapeutic implications of cancer stem cells.
+Curr.
+Opin.
+Genet.
+Dev.
+14, 43–47.
+After the last ice age ended about 10,000 years ago, marine sticklebacks colonized many newly formed freshwater streams and lakes.
+The routes that the migrant cells follow and the selection of sites that they colonize determine the eventual pattern of muscles in the body.
+The embryonic connective tissues form the framework through which the myoblasts travel, and these tissues provide the cues that guide myoblast distribution.
+As a result, the mutant individuals have nonpigmented (albino) patches of skin and a deficit of nerve cells in the intestine, especially its lower end, the large bowel, which becomes abnormally distended for lack of proper neural control—a potentially lethal condition called megacolon.
+Figure 21–46 Directional migration by local blebbing.
+Germ cells migrate via protrusions that define the leading edge of the cell.
+the persistence and site of the protrusions are biased toward higher levels of cXcL12.
+thus, germ cells migrate up the cXcL12 gradient.
+Figure 21–47 Effect of mutations in the Kit gene.
+Both the baby and the mouse are heterozygous for a loss-of-function mutation that leaves them with only half the normal quantity of Kit gene product.
+In  both cases, pigmentation is defective because pigment cells depend on the gene product as a receptor for a survival factor.
+(courtesy of r.a.
+Fleischman, from r.a.
+Fleischman et al., Proc.
+Natl Acad.
+Sci.
+Migrant cells, such as those of the neural crest, break loose from their original neighbors and travel through the embryo to colonize new sites.
+Many migrant cells, including primordial germ cells, are guided by chemotaxis dependent on the receptor CXCR4 and its ligand CXCL12.
+In general, cells that have similar adhesion molecules on their surfaces cohere and tend to segregate from other cell groups with different surface properties.
+Selective cell–cell adhesion is often mediated by cadherins; repulsion is often driven by ephrin–Eph signaling.
+wnt Signaling maintains the Gut Stem-Cell Compartment
+
+For the gut, the beginnings of an answer to these questions came from studies of cancer of the colon and rectum (the lower end of the gut, also known as the large intestine).
+Some people have a hereditary predisposition to colorectal cancer and, in advance of the invasive disease, develop large numbers of small precancerous tumors (adenomas) in the lining of this part of the gut (Figure 22–4).
+Figure 22–4 An adenoma in the human colon, compared with normal tissue from an adjacent region of the same person’s colon.
+the specimen is from a patient with an inherited mutation in one of his two copies of the Apc gene.
+a mutation in the other Apc gene copy, occurring in a colon epithelial cell during adult life, has given rise to a clone of cells that behave as though the wnt signaling pathway is permanently activated.
+as a result, the cells of this clone form an adenoma—an enormous, steadily expanding mass of giant cryptlike structures.
+Figure 22–5 Clonal analysis using a genetic marker.
+a modern method for tracking cell lineage uses transgenic animals containing two transgenes, which together drive expression of a readily detected and heritable marker protein in a small subset of stem cells.
+the first transgene (top) carries two adjacent protein-coding sequences, GFP and CreERT2, both expressed under the control of the Lgr promoter that is active only in stem cells and not in their differentiated progeny.
+GFP encodes green fluorescent protein (see Chapter 9), which is used here simply to confirm expression in the entire stem-cell population.
+Among these cells there are some that can colonize the irradiated host and permanently reequip it with hematopoietic tissue (Figure 22–30).
+Such experiments prove that the marrow contains hematopoietic stem cells.
+They also show how we can assay for the presence of hematopoietic stem cells and hence discover the molecular features that distinguish them from other cells.
+mouse survives; the injected stem cells colonize its hematopoietic tissues and generate a steady supply of new blood cells
+
+Figure 22–30 Rescue of an irradiated mouse by a transfusion of bone marrow cells.
+Evidently the loss of potency is not absolute or instantaneous, however, since the stem cells can still survive journeys via the bloodstream to colonize other sites in the body.
+The semisolid matrix inhibits migration, so that the progeny of each isolated precursor cell remain together as an easily distinguishable colony.
+A single committed neutrophil progenitor, for example, may give rise to a clone of thousands of neutrophils.
+Such culture systems have provided a way to assay for the factors that support hematopoiesis and hence to purify them and explore their actions.
+These substances are glycoproteins and are usually called colony-stimulating factors (CSFs).
+In a few days, colonies of about 60 erythrocytes appear, each founded by a single committed erythroid progenitor cell.
+This progenitor depends on erythropoietin for its survival as well as its proliferation.
+At least seven distinct CSFs that stimulate neutrophil and macrophage colony formation in culture have been defined, and some or all of these are thought to act in different combinations to regulate the selective production of these cells in vivo.
+the behavior of a hematopoietic Cell depends partly on Chance
+
+CSFs are defined as factors that promote the production of colonies of differentiated blood cells.
+But precisely what effect does a CSF have on an individual hematopoietic cell?
+If two sister cells are taken immediately after a cell division and cultured apart under identical conditions, they frequently give rise to colonies that contain different types of blood cells or the same types of blood cells in different numbers.
+Thus, both the programming of cell division and the process of commitment to a particular path of differentiation seem to involve random events at the level of the individual cell, even though the behavior of the multicellular system as a whole is regulated in a reliable way.
+Studies in culture suggest that various colony-stimulating factors (CSFs) can affect all of these aspects of hematopoiesis.
+The committed progenitor cells divide extensively under the influence of various protein signal molecules (colony-stimulating factors, or CSFs) and then terminally differentiate into mature blood cells, which usually die after several days or weeks.
+Studies of hematopoiesis have been greatly aided by in vitro assays in which stem cells or committed progenitor cells form clonal colonies when cultured in a semisolid matrix.
+The progeny of stem cells seem to make their choices between alternative developmental pathways in a partly random manner.
+with permission from elsevier.) macrophage colony-interleukin-3, stimulating factor, interleukin-1 macrophage iPS cells (about 1,000 cells) dibutyryl cAMP, retinoic acid smooth muscle cell fbroblast fbroblast fbroblast growth factor 2, growth factor 2, growth epidermal platelet-derived factor growth factor growth factor 1258 Chapter 22:  Stem Cells and tissue Renewal aggregate of hollow ball of budding of optic vesicle invaginates cultured ES cells neural cells optic vesicle to form optic cup (B) 100 µm
+
+Figure 22–46 Cultured eS cells can give rise to a three-dimensional organ.
+After a pulse of tamoxifen that converted about 30% of β cells in young mice to microvilli 22–8 One of the earliest assays for hematopoietic stem cells made use of their ability to form colonies in the spleens of heavily irradiated mice.
+By varying the amounts
+
+Figure Q22–1 Fluorescent cells in crypts in mouse intestines at various times after activation of expression of fluorescent proteins (problem 22–6).
+the images are taken in the xz plane, which cuts through multiple crypts, as indicated in the schematic drawing.
+Roughly 50 crypts are visible in each section.
+Dotted white circles identify some individual crypts.
+Scale bars are 100 μm.
+(adapted from h.J.
+Snippert et al., Cell 143:134–144, 2010.
+of transplanted bone marrow cells, investigators showed that the number of spleen colonies varied linearly with dose and that the curve passed through the origin, suggesting that single cells were capable of forming individual colonies.
+However, because colony formation was rare relative to the numbers of transplanted cells, it was possible that undispersed clumps of two or more cells were the actual initiators.
+Spleen colonies were then screened to find ones that carried genome rearrangements.
+How do you suppose this experiment distinguishes between colonization by single cells versus cellular aggregates?
+22–9 It is possible to purify hematopoietic stem cells using a combination of antibodies directed against cellsurface targets.
+By removing cells that expressed surface markers characteristic of specific lineages such as B cells, granulocytes, myelomonocytic cells, and T cells, investigators generated a population of cells enriched for stem cells.
+They further enriched this population for putative stem cells by positively selecting for cells that expressed suspected stem-cell surface markers.
+Spleen colony formation in irradiated mice by these putative stem cells and the unfractionated bone marrow cells is shown in Figure Q22–3.
+Given that only about 1 in 10 cells lodges in the spleen, do these results support the idea that the enriched population consists mostly of hematopoietic stem cells?
+What additional information would you need to have to feel confident that the enriched cells are true stem cells?
+percent of ˜ cellsexpressing HPAP number of colonies cells (problem 22–9).
+(2007) identification of stem cells in small intestine and colon by marker gene Lgr5.
+Nature 449, 1003–1007.
+blanpain C & Fuchs e (2014) plasticity of epithelial stem cells in tissue regeneration.
+Science 344, 1242281.
+Crosnier C, Stamataki d & lewis J (2006) organizing cell renewal in the intestine: stem cells, signals and combinatorial control.
+Nat.
+Rev.
+Genet.
+7, 349–359.
+Sato t, van es Jh, Snippert hJ et al.
+(2011) paneth cells constitute the niche for lgr5 stem cells in intestinal crypts.
+Nature 469, 415–418.
+Sato t & Clevers h (2013) Growing self-organizing mini-guts from a single intestinal stem cell: mechanism and applications.
+Science 340, 1190–1194.
+Even those species of microbes that colonize the human body do not generally cause disease.
+The collective of microorganisms that reside in or on an organism is called the microbiota.
+Many of these microbes have a beneficial effect on the health of the organism, assisting its normal development and physiology.
+In this chapter, we give an overview of the different kinds of pathogens, as well as those microorganisms that colonize our body without causing trouble.
+In this section, we discuss some of the common features that microorganisms must have in order to colonize the human body or cause disease, and we explore the wide variety of organisms that are known to cause disease.
+The Human Microbiota Is a Complex Ecological System That Is Important for Our Development and Health
+
+The human body contains about 1013 human cells, as well as a microbiota consisting of approximately 1014 bacterial, fungal, and protozoan cells, which represent thousands of microbial species—the so-called normal flora.
+The combined genomes of the various species of the human microbiota, called the microbiome, contain more than 5 × 106 genes—more than 100 times greater than the number of genes in the human genome itself.
+A consequence of this genomic diversity is that the microbiota expands the range of biochemical and metabolic activities available to the humans.
+With the exception of microbes colonizing the skin, it consists primarily of anaerobic bacteria, with distinct communities of species inhabiting each body part.
+These communities vary considerably between individual humans, even between close relatives or identical twins.
+Although the microbiota of an individual is generally consistent over time, it is influenced by a variety of factors, including age, diet, health status, and antibiotic use.
+There are various ecological relationships that these microbes have with their host.
+In mutualism, both the microbe and host benefit.
+Whereas many epithelial barriers such as the skin and the lining of the mouth and large intestine are densely populated by normal flora, others, including the lining of the lower lung and the bladder, are normally kept nearly sterile.
+How do these epithelia avoid bacterial colonization?
+It is the specificity of the adhesin proteins on the tips of the two types of pili that is responsible for the bacteria’s colonizing of the different parts of the urinary tract.
+Bordetella pertussis, the bacterium that causes whooping cough, for example, colonizes the respiratory epithelium and circumvents the normal mechanism that
+
+Figure 23–15 Pathogenic E.
+pertussis colonization of the respiratory tract causes severe coughing, which helps spread the infection.
+Not all extracellular pathogens that colonize an epithelium exert their effect through toxins.
+Pathogens often colonize the host by adhering to or invading the epithelial surfaces that line the respiratory, gastrointestinal, and urinary tracts, as well as the other body surfaces in direct contact with the environment.
+adhesins   Specific proteins or protein complexes of pathogenic bacteria that recognize and bind cell-surface molecules on the host cells to enable tight adhesion and colonization of tissues.
+adhesion belt   Adherens junctions in epithelia that form a continuous belt (zonula adherens) just beneath the apical face of the epithelium, encircling each of the interacting cells in the sheet.
+ADP (adenosine 5′-diphosphate) Nucleotide produced by hydrolysis of the terminal phosphate of ATP.
+Regenerates ATP when phosphorylated by an energy-generating process such as oxidative phosphorylation.
+(Figure 2–33) aerobic respiration   Process by which a cell obtains energy from sugars or other organic molecules by allowing their carbon and hydrogen atoms to combine with the oxygen in air to produce CO2 and H2O, respectively.
+colony-stimulating factor (CSF) General name for numerous signal molecules that control differentiation of blood cells.
+colorectal cancer   Cancer arising from the epithelium lining the colon (the large intestine) and rectum (the terminal segment of the gut).
+column chromatography   Technique for separation of a mixture of substances in solution by passage through a column containing a porous solid matrix.
+Substances are retarded to different extents by their interaction with the matrix and can be collected separately from the column.
+Depending on the matrix, separation can be according to charge, hydrophobicity, size, or the ability to bind to other molecules.
+commensalism   Ecological relationship between microbes and their host in which the microbe benefits but offers no benefit and causes no harm.
+committed precursor   Cell derived from a stem cell that divides for a limited number of times before terminally differentiating; also known as a transit amplifying cell.
+980–981) metastases Secondary tumors, at sites in the body additional to that of the primary tumor, resulting from cancer cells breaking loose, entering blood or lymphatic vessels, and colonizing separate environments.
+metastasis   The spread of cancer cells from their site of origin to other sites in the body.

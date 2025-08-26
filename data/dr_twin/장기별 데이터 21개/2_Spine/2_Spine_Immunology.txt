@@ -1,0 +1,184 @@
+In the 1880s, Louis Pasteur the origins of vertebrate immune cells.
+The origins of vertebrate immune cells.
+If these barriers are breached, the vertebrate immune response becomes largely focused on resistance.
+There are two major types of lymphocytes in the vertebrate immune system, the B lymphocytes (B cells) and T lymphocytes (T cells).
+Indeed, it seems likely that the vertebrate adaptive immune response evolved by the addition of specific recognition properties to innate defense mechanisms already existing in invertebrates.
+Similarly, the glycans of yeast surface proteins commonly terminate in mannose residues rather than the sialic acid residues (N-acetylneuraminic acid) that terminate the glycans of vertebrate cells (Fig.
+2.18).
+2.18 The carbohydrate side chains on yeast and vertebrate glycoproteins are terminated with different patterns of sugars.
+N-linked glycosylation in fungi and animals is initiated by the addition of the same precursor oligosaccharide, Glc3Man9-GlcNAc2 (left panel), to an asparagine residue.
+In contrast, in vertebrates, the initial glycan is trimmed and processed, and the N-linked glycoproteins of vertebrates have terminal sialic acid residues (right panel).
+A single carbohydrate-recognition domain of MBL has a low affinity for mannose, fucose, and N-acetylglucosamine (GlcNAc) residues, which are common on microbial glycans, but does not bind sialic acid residues, which terminate vertebrate glycans.
+Thus, multimeric MBL has high total binding strength, or avidity, for repetitive carbohydrate structures on a wide variety of microbial surfaces, including Gram-positive and Gram-negative bacteria, mycobacteria, yeasts, and some viruses and parasites, while not interacting with host cells.
+Factor H binds preferentially to C3b bound to vertebrate cells because it has an affinity for the sialic acid residues present on their cell surfaces (see Fig.
+2.18).
+The complement system was originally known only from vertebrates, but homologs of C3 and factor B and a prototypical ‘alternative pathway’ have been discovered in nonchordate invertebrates.
+This is not altogether surprising since C3, which is cleaved and activated by serine proteases, is evolutionarily related to the serine protease inhibitor α2-macroglobulin, whose first appearance likely was in an ancestor to all modern vertebrates.
+The amplification loop of the alternative pathway also has an ancestral origin, as it is present in echinoderms (which include sea urchins and sea stars) and is based on a C3 convertase formed by the echinoderm homologs of C3 and factor B.
+These factors are expressed by phagocytic cells called amoeboid coelomocytes present in the coelomic fluid.
+Expression of C3 by these cells increases when bacteria are present.
+This simple system seems to function to opsonize bacterial cells and other foreign particles and facilitate their uptake by coelomocytes.
+C3 homologs in invertebrates are clearly related to each other.
+They all contain the distinctive thioester linkage and form a family of proteins, the thioester proteins, or TEPs.
+The first to evolve was likely the ficolin pathway, which is present both in vertebrates and in some closely related invertebrates, such as the urochordates.
+Evolutionarily, the ficolins may predate the collectins, which are also first seen in the urochordates.
+Homologs of MBL and of the classical pathway complement component C1q, both collectins, have been identified in the genome of the ascidian urochordate Ciona (sea squirt).
+Two invertebrate homologs of mammalian MASPs also have been identified in Ciona, and it seems likely that they may be able to cleave and activate C3.
+C5 is a member of the same family of proteins as C3, C4, α2-macroglobulin, and the thioester-containing proteins (TEPs) of invertebrates.
+C5 does not form an active thioester bond during its synthesis but, like C3 and C4, it is cleaved by a specific protease into C5a and C5b fragments, each of which exerts specific downstream actions that are important in propagating the complement cascade.
+In the classical and the lectin pathways, a C5 convertase is formed by the binding of C3b to C4b2a to yield C4b2a3b.
+The C5 convertase of the alternative pathway is formed by the binding of C3b to the C3bBb convertase to form C3b2Bb.
+A C5 is captured by these C5 convertase complexes through binding to an acceptor site on C3b, and is thus rendered susceptible to cleavage by the serine protease activity of C2a or Bb.
+This reaction, which generates C5b and C5a, is much more limited than cleavage of C3, because C5 can be cleaved only when it binds to C3b that is in turn bound to C4b2a or C3bBb to form the active C5 convertase complex.
+Phagocytic cells that scavenge incoming pathogens represent an ancient mechanism of innate immunity, as they are found in both invertebrates and vertebrates.
+of macrophages encompassed all host defenses; indeed, invertebrates such as the sea star that he was studying rely entirely on innate immunity to overcome infection.
+Although this is not the case in humans and other vertebrates, the innate response of macrophages still provides an important front line of defense that must be overcome if a microorganism is to establish an infection that can be passed on to a new host.
+Each TLR is devoted to recognizing a distinct set of molecular patterns that are essentially not found in healthy vertebrate cells.
+Before leaving innate sensing, we shall look briefly at how Toll, TLRs, and NODs are used in invertebrate innate immunity.
+3-14 TLR and NOD genes have undergone extensive diversification in both invertebrates and some primitive chordates.
+There are only about a dozen mammalian TLR genes, but some organisms have diversified their repertoire of innate recognition receptors, especially those containing LRR domains, to a much greater degree.
+The sea urchin Strongylocentrotus purpuratus has an unprecedented 222 different TLR genes, more than 200 NOD-like receptor genes, and more than 200 scavenger receptor genes in its genome.
+The sea urchin also has an increased number of proteins that are likely to be involved in signaling from these receptors, there being, for example, four genes that are similar to the single mammalian MyD88 gene.
+However, there is no apparent increase in the number of downstream targets, such as the family of NFκB transcription factors, suggesting that the ultimate outcome of TLR signaling in the sea urchin may be very similar to that in other organisms.
+Sea urchin TLR genes fall into two broad categories.
+One is a small set of 11 divergent genes.
+The other is a large family of 211 genes, which show a high degree of sequence variation within particular LRR regions; this, together with the large number of pseudogenes in this family, indicates rapid evolutionary turnover, suggesting rapidly changing receptor specificities, in contrast with the few stable mammalian TLRs.
+A similar expansion of innate receptors has occurred in some chordates, the phylum to which vertebrates belong.
+Amphioxus (the lancelet) is a nonvertebrate chordate lacking an adaptive immune system.
+The amphioxus genome contains 71 TLRs, more than 100 NOD-like receptors, and more than 200 scavenger receptors.
+As we will see in Chapter 5, a primitive vertebrate lineage—the jawless fish, which lack immunoglobulinand T-cell-based adaptive immunity—uses somatic gene rearrangement of LRR-containing proteins to provide a version of adaptive immunity (see Section 5-18).
+Summary.
+3‑14 TLR and NOD genes have undergone extensive diversification in both invertebrates and some primitive chordates.
+Like α:β T cells, γ:δ T cells can be found in the lymphoid tissues of all vertebrates, but they are also prominent as populations of intraepithelial lymphocytes, particularly in the skin and female reproductive tracts, where their receptors display very limited diversity.
+An epitope composed of amino acids from different parts of a polypeptide chain brought together by protein folding 4.5 Fill-in-the-Blanks: Most vertebrates, including humans and mice, produce antibodies composed of ________ and ________ chains.
+The mechanism of gene rearrangement is common to both B cells and T cells, and its evolution was probably critical to the evolution of the vertebrate adaptive immune system.
+Despite the use of some ubiquitous mechanisms of DNA repair, adaptive immunity based on the RAG-mediated generation of antigen receptors by somatic recombination seems to be unique to the jawed vertebrates, and its evolution is discussed in the last part of this chapter.
+The in vivo roles of the enzymes involved in V(D)J recombination have been established through both natural and artificially induced mutations.
+Mice lacking TdT have about 10% of the normal level of non-templated nucleotides added to the joints between gene segments.
+This small remainder may result from the template-independent activity of DNA polymerase μ.
+Unique lymphocyte-specific recombinases, the RAG proteins, are absolutely required to catalyze this rearrangement, and the evolution of RAG proteins coincided with the appearance of the modern vertebrate adaptive immune system.
+Another substantial fraction of the functional diversity of immunoglobulins comes from the imprecise nature of the joining process itself.
+Variability at the coding joints between gene segments is generated by the insertion of random numbers of Pand N-nucleotides and by the variable deletion of nucleotides at the ends of some segments.
+These are brought about by the random opening of the hairpin by Artemis and by the actions of TdT.
+This system is found only in the jawed vertebrates, the gnathostomes, which split off from the other vertebrates around 500 million years ago.
+The diversity generated within the vertebrate adaptive immune system was once viewed as unique among animal immune systems.
+Nearer to home, it has been found that the surviving species of jawless vertebrates, the agnathans—the lampreys and hagfish—have a form of adaptive or ‘anticipatory’ immunity that is based on non-immunoglobulin ‘antibody’-like proteins and involves a system of somatic gene rearrangement that is quite distinct from RAG-dependent V(D)J rearrangement.
+5-17 Some invertebrates generate extensive diversity in a repertoire of immunoglobulin-like genes.
+Until very recently, it was thought that invertebrate immunity was limited to an innate system that had a very restricted diversity in recognizing pathogens.
+This idea was based on the knowledge that innate immunity in vertebrates relied on around 10 distinct Toll-like receptors and a similar number of other receptors that also recognize PAMPs, and also on the assumption that the number of receptors in invertebrates was no greater.
+Recent studies have, however, uncovered at least two invertebrate examples of extensive diversification of an immunoglobulin superfamily member, which could potentially provide an extended range of recognition of pathogens.
+Another invertebrate, this time a mollusk, uses a different strategy to diversify an immunoglobulin superfamily protein for use in immunity.
+Their serum also seemed to contain an activity that behaved as a specific agglutinin, increasing in titer after secondary immunizations, in a similar way to an antibody response in higher vertebrates.
+In vertebrates, evolution of the locus results in a multipart antigen-receptor locus that can be rearranged by RAG-mediated somatic recombination Recombination separates the RAG genes from the TR-tagged gene segments Insertion of the transposon into a V-type Ig receptor gene splits the gene into two TR TRRAG1 gene excision site RAG2 gene RAG1 gene RSS RSS RAG2 gene Transposon-derived RAG1/2-like gene cluster in a deuterostome ancestor Transposase activity can excise the transposon at terminal repeat sequences and reinsert it at a new location in the genome J JVV V-type Ig-like domain
+
+Fig.
+5.26 Integration of a transposon into a V-type immunoglobulin receptor gene is thought to have given rise to the T-cell receptor and immunoglobulin genes.
+Within the vertebrates, we can trace the development of immune functions from the agnathans through the cartilaginous fishes (sharks, skates, and rays) to the bony fishes, then to the amphibians, to reptiles and birds, and finally to mammals.
+RAG-dependent V(D)J recombination has not been found in agnathans, other chordates, or any invertebrate.
+All this provoked speculation that the origin of RAG-dependent adaptive immunity was the invasion of a DNA transposon into a gene similar to an immunoglobulin or a T-cell receptor V-region gene, an event that would have occurred in some ancestor of the jawed vertebrates (Fig.
+5.26).
+DNA transposons carry inverted repeated sequences at either end, which are bound by the transposase for transposition to occur.
+Subsequent duplication, reduplication, and recombination of the immune-receptor gene and its inserted RSSs eventually led to the separation of the RAG genes from the rest of the relic transposon and to the multisegmented immunoglobulin and T-cell receptor loci of present-day vertebrates.
+The ultimate origins of the RSSs and the RAG-1 catalytic core are now thought to lie in the Transib superfamily of DNA transposons, and genome sequencing has led to the discovery of sequences related to RAG1 in animals as distantly related to vertebrates as the sea anemone Nematostella.
+The origin of RAG2 is
+
+Top panel: a DNA transposon in an ancestor of the deuterostomes (the large group of phyla to which the chordates belong) is thought to have had genes related to RAG1 and RAG2—prototype RAG1 (purple) and RAG2 (blue), which acted as its transposase.
+DNA transposons are bounded by terminal inverted repeat (TR) sequences.
+Second panel: to excise a transposon from DNA, the transposase proteins (purple and blue) bind the TRs, bringing them together, and the transposase enzymatic activity cuts the transposon out of the DNA, leaving a footprint in the host DNA that resembles the TRs.
+After excision from one site, the transposon reinserts elsewhere in the genome, in this case into a V-type immunoglobulin receptor (green).
+The enzymatic activity of the transposase enables the transposon to insert into DNA in a reaction that is the reverse of the excision reaction.
+Third panel: the integration of the RAG1/2-like transposon into the middle of the gene for a V-type immunoglobulin receptor splits the V exon into two parts.
+The purple sea urchin (an invertebrate deuterostome) has a RAG1/2-like gene cluster (not shown) and expresses proteins similar to RAG-1 and RAG-2 proteins, but does not have immunoglobulins, T-cell receptors, or adaptive immunity.
+The RAG-like proteins presumably retain some other cellular function (so far unknown) in this animal.
+more obscure, but a RAG1–RAG2-related gene cluster was recently discovered in sea urchins, invertebrate relatives of the chordates.
+Sea urchins themselves show no evidence of immunoglobulins, T-cell receptors, or adaptive immunity, but the proteins expressed by the sea-urchin RAG genes form a complex with each other and with RAG proteins from the bull shark (Carcharhinus leucas), a primitive jawed vertebrate, but not with those from mammals.
+This suggests that these proteins could indeed be related to the vertebrate RAGs, and that RAG-1 and RAG-2 were already present in a common ancestor of chordates and echinoderms (the group to which sea urchins belong), presumably fulfilling some other cellular function.
+Most of the vertebrates we are familiar with generate a large part of their antigen receptor diversity in the same way as mice and humans, by putting together gene segments in different combinations.
+There are exceptions, however, even within the mammals.
+A more fundamentally different organization of immunoglobulin genes is found in the cartilaginous fish, the most primitive jawed vertebrates.
+Although this is somewhat different from the kind of combinatorial gene rearrangement of higher vertebrates, in most cases there is still a requirement for a RAG-mediated somatic rearrangement event.
+Other vertebrates have found alternative solutions.
+In ‘primitive’ groups, such as the sharks, the locus consists of multiple repeats of a basic unit composed of a V gene segment, one or two D gene segments, a J gene segment, and a C gene segment.
+Indeed, MHC molecules are present in the cartilaginous fishes and in all higher vertebrates, but, like the T-cell receptors, they have not been found in agnathans or invertebrates.
+Both MHC class I and class II α-chain and β-chain genes are present in sharks, and their products seem to function in an identical way to mammalian MHC molecules.
+The key residues of the peptide-binding cleft that interact with the ends of the peptide in MHC class I molecules or with the central region of the peptide in MHC class II molecules are conserved in shark MHC molecules.
+Moreover, the MHC genes are also polymorphic in sharks, with multiple alleles of class I and class II loci.
+In some species, more than 20 MHC class I alleles have been identified so far.
+For the shark MHC class II molecules, both the class II α and the class II β chains are polymorphic.
+For the class I genes, it seems that within each of the five major vertebrate lineages studied (cartilaginous fishes, lobe-finned fishes, ray-finned fishes, amphibians, and mammals), these genes have independently separated into classical and nonclassical loci.
+Thus, the characteristic features of the MHC molecules are all present when these molecules are first encountered, and there are no intermediate forms to guide our understanding of their evolution.
+Evolution of RAG-dependent adaptive immunity in jawed vertebrates was once considered a wholly unique and inexplicable ‘immunological Big Bang.’ However, we now understand that adaptive immunity has also evolved independently at least one other time during evolution.
+Our close vertebrate cousins, the jawless fishes, have evolved an adaptive immune system built on a completely different basis—the diversification of LRR domains rather than immunoglobulin domains—but which otherwise seems to have the essential features of clonal expression of receptors produced through a somatic rearrangement and with a form of immunological memory, all features of an adaptive immune system.
+We now appreciate that evolution of the RAG-dependent adaptive immune system is probably related to the insertion of a transposon into a member of a primordial immunoglobulin superfamily gene, which must have occurred in a germline cell in an ancestor of the vertebrates.
+Adaptive immunity in jawed vertebrates—gnathostomes—appears to have arisen by the integration of a retrotransposon that encoded prototype RAG1/2 genes into a preexisting V-type immunoglobulin-like gene that subsequently diversified to generate Tand B-cell receptor genes.
+Questions.
+5.1 True or False: A developing T cell may by chance express both an αβ heterodimer and a γδ heterodimer if all the loci recombine successfully.
+5-17 Some invertebrates generate extensive diversity in a repertoire of immunoglobulin-like genes.
+Loker, E.S., Adema, C.M., Zhang, S.M., and Kepler, T.B.: Invertebrate immune systems—not homogeneous, not simple, not well understood.
+Immunol.
+Rev.
+2004, 198:10–24.
+Zhang, S.M., Adema, C.M., Kepler, T.B., and Loker, E.S.: Diversification of Ig superfamily genes in an invertebrate.
+Science 2004, 305:251–254.
+Litman, G.W., Rast, J.P., and Fugmann, S.D.: The origins of vertebrate adaptive immunity.
+Nat.
+Rev.
+Immunol.
+2010, 10:543–553.
+Rast, J.P., Anderson, M.K., Strong, S.J., Luer, C., Litman, R.T., and Litman, G.W.: α, β, γ, and δ T-cell antigen receptor genes arose early in vertebrate phylo geny.
+Rast, J.P., and Litman, G.W.: T-cell receptor gene homologs are present in the most primitive jawed vertebrates.
+Proc.
+Natl Acad.
+Sci.
+USA 1994, 91:9248–9252.
+5-22 MHC class I and class II molecules are also first found in the cartilaginous fishes.
+Hashimoto, K., Okamura, K., Yamaguchi, H., Ototake, M., Nakanishi, T., and Kurosawa, Y.: Conservation and diversification of MHC class I and its related molecules in vertebrates.
+Immunol.
+Rev.
+1999, 167:81–100.
+Kurosawa, Y., and Hashimoto, K.: How did the primordial T cell receptor and MHC molecules function initially?
+Immunol.
+Cell Biol.
+1997, 75:193–196.
+Ohta, Y., Okamura, K., McKinney, E.C., Bartl, S., Hashimoto, K., and Flajnik, M.F.: Primitive synteny of vertebrate major histocompatibility complex class I and class II genes.
+Proc.
+Natl Acad.
+Sci.
+USA 2000, 97:4712–4717.
+Okamura, K., Ototake, M., Nakanishi, T., Kurosawa, Y., and Hashimoto, K.: The most primitive vertebrates with jaws possess highly polymorphic MHC class I genes comparable to those of humans.
+Antigen Presentation to T Lymphocytes
+
+Vertebrate adaptive immune cells possess two types of antigen receptors: the immunoglobulins that serve as antigen receptors on B cells, and the T-cell receptors.
+From an evolutionary perspective it is interesting that some class Ib genes seem to have evolved early, before the divergence of the cartilaginous fishes from the vertebrate line, and are likely to have homologs in all vertebrates.
+Other class I genes have independently evolved into classical and nonclassical loci within the vertebrate lineages that have been studied (for example, cartilaginous fishes, lobe-finned fishes, ray-finned fishes, amphibians, and mammals).
+Sequence data have also revealed homologs of the mammalian MHC-I and MHC-II gene families in virtually all jawed vertebrates including sharks, bony fishes, reptiles, and birds.
+This pattern of CD1 occurrence in the genomes of living species suggests the emergence of CD1 in an early terrestrial vertebrate.
+6-19 The nonclassical MHC class I molecule MR1 presents microbial folate metabolites to MAIT cells.
+Another nonclassical MHC class Ib molecule is MR1 (MHC-related protein 1).
+MR1 associates with β2-microglobulin and is encoded outside the MHC, but its function was originally known only in relation to a conserved population of α:β T cells known as mucosal associated invariant T cells (MAIT cells).
+In Section 4-18, we introduced MAIT cells as one population of T cells expressing the CD8α homodimer, but they are uniquely characterized by expressing an invariant α chain of the T-cell receptor, specifically human Vα7.2J2–Jα33 (or in mouse, Vα19) .
+This α chain pairs with a limited number of Vβ chains, typically Vβ2 or Vβ13.
+Yet the abundance of γ:δ T cells across vertebrate species, their rapid expansion to form more than 50% of the blood lymphocytes during infections, and their abundant cytokine production all argue for an important role in immunity.
+Over time, many different ligands recognized by γ:δ T-cell clones have been identified (Fig.
+Vertebrates resist infection by pathogenic microorganisms in several ways.
+The mucosal immune system, in particular, that of the gut, may well have been the first part of the vertebrate adaptive immune system to evolve, possibly linked to the need to deal with the vast populations of commensal bacteria that coevolved with the vertebrates.
+Organized lymphoid tissues and immunoglobulin antibodies are first found in vertebrates in the gut of primitive cartilaginous fishes, and two important central lymphoid organs—the thymus and the avian bursa of Fabricius—derive from the embryonic intestine.
+It has therefore been suggested that the mucosal immune system represents the original vertebrate immune system, and that the spleen and lymph nodes are later specializations
+
+The nature and structure of the mucosal immune system.
+The intestinal microbiota normally exists in a mutually beneficial, or symbiotic, relationship known as mutualism that has been established in humans over many millennia and has coevolved with vertebrates throughout their history.
+As a result, the populations of these microbes found in different groups of animals are distinctive and are highly adapted to their individual host species.
+The microbiota has an essential role in maintaining health.
+Its members assist in the metabolism of dietary constituents such as cellulose, as well as degrade toxins and produce essential cofactors such as vitamin K1.
+They must be for any pathogens to achieve success against the diverse strategies that vertebrates have evolved to ensure host protection.
+agnathans A class of vertebrate comprising jawless fish lacking adaptive immunity based on the RAG-mediated V(D)J recombination, but possessing a distinct system of adaptive immunity based on somatically assembled VLRs.
+agonist selection A process by which T cells are positively selected in the thymus by their interaction with relatively high-affinity ligands.
+AID See activation-induced cytidine deaminase.
+ankylosing spondylitis   Inﬂammatory disease of the spine leading to vertebral fusion strongly associated with HLA-B27.
+germline theory An excluded hypothesis that antibody diversity was encoded by a separate germline gene for each antibody, known not to be true for most vertebrates, although cartilaginous fishes do have some rearranged V regions in the germline.
+glycosylphosphatidylinositol (GPI) tail A glycolipid modification of proteins that can allow attachment to host membranes without the requirement of a transmembrane protein domain.
+gnathostomes The class of jawed vertebrates comprising most fish and all mammals.
+V(D)J recombination The process exclusive to developing lymphocytes in vertebrates, that recombines different gene segments into sequences encoding complete protein chains of immunoglobulins and T-cell receptors.
+vesicular compartments One of several major compartments within cells, composed of the endoplasmic reticulum, Golgi, endosomes, and lysosomes.
+V gene segments   Gene segments in immunoglobulin and T-cell receptor loci that encode the first 95 amino acids or so of the protein chain.
+There are multiple different V gene segments in the germline genome.

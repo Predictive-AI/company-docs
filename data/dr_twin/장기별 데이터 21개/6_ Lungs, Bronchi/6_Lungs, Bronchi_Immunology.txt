@@ -1,0 +1,653 @@
+The peripheral lymphoid organs comprise the lymph nodes, the spleen, and the mucosal lymphoid tissues of the gut, the nasal and respiratory tract, the urogenital tract, and other mucosa.
+Similar but more diffuse aggregates of lymphocytes are present in the respiratory tract and other mucosa: nasal-associated lymphoid tissue (NALT) and bronchus-associated lymphoid tissue (BALT) are present in the respiratory tract.
+Like the Peyer’s patches, these mucosal lymphoid tissues are also overlaid by M cells, through which inhaled microbes and antigens that become trapped in the mucous covering of the respiratory tract can pass.
+Yellow fever Lyme disease Malaria Minor skin abrasions Puncture wounds Handling infected animals Cutaneous anthrax Tetanus Tularemia Route of entry Mode of transmission Pathogen Disease External epithelia Mucosal surfaces Routes of infection for pathogens Mouth and respiratory tract Contaminated water or food Sexual transmission/ infected blood Sexual transmission Neisseria meningitidis Bacillus anthracis Meningococcal meningitis Inhalation anthrax Fungus Virus Bacterium (spirochete) Protozoan Gram-positive bacterium Gram-positive bacterium Gram-negative bacterium Type of pathogen Hepatitis B virus Hepatitis B Hepadnavirus Neisseria gonorrhoeae Gonorrhea Gram-negative bacterium Human immunodefciency virus (HIV) Acquired immunodefciency syndrome (AIDS) Retrovirus Gram-negative bacterium Gram-positive bacterium Wounds and abrasions Insect bites Gastrointestinal tract Reproductive tract and other routes External surface Resident microbiota Candida albicans Candidiasis, thrush Opportunistic infections Fungus Resident lung microbiota Pneumocystis jirovecii Pneumonia Fungus Measles virus Measles Paramyxovirus Infuenza virus Infuenza Orthomyxovirus Varicella-zoster Chickenpox Herpesvirus Epstein–Barr virus Mononucleosis Herpesvirus Streptococcus pyogenes Tonsillitis Gram-positive bacterium Haemophilus infuenzae Pneumonia, meningitis Gram-negative bacterium Rotavirus Diarrhea Rotavirus Hepatitis A Jaundice Picornavirus Salmonella enteritidis, Food poisoning Gram-negative bacteriumS.
+typhimurium Vibrio cholerae Cholera Gram-negative bacterium Inhalation or ingestion of infective material (e.g., saliva droplets) Salmonella typhi Trichuris trichiura Typhoid fever Trichuriasis Gram-negative bacterium Helminth Treponema pallidum Syphilis Bacterium (spirochete) Spores
+
+Fig.
+2.2 A variety of microorganisms can cause disease.
+The damage caused by a particular infectious agent also depends on where it grows; Streptococcus pneumoniae in the lung causes pneumonia, for example, whereas in the blood it causes a potentially fatal systemic illness, pneumococcal sepsis.
+In contrast, nonsecreted constituents of bacterial structure that trigger phagocytes to release cytokines with local and systemic effects are called endotoxins.
+An endotoxin of major medical importance is the lipopolysaccharide (LPS) of the outer cell membrane of Gram-negative bacteria, such as Salmonella.
+Nevertheless, the recent concern about highly pathogenic strains of avian influenza and the episode in 2002–2003 of SARS (severe acute respiratory syndrome), a severe pneumonia in humans that is caused by a coronavirus from bats, remind us that new and deadly infections can transfer from animal reservoirs to humans.
+Epithelia comprise the skin and the linings of the body’s tubular structures— the respiratory, urogenital, and gastrointestinal tracts.
+Epithelia in these locations are specialized for their particular functions and possess unique innate defense strategies against the microbes they typically encounter (Fig.
+2.5 and Fig.
+2.6).
+Epithelial cells are held together by tight junctions, which effectively form a seal against the external environment.
+The internal epithelia are known as mucosal epithelia because they secrete a viscous fluid called mucus, which contains many glycoproteins called mucins.
+Mucus has a number of protective functions.
+Microorganisms coated in mucus may be prevented from adhering to the epithelium, and in the respiratory tract, microorganisms can be expelled in the outward flow of mucus driven by the beating of cilia on the mucosal epithelium (Fig.
+2.7).
+Such individuals frequently develop lung infections caused by bacteria that colonize the epithelial surface but do not cross it (see Fig.
+2.7).
+In the gut, peristalsis is an important mechanism for keeping both food and infectious agents moving through the body.
+Skin Gut Lungs Eyes/nose/oral cavity Mechanical Epithelial cells joined by tight junctions Longitudinal fow of air or fuid Longitudinal fow of air or fuid Normal microbiota Movement of mucus by cilia Fatty acids Low pH Pulmonary surfactant Enzymes (pepsin) Enzymes in tears and saliva (lysozyme) Microbiological Chemical ˜-defensins Lamellar bodies Cathelicidin Histatins ˜-defensins °-defensins Cathelicidin Tears Nasal cilia °-defensins (cryptdins) RegIII (lecticidins) Cathelicidin
+
+Anatomic barriers and initial chemical defenses.
+Fig.
+2.6 Epithelia form specialized physical and chemical barriers that provide innate defenses in different locations.
+Center panel: in the lung, the airways are lined by ciliated epithelium.
+Type II pneumocytes in the lung alveoli (not shown) also produce and secrete antimicrobial defensins.
+Bottom panel: in the intestine, Paneth cells—specialized cells deep in the epithelial crypts— produce several kinds of antimicrobial proteins: α-defensins (cryptdins) and the antimicrobial lectin RegIII.
+Commensal microorganisms also induce responses that help to strengthen the barrier functions of epithelia by stimulating the epithelial cells to produce
+
+Lung of patient with cystic fbrosis Ciliated respiratory epithelium is covered by a layer of mucus Mucus Cilia Epithelium
+
+Fig.
+2.7 Ciliated respiratory epithelium propels the overlying mucus layer for clearance of environmental microbes.
+Top panel: The ciliated respiratory epithelium in the airways of the lung is covered by a layer of mucus.
+Bottom panel: Section of a lung from a patient with cystic fibrosis.
+The epithelium lining the respiratory tract provides a route of entry into tissues for airborne microorganisms, and the lining of the gastrointestinal tract does the same for microorganisms ingested in food and water.
+β-Defensins (and some α-defensins) are made by epithelia outside the gut, primarily in the respiratory and urogenital tracts, skin, and tongue.
+β-Defensins made by keratinocytes in the epidermis and by type II pneumocytes in the lungs are packaged into lamellar bodies (see Fig.
+2.6), lipid-rich secretory organelles that release their contents into the extracellular space to form a watertight lipid sheet in the epidermis and the pulmonary surfactant layer in the lung.
+The θ-defensins arose in the primates, but the single human θ-defensin gene has been inactivated by a mutation.
+The antimicrobial peptides belonging to the cathelicidin family lack the disulfide bonds that stabilize the defensins.
+Humans and mice have one cathelicidin gene, but some other mammals, including cattle and sheep, have several.
+Cathelicidins are made constitutively by neutrophils and macrophages, and are made in response to infection by keratinocytes in the skin and epithelial cells in the lungs and intestine.
+They are made as inactive pro-peptides composed of two linked domains and are processed before secretion (see Fig.
+2.11).
+In neutrophils, the inactive cathelicidin propeptides are stored in another type of specialized cytoplasmic granule called secondary granules.
+Cathelicidin is activated by proteolytic cleavage only when primary and secondary granules are induced to fuse with phagosomes, where it is cleaved by neutrophil elastase that has been stored in primary granules.
+Cleavage separates the two domains, and the cleavage products either remain in the phagosome or are released from the neutrophil by exocytosis.
+The carboxyterminal peptide is a cationic amphipathic peptide that disrupts membranes and is toxic to a wide range of microorganisms.
+L- and H-ficolin are synthesized by the liver and circulate in the blood; M-ficolin is synthesized and secreted by lung and blood cells.
+Individuals deficient in MBL or MASP-2 experience substantially more respiratory infections by common extracellular bacteria during early childhood, indicating the importance of the lectin pathway for host defense.
+Other members of the collectin family are the surfactant proteins A and D (SP-A and SP-D), which are present in the fluid that bathes the epithelial surfaces of the lung.
+There they coat the surfaces of pathogens, making them more susceptible to phagocytosis by macrophages that have left the subepithelial tissues to enter the alveoli.
+Because SP-A and SP-D do not associate with MASPs, they do not activate complement.
+Fibrinogen-like domain, affinity for carbohydrates such as fucose and N-acetylglucosamine (GlcNAc), synthetized in the liver and lungs 2.4 Fill-in-the-Blanks: For each of the following sentences, fill in the blanks with the best word selected from the list below.
+Not all words will be used; each word should be used only once.
+Like MBLs, ficolins form oligomers with ________ and ________.
+Such interaction allows the oligomer to cleave the complement components ________ and ________.
+Once these are cleaved, they form ________, a C3 convertase, which cleaves ________ and permits the formation of the membrane-attack complex.
+Varsano, S., Frolkis, I., Rashkovsky, L., Ophir, D., and Fishelson, Z.: Protection of human nasal respiratory epithelium from complement-mediated lysis by cell-membrane regulators of complement activation.
+Am.
+J.
+Respir.
+Cell Mol.
+Biol.
+1996, 15:731–737.
+Macrophages are found in especially large numbers in connective tissue: for example, in the submucosal layer of the gastrointestinal tract; in the submucosal layer of the bronchi, and in the lung interstitium—the tissue and intercellular spaces around the air sacs (alveoli)—and in the alveoli themselves; along some blood
+
+Pattern recognition by cells of the innate immune system.
+Because most microorganisms enter the body through the mucosa of the gut and respiratory system, skin, or urogenital tract, macrophages in the submucosal tissues are the first cells to encounter most pathogens, but they are soon reinforced by the recruitment of large numbers of neutrophils to sites of infection.
+G proteins can activate a wide variety of downstream enzymatic
+
+MOVIE 3.3
+
+GPCR chemokine or fMet-Leu-Phe Before ligand binding a GPCR is not associated with a G protein Ligand binding causes a conformational change in the receptor which enables it to associate with the G protein G protein dissociates into ˜ and °˛ subunits, both of which can activate other proteins The ˜ subunit cleaves GTP to GDP, allowing the ˜ and °˛ subunits to reassociate Inactive G protein has GDP bound G protein releases GDP and binds GTP Activation of the GTPases Rac, Rho, and Cdc42 stimulates chemotaxis or the respiratory burst Signaling terminates ˜°˛GTP GTP GDP GDP heterotrimeric G protein Rac/Rho Cdc42 Chemotaxis Respiratory burst
+
+Fig.
+3.3 G-protein-coupled receptors signal by coupling with intracellular heterotrimeric G proteins.
+First panel: G-protein-coupled receptors (GPCRs) such as the fMet-Leu-Phe (fMLF) and chemokine receptors signal through GTP-binding proteins known as heterotrimeric G proteins.
+In the inactive state, the α subunit of the G protein binds GDP and is associated with the β and γ subunits.
+Second panel: the binding of a ligand to the receptor induces a conformational change that allows the receptor to interact with the G protein, which results in the displacement of GDP and binding of GTP by the α subunit.
+Third panel: GTP binding triggers the dissociation of the G protein into the α subunit and the βγ subunit, each of which can activate other proteins at the inner face of the cell membrane.
+In the case of fMLF signaling in macrophages and neutrophils, the α subunit of the activated G protein indirectly activates the GTPases Rac and Rho, whereas the βγ subunit indirectly activates the GTPase Cdc42.
+The actions of these proteins result in the assembly of the NADPH oxidase, resulting in a respiratory burst.
+Chemokine signaling acts by a similar pathway and activates chemotaxis.
+Fourth panel: The activated response ceases when the intrinsic GTPase activity of the α subunit hydrolyzes GTP to GDP, and the α and βγ subunits reassociate.
+The intrinsic rate of GTP hydrolysis by α subunits is relatively slow, and signaling is regulated by additional GTPase-activating proteins (not shown), which accelerate the rate of GTP hydrolysis.
+targets, such as adenylate cyclase, which produces the second messenger cyclic AMP; and phospholipase C, whose activation gives rise to the second messenger inositol 1,3,5-trisphosphate (IP3) and the release of free Ca2+.
+Signaling by fMLF and C5a receptors influences cell motility, metabolism, gene expression, and cell division through activation of several Rho family small GTPase proteins.
+The α subunit of the activated G protein indirectly activates Rac and Rho, while the βγsubunit indirectly activates the small GTPase Cdc42 (see Fig.
+3.3).
+Activation of these GTPases is controlled by guanine nucleotide exchange factors (GEFs) (see Fig.
+7.4, which exchange GTP for GDP bound to the GTPase.
+The G proteins activated by fMLF activate the GEF protein PREX1 (phosphatidylinositol 3,4,5-trisphosphate-dependent Rac exchanger 1 protein), which can directly activate Rac.
+Other GEFs, including members of the Vav family that are controlled by other types of receptors (see Section 7-19), can also activate Rac activity, and their activity synergizes with the actions of fMLF and C5a.
+˜-Defensins (HNP1–4), °-defensin Cathelicidin, macrophage
+
+HBD4, cathelicidin, azurocidin, Antimicrobial peptides bacterial permeability inducing protein (BPI), lactoferricin
+
+Acidifcation Toxic nitrogen oxides Toxic oxygen-derived products pH°3.5–4.0, bacteriostatic or bactericidal Nitric oxide NO Superoxide O2 – , hydrogen peroxide H2O2, singlet oxygen 1O2 •, hydroxyl radical •OH, hypohalite OCl–
+
+Lysozyme: digests cell walls of some Gram-positive bacteria Acid hydrolases (e.g., elastase and other proteases): break down ingested microbes Lactoferrin (sequesters Fe2+), vitamin B12-binding protein
+
+The NADPH oxidase reaction results in a transient increase in oxygen consumption by the cell, which is known as the respiratory burst.
+It generates superoxide anion within the lumen of the phagolysosome, and this is converted by the enzyme superoxide dismutase (SOD) into H2O2.
+Further chemical and enzymatic reactions produce a range of toxic ROS from H2O2, including the hydroxyl radical (•OH), hypochlorite (OCl–), and hypobromite (OBr–).
+Neutrophils use the respiratory burst described above in their role as an early responder to infection.
+Patients with a disease called chronic granulomatous disease (CGD) have a genetic deficiency of the NADPH oxidase, which means that their phagocytes do not produce the toxic oxygen derivatives characteristic of the respiratory burst and so are less able to kill ingested microorganisms and clear an infection.
+The most common form of CGD is an X-linked heritable disease that arises from inactivating mutations in the gene encoding the gp91 subunit of cytochrome b558.
+3.5 The microbicidal respiratory burst in phagocytes is initiated by activation-induced assembly of the phagocyte NADPH oxidase.
+Macrophages can phagocytose pathogens and produce the respiratory burst immediately upon encountering an infecting microorganism, and this can be sufficient to prevent an infection from becoming established.
+Besides stimulating the respiratory burst in phagocytes and acting as a chemoattractant for neutrophils and monocytes, C5a also promotes inflammation by increasing vascular permeability and inducing the expression of certain adhesion molecules on endothelium.
+C5a also activates local mast cells (see Section 1-4), which are stimulated to release their granules containing the small inflammatory molecule histamine as well as TNF-α and cathelicidins.
+The systemic injection of LPS causes a collapse of the circulatory and respiratory systems, a condition known as shock.
+In particular, the signaling induced by C5a or CXCL8 in neutrophils serves to augment the respiratory burst that generates oxygen radicals and nitric oxide and to induce the neutrophils to release their stored antimicrobial granule contents (see Section 3-2).
+Chemokines do not act alone in cell recruitment.
+However, patterns of integrin expression can vary, with some tissue macrophages, such as those in the lung, expressing high levels of CD11c:CD18.
+In the mouse, the two major branches of conventional dendritic cells can be distinguished by expression of CD11b:CD18: one branch characterized by high expression of CD11b:CD18,
+
+Fig.
+Disseminated intravascular coagulation frequently leads to the failure of vital organs such as the kidneys, liver, heart, and lungs, which are quickly compromised by the failure of normal blood perfusion; consequently, septic shock has a very high mortality rate.
+They are, for example, found along with macrophages in the alveolar fluid of the lung, where they are secreted by
+
+Liver Activation of complement Opsonization Bone marrow endothelium Phagocytosis Hypothalamus Decreased viral and bacterial replication Increased antigen processing Increased speciÿc immune response Fat, muscle Dendritic cells Acute-phase proteins (C-reactive protein, mannose-binding lectin) Neutrophil mobilization Increased body temperature Protein and energy mobilization to allow increased body temperature TNF-˜stimulates migration to lymph nodes and maturation Initiation of adaptive immune response IL-1˜/IL-6/TNF-°
+
+Fig.
+MBL is a member of the collectin family, which also includes the pulmonary surfactant proteins SP-A and SP-D.
+Like CRP, MBL can act as an opsonin in its own right, as can SP-A and SP-D.
+Model structure courtesy of J.
+Emsley.
+pneumocytes, and are important in promoting the phagocytosis of opportunistic respiratory pathogens such as Pneumocystis jirovecii (formerly known as
+
+P.
+carinii), one of the main causes of pneumonia in patients with AIDS.
+They migrate from the bone marrow and populate lymphoid tissues and peripheral organs, notably the dermis, liver, small intestine, and lung.
+Furthermore, cytokines released by tissue phagocytic cells can induce more systemic effects, including fever and the production of acute-phase response proteins, including mannose-binding lectin, C-reactive protein, fibrinogen, and pulmonary surfactant proteins, which add to a general state of augmented innate immunity.
+Dahlgren, C., and Karlsson, A.: Respiratory burst in human neutrophils.
+J.
+Immunol.
+Methods 1999, 232:3–14.
+Gerber, B.O., Meng, E.C., Dotsch, V., Baranski, T.J., and Bourne, H.R.: An activation switch in the ligand binding pocket of the C5a receptor.
+J.
+Biol.
+Chem.
+2001, 276:3394–3400.
+Reeves, E.P., Lu, H., Jacobs, H.L., Messina, C.G., Bolsover, S., Gabella, G., Potma, E.O., Warley, A., Roes, J., and Segal, A.W.: Killing activity of neutrophils is mediated through activation of proteases by K+ flux.
+Nature 2002, 416:291–297.
+Ward, P.A.: The dark side of C5a in sepsis.
+Nat.
+Rev.
+Immunol.
+2004, 4:133–142.
+3‑3 Microbial recognition and tissue damage initiate an inflammatory response.
+IgA can be found in the bloodstream, but it also acts in the defense of mucosal surfaces; it is secreted into the gut and respiratory tract, and also into mother’s milk.
+Townsend, A., Ohlen, C., Foster, L., Bastin, J., Lunggren, H.G., and Karre, K.: A mutant cell in which association of class I heavy and light chains is induced by viral peptides.
+Cold Spring Harbor Symp.
+Quant.
+Biol.
+1989, 54:299–308.
+6-4 Newly synthesized MHC class I molecules are retained in the endoplasmic reticulum until they bind a peptide.
+Bouvier, M.: Accessory proteins and the assembly of human class I MHC molecules: a molecular and structural perspective.
+Mol.
+Immunol.
+2003, 39:697–706.
+These cells home to mucosal epithelia of tissues such as the reproductive tract and the lung, and also to the dermis of the skin.
+As fetal thymocytes do not express the enzyme TdT, there are no N-nucleotides contributing additional diversity at the junctions between V, D, and J gene segments of the T-cell receptors in these two fetally derived
+
+V 2–7D1 D2 J2 C V˜4J˜1 C˜1 Stem cells in adult Starting during late fetal development ° ° ° ° ° V 2–7D1 D2 J2 C° ° ° ° ° V˜7J˜ C˜ ˜:° cells home to lymph nodes and spleen and are programmed to secrete IFN-˜ ˜:° cells home to intestinal epithelium and are programmed to secrete IFN-˜ 107 106 105 104 103 15 16 17 18 19 1 2 V1 D2 J2 C V6 J1 C1 C1 Numbers of thymocytes skin epidermis uterus skin, dermis lung spleen, lymph nodes liver intestinal epithelium Days of gestation Birth Weeks of age V1 D2 J2 C V 5 J1 V 2–7D1 D2 J2 C V˜4J˜1 C˜1 Stem cells predominant in fetus and newborn, rare in adult Starting day 17 of development Stem cells in fetus Days 14–18 of development Stem cells in fetus Days 16–19 of development V˜5 V˜6 V˜4 and V˜1 V˜1,2,4 and V˜7 ° ° ° ° ˜ ˜ ˜ ˜ ˜:° thymocytes ° ° ° °˜ ˜ ° ° ° ° ° V°6D 1D 2J 2 C V˜1J˜ C˜ ° ° ° ° ˜:° T cells become established in skin epidermis and are programmed to secrete keratinocyte growth factor, and infammatory cytokines and chemokines ˜:° T cells become established in mucosal epithelia, including reproductive tract, lung, and skin dermis, and are programmed to secrete IL-17 ˜:° cells home to lymph nodes, spleen, lung, and skin dermis and are programmed to secrete IL-17 ˜:° cells home to lymph nodes, spleen, lung, and liver and are programmed to secrete IL-4 and IFN-˜
+
+Fig.
+In contrast, Vγ6-bearing cells become established in the lung, the dermis of the skin, and the epithelium of the reproductive tract, and are programmed to secrete IL-17.
+The next wave of γδ development begins on day 17 of gestation, and produces two different populations.
+These Vγ4-bearing cells are the second subset of Tγ:δ-17 (IL-17-secreting) cells, and home to lymph nodes, spleen, lung, and the dermis of the skin.
+Cells that home to the reproductive tract, lung, and dermis; upon  stimulation these can produce inflammatory cytokines
+
+C.
+Vγ6+ T cells iii.
+Conventional dendritic cells are abundant at barrier tissue sites, such as the intestines, lung, and skin, where they are in close contact with surface epithelia.
+Cytokines produced by TH17 cells, including IL-17 and IL-22, are also important in activating barrier epithelial cells in the gastrointestinal, respiratory, and urogenital tracts and the skin, to produce antimicrobial peptides that resist microbial invasion.
+Most classes of antibodies are distributed by diffusion from their site of synthesis, but specialized transport mechanisms are required to deliver antibodies across the epithelial surfaces lining the mucosa of organs such as the lungs and intestine.
+Pathogens most commonly enter the body across the epithelial barriers of the mucosa lining the respiratory, digestive, and urogenital tracts, or through damaged skin.
+IgG is the principal class of antibody in blood and extracellular fluid, whereas IgA is the principal class in secretions, the most important being those from the epithelia lining the intestinal and respiratory tracts.
+The principal sites of IgA synthesis and secretion are the gut, the respiratory epithelium, the lactating breast, and various other exocrine glands such as the salivary and tear glands.
+It is believed that the primary functional role of IgA antibodies is to protect epithelial surfaces from infectious agents, just as IgG antibodies protect the extracellular spaces inside tissues.
+The alveolar spaces in the lower respiratory tract lack the thicker mucosal layer characteristic of the upper respiratory tract, because efficient gas diffusion would be impeded by a mucous layer covering the alveolar epithelium.
+IgG can rapidly transudate into these spaces and is the major isotype responsible for protection there.
+Fig.
+IgE is found mainly associated with mast cells just beneath epithelial surfaces (especially of the respiratory tract, gastrointestinal tract, and skin).
+The hemagglutinin of influenza virus, for example, binds to terminal sialic acid residues on the carbohydrates of glycoproteins present on epithelial cells of the respiratory tract.
+IgA antibodies secreted onto the mucosal surfaces of the intestinal, respiratory, and reproductive tracts are particularly important in inhibiting the colonization of these surfaces by pathogens and in preventing infection of the epithelial cells.
+ReceptorFc˜RI Fc°RI (CD89) Cell type Binding Structure Macrophages Neutrophils Eosinophils IgG1 108 M–1 2 × 106 M–1 2 × 106 M–1 1) IgG1=IgG3 2) IgG4 3) IgG2 Order of afÿnity Macrophages Neutrophils Eosinophils Platelets Langerhans cells Macrophages Neutrophils Eosinophils B cells Mast cells IgG1 IgG1 IgG1 ITIM ITIM IgG1=IgG3 IgA1=IgA2 NK cells Eosinophils Macrophages Neutrophils Mast cells IgG1 Mast cells Basophils IgE IgA1, IgA2 IgA, IgM Fc˛RII-A (CD32) Fc˛RIII (CD16) Fc˛RI (CD64) Fc˛RII-B2 (CD32) Fc˛RII-B1 (CD32) or Effect of ligation Uptake Stimulation Activation of respiratory burst Induction of killing Uptake Granule release (eosinophils) Uptake Inhibition of stimulation No uptake Inhibition of stimulation Induction of killing (NK cells) Uptake Induction of killing UptakeSecretion of granules Macrophages Eosinophils† Neutrophils Macrophages B cells Eosinophils B cells ˜ ° 72 kDa ° 40 kDa ˜-like domain ° 50–70 kDa ˜or ˝ Fc°/˝RFc˜RII (CD23) ° 45 kDa ˙ 33 kDa ˜ 9 kDa ˜ 9 kDa ° 55–75 kDa ° 70 kDa N lectin domain trimer Degranulation IgE 1) IgG1 2) IgG3=IgG2* 3) IgG4 1) IgG1=IgG3 2) IgG4 3) IgG2 2 × 106 M–1 1) IgG1=IgG3 2) IgG4 3) IgG2 1) IgM 2) IgA 5 × 105 M–1 3 × 109 M–12–7 × 107 M–1 (trimer) 2–7 × 106 M–1 (monomer) 1010 M–1 107 M–1
+
+Fig.
+10.38 Distinct receptors for the Fc region of the glycosylphosphatidylinositol membrane anchor without γ chains, different immunoglobulin classes are expressed on different whereas in NK cells it is a transmembrane molecule associated with accessory cells.
+The subunit structure and binding properties of γ chains.
+The FcγRII-B1 differs from the FcγRII-B2 by the presence these receptors and the cell types expressing them are shown.
+All of an additional exon in the intracellular region (indicated by yellow are immunoglobulin superfamily members except FcεRII, which triangle).
+This exon prevents the FcγRII-B1 from being internalized is a lectin and can form trimers.
+The exact chain composition after cross-linking.
+The binding affinities are taken from data on of any receptor can vary from one cell type to another.
+For human receptors.
+*Only some allotypes of FcγRII-A bind IgG2.
+†In example, FcγRIII in neutrophils is expressed as a molecule with a eosinophils, the molecular weight of the CD89α chain is 70–100 kDa.
+They are found in particularly high concentrations in vascularized connective tissues just beneath epithelial surfaces, including the submucosal tissues of the gastrointestinal and respiratory tracts and the dermis of the skin.
+Third, the ability of mast-cell products to trigger muscular contraction can contribute to the physical expulsion of pathogens from the lungs or the gut.
+Mast cells are found principally below epithelial surfaces of the skin and beneath the basement membrane of the digestive and respiratory tracts.
+Their activation by innocuous substances is responsible for many of the symptoms of acute allergic reactions, as will be described in Chapter 14.
+Summary to Chapter 10.
+Unlike naive T and B cells, ILCs reside in barrier tissues, such as the intestinal and respiratory mucosae, where they are poised to respond rapidly to pathogens to impair or eliminate their spread.
+The first contact with a new host occurs through an epithelial surface, such as the skin or the mucosal surfaces of the respiratory, gastrointestinal, or urogenital tracts.
+The lungs of healthy people are kept clear of P.
+jirovecii by phagocytosis and intracellular killing by alveolar macrophages.
+Pneumonia caused by P.
+jirovecii is, however, a frequent cause of death in people with AIDS.
+In the absence of CD4 T cells, phagocytosis of P.
+jirovecii and intracellular killing by lung macrophages are impaired, and the
+
+Granuloma multi-nucleated giant cell epithelioid cell T cells mycobacteria IFN-˜Partial removal of live M.
+tuberculosis TH1
+
+Fig.
+Granulomas, as seen in the bottom panel, also form in the lungs and elsewhere in a disease known as sarcoidosis, which may be caused by inapparent mycobacterial infection.
+Photograph courtesy of J.
+Orrell.
+Panel a: the whipworm Trichuris trichiura is a helminth parasite that lives partly embedded in intestinal epithelial cells.
+pathogen colonizes the surface of the lung epithelium and invades lung tissue.
+The requirement for CD4 T cells seems to be due, at least in part, to a requirement for the macrophage-activating cytokines IFN-γ and TNF-α produced by TH1 cells.
+11-9 TH2 cells coordinate type 2 responses to expel intestinal helminths and repair tissue injury.
+in barrier tissues (e.g., intestinal or respiratory mucosa, and skin)
+
+IL-17 produced by TH17 cells activates stromal cells and myeloid cells to produce G-CSF, which stimulates neutrophil production in bone marrow IL-17IL-17 G-CSF stromal cell myeloid cell bone marrow neutrophil production
+
+Increases numbers of circulating neutrophils to sustain supply of short-lived innate effectors at infection site
+
+Fig.
+11.17 The cytokines IL-12 and IL-23 have a component in common, as do their receptors.
+The heterodimeric cytokines IL-12 and IL-23 both contain the p40 subunit, and the receptors for IL-12 and IL-23 have the IL-12Rβ1 subunit in common, which binds the p40 subunit.
+IL-12 signaling primarily activates the transcriptional activator STAT4, which increases IFN-γ production.
+IL-23 primarily activates STAT3, but also activates STAT4 weakly (not shown).
+Both cytokines augment the activity and proliferation of the CD4 subsets that express receptors for them; TH1 cells express IL-12R, and TH17 cells express primarily IL-23R, but can also express low levels of IL-12R (not shown).
+For example, mice lacking the IL-23-specific subunit p19 show decreased production of IL-17A and IL-17F in the lung after infection by Klebsiella pneumoniae.
+TH17 cells are integral to the clearance of extracellular bacteria and fungi, by orchestrating sustained neutrophil recruitment and production of antimicrobial peptides by epithelial cells of barrier tissues such as the intestines, lungs, and skin.
+The mucosal immune system comprises the internal body surfaces that are lined by a mucus-secreting epithelium—the gastrointestinal tract, the upper and lower respiratory tract, the urogenital tract, and the middle ear.
+respiratory tract gastrointestinal tract urogenital tract conjunctiva esophagus stomach intestine sinus middle ear trachea lungs oral cavity lachrymal gland salivary gland Mucosal tissues of the human body mammary gland kidney uterus bladder vagina Fig.
+The tissues of the mucosal immune system are the lymphoid organs and cells associated with the intestine, respiratory tract, and urogenital tract, as well as the oral cavity, pharynx, middle ear, and the glands associated with these tissues, such as the salivary glands and lachrymal glands.
+Worldwide deaths annually from mucosal infections Acute respiratory infections (4 million) Diarrheal diseases (2.2 million) Tuberculosis (1.5 million) HIV/AIDS (2 million) Measles (400,000) Hepatitis B (103,000*) Whooping cough (294,000) Roundworm and hookworm (6000) 0 4 million3 million2 million1 million
+
+Because of their physiological functions in gas exchange (the lungs), food absorption (the gut), sensory activities (eyes, nose, mouth, and throat), and reproduction (uterus and vagina), the mucosal surfaces are thin and permeable barriers to the interior of the body.
+The importance of these tissues to life means that effective defense mechanisms are essential to protect them from invasion.
+Diarrheal diseases, acute respiratory infections, pulmonary tuberculosis, measles, whooping cough, and worm infestations continue to be the major causes of death throughout the world, especially in infants in developing countries.
+Similar issues are faced at other mucosal surfaces, such as the respiratory tract and female genital
+
+Fig.
+Respiratory infections are caused by numerous bacteria (such as Streptococcus pneumoniae and Haemophilus influenzae, which cause pneumonia; and Bordetella pertussis, the cause of whooping cough) and viruses (such as influenza and respiratory syncytial virus).
+Diarrheal diseases are caused by both bacteria (such as the cholera bacterium Cholera vibrio) and viruses (such as rotaviruses).
+The bacterium Mycobacterium tuberculosis, which causes tuberculosis, also enters through the respiratory tract.
+Measles manifests itself as a systemic disease, but it originally enters via the oral/ respiratory route.
+Hepatitis B is also a sexually transmitted virus.
+Finally, parasitic worms inhabiting the intestine cause chronic debilitating disease and premature death.
+Most of these deaths, especially those from acute respiratory and diarrheal diseases, occur in children under 5 years old in the developing world, and there are still no effective vaccines against many of these pathogens.
+Numbers shown are the most recent estimated figures available (The Global Burden of Disease: 2004 Update.
+World Health Organization, 2008).
+12.6 A ring of lymphoid organs called Waldeyer’s ring surrounds the entrance to the intestine and respiratory tract.
+In some species such as mice, isolated lymphoid follicles are also found in the lining of the nose, and in the wall of the upper respiratory tract; those in the nose are called nasal-associated lymphoid tissues (NALT), while those in the upper respiratory tract are known as bronchus-associated lymphoid tissues (BALT).
+The term mucosa-associated lymphoid tissues (MALT) is sometimes used to refer collectively to all such tissues found in mucosal organs, although defined organized lymphoid tissues are not found in the nose or respiratory tract in adult humans unless infection is present.
+In addition to the organized lymphoid organs, mucosal surfaces such as the gut and lung contain enormous numbers of lymphocytes and other leukocytes scattered throughout the tissue.
+Thus, effector T and B cells primed in lymphoid organs draining the small intestine (mesenteric lymph nodes and Peyer’s patches) are most likely to return to the small intestine; similarly, those primed in the respiratory tract migrate most efficiently back to the respiratory mucosa.
+Nevertheless, some lymphocytes that have been primed in the GALT, for example, can also recirculate as effector cells to other mucosal tissues such as the respiratory tract, urogenital tract, and lactating breast.
+Migratory populations of dendritic cells that continuously take up local antigens in the tissue and transport them to the draining lymph nodes are also found in the large intestine and other mucosal surfaces such as the lung.
+The ratio of IgA1 to IgA2 varies markedly depending on the tissue, being about 10:1 in the blood and upper respiratory tract, about 3:2 in the small intestine, and 2:3 in the colon.
+Some common pathogens of the respiratory mucosa (such as Haemophilus influenzae) and the genital mucosa (such as Neisseria gonorrhoeae) produce proteolytic enzymes that can cleave IgA1, whereas IgA2 is resistant to cleavage.
+Most IgA antibody is synthesized in plasma cells lying just beneath epithelial basement membranes of the gut, the respiratory epithelia, the tear and salivary glands, and the lactating mammary gland.
+The IgA dimer linked by a J chain diffuses across the basement membrane and is bound by the pIgR on the basolateral surface of the epithelial cell.
+The bound complex undergoes transcytosis, by which it is transported in a vesicle across the cell to the apical surface.
+There the pIgR is cleaved, leaving the extracellular IgA‑binding component bound to the IgA molecule as the so‑called secretory component.
+Although not shown, carbohydrate on the secretory component binds to mucins in mucus and holds the IgA at the epithelial surface.
+The residual piece of the pIgR is nonfunctional and is degraded.
+IgA is transported across epithelia in this way into the lumina of several organs that are in contact with the external environment.
+Fig.
+12.12 Mucosal IgA has several functions in epithelial surfaces.
+A slightly higher incidence of respiratory infections, atopy (a tendency for allergic reactions to harmless environmental antigens), and autoimmune disease has been reported in older people with IgA deficiency.
+IL-5 and IL-13 produced by ILC2s form an important layer of T-cell-independent responses to helminth parasites in the intestine, and an equivalent population is involved in allergic reactions in the respiratory tract.
+The mucosal tissues of the body such as the intestine and respiratory tract are continuously exposed to enormous amounts of different antigens, which can be either pathogenic invaders or harmless materials such as foods and commensal organisms.
+A similar suppression of subsequent immune responses is observed after the administration of proteins into the respiratory tract, giving rise to the concept of mucosal tolerance, as the usual response to such antigens is delivered via a mucosal surface.
+Randall, T.D.: Bronchus-associated lymphoid tissue (BALT) structure and function.
+Adv.
+Immunol.
+2010, 107:187–241.
+Sato, S., and Kiyono, H.
+The mucosal immune system of the respiratory tract.
+Curr.
+Opin.
+Virol.
+2012, 2:225–232.
+Randall, T.D.: Bronchus-associated lymphoid tissue (BALT) structure and function.
+Adv.
+Immunol.
+2010, 107:187–241.
+Mikhak, Z., Strassner, J.P., and Luster, A.D.: Lung dendritic cells imprint T cell lung homing and promote lung immunity through the chemokine receptor CCR4.
+J.
+Exp.
+Med.
+2013, 210:1855–1869.
+Mora, J.R., and von Andrian, U.H.: Differentiation and homing of IgA-secreting cells.
+Mucosal Immunol.
+2008, 1:96–109.
+Pabst, O., and Bernhardt, G.: On the road to tolerance--generation and migration of gut regulatory T cells.
+Eur.
+J.
+Immunol.
+2013, 43:1422–1425.
+Ruane, D., Brane, L., Reis, B.S., Cheong, C., Poles, J., Do, Y., Zhu, H., Velinzon, K., Choi, J.H., Studt, N., et al.: Lung dendritic cells induce migration of protective T cells to the gastrointestinal tract.
+J.
+Exp.
+Med.
+2013, 210:1871–1888.
+Guilliams, M., Lambrecht, B.N., and Hammad, H.: Division of labor between lung dendritic cells and macrophages in the defense against pulmonary infections.
+Mucosal Immunol.
+2013, 6:464–473.
+Guilliams, M., Lambrecht, B.N., and Hammad, H.: Division of labor between lung dendritic cells and macrophages in the defense against pulmonary infections.
+Mucosal Immunol 2013, 6:464–473.
+Hadis, U., Wahl, B., Schulz, O., Hardtke-Wolenski, M., Schippers, A., Wagner, N., Muller, W., Sparwasser, T., Forster, R., and Pabst, O.: Intestinal tolerance requires gut homing and expansion of FoxP3+ regulatory T cells in the lamina propria.
+A more limited immunodeficiency, associated with chronic respiratory bacterial infections and skin ulceration with vasculitis, has been observed in a small number of patients who have almost no cellsurface MHC class I molecules—a condition known as MHC class I deficiency.
+In contrast to those with MHC class II deficiency, affected individuals have normal levels of mRNA encoding MHC class I molecules and normal production of MHC class I proteins, but very few of the proteins reach the cell surface.
+This condition is due either to mutations in TAP1 or TAP2, which encode the subunits of the peptide transporter responsible for transporting peptides generated in the cytosol into the endoplasmic reticulum, where they are loaded into nascent MHC I molecules, or to mutations in TAPBP, which encodes tapasin, another component of the peptide transporter complex (see Section 64).
+Although the reduction in MHC class I molecules on the surface of thymic epithelial cells results in reduced numbers of CD8 T cells (see Fig.
+This disease is characterized by recurrent skin and pulmonary infections caused by pyogenic bacteria, chronic mucocutaneous candidiasis (noninvasive fungal infection of the skin and mucosal surfaces), very high serum concentrations of IgE, and chronic eczematous dermatitis or skin rash.
+the respiratory burst is defective in chronic granulomatous disease, glucose-6-phosphate dehydrogenase (G6PD) deficiency, and myeloperoxidase deficiency.
+Extracellular bacterial pathogens replicate outside of host cells, whether on the surfaces of barrier tissues they colonize (for example, gastrointestinal or respiratory tract), or in tissue spaces or blood following invasion across barrier epithelia.
+infections are the major cause of death in aiDS, the most prominent being respiratory infection with P.
+jirovecii and mycobacteria.
+Miller, R.: HIV-associated respiratory diseases.
+Lancet 1996, 348:307–312.
+Zhong, W.D., Wang, H., Herndier, B., and Ganem, D.R.: Restricted expression of Kaposi sarcoma associated herpesvirus (human herpesvirus 8) genes in Kaposi sarcoma.
+Proc.
+Natl Acad.
+Sci.
+USA 1996, 93:6641–6646.
+13-35 Drugs that block HIV replication lead to a rapid decrease in titer of infectious virus and an increase in CD4 T cells.
+All IgE-mediated responses involve mast-cell degranulation, but the symptoms experienced by the patient can be very different depending, for example, on whether the allergen is injected directly into the bloodstream, is eaten, or comes into contact with the mucosa of the ocular or respiratory tract.
+IgE is prominent in the defense against extracellular parasitic organisms, especially helminths and protozoa (see Section 11-9).
+Der p 1 is a (third panel), and this IgE becomes bound to Fc receptors on common respiratory allergen that is found in fecal pellets of the resident submucosal mast cells.
+On a subsequent encounter with house dust mite.
+The most common forms of allergic response in developed countries are to airborne allergens, causing symptoms that affect predominantly the nasal passages (allergic rhinitis), the eyes (allergic conjunctivitis), or the lower airways and lungs (asthma).
+Systemic reactions can be limited to a single distant organ, causing hives (also called urticaria) when they target the skin, wheezing (or bronchospasms) when they involve the lungs, and life-threatening lowering of the blood pressure when they target the vascular system.
+Serious systemic reactions are designated by the term anaphylaxis.
+It is not known why sensitization with a particular allergen in one individual leads to local reactions at the time of allergen challenge, whereas sensitization with the same allergen can yield anaphylaxis in another individual.
+In fact, even in a single individual, a challenge that usually yields only a mild local reaction can be followed at the time of another challenge by a severe systemic reaction.
+These interactions can occur in vivo at the site of allergen-triggered inflammation, for example, in bronchus-associated lymphoid tissue.
+On chromosome 20, polymorphism of the gene encoding ADAM33, a metalloproteinase expressed by bronchial smooth muscle cells and lung fibroblasts, has been associated with asthma and bronchial hyperreactivity.
+This is likely to be an example of genetic variation in the pulmonary inflammatory response and in the pathological anatomical changes that occur in the airways (airway remodeling).
+A large proportion of allergic reactions are initiated by antigens that enter though mucosal surfaces such as the respiratory or intestinal epithelium.
+In support of a role for disturbed immunoregulatory pathways in susceptibility to asthma is evidence that exposure to certain types of childhood infection, with the important exception of some respiratory infections that we consider below, helps to protect against the development of allergic disease.
+In contrast to these negative associations between childhood infection and the development of atopy and asthma is evidence that children who have had attacks of bronchiolitis associated with respiratory syncytial virus (RSV) infection are more prone to developing asthma later on.
+When the mice were rechallenged at 12 weeks of age with RSV infection, animals that had been primarily infected as neonates had more severe lung inflammation than animals first infected at 4 or 8 weeks of age.
+Other environmental factors that might contribute to the increase in atopic disease are changes in diet, allergen exposure, atmospheric pollution, and tobacco smoke.
+Pollution has been blamed for an increase in the prevalence of nonallergic cardiopulmonary diseases such as chronic bronchitis, but an association with allergic disease has been more difficult to demonstrate.
+There is, however, increasing evidence for an interaction between allergens and pollution, particularly in genetically susceptible individuals.
+Diesel exhaust particles are the best-studied pollutant in this context; they increase IgE production 20to 50-fold when combined with allergen, with an accompanying shift to TH2 cytokine production.
+Reactive oxidant chemicals such as ozone are generated as a result of such pollution, and individuals less able to deal with this onslaught may be at increased risk of allergic disease.
+Genes that might be governing this aspect of susceptibility are GSTP1 and GSTM1, members of the glutathione-S-transferase superfamily that are important in preventing oxidant stress.
+Individuals who were allergic to ragweed pollen and who carried particular variant alleles of these genes showed an increased airway hyperreactivity when challenged with the allergen-plus-diesel exhaust particles, compared with the allergen alone.
+A study in Mexico City on the effects of atmospheric ozone levels on atopic children with allergic asthma also found that the children carrying the null allele of GSTM1 were more susceptible than noncarriers to airway hyperreactivity when exposed to given levels of ozone.
+Induction of IDO activity in resident dendritic cells in the lung by stimulation with CpG DNA enhances Treg activity and ameliorates experimental asthma in mice.
+These findings suggest that therapies aiming to enhance Treg function could be beneficial in asthma and other atopic disorders.
+Other immunoregulatory molecules that might serve as immunotherapeutic agents for treatment of asthma include the cytokines IL-35 and IL-27, which, like IL-10, can inhibit TH2 responses.
+Alternatively, blockade of the cytokine IL-31 is anticipated to be therapeutically beneficial since IL-31 promotes TH2-driven inflammation.
+Summary.
+In healthy humans, these cells represent less than 6% of the leukocytes in the circulation; most eosinophils are found in tissues, especially in the connective tissue immediately underneath respiratory, gut, and urogenital epithelium, implying a likely role for these cells in defense against invading organisms at these sites.
+They possess numerous cell-surface receptors, including receptors for cytokines (such as IL-5), Fcγ and Fcα receptors, and the complement receptors CR1 and CR3, through which they can be activated and stimulated to degranulate.
+For example, parasites coated with IgG, C3b, or IgA can cause eosinophil degranulation.
+In allergic tissue reactions, the large concentrations of IL-5, IL-3, and GM-CSF that are typically present are likely to contribute to degranulation.
+When activated, eosinophils express two kinds of effector function.
+First, they can release highly toxic granule proteins and free radicals, which can kill microorganisms and parasites but also can cause significant damage to host tissues in allergic reactions (Fig.
+14.10).
+Second, they can synthesize chemical mediators, including prostaglandins, leukotrienes, and cytokines.
+What were later to be defined as eosinophils were observed in the 19th century in the first pathological description of fatal status asthmaticus (an episode of severe asthma that does not respond to treatment and leads to respiratory failure and death), but the precise role of these cells in allergic disease generally is still unclear.
+In allergic tissue reactions, for example, those that lead to chronic asthma, mast-cell degranulation, and TH2 activation cause eosinophils to accumulate in large numbers and to become activated.
+Among other things, eosinophils secrete TH2-type cytokines and in vitro can promote the apoptosis of TH1 cells by their expression of IDO and consequent production of kynurenine, which acts on the TH1 cells.
+Their apparent promotion of TH2cell expansion may thus be partly due to a relative reduction in TH1-cell numbers.
+The continued presence of eosinophils is characteristic of chronic allergic inflammation, and eosinophils are thought to be major contributors to tissue damage.
+An asthmatic response in the lungs with narrowing of the airways caused by the constriction of bronchial smooth muscle and development of edema can be measured as a fall in the peak expiratory flow rate (PEFR).
+There are two main anatomical distributions of mast cells: those associated with vascularized connective tissues and called connective tissue mast cells (MCCT), and those found in submucosal layers of the gut and respiratory tract and called mucosal mast cells (MCC).
+In an allergic individual, all of these mast cells are coated through their cell-surface Fcε receptors with IgE directed against specific allergens.
+The response to an allergen then depends on which mast cells are activated.
+Inhaled allergen that penetrates respiratory mucosal epithelia activates mainly mucosal mast cells, causing increased secretion of mucus by the mucosal epithelium and irritation in the nasal mucosa, leading to allergic rhinitis—or to asthma if constriction of smooth muscle in the lower airways occurs.
+The consequences are a catastrophic reduction of blood pressure, culminating in hypotensive shock, (a condition in which low blood pressure leads to inadequate supply of blood to vital organs, often leading to death), and constriction of the airways, culminating in respiratory failure.
+The most common causes of anaphylaxis are allergic reactions to wasp and bee stings, ingested or injected medications, or allergic responses to foods in sensitized individuals.
+For example, anaphylaxis in individuals allergic to peanuts is relatively common.
+The respiratory tract is an important route of allergen entry (see Fig.
+14.12, third panels).
+Many atopic people react to airborne allergens with an IgEmediated allergic reaction known as allergic rhinitis.
+Panel a shows a section through a bronchus of a patient who died of asthma; there is almost total occlusion of the airway by a mucus plug.
+In panel b, a close-up view of the bronchial wall shows injury to the epithelium lining the bronchus, accompanied by a dense inflammatory infiltrate.
+A more serious IgE-mediated respiratory disease is allergic asthma, which is triggered by allergen-induced activation of submucosal mast cells in the lower airways.
+This can lead within seconds to bronchial constriction and an increased secretion into the airways of fluid and mucus, making breathing more difficult by trapping inhaled air in the lungs.
+Patients with allergic asthma usually need treatment, and severe asthmatic attacks can be life threatening.
+The same allergens that cause allergic rhinitis and conjunctivitis commonly cause asthma attacks.
+For example, respiratory arrest caused by severe attacks of asthma in the summer or autumn has been associated with the inhalation of Alternaria spores.
+The fundamental driver of the allergic response in allergic asthma is thought to be pathologically activated TH2 cells, and eosinophils and basophils are prominent in the inflammatory infiltrates in the lungs.
+TH17 cells also appear to be major inducers of the asthmatic syndrome allergic bronchopulmonary aspergillosis (ABPA).
+Thus, these chemokines, together with the products of activated ILC2s, enhance the type 2 response by attracting more TH2 cells and eosinophils to the damaged lungs.
+T-bet+/+ T-bet–/– Normal lung biopsy Airway in˜ammation with lymphocytes and eosinophils Normal airway Airway remodeling with increased collagen deposited around airway
+
+Fig.
+14.14 Mice lacking the transcription factor T-bet develop allergic airway inflammation and T-cell responses polarized toward TH2.
+T-bet binds to the promoter of the gene encoding IL-2 and is present in TH1 but not TH2 cells.
+Mice with a gene-targeted deletion of T-bet (T-bet–/–) manifest impaired TH1 responses, and show spontaneous differentiation of TH2 cells and development of an asthma-like phenotype in the lungs.
+Left-hand panels: lung and airways in normal mice.
+Right-hand panels: T-betdeficient mice show lung inflammation, with lymphocytes and eosinophils around the airway and blood vessels (top) and airway remodeling with increased collagen around the airway (bottom).
+Photographs courtesy of L.
+Glimcher.
+They also develop nonspecific airway hyperreactivity to nonimmunological stimuli, similar to what is seen in human asthma.
+These changes occur in the absence of any exogenous inflammatory stimulus and show that, in extreme circumstances, a genetic imbalance toward TH2 responses can cause allergic disease.
+The availability of a large number of genetically deficient mouse strains has permitted testing of the roles of many inflammatory effector cells and cytokines in this experimental model, providing hypotheses that are now being tested in human asthma.
+Although allergic asthma is initially driven by a response to a specific allergen, the subsequent chronic inflammation seems to be perpetuated even in the apparent absence of ongoing exposure to allergen.
+Viral agents, especially rhinovirus, or, to a smaller extent, bacterial respiratory tract infections can also exacerbate the disease.
+Both irritant agents and the infectious agents can induce IL-25 and IL-33 release from airway epithelial cells, leading to activation of ILC2s and exacerbation of the chronic asthmatic inflammation.
+Anticholinergic drugs bronchodilate constricted airways and reduce respiratory secretions.
+Both C5a and FcγRIII have been shown to be required for the experimental induction of an Arthus reaction in the lung by macrophages in the walls of the alveoli, and they are probably required for the same reaction induced by mast cells in the skin and the synovial linings of joints.
+When a person is reexposed to high doses of such allergens, immune complexes form in the walls of alveoli in the lungs.
+This leads to the accumulation of fluid, protein, and cells in the alveolar wall, slowing blood:air exchange of O2 and CO2, compromising lung function.
+This type of reaction is more likely to occur in occupations such as farming, in which there is repeated exposure to hay dust or mold spores, and the resulting disease is known as farmer’s lung.
+If exposure to antigen is sustained, the lining of the lungs can be permanently damaged.
+14-16 Hypersensitivity reactions can be mediated by TH1 cells and CD8 cytotoxic T cells.
+Li, Z., Hawkins, G.A., Ampleford, E.J., Moore, W.C., Li, H., Hastie, A.T., Howard, T.D., Boushey H.A., Busse, W.W., Calhoun, W.J., et al.: Genome-wide association study identifies TH1 pathway genes associated with lung function in asthmatic patients.
+J.
+Allergy Clin.
+Immunol.
+2013, 132:313–320.
+Deshane, J., Zmijewski, J.W., Luther, R., Gaggar, A., Deshane, R., Lai, J.F., Xu, X., Spell, M., Estell, K., Weaver, C.T., et al.: Free radical-producing myeloid-derived regulatory cells: potent activators and suppressors of lung inflammation and airway hyperresponsiveness.
+Mucosal Immunol.
+2011, 4:503–518.
+Romieu, I., Ramirez-Aguilar, M., Sienra-Monge, J.J., Moreno-Macías, H., del Rio-Navarro, B.E., David, G., Marzec, J., Hernández-Avila, M., and London, S.: GSTM1 and GSTP1 and respiratory health in asthmatic children exposed to ozone.
+Eur.
+Respir.
+J.
+2006, 28:953–959.
+Saxon, A., and Diaz-Sanchez, D.: Air pollution and allergy: you are what you breathe.
+Nat.
+Immunol.
+2005, 6:223–226.
+Duan, W., and Croft, M.: Control of regulatory T cells and airway tolerance by lung macrophages and dendritic cells.
+Ann.
+Am.
+Thorac.
+Soc.
+2014, 11 Suppl 5:S305–S313.
+Hawrylowicz, C.M.: Regulatory T cells and IL-10 in allergic inflammation.
+J.
+Exp.
+Med.
+2005, 202:1459–1463.
+Lin, W., Truong, N., Grossman, W.J., Haribhai, D., Williams, C.B., Wang, J., Martin, M.G., and Chatila, T.A.: Allergic dysregulation and hyperimmunoglobulinemia E in Foxp3 mutant mice.
+J.
+Allergy Clin.
+Immunol.
+2005, 116:1106–1115.
+Mellor, A.L., and Munn, D.H.: IDO expression by dendritic cells: tolerance and tryptophan catabolism.
+Nat.
+Rev.
+Immunol.
+2004, 4:762–774.
+Tomankova, T., Kriegova, E., and Liu, M.: Chemokine receptors and their therapeutic opportunities in diseased lung: far beyond leukocyte trafficking.
+Am.
+J.Physiol.
+Lung Cell.
+Mol.
+Physiol.
+2015, 308:L603-L618.
+14-9 IgE-mediated allergic reactions have a rapid onset but can also lead to chronic responses.
+deShazo, R.D., and Kemp, S.F.: Allergic reactions to drugs and biologic agents.
+JAMA 1997, 278:1895–1906.
+Dakhama, A., Park, J.W., Taube, C., Joetham, A., Balhorn, A., Miyahara, N., Takeda, K., and Gelfand, E.W.: The enhancement or prevention of airway hyper-responsiveness during reinfection with respiratory syncytial virus is critically dependent on the age at first infection and IL-13 production.
+J.
+Immunol.
+2005, 175:1876–1883.
+Finotto, S., Neurath, M.F., Glickman, J.N., Qin, S., Lehr, H.A., Green, F.H., Ackerman, K., Haley, K., Galle, P.R., Szabo, S.J., et al.: Development of spontaneous airway changes consistent with human asthma in mice lacking T-bet.
+Science 2002, 295:336–338.
+Skokowa, J., Ali, S.R., Felda, O., Kumar, V., Konrad, S., Shushakova, N., Schmidt, R.E., Piekorz, R.P., Nurnberg, B., Spicher, K., et al.: Macrophages induce the inflammatory response in the pulmonary Arthus reaction through Gαi2 activation that controls C5aR and Fc receptor cooperation.
+J.
+Immunol.
+2005, 174:3041–3050.
+14-16 Hypersensitivity reactions can be mediated by TH1 cells and CD8 cytotoxic T cells.
+Fyhrquist, N., Lehto, E., and Lauerma, A.: New findings in allergic contact dermatitis.
+Curr.
+Opin.
+Allergy Clin.
+Immunol.
+2014, 14:430–435.
+Kalish, R.S., Wood, J.A., and LaPorte, A.: Processing of urushiol (poison ivy) hapten by both endogenous and exogenous pathways for presentation to T cells in vitro.
+J.
+Clin.
+Invest.
+1994, 93:2039–2047.
+Mark, B.J., and Slavin, R.G.: Allergic contact dermatitis.
+Med.
+Clin.
+North Am.
+2006, 90:169–185.
+Muller, G., Saloga, J., Germann, T., Schuler, G., Knop, J., and Enk, A.H.: IL-12 as mediator and adjuvant for the induction of contact sensitivity in vivo.
+J.
+Immunol.
+1995, 155:4661–4668.
+Schmidt, M., Raghavan, B., Müller, V., Vogl, T., Fejer, G., Tchaptchet, S., Keck, S., Kalis, C., Nielsen, P.J., Galanos, C., et al.: Crucial role for human Toll-like receptor 4 in the development of contact allergy to nickel.
+Nat.
+Immunol.
+2010, 11:814–819.
+Depending on the cell type, this interaction can cause cytokine release, a respiratory burst, or the mobilization of membrane phospholipids to generate arachidonic acid—the precursor of prostaglandins and leukotrienes, lipid mediators of inflammation.
+15.24) and, in some cases, to the basement membranes of pulmonary alveoli, causing a rapidly fatal disease if untreated.
+The autoantibodies bound to basement membrane ligate Fcγreceptors on innate effector cells, such as monocytes and neutrophils, leading to their activation.
+These cells, in turn, release chemokines that attract a further influx of monocytes and neutrophils into glomeruli, causing severe tissue injury.
+The autoantibodies also cause a local activation of complement, which amplifies tissue injury.
+In transplanted livers, chronic rejection is associated with loss of bile ducts, the so-called ‘vanishing bile duct syndrome,’ whereas in transplanted lungs, the major cause of late organ failure is accumulation of scar tissue in the bron-chioles, termed bronchiolitis obliterans.
+*Number of grafts includes multiple organ grafts (for example, kidney and pancreas, or heart and lung).
+Lee, R.W., and D’Cruz, D.P.: Pulmonary renal vasculitis syndromes.
+Autoimmun.
+Rev.
+2010, 9:657–660.
+Mackay, M., Stanevsky, A., Wang, T., Aranow, C., Li, M., Koenig, S., Ravetch, J.V., and Diamond, B.: Selective dysregulation of the FcgIIB receptor on memory B cells in SLE.
+J.
+Exp.
+Med.
+2006, 203:2157–2164.
+Indeed, the predominant epitope recognized by T cells after vaccination with respiratory syncytial virus induces a vigorous inflammatory response but fails to elicit neutralizing antibodies and thus causes pathology without protection.
+16-22 Effective vaccines must induce long-lasting protection while being safe and inexpensive.
+The most important example of an attenuated vaccine is that of BCG, which is quite effective at protecting against serious disseminated tuberculosis in children, but is not protective against adult pulmonary tuberculosis.
+Examples include respiratory microorganisms such as
+
+B.
+Intranasally administered live-attenuated vaccine against influenza virus induces mucosal antibodies, which are more effective than systemic antibodies in the control of upper respiratory tract infection.
+However, the systemic antibodies induced by injection are effective in controlling lower respiratory tract disease, which is responsible for the severe morbidity and mortality due to this disease.
+Thus, a realistic goal of any pandemic influenza vaccine is to prevent the lower respiratory tract disease but accept the fact that mild illness will not be prevented.
+The power of the mucosal approach is illustrated by the effectiveness of live-attenuated polio vaccines.
+The Sabin oral polio vaccine consists of three attenuated polio virus strains and is highly immunogenic.
+Moreover, just as polio itself can be transmitted by fecal contamination of public swimming pools and other failures of hygiene, the vaccine can be transmitted from one individual to another by the fecal–oral route.
+Presentation of soluble protein antigens by the oral route often results in tolerance, which is important given the enormous load of food-borne and airborne antigens presented to the gut and respiratory tract (see Chapter 12).
+Idzko, M., Hammad, H., van Nimwegen, M., Kool, M., Muller, T., Soullie, T., Willart, M.A., Hijdra, D., Hoogsteden, H.C., and Lambrecht, B.N.: Local application of FTY720 to the lung abrogates experimental asthma by altering dendritic cell function.
+J.
+Clin.
+Invest.
+2006, 116:2935–2944.
+Kappos, L., Radue, E.W., O’Connor, P., Polman, C., Hohlfeld, R., Calabresi, P., Selmaj, K., Agoropoulou, C., Leyk, M., Zhang-Auberson, L., et al.: A placebo-controlled trial of oral fingolimod in relapsing multiple sclerosis.
+N.
+Engl.
+J.
+Med.
+2010, 362:387–401.
+Podolsky, D.K.: Selective adhesion-molecule therapy and inflammatory bowel disease—a tale of Janus?
+N.
+Engl.
+J.
+Med.
+2005, 353:1965–1968.
+Murphy, B.R., and Collins, P.L.: Live-attenuated virus vaccines for respiratory syncytial and parainfluenza viruses: applications of reverse genetics.
+J.
+Clin.
+Invest.
+2002, 110:21–27.
+Pena, L., Vincent, A.L., Ye, J., Ciacci-Zanella, J.R., Angel, M., Lorusso, A., Gauger, P.C., Janke, B.H., Loving, C.L., and Perez, D.R.: Modifications in the polymerase genes of a swine-like triple-reassortant influenza virus to generate live attenuated vaccines against 2009 pandemic H1N1 viruses.
+J.
+Virol.
+2011, 85:456–469.
+Subbarao, K., Murphy, B.R., and Fauci, A.S.: Development of effective vaccines against pandemic influenza.
+The most common routes by which antigen is introduced experimentally or as a vaccine into the body are into tissue by subcutaneous (s.c.) injection into the fatty layer just below the dermis or by intradermal (i.d.) or intramuscular (i.m.) injection; directly into the bloodstream by intravenous (i.v.) injection or transfusion; into the gastrointestinal tract by oral administration; and into the respiratory tract by intranasal (i.n.) administration or inhalation.
+2.7 top panel from Button, B., et al.: A periciliary brush promotes the lung health by separating the mucus layer from airway epithelia.
+Science 2012, 337:937–941.
+With permission from AAAS.
+Fig.
+2.12 micrograph adapted from Mukherjee, S., et al.: Antibacterial membrane attack by a pore-forming intestinal C-type lectin.
+Nature 2014, 505:103–107.
+Fig.
+2.35 photographs reproduced with permission from Bhakdi, S., et al.:
+
+Functions and relevance of the terminal complement sequence.
+Blut 1990, 60:309–318.
+© 1990 Springer-Verlag.
+Chapter 3 Fig.
+3.12 structure reprinted with permission from Jin, M.S., et al.: Crystal structure of the TLR1-TLR2 heterodimer induced by binding of a triacylated lipopeptide.
+Cell 2007, 130:1071–82.
+© 2007 with permission from Elsevier.
+Fig.
+3.13 structure reprinted with permission from Macmillan Publishers Ltd.
+Park, B.S., et al.: The structural basis of lipopolysaccharide recognition by the TLR4-MD-2 complex.
+Nature 2009, 458:1191–1195.
+Fig.
+3.34 model structure reprinted with permission from Macmillan Publishers Ltd.
+Emsley, J., et al.: Structure of pentameric human serum amyloid P component.
+Nature 1994, 367: 338–345.
+Chapter 4 Fig.
+4.5 photograph from Green, N.M.: Electron microscopy of the immunoglobulins.
+Adv.
+Immunol.
+1969, 11:1–30.
+© 1969 with permission from Elsevier.
+Fig.
+4.15 and Fig.
+4.24 model structures from Garcia, K.C., et al.: An αβ T cell receptor structure at 2.5 Å and its orientation in the TCR-MHC complex.
+Science 1996, 274:209–219.
+Reprinted with permission from AAAS.
+Fig.
+6.6 reprinted with permission from Macmillan Publishers Ltd.
+Whitby, F.G., et al.: Structural basis for the activation of 20S proteasomes by 11S regulators.
+Nature 2000, 408:115–120.
+Fig.
+Often results in an irreversible decrease of lung function.
+Akt Serine/threonine kinase activated downstream of PI3 kinase with numerous downstream targets involved in cell growth and survival, including activation of the mTOR pathways.
+alefacept Recombinant CD58–IgG1 fusion protein that blocks CD2 binding by CD58 used in treatment for psoriasis.
+In mammals they are produced by the epithelia of the respiratory and urogenital tracts, skin, and tongue.
+β sandwich A secondary protein structure composed of two β sheets that fold such that one lies over the other, as in an immunoglobulin fold.
+bronchus-associated lymphoid tissue (BALT) Organized lymphoid tissue found in the bronchi in some animals.
+Adult humans do not normally have such organized lymphoid tissue in the respiratory tract, but it may be present in some infants and children.
+Bruton’s tyrosine kinase (Btk) A Tec-family tyrosine kinase important in B-cell receptor signaling.
+Btk is mutated in the human immunodeficiency disease X-linked agammaglobulinemia.
+Bruton’s X-linked agammaglobulinemia See X-linked agammaglobulinemia.
+cystic fibrosis Disease caused by defect in CFTR gene, leading to abnormally thick mucus and causing serious recurrent infections of the lung.
+farmer’s lung A hypersensitivity disease caused by the interaction of IgG antibodies with large amounts of an inhaled antigen in the alveolar wall of the lung, causing alveolar wall inﬂammation and compromising respiratory gas exchange.
+Fc fragment, Fc region The carboxy-terminal halves of the two heavy chains of an IgG molecule disulfide-bonded to each other by the residual hinge region.
+It is produced by cleavage of IgG by papain.
+Goodpasture’s syndrome An autoimmune disease in which autoantibodies against type IV collagen (found in basement membranes) are produced, causing extensive inﬂammation in kidneys and lungs.
+gout   Disease caused by monosodium urate crystals deposited in the cartilaginous tissues of joints, causing inﬂammation.
+Urate crystals activate the NLRP3 inﬂammasome, which induces inﬂammatory cytokines.
+G proteins Intracellular GTPases that act as molecular switches in signaling pathways.
+They bind GTP to induce their active conformation, which is lost when GTO is hydrolyzed to GDP.
+There are two kinds of G proteins: the heterotrimeric (α, β, γ subunits) receptor-associated G proteins, and the small G proteins, such as Ras and Raf, which act downstream of many transmembrane signaling events.
+G-protein-coupled receptors (GPCRs) A large class of seven-span transmembrane cell-surface receptors that associate with intracellular heterotrimeric G proteins after ligand binding, and signal by activation of the G protein.
+Important examples are the chemokine receptors.
+G-quadruplex A structure formed from G-rich regions of DNA in which four guanine bases form a planar hydrogen-bonded network, or guanine tetrad, that can further stack on other guanine tetrads.
+G-quadruplexes processed from intronic switch region RNA may target AID back to the switch regions during isotype switching.
+graft rejection See allograft rejection.
+A disease characterized by recurrent skin and pulmonary infections and high serum concentrations of IgE.
+lamellar bodies   Lipid-rich secretory organelles in keratinocytes and lung pneumocytes that release β-defensins into the extracellular space.
+lamina propria A layer of connective tissue underlying a mucosal epithelium.
+mucosal immune system The immune system that protects internal mucosal surfaces (such as the linings of the gut, respiratory tract, and urogenital tracts), which are the site of entry for virtually all pathogens and other antigens.
+It generates superoxide in an oxygen-requiring reaction called the respiratory burst.
+nasal-associated lymphoid tissue (NALT) Organized lymphoid tissues found in the upper respiratory tract.
+respiratory burst An oxygen-requiring metabolic change in neutrophils and macrophages that have taken up opsonized particles, such as complementor antibody-coated bacteria, by phagocytosis.
+It leads to the production of toxic metabolites that are involved in killing the engulfed microorganisms.
+restriction factors Host proteins that act in a cell-autonomous manner to inhibit the replication of retroviruses such as HIV.
+retinoic acid   Signaling molecule derived from vitamin A with many roles in the body.
+It is thought to be involved in the induction of immunological tolerance in the gut.
+retrotranslocation complex The return of endoplasmic reticulum proteins to the cytosol.
+retrovirus A single-stranded RNA virus that uses the viral enzyme reverse transcriptase to transcribe its genome into a DNA intermediate that integrates into the host-cell genome to undergo viral replication.
+reverse transcriptase Viral RNA-dependent DNA polymerase that is found in retroviruses and transcribes the viral genomic RNA into DNA during the life cycle of retroviruses (such as HIV).
+Rheb A small GTPase that activates mTOR when in its GTP-bound form, and is inactivated by a GTPase-activating protein (GAP) complex TSC1/2.
+surfactant proteins A and D (SP-A and SP-D) Acute-phase proteins that help protect the epithelial surfaces of the lung against infection.
+surrogate light chain A protein in pre-B cells, made up of two subunits, VpreB and λ5, that can pair with a full-length immunoglobulin heavy chain and the Igα and Igβ signaling subunits and signals for pre-B-cell differentiation.
+switch regions   Genomic regions, several kilobases in length each, located between the JH region and the heavy-chain Cμ genes, or in equivalent positions upstream of other C-region genes (except Cδ), containing hundreds of G-rich repeated sequences that function in class switch recombination.

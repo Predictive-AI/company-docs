@@ -1,0 +1,971 @@
+(A, C, substrates; B, D, products; R, receptor; G, G protein; E, effector [enzyme or ion channel]; Y, tyrosine; P, phosphate.)
+
+Although the five established mechanisms do not account for all the chemical signals conveyed across cell membranes, they do transduce many of the most important signals exploited in pharmacotherapy.
+Receptors for adrenergic amines, serotonin, acetylcholine (muscarinic but not nicotinic), many peptide hormones, odorants, and even visual receptors (in retinal rod and cone cells) all belong to the GPCR family.
+All were derived from a common evolutionary precursor.
+A few GPCRs (eg, GABAB and metabotropic glutamate receptors) require stable assembly into homodimers (complexes of two identical receptor polypeptides) or heterodimers (complexes of different isoforms) for functional activity.
+However, in contrast to tyrosine kinase and cytokine receptors, dimerization is not universally required for GPCR activation, and many GPCRs are thought to function as monomers.
+On physical examina-tion, the sclera of her eyes shows yellow discoloration.
+Meyer UA: Pharmacogenetics—Five decades of therapeutic lessons from genetic diversity.
+Nat Rev Genet 2004;5:669.
+After 1 year of treatment, the patient experienced visible yellow discoloration of the skin and eyes.
+When atazanavir was discontinued and the antiretroviral regimen was modified to include lopinavir, the plasma levels of bilirubin returned to the normal range, and skin and eye color were cleared.
+Could a UGT1A1*28polymorphism have led to the adverse effects?
+Pharmacogenomics, the study of genetic factors that underlie variation in drug response, is a modern term for pharmacogenetics.
+Pharmacogenomics implies a recognition that more than one genetic variant may contribute to variation in drug response.
+Historically, the field began with observations of severe adverse drug reactions in certain individuals, who were found to harbor genetic variants in drug-metabolizing enzymes.
+As a scientific field, pharmacogenomics has advanced rapidly since the sequencing of the human genome.
+In the last decade, powerful genome-wide association (GWA) studies, in which hundreds of thousands of genetic variants across the genome are tested for association with drug response, led to the discovery of many other important polymorphisms that underlie variation in both therapeutic and adverse drug response.
+When levels are high enough, yellow discoloration of the eyes and skin, ie, jaundice, is the result.
+Katzung, MD, PhD
+
+A 56-year-old woman is brought to the university eye center with a complaint of “loss of vision.” Because of visual impair-ment, she has lost her driver’s license and has fallen several times in her home.
+Examination reveals that her eyelids close involuntarily with a frequency and duration sufficient to pre-vent her from seeing her surroundings for more than brief moments at a time.
+When she holds her eyelids open with her fingers, she can see normally.
+Using a fine needle, several injections of botulinum toxin type A are made in the orbicularis oculi muscle of each eyelid.
+After observation in the waiting area, she is sent home.
+Two days later, she reports by telephone that her vision has improved dramatically.
+How did botulinum toxin improve her vision?
+How long can her vision be expected to remain normal after this single treatment?
+The eye is a good example of an organ with multiple auto-nomic functions, controlled by several autonomic receptors.
+As shown in Figure 6–9, the anterior chamber is the site of several autonomic effector tissues.
+Increased outflow reduces intraocular pressure, a very useful result in patients with glaucoma.
+All of these effects are pre-vented or reversed by muscarinic blocking drugs such as atropine.
+Blocking these recep-tors (with β-blocking drugs) reduces the secretory activity and reduces intraocular pressure, providing another therapy for glaucoma.
+currently available drugs: adrenoceptors are easily distinguished from cholinoceptors.
+Furthermore, individual receptor subgroups can often be selectively activated or blocked within each major type.
+Some examples are given in the Box: Pharmacology of the Eye.
+Even greater selectivity may be attainable in the future using drugs that target post-receptor processes, eg, receptors for second messengers.
+The next four chapters provide many more examples of this useful diversity of autonomic control processes.
+FIGURE 6–9 Structures of the anterior chamber of the eye.
+Tissues with significant autonomic functions and the associated ANS receptors (α, β, M) are shown in this schematic diagram.
+Aqueous humor is secreted by the epithelium of the ciliary body, flows into the space in front of the iris, flows through the trabecular meshwork, and exits via the canal of Schlemm (arrow).
+Blockade of the β adrenoceptors associated with the ciliary epithelium causes decreased secretion of aqueous.
+JM has difficulty speaking and swallowing, his vision is blurred, and his eyes are filled with tears.
+For example, muscarinic stimulants can be administered topically to the surface of the eye to modify ocular function while minimizing systemic effects.
+TABLE 7–1 Subtypes and characteristics of cholinoceptors.
+Eye—Muscarinic agonists instilled into the conjunctival sac cause contraction of the smooth muscle of the iris sphincter (resulting in miosis) and of the ciliary muscle (resulting in accommodation).
+In those individuals, circulating auto-antibodies selective for the α3β4 nicotinic receptor subtype are present and cause orthostatic hypotension, reduced sweating, dry mouth and eyes, reduced baroreflex function, urinary retention, constipation, and erectile dysfunction.
+Physostigmine, in contrast, is well absorbed from all sites and can be used topically in the eye (Table 7–4).
+Organ System Effects
+
+The most prominent pharmacologic effects of cholinesterase inhibitors are on the cardiovascular and gastrointestinal systems, the eye, and the skeletal muscle neuromuscular junction (as described in the Case Study).
+Because the primary action is to amplify the actions of endogenous acetylcholine, the effects are similar (but not always identical) to the effects of the direct-acting cholinomimetic agonists.
+1.
+Eye, respiratory tract, gastrointestinal tract, urinary tract—The effects of the cholinesterase inhibitors on these organ systems, all of which are well innervated by the parasympathetic nervous system, are qualitatively quite similar to the effects of the direct-acting cholinomimetics (Table 7–3).
+3.
+The major therapeutic uses of the cholinomimetics are to treat diseases of the eye (glaucoma, accommodative esotropia), the gastrointestinal and urinary tracts (postoperative atony, neurogenic bladder), and the neuromuscular junction (myasthenia gravis, curare-induced neuromuscular paralysis), and to treat patients with Alzheimer’s disease.
+Cholinesterase inhibitors are occasionally used in the treatment of atropine overdosage and, very rarely, in the therapy of certain atrial arrhythmias.
+A.
+The Eye
+
+Glaucoma is a disease characterized by increased intraocular pressure.
+Muscarinic stimulants and cholinesterase inhibitors reduce intraocular pressure by causing contraction of the ciliary body so as to facilitate outflow of aqueous humor and perhaps also by diminishing the rate of its secretion (see Figure 6–9).
+In the past, glaucoma was treated with either direct agonists (pilocarpine, methacholine, carbachol) or cholinesterase inhibitors (physostigmine, demecarium, echothiophate, isoflurophate).
+For chronic glaucoma, these drugs have been largely replaced by prostaglandin derivatives and topical β-adrenoceptor antagonists.
+Acute angle-closure glaucoma is a medical emergency that is frequently treated initially with drugs but usually requires surgery for permanent correction.
+Initial therapy often consists of a combination of a direct muscarinic agonist (eg, pilocarpine) and other drugs.
+Once the intraocular pressure is controlled and the danger of vision loss is diminished, the patient can be prepared for corrective surgery (laser iridotomy).
+Patients with ocular myasthenia may be treated with cholinesterase inhibitors alone (Figure 7–4B).
+Activates M1, M2, and M3 receptors in all peripheral secretion, smooth muscle contraction (except vascular smooth muscle relaxes), and changes in heart rate Postoperative and neurogenic ileus and urinary retention
+
+Oral and parenteral, duration ~30 min • does not enter central nervous system (CNS) • Toxicity:
+
+Excessive parasympathomimetic effects, especially bronchospasm in asthmatics • Interactions: Additive with other parasympathomimetics • Carbachol: Nonselective muscarinic and nicotinic agonist; otherwise similar to bethanechol; used topically almost exclusively for glaucoma
+
+DIRECT-ACTING MUSCARINIC ALKALOIDS OR SYNTHETICS •PilocarpineLike bethanechol, partial agonist Like bethanechol Glaucoma; Sjögren’s syndrome Orallozengeandtopical•Toxicity & interactions: Like bethanechol •Cevimeline: Synthetic M3-selective; similar to pilocarpine DIRECT-ACTING NICOTINIC AGONISTS •NicotineAgonist at both NN and NM receptors cessation • nonmedical Oral gum, patch for smoking cessation • Toxicity:
+
+Acutely increased gastrointestinal (GI) activity, • Varenicline: Selective partial agonist at α4β2 nicotinic receptors; used exclusively for smoking cessation •NeostigmineForms covalent bond with AChE, but hydrolyzed and released Like edrophonium, but longer-acting Myasthenia gravis •postoperativeandneurogenic ileus and urinary retention Oral and parenteral; quaternary amine, does not enterCNS.Duration2–4h•Toxicity & interactions: Like edrophonium
+
+Pyridostigmine: Like neostigmine, but longer-acting (4–6 h); used in myasthenia
+
+Physostigmine: Like neostigmine, but natural alkaloid tertiary amine; enters CNS
+
+Like neostigmine, but
+
+Like neostigmine, but
+
+Topical only • Toxicity: Brow ache, uveitis, blurred
+
+Malathion: Insecticide, relatively safe for mammals and birds because metabolized by other enzymes to inactive products; some medical use as ectoparasiticide
+
+Parathion, others: Insecticide, dangerous for all animals; toxicity important because of agricultural use and exposure of farm workers (see text)
+
+Sarin, others: “Nerve gas,” used exclusively in warfare and terrorism
+
+Bethanechol Generic, Urecholine
+
+Ophthalmic (topical) Isopto Carbachol, Carboptic
+
+Ophthalmic (intraocular) Miostat, Carbastat
+
+Cevimeline Generic, Evoxac
+
+Transdermal Generic, Nicoderm CQ, Nicotrol
+
+Inhalation Nicotrol Inhaler, Nicotrol NS
+
+Gum Generic, Commit, Nicorette
+
+Ophthalmic (drops)1, 2, 4, 6 Generic, Isopto Carpine
+
+Ophthalmic sustained-release Ocusert Pilo-20, Ocusert Pilo-40 inserts
+
+CHOLINESTERASE INHIBITORS Donepezil Generic, Aricept
+
+Edrophonium Generic, Tensilon
+
+Galantamine Generic, Reminyl, Razadyne
+
+Neostigmine Generic, Prostigmin
+
+Physostigmine Generic, Eserine
+
+Pyridostigmine Generic, Mestinon, Regonol
+
+Aaron CK: Organophosphates and carbamates.
+In: Shannon MW, Borron SW, Burns MJ (editors): Haddad and Winchester’s Clinical Management of Poisoning and Drug Overdose, 4th ed.
+Philadelphia: Saunders, 2007:1171.
+Australian Pesticides and Veterinary Medicines Authority: Overview report: Neonicotinoids and the health of honey bees in Australia.
+2014.
+https:// archive.apvma.gov.au/news_media/chemicals/bee_and_neonicotinoids.php.
+Benowitz N: Nicotine addiction.
+N Engl J Med 2010;362:2295.
+Brito-Zerón P et al: Primary Sjögren syndrome: An update on current pharmacotherapy options and future directions.
+Expert Opin Pharmacother 2013;14:279.
+Cahill K et al: Pharmacological interventions for smoking cessation: an overview and network meta-analysis.
+Cochrane Database of Systematic Reviews 2013, Issue 5.
+Chen L: In pursuit of the high-resolution structure of nicotinic acetylcholine receptors.
+J Physiol 2010;588:557.
+Corradi J, Bourzat C: Understanding the bases of function and modulation of α7 nicotinic receptors: Implications for drug discovery.
+Mol Pharmacol 2016;90:288.
+Dineley KT, et al: Nicotinic ACh receptors as therapeutic targets in CNS disorders.
+Trends Pharmacol Sci 2015;36:96.
+The tertiary members of these classes (Figure 8–3) are often used for their effects on the eye or the CNS.
+Many antihistaminic (see Chapter 16), antipsychotic (see Chapter 29), and antidepressant (see Chapter 30) drugs have similar structures and, predictably, significant antimuscarinic effects.
+Quaternary amine antimuscarinic agents (Figure 8–3) have been developed to produce more peripheral effects and reduced CNS effects.
+B.
+Absorption
+
+Natural alkaloids and most tertiary antimuscarinic drugs are well absorbed from the gut and conjunctival membranes.
+The drug’s effect on parasympathetic function declines rapidly in all organs except the eye.
+Eye—The pupillary constrictor muscle (see Figure 6–9) depends on muscarinic cholinoceptor activation.
+This activation is blocked by topical atropine and other tertiary antimuscarinic drugs and results in unopposed sympathetic dilator activity and mydriasis (Figure 8–4).
+Dilated pupils were considered cosmetically desirable during the Renaissance and account for the name belladonna (Italian, “beautiful lady”) applied to the plant and its active extract because of the use of the extract as eye drops during that time.
+The second important ocular effect of antimuscarinic drugs is to weaken contraction of the ciliary muscle, or cycloplegia.
+Cycloplegia results in loss of the ability to accommodate; the fully atropinized eye cannot focus for near vision (Figure 8–4).
+Both mydriasis and cycloplegia are useful in ophthalmology.
+They are also potentially hazardous, since acute glaucoma may be induced in patients with a narrow anterior chamber angle.
+A third ocular effect of antimuscarinic drugs is to reduce lacrimal secretion.
+Patients occasionally complain of dry or “sandy” eyes when receiving large doses of antimuscarinic drugs.
+3.
+Muscarinic effects on atrial muscle are similarly blocked, but these
+
+FIGURE 8–4 Effects of topical scopolamine drops on pupil diameter (mm) and accommodation (diopters) in the normal human eye.
+One drop of 0.5% solution of drug was applied at zero time, and a second drop was administered at 30 minutes (arrows).
+The responses of 42 eyes were averaged.
+Note the extremely slow recovery.
+(Reproduced, with permission, from Marron J: Cycloplegia and mydriasis by use of atropine, scopolamine, and homatropine-paredrine.
+Arch Ophthalmol 1940;23:340.
+Copyright © 1940 American Medical Association.
+All rights reserved.) effects are of no clinical significance except in atrial flutter and arteries, and sympathetic cholinergic nerves cause vasodilation in fibrillation.
+Also, mydriasis greatly facilitates ophthalmoscopic examination of the retina.
+Therefore, antimuscarinic agents, administered topically as eye drops or ointment, are very helpful in doing a complete examination.
+For adults and older children, the shorter-acting drugs are preferred (Table 8–2).
+For younger children, the greater efficacy of atropine is sometimes necessary, but the possibility of antimuscarinic poisoning is correspondingly increased.
+Drug loss from the conjunctival sac via the nasolacrimal duct into the nasopharynx can be diminished by the use of the ointment form rather than drops.
+Formerly, ophthalmic antimuscarinic drugs were selected from the tertiary amine subgroup to ensure good penetration after
+
+TABLE 8–2 Antimuscarinic drugs used in ophthalmology.
+conjunctival application.
+However, glycopyrrolate, a quaternary agent, is as rapid in onset and as long-lasting as atropine.
+Antimuscarinic drugs should never be used for mydriasis unless cycloplegia or prolonged action is required.
+Alpha-adrenoceptor stimulant drugs, eg, phenylephrine, produce a short-lasting mydriasis that is usually sufficient for funduscopic examination (see Chapter 9).
+A second ophthalmologic use is to prevent synechia (adhesion) formation in uveitis and iritis.
+The longer-lasting preparations, especially homatropine, are valuable for this indication.
+C.
+Eye—The ganglion-blocking drugs cause a predictable cycloplegia with loss of accommodation because the ciliary muscle receives innervation primarily from the parasympathetic nervous system.
+The effect on the pupil is not so easily predicted, since the iris receives both sympathetic innervation (mediating pupillary dilation) and parasympathetic innervation (mediating pupillary constriction).
+Ganglionic blockade often causes moderate dilation of the pupil because parasympathetic tone usually dominates this tissue.
+3.
+•DicyclomineCompetitive antagonism at M3 receptors Reduces smooth muscle and secretory activity of gut Irritable bowel syndrome, minor diarrhea •Hyoscyamine: Longer duration of action OPHTHALMOLOGY •AtropineCompetitive antagonism at all M receptors
+
+URINARY •OxybutyninSlightly M3-selective muscarinic antagonist Reduces detrusor smooth muscle tone, spasms Urge incontinence; postoperative spasms
+
+Darifenacin, solifenacin, and tolterodine: Tertiary amines with somewhat greater selectivity for M3 receptors
+
+Trospium: Quaternary amine with less CNS effect
+
+Homatropine: Shorter duration of action (12–24 h) than atropine
+
+Cyclopentolate: Shorter duration of action (3–6 h)
+
+Tropicamide: Shortest duration of action (15–60 min)
+
+Retinal examination; prevention of synechiae after surgery
+
+Available in oral and parenteral forms • short t½ but action lasts up to 6 hours • Toxicity:
+
+Tachycardia, confusion, urinary retention, increased intraocular pressure • Interactions:
+
+Used as drops • long (5–6 days) action • Toxicity:
+
+Increased intraocular pressure in closed-angle glaucoma • Interactions: With other antimuscarinics • Tiotropium, aclidinium, and umeclidinium: Longer duration of action; used once daily
+
+Oral, IV, patch formulations • Toxicity:
+
+Tachycardia, constipation, increased intraocular pressure, xerostomia • Patch: Pruritus • Interactions: With other antimuscarinics
+
+AChE, acetylcholinesterase; CNS, central nervous system; COPD, chronic obstructive pulmonary disease; IM, intramuscular.
+Belladonna alkaloids, extract, Generic or tincture
+
+Clidinium Generic, Quarzan, others
+
+Cyclopentolate Generic, Cyclogyl, others
+
+Darifenacin Generic, Enablex
+
+Dicyclomine Generic, Bentyl, others
+
+Flavoxate Generic, Urispas
+
+Glycopyrrolate Generic, Robinul (systemic) Seebri Neohaler (oral inhalation)
+
+Homatropine Generic, Isopto Homatropine, others l-Hyoscyamine Anaspaz, Cystospaz-M, Levsin, others
+
+Ipratropium Generic, Atrovent
+
+Methscopolamine Generic, Pamine
+
+Oxybutynin Generic, Ditropan, Gelnique, others
+
+Propantheline Generic, Pro-Banthine, others
+
+Tolterodine Generic, Detrol
+
+Tropicamide Generic, Mydriacyl Ophthalmic, others
+
+Trospium Generic, Sanctura
+
+CHOLINESTERASE REGENERATOR Pralidoxime Generic, Protopam *Antimuscarinic drugs used in parkinsonism are listed in Chapter 28.
+In the eye, the radial pupillary dilator muscle of the iris contains α receptors; activation by drugs such as phenylephrine causes mydriasis (see Figure 6–9).
+Alpha2 agonists increase the outflow of aqueous humor from the eye and can be used clinically to reduce intraocular pressure.
+In contrast, β agonists have little effect, but β antagonists decrease the production of aqueous humor and are used in the treatment of glaucoma (see Chapter 10).
+Phenylephrine is an effective mydriatic agent frequently used to facilitate examination of the retina.
+It is also a useful decongestant for minor allergic hyperemia and itching of the conjunctival membranes.
+Sympathomimetics administered as ophthalmic drops are also useful in localizing the lesion in Horner’s syndrome.
+(See Box: An Application of Basic Pharmacology to a Clinical Problem.)
+
+Glaucoma responds to a variety of sympathomimetic and sympathoplegic drugs.
+(See Box: The Treatment of Glaucoma, in Chapter 10.) Both α2-selective agonists (apraclonidine and brimonidine) and β-blocking agents (timolol and others) are common topical therapies for glaucoma.
+• Midodrine Activates phospholipase C, resulting in increased intracellular calcium and vasoconstriction Vascular smooth muscle contraction increasing blood pressure (BP)
+
+Oral • prodrug converted to active drug with a 1-h peak effect • Toxicity: Supine hypertension, piloerection (goose bumps), and urinary retention
+
+Phenylephrine: Can be used IV for short-term maintenance of BP in acute hypotension and intranasally to produce local vasoconstriction as a decongestant α-Methyldopa, guanfacine, and guanabenz: Also used as central sympatholytics
+
+Dexmedetomidine: Prominent sedative effects and used in anesthesia
+
+Tizanidine: Used as a muscle relaxant
+
+Apraclonidine and brimonidine: Used topically in glaucoma to reduce intraocular pressure `2 AGONISTS •ClonidineInhibits adenylyl cyclase and interacts with other intracellular pathways Vasoconstriction is masked by central sympatholytic effect, which lowers BP Hypertension Oral•transdermal•peakeffect1–3h•t1/2 oforaldrug~12h•producesdrymouthand sedation •Dobutamine1 Activates adenylyl cyclase, increasing myocardial contractility Positive inotropic effect Cardiogenic shock, acute heart failure IV•requiresdosetitrationtodesiredeffect 1Dobutamine has other actions in addition to β1-agonist effect.
+See text for details.
+As indicated above, even though tamsulosin has less blood pressure–lowering effect, it should be used with caution in patients susceptible to orthostatic hypotension and should not be used in patients undergoing eye surgery.
+Sildenafil and other cGMP phosphodiesterase inhibitors are drugs of choice for erectile dysfunction (see Chapter 12).
+Effects on the Eye
+
+Beta-blocking agents reduce intraocular pressure, especially in glaucoma.
+The mechanism usually reported is decreased aqueous humor production.
+(See Clinical Pharmacology and Box: The Treatment of Glaucoma.)
+
+D.
+The membrane-stabilizing β blockers are not used topically on the eye, because local anesthesia of the cornea, eliminating its protective reflexes, would be highly undesirable.
+Sotalol is a nonselective β-receptor antagonist that lacks local anesthetic action but has marked class III antiarrhythmic effects, reflecting potassium channel blockade (see Chapter 14).
+Propranolol is the prototypical β-blocking drug.
+As noted above, it has low and dose-dependent bioavailability.
+A long-acting form of propranolol is available; prolonged absorption of the drug may
+
+Glaucoma is a major cause of blindness and of great pharmacologic interest because the chronic form often responds to drug therapy.
+The primary manifestation is increased intraocular pressure not initially associated with symptoms.
+Without treatment, increased intraocular pressure results in damage to the retina and optic nerve, with restriction of visual fields and, eventually, blindness.
+Intraocular pressure is easily measured as part of the routine ophthalmologic examination.
+Two major types of glaucoma are recognized: open-angle and closed-angle (also called narrow-angle).
+The closed-angle form is associated with a shallow anterior chamber, in which a dilated iris can occlude the outflow drainage pathway at the angle between the cornea and the ciliary body (see Figure 6–9).
+This form is associated with acute and painful increases of pressure, which must be controlled on an emergency basis with drugs or prevented by surgical removal of part of the iris (iridectomy).
+The open-angle form of glaucoma is a chronic condition, and treatment is largely pharmacologic.
+Because intraocular pressure is a function of the balance between fluid input and drainage out of the globe, the strategies for the treatment of open-angle glaucoma fall into two classes: reduction of aqueous humor secretion and enhancement of aqueous outflow.
+Five general groups of drugs—cholinomimetics, α agonists, β blockers, prostaglandin F2α analogs, and diuretics—have been found to be useful in reducing intraocular pressure and can be related to these strategies as shown in Table 10–3.
+Of the five drug groups listed in Table 10–3, the prostaglandin analogs and the β blockers are the most popular.
+Other drugs that have been reported to reduce intraocular pressure include prostaglandin E2 and marijuana.
+The use of drugs in acute closed-angle glaucoma is limited to cholinomimetics, acetazolamide, and osmotic agents preceding surgery.
+The onset of action of the other agents is too slow in this situation.
+occur over a 24-hour period.
+It has excellent ocular hypotensive effects when administered topically in the eye.
+Nadolol is noteworthy for its very long duration of action; its spectrum of action is similar to that of timolol.
+Levobunolol (nonselective) and betaxolol (β1-selective) are also used for topical ophthalmic application in glaucoma; the latter drug may be less likely to induce bronchoconstriction than nonselective antagonists.
+Carteolol is a nonselective β-receptor antagonist.
+Pindolol, acebutolol, carteolol, bopindolol, * oxprenolol, * celiprolol, * and penbutolol are of interest because they have partial β-agonist activity.
+Glaucoma (See Box: The Treatment of Glaucoma)
+
+Systemic administration of β-blocking drugs for other indications was found serendipitously to reduce intraocular pressure in patients with glaucoma.
+Subsequently, it was found that topical administration also reduces intraocular pressure.
+Timolol and related β antagonists are suitable for local use in the eye because they lack local anesthetic properties.
+While the maximal daily dose applied locally (1 mg) is small compared with the systemic doses commonly used in the treatment of hypertension or angina (10–60 mg), sufficient timolol may be absorbed from the eye to cause serious adverse effects on the heart and airways in susceptible individuals.
+Fenoldopam also increases intra-ocular pressure and should be avoided in patients with glaucoma.
+Glaucoma, once thought to be a contraindication, does not worsen, and nitrates can be used safely in the presence of increased intraocular pressure.
+Nitrates are contraindicated, however, if intracranial pressure is elevated.
+Rarely, transdermal nitroglycerin patches have ignited when external defibrillator electroshock was applied to the chest of patients in ventricular fibrillation.
+Such patches should be removed before use of external defibrillation to prevent superficial burns.
+B.
+After a few weeks of treatment, asymptomatic corneal microdeposits are present in virtually all patients treated with amiodarone.
+Halos develop in the peripheral visual fields of some patients.
+Drug discontinuation is usually not required.
+Rarely, an optic neuritis may progress to blindness.
+Amiodarone blocks the peripheral conversion of thyroxine (T4) to triiodothyronine (T3).
+It is also a potential source of large amounts of inorganic iodine.
+Visual disturbances attributable to the block of the If channels in the retina have been described.
+The ciliary body of the eye secretes as diuretics, but they still have several specific applications that are discussed below.
+drase inhibitors decreases the intraocular pressure.
+This effect is valuable in the management of glaucoma in some patients, making it the most common indication for use of carbonic anhydrase inhibitors (see Table 10–3).
+Topically active agents, Inhibition of carbonic anhydrase activity profoundly depresses which reduce intraocular pressure without producing renal or HCO3− reabsorption in the PCT.
+At maximal safe inhibitor dos-systemic effects, are available (dorzolamide, brinzolamide).
+age, 85% of the HCO3− reabsorptive capacity of the superficial PCT is inhibited.
+Some HCO3− can still be absorbed at other
+
+B.
+Reduction of Intracranial and Intraocular Pressure
+
+Osmotic diuretics alter Starling forces so that water leaves cells and reduces intracellular volume.
+This effect is used to reduce intracranial pressure in neurologic conditions and to reduce intraocular pressure before ophthalmologic procedures.
+A dose of 1–2 g/kg mannitol is administered intravenously.
+Intracranial pressure, which must be monitored, should fall in 60–90 minutes.
+At times the rapid lowering of serum osmolality at initiation of dialysis (from removal of uremic toxins) results in symptoms.
+Many nephrologists also use mannitol to prevent adverse reactions when first starting patients on hemodialysis.
+The evidence for efficacy in this setting is limited.
+A.
+Extracellular Volume Expansion
+
+Mannitol is rapidly distributed in the extracellular compartment and extracts water from cells.
+Prior to the diuresis, this leads to expansion of the extracellular volume and hyponatremia.
+Half-life 10–12h•notrecommendedin severe renal or liver disease •Dapagliflozin, empagliflozin: similar to canagliflozin
+
+Bumetanide, torsemide: Sulfonamide loop agents like furosemide
+
+Ethacrynic acid: Not a sulfonamide but has typical loop activity and some uricosuric action
+
+Pulmonary edema, peripheral edema, heart failure, hypertension, acute hypercalcemia, anion overdose Oral and parenteral preparations • duration of action 2–4 h • Toxicity:
+
+Ototoxicity, hypovolemia, K wasting, hyperuricemia, hypomagnesemia
+
+Inhibition of the Na/Cl transporter in the distal convoluted tubule
+
+Hypertension, mild heart failure, nephrolithiasis, nephrogenic diabetes insipidus • Toxicity: Hypokalemic metabolic alkalosis, hyperuricemia, hyperglycemia, hyponatremia
+
+Metolazone: Popular for use with loop agents for synergistic effects
+
+Chlorothiazide: Only parenteral thiazide available (IV)
+
+Chlorthalidone: Long half-life (50–60 h) due to binding to red blood cells
+
+Eplerenone: Like spironolactone, more selective for aldosterone receptor
+
+Triamterene: Mechanism like amiloride, much less potent, more toxic
+
+POTASSIUM-SPARING DIURETICS •SpironolactonePharmacologic antagonist of aldosterone in collecting tubules•weakantagonismof androgen receptors Reduces Na retention and K wasting in kidney•poorlyunderstoodantagonismofaldosterone in heart and vessels Aldosteronism from any cause •hypokalemiaduetoother diuretics •postmyocardialinfarction Slow onset and offset of effect•duration24–48h•Toxicity: Hyperkalemia, gynecomastia (spironolactone, not eplerenone)•additiveinteraction with other K-retaining drugs •AmilorideBlocks epithelial sodium channels in collecting tubules Reduces Na retention and K wasting •increaseslithiumclearanceHypokalemia from other diuretics •reduceslithium-induced polyuria •Liddle’ssyndromeOrallyactive•duration24h•Toxicity: Hyperkalemic metabolic acidosis
+
+Acetazolamide Generic, Diamox
+
+Amiloride Generic, Midamor, combination drugs*
+
+Bendroflumethiazide Naturetin, combination drugs *
+
+Bumetanide Generic, Bumex Dapagliflozin Farxiga Chlorthalidone Generic, Hygroton, Thalitone,
+
+Chlorothiazide Generic, Diuril combination drugs * Demeclocycline Generic, Declomycin Dorzolamide (for ocular Generic, Trusopt
+
+Hydrochlorothiazide Generic, Esidrix, Hydro-DIURIL, combination drugs *
+
+Hydroflumethiazide Generic, Saluron
+
+Indapamide Generic, Lozol
+
+Mannitol Generic, Osmitrol
+
+Methazolamide (for ocular Generic, Neptazane conditions)
+
+Methyclothiazide Generic, Aquatensen, Enduron
+
+Metolazone Generic, Mykrox, Zaroxolyn (Note: Bioavailability of Mykrox is greater than that of Zaroxolyn)
+
+Polythiazide Renese, combination drugs *
+
+Spironolactone Generic, Aldactone, combination drugs*
+
+Torsemide Generic, Demadex
+
+Trichlormethiazide Generic, Diurese, Naqua, others
+
+Eplerenone Inspra Furosemide Generic, Lasix, others Tolvaptan Samsca Triamterene Dyrenium *Combination drugs: see Table 15–6.
+Forssmann W-G, Meyer M, Forsmann K: The renal urodilatin system: Clinical implications.
+Cardiovasc Res 2001;51(3):450.
+Hao C-M, Breyer MD: Physiological regulation of prostaglandins in the kidney.
+Annu Rev Physiol 2008;70:357.
+Hays RM: Vasopressin antagonists: Progress and promise.
+N Engl J Med 2006; 355:146.
+Other smooth muscle organs—In humans, histamine generally has insignificant effects on the smooth muscle of the eye and genitourinary tract.
+A third receptor, MT3, is an enzyme; binding to this site has a poorly defined physiologic role, possibly related to intraocular pressure.
+Activation of the MT1 receptor results in sleepiness, whereas the MT2 receptor may be related to the light-dark synchronization of the biologic circadian clock.
+Melatonin has also been implicated in energy metabolism and obesity, and administration of the agent reduces body weight in certain animal models.
+However, its role in these processes is poorly understood, and there is no evidence that melatonin itself is of any value in obesity in humans.
+Other studies suggest that melatonin has antiapoptotic effects in experimental models.
+Skeletal muscle and the eye—5-HT2 receptors are present on skeletal muscle membranes, but their physiologic role is not understood.
+Studies in animal models of glaucoma indicate that 5-HT2A agonists reduce intraocular pressure.
+This action can be blocked by ketanserin and similar 5-HT2 antagonists.
+Serotonin has no clinical applications as a drug.
+However, several receptor subtype-selective agonists have proved to be of value.
+Buspirone, a 5-HT1A agonist, has received attention as an
+
+TABLE 16–4 Characteristics of serotonin syndrome and other hyperthermic syndromes.
+1Precipitating drugs should be discontinued immediately.
+First-line therapy is in boldface font.
+LSD, lysergic acid diethylamide, MAOIs, monoamine oxidase inhibitors; MDMA, methylenedioxy-methamphetamine (ecstasy); SSRIs, selective serotonin reuptake inhibitors.
+The remaining prorenin is thought to originate in extrarenal tissues including the adrenal gland, ovaries, testes, placenta, and retina.
+They exert a variety of actions on the central and peripheral nervous systems, the gastrointestinal system, the liver, the urinary tract, the reproductive system, eye, skeleton, and skin.
+It is present in cholinergic presynaptic neurons in the central nervous system, and in peripheral peptidergic neurons innervating diverse tissues including the heart, lungs, gastrointestinal and urogenital tracts, skin, eyes, ovaries, and thyroid gland.
+Latanoprost and several similar compounds are topically active PGF2α derivatives used in ophthalmology to reduce intra-ocular pressure in open-angle glaucoma or ocular hypertension.
+Other important targets include platelets and monocytes, kidneys, the central nervous system, autonomic presynaptic nerve terminals, sensory nerve endings, endocrine organs, adipose tissue, and the eye (the effects on the eye may involve smooth muscle).
+A.
+Eye
+
+PGE, PGF, and PGD derivatives lower intraocular pressure.
+Its stereoisomer, 12(R)-HETE, is not a chemoattractant, but is a potent inhibitor of the Na+/K+-ATPase in the cornea.
+The success of latanoprost has stimulated development of similar prostanoids with ocular hypo-tensive effects, and bimatoprost, and travoprost are now available.
+These drugs act at the FP receptor and are administered as drops into the conjunctival sac once or twice daily.
+Adverse effects include irreversible brown pigmentation of the iris and eyelashes, drying of the eyes, and conjunctivitis.
+Bimatoprost is FDA approved for treatment of eyelash hypotrichosis and has shown efficacy in enhancing eyelash growth after chemotherapy.
+A common but minor adverse effect is darkening of eyelid skin due to increased melanin production that is reversible with discontinuation.
+Recent trials have also demonstrated efficacy in eyebrow hypotrichosis, and emerging studies have suggested that this drug may have utility for treating alopecia.
+The effects of dietary manipulation on arachidonic acid metabolism have been extensively studied.
+Dietary intake of linoleic and α-linolenic acids, which are, respectively, omega-6 and omega-3 essential fatty acids, can modify arachidonic acid metabolism and the nature of the eicosanoids produced.
+Two approaches have been used.
+The first adds corn, safflower, and sunflower oils, which contain linoleic acid (C18:2), to the diet, allowing for generation of 1-series prostaglandins via dihomo-γ-linoleic acid.
+The second approach adds oils from cold-water fish that contain the omega-3 fatty acids eicosapentaenoic (C20:5) and docosahexaenoic acids (C22:6).
+Choi YM, Diehl J, Levins PC: Promising alternative clinical uses of prostaglandin F2α analogs: beyond the eyelashes.
+J Am Acad Dermatol 2015;72:712.
+Christin-Maitre S, Bouchard P, Spitz IM: Medical termination of pregnancy.
+N Engl J Med 2000;342:946.
+Hao CM, Breyer MD: Physiological regulation of prostaglandins in the kidney.
+Annu Rev Physiol 2008;70:357.
+Norel X et al: Prostanoid receptors.
+IUPHAR/BPS Guide to Pharmacology.
+http://www.guidetopharmacology.org/GRAC/FamilyDisplayForward?famil yId=58.
+Accessed on June 7, 2016.
+Applying cromolyn solution by eye drops twice a day is effective in about 75% of patients, even during the peak pollen season.
+Another indication is the rare disease of systemic mastocytosis for which an oral dose of a solution of 200 mg of cromolyn in water (Gastrocrom) taken four times per day helps control the abdominal cramping and diarrhea caused by activation of overabundant mast cells in the gastrointestinal mucosa.
+The involvement of leukotrienes in many inflammatory diseases (see Chapter 18) and in anaphylaxis prompted the development of drugs that block their synthesis or interaction with their receptors.
+Leukotrienes result from the action of 5-lipoxygenase on arachidonic acid and are synthesized by a variety of inflammatory cells in the airways, including eosinophils, mast cells, macrophages, and basophils.
+Leukotriene B4 (LTB4) is a potent neutrophil chemoattractant, and LTC4 and LTD4 exert many effects known to occur in asthma, including bronchoconstriction, increased bronchial reactivity, mucosal edema, and mucus hypersecretion.
+Two approaches to interrupting the leukotriene pathway have been pursued: inhibition of 5-lipoxygenase, thereby preventing leukotriene synthesis; and inhibition of the binding of LTD4 to its receptor on target tissues, thereby preventing its action.
+The general effects of benzodiazepines and older sedative-hypnotics on patterns of normal sleep are as follows: (1) the latency of sleep onset is decreased (time to fall asleep); (2) the duration of stage 2 NREM (non-rapid eye movement) sleep is increased; (3) the duration of REM (rapid eye movement) sleep is decreased; and (4) the duration of stage 4 NREM slow-wave sleep is decreased.
+The newer hypnotics all decrease the latency to persistent sleep.
+Zolpidem decreases REM sleep but has minimal effect on slow-wave sleep.
+Zaleplon decreases the latency of sleep onset with little effect on total sleep time, NREM, or REM sleep.
+Eszopiclone increases total sleep time, mainly via increases in stage 2 NREM sleep, and at low doses has little effect on sleep patterns.
+At the highest recommended dose, eszopiclone decreases REM sleep.
+Suvorexant decreases time to persistent sleep and increases total sleep time.
+More rapid onset of sleep and prolongation of stage 2 are presumably clinically useful effects.
+Wernicke-Korsakoff syndrome is a relatively uncommon but important entity characterized by paralysis of the external eye muscles, ataxia, and a confused state that can progress to coma and death.
+It is associated with thiamine deficiency but is rarely seen in the absence of alcoholism.
+Because of the importance of thiamine in this pathologic condition and the absence of toxicity associated with thiamine administration, all patients suspected of having Wernicke-Korsakoff syndrome (including virtually all patients who present to the emergency department with altered consciousness, seizures, or both) should receive thiamine therapy.
+Often, the ocular signs, ataxia, and confusion improve promptly upon administration of thiamine.
+However, most patients are left with a chronic disabling memory disorder known as Korsakoff’s psychosis.
+Alcohol may also impair visual acuity, with painless blurring that occurs over several weeks of heavy alcohol consumption.
+Changes are usually bilateral and symmetric and may be followed by optic nerve degeneration.
+Ingestion of ethanol substitutes such as methanol (see Pharmacology of Other Alcohols) causes severe visual disturbances.
+C.
+It produces coma and gastrointestinal irritation, nausea, and vomiting, but is not usually associated with retinal or renal injury.
+Methanol (methyl alcohol, wood alcohol) is widely used in the industrial production of synthetic organic compounds and as a constituent of many commercial solvents.
+In the home, methanol is most frequently found in the form of “canned heat” or in windshield-washing products.
+Poisonings occur from accidental ingestion of methanol-containing products or when it is misguidedly ingested as an ethanol substitute.
+Changes in the retina
+
+FIGURE 23–3 Methanol is converted to the toxic metabolites formaldehyde and formate by alcohol dehydrogenase and aldehyde dehydrogenase.
+By inhibiting alcohol dehydrogenase, fomepizole and ethanol reduce the formation of toxic metabolites.
+CHAPTER 23 The Alcohols 405 may sometimes be detected on examination, but these are usually late.
+The development of bradycardia, prolonged coma, seizures, and resistant acidosis all imply a poor prognosis.
+The cause of death in fatal cases is sudden cessation of respiration.
+A serum methanol concentration higher than 20 mg/dL warrants treatment, and a concentration higher than 50 mg/dL is considered serious enough to require hemodialysis.
+Serum formate levels are a better indication of clinical pathology but are not widely available.
+The first treatment for methanol poisoning, as in all critical poisoning situations, is support of respiration.
+There are three specific modalities of treatment for severe methanol poisoning: suppression of metabolism by alcohol dehydrogenase to toxic products, hemodialysis to enhance removal of methanol and its toxic products, and alkalinization to counteract metabolic acidosis.
+Limited forms, such as grimacing, head nodding, or subtle eye movements, can occur.
+Early signs of phenytoin administration include nystagmus and loss of smooth extraocular pursuit movements; neither is an indication for decreasing the dose.
+Diplopia and ataxia are the most common dose-related adverse effects requiring dosage adjustment; sedation usually occurs only at considerably higher levels.
+Gingival hyperplasia and hirsutism occur to some degree in most patients; the latter can be especially unpleasant in women.
+Because retigabine causes pigment discoloration of the retina and skin, its use is limited to those who have failed to respond to other agents.
+Mechanism of Action
+
+Retigabine is an allosteric opener of KCNQ2-5 (Kv7.2-Kv7.5) voltage-gated potassium channels, which are localized, in part, in axons and nerve terminals.
+In addition, however, retinal pigment abnormalities can occur independent of skin changes.
+Of particular concern are postmarketing reports of macular abnormalities characterized as vitelliform lesions, such as those seen in macular degeneration or dystrophy.
+Decreased visual acuity has been reported, but documentation is lacking.
+Nevertheless, because of the ophthalmologic adverse reactions, regulatory agencies have recommended use of retigabine only in cases where other antiseizure drugs are not adequate or not tolerated.
+The most important adverse effect of vigabatrin is irreversible retinal dysfunction.
+Patients may develop permanent bilateral concentric visual field constriction that is often asymptomatic but can be disabling.
+Minimal evidence also suggests that vigabatrin also can damage the central retina.
+Four planes of stage III are described based on changes in ocular movements, eye reflexes, and pupil size, indicating increasing depth of anesthesia.
+Propofol decreases cerebral blood flow and the cerebral metabolic rate for oxygen (CMRO2), which decreases intracranial pressure (ICP) and intraocular pressure; the magnitude of these changes is comparable to that of thiopental.
+The characteristic state observed after an induction dose of ketamine is known as “dissociative anesthesia,” wherein the patient’s eyes remain open with a slow nystagmic gaze (cataleptic state).
+Of the two stereoisomers, the S(+) form is more potent than the R(−) isomer, but only the racemic mixture of ketamine is available in the USA.
+Ketamine’s mechanism of action is complex, but the major effect is probably produced through inhibition of the NMDA receptor complex.
+The high lipid solubility of ketamine ensures a rapid onset of its effect.
+As with other intravenous induction drugs, the effect of a single bolus injection is terminated by redistribution to inactive tissue sites.
+The eyes remain open and the pupils are moderately dilated with a nystagmic gaze.
+Frequently, lacrimation and salivation are increased, and premedication with an anticholinergic drug may be indicated to limit this effect.
+A.
+Although the numbing properties of cocaine were recognized for centuries, one might consider September 15, 1884, to mark the “birth of local anesthesia.” Based on work performed by Carl Koller, cocaine’s numbing effect on the cornea was dem-onstrated before the Ophthalmological Congress in Heidelberg, ushering in the era of surgical local anesthesia.
+He is rushed to a nearby level 1 trauma center where he is found to have multiple facial fractures, a severe, unstable cervical spine injury, and significant left eye trauma.
+Further examination of his left eye reveals rupture of his globe.
+The ophthalmolo-gist requests emergency surgery to repair and save his eye.
+Because the patient has suffered a recent trauma, you decide to perform a rapid sequence intubation in preparation for the surgical procedure.
+Increased Intraocular Pressure
+
+Administration of succinylcholine may be associated with the rapid onset of an increase in intraocular pressure (<60 seconds), peaking at 2–4 minutes, and declining after 5 minutes.
+The mechanism may involve tonic contraction of myofibrils or transient dilation of ocular choroidal blood vessels.
+Despite the increase in intraocular pressure, the use of succinylcholine for ophthalmologic operations is not contraindicated unless the anterior chamber is open (“open globe”) due to trauma.
+C.
+Local facial injections of botulinum toxin are widely used for the short-term treatment (1–3 months per treatment) of wrinkles associated with aging around the eyes and mouth.
+Succinylcholine is contraindicated in patients with an open globe because it raises intraocular pressure and could possibly result in extrusion of aqueous or vitreous humor.
+It is also contraindicated in patients with angle-closure glaucoma, but those with chronic open-angle glaucoma may be given levodopa if intraocular pressure is well controlled and can be monitored.
+Several disorders characterized by parkinsonism differ from classic Parkinson’s disease because of inconspicuous tremor, symmetry of the neurologic findings, and the presence of additional findings (eg, dysautonomia, cerebellar deficits, eye movement abnormalities, or early cognitive and behavioral changes).
+Ocular Complications
+
+Deposits in the anterior portions of the eye (cornea and lens) are a common complication of chlorpromazine therapy.
+They may accentuate the normal processes of aging of the lens.
+Thioridazine is the only antipsychotic drug that causes retinal deposits, which in advanced cases may resemble retinitis pigmentosa.
+The deposits are usually associated with “browning” of vision.
+The maximum daily dose of thioridazine has been limited to 800 mg/d to reduce the possibility of this complication.
+G.
+Zhang A, Neumeyer JL, Baldessarini RJ: Recent progress in development of dopamine receptor subtype-selective agents: Potential therapeutics for neurological and psychiatric disorders.
+Chem Rev 2007;107:274.
+Baraban JM, Worley PF, Snyder SH: Second messenger systems and psychoactive drug action: Focus on the phosphoinositide system and lithium.
+Am J Psychiatry 1989;146:1251.
+Bowden CL, Singh V: Valproate in bipolar disorder: 2000 onwards.
+Acta Psychiatr Scand Suppl 2005;426:13.
+Catapano LA, Manji HK: Kinases as drug targets in the treatment of bipolar disorder.
+Drug Discov Today 2008;13:295.
+Fountoulakis KN, Vieta E: Treatment of bipolar disorder: A systematic review of available data and clinical perspectives.
+In standard analgesic doses, morphine (a phenanthrene) disrupts normal rapid eye movement (REM) and non-REM sleep patterns.
+This disrupting effect is probably characteristic of all opioids.
+In contrast to humans, a number of other species (cats, horses, cows, pigs) may manifest excitation rather than sedation when given opioids.
+These paradoxical effects are at least partially dose-dependent.
+d.
+Additional effects of THC, eg, increased appetite, attenuation of nausea, decreased intraocular pressure, and relief of chronic pain, have led to the use of cannabinoids in medical therapeutics.
+The justification of medicinal use of marijuana was comprehensively examined by the Institute of Medicine (IOM) of the National Academy of Sciences in its 1999 report, Marijuana & Medicine.
+Today, medical use of botanical marijuana has been legalized in 25 states and the District of Columbia.
+Heparin should be avoided in patients who have recently had surgery of the brain, spinal cord, or eye; and in patients who are undergoing lumbar puncture or regional anesthetic block.
+Eruptive xanthomas, lipemia retinalis, epigastric pain, and pancreatitis are variably present depending on the severity of the lipemia.
+Arcus corneae and xanthelasma may appear in the third decade.
+Coronary disease tends to occur prematurely.
+It is important to note that the apo B-100 gene is also transcribed in the retina and in cardiomyocytes.
+(Reproduced, with permission, from Meyers FH, Jawetz E, Goldfien A: Review of Medical Pharmacology, 7th ed.
+McGraw-Hill, 1980.
+Copyright © The McGraw-Hill Companies, Inc.) the cardioprotective effects of traditional nonselective NSAIDs.
+A 0.1% ophthalmic preparation is promoted for prevention of postoperative ophthalmic inflammation and can be used after intraocular lens implantation and strabismus surgery.
+A topical gel containing 3% diclofenac is effective for solar keratoses.
+Diclofenac in rectal suppository form can be considered for preemptive analgesia and postoperative nausea.
+In Europe, diclofenac is also available as an oral mouthwash and for intramuscular administration.
+Although diflunisal is derived from salicylic acid, it is not metabolized to salicylic acid or salicylate.
+An ophthalmic preparation is efficacious for conjunctival inflammation and to reduce pain after traumatic corneal abrasion.
+Gingival inflammation is reduced after administration of indomethacin oral rinse.
+Epidural injections produce a degree of pain relief similar to that achieved with methylprednisolone in postlaminectomy syndrome.
+At usual doses, indomethacin has the common side effects listed above.
+The GI effects may include pancreatitis.
+Headache is experienced by 15–25% of patients and may be associated with dizziness, confusion, and depression.
+They are very extensively tissue-bound, particularly in melanin-containing tissues such as the eyes.
+Adverse Effects: Although ocular toxicity (see Chapter 52) may occur at dosages greater than 250 mg/d for chloroquine and greater than 6.4 mg/kg/d for hydroxychloroquine, it rarely occurs at lower doses.
+Nevertheless, ophthalmologic monitoring every 12 months is advised.
+Other toxicities include dyspepsia, nausea, vomiting, abdominal pain, rashes, and nightmares.
+Anecdotal reports suggest that it may be useful in SLE, polymyositis and dermatomyositis, Wegener’s granulomatosis, juvenile chronic arthritis, and refractory eye involvement in Behçet disease.
+4.
+Adverse Effects: Leukopenia, thrombocytopenia, and, to a lesser extent, anemia are predictable.
+It has also been tested for the treatment of inflammatory bowel disease, spondyloarthritis, psoriasis, and dry eyes.
+To date, tofacitinib is approved in the United States for the treatment of adult patients with moderately to severely active RA who have failed or are intolerant to methotrexate.
+It is not approved in Europe for this indication.
+It can be used as a monotherapy or in combination with other csDMARDs, including methotrexate.
+Ongoing studies are evaluating its role in other rheumatic diseases such as PsA, psoriasis, and JIA.
+4.
+Corticosteroids may be administered for certain serious extra-articular manifestations of RA such as pericarditis or eye involvement or during periods of exacerbation.
+When prednisone is required for long-term therapy, the dosage should not exceed 7.5 mg daily, and gradual reduction of the dose should be encouraged.
+Alternate-day corticosteroid therapy is usually unsuccessful in RA.
+Other rheumatic diseases in which the corticosteroids’ potent anti-inflammatory effects may be useful include vasculitis, SLE, Wegener’s granulomatosis, PA, giant cell arteritis, sarcoidosis, and gout.
+Intra-articular corticosteroids are often helpful to alleviate painful symptoms and, when successful, are preferable to increasing the dosage of systemic medication.
+(Reproduced, with permission, from Meyers FH, Jawetz E, Goldfien A: Review of Medical Pharmacology, 7th ed.
+McGraw-Hill, 1980.
+Copyright © The McGraw-Hill Companies, Inc.)
+
+Like uric acid, allopurinol is metabolized by xanthine oxidase, but the resulting compound, alloxanthine, retains the capacity to inhibit xanthine oxidase and has a long enough duration of action so that allopurinol is given only once a day.
+2.
+Pharmacodynamics: Dietary purines are not an important source of uric acid.
+Quantitatively important amounts of purine are formed from amino acids, formate, and carbon dioxide in the body.
+Those purine ribonucleotides not incorporated into nucleic acids and derived from nucleic acid degradation are converted to xanthine or hypoxanthine and oxidized to uric acid (Figure 36–7).
+A 15–20% risk of aggravating severe eye disease may occur following RAI, especially in those who smoke.
+In addition, local therapy may be necessary, eg, elevation of the head to diminish periorbital edema and artificial tears to relieve corneal drying due to exophthalmos.
+Smoking cessation should be advised to prevent progression of the ophthalmopathy.
+For the severe, acute inflammatory reaction, prednisone, 60–100 mg orally daily for about a week and then 60–100 mg every other day, tapering the dose over 6–12 weeks, may be effective.
+If steroid therapy fails or is contraindicated, irradiation of the posterior orbit, using well-collimated high-energy X-ray therapy, will frequently result in marked improvement of the acute process.
+Threatened loss of vision is an indication for surgical decompression of the orbit.
+Eyelid or eye muscle surgery may be necessary to correct residual problems after the acute process has subsided.
+Dermopathy or pretibial myxedema will often respond to topical corticosteroids applied to the involved area and covered with an occlusive dressing.
+* To prepare a water suspension propylthiouracil enema, grind eight 50-mg tablets and suspend the powder in 90 mL of sterile water.
+Increased intraocular pressure is common, and glaucoma may be induced.
+Benign intracranial hypertension also occurs.
+In dosages of 45 mg/m2 per day or more of hydrocortisone or its equivalent, growth retardation occurs in children.
+Medium-, intermediate-, and long-acting glucocorticoids have greater growth-suppressing potency than the natural steroid at equivalent doses.
+When given in larger than physiologic amounts, steroids such as cortisone and hydrocortisone, which have mineralocorticoid effects in addition to glucocorticoid effects, cause some sodium and fluid retention and loss of potassium.
+Special Dosage Forms
+
+Local therapy, such as topical preparations for skin disease, ophthalmic forms for eye disease, intra-articular injections for joint disease, inhaled steroids for asthma, and hydrocortisone enemas for ulcerative colitis, provides a means of delivering large amounts of steroid to the diseased tissue with reduced systemic effects.
+Beclomethasone dipropionate, and several other glucocorticoids—primarily budesonide, flunisolide, and mometasone furoate, administered as aerosols—have been found to be extremely useful in the treatment of asthma (see Chapter 20).
+There have been occasional reports of eye symptoms due to intensification and prolongation of afterimages.
+These are generally of short duration.
+Chronic Complications of Diabetes
+
+Late clinical manifestations of diabetes mellitus include a number of pathologic changes that involve small and large blood vessels, cranial and peripheral nerves, the skin, and the lens of the eye.
+Penetration into the eye, the prostate, and the central nervous system is poor.
+However, with active inflammation of the meninges, as in bacterial meningitis, penicillin concentrations of 1–5 mcg/mL can be achieved with a daily parenteral dose of 18–24 million units.
+These concentrations are sufficient to kill susceptible strains of pneumococci and meningococci.
+Erythromycin is a traditional drug of choice in corynebacterial infections (diphtheria, corynebacterial sepsis, erythrasma) and in respiratory, neonatal, ocular, or genital chlamydial infections.
+While it was used in treatment of community-acquired pneumonia because its spectrum of activity includes pneumococcus, M pneumoniae, and L pneumophila, newer macrolides are better tolerated and more commonly selected.
+Macrolide resistance is increasing in pneumococci and M pneumoniae.
+They are largely excluded from the central nervous system and the eye.
+Topical and Ocular Administration
+
+Creams, ointments, and solutions containing 0.1–0.3% gentamicin sulfate have been used for the treatment of infected burns, wounds, or skin lesions and in attempts to prevent intravenous catheter infections.
+Gentamicin can be injected intraocularly for treatment of certain eye infections.
+C.
+Intrathecal Administration
+
+Meningitis caused by Gram-negative bacteria has been treated by the intrathecal injection of gentamicin sulfate, 1–10 mg/d.
+However, neither intrathecal nor intraventricular gentamicin was beneficial in neonates with meningitis, and intraventricular gentamicin was toxic, raising questions about the usefulness of this form of therapy.
+Moreover, the availability of third-generation cephalosporins for Gram-negative meningitis has rendered this therapy obsolete in most cases.
+It may be used in cases of drug-resistant meningitis or severe β-lactam allergy.
+Nephrotoxicity is usually reversible upon drug discontinuation.
+It occurs in 5–25% of patients receiving gentamicin for longer than 3–5 days.
+Such toxicity requires, at the very least, adjustment of the dosing regimen and should prompt reconsideration of the need for the drug, particularly if there is a less toxic alternative agent.
+Measurement of gentamicin serum levels is essential.
+Ototoxicity, which tends to be irreversible, manifests itself mainly as vestibular dysfunction.
+Tobramycin is also available as 0.3% ophthalmic ointment and drops for the treatment of superficial eye infections.
+These formulations result in minimal systemic absorption and are unlikely to cause systemic adverse effects.
+Amikacin is a semisynthetic derivative of kanamycin; it is less toxic than the parent molecule (Figure 45–2).
+It is resistant to many enzymes that inactivate gentamicin and tobramycin, and, therefore, can be used against some microorganisms resistant to the latter drugs.
+Many Gram-negative bacteria, including many strains of Proteus, Pseudomonas, Enterobacter, and Serratia, are inhibited by 1–20 mcg/mL amikacin in vitro.
+After injection of 500 mg of amikacin every 12 hours (15 mg/kg/d) intramuscularly, peak levels in serum are 10–30 mcg/mL.
+Strains of multidrug-resistant Mycobacterium tuberculosis, including streptomycin-resistant strains, are usually susceptible to amikacin.
+Kanamycin-resistant strains may be cross-resistant to amikacin.
+The dosage of amikacin for tuberculosis is 10–15 mg/kg/d as a once-daily or two to three times weekly injection and always in combination with other drugs to which the isolate is susceptible.
+Although hypersensitivity is not common, prolonged application of neomycin-containing ointments to skin and eyes has resulted in severe allergic reactions.
+Plazomicin is a new aminoglycoside under development and is expected to undergo review by the U.S.
+Food and Drug Administration in 2017.
+Mycotic corneal ulcers and keratitis can be cured with topical drops as well as by direct subconjunctival injection.
+Fungal arthritis has been treated with adjunctive local injection directly into the joint.
+Intravitreal injections of ganciclovir or the intraocular ganciclovir implant may be used to treat CMV retinitis.
+Concurrent therapy with a systemic anti-CMV agent is necessary to prevent other sites of end-organ CMV disease.
+Resistance to ganciclovir increases with duration of use.
+The more common mutation, in UL97, results in decreased levels of the triphosphorylated (ie, active) form of ganciclovir.
+The less common UL54 mutation in DNA polymerase results in higher levels of resistance and potential cross-resistance with cidofovir and foscarnet.
+Antiviral susceptibility testing is recommended in patients in whom resistance is suspected clinically.
+The most common adverse effect of intravenous ganciclovir treatment is myelosuppression, which although reversible may be dose-limiting.
+Intravitreal ganciclovir has been associated with vitreous hemorrhage and retinal detachment.
+Direct intravitreal administration of cidofovir is not recommended because of ocular toxicity.
+The primary adverse effect of intravenous cidofovir is a dose-dependent proximal tubular nephrotoxicity, which may be reduced with prehydration using normal saline.
+Proteinuria, azotemia, metabolic acidosis, and Fanconi’s syndrome may occur.
+Concurrent administration of other potentially nephrotoxic agents (eg, amphotericin B, aminoglycosides, nonsteroidal anti-inflammatory drugs, pentamidine, foscarnet) should be avoided.
+Prior administration of foscarnet may increase the risk of nephrotoxicity.
+Other potential adverse effects include uveitis, ocular hypotony, and neutropenia (15–24%).
+Concurrent probenecid use may result in other toxicities or drug-drug interactions (see Chapter 36).
+Reports of retinal changes and optic neuritis in patients receiving didanosine, particularly in adults receiving high doses and in children, mandate periodic retinal examinations.
+Increased levels of didanosine when administered with tenofovir necessitate dose reduction.
+Concurrent allopurinol or ribavirin is contraindicated.
+The buffer in didanosine tablets interferes with the absorption of delavirdine and nelfinavir, necessitating separation in time.
+The chewable tablets contain phenylalanine, which can be harmful to patients with phenylketonuria.
+Emtricitabine (FTC) is a fluorinated analog of lamivudine with a long intracellular half-life (>24 hours), allowing for once-daily dosing.
+Oral bioavailability of the capsules is 93% and is unaffected by food, but penetration into the cerebrospinal fluid is low.
+Elimination is by both glomerular filtration and active tubular secretion.
+The serum half-life is about 10 hours.
+Emtricitabine is one of the NRTI agents recommended for use in pregnancy (Table 49–5).
+The combination of tenofovir and emtricitabine is recommended as pre-exposure prophylaxis to reduce HIV acquisition in high-risk persons.
+Both emtricitabine and lamivudine may select for the M184V/I mutation and therefore should not be used together.
+The most common adverse effects observed in patients receiving emtricitabine are headache, diarrhea, nausea, and rash.
+Hyperpigmentation of the palms or soles may be observed (~ 3%), particularly in African Americans (up to 13%).
+Clinically significant drug-drug interactions involving emtricitabine have not been identified.
+Due to its activity against HBV, exacerbation of HBV may occur if therapy is interrupted or discontinued in patients co-infected with HIV.
+Lamivudine (3TC) is a cytosine analog with in vitro activity against both HIV-1 and HBV.
+Oral bioavailability exceeds 80% and is not food-dependent.
+Alcohols may be damaging if applied directly to corneal tissue.
+Therefore, instruments such as tonometers that have been disinfected in alcohol should be rinsed with sterile water, or the alcohol should be allowed to evaporate before they are used.
+Chlorhexidine is a cationic biguanide with very low water solubility.
+Water-soluble chlorhexidine digluconate is used in water-based formulations as an antiseptic.
+It is active against vegetative bacteria and mycobacteria and has variable activity against fungi and viruses.
+It strongly adsorbs to bacterial membranes, causing leakage of small molecules and precipitation of cytoplasmic proteins.
+It is active at pH 5.5–7.0.
+Chlorhexidine gluconate is slower in its action than alcohols, but, because of its persistence, it has residual activity, producing bactericidal action equivalent to alcohols.
+It is most effective against Gram-positive cocci and less active against Gram-positive and Gram-negative rods.
+Spore germination is inhibited by chlorhexidine.
+Formaldehyde has a characteristic pungent odor and is highly irritating to respiratory mucous membranes and eyes at concentrations of 2–5 ppm.
+The U.S.
+Occupational Safety and Health Administration (OSHA) has declared that formaldehyde is a potential carcinogen and has established an employee exposure standard that limits the 8-hour time-weighted average (TWA) exposure to 0.75 ppm.
+Protection of health care workers from exposure to glutaraldehyde concentrations greater than 0.2 ppm is advisable.
+Increased air exchange, enclosure in hoods with exhausts, tight-fitting lids on exposure devices, and use of protective personal equipment such as goggles, respirators, and gloves may be necessary to achieve these exposure limits.
+Ortho-phthalaldehyde (OPA) is a phenolic dialdehyde chemical sterilant with a spectrum of activity comparable to glutaraldehyde, although it is several times more rapidly bactericidal.
+OPA solution typically contains 0.55% OPA.
+Multi-use vials of medication that may be reentered through a rubber diaphragm, eye drops, and nose drops require preservatives.
+Preservatives should not be irritating or toxic to tissues to which they will be applied, they must be effective in preventing growth of microorganisms likely to contaminate solutions, and they must have sufficient solubility and stability to remain active.
+Commonly used preservative agents include organic acids such as benzoic acid and salts, the parabens, (alkyl esters of p-hydroxybenzoic acid), sorbic acid and salts, phenolic compounds, quaternary ammonium compounds, alcohols, and mercurials such as thimerosal in 0.001–0.004% concentration.
+Meyer GW: Endoscope disinfection.
+It should generally not be used in those with retinal anemia, and hepatotoxicity, have limited its use.
+It is more active against Echinococcus granulosus than against Echinococcus multilocularis.
+Dosing is 400 mg twice daily with meals for 1 month or longer.
+Daily therapy for up to 6 months has been well tolerated.
+One reported therapeutic strategy is to treat with albendazole and praziquantel, to assess response after 1 month or more, and, depending on the response, to then manage the patient with continued chemotherapy or combined surgical and drug therapy.
+3.
+Retinal hemorrhages and, rarely, encephalopathy have been described.
+Local reactions may occur in the vicinity of dying adult or immature worms.
+After a single standard dose, microfilariae in the skin diminish rapidly within 2–3 days, remain low for months, and then gradually increase; microfilariae in the anterior chamber of the eye decrease slowly over months, eventually clear, and then gradually return.
+With the first treatment only, patients with microfilariae in the cornea or anterior chamber may be treated with corticosteroids to avoid inflammatory eye reactions.
+Ivermectin also now plays a key role in onchocerciasis control.
+Annual mass treatments have led to major reductions in disease transmission.
+However, evidence of diminished responsiveness after mass administration of ivermectin has raised concern regarding selection of drug-resistant parasites.
+2.
+Strongyloidiasis—Treatment consists of 200 mcg/kg once daily for 2 days.
+Some patients develop corneal opacities and other eye lesions several days after treatment.
+These are rarely severe and generally resolve without corticosteroid treatment.
+It is best to avoid concomitant use of ivermectin with other drugs that enhance GABA activity, eg, barbiturates, benzodiazepines, and valproic acid.
+Ivermectin should not be used during pregnancy.
+Praziquantel is contraindicated in ocular cysticercosis, because parasite destruction in the eye may cause irreparable damage.
+Cyclosporine ophthalmic solution is now available for severe dry eye syndrome, as well as ocular GVH disease.
+Ranibizumab is approved for intravitreal injection in patients with neovascular age-related macular degeneration, diabetic macular edema, and sudden blurring or vision loss secondary to macular edema following retinal vein occlusion.
+Pegaptanib is a pegylated oligonucleotide that binds extracellular VEGF and is also given by intravitreous injection to slow macular degeneration.
+Obiltoxaximab and raxibacumab are FDA-approved Mabs for treatment of patients after inhalation exposure to Bacillus anthracis spores.
+This acid has severe irritant effects on the eyes, mucous membranes, and skin.
+Clinical effects and treatment—The signs and symptoms of intoxication include irritation of the eyes, nose, and throat, reflex bronchoconstriction, and increased bronchial secretions.
+In asthmatic subjects, exposure to SO2 may result in an acute asthmatic episode.
+Exposure to 25 ppm of NO2 is irritating to some individuals; 50 ppm is moderately irritating to the eyes and nose.
+Clinical effects—The signs and symptoms of acute exposure to NO2 include irritation of the eyes and nose, cough, mucoid or frothy sputum production, dyspnea, and chest pain.
+It is, however, a CNS depressant and a skin and eye irritant.
+It is also fetotoxic.
+See Table 56–1 and OSHA Tables Z-1 and Z-2 (http:// www.osha.gov) for the PELs.
+Exposure to 800 ppm can lead to severe fatigue and ataxia; 10,000 ppm can produce rapid loss of consciousness.
+The pyrethroids are highly irritating to the eyes, skin, and respiratory tree.
+They may cause irritant asthma and, potentially, reactive airways dysfunction syndrome (RADS) and even anaphylaxis.
+Glyphosate is a significant eye and skin irritant.
+When ingested it can cause mild to moderate esophageal erosion.
+The presence of lead in certain folk medicines (eg, the Mexican remedies azarcon and greta, and certain Ayurvedic preparations) and in cosmetics (eg, kohl utilized around the eyes in certain African and Asian communities) has contributed to lead exposure to children and adults.
+Although public health measures, together with improved workplace conditions, have decreased the incidence of serious overt lead poisoning, there remains considerable concern over the effects of low-level lead exposure.
+(Adapted, with permission, from Meyers FH, Jawetz E, Goldfien A: Review of Medical Pharmacology, 7th ed.
+Originally published by Lange Medical Publications.
+McGraw-Hill, 1980.
+(Adapted, with permission from Meyers FH, Jawetz E, Goldfien
+
+A: Review of Medical Pharmacology, 7th ed.
+Originally published by Lange Medical Publications.
+McGraw-Hill, 1980.
+Copyright © The McGraw-Hill Companies, Inc.) arsenic-containing warfare agent lewisite.
+It thus became known as British anti-lewisite, or BAL.
+Because aqueous solutions of dimercaprol are unstable and oxidize readily, it is dispensed in 10% solution in peanut oil and must be administered by intramuscular injection, which is often painful.
+In animal models, dimercaprol prevents and reverses arsenic-induced inhibition of sulfhydryl-containing enzymes and, if given soon after exposure, may protect against the lethal effects of inorganic and organic arsenicals.
+Human data indicate that it can increase the rate of excretion of arsenic and lead and may offer therapeutic benefit in the treatment of acute intoxication by arsenic, lead, and mercury.
+Dimercaprol is FDA approved as single-agent treatment of acute poisoning by arsenic and inorganic mercury and for the treatment of severe lead poisoning when used in conjunction with edetate calcium disodium (EDTA; see below).
+These include vital signs, eyes and mouth, skin, abdomen, and nervous system.
+1.
+Eyes—The eyes are a valuable source of toxicologic information.
+Constriction of the pupils (miosis) is typical of opioids, clonidine, phenothiazines, and cholinesterase inhibitors (eg, organophosphate insecticides), and deep coma due to sedative drugs.
+Dilation of the pupils (mydriasis) is common with amphetamines, cocaine, LSD, and atropine and other anticholinergic drugs.
+Horizontal nystagmus is characteristic of intoxication with phenytoin, alcohol, barbiturates, and other sedative drugs.
+The presence of both vertical and horizontal nystagmus is strongly suggestive of phencyclidine poisoning.
+Ptosis and ophthalmoplegia are characteristic features of botulism.
+3.
+Mouth—The mouth may show signs of burns due to corrosive substances, or soot from smoke inhalation.
+Typical odors of alcohol, hydrocarbon solvents, or ammonia may be noted.
+Poisoning due to cyanide can be recognized by some examiners as an odor like bitter almonds.
+4.
+For example, vitamin A (retinol) 20-38 Full term Fetal period (weeks) Embryonic period (weeks) 3816987654321 Heart CNS Eye Eye Heart Arm Leg Teeth Ear External genitalia Central nervous system Arms Eyes Legs Teeth Palate External genitalia Ear Major morphologic abnormalities Prenatal death Usually not susceptible to teratogen Brain Physiologic defects and minor morphologic abnormalities Period of dividing zygote, implantation, and bilaminar embryo Palate Indicates common site of action of teratogen Heart
+
+FIGURE 59–1 Schematic diagram of critical periods of human development.
+(Reproduced, with permission, from Moore KL: The Developing Human: Clinically Oriented Embryology, 4th ed.
+Saunders, 1988.
+© Elsevier.) has been shown to have important differentiation-directing actions in normal tissues.
+Several vitamin A analogs (isotretinoin, etretinate) are powerful teratogens, suggesting that they alter the normal processes of differentiation.
+Two forms of advanced AMD are recognized: the neovascular “wet” form, which is associated with intrusion of new blood vessels in the subretinal space, and a more common “dry” form, which is not associated with abnormal vascularization.
+Although the cause of AMD is not known, smoking is a documented risk factor, and oxidative stress has long been thought to play a role.
+On this premise, antioxidants have been used to prevent or delay the onset of AMD.
+Proprietary oral formulations of vitamins C and E, β-carotene, zinc oxide, and cupric oxide are available.
+Some include the carotenoids lutein and zeaxanthin, and omega-3 long-chain polyunsaturated fatty acids.
+Evidence for the efficacy of these antioxidants is modest.
+Caution should be exercised when applying metronidazole near the eyes to avoid excessive tearing.
+Topical ivermectin is available as a 1% cream (Soolantra) for the treatment of inflammatory lesions of rosacea.
+The mechanism of action is unknown.
+Oral ivermectin has antiparasitic activity against Demodex mites and possibly an anti-inflammatory effect.
+Topical application is well tolerated with occasional complaints of burning and irritation.
+Topical sulfacetamide is available alone as a 10% lotion (Klaron) and as a 10% wash (Ovace), and in several preparations in combination with sulfur for the treatment of acne vulgaris and acne rosacea.
+The mechanism of action is thought to be inhibition of P acnes by competitive inhibition of p-aminobenzoic acid utilization.
+Local irritation may occur, and contact with the eyes and mucous membranes should be avoided.
+Crotamiton, N-ethyl-o-crotonotoluidide, is a scabicide with some antipruritic properties; its mechanism of action is not known.
+Application to acutely inflamed skin or to the eyes or mucous membranes should be avoided.
+Sulfur has a long history as a scabicide.
+Although it is nonirritating, it has an unpleasant odor, is staining, and is thus disagreeable to use.
+Eye irritation and allergic contact dermatitis have been reported.
+Topical retinoic acid should be applied to dry skin only, and care should be taken to avoid contact with the corners of the nose, eyes, mouth, and mucous membranes.
+Less common side effects are headache, corneal opacities, pseudotumor cerebri, inflammatory bowel disease, anorexia, alopecia, and muscle and joint pains.
+These effects are all reversible on discontinuance of therapy.
+Care should be taken to avoid contact with the eyes and mucous membranes.
+Benzoyl peroxide is an oxidant and may rarely cause bleaching of the hair or colored fabrics.
+Azelaic acid is a straight-chain saturated dicarboxylic acid that is effective in the treatment of acne vulgaris (Azelex) and acne rosacea (Finacea, Finacea foam).
+Acitretin (Soriatane), a metabolite of the aromatic retinoid etretinate, is effective in the treatment of psoriasis, especially pustular forms.
+It is given orally at a dosage of 25–50 mg/d.
+Adverse effects attributable to acitretin therapy are similar to those seen with isotretinoin and resemble hypervitaminosis A.
+In cases where etretinate is formed by concomitant administration of acitretin and ethanol, etretinate may be found in plasma and subcutaneous fat for many years.
+Care should be taken to avoid facial contact, which may cause ocular irritation.
+A once-daily two-compound ointment (Taclonex) or foam (Enstilar) containing calcipotriene and betamethasone dipropionate are available.
+This combination is more effective than its individual ingredients and is well tolerated, with a safety profile similar to betamethasone dipropionate.
+Calcitriol (Vectical) contains 1,25-dihydroxycholecalciferol, the hormonally active form of vitamin D3.
+Adverse local effects of topical corticosteroids include the following: atrophy, which may present as depressed, shiny, often wrinkled “cigarette paper”-appearing skin with prominent telangiectases and a tendency to develop purpura and ecchymosis; corticoid rosacea, with persistent erythema, telangiectatic vessels, pustules, and papules in central facial distribution; perioral dermatitis, steroid acne, alterations of cutaneous infections, hypopigmentation, and hypertrichosis; increased intraocular pressure; and allergic contact dermatitis.
+The latter may be confirmed by patch testing with high concentrations of corticosteroids, ie, 1% in petrolatum, because topical corticosteroids are not irritating.
+Screening for allergic contact dermatitis potential is performed with tixocortol pivalate, budesonide, and hydrocortisone valerate or butyrate.
+Topical corticosteroids are contraindicated in individuals who demonstrate hypersensitivity to them.
+Local irritation is common, and inadvertent contact with the eye may cause severe conjunctivitis.
+Use during pregnancy is contraindicated in view of possible cytotoxic effects on the fetus.
+Caution must be taken to prevent eye exposure.
+Patients must wash their hands well after applying the gel and avoid transfer of the drug to the periocular area during and after application.
+A topical 3% gel formulation of the nonsteroidal anti-inflammatory drug diclofenac (Solaraze) has shown moderate effectiveness in the treatment of actinic keratoses.
+The mechanism of action is unknown.
+As with other NSAIDs, anaphylactoid reactions may occur with diclofenac, and it should be given with caution to patients with known aspirin hypersensitivity (see Chapter 36).
+Aminolevulinic acid (ALA) is an endogenous precursor of photo-sensitizing porphyrin metabolites.
+When exogenous ALA is provided to the cell through topical applications, protoporphyrin IX (PpIX) accumulates in the cell.
+When exposed to light of appropriate wavelength and energy, the accumulated PpIX produces a photodynamic reaction resulting in the formation of cytotoxic superoxide and hydroxyl radicals.
+Photosensitization of actinic keratoses using ALA (Levulan Kerastick) and illumination with a blue light photodynamic therapy illuminator (BLU-U) is the basis for ALA photodynamic therapy.
+Treatment consists of applying ALA 20% topical solution to individual actinic keratoses followed by blue light photodynamic illumination 14–18 hours later.
+Transient stinging or burning at the treatment site occurs during the period of light exposure.
+Patients must avoid exposure to sunlight or bright indoor lights for at least 40 hours after ALA application.
+Redness, swelling, and crusting of the actinic keratoses will occur and gradually resolve over a 3to 4-week time course.
+Allergic contact dermatitis to methyl ester may occur.
+Topical doxepin hydrochloride 5% cream (Zonalon) may provide significant antipruritic activity when utilized in the treatment of pruritus associated with atopic dermatitis or lichen simplex chronicus.
+The precise mechanism of action is unknown but may relate to the potent H1-and H2-receptor antagonist properties of dibenzoxepin tricyclic compounds.
+Care should be exercised to avoid contact with the eyes.
+Table 61–6 lists topical formulations for the treatment of seborrheic dermatitis.
+These are of variable efficacy and may necessitate concomitant treatment with topical corticosteroids for severe cases.
+Topical minoxidil (Rogaine) is effective in reversing the progressive miniaturization of terminal scalp hairs associated with androgenic alopecia.
+Vertex balding is more responsive
+
+TABLE 61–6 Antiseborrhea agents.
+to therapy than frontal balding.
+The mechanism of action of minoxidil on hair follicles is unknown.
+Chronic dosing studies have demonstrated that the effect of minoxidil is not permanent, and cessation of treatment will lead to hair loss in 4–6 months.
+Bimatoprost (Latisse) is a prostaglandin analog available as a 0.03% ophthalmic solution to treat hypotrichosis of the eyelashes.
+Mechanism of action is unknown.
+Treatment consists of nightly application to the skin of the upper eyelid margins at the base of the eyelashes using a separate disposable applicator for each eyelid.
+Contact lenses should be removed prior to bimatoprost application.
+Side effects include pruritus, conjunctival hyperemia, skin pigmentation, and erythema of the eyelids.
+Although iris darkening has not been reported with applications confined to the upper eyelid skin, increased brown iris pigmentation, which is likely to be permanent, has occurred when bimatoprost ophthalmic solution was instilled onto the eye for glaucoma.
+Eflornithine (Vaniqa) is an irreversible inhibitor of ornithine decarboxylase, which catalyzes the rate-limiting step in the biosynthesis of polyamines.
+Polyamines are required for cell division and differentiation, and inhibition of ornithine decarboxylase affects the rate of hair growth.
+Topical eflornithine has been shown effective in reducing facial hair growth in approximately 30% of women when applied twice daily for 6 months of therapy.
+Hair growth was observed to return to pretreatment levels 8 weeks after discontinuation.
+Local adverse effects include stinging, burning, and folliculitis.
+The treatment of melanoma is discussed in Chapter 54.
+Temporary relief of the following symptoms due to hay fever or upper respiratory allergies: sneezing, runny nose, itchy, watery eyes, itching of nose or throat.
+Avoid use in patients: taking salicylate products; with allergies to aspirin; with bleeding disorders; with peptic ulcer disease; with bloody or black stool; in children or teenagers with chickenpox or flu-like symptoms due to an increased risk of Reye’s syndrome.
+Combinations of magnesium and aluminum hydroxide are less likely to cause constipation or diarrhea and offer high neutralizing capacity.
+With prolonged use, antacids may cause “acid rebound” (paradoxical acid hyper-secretory state associated with increased gastrin levels).
+Antacids can significantly reduce the absorption of many prescription drugs.
+Avoid contact with eyes, nose, mouth, or other mucous membranes.
+Avoid use: if allergic to ragweed; in children <2 years of age; near the eyes; inside the nose, mouth, or vagina; on lice in eyebrows or eyelashes.
+Adverse effects include: itching and redness at the application sites.
+Women should consult with their physician about symptoms before using this product.
+Women who only experience accidental urine loss when coughing, sneezing, or laughing may have stress incontinence; this product is not effective for this condition.
+The OTC patch formulation contains the same dosage as the prescription product.
+One patch should be applied to abdomen, hips, or buttocks every 4 days; alternating sites.
+Proper use requires careful inspection and thorough application of the products (10 minutes) to the affected areas.
+Following application, lice and nits (eggs) should be removed with a fine-tooth comb.
+Aspirin should not be used in children and adolescents for viral infections (with or without fever) because of an increased risk of Reye’s syndrome.
+.Antihistamine
+
+Uses temporarily relieves these symptoms due to hay fever or other upper respiratory allergies: Sneezing
+
+Runny nose Itchy, watery eyes Itchy throat
+
+A breathing problem such as emphysema or chronic bronchitis Trouble urinating due to an enlarged prostate gland
+
+Ask a doctor or pharmacist before use if you are taking tranquilizers or sedatives
+
+Avoid alcoholic drinks Alcohol, sedatives, and tranquilizers may increase drowsiness Be careful when driving a motor vehicle or operating machinery Excitability may occur, especially in children
+
+If pregnant or breast-feeding, ask a health professional before use.
+Keep out of reach of children.
+In case of overdose, get medical help or contact a Poison Control Center right away.
+Inactive ingredients D&C yellow no.
+A significant reduction in liver-related mortality was claimed using the data from all the surveyed trials, but not when the data were limited to trials of better design and controls.
+Consumers should be instructed to wear sunscreen and eye protection while using this product when exposed to the sun.
+Rarely, mild gastrointestinal symptoms, fatigue, sedation, restlessness, dizziness, headache, and dry mouth have been observed.
+Hypomania, mania, and autonomic arousal have also been reported in patients using St.
+John’s wort.
+When compared to SSRIs, St.
+Melatonin has also been shown to increase rapid eye movement (REM) sleep.
+These observations have been applied to the development of ramelteon, a prescription hypnotic that is an agonist at melatonin receptors (see Chapter 22).
+Clinical studies in patients with primary insomnia have shown that oral melatonin supplementation may alter sleep architecture.
+agit shake, stir
+
+D5W, D5W dextrose 5% in water disp, dis dispense mEq, meq milliequivalent qh, q1h rept, repet tbsp, T (do not use)
+
+Tr, tinct i, ii, iii, iv, etc by mouth one, two, three, four, etc dram (in fluid measure 3.7 mL) ounce (in fluid measure 29.6 mL) cap capsule q2h, q3h, etc every 2 hours, every 3 hours, etc gtt drops SC, SQ subcutaneous hs at bedtime Sig, S label
+
+IM intramuscular ss, ss one-half
+
+IVPB IV piggyback sup, supp suppository mcg, μg (do not use) microgram (always write out “microgram”) tab tablet
+
+OS, OL left eye vag vaginal
+
+All prescription orders should be legible, unambiguous, dated (and timed in the case of a chart order), and signed clearly for optimal communication between prescriber, pharmacist, and nurse.
+Furthermore, a good prescription or chart order should contain sufficient information to permit the pharmacist or nurse to discover possible errors before the drug is dispensed or administered.
+Certain types of prescribing errors are particularly common.
+These include errors involving omission of needed information; poor writing perhaps leading to errors of drug dose or timing; and prescription of drugs that are inappropriate for the specific situation.
+Errors of omission are common in hospital orders and may include instructions to “resume pre-op meds,” which assumes that a full and accurate record of the “pre-op meds” is available; “continue present IV fluids,” which fails to state exactly what fluids are to be given, in what volume, and over what time period; or “continue eye drops,” which omits mention of which eye is to be treated as well as the drug, concentration, and frequency of administration.
+Chart orders may also fail to discontinue a prior medication when a new one is begun; may fail to state whether a regular or long-acting form is to be used; may fail to specify a strength or notation for long-acting forms; or may authorize “as needed” (prn) use that fails to state what conditions will justify the need.
+Poor prescription writing is traditionally exemplified by illegible handwriting.
+However, other types of poor writing are common and often more dangerous.
+One of the most important is the misplaced or ambiguous decimal point.
+The abbreviation “OD” should be used (if at all) only to mean “the right eye”; it has been used for “every day” and has caused inappropriate administration of drugs into the eye.
+Similarly, “Q.D.” or “QD” should not be used because it is often read as “QID,” resulting in four daily doses instead of one.
+Acronyms and abbreviations such as “ASA” (aspirin), “5-ASA” (5-aminosalicylic acid), “6MP” (6-mercaptopurine), etc, should not be used; drug names should be written out.
+Currently, only registered prescribers can e-prescribe, and there will be several independent identification proofing sources required: a unique pin number, or retinal scan, or a finger print.
+The objective is to prevent drug diversion.
+DEA registrants, including pharmacies and physicians, can order controlled drugs via computer using a specific form once they are certified (Controlled Substances Ordering System, CSOS).
+Compliance (also called adherence) is the extent to which patients follow treatment instructions.
+There are four types of noncompliance leading to medication errors and increased health care costs as given below: 1.
+The patient fails to obtain the medication.
+Some studies suggest that one third of patients never have their prescriptions filled.
+Patients usually leave the hospital without obtaining their discharge medications because the hospital is not reimbursed for them by the insurer; others leave the hospital without having their prehospitalization medications resumed.
+In many cases, patients cannot afford the medications prescribed.
+2.
+The patient fails to take the medication as prescribed.
+Examples include wrong dosage, wrong frequency of administration, improper timing or sequencing of administration, wrong route or technique of administration, or taking medication for the wrong purpose.
+This usually results from inadequate communication between the patient, the prescriber, and the pharmacist.
+3.
+The patient prematurely discontinues the medication.
+This can occur, for instance, if the patient incorrectly assumes that the medication is no longer needed because the bottle is empty or symptomatic improvement has occurred.
+4.
+The patient (or another person) takes medication inappropriately.
+For example, the patient may share a medication with others for any of several reasons.
+Several factors encourage noncompliance.
+Some diseases cause no symptoms (eg, hypertension); patients with these diseases therefore have no symptoms to remind them to take their medications.
+Patients with painful conditions such as arthritis may continually change medications in the hope of finding a better one.
+Characteristics of the therapy itself can limit the degree of compliance; patients taking a drug once a day are much more likely to be compliant than those taking a drug four times a day.
+Various patient factors also play a role in compliance.
+Patients living alone are much less likely to be compliant than married patients of the same age.
+Packaging may also be a deterrent to compliance—elderly arthritic patients often have difficulty opening their medication containers.
+Lack of transportation as well as various cultural or personal beliefs about medications are likewise barriers to compliance.
+Acitretin: [P] Increased conversion of acitretin to etretinate (teratogenic).
+Anticoagulants, oral: [NE] Increased hypoprothrombinemic effect with acute alcohol intoxication.
+Treatment of severe reactions to vaccinia vaccination, including eczema vaccinatum, vaccinia necrosum, and ocular vaccinia.
+Available from the CDC.3 1Passive immunotherapy or immunoprophylaxis should always be administered as soon as possible after exposure.
+Prior to the administration of animal sera, patients should be questioned and tested for hypersensitivity.

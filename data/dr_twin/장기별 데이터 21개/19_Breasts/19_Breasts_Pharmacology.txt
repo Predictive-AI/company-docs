@@ -1,0 +1,596 @@
+Other body fluids in which pH differences from blood pH may cause trapping or reabsorption are the contents of the stomach (normal pH 1.9–3) and small intestine (pH 7.5–8), breast milk (pH 6.4–7.6), aqueous humor (pH 6.4–7.5), and vaginal and prostatic secretions (pH 3.5–7).
+As indicated by Table 1–3, a large number of drugs are weak bases.
+Most of these bases are amine-containing molecules.
+The nitrogen of a neutral amine has three atoms associated with it plus a pair of unshared electrons (see the display that follows).
+The three atoms may consist of one carbon or a chain of carbon atoms (designated “R”) and two hydrogens (a primary amine), two carbons and one hydrogen (a secondary amine), or three carbon atoms (a tertiary amine).
+Each of these three forms may reversibly bind a proton with the unshared electrons.
+Some drugs have a fourth carbon-nitrogen bond; these are quaternary amines.
+However, the quaternary amine is permanently charged and has no unshared electrons with which to reversibly bind a proton.
+Therefore, primary, secondary, and tertiary amines may undergo reversible protonation and vary their lipid solubility with
+
+TABLE 1–3 Ionization constants of some common drugs.
+1The pKa is that pH at which the concentrations of the ionized and nonionized forms are equal.
+2More than one ionizable group.
+3Isoelectric point.
+pH, but quaternary amines are always in the poorly lipid-soluble charged form.
+Trastuzumab, an antibody that antagonizes growth factor receptor signaling (discussed earlier), is a useful therapeutic agent for breast cancer.
+Another example of this general approach is imatinib, a small molecule inhibitor of the cytoplasmic tyrosine kinase Abl, which is activated by growth factor signaling pathways.
+Imatinib is effective for treating chronic myelogenous leukemia, which is caused by a chromosomal translocation event that produces an active Bcr/Abl fusion protein in hematopoietic cells.
+The existence of a specific drug receptor is usually inferred from studying the structure-activity relationship of a group of structurally similar congeners of the drug that mimic or antagonize its effects.
+Thus, if a series of related agonists exhibits identical relative potencies in producing two distinct effects, it is likely that the two effects are mediated by similar or identical receptor molecules.
+In addition, if identical receptors mediate both effects, a competitive antagonist will inhibit both responses with the same Ki; a second competitive antagonist will inhibit both responses with its own characteristic Ki.
+Thus, studies of the relation between structure and activity of a series of agonists and antagonists can identify a species of receptor that mediates a set of pharmacologic responses.
+Exactly the same experimental procedure can show that observed effects of a drug are mediated by different receptors.
+In this case, effects mediated by different receptors may exhibit different orders of potency among agonists and different Ki values for each competitive antagonist.
+Wherever we look, evolution has created many different receptors that function to mediate responses to any individual chemical signal.
+In some cases, the same chemical acts on completely different structural receptor classes.
+Tamoxifen acts as an antagonist on estrogen receptors expressed in mammary tissue but as an agonist on estrogen receptors in bone.
+Consequently, tamoxifen may be useful not only in the treatment of breast cancer but also in the prevention of osteoporosis by increasing bone density (see Chapters 40 and 42).
+apparently occurs in 3–10% of Caucasians and is inherited as an correlates with a higher risk of relapse in patients with breast autosomal recessive trait.
+In affected individuals, the CYP2D6-cancer treated with tamoxifen, an anticancer drug that relies on its dependent oxidations of debrisoquin and other drugs (Table 4–2; CYP2D6-dependent metabolic activation to endoxifen for its effi-Figure 4–6) are impaired.
+These defects in oxidative drug metabo-cacy.
+More recently, however, another polymorphic genotype has lism are probably co-inherited.
+Indeed, intake of high doses of codeine by a mother of the ultrarapid metabolizer type was held responsible for the morphine-induced death of her breast-fed infant.
+The second well-studied genetic drug polymorphism involves the stereoselective aromatic (4)-hydroxylation of the anticonvulsant mephenytoin, catalyzed by CYP2C19.
+This polymorphism, which is also inherited as an autosomal recessive trait, occurs in 3–5% of Caucasians and 18–23% of Japanese populations.
+It is genetically independent of the debrisoquin-sparteine polymorphism.
+In normal “extensive metabolizers” (EMs) (S)-mephenytoin is extensively hydroxylated by CYP2C19 at the 4 position of the phenyl ring before its glucuronidation and rapid excretion in the urine, whereas (R)-mephenytoin is slowly N-demethylated to nirvanol, an active metabolite.
+Individuals carrying this CYP2C19*17 allele exhibit higher metabolic activation of pro-drugs such as the breast cancer drug tamoxifen, the antimalarial chlorproguanil, and the antiplatelet drug clopidogrel.
+The former event is associated with a lower risk of breast cancer relapse, and the latter event with an increased risk of bleeding.
+Carriers of the CYP2C19*17 allele are also known to enhance the metabolism and thus the elimination of drugs such as the antidepressants escitalopram and imipramine, as well as the antifungal voriconazole.
+This consequently impairs the therapeutic efficacy of these drugs, thus requiring clinical dosage adjustments.
+The third relatively well-characterized genetic polymorphism is that of CYP2C9.
+Two well-characterized variants of this enzyme exist, each with amino acid mutations that result in altered metabolism.
+The CYP2C9*2 allele encodes an Arg144Cys mutation, exhibiting impaired functional interactions with POR.
+The other allelic variant, CYP2C9*3, encodes an enzyme with an Ile359Leu mutation that has lowered affinity for many substrates.
+For example, individuals displaying the CYP2C9*3 phenotype have greatly reduced tolerance for the anticoagulant warfarin.
+5-FU is the pharmacologically active compound of each drug, and all are approved to treat solid tumors including colorectal and breast cancer (Chapter 54).
+5-FU must be administered intravenously, while both capecitabine and tegafur are oral prodrugs that are rapidly converted to 5-FU in the body.
+Only 1–3% of an administered dose of the prodrug is converted to the active cytotoxic metabolites, ie, 5-fluorouridine 5′-monophosphate (5-FUMP) and 5-fluoro-2′-deoxyuridine-5′monophosphate (5-FdUMP), which effectively target rapidly dividing cancer cells and inhibit DNA synthesis.
+The majority of an administered dose (∼80%) is subjected to pyrimidine catabolism via DPD and is excreted in the urine.
+Complete or
+
+TABLE 5–2 Gene-based dosing recommendations for selected drugs.
+Fluoropy-*1/*1 Normal • Standard dose.
+CPIC rimidines *1/*2A, *1/*13, Reduced • Reduce initial dose 50% and titrate based *1/rs67376798A activity on toxicity or on pharmacokinetic test results (if available).
+*2A/*2A, *2A/*13, Complete • Different non-fluoropyrimidine anticancer agent.
+*13/*13, rs67376798A/ deficiency rs67376798A
+
+Irinotecan *1/*1, *1/*28 Normal • Standard starting dose.
+*28/*28 Reduced • Reduce starting dose by at least one dose level.
+Or, Drug label • Dose > 250 mg/m2: Reduce starting dose 30% DPWG3 and increase in response to neutrophil count.
+Dose = 250 mg/m2: No dose adjustment.
+Atazanavir *1/*1, *1/*36, Normal No reason to avoid prescribing atazanavir.
+Inform CPIC *36/*36, patient of risks.
+Based on this genotype, there is a rs887829 C/C less than 1 in 20 chance of stopping atazanavir for jaundice.
+*1/*28, *1/*37, Intermediate No reason to avoid prescribing atazanavir.
+Inform *36/*28, *36/*37, patient of risks.
+Based on this genotype, there is a rs887829 C/T, *1/*6 less than 1 in 20 chance of stopping atazanavir for jaundice.
+*28/*28, *28/*37, Reduced Consider alternative agent.
+Based on this *37/*37, rs887829 T/T genotype, there is a high (20–60%) likelihood of (*80/*80), *6/*6 developing jaundice that will result in discontinuation of atazanavir.
+Thiopurines *1/*1 Normal, high • Standard starting dose.
+BREAST CANCER RESISTANCE PROTEIN (BCRP, ABCG2)
+
+BCRP (encoded by the ABCG2 gene), an efflux transporter in the ATP binding cassette (ABC) superfamily, is located on epithelial cells of the kidney, liver, and intestine as well as on the endothelial cells of the blood-brain barrier.
+Recent studies have implicated a reduced function variant in ABCG2, which encodes an amino acid change from glutamine to lysine at position 141 of the protein (rs2231142), as a determinant of the pharmacokinetics, response, and toxicity of several drugs.
+The variant has a low frequency in individuals of African ancestry but is found at an allele frequency of about 30% in East Asians including Chinese and Japanese.
+Notably, the variant has been associated with changes in response to the xanthine oxidase inhibitor, allopurinol, and the statin rosuvastatin.
+In addition, the variant has been associated with toxicity to various anticancer drugs.
+Because of its high allele frequency, particularly in Asian populations, and the fact that the transporter is a determinant of the pharmacokinetics of many drugs, it is likely that this variant will become increasingly important in precision medicine.
+Genetic predispositions to drug response and toxicities are not limited to genes related to pharmacokinetic processes, eg, drug-metabolizing enzymes and drug transporters.
+Additional genetic sources of variation may include genes involved in pharmacodynamic processes such as drug receptors and drug targets.
+For example, a polymorphism in HLA loci is associated with a predisposition to drug toxicity.
+On the other hand, loop agents can have the opposite effect (hypercalcemia) in volume-depleted patients who have another—previously occult—cause for hypercalcemia, such as metastatic breast or squamous cell lung carcinoma.
+It is also produced by neurons and astrocytes in the central nervous system and in endometrial, renal mesangial, Sertoli, breast epithelial, and other cells.
+Pharmacologic inhibition or genetic deletion of COX-2 restrains tumor formation in models of colon, breast, lung, and other cancers.
+Large human epidemiologic studies have found that the incidental use of NSAIDs is associated with significant reductions in relative risk for developing these and other cancers.
+Several studies have suggested that COX-2 expression is associated with markers of tumor progression in breast cancer.
+In mouse mammary tissue, COX-2 is oncogenic whereas NSAID use is associated with a reduced risk of breast cancer in women, especially for hormone receptor-positive tumors.
+Despite the support for COX-2 as the predominant source of oncogenic prostaglandins, randomized clinical trials have not been performed to determine whether superior anti-oncogenic effects occur with selective inhibition of COX-2, compared with nonselective NSAIDs.
+Indeed data from animal models and epidemiologic studies in humans are consistent with a role for COX-1 as well as COX-2 in the production of oncogenic prostanoids.
+PGE2, which is considered the principal oncogenic prostanoid, facilitates tumor initiation, progression, and metastasis through multiple biologic effects, increasing proliferation and angiogenesis, inhibiting apoptosis, augmenting cellular invasiveness, and modulating immunosuppression.
+Augmented expression of mPGES-1 is evident in tumors, and preclinical studies support the potential use of mPGES-1 inhibitors in chemoprevention or treatment.
+In tumors, reduced levels of OATP2A1 and 15-PGDH, which mediate cellular uptake and metabolic inactivation of PGE2, respectively, likely contribute to sustained PGE2 activity.
+Sedative-hypnotics are also detectable in breast milk and may exert depressant effects in the nursing infant.
+B.
+Evidence also points to a small increase in the risk of breast cancer in women.
+A threshold level for alcohol consumption as it relates to cancer has not been determined.
+Some antiepileptic drugs such as primidone, levetiracetam, gabapentin, lamotrigine, and topiramate penetrate into breast milk in relatively high concentrations.
+For example, in one study, plasma concentrations of lamotrigine in breastfeeding infants were 18.3% of maternal plasma concentrations.
+Other antiseizure drugs that are highly protein bound, such as valproate, phenobarbital, phenytoin, and carbamazepine, do not penetrate into breast milk substantially.
+Case series have not reported adverse effects on the newborn of antiseizure drug exposure via breast milk, although there are some reports of sedation with the barbiturates and benzodiazepines.
+As a general rule, breastfeeding should not be discouraged given the lack of evidence of harm and the known positive benefits.
+An analysis of suicidal behavior during clinical trials of antiseizure drugs was carried out by the US Food and Drug Administration in 2008.
+The presence of either suicidal behavior or suicidal ideation was 0.37% in patients taking active drugs and 0.24% in patients taking placebo.
+This led to an alert of an increased risk of suicide in people taking antiseizure drugs.
+Following the report, several studies have addressed the issue in various ways but have not provided convincing data that, as a class, antiseizure drugs induce suicide-related behaviors.
+Sugammadex also very tightly binds toremifene, which may be used to treat metastatic breast cancer (see Chapter 40).
+Lithium is transferred to nursing infants through breast milk, in which it has a concentration about one third to one half that of serum.
+Lithium toxicity in newborns is manifested by lethargy, cyanosis, poor suck and Moro reflexes, and perhaps hepatomegaly.
+The issue of lithium-induced dysmorphogenesis is not settled.
+There is also evidence that adequate folic acid protects against several cancers, including colorectal, breast, and cervical cancer.
+Although the potential benefits of supplemental folic acid during pregnancy are compelling, the decision to require folic acid in grains was controversial.
+As described in the text, ingestion of folic acid can partially or totally correct the anemia caused by vitamin B12 deficiency.
+However, folic acid supple-mentation does not prevent the potentially irreversible neu-rologic damage caused by vitamin B12 deficiency.
+Rarely, the same process causes frank infarction of the breast, fatty tissues, intestine, and extremities.
+The pathologic lesion associated with the hemorrhagic infarction is venous thrombosis, consistent with a hypercoagulable state due to warfarininduced depletion of protein C.
+Treatment with warfarin should be initiated with standard doses of 5–10 mg.
+The initial adjustment of the prothrombin time takes about 1 week, which usually results in a maintenance dosage of 5–7 mg/d.
+The prothrombin time (PT) should be increased to a level representing a reduction of prothrombin activity to 25% of normal and maintained there for long-term therapy.
+When the activity is less than 20%, the warfarin dosage should be reduced or omitted until the activity rises above 20%.
+Inherited polymorphisms in 2CYP2C9 and VKORC1 have significant effects on warfarin dosing; however, algorithms incorporating genomic information to predict initial warfarin dosing were no better than standard clinical algorithms in two of three large randomized trials examining this issue (see Chapter 5).
+The therapeutic range for oral anticoagulant therapy is defined in terms of an international normalized ratio (INR).
+The INR is the prothrombin time ratio (patient prothrombin time/mean of normal prothrombin time for lab)ISI, where the ISI exponent refers to the International Sensitivity Index and is dependent on the specific reagents and instruments used for the determination.
+The ISI serves to relate measured prothrombin times to a World Health Organization reference standard thromboplastin; thus the prothrombin times performed on different properly calibrated instruments with a variety of thromboplastin reagents should give the same INR results for a given sample.
+For most reagent and instrument combinations in current use, the ISI is close to 1, making the INR roughly the ratio of the patient prothrombin time to the mean normal prothrombin time.
+The recommended INR for prophylaxis and treatment of thrombotic disease is 2–3.
+In addition to its rheumatic disease indications, sulindac suppresses familial intestinal polyposis and it may inhibit the development of colon, breast, and prostate cancer in humans.
+Among the more severe adverse reactions, Stevens-Johnson epidermal necrolysis syndrome, thrombocytopenia, agranulocytosis, and nephrotic syndrome; all have been observed.
+Lymphoma and other malignancies such as lung and breast cancer have been reported in patients taking tofacitinib, although some studies discuss the potential use of JAK inhibitors to treat certain lymphomas.
+Dose-dependent increases in the levels of low-density lipoprotein (LDL), high-density lipoprotein (HDL), and total cholesterol have been found in patients receiving tofacitinib, often beginning about 6 weeks after starting treatment; therefore, lipid levels should be monitored.
+Other—The gonadal suppression provided by continuous GnRH agonist treatment is used in the management of advanced breast and ovarian cancer.
+Depression, diminished libido, generalized pain, vaginal dryness, and breast atrophy may also occur.
+Ovarian cysts may develop within the first month of therapy due to its flare effect on gonadotropin secretion and generally resolve after an additional 6 weeks.
+Contraindications to the use of GnRH agonists in women include pregnancy and breast-feeding.
+Physiologic Lactation
+
+Dopamine agonists were used in the past to prevent breast engorgement when breast-feeding was not desired.
+Their use for this purpose has been discouraged because of toxicity (see Toxicity & Contraindications).
+C.
+Oxytocin stimulates muscular contractions in the uterus and myoepithelial contractions in the breast.
+Thus, it is involved in parturition and the letdown of milk.
+Oxytocin also causes contraction of myoepithelial cells surrounding mammary alveoli, which leads to milk letdown.
+Without oxytocin-induced contraction, normal lactation cannot occur.
+At high concentrations, oxytocin has weak antidiuretic and pressor activity due to activation of vasopressin receptors.
+Both thioamides are secreted in low concentrations in breast milk but are considered safe for the nursing infant.
+The thioamides act by multiple mechanisms.
+Radioactive iodine should not be administered to pregnant women or nursing mothers, since it crosses the placenta to destroy the fetal thyroid gland and it is excreted in breast milk.
+Beta blockers without intrinsic sympathomimetic activity (eg, metoprolol, propranolol, atenolol) are effective therapeutic adjuncts in the management of thyrotoxicosis since many of these symptoms mimic those associated with sympathetic stimulation.
+Propranolol has been the β blocker most widely studied and used in the therapy of thyrotoxicosis.
+It has been used in conjunction with dexamethasone or hydrocortisone to reduce or eliminate estrogen production in patients with carcinoma of the breast.
+The use of aminoglutethimide in breast cancer patients has now been supplanted by tamoxifen or by another class of drugs, the aromatase inhibitors (see Chapters 40 and 54).
+Aminoglutethimide can be used in conjunction with metyrapone or ketoconazole to reduce steroid secretion in patients with Cushing’s syndrome due to adrenocortical cancer who do not respond to mitotane.
+Many of the minor disturbances leading to periods of amenorrhea or anovulatory cycles are night, and the limited quantities of ovarian estrogen secreted in response start to cause breast development.
+Subsequently, FSH and LH are secreted throughout the day and night, causing secretion of higher amounts of estrogen and leading to further breast enlargement, alterations in fat distribution, and a growth spurt that culminates in epiphyseal closure in the long bones.
+The change of ovarian function at puberty is called gonadarche.
+It has been proposed that these agents are associated with an increased breast cancer incidence in both women and men in the industrialized world.
+Estrogens are also excreted in small amounts in the breast milk of nursing mothers.
+They stimulate stromal development and ductal growth in the breast and are responsible for the accelerated growth phase and the closing of the epiphyses of the long bones that occur at puberty.
+They contribute to the growth of axillary and pubic hair and alter the distribution of body fat to produce typical female body contours.
+In addition to stimulating the synthesis of enzymes and growth factors leading to uterine and breast growth and differentiation, estrogens alter the production and activity of many other proteins in the body.
+However, the role of estrogens and progestins in the cause and prevention of cardiovascular disease, which is responsible for 350,000 deaths per year, and breast cancer, which causes 35,000 deaths per year, is less well understood.
+In fact, there may be a small increase in cardiovascular problems as well as breast cancer in women who received the replacement therapy.
+In any case, there is no increased risk for breast cancer if therapy is given immediately after menopause and for the first 7 years, while the cardiovascular risk depends on the degree of atherosclerosis at the onset of therapy.
+Optimal management of the postmenopausal patient requires careful assessment of her symptoms as well as consideration of her age and the presence of (or risks for) cardiovascular disease, osteoporosis, breast cancer, and endometrial cancer.
+Treatment may be required for only a limited period of time and the possible increased risk for breast cancer avoided.
+Although no adverse effect of short-term estrogen therapy on the incidence of breast cancer has been demonstrated, a small increase in the incidence of this tumor may occur with prolonged therapy.
+Although the risk factor is small (1.25), the impact may be great since this tumor occurs in 10% of women, and addition of progesterone does not confer a protective effect.
+Studies indicate that following unilateral excision of breast cancer, women receiving tamoxifen (an estrogen partial agonist, see below) show a 35% decrease in contralateral breast cancer compared with controls.
+Studies bearing on the possible efficacy of tamoxifen and raloxifene in postmenopausal women at high risk for breast cancer show decreases of risk for at least 5 years, but of unknown further duration.
+Another study showed that postmenopausal hormone replacement therapy with estrogens plus progestins was associated with greater breast epithelial cell proliferation and breast epithelial cell density than estrogens alone or no replacement therapy.
+Furthermore, with estrogens plus progestins, breast proliferation was localized to the terminal duct-lobular unit of the breast, which is the main site of development of breast cancer.
+Thus, further studies are needed to conclusively assess the possible association between progestins and breast cancer risk.
+Other Effects
+
+Nausea and breast tenderness are common and can be minimized by using the smallest effective dose of estrogen.
+Hyperpigmentation also occurs.
+Estrogens should not be used in patients with estrogen-dependent neoplasms such as carcinoma of the endometrium or in those with—or at high risk for—carcinoma of the breast.
+Progesterone is responsible for the alveolobular development of the secretory apparatus in the breast.
+It also participates in the preovulatory LH surge and causes the maturation and secretory changes in the endometrium that are seen following ovulation (Figure 40–1).
+(See Hormonal Contraception, below.) Two recent studies suggest that combined progestin plus estrogen replacement therapy in postmenopausal women may increase breast cancer risk significantly compared with the risk in women taking estrogen alone.
+Effects on the Breast
+
+Stimulation of the breasts occurs in most patients receiving estrogen-containing agents.
+Some enlargement is generally noted.
+The administration of estrogens and combinations of estrogens and progestins tends to suppress lactation, but when the doses are small, the effects on breast-feeding are not appreciable.
+Studies of the transport of the oral contraceptives into breast milk suggest that only small amounts of these compounds cross into the milk, and they have not been considered to be of importance.
+E.
+Other Effects of Oral Contraceptives 1.
+The lifetime risk of breast cancer in the population as a whole does not seem to be affected by oral contraceptive use.
+Some studies have shown an increased risk in younger women, and it is possible that tumors that develop in younger women become clinically apparent sooner.
+The relation of risk of cervical cancer to oral contraceptive use is still controversial.
+It should be noted that a number of recent studies associate the use of oral contraceptives by women who are infected with human papillomavirus with an increased risk of cervical cancer.
+5.
+Other—In addition to the above effects, a number of other adverse reactions have been reported for which a causal relation has not been established.
+They should be avoided in patients with known or suspected tumors of the breast or other estrogen-dependent neoplasms.
+Other adverse effects include headache, dizziness, breast tenderness, and abdominal and leg cramps.
+Considerable controversy has accompanied the proposal to make these agents available without a prescription in the United States.
+Mifepristone, an antagonist at progesterone and glucocorticoid receptors, has a luteolytic effect and is effective as a postcoital
+
+TABLE 40–4 Schedules for use of postcoital contraceptives.
+These include a reduced risk of ovarian cysts, ovarian and endometrial cancer, and benign breast disease.
+There is a lower incidence of ectopic pregnancy.
+Studies of patients treated with tamoxifen as adjuvant therapy for early breast cancer have shown a 35% decrease in contralateral breast cancer.
+However, adjuvant therapy extended beyond 5 years in patients with breast cancer has shown no further improvement in outcome.
+Tamoxifen is extensively used in the palliative treat-ment of breast cancer in postmenopausal women and is approved for chemoprevention of breast cancer in high-risk women (see Chapter 54).
+It is a nonsteroidal agent (see structure below) that is given orally.
+It has estrogenic effects on lipids and bone but appears not to stimulate the endometrium or breast.
+Although subject to a high first-pass effect, raloxifene has a very large volume of distribution and a long half-life (>24 hours), so it can be taken once a day.
+Raloxifene has been approved in the United States for the prevention of postmenopausal osteoporosis and prophylaxis of breast cancer in women with risk factors.
+Limited clinical studies suggest that mifepristone or other analogs with similar properties may be useful in the treatment of endometriosis, Cushing’s syndrome, breast cancer, and possibly other neoplasms such as meningiomas that contain glucocorticoid or progesterone receptors.
+Danazol has also been used in the treatment of fibrocystic disease of the breast and hematologic or allergic disorders, including hemophilia, Christmas disease, idiopathic thrombocytopenic purpura, and angioneurotic edema.
+The major adverse effects are weight gain, edema, decreased breast size, acne and oily skin, increased hair growth, deepening of the voice, headache, hot flushes, changes in libido, and muscle cramps.
+Although mild adverse effects are very common, it is seldom necessary to discontinue the drug because of them.
+It is also contraindicated during pregnancy and breast-feeding, as it may produce urogenital abnormalities in the offspring.
+Anastrozole, a selective nonsteroidal inhibitor of aromatase (the enzyme required for estrogen synthesis, Figures 40–2 and 40–5), is effective in some women whose breast tumors have become resistant to tamoxifen (see Chapter 54).
+Letrozole is similar.
+Exemestane, a steroid molecule, is an irreversible inhibitor of aromatase.
+Like anastrozole and letrozole, it is approved for use in women with advanced breast cancer (see Chapter 54).
+Several other aromatase inhibitors are undergoing clinical trials in patients with breast cancer.
+Fadrozole is an oral nonsteroidal (triazole) inhibitor of aromatase activity.
+In addition to their use in breast cancer, aromatase inhibitors have been successfully employed as adjuncts to androgen antagonists in the treatment of precocious puberty and as primary treatment in the excessive aromatase syndrome.
+Fulvestrant is approved for use in breast cancer patients who have become resistant to tamoxifen.
+A variety of other symptoms such as nausea and vomiting, increased nervous tension, depression, fatigue, breast soreness, weight gain, urinary frequency, and heavy menses have also been reported.
+Androgens have been used to reduce breast engorgement during the postpartum period, usually in conjunction with estrogens.
+The weak androgen danazol is used in the treatment of endometriosis (see above).
+They have been used for chemotherapy of breast tumors in premenopausal women.
+C.
+Use as Protein Anabolic Agents
+
+Androgens and anabolic steroids have been used in conjunction with dietary measures and exercises in an attempt to reverse protein loss after trauma, surgery, or prolonged immobilization and in patients with debilitating diseases.
+Evidence to support this use of androgens is poor except when hypogonadism is also present.
+D.
+Anemia
+
+In the past, large doses of androgens were employed in the treatment of refractory anemias such as aplastic anemia, Fanconi’s anemia, sickle cell anemia, myelofibrosis, and hemolytic anemias.
+Recombinant erythropoietin has largely replaced androgens for this purpose.
+E.
+Androgens should not be administered to male patients with carcinoma of the prostate or breast.
+Chlebowski RT et al: Estrogen plus progestin and breast cancer incidence and mortality in postmenopausal women.
+JAMA 2010;304:1684.
+Cuzick J et al: SERM Chemoprevention of Breast Cancer Overview Group: Selective oestrogen receptor modulators in prevention of breast cancer: An updated meta-analysis of individual participant data.
+Lancet 2013;381:1827.
+Diamanti-Kandarakis E et al: Pathophysiology and types of dyslipidemia in PCOS.
+Trends Endocrinol Metab 2007;18:280.
+Finkelstein JS et al: Gonadal steroids and body composition, strength, and sexual function in men.
+N Engl J Med 2013;369:1011.
+McDonnell DP, Wardell SE: The molecular mechanisms underlying the pharmacological actions of ER modulators: Implications for new drug discovery in breast cancer.
+Curr Opin Pharmacol 2010;10:620.
+Nelson HD et al: Use of medication to reduce risk for primary breast cancer: A systematic review for the U.S.
+Preventive Services Task Force.
+Ann Intern Med 2013;158:604.
+Smith RE: A review of selective estrogen receptor modulators in national surgical adjuvant breast and bowel project clinical trials.
+Semin Oncol 2003;30(Suppl 16):4.
+In clinical trials patients taking dapagliflozin had higher rates of breast cancer (nine cases versus none in comparator arms) and bladder cancer (nine cases versus one in placebo arm).
+These cancer rates exceeded the expected rates in an age-matched reference diabetes population.
+Selective estrogen receptor modulators (SERMs) have been developed to retain the beneficial effects on bone while minimizing deleterious effects on breast, uterus, and the cardiovascular system (see Box: Newer Therapies for Osteoporosis and Chapter 40).
+The bisphosphonates are analogs of pyrophosphate in which the P-O-P bond has been replaced with a nonhydrolyzable P-C-P bond (Figure 42–4).
+Currently available bisphosphonates include etidronate, pamidronate, alendronate, risedronate, tiludronate,
+
+OHOH OH Etidronate: ethane-1-hydroxy-1,
+
+OHOH OH Pamidronate: 3-Amino-1-hydroxy-
+
+OHOH OH Alendronate: 4-Amino-1-hydroxy-butylidene
+
+FIGURE 42–4 The structure of pyrophosphate and of the first three bisphosphonates—etidronate, pamidronate, and alendronate—that were approved for use in the United States.
+ibandronate, and zoledronate.
+With the development of the more potent bisphosphonates, etidronate is seldom used.
+Results from animal and clinical studies indicate that less than 10% of an oral dose of these drugs is absorbed.
+Estrogen replacement therapy at menopause is a well-established means of preventing osteoporosis in the female, but many women fear its adverse effects, particularly the increased risk of breast cancer from continued estrogen use (the well-demonstrated increased risk of endometrial cancer is prevented by combining the estrogen with a progestin) and do not like the persistence of menstrual bleeding that often accompanies this form of therapy.
+Raloxifene shares some of the beneficial effects of estrogen on bone with-out increasing the risk of breast or endometrial cancer (it may actually reduce the risk of breast cancer).
+It is at least as effective as the potent bisphosphonates in inhibiting bone resorption and has been approved for treatment of postmenopausal osteoporosis and some cancers (prostate and breast).
+However, concern that estrogen increases the risk of breast cancer and fails to reduce or may actually increase the development of heart disease has reduced enthusiasm for this form of therapy, at least in older individuals.
+As previously noted, estrogen-like SERMs (selective estrogen receptor modulators, Chapter 40) have been developed that prevent the increased risk of breast and uterine cancer associated with estrogen
+
+Vitamin D, PTH, Sr2+, anti-sclerostin 40
+
+Estrogen, denosumab, calcitonin, or bisphosphonate
+
+FIGURE 42–5 Typical changes in bone mineral density with time after the onset of menopause, with and without treatment.
+Like tamoxifen, raloxifene reduces the risk of breast cancer.
+Penicillin is also excreted into sputum and breast milk to levels 3–15% of those in the serum.
+Tetracyclines cross the placenta and are also excreted in breast milk.
+The incidence of mammary adenocarcinoma was increased in female rats receiving famciclovir for 2 years.
+The guanosine analog penciclovir, the active metabolite of famciclovir, is available for topical use.
+Penciclovir cream (1%) shortened the median duration of recurrent herpes labialis by ~17 hours compared to placebo when applied within 1 hour of the onset of prodromal symptoms and continued every 2 hours during waking hours for 4 days.
+Adverse effects are uncommon, other than application site reactions in ~1%.
+Cidofovir is mutagenic, gonadotoxic, and embryotoxic, and causes hypospermia and mammary adenocarcinomas in animals.
+Brincidofovir is a nucleoside agent with activity against HSV, CMV, adenovirus, BK virus, and poxvirus.
+A syndrome of redistribution and accumulation of body fat that results in central obesity, dorsocervical fat enlargement (buffalo hump), peripheral and facial wasting, breast enlargement, and a cushingoid appearance has been observed, least commonly with atazanavir.
+Daclatasvir is an inhibitor of P-glycoprotein transporter (P-gp), organic anion transporting polypeptide (OATP) 1B1 and 1B3, and breast cancer resistance protein (BCRP).
+Exposure to ionizing radiation has been well documented as a significant risk factor for a number of cancers, including acute leukemias, thyroid cancer, breast cancer, lung cancer, soft tissue sarcoma, and basal cell and squamous cell skin cancers.
+Chemical carcinogens (particularly those in tobacco smoke) as well as azo dyes, aflatoxins, asbestos, benzene, and radon all have been well documented as leading to a wide range of human cancers.
+ABVD Doxorubicin (Adriamycin, hydroxydaunorubicin), bleomycin, vinblastine, dacarbazine
+
+CHOP Cyclophosphamide, doxorubicin (Adriamycin, hydroxydaunorubicin), vincristine (Oncovin), prednisone
+
+CMF Cyclophosphamide, methotrexate, fluorouracil
+
+COP Cyclophosphamide, vincristine (Oncovin), prednisone
+
+FAC 5-Fluorouracil, doxorubicin (Adriamycin, hydroxydaunorubicin), cyclophosphamide
+
+FEC 5-Fluorouracil, epirubicin, cyclophosphamide
+
+FOLFIRI 5-Fluorouracil, leucovorin, irinotecan
+
+FOLFOX 5-Fluorouracil, leucovorin, oxaliplatin
+
+MP Melphalan, prednisone
+
+MOPP Mechlorethamine, vincristine (Oncovin), procarbazine, prednisone
+
+PCV Procarbazine, lomustine, vincristine
+
+PEB Cisplatin (platinum), etoposide, bleomycin
+
+VAD Vincristine, doxorubicin (Adriamycin, hydroxydaunorubicin), dexamethasone
+
+XELOX Capecitabine, oxaliplatin
+
+Several viruses have been implicated in the etiology of various human cancers.
+Of note, p53 is mutated in up to 50% of all human solid tumors, including liver, breast, colon, lung, cervix, bladder, prostate, and skin.
+With present methods of treatment, when the tumor remains localized at the time of diagnosis, about one-third of patients are cured with local treatment strategies, such as surgery or radiotherapy.
+At present, neoadjuvant therapy is most often administered in the treatment of anal cancer, bladder cancer, breast cancer, gastroesophageal cancer, laryngeal cancer, locally advanced non-small cell lung cancer (NSCLC), osteogenic sarcoma, and locally advanced rectal cancer.
+For diseases such as anal cancer, gastroesophageal cancer, laryngeal cancer, NSCLC, and rectal cancer, optimal clinical benefit is derived when chemotherapy is administered with radiation therapy either concurrently or sequentially.
+The goal of the neoadjuvant approach is to reduce the size of the primary tumor so that surgical resection can be made easier and more effective.
+Adjuvant chemotherapy is effective in prolonging both disease-free survival (DFS) and overall survival (OS) in patients with breast cancer, colon cancer, gastric cancer, NSCLC, Wilms’ tumor, anaplastic astrocytoma, and osteogenic sarcoma.
+Finally, the antihormonal agents tamoxifen, anastrozole, and letrozole are effective in the adjuvant therapy of postmenopausal women with early-stage breast cancer whose breast tumors express the estrogen receptor (see Chapter 40 for additional details).
+A positive relationship between dose intensity and clinical efficacy has been documented in several solid tumors, including advanced ovarian, breast, lung, and colon cancers, as well as in hematologic malignancies, such as the lymphomas.
+Each of these strategies is presently being applied to the treatment of a wide range of solid cancers, including breast, colorectal, and NSCLC, and in general, such dose-intense regimens have significantly improved clinical outcomes.
+A fundamental problem in cancer chemotherapy is the development of cellular drug resistance.
+Primary or inherent resistance refers to drug resistance in the absence of prior exposure to available standard agents.
+Thiotepa and busulfan are used to treat breast and ovarian cancer, and chronic myeloid leukemia, respectively.
+The major nitrosoureas are carmustine (BCNU) and lomustine (CCNU).
+Mechanism of Action
+
+As a class, the alkylating agents exert their cytotoxic effects via transfer of their alkyl groups to various cellular constituents.
+Alkylation of DNA within the nucleus probably represents the major interaction leading to cell death.
+However, these drugs react chemically with sulfhydryl, amino, hydroxyl, carboxyl, and phosphate groups of other cellular nucleophiles as well.
+The general mechanism of action of these drugs involves intramolecular cyclization to form an ethyleneimonium ion that may directly or through formation of a carbonium ion transfer an alkyl group to a cellular constituent.
+In addition to alkylation, a secondary mechanism that occurs with nitrosoureas involves carbamoylation of lysine residues of proteins through formation of isocyanates.
+The major site of alkylation within DNA is the N7 position of guanine; however, other bases are also alkylated albeit to lesser degrees, including N1 and N3 of adenine, N3 of cytosine, and O6 of guanine, as well as phosphate atoms and proteins associated with DNA.
+These interactions can occur on a single strand or on both strands of DNA through cross-linking, as most major alkylating agents are bifunctional, with two reactive groups.
+Alkylation of guanine can result in miscoding through abnormal base pairing with thymine or in depurination by excision of guanine residues.
+FIGURE 54–3 Structures of major classes of alkylating agents.
+This agent is approved for use in chronic lymphocytic leukemia, with activity also observed in Hodgkin’s and non-Hodgkin’s lymphoma, multiple myeloma, and breast cancer.
+The main dose-limiting toxicities include myelosuppression and mild nausea and vomiting.
+Drug Mechanism of Action Clinical Applications Toxicity
+
+Capecitabine Inhibits TS; incorporation of FUTP into RNA Breast cancer, colorectal can-Diarrhea, hand-foot syndrome, resulting in alteration in RNA processing; cer, gastroesophageal cancer, myelosuppression, nausea and incorporation of FdUTP into DNA resulting hepatocellular cancer, pancreatic vomiting in inhibition of DNA synthesis and function cancer 5-Fluorouracil Inhibits TS; incorporation of FUTP into RNA Colorectal cancer, anal cancer, breast Nausea, mucositis, diarrhea, bone resulting in alteration in RNA processing; cancer, gastroesophageal cancer, marrow depression, neurotoxicity incorporation of FdUTP into DNA resulting head and neck cancer, hepatocellular in inhibition of DNA synthesis and function cancer
+
+Methotrexate Inhibits DHFR; inhibits TS; inhibits de novo Breast cancer, head and neck cancer, Mucositis, diarrhea, myelosup purine nucleotide synthesis osteogenic sarcoma, primary central pression with neutropenia and nervous system lymphoma, non-thrombocytopenia Hodgkin’s lymphoma, bladder cancer, choriocarcinoma
+
+Pemetrexed Inhibits TS, DHFR, and purine nucleotide Mesothelioma, non-small cell lung Myelosuppression, skin rash, synthesis cancer mucositis, diarrhea, fatigue, hand-foot syndrome
+
+Cytarabine Inhibits DNA chain elongation, DNA synthesis and repair; inhibits ribonucleotide reductase with reduced formation of dNTPs; incorporation of cytarabine triphosphate into DNA
+
+Gemcitabine Inhibits DNA synthesis and repair; inhibits ribonucleotide reductase with reduced formation of dNTPs; incorporation of gemcitabine triphosphate into DNA resulting in inhibition of DNA synthesis and function
+
+Fludarabine Inhibits DNA synthesis and repair; inhibits ribonucleotide reductase; incorporation of fludarabine triphosphate into DNA; induction of apoptosis AML, ALL, CML in blast crisis
+
+Pancreatic cancer, bladder cancer, breast cancer, non-small cell lung cancer, ovarian cancer, non-Hodgkin’s lymphoma, soft tissue sarcoma
+
+Non-Hodgkin’s lymphoma, CLL Nausea and vomiting, myelosuppression with neutropenia and thrombocytopenia, cerebellar ataxia
+
+Nausea, vomiting, diarrhea, myelosuppression
+
+Myelosuppression, immunosuppression, nausea and vomiting, fever, myalgias, arthralgias
+
+Cladribine Inhibits DNA synthesis and repair; inhibits Hairy cell leukemia, CLL, Myelosuppression, nauribonucleotide reductase; incorporation of non-Hodgkin’s lymphoma sea and vomiting, and cladribine triphosphate into DNA; induction immunosuppression of apoptosis 6-Mercaptopurine Inhibits de novo purine nucleotide synthe-AML Myelosuppression, immunosup(6-MP) sis; incorporation of triphosphate into RNA; pression, and hepatotoxicity incorporation of triphosphate into DNA 6-Thioguanine Same as 6-MP ALL, AML Same as 6-MP
+
+ALL, acute lymphoblastic leukemia; AML, acute myelogenous leukemia; CLL, chronic lymphocytic leukemia; CML, chronic myelogenous leukemia; DHFR, dihydrofolate reductase; dNTP, deoxyribonucleotide triphosphate; FdUTP, 5-fluorodeoxyuridine-5′-triphosphate; FUTP, 5-fluorouridine-5′-triphosphate; TS, thymidylate synthase.
+transported into the cell via the reduced folate carrier and requires activation by FPGS to yield higher polyglutamate forms.
+While this agent targets DHFR and enzymes involved in de novo purine nucleotide biosynthesis, its main mechanism of action is inhibition of thymidylate synthase (TS).
+Pemetrexed is currently approved for use in combination with cisplatin in the treatment of mesothelioma, as a single agent in the second-line therapy of NSCLC, in combination with cisplatin for the first-line treatment of NSCLC, and most recently, as maintenance therapy in patients with NSCLC whose disease has not progressed after four cycles of platinum-based chemotherapy.
+It also has activity against a wide range of solid tumors, including cancers of the breast, stomach, pancreas, esophagus, liver, head and neck, and anus.
+The expression of thymidine phosphorylase has been shown to be significantly higher in a broad range of solid tumors than in corresponding normal tissue, particularly in breast cancer and colorectal cancer (CRC).
+Capecitabine is used in the treatment of metastatic breast cancer either as a single agent or in combination with other anti-cancer agents, including docetaxel, paclitaxel, lapatinib, ixabepilone, and trastuzumab.
+It has clinical activity in the lized by the liver P450 system, and the majority of the drug treatment of Hodgkin’s and non-Hodgkin’s lymphomas, breast is excreted in feces via the hepatobiliary system.
+As such, dose cancer, and germ cell cancer.
+Drug Mechanism of Action Clinical Applications Acute Toxicity Delayed Toxicity
+
+Bleomycin Oxygen free radicals bind Hodgkin’s and non-Hodgkin’s Allergic reactions, Skin toxicity, pulmoto DNA causing singleand lymphoma, germ cell cancer, head fever, hypotension nary fibrosis, mucositis, double-strand DNA breaks and neck cancer alopecia
+
+Daunorubicin Oxygen free radicals bind AML, ALL Nausea and vomit-Cardiotoxicity (see to DNA causing singleand ing, fever, red urine text), alopecia, double-strand DNA breaks;
+
+Doxorubicin Oxygen free radicals bind to DNA causing singleand double-strand DNA breaks; inhibits topoisomerase II; intercalates into DNA
+
+Etoposide Inhibits topoisomerase II Breast cancer, non-small cell lung Hypersensitivity Neurotoxicity, fluid retencancer, prostate cancer, gastric cancer, tion, myelosuppression head and neck cancer, ovarian cancer,
+
+Breast cancer, Hodgkin’s and non-Hodg-Nausea, red urine Cardiotoxicity (see text), kin’s lymphoma, soft tissue sarcoma, (not hematuria) alopecia, myelosuppresovarian cancer, non-small cell and small sion, stomatitis cell lung cancer, thyroid cancer, Wilms’ tumor, neuroblastoma
+
+ALL, acute lymphoblastic leukemia; AML, acute myelogenous leukemia; CML, chronic myelogenous leukemia.
+Vincristine is another alkaloid derivative of Vinca rosea and is closely related in structure to vinblastine.
+Its mechanism of action, mechanism of resistance, and clinical pharmacology are identical to those of vinblastine.
+Despite these similarities to vinblastine, vincristine has a strikingly different spectrum of clinical activity and safety profile, which results, in large part, from its higher affinity for axonal microtubules.
+This agent has activity in NSCLC, breast cancer, and ovarian cancer.
+Paclitaxel has significant activity in a broad range of solid tumors, including ovarian, advanced breast, NSCLC and small cell lung cancer (SCLC), head and neck, esophageal, prostate, and bladder cancers, as well as AIDS-related Kaposi’s sarcoma.
+An albumin-bound paclitaxel nanoparticle formulation (Abraxane) is approved for several solid tumors, including breast cancer, pancreatic cancer, and non-small cell lung cancer.
+In contrast to paclitaxel, this nanoparticle formulation is not associated with hypersensitivity reactions, and premedication to prevent such reactions is not required.
+It is approved for use as second-line therapy in advanced breast cancer and NSCLC, and it also has major activity in head and neck cancer, small cell lung cancer, gastric cancer, advanced platinum-refractory ovarian cancer, and bladder cancer.
+Its major toxicities are listed in Table 54–4.
+Cabazitaxel is a semisynthetic taxane and its mechanism of action, metabolism, and elimination are identical to those of the other taxanes.
+However, unlike other taxanes, cabazitaxel is a poor substrate for the multidrug resistance P-glycoprotein efflux pump and may, therefore, be useful for treating multidrug-resistant tumors.
+This agent is presently approved for metastatic breast cancer in combination with the oral fluoropyrimidine capecitabine or as monotherapy.
+Of note, this agent continues to have activity in drug-resistant tumors that overexpress P-glycoprotein or tubulin mutations.
+It is presently approved for the treatment of patients with metastatic breast cancer.
+Etoposide is a semisynthetic derivative of podophyllotoxin, which is extracted from the mayapple root (Podophyllum peltatum).
+Intravenous and oral formulations of etoposide are approved for clinical use in the USA.
+Oral bioavailability is about 50%, requiring oral dosage to be twice that of intravenous dosage.
+Doxorubicin is one of the most important anti-cancer drugs in clinical practice, with major clinical activity in cancers of the breast, endometrium, ovary, testicle, thyroid, stomach, bladder, liver, and lung; in soft tissue sarcomas; and in several childhood cancers, including neuroblastoma, Ewing’s sarcoma, osteosarcoma, and rhabdomyosarcoma.
+It was initially approved for use as a component of adjuvant therapy in early-stage, node-positive breast cancer but is also used in the treatment of metastatic breast cancer and gastroesophageal cancer.
+Mitoxantrone (dihydroxyanthracenedione) is an anthracene compound whose structure resembles the anthracycline ring.
+It binds to DNA to produce strand breakage and inhibits both DNA and RNA synthesis.
+It is also indicated in breast cancer and in pediatric and adult acute myeloid leukemias.
+Myelosuppression with leukopenia is the dose-limiting toxicity, and mild nausea and vomiting, mucositis, and alopecia also occur.
+In addition, treatment with the iron-chelating agent dexrazoxane (ICRF-187) is currently approved to prevent or reduce anthracycline-induced cardiotoxicity in women with metastatic breast cancer who have received a total cumulative dose of doxorubicin of 300 mg/m2.
+Bevacizumab is FDA approved as a first-line treatment for metastatic colorectal cancer in combination with any intravenous fluoropyrimidinecontaining regimen and is now also approved in combination with chemotherapy for metastatic NSCLC and breast cancer.
+The management of primary breast cancer has undergone a remarkable evolution as a result of major efforts at early diagnosis (through encouragement of self-examination as well as through the use of cancer detection centers) and the implementation of combined modality approaches incorporating systemic chemotherapy as an adjuvant to surgery and radiation therapy.
+Each of these chemotherapy regimens has benefited women with stage II breast cancer with one to three involved lymph nodes.
+Women with four or more involved nodes have had limited benefit thus far from adjuvant chemotherapy.
+The results from three randomized clinical trials clearly show that the addition of trastuzumab, a monoclonal antibody directed against the HER-2/neu receptor, to anthracyclineand taxane-containing adjuvant chemotherapy benefits women with HER-2-overexpressing breast cancer with respect to disease-free and overall survival.
+Breast cancer was the first neoplasm shown to be responsive to hormonal manipulation.
+Tamoxifen is beneficial in postmenopausal women when used alone or in combination with cytotoxic chemotherapy.
+Results from several randomized trials for breast cancer have established that adjuvant chemotherapy for premenopausal women and adjuvant tamoxifen for postmenopausal women are of benefit to women with stage I (node-negative) breast cancer.
+The approach to women with advanced breast cancer remains a major challenge, as current treatment options are only palliative.
+Breast cancers expressing estrogen receptors (ER) or progesterone receptors (PR) retain the intrinsic hormonal sensitivities of the normal breast—including the growth-stimulatory response to ovarian, adrenal, and pituitary hormones.
+Patients who show improvement with hormonal ablative procedures also respond to the addition of tamoxifen.
+The aromatase inhibitors anastrozole and letrozole are now approved as first-line therapy in women with advanced breast cancer whose tumors are hormone receptor–positive.
+In addition, these agents and exemestane are approved as second-line therapy following treatment with tamoxifen.
+For the 25–30% of breast cancer patients whose tumors express the HER-2/neu cell surface receptor, trastuzumab, is available for therapeutic use alone or in combination with cytotoxic chemotherapy.
+Other agents that target HER-2/neu signaling include pertuzumab, ado-trastuzumab emtansine, and the small molecule lapatinib.
+This drug is used in combination with trastuzumab and docetaxel for HER2-positive metastatic breast cancer in patients who have not previously received anti-HER chemotherapy for metastatic disease.
+Ado-trastuzumab emtansine is an antibody-drug conjugate composed of trastuzumab and the small molecule microtubule inhibitor DM1; it is approved for women with HER2-positive metastatic breast cancer who have received prior therapy with trastuzumab and taxane-based chemotherapy.
+Finally, lapatinib is a small molecule inhibitor of the tyrosine kinases associated with EGFR (ErbB1) and HER2 (ErbB2), resulting in inhibition of downstream signaling.
+This agent is used in combination with the oral fluoropyrimidine capecitabine for metastatic breast cancer whose tumors overexpress HER2 and who have received prior therapy with an anthracycline, a taxane, and trastuzumab.
+About 50–60% of patients with metastatic disease respond to initial chemotherapy.
+A broad range of anti-cancer agents have activity in this disease, including the anthracyclines (doxorubicin, mitoxantrone, and epirubicin) and the taxanes (docetaxel, paclitaxel, and albumin-bound paclitaxel), along with the microtubule inhibitor ixabepilone, navelbine, capecitabine, gemcitabine, cyclophosphamide, methotrexate, and cisplatin.
+The anthracyclines and the taxanes are two of the most active classes of cytotoxic drugs.
+Combination chemotherapy has been found to induce higher and more durable remissions in up to 50–80% of patients, and anthracycline-containing regimens are now considered the standard of care in first-line therapy.
+With most combination regimens, partial remissions have a median duration of about 10 months and complete remissions have a duration of about 15 months.
+Unfortunately, only 10–20% of patients achieve complete remissions with any of these regimens, and as noted, complete remissions are usually not long-lasting.
+AML develops in up to 15% of patients with Hodgkin’s lymphoma who have received radiotherapy plus MOPP chemotherapy and in patients with multiple myeloma, ovarian carcinoma, or breast carcinoma treated with melphalan.
+Harris JR et al: Diseases of the Breast, 4th ed.
+Lippincott Williams & Wilkins, 2009.
+Hoppe R et al: Textbook of Radiation Oncology, 3rd ed.
+Elsevier, 2010.
+It is approved for the treatment of metastatic or locally advanced HER-2/neu-positive breast cancer in combination with trastuzumab (see below) and docetaxel as neoadjuvant therapy.
+Trastuzumab is approved for the treatment of HER-2/neu-positive tumors in patients with breast cancer and patients with metastatic gastric or gastroesophageal junction adenocarcinoma.
+As a single agent it induces remission in 15–20% of breast cancer patients; in combination with chemotherapy, it increases response rates and duration as well as 1-year survival.
+Trastuzumab is under investigation for other tumors that express HER-2/neu (see Chapter 54).
+Patients should be monitored for potential cardiomyopathy while taking this drug.
+Ado-trastuzumab emtansine is approved for patients with HER-2/neu-positive breast cancer who have previously received trastuzumab and a taxane separately or in combination, and whose disease recurred or progressed during prior treatment.
+Toxicities are identical to trastuzumab alone and also include hepatotoxicity due to emtansine.
+The results of a case-control study conducted to investigate the relation between dichlorodiphenyldichloroethylene (DDE, the primary metabolite of DDT) and DDT breast adipose tissue levels and breast cancer risk did not confirm a positive association.
+Epidemiologic studies have established increases in various cancers including melanoma, breast, pancreatic, and thyroid cancers.
+These findings and animal studies provided a sufficient basis for the IARC to classify some co-planar PCBs as class 1, carcinogenic to humans, in volume 100 of the IARC monographs.
+Introduction to Toxicology: Occupational & Environmental 1015
+
+A comprehensive EPA fact sheet on PCBs may be found at https:// www.epa.gov/pcbs.
+The polybrominated biphenyls (PBBs) and their ethers (PBDEs) share many of the toxic and environmentally damag ing persistent qualities of PCBs.
+They were introduced as fire retardants in the 1950s and have been used in massive quantities since that time.
+Several PFCs (but not perfluoro compounds derived from PFOA) have been found to act as proliferators of breast cancer cells.
+There are indications that breast and other reproductive cancers are increased in these patients.
+Fucic A et al: Environmental exposure to xenoestrogens and oestrogen related cancers: Reproductive system, breast, lung, kidney, pancreas, and brain.
+Environ Health 2012;11(Suppl 1):S8.
+Gawarammana IB, Buckley NA: Medical management of paraquat ingestion.
+Br J Clin Pharmacol 2011;72:745.
+Geusau A et al: Severe 2,3,7,8-tetrachlorodibenzo-p-dioxin (TCDD) intoxication: Clinical and laboratory effects.
+Environ Health Perspect 2001;109:865.
+Gosselin RE, Smith RP, Hodge HC: Clinical Toxicology of Commercial Products, 5th ed.
+Williams & Wilkins, 1984.
+Goyal P, Mishra D, Kumar A: Vehicular emission inventory of criteria pollutants in Delhi.
+Springerplus 2013;2:216.
+Maras M et al: Estrogen-like properties of fluorotelemer alcohols as revealed by mcg-7 breast cancer cell proliferation.
+Environ Health Perspect 2006;114:100.
+Mrema EJ et al: Persistent organochlorinated pesticides and mechanisms of their toxicity.
+Toxicology 2013;307:74.
+Nowack B et al: Analysis of the occupational, consumer and environmental exposure to engineered nanomaterials used in 10 technology sectors.
+Nanotoxicology 2013;7:1152.
+Rappaport SM et al: Human benzene metabolism following occupational and environmental exposures.
+Chem Biol Interact 2010;184:189.
+Raub JA et al: Carbon monoxide poisoning—a public health perspective.
+Toxicology 2000;145:1.
+St Hilaire S et al: Estrogen receptor positive breast cancers and their association with environmental factors.
+Int J Health Geogr 2011;10:10.
+Approximately 70% of the lead that is eliminated appears in the urine, with lesser amounts excreted through the bile, skin, hair, nails, sweat, and breast milk.
+The fraction not undergoing prompt excretion, approximately half of the absorbed lead, may be incorporated into the skeleton, the repository of more than 90% of the body lead burden in most adults.
+Maternal Drug Actions
+
+The effects of drugs on the reproductive tissues (breast, uterus, etc) of the pregnant woman are sometimes altered by the endocrine environment appropriate for the stage of pregnancy.
+Neonates are also more sensitive to the central depressant effects of opioids than are older children and adults, necessitating extra caution when they are exposed to some narcotics (eg, codeine) through breast milk.
+remember that, compared with breast-feeding, formula feeding is associated with higher infant morbidity and mortality in all Despite the fact that most drugs are excreted into breast milk in socioeconomic groups.
+amounts too small to adversely affect neonatal health, thousands Most drugs administered to lactating women are detectable in of women taking medications do not breast-feed because of breast milk.
+Unfortu-breast milk is usually low (Table 59–5).
+Therefore, the total amount nately, physicians often contribute to this bias.
+It is important to the infant would receive in a day is substantially less than what
+
+TABLE 59–5 Drugs often used during lactation and possible effects on the nursing infant.
+would be considered a “therapeutic dose.” If the nursing mother must take medications and the drug is a relatively safe one, she should optimally take it 30–60 minutes after nursing and 3–4 hours before the next feeding.
+In some cases this may allow time for drugs to be partially cleared from the mother’s blood, and the concentrations in breast milk will be relatively low.
+Most antibiotics taken by nursing mothers can be detected in breast milk.
+Tetracycline concentrations in breast milk are approximately 70% of maternal serum concentrations and present a risk of permanent tooth staining in the infant.
+Isoniazid rapidly reaches equilibrium between breast milk and maternal blood.
+The concentrations achieved in breast milk are high enough so that signs of pyridoxine deficiency may occur in the infant if the mother is not given pyridoxine supplements.
+Most sedatives and hypnotics achieve concentrations in breast milk sufficient to produce a pharmacologic effect in some infants.
+Barbiturates taken in hypnotic doses by the mother can produce lethargy, sedation, and poor suck reflexes in the infant.
+Chloral hydrate can produce sedation if the infant is fed at peak milk concentrations.
+Diazepam can have a sedative effect on the nursing infant, but, most importantly, its long half-life can result in significant drug accumulation.
+Opioids such as heroin, methadone, and morphine enter breast milk in quantities potentially sufficient to prolong the state of neonatal narcotic dependence if the drug was taken chronically by the mother during pregnancy.
+If conditions are well controlled and there is a good relationship between the mother and the physician, an infant could be breast-fed while the mother is taking methadone.
+She should not, however, stop taking the drug abruptly; the infant can be tapered off the methadone as the mother’s dose is tapered.
+The infant should be watched for signs of narcotic withdrawal.
+Although codeine has been believed to be safe, a case of neonatal death from opioid toxicity revealed that the mother was an ultra rapid metabolizer of cytochrome 2D6 substrates, producing substantially higher amounts of morphine.
+Hence, polymorphism in maternal drug metabolism may affect neonatal exposure and safety.
+A subsequent case-control study has shown that this situation is not rare.
+The FDA has published a warning to lactating mothers to exert extra caution while using painkillers containing codeine.
+This can explain sedation in breast-fed neonates even when there is no genetic variability in CYP2D6.
+Minimal use of alcohol by the mother has not been reported to harm nursing infants.
+Excessive amounts of alcohol, however, can produce alcohol effects in the infant.
+Nicotine concentrations in the breast milk of smoking mothers are low and do not produce effects in the infant.
+Very small amounts of caffeine are excreted in the breast milk of coffee-drinking mothers.
+Lithium enters breast milk in concentrations equal to those in maternal serum.
+Breast-feeding is contraindicated after large doses and should be withheld for days to weeks after small doses.
+Similarly, breastfeeding should be avoided in mothers receiving cancer chemotherapy or being treated with cytotoxic or immunomodulating agents for collagen diseases such as lupus erythematosus or after organ transplantation.
+Because of differences in pharmacokinetics in infants and children, simple proportionate reduction in the adult dose may not be adequate to determine a safe and effective pediatric dose.
+The most reliable pediatric dose information is usually that provided by the manufacturer in the package insert.
+However, such information is not available for the majority of products, even when studies have been published in the medical literature, reflecting the reluctance of manufacturers to label their products for children.
+Recently, the FDA has moved toward more explicit expectations that manufacturers test their new products in infants and children.
+Still, most drugs in the common formularies, eg, Physicians’ Desk Reference, are not specifically approved for children, in part because manufacturers often lack the economic incentive to evaluate drugs for use in the pediatric market.
+Most drugs approved for use in children have recommended pediatric doses, generally stated as milligrams per kilogram or per pound.
+In the absence of explicit pediatric dose recommendations, an approximation can be made by any of several methods based on age, weight, or surface area.
+These rules are not precise and should not be used if the manufacturer provides a pediatric dose.
+When pediatric doses are calculated (either from one of the methods set forth below or from a manufacturer’s dose), the pediatric dose should never exceed the adult dose.
+The current epidemic proportions of childhood obesity calls for a fresh and careful look at pediatric drug dosages.
+Studies in adults indicate that dosing based on per-kilogram body weight may constitute overdosing, because in obese subjects, drugs are distributed based on lean body weight.
+Surface Area, Age, & Weight
+
+Calculations of dosage based on age or weight (see below) are conservative and tend to underestimate the required dose.
+Doses based on surface area (Table 59–6) are more likely to be adequate.
+Age (Young’s rule):
+
+Weight (somewhat more precise is Clark’s rule):
+
+TABLE 59–6 Determination of drug dosage from surface area.1 1For example, if adult dose is 1 mg/kg, dose for 3-month-old infant would be 0.18 mg/kg or 1.1 mg total.
+Reproduced, with permission, from Silver HK, Kempe CH, Bruyn HB: Handbook of Pediatrics, 14th ed.
+Originally published by Lange Medical Publications.
+© 1983 by the McGraw-Hill Companies, Inc.
+Despite these approximations, only by conducting studies in children can safe and effective doses for a given age group and condition be determined.
+Briggs GG, Freeman RK, Yaffe SJ: Drugs in Pregnancy and Lactation: A Reference Guide to Fetal and Neonatal Risk, 10th ed.
+Wolters Kluwer/Lippincott Williams & Wilkins, 2015.
+de Wildt SN et al: Ontogeny of midazolam glucuronidation in preterm infants.
+Eur J Clin Pharmacol 2010;66:165.
+Ito S: Drug therapy for breast feeding women.
+N Engl J Med 2000;343:118.
+Madadi P et al: Pharmacogenetics of neonatal opioid toxicity following maternal use of codeine during breastfeeding: A case control study.
+Clin Pharmacol Ther 2009;85:31.
+Namouz-Haddad S, Koren G: Fetal pharmacotherapy 2: Fetal arrhythmia.
+J Obstet Gynaecol Can 2013;35:1023.
+Pauwels S, Allegaert K: Therapeutic drug monitoring in neonates.
+Arch Dis Child 2016;101:377.
+Peled N et al: Gastric-outlet obstruction induced by prostaglandin therapy in neonates.
+N Engl J Med 1992;327:505.
+SickKids Drug Handbook and Formulary 2015/2016.
+The Hospital for Sick Children, Toronto.
+Tetelbaum M et al: Back to basics: Understanding drugs in children: Pharmacokinetic maturation.
+Pediatr Rev 2005;26:321.
+Van Lingen RA et al: The effects of analgesia in the vulnerable infant during the perinatal period.
+Clin Perinatol 2002;29:511.
+Special Aspects of Geriatric Pharmacology
+
+Bertram G.
+The H2 antagonists are secreted into breast milk and may therefore affect nursing infants.
+Adverse effects include: heavier menstrual bleeding, nausea, lower abdominal pain, fatigue, headache, dizziness, and breast tenderness.
+.Antihistamine
+
+Uses temporarily relieves these symptoms due to hay fever or other upper respiratory allergies: Sneezing
+
+Runny nose Itchy, watery eyes Itchy throat
+
+A breathing problem such as emphysema or chronic bronchitis Trouble urinating due to an enlarged prostate gland
+
+Ask a doctor or pharmacist before use if you are taking tranquilizers or sedatives
+
+Avoid alcoholic drinks Alcohol, sedatives, and tranquilizers may increase drowsiness Be careful when driving a motor vehicle or operating machinery Excitability may occur, especially in children
+
+If pregnant or breast-feeding, ask a health professional before use.
+Keep out of reach of children.
+In case of overdose, get medical help or contact a Poison Control Center right away.
+Inactive ingredients D&C yellow no.
+Antineoplastic effects—In rodent studies, garlic inhibits procarcinogens for colon, esophageal, lung, breast, and stomach cancer, possibly by detoxification of carcinogens and reduced carcinogen activation.
+Inhibition of cell growth and proliferation by inducing a G1 cell cycle arrest has also been claimed in cultured human breast and prostate cancer cell lines.
+As such, it is possible that it could have an effect on human breast milk production.
+Clinical trial data are lacking, however, for this indication, as are safety data on nursing mothers and infants.
+Until further data become available, milk thistle should not be used for this indication.

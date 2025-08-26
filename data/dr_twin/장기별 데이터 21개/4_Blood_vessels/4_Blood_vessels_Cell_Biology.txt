@@ -1,0 +1,304 @@
+We saw in Chapter 6 that a random sequence of nucleotides, read in frame, will
+
+PANeL 8–1: DNA Sequencing Methods
+
+OOCH25˜OH3˜3˜3˜OH allows strand extension at 3˜ end normal deoxyribonucleoside triphosphate (dNTP) OOCH25˜3˜ H prevents strand extension at 3˜end chain-terminating dideoxyribonucleoside triphosphate (ddNTP) basebase PPP PPP ATGTCAGTCCAG  3˜RESULT TACAGTCAGGTC  5˜GCAT ATG GCAT ATGTCAG GCAT ATGTCAGTCCAG G sequence of DNA primer sequence read from gel 3˜  CGTATACAGTCAGGTC  5˜3˜  CGTATACAGTCAGGTC  5˜5˜  GCAT  3˜GCAT A GCAT ATGTCA GCAT ATGTCAGTCCA GCAT AT GCAT ATGT GCAT ATGTCAGT GCAT ATGTC GCAT ATGTCAGTC GCAT ATGTCAGTCC A T C G A C C T G A C T G T A A T C G 3˜5˜ADD LABELED DNA PRIMER single-stranded DNA fragment to be sequenced T T T TTT T T T T A A A A AA AA GG GGG GG CC C C C CC C CADD DNA POLYMERASE AND DIVIDE INTO 4 SEPARATE TUBES ADD EXCESS AMOUNTS OF NORMAL dNTPs sequence of original DNA strand ADD SMALL AMOUNT OF ONE CHAIN-TERMINATING ddNTP TO EACH TUBE TT C T A T AG T G T C A CC T AAATA G C TT GG C G T AATC A T GG T(B) (A) GCATATG GCATA GCATATGT GCATAT GCATATGTC mixture of DNA products, each containing a chain-terminating ddNTP labeled with a different fuorescent marker PRODUCTS LOADED ONTO CAPILLARY GEL electrophoresis size-separated products are read in sequence Dideoxy sequencing, or Sanger sequencing (named after the scientist who invented it), uses DNA polymerase, along with special chain-terminating nucleotides called dideoxyribonucleoside triphosphates (left), to make partial copies of the DNA fragment to be sequenced.
+These ddNTPs are derivatives of the normal deoxyribonucleoside triphosphates that lack the 3˜ hydroxyl group.
+When incorporated into a growing DNA strand, they block further elongation of that strand.
+DNA SEQUENCING MANUAL DIDEOXY SEQUENCING AUTOMATED DIDEOXY SEQUENCING To determine the complete sequence of a single-stranded fragment of DNA (gray), the DNA is frst hybridized with a short DNA primer (orange) that is labeled with a fuorescent dye or radioisotope.
+DNA polymerase and an excess of all four normal deoxyribonucleoside triphosphates (blue A, C, G, or T) are added to the primed DNA, which is then divided into four reaction tubes.
+Each of these tubes receives a small amount of a single chain-terminating dideoxyribonucleoside triphosphate (red A, C, G, or T).
+Because these will be incorporated only occasionally, each reaction produces a set of DNA copies that terminate at different points in the sequence.
+The products of these four reactions are separated by electrophoresis in four parallel lanes of a polyacrylamide gel (labeled here A, T, C, and G).
+In each lane, the bands represent fragments that have terminated at a given nucleotide but at different positions in the DNA.
+By reading off the bands in order, starting at the bottom of the gel and reading across all lanes, the DNA sequence of the newly synthesized strand can be determined (see Figure 8–25C).
+The sequence, which is given in the green arrow to the right of the gel, is complementary to the sequence of the original gray single-stranded DNA.
+Fully automated machines can run dideoxy sequencing reactions.
+(A) The automated method uses an excess amount of normal dNTPs plus a mixture of four different chain-terminating ddNTPs, each of which is labeled with a fuorescent tag of a different color.
+The reaction products are loaded onto a long, thin capillary gel and separated by electrophoresis.
+A camera (not shown) reads the color of each band as it moves through the gel and feeds the data to a computer that assembles the sequence.
+(B) A tiny part of the data from such an automated sequencing run.
+Each colored peak represents a nucleotide in the DNA sequence.
+5˜  GCAT 3˜  CGTA 479SEQUENCING WHOLE GENOMES Shotgun sequencing: To determine the nucleotide sequence of a whole genome, the genomic DNA is frst fragmented into small pieces and a genomic library is constructed, typically using plasmids and bacteria (see Figure 8–30).
+In shotgun sequencing, the nucleotide sequence of tens of thousands of individual clones is determined; the full genome sequence is then reconstructed by stitching together (in silico) the nucleotide sequence of each clone, using the overlaps between clones as a guide.
+The shotgun method works well for small genomes (such as those of viruses and bacteria) that lack repetitive DNA.
+SECOND-GENERATION SEQUENCING TECHNOLOGIES The dideoxy method made it possible to sequence the genomes of humans and most of the other organisms discussed in this book.
+But newer methods, developed since 2005, have made genome sequencing even more rapid—and very much cheaper.
+With these so-called second-generation sequencing methods, the cost of sequencing DNA has decreased dramatically.
+Not surprisingly, the number of genomes that have been sequenced has increased enormously.
+These rapid methods allow multiple genomes to be sequenced in parallel in a matter of weeks, enabling investigators to examine thousands of individual human genomes, catalog the variation in nucleotide sequences from people around the world, and uncover the mutations that increase the risk of various diseases, from cancer to autism.
+These methods have also made it possible to determine the genome sequence of extinct species, including Neanderthal man and the wooly mammoth.
+By sequencing genomes from many closely related species, they have also made it possible to understand the molecular basis of key evolutionary events in the tree of life, such as the “inventions” of multicellularity, vision, and language.
+The ability to rapidly sequence DNA has had major impacts on all branches of biology and medicine; it is almost impossible to imagine where we would be without it.
+BAC clones: Most plant and animal genomes are large (often over 109 nucleotide pairs) and contain extensive amounts of repetitive DNA spread throughout the genome.
+Because a nucleotide sequence of a fragment of repetitive DNA will “overlap” every instance of the repeated DNA, it is diffcult, if not impossible, to assemble the fragments into a unique order solely by the shotgun method.
+To circumvent this problem, the human genome was frst broken down into very large DNA fragments (each approximately 100,000 nucleotide pairs) and cloned into BACs (see p.
+469).
+The order of the BACs along a chromosome was determined by comparing the pattern of restriction enzyme cleavage sites in a given BAC clone with that of the whole genome.
+In this way, a given BAC clone can be mapped, say, to the left arm of human Chromosome 3.
+Once a collection of BAC clones was Thousands of genomes from individual humans have now been sequenced and it is not necessary to painstakingly reconstruct the order of DNA sequence “reads” each time; they are simply assembled using the order determined from the original human genome sequencing project.
+For this reason, resequencing, the term applied when the genome of a species is sequenced again (even though it may be from a different individual), is far easier than the original sequencing.
+sequence one strand of fragments GTTCAGCATTG------GCCATTAGTTCA---GCCATTAGTTCAGCATTG---original sequence reconstructed based on sequence overlap sequences of two fragments AA D B BA B C E C restriction pattern for individual BAC clones restriction map of one segment of human genome cleavage sites for restriction nucleases A, B, C, D, and E obtained that spanned the entire genome, each individual BAC was sequenced by the shotgun method.
+At the end, the sequences of all the BAC inserts were stitched together using the knowledge of the position of each BAC insert in the human genome.
+In all, approximately 30,000 BAC clones were sequenced to complete the human genome.
+random fragmentation multiple copies of genome 479
+
+ILLUMINA® SEQUENCING Several second-generation sequencing methods are now in wide use, and we will discuss two of the most common.
+Both rely on the construction of libraries of DNA fragments that represent—in toto—the DNA of the genome.
+Instead of using bacterial cells to generate these libraries, as we saw in Figure 8–30), they are made using PCR amplifcation of billions of DNA fragments, each attached to a solid support.
+The amplifcation is carried out so that the PCR-generated copies, instead of foating away in solution, remain bound in proximity to the original DNA fragment.
+This process generates clusters of DNA fragments, where each cluster contains about 1000 identical copies of a small bit of the genome.
+These clusters—a billion of which can ft in a single slide or plate—are then sequenced at the same time; that is, in parallel.
+One method, known as Illumina sequencing, is based on the dideoxy method described above, but it incorporates several innovations.
+Here, each nucleotide is attached to a removable fuorescent molecule (a different color for each of the four bases) as well as a special chain-terminating chemical adduct: instead of a 3’-OH group, as in conventional dideoxy sequencing, the nucleotides carry a chemical group that blocks elongation by DNA polymerase but which can be removed chemically.
+Sequencing is then carried out as follows: the four fuorescently labeled nucleotides along with DNA polymerase are added to billions of DNA clusters immobilized on a slide.
+Only the appropriate nucleotide (that is complementary to the next nucleotide in the template) is covalently incorporated at each cluster; the unincorporated nucleotides are washed away, and a high-resolution digital camera takes an image that registers which of the four nucleotides was added to the chain at each cluster.
+The fuorescent label and the 3˜-OH blocking group are then removed enzymatically, washed away, and the process is repeated many times.
+In this way, billions of sequencing reactions are carried out simultaneously.
+By keeping track of the color changes occuring at each cluster, the DNA sequence represented by each spot can be read.
+Although each individual sequence read is relatively short (approximately 200 nucleotides), the billions that are carried out simultaneously can produce several human genomes worth of sequence in about a day.
+Principle behind Illumina sequencing.
+This reaction is carried out stepwise, on billions of DNA clusters at once.
+The method relies on a color digital camera that rapidly scans all the DNA clusters after each round of modifed nucleotide incorporation.
+The DNA sequence of each cluster is then determined by the sequence of color changes it undergoes as the elongation reaction proceeds stepwise.
+Each round of modifed nucleotide incorporation, image acquisition, and removal of the 3˜block and the fuorescent group takes less than an hour.
+Each cluster on the slide contains many copies of different, random bits of a genome; in preparing the clusters, a DNA sequence (specifed by the experimenter) is joined to each copy in every cluster, and a primer complementary to this sequence is used to begin the elongation reaction by DNA polymerase.
+100 µm A slide showing individual clusters of PCR-generated DNA molecules.
+Each cluster carries about 1000 identical DNA molecules; the four colors are produced by incorporation of C, G, A, or T, each of which has a different color fuorophore.
+The image has been taken just after a fuorescent nucleotide has been incorporated into each growing DNA chain.
+(From Illumina Sequencing Overview, 2013.) PPP PP fuor 3˜ block 5˜3˜ block incorporation into growing chain by DNA polymerase P 5˜free 3˜ end P DNA template OH fuor removed block removed next cycle no fuor photo taken 480
+
+ION TORRENT™ SEQUENCING THE FUTURE OF DNA SEQUENCING Another widely used strategy for rapid DNA sequencing is called the ion torrent method.
+Here, a genome is fragmented, and the individual fragments are attached to microscopic beads.
+Using PCR, each DNA fragment is then amplifed so that copies of it eventually coat the bead to which it was initially attached.
+This process produces a library of billions of individual beads, each covered with identical copies of a particular DNA fragment.
+Like eggs in a carton, the beads are placed into individual wells on an array that can hold a billion beads in a square inch.
+Beginning with a primer, DNA synthesis is then initiated on each bead.
+A hydrogen ion (H+) is released (along with pyrophosphate) each time a nucleotide is incorporated into a growing DNA chain (see Figure 5–3), and the ion torrent method is based on this simple fact.
+Each of the four nucleotides is washed in, one at a time, over the array of beads; when a nucleotide is incorporated in the DNA of a given bead, the release of an H+ ion changes the pH, which is registered by a semiconductor chip placed beneath the array of wells.
+In this way, the DNA sequence on a given bead can be read from the pattern of pH changes observed as nucleotides are washed over them.
+Like a high-resolution sensor in a digital camera, the ion torrent semiconductor chip can register enormous amounts of information and can thus keep track of billions of parallel sequencing reactions.
+Using this technology it is currently possible, using a single chip, to determine the nucleotide sequences of several human genomes in just a few hours.
+PPP PP 5˜DNA template A OH OH H+ pH change detected volts 1 µm voltage-sensing chip well bead coated with DNA template A DNA sequencing by the ion torrent method.
+Beads, each coated with a DNA molecule that has been amplifed many times, are placed in wells along with primers and DNA polymerase.
+As nucleotides are sequentially washed over the beads, those incorporated by the polymerase cause a pH change.
+In the example shown, an A is incorporated; thus, the template must have a T in this position.
+As the four nucleotides are sequentially washed over the beads, the sequence of the DNA on each bead can be “read” by the pattern of pH fuctuations.
+Billions of beads are monitored at once by a voltage-sensitive semiconductor chip placed below the array of beads.
+Even newer, potentially faster, methods of sequencing DNA are being developed.
+Some of these “third-generation” technologies bypass the DNA amplifcation steps altogether and determine the sequence of single molecules of DNA.
+Such genome-wide association studies have been used to search for genes that predispose individuals to common diseases, including diabetes, coronary artery disease, rheumatoid arthritis, and even depression.
+For many of these conditions, the DNA polymorphisms identified increase the risk of disease only slightly.
+Moreover, environmental factors (diet, exercise, for example) play an important role in the onset and severity of the disease.
+Nonetheless, the identification of genes affected by these polymorphisms is leading to a mechanistic understanding of some of our most common disorders.
+Genomics Is Accelerating the Discovery of Rare Mutations That Predispose Us to Serious Disease
+
+The genetic variants that have thus far allowed us to identify some of the genes that increase our risk of disease are common ones.
+They arose long ago in our evolutionary past and are now present, in one form or another, in a substantial portion (1% or more) of the population.
+Such polymorphisms are thought to account
+
+Figure 8–51 Genes that affect the risk of developing a common disease can often be tracked down through linkage to SNPs.
+Here, the patterns of SNPs are compared between two sets of individuals—a set of healthy controls and a set affected by a particular common disease.
+A segment of a typical chromosome is shown.
+For most polymorphic sites in this segment, it is a random matter whether an individual has one SNP variant (red vertical bars) or another (blue vertical bars); this same randomness is seen both for the control group and for the affected individuals.
+However, in the part of the chromosome that is shaded in darker gray, a bias is seen: most normal individuals have the blue SNP variants, whereas most affected individuals have the red SNP variants.
+This suggests that this region contains, or is close to, a gene that is genetically linked to these red SNP variants and that predisposes individuals to the disease.
+Using carefully selected controls and thousands of affected individuals, this approach can help track down disease-related genes, even when they confer only a slight increase in the risk of developing the disease.
+for about 90% of the differences between one person’s genome and another’s.
+But when we try to tie these common variants to differences in disease susceptibility or other heritable traits, such as height, we find that they do not have as much predictive power as we had anticipated: thus, for example, most confer relatively small increases—less than twofold—in the risk of developing a common disease.
+In contrast to polymorphisms, rare DNA variants—those much less frequent in humans than SNPs—can have large effects on the risk of developing some common diseases.
+For example, a number of different loss-of-function mutations, each individually rare, have been found to increase greatly the predisposition to autism and schizophrenia.
+Many of these are de novo mutations, which arose spontaneously in the germ-line cells of one or the other parent.
+The fact that these mutations arise spontaneously with some frequency could help explain why these common disorders—each observed in about 1% of the population—remain with us, even though the affected individuals leave few or no descendants.
+These rare mutations may arise in any one of hundreds of different genes, which could explain much of the clinical variability of autism and schizophrenia.
+Because they are kept rare by natural selection, most such variants with a large effect on risk would be missed by genome-wide association studies.
+Now that DNA sequencing has become fast and inexpensive, the most efficient and cost-effective way to identify these rare, large-effect mutations is by sequencing the genomes of affected individuals, along with those of their parents and siblings as controls.
+Reverse Genetics Begins with a Known Gene and Determines Which Cell Processes Require Its Function
+
+As we have seen, classical genetics starts with a mutant phenotype (or, in the case of humans, a range of characteristics) and identifies the mutations, and consequently the genes, responsible for it.
+Recombinant DNA technology has made possible a different type of genetic approach, one that is used widely in a variety of genetically tractable species.
+Instead of beginning with a mutant organism and using it to identify a gene and its protein, an investigator can start with a particular gene and proceed to make mutations in it, creating mutant cells or organisms so as to analyze the gene’s function.
+Because this approach reverses the traditional direction of genetic discovery—proceeding from genes to mutations, rather than vice versa—it is commonly referred to as reverse genetics.
+And because the genome of the organism is deliberately altered in a particular way, this approach is also called genome engineering or genome editing.
+We shall see in this chapter that this approach can be scaled upward so that whole collections of organisms can be created, each of which has a different gene altered.
+There are several ways a gene of interest can be altered.
+In the simplest, the gene can simply be deleted from the genome, although in a diploid organism, this requires that both copies—one on each chromosome homolog—be deleted.
+Although somewhat counterintuitive, one of the best ways to discover the function of a gene is by observing the effects of not having it.
+Such “gene knockouts” are especially useful if the gene is not essential.
+Through reverse genetics, the gene in question (even if it is essential) can also be replaced by one that is expressed in the wrong tissue or at the wrong time in development; this type of manipulation often provides important clues to the gene’s normal function.
+For example, a gene of interest can be modified to be expressed at will by the experimenter (Figure 8–52).
+Finally, genes can also be engineered so that they are expressed normally in most cell types and tissues but deleted in certain cell types or tissues selected by the experimenter (see Figure 5–66).
+This approach is especially useful when a gene has different roles in different tissues.
+It is also possible to make subtler changes to a gene.
+It is sometimes useful to make slight changes in a protein’s structure so that one can begin to dissect which portions of a protein are important for its function.
+The activity of an enzyme, for example, can be studied by changing a single amino acid in its active site.
+It is also possible, through genome engineering, to create new types of proteins in an
+
+Figure 8–52 engineered genes can be turned on and off with small molecules.
+Here, the DNA-binding portion of a bacterial protein (the tetracycline, Tet, repressor) has been fused to a portion of a mammalian transcriptional activator and expressed in cultured mammalian cells.
+The engineered gene X, present in place of the normal gene, has its usual gene control region replaced by cis-regulatory sequences recognized by the tetracycline repressor.
+In the absence of doxycycline (a particularly stable version of tetracycline), the engineered gene is expressed; in the presence of doxycycline, the gene is turned off because the drug causes the tetracycline repressor to dissociate from the DNA.
+This strategy can also be used in mice by incorporating the engineered genes into the germ line.
+In many tissues, the gene can be turned on and off simply by adding or removing doxycycline from the animal’s water.
+If the tetracycline repressor construct is placed under the control of a tissue-specific gene control region, the engineered gene will be turned on and off only in that tissue.
+animal.
+For example, a gene can be fused to the gene for a fluorescent protein.
+When this altered gene is introduced into the genome, the protein can be tracked in the living organism by monitoring its fluorescence.
+Altered genes can be created in several ways.
+Perhaps the simplest is to chemically synthesize the DNA that makes up the gene.
+In this way, the investigator can specify any type of variant of the normal gene.
+If the uptake is blocked, cholesterol accumulates in the blood and can contribute to the formation in blood vessel (artery) walls of atherosclerotic plaques, deposits of lipid and fibrous tissue that can cause strokes and heart attacks by blocking arterial blood flow.
+In fact, it was a study of humans with a strong genetic predisposition for atherosclerosis that first revealed the mechanism of receptor-mediated endocytosis.
+The resulting high levels of blood cholesterol predispose these individuals to develop atherosclerosis prematurely, and many would die at an early age of heart attacks resulting from coronary artery disease if they were not treated with drugs such as statins that lower the level of blood cholesterol.
+In some cases, the receptor is lacking altogether.
+In others, the receptors are defective—in either the extracellular binding site for LDL or the
+
+Figure 13–50 Schematic representation of macropinocytosis.
+cell signaling events lead to a reprogramming of actin dynamics, which in turn triggers the formation of cell-surface ruffles.
+as the ruffles collapse back onto the cell surface, they nonspecifically trap extracellular fluid and macromolecules and particles contained in it, forming large vacuoles, or macropinosomes, as shown.
+Figure 13–51 A low-density lipoprotein (LDL) particle.
+each spherical particle has a mass of 3 × 106 daltons.
+It contains a core of about 1500 cholesterol molecules esterified to long-chain fatty acids.
+a lipid monolayer composed of about 800 phospholipid and 500 unesterified cholesterol molecules surrounds the core of cholesteryl esters.
+a single molecule of apolipoprotein b, a 500,000-dalton beltlike protein, organizes the particle and mediates the specific binding of ldl to cell-surface ldl receptors.
+intracellular binding site that attaches the receptor AP2 adaptor protein in clathrin-coated pits.
+In the latter case, normal numbers of LDL receptors are present, but they fail to become localized in clathrin-coated pits.
+Although LDL binds to the surface of these mutant cells, it is not internalized, directly demonstrating the importance of clathrin-coated pits for the receptor-mediated endocytosis of cholesterol.
+More than 25 distinct receptors are known to participate in receptor-mediated endocytosis of different types of molecules.
+They all apparently use clathrin-dependent internalization routes and are guided into clathrin-coated pits by signals in their cytoplasmic tails that bind to adaptor proteins in the clathrin coat.
+Many of these receptors, like the LDL receptor, enter coated pits irrespective of whether they have bound their specific ligands.
+Others enter preferentially when bound to a specific ligand, suggesting that a ligand-induced conformational change is required for them to activate the signal sequence that guides them into the pits.
+Interestingly, in addition to binding actin, filamins have been reported to interact with a large number of cellular proteins of great functional diversity, including membrane receptors for signaling molecules, and filamin mutations can also lead to defects in development of bone, the cardiovascular system, and other organs.
+Thus, filamins may also function as signaling scaffolds by connecting and coordinating a wide variety of cellular processes with the actin cytoskeleton.
+The resulting network creates a strong, yet flexible cell cortex that provides mechanical support for the overlying plasma membrane, allowing the red blood cell to spring back to its original shape after squeezing through a capillary.
+Selectins do not act alone, however; they collaborate with integrins, which strengthen the binding of the blood cells to the endothelium.
+The cell–cell adhesions mediated by both selectins and integrins are heterophilic—that is, the binding is to a molecule of a different type: selectins bind to specific oligosaccharides on glycoproteins and glycolipids, while integrins bind to specific Ig-family proteins.
+This allows the white blood cell to adhere weakly and reversibly to the endothelium, rolling along the surface of the blood vessel, propelled by the flow of blood.
+Members of the Immunoglobulin Superfamily Mediate Ca2+-Independent Cell–Cell adhesion
+
+The chief endothelial cell proteins that are recognized by the white blood cell integrins are called ICAMs (intercellular cell adhesion molecules) or VCAMs (vascular cell adhesion molecules).
+They are members of another large and ancient family of cell-surface molecules—the immunoglobulin (Ig) superfamily.
+Elastin is the dominant extracellular matrix protein in arteries, comprising 50% of the dry weight of the largest artery—the aorta (see Figure 19–44).
+Apparently, the normal elasticity of an artery is required to restrain the proliferation of these cells.
+Elastic fibers do not consist solely of elastin.
+The elastin core is covered with a sheath of microfibrils, each of which has a diameter of about 10 nm.
+The highly charged heparan sulfate chains of proteoglycans, for example, interact with numerous secreted signal molecules, including fibroblast growth factors (FGFs) and vascular endothelial growth factor (VEGF), which (among other effects) stimulate a variety of cell types to proliferate.
+We have already described an example earlier in the chapter: an integrin of this class (αLβ2, also known as LFA1) on white blood cells enables them to attach firmly to the Ig family protein ICAM1 on vascular endothelial cells at sites of infection (see Figure 19–28B).
+Tumors will usually also contain a variety of other cell types; for example, fibroblasts will be present in the supporting connective tissue associated with a carcinoma, in addition to inflammatory and vascular endothelial cells.
+How can we be sure that the cancer cells are the clonal descendants of a single abnormal cell?
+One way of proving clonal origin is through molecular analysis of the chromosomes in tumor cells.
+Tumors consist of many cell types, including cancer cells, endothelial cells, pericytes (vascular smooth muscle cells), fibroblasts, and inflammatory white blood cells.
+Communication among these and other cell types plays an important part in tumor development.
+Note, however, that only the cancer cells are thought to be genetically abnormal in a tumor.
+1102 Chapter 20: Cancer normal epithelium cells grow as benign tumor in epithelium cells become invasive and enter capillary (fewer than 1 in 1000 cells will survive to form metastases) adhere to blood vessel escape from blood vessel colonize liver, forming wall in liver to form micrometastasis full-blown metastasis
+
+Figure 20–16Steps in the process of metastasis.
+Nik-Zainal et al., Cell 149:994–1007, 2012.) invasiveness survival in the arrest in exit into survival of initial growth persistence causes circulation capillary or remote tissue cells in of cells in of growth entry into other small or organ foreign foreign vessel vessel tissue tissue must escape the normal confines of their parent epithelium and begin to invade the tissue immediately beneath.
+This process, called angiogenesis, is caused by the secretion of angiogenic factors that promote the growth of blood vessels, such as vascular endothelial growth factor (VEGF; see Figure 22–26).
+An abnormal fragility and leakiness of the new vessels that form may help the cells that have become invasive to enter and then move through the circulation with relative ease.
+the mesoderm also forms the muscles, the entire vascular system—including the heart, blood vessels, and blood cells—and the tubules, ducts, and supporting tissues of the kidneys and gonads.
+Unlike vertebrates, insects have no system of capillary vessels to contain the blood as it percolates through the tissues.
+The thyroid hormone is distributed through the vascular system and induces changes throughout the animal by binding to intracellular nuclear hormone receptors, which regulate hundreds of genes.
+A blood capillary grows down the center of such a tunnel, and the walls of the tunnel become lined with a layer of osteoblasts (Figure 22–17).
+at the same time, a capillary sprouts down the center of the tunnel.
+The largest blood vessels are arteries and veins, which have a thick, tough wall of connective tissue and many layers of smooth muscle cells (Figure 22–21).
+The inner wall is lined by an exceedingly thin single sheet of endothelial cells, the endothelium, separated from the surrounding outer layers by a basal lamina.
+In the finest branches of the vascular tree—the capillaries and sinusoids—the walls consist of nothing but endothelial cells and a basal lamina (Figure 22–22), together with a few scattered pericytes.
+Related to vascular smooth muscle cells, pericytes wrap themselves around the small vessels and strengthen them (Figure 22–23).
+basal lamina nucleus of endothelial cell basal lamina lumen of capillary tight junction 2 µm loose connective elastic lamina
+
+Figure 22–21 Diagram of a small artery in cross section.
+the endothelial cells form the endothelial lining, which although inconspicuous, is the fundamental component.
+Compare with the capillary in Figure 22–22.
+Figure 22–22 Capillaries.
+electron micrograph (left) of a cross section of a small capillary in the pancreas.
+The lymphatics form a branching system of tributaries, all ultimately discharging into a single large lymphatic vessel, the thoracic duct, which opens into a large vein close to the heart.
+Thus, endothelial cells line the entire blood and lymphatic vascular system, from the heart to the smallest capillary, and they control the passage of materials—and the transit of white blood cells—into and out of the bloodstream.
+Arteries, veins, capillaries, and lymphatics all develop from small vessels constructed primarily of endothelial cells and a basal lamina: connective tissue and smooth muscle are added later where required, under the influence of signals from the endothelial cells.
+To understand how the vascular system comes into being and how it adapts to the changing needs of tissues, we have to understand endothelial cells.
+Each new vessel originates as a capillary sprout from the side of an existing capillary or small venule (Figure 22–24).
+At the tip of the sprout, leading the way, is an endothelial cell with a distinctive character.
+This tip cell has a pattern of gene expression somewhat different from that of the endothelial stalk cells following behind it, and while they divide, it does not.
+The tip cell’s most striking feature is that it puts out many long filopodia, resembling
+
+Figure 22–24 Angiogenesis.
+(a) a new blood capillary forms by the sprouting of an endothelial cell from the wall of an existing small vessel.
+an endothelial tip cell, with many filopodia, leads the advance of each capillary sprout.
+the endothelial stalk cells trailing behind the tip cell become hollowed out to form a lumen.
+(b) blood capillaries sprouting in the retina of an embryonic mouse that had a red dye injected into the bloodstream, revealing the capillary lumen opening up behind the tip cell (Movie 22.2).
+(b, from h.
+Gerhardt et al., J.
+Cell Biol.
+161:1163–1177, 2003.
+the scanning electron micrograph shows pericytes wrapping their processes around a small blood vessel (a post-capillary venule) in the mammary gland of a cat.
+pericytes are also present around capillaries, but are much more sparsely distributed there.
+(From t.
+Fujiwara and y.
+uehara, Am.
+J.
+Anat.
+170:39–54, 1984.
+The corresponding receptors are expressed in the tip cells and guide the vascular sprouts along specific pathways in the embryo, often in parallel with nerves.
+Perhaps the most important of the guidance molecules for endothelial cells, however, is one that is chiefly dedicated to the control of vascular development: vascular endothelial growth factor, or VEGF.
+Almost every cell, in almost every tissue of a vertebrate, is located within 50–100 μm of a blood capillary.
+Wounding, for example, induces a burst of capillary growth in the neighborhood of the damage, to satisfy the high metabolic requirements of the repair process (Figure 22–25).
+Less benignly, a small sample of tumor tissue implanted in the cornea, which normally lacks blood vessels, causes blood vessels to grow quickly toward the implant from the vascular margin of the cornea; the growth rate of the tumor increases abruptly as soon as the vessels reach it.
+In all these cases, the invading endothelial cells respond to signals produced by the tissue that they invade.
+The signals are complex, but a key part is played by vascular endothelial growth factor (VEGF).
+The VEGF protein is secreted, diffuses through the tissue, and acts on nearby endothelial cells, stimulating them to proliferate, to produce proteases to help them digest their way through the basal lamina of the parent capillary or venule, and to form sprouts.
+The tip cells of the sprouts detect the VEGF gradient and move toward its source.
+Figure 22–25 New capillary formation in response to wounding.
+Signals from endothelial Cells Control Recruitment of pericytes and Smooth muscle Cells to Form the vessel wall
+
+The vascular network is continually remodeled as it grows and adapts.
+A newly formed vessel may enlarge; or it may sprout side branches; or it may regress.
+Smooth muscle and other connective-tissue cells that pack themselves around the endothelium (see Figure 22–23) help to stabilize vessels as they enlarge.
+This process of vessel wall formation begins with recruitment of pericytes.
+Small numbers of these cells travel outward in company with the stalk cells of each endothelial sprout.
+Endothelial cells are the fundamental elements of the vascular system.
+The endothelial stalk cells following behind become hollowed out to form a capillary tube.
+Signals from endothelial cells organize the growth and development of the connective-tissue cells that form the surrounding layers of the vessel wall.
+Cells that are short of oxygen increase their concentration of hypoxia-inducible factor 1α (HIF1α), which stimulates the production of vascular endothelial growth factor (VEGF).
+Some of these cells stay within the vascular system, while others use the vascular system only as a means of transport and perform their function elsewhere.
+a chemoattractive signal released from a site of damage, which is toward the bottom of the page, causes white blood cells to exit from the capillary by crawling between adjacent endothelial cells, as shown.
+lawson nd & weinstein bm (2002) In vivo imaging of embryonic vascular development using transgenic zebrafish.
+Dev.
+Biol.
+248, 307–318.
+pugh Cw & Ratcliffe pJ (2003) Regulation of angiogenesis by hypoxia: role of the hiF system.
+Nat.
+Med.
+9, 677–684.
+Infectious diseases currently cause about one-quarter of all human deaths worldwide, more than all forms of cancer combined and second only to cardiovascular diseases.
+In addition to the continuing heavy burden of ancient diseases such as tuberculosis and malaria, newer infectious diseases continually emerge.
+Pathogens Can Contribute to Cancer, Cardiovascular Disease, and Other Chronic Illnesses
+
+Some viral and bacterial pathogens can cause or contribute to chronic, life-threatening illnesses that are not normally classified as infectious diseases.
+An important example is cancer.
+As discussed in Chapter 20, the oncogene concept—that certain altered genes can trigger cell transformation and tumor development— came initially from studies of the Rous sarcoma virus, which causes a form of cancer (sarcomas) in chickens.
+One of the viral genes encodes an overactive homolog of the host tyrosine kinase Src (see Figure 3–63), which has been implicated in many kinds of cancer.
+Several human cancers are also known to have a viral origin.
+The major causes of death in wealthy industrialized nations are cardiovascular diseases.
+In a lymph node, for example, lymphocytes continually leave the bloodstream by squeezing out between specialized endothelial cells lining small veins called postcapillary
+
+Figure 24–17 A model for the cellular basis of immunological memory.
+Lymphocytes that enter a lymph node via the blood, for example, adhere weakly to specialized endothelial cells lining the postcapillary venules via homing receptors that belong to the selectin family of cell-surface lectins that bind to specific sugar groups on the endothelial cell surface (see Figure 19–28).
+specialized endothelial cell of postcapillary venule
+
+Figure 24–19 Migration of a lymphocyte out of the bloodstream into a lymph node.
+A circulating lymphocyte adheres weakly to the surface of the specialized endothelial cells lining a postcapillary venule in a lymph node.
+B and T cells, by contrast, enter via the blood, migrating out of the bloodstream into the lymph node through postcapillary venules.
+The thoracic duct empties into a large vein carrying blood to the heart, completing the circulation cycle for T and B cells.
+chemokines attract both types of lymphocytes into the lymph node from the blood via postcapillary venules (see Figure 24–19).
+B and T cells then migrate to their respective areas, attracted by different chemokines.
+endothelial cell Flattened cell type that forms a sheet (the endothelium) lining all blood and lymphatic vessels.
+entropy (S) Thermodynamic quantity that measures the degree of disorder or randomness in a system; the higher the entropy, the greater the disorder.
+(Panel 2–7, pp.
+selectin Member of a family of cell-surface carbohydrate-binding proteins that mediate transient, Ca2+-dependent cell–cell adhesion in the bloodstream—for example between white blood cells and the endothelium of the blood vessel wall.
+(Figure 19–28) selectivity filter   The part of an ion channel structure that determines which ions it can transport.
+(Figures 24–25 and 24–32) vascular endothelial growth factor (VEGF) Secreted protein that stimulates the growth of blood vessels.
+(Table 15–4, p.
+850, and Figure 22–26) vesicle transport model One hypothesis for how the Golgi apparatus achieves and maintains its polarized structure and how molecules move from one cisterna to another.
+This model holds that Golgi cisternae are long-lived structures that retain their characteristic set of Golgi-resident proteins firmly in place, and cargo proteins are transported from one cisterna to the next by transport vesicles.
+vesicular transport   Transport of proteins from one cell compartment to another by means of membrane-bounded intermediaries such as vesicles or organelle fragments.
+V gene segment A DNA sequence encoding most of the variable region of an immunoglobulin or T cell receptor polypeptide chain.

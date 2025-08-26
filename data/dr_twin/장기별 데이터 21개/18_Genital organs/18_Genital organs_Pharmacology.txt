@@ -1,0 +1,685 @@
+Tamoxifen may create complications in postmenopausal women, however, by exerting an agonist action in the uterus, stimulating endometrial cell proliferation.
+New drug development is not confined to agents that act on receptors for extracellular chemical signals.
+Increasingly, pharmaceutical chemists are determining whether elements of signaling pathways distal to the receptors may also serve as targets of selective and useful drugs.
+We have already discussed drugs that act on phosphodiesterase and some intracellular kinases.
+Several new kinase inhibitors and modulators are presently in therapeutic trials, and there are preclinical efforts under way directed at developing inhibitors of specific G proteins.
+In this chapter, we have dealt with receptors as molecules and shown how receptors can quantitatively account for the relation between dose or concentration of a drug and pharmacologic responses, at least in an idealized system.
+When faced with a patient who needs treatment, the prescriber must make a choice among a variety of possible drugs and devise a dosage regimen that is likely to produce maximal benefit and minimal toxicity.
+To make rational therapeutic decisions, the prescriber must understand how drug-receptor interactions underlie the relations between dose and response in patients, the nature and causes of variation in pharmacologic responsiveness, and the clinical implications of selectivity of drug action.
+A.
+Graded Dose-Response Relations
+
+To choose among drugs and to determine appropriate doses of a drug, the prescriber must know the relative pharmacologic potency and maximal efficacy of the drugs in relation to the desired therapeutic effect.
+These two important terms, often confusing to students and clinicians, can be explained by referring to Figure 2–15, which depicts graded dose-response curves that relate the dose of four different drugs to the magnitude of a particular therapeutic effect.
+1.
+Potency—Drugs A and B are said to be more potent than drugs C and D because of the relative positions of their dose-response curves along the dose axis of Figure 2–15.
+Potency refers to the concentration (EC50) or dose (ED50) of a drug required to produce 50% of that drug’s maximal effect.
+Thus, the pharmacologic potency of drug A in Figure 2–15 is less than that of drug B, a partial agonist because the EC50 of A is greater than the EC50 of B.
+Potency of a drug depends in part on the affinity (Kd) of receptors for binding the drug and in part on the efficiency with which drug-receptor interaction is coupled to response.
+Note that some doses of drug A can produce larger effects than any dose of drug B, despite the fact that we describe drug B as pharmacologically more potent.
+The reason for this is that drug A has a larger maximal efficacy (as described below).
+Not shown are the sacral preganglionic fibers that innervate the rectum, bladder, and genitalia.
+These fibers are probably sympathetic preganglionic nerves with cholinergic postganglionic fibers (see Box: Sympathetic Sacral Outflow).
+ACh, acetylcholine; D, dopamine; Epi, epinephrine; M, muscarinic receptors; N, nicotinic receptors; NE, norepinephrine.
+CHAPTER 6 Introduction to Autonomic Pharmacology the thoracic, lumbar, and (according to new information) sacral spinal nerves.
+The parasympathetic preganglionic fibers leave the CNS through the cranial nerves (especially the third, seventh, ninth, and tenth).
+Magnon C: Autonomic nerve development contributes to prostate cancer progression.
+Science 2013;341:1236361.
+Mikoshiba K: IP3 receptor/Ca2+ channel: From discovery to new signaling concepts.
+The human uterus is not notably sensitive to muscarinic agonists.
+6.
+Miscellaneous secretory glands—Muscarinic agonists stimulate secretion by thermoregulatory sweat, lacrimal, and nasopharyngeal glands.
+7.
+These disorders include postoperative ileus (atony or paralysis of the stomach or bowel following surgical manipulation) and congenital megacolon.
+During the same period, JH developed the signs of benign prostatic hypertrophy, which eventually required prostatectomy to relieve symptoms.
+The antimuscarinic drugs have no significant effect on the uterus.
+7.
+Sweat glands—Atropine suppresses thermoregulatory sweating.
+Sympathetic cholinergic fibers innervate eccrine sweat glands, and their muscarinic receptors are readily accessible to antimuscarinic drugs.
+In adults, body temperature is elevated by this effect only if large doses are administered, but in infants and children, even ordinary doses may cause “atropine fever.”
+
+The antimuscarinic drugs have applications in several of the major organ systems and in the treatment of poisoning by muscarinic agonists.
+A.
+Oxybutynin, which is somewhat selective for M3 receptors, is used to relieve bladder spasm after urologic surgery, eg, prostatectomy.
+JH’s symptoms are often displayed by patients following prostatectomy to relieve significant obstruction of bladder outflow.
+JH should be advised that urinary incontinence and urinary frequency can diminish with time after prostatectomy as detrusor muscle instability subsides.
+JH can be helped by daily administration of a single tablet of extended-release tolterodine (4 mg/d) or oxybutynin (5–10 mg/d).
+A transder-mal patch containing oxybutynin (3.9 mg/d) is also available.
+Review of symptoms reveals slight worsening of constipation, urinary retention out of proportion to prostate size, and decreased sweating.
+He is otherwise healthy with no history of hypertension, diabetes, or Parkinson’s disease.
+In genitourinary organs, the bladder base, urethral sphincter, and prostate contain α1A receptors that mediate contraction and therefore promote urinary continence.
+Alpha-receptor activation in the ductus deferens, seminal vesicles, and prostate plays a role in normal ejaculation and in the detumescence of erectile tissue that normally follows ejaculation.
+The salivary glands contain adrenoceptors that regulate the secretion of amylase and water.
+However, centrally acting sympathomimetic drugs, eg, clonidine, produce symptoms of dry mouth.
+It is likely that CNS effects are responsible for this side effect, although peripheral effects may contribute.
+The apocrine sweat glands, located on the palms of the hands and a few other areas, are nonthermoregulatory glands that respond to psychological stress and adrenoceptor stimulation with increased sweat production.
+(The diffusely distributed thermo-regulatory eccrine sweat glands are regulated by sympathetic cholinergic postganglionic nerves that activate muscarinic cholinergic receptors; see Chapter 6.)
+
+Sympathomimetic drugs have important effects on intermediary metabolism.
+As noted above, β2-selective agents (eg, terbutaline) relax the pregnant uterus.
+In the past, these agents were used to suppress premature labor.
+However, meta-analysis of older trials and a randomized study suggest that β-agonist therapy has no significant benefit on perinatal infant mortality and may increase maternal morbidity.
+The amphetamines have a mood-elevating (euphoriant) effect; this effect is the basis for the widespread abuse of this drug group (see Chapter 32).
+The amphetamines also have an alerting, sleep-deferring action that is manifested by improved attention to repetitive tasks and by acceleration and desynchronization of the electroencephalogram.
+A therapeutic application of this effect is in the treatment of narcolepsy.
+Modafinil, a new amphetamine substitute, is approved for use in narcolepsy and is claimed to have fewer disadvantages (excessive mood changes, insomnia, and abuse potential) than amphetamine in this condition.
+Amphetamines have appetite-suppressing effects, but there is no evidence that long-term improvement in weight control can be achieved with amphetamines alone, especially when administered for a relatively short course.
+Alpha1 receptors are expressed in the base of the bladder and the prostate, and their blockade decreases resistance to the flow of urine.
+Prazosin relaxes both arterial and venous vascular smooth muscle, as well as smooth muscle in the prostate, due to blockade of α1 receptors.
+Evidence suggests that tamsulosin has relatively greater potency in inhibiting contraction in prostate smooth muscle versus vascular smooth muscle compared with other α1-selective antagonists.
+The drug’s efficacy in BPH suggests that the α1A subtype may be the most important α subtype mediating prostate smooth muscle contraction.
+The mechanism of action in improving urine flow involves partial reversal of smooth muscle contraction in the enlarged prostate and in the bladder base.
+It has been suggested that some α1-receptor antagonists may have additional effects on cells in the prostate that help improve symptoms.
+Prazosin, doxazosin, and terazosin are all efficacious in patients with BPH.
+These drugs are particularly useful in patients who also have hypertension.
+Considerable interest has focused on which α1-receptor subtype is most important for smooth muscle contraction in the prostate: subtype-selective α1A-receptor antagonists like tamsulosin may have improved efficacy and safety in treating this disease.
+Kyprianou N: Doxazosin and terazosin suppress prostate growth by inducing apoptosis: Clinical significance.
+J Urol 2003;169:1520.
+Lepor H et al: The efficacy of terazosin, finasteride, or both in benign prostate hyperplasia.
+N Engl J Med 1996;335:533.
+Maggio PM, Taheri PA: Perioperative issues: Myocardial ischemia and protection– beta-blockade.
+Surg Clin North Am 2005;85:1091.
+McVary KT: Alfuzosin for symptomatic benign prostatic hyperplasia: Long-term experience.
+J Urol 2006;175:35.
+It is now possible to define the molecular basis of several con-genital and acquired cardiac arrhythmias.
+The best example is the polymorphic ventricular tachycardia known as torsades de pointes (Figure 14–8), which is associated with prolongation of the QT interval (especially at the onset of the tachycardia), syncope, and sudden death.
+This represents prolongation of the action potential of at least some ventricular cells (Figure 14–1).
+The effect can, in theory, be attributed to either increased inward current (gain of function) or decreased outward current (loss of function) during the plateau of the action potential.
+Recent molecular genetic studies have identified up to 300 different mutations in at least eight ion channel genes that produce congenital long QT (LQT) syndrome (Table 14–1).
+Loss-of-function mutations in potassium channel genes (HERG, KCNE2, KCNQ1, KCNE1, and KCNJ2) result in decreased outward plateau current, while gain-of-function mutations in the sodium channel gene (SCN5A) or calcium channel gene (CACNA1c) cause increases in inward plateau current.
+The identification of the precise molecular mechanisms underlying various forms of the LQT syndromes now raises the possibility that specific therapies may be developed for individu-als with defined molecular abnormalities.
+Indeed, preliminary reports suggest that the sodium channel blocker mexiletine can correct the clinical manifestations of congenital LQT subtype 3, while β-blockers have been used to prevent arrhythmias trig-gered by sympathetic stimulation in patients with LQT subtype 1.
+The molecular basis of several other congenital cardiac arrhythmias associated with sudden death has also recently been identified.
+At least three forms of short QT syndrome have been identified that are linked to gain-of-function mutations in different potassium channel genes (KCNH2, KCNQ1, and KCNJ2).
+Catecholaminergic polymorphic ventricular tachycardia, a disease that is characterized by stressor emotion-induced syncope, can be caused by mutations in at least two different genes (hRyR2 and CASQ2) of proteins expressed in the sarcoplasmic reticulum that control intracellular calcium homeostasis.
+Mutations in two different ion channel genes (HCN4 and SCN5A) have been linked to congenital forms of sick sinus syndrome.
+effect can be caused by genetic mutations associated with congenital long QT (LQT) syndrome (see Box: Molecular & Genetic Basis of Cardiac Arrhythmias).
+A number of drugs (antiarrhythmic as well as non-antiarrhythmic agents) can produce “acquired” or drug-induced LQT syndrome, which is typically due to block of rapidly activating delayed rectifier potassium channels.
+There is a sixfold increased incidence of genital fungal infection in women and a slightly higher risk of urinary tract infections (8.8% versus 6.1%).
+All of these agents have been shown to have no or minimal effects on serum electrolyte concentrations.
+Loop diuretics selectively inhibit NaCl reabsorption in the TAL.
+Because of the large NaCl absorptive capacity of this segment and the fact that the diuretic action of these drugs is not limited by development of acidosis, as is the case with the carbonic anhydrase inhibitors, loop diuretics are the most efficacious diuretic agents currently available.
+The two prototypical drugs of this group are furosemide and ethacrynic acid (Table 15–4).
+The structures of these diuretics are shown in Figure 15–7.
+In addition to furosemide, bumetanide and torsemide are sulfonamide-based loop diuretics.
+Ethacrynic acid—not a sulfonamide derivative—is a phenoxyacetic acid derivative containing adjacent ketone and methylene groups (Figure 15–7).
+The methylene group (shaded in figure) forms an adduct with the free sulfhydryl group of cysteine.
+However, pregnant women suffering anaphylactic reactions may abort as a result of histamine-induced contractions, and in some species the sensitivity of the uterus is sufficient to form the basis for a bioassay.
+4.
+Secretory tissue—Histamine has long been recognized as a powerful stimulant of gastric acid secretion and, to a lesser extent, of gastric pepsin and intrinsic factor production.
+The effect is caused by activation of H2 receptors on gastric parietal cells and is associated with increased adenylyl cyclase activity, cAMP concentration, and intracellular Ca2+ concentration.
+Other stimulants of gastric acid secretion such as acetylcholine and gastrin do not increase cAMP even though their maximal effects on acid output can be reduced—but not abolished—by H2-receptor antagonists.
+These actions are discussed in more detail in Chapter 62.
+There is a powerful stimulant effect on the uterus that seems to be most closely associated with agonist or partial agonist effects at 5-HT2 receptors.
+Structural variations increase the selectivity of certain members of the family for specific receptor types.
+TABLE 16–8 Effects of ergot alkaloids at several receptors.1 1Agonist effects are indicated by +, antagonist by −, no effect by 0.
+Relative affinity for the receptor is indicated by the number of + or − signs.
+PA means partial agonist (both agonist and antagonist effects can be detected).
+B.
+Organ System Effects 1.
+Uterine smooth muscle—The stimulant action of ergot alkaloids on the uterus, as on vascular smooth muscle, appears to combine α agonist, serotonin agonist, and other effects.
+Furthermore, the sensitivity of the uterus to the stimulant effects of ergot increases dramatically during pregnancy, perhaps because of increasing dominance of α1 receptors of the uterus as pregnancy progresses.
+As a result, the uterus at term is more sensitive to ergot than earlier in pregnancy and far more sensitive than the nonpregnant organ.
+In very small doses, ergot preparations can evoke rhythmic contraction and relaxation of the uterus.
+At higher concentrations, these drugs induce powerful and prolonged contracture.
+Raven Press, 1992.) the uterus and is an agent of choice in obstetric applications of the ergot drugs although oxytocin, the peptide hormone, is preferred in most cases.
+4.
+Postpartum Hemorrhage
+
+The uterus at term is extremely sensitive to the stimulant action of ergot, and even moderate doses produce a prolonged and powerful spasm of the muscle quite unlike natural labor.
+C1-INH deficiency results in activation of kallikrein and increased formation of bradykinin, which by increasing vascular permeability and other actions, causes recurrent episodes of angioedema of the airways, gastrointestinal tract, extremities, and genitalia.
+Hereditary angioedema can be treated with drugs that inhibit the formation or actions of bradykinin (see below).
+It is present in cholinergic presynaptic neurons in the central nervous system, and in peripheral peptidergic neurons innervating diverse tissues including the heart, lungs, gastrointestinal and urogenital tracts, skin, eyes, ovaries, and thyroid gland.
+Mutations in the genes for 12(R)-LOX (ALOX12B) or LOX-3 (ALOXE3) are commonly associated with autosomal recessive congenital ichthyosis, and epidermal accumulation of 12(R)-HETE is a feature of psoriasis and ichthyosis.
+The major source of these prostaglandins is the seminal vesicle; the prostate, despite the name “prostaglandin,” and the testes synthesize only small amounts.
+Dinoprostone stimulates the contraction of the uterus throughout pregnancy.
+As the pregnancy progresses, the uterus increases its contractile response, and the contractile effect of oxytocin is potentiated as well.
+Dinoprostone also directly affects the collagenase of the cervix, resulting in softening.
+For abortifacient purposes, the recommended dosage is a 20-mg dinoprostone vaginal suppository repeated at 3to 5-hour intervals depending on the response of the uterus.
+The mean time to abortion is 17 hours, but in more than 25% of cases, the abortion is incomplete and requires additional intervention.
+Dysmenorrhea
+
+Primary dysmenorrhea is attributable to increased endometrial synthesis of PGE2 and PGF2α during menstruation, with contractions of the uterus that lead to ischemic pain.
+NSAIDs successfully inhibit the formation of these prostaglandins (see Chapter 36) and so relieve dysmenorrhea in 75–85% of cases.
+Some of these drugs are available over the counter.
+Aspirin is also effective in dysmenorrhea, but because it has low potency and is quickly hydrolyzed, large doses and frequent administration are necessary.
+In certain types of congenital heart disease (eg, transposition of the great arteries, pulmonary atresia, pulmonary artery stenosis), it is important to maintain the patency of the neonate’s ductus arteriosus until corrective surgery can be carried out.
+This can be achieved with alprostadil (PGE1).
+Ethanol also relaxes the uterus and—before the introduction of more effective and safer uterine relaxants (eg, calcium channel antagonists)—was used intravenously for the suppression of premature labor.
+Fetal Alcohol Syndrome
+
+Chronic maternal alcohol abuse during pregnancy is associated with teratogenic effects, and alcohol is a leading cause of mental retardation and congenital malformation.
+More severe cases may include congenital heart defects and mental retardation.
+First-trimester exposure is associated with an approximately three-fold increased risk of major congenital malformations, most commonly spina bifida (absolute risk, 6–9%).
+Phenobarbital use during pregnancy is also associated with an elevated risk of major congenital malformation, most often cardiac defects.
+First-trimester in utero exposure to topiramate is associated with an approximately 10-fold increase in oral clefts risk (absolute risk, 1.4%).
+Other antiseizure drugs may present a lower risk of major congenital malformations (or the risk is poorly understood), but the risk for most drugs, including carbamazepine, phenytoin, and levetiracetam is not zero.
+In addition to congenital malformations, there is evidence that first-trimester exposure is associated with cognitive impairment.
+In particular, fetal exposure to valproate is associated with a dose-dependent reduction in cognitive abilities across a range of domains including IQ.
+Fetal exposure to lamotrigine or levetiracetam may be safer with regard to cognition than other antiseizure drugs, and these two agents also have the lowest risks of major congenital malformations.
+Uterus—The opioid analgesics may prolong labor.
+LSD is not considered neurotoxic, but like most ergot alkaloids, it may lead to strong contractions of the uterus that can induce abortion (see Chapter 16).
+The main molecular target of LSD and other hallucinogens is the 5-HT2A receptor.
+This receptor couples to G proteins of the Gq type and generates inositol trisphosphate (IP3), leading to a release of intracellular calcium.
+Although hallucinogens, and LSD in particular, have been proposed for several therapeutic indications, efficacy has never been demonstrated.
+In terms of numbers affected, addiction to nicotine exceeds all other forms of addiction, affecting more than 50% of all adults in some countries.
+Nicotine exposure occurs primarily through smoking of tobacco, which causes associated diseases that are responsible for many preventable deaths.
+The chronic use of chewing tobacco and snuff tobacco is also addictive.
+Nicotine is a selective agonist of the nicotinic acetylcholine receptor (nAChR) that is normally activated by acetylcholine (see Chapters 6 and 7).
+Rare cases of vitamin B12 deficiency in children have been found to be secondary to congenital deficiency of intrinsic factor or to defects of the receptor sites for vitamin B12–intrinsic factor complex located in the distal ileum.
+Alternatives to the Schilling test include testing for intrinsic factor antibodies and testing for elevated homocysteine and methylmalonic acid levels (Figure 33–2) to make a diagnosis of pernicious anemia with high sensitivity and specificity.
+Almost all cases of vitamin B12 deficiency are caused by malabsorption of the vitamin; therefore, parenteral injections of vitamin B12 are required for therapy.
+For patients with potentially reversible diseases, the underlying disease should be treated after initial treatment with parenteral vitamin B12.
+Most patients, however, do not have curable deficiency syndromes and require lifelong treatment with vitamin B12.
+Vitamin B12 for parenteral injection is available as cyanocobalamin or hydroxocobalamin.
+Hydroxocobalamin is preferred because it is more highly protein-bound and therefore remains longer in the circulation.
+Initial therapy should consist of 100–1000 mcg of vitamin B12 intramuscularly daily or every other day for 1–2 weeks to replenish body stores.
+Maintenance therapy consists of 100–1000 mcg intramuscularly once a month for life.
+The consequences of folate deficiency go beyond the problem of anemia because folate deficiency is implicated as a cause of congenital malformations in newborns and may play a role in vascular disease (see Box: Folic Acid Supplementation: A Public Health Dilemma).
+Starting in January 1998, all products made from enriched grains in the United States and Canada were required to be supplemented with folic acid.
+These rulings were issued to reduce the incidence of congenital neural tube defects (NTDs).
+Epidemiologic studies show a strong correlation between maternal folic acid deficiency and the incidence of NTDs such as spina bifida and anencephaly.
+The requirement for folic acid supplementation is a public health mea-sure aimed at the significant number of women who do not receive prenatal care and are not aware of the importance of adequate folic acid ingestion for preventing birth defects in their infants.
+Observational studies from countries that supplement grains with folic acid have found that supplementation is associated with a significant (20–25%) reduction in NTD rates.
+Observational stud-ies also suggest that rates of other types of congenital anomalies (heart and orofacial) have fallen since supplementation began.
+There may be an added benefit for adults.
+N5-Methyl-tetrahydrofolate is required for the conversion of homocysteine to methionine (Figure 33–2; Figure 33–3, reaction 1).
+Impaired synthesis of N5-methyltetrahydrofolate results in elevated serum concentrations of homocysteine.
+Other Applications
+
+G-CSF and GM-CSF have also proved to be effective in treating the neutropenia associated with congenital neutropenia, cyclic neutropenia, myelodysplasia, and aplastic anemia.
+Many patients with these disorders respond with a prompt and sometimes dramatic increase in neutrophil count.
+Recombinant factor VIIa is approved for treatment of inherited or acquired hemophilia A or B with inhibitors, treatment of bleeding associated with invasive procedures in congenital or acquired hemophilia, or factor VII deficiency.
+In the European Union, the drug is also approved for treatment of Glanzmann’s thrombasthenia.
+Factor VIIa initiates activation of the clotting pathway by activating factor IX and factor X in association with tissue factor (see Figure 34–2).
+The drug is given by bolus injection.
+For hemophilia A or B with inhibitors and bleeding, the dosage is 90 mg/kg every 2 hours until hemostasis is achieved, and then continued at 3to 6-hour intervals until stable.
+For congenital factor VII deficiency, the recommended dosage is 15–30 mg/kg every 4–6 hours until hemostasis is achieved.
+Congenital factor XIII deficiency is a rare bleeding disorder.
+Recombinant factor XIII A-subunit is FDA-approved for prevention of bleeding in patients with factor XIII deficiency.
+Treatment success has also been reported in patients with postsurgical gastrointestinal bleeding and postprostatectomy bleeding and bladder hemorrhage secondary to radiationand drug-induced cystitis.
+In addition to its rheumatic disease indications, sulindac suppresses familial intestinal polyposis and it may inhibit the development of colon, breast, and prostate cancer in humans.
+Among the more severe adverse reactions, Stevens-Johnson epidermal necrolysis syndrome, thrombocytopenia, agranulocytosis, and nephrotic syndrome; all have been observed.
+Genital examination reveals descended but small testes and a phallic length of –2 SD.
+Growth hormone-Used rarely as a diagnostic test for GH and releasing hormone GHRH sufficiency (GHRH)
+
+Thyrotropin-May be used to diagnose TRH or TSH releasinghormone deficiencies; not currently available for (TRH, protirelin) clinical use in United States
+
+Corticotropin-releasing Used rarely to distinguish Cushing’s disease hormone (CRH) from ectopic ACTH secretion
+
+Gonadotropin-May be used in a single dose to assess releasing hormone initiation of puberty (pubertal gonadotropin (GnRH) response)
+
+May be used in pulses to treat infertility caused by GnRH deficiency
+
+Analogs used in long-acting formulations to inhibit gonadal function in children with precocious puberty, in some transgender/ gender variant early pubertal adolescents (to block endogenous puberty), in men with prostate cancer and women undergoing assisted reproductive technology (ART) or women who require ovarian suppression for a gynecologic disorder
+
+Dopamine Dopamine agonists (eg, bromocriptine, cabergoline) used for treatment of hyperprolactinemia
+
+LH, FSH, GnRH, and dopamine or analogs of these hormones are commonly used and are described in the following text.
+Individuals with congenital or acquired deficiency of GH during childhood or adolescence fail to reach their midparental target adult height and have disproportionately increased body fat and decreased muscle mass.
+Adults with GH deficiency also have disproportionately low lean body mass.
+A.
+In the ovary, LH stimulates androgen production by theca cells in the follicular stage of the menstrual cycle, whereas FSH stimulates the conversion of androgens to estrogens by granulosa cells.
+Ovulation Induction
+
+The gonadotropins are used to induce follicle development and ovulation in women with anovulation that is secondary to hypogonadotropic hypogonadism, polycystic ovary syndrome, and other causes.
+Because of the high cost of gonadotropins and the need for close monitoring during their administration, they are generally reserved for anovulatory women who fail to respond to other less complicated forms of treatment (eg, clomiphene; see Chapter 40).
+Gonadotropins are also used for controlled ovarian stimulation in assisted reproductive technology procedures.
+Currently, a number of different protocols use gonadotropins in ovulation induction and controlled ovulation stimulation, and new protocols are continually being developed to improve the rates of success and to decrease the two primary risks of ovulation induction: multiple pregnancies and the ovarian hyperstimulation syndrome (OHSS; see below).
+Although the details differ, all of these protocols are based on the complex physiology that underlies a normal menstrual cycle.
+Like a menstrual cycle, controlled ovulation stimulation is discussed in relation to a cycle that begins on the first day of a menstrual bleed (Figure 37–3).
+Shortly after the first day (usually on day 2), daily injections with one of the FSH preparations (hMG, urofollitropin, or rFSH) are begun and continued for approximately 8–12 days.
+In women with hypogonadotropic hypogonadism, follicle development requires treatment with a combination of FSH and LH because these women do not produce the basal level of LH that is required for normal follicle development.
+The dose and duration of gonadotropin treatment are based on the response as measured by the serum estradiol concentration and by ultrasound evaluation of ovarian follicle
+
+FIGURE 37–3 Controlled ovarian stimulation in preparation for an assisted reproductive technology such as in vitro fertilization.
+Follicular phase: Follicle development is stimulated with gonadotropin injections that begin about 2 days after menses begin.
+When the follicles are ready, as assessed by ultrasound measurement of follicle size, final oocyte maturation is induced by an injection of hCG.
+Luteal phase: Shortly thereafter oocytes are retrieved and fertilized in vitro.
+The recipient’s luteal phase is supported with injections of progesterone.
+Stimulation of the ovary during ovulation induction often leads to uncomplicated ovarian enlargement that usually resolves spontaneously.
+GnRH agonists are used to induce gonadal suppression in men with prostate cancer or children with central precocious puberty.
+They are also used in women who are undergoing assisted reproductive technology procedures or who have a gynecologic problem that is benefited by ovarian suppression.
+A.
+Structure
+
+GnRH is a decapeptide found in all mammals.
+Gonadorelin is an acetate salt of synthetic human GnRH.
+Substitution of amino acids at the 6 position or replacement of the C-terminal glycine-amide produces synthetic agonists.
+Both modifications make them more potent and longer-lasting than native GnRH and gonadorelin.
+Such analogs of GnRH include goserelin, buserelin, histrelin, leuprolide, nafarelin, and triptorelin.
+B.
+The duration of clinical uses of GnRH agonists varies from a few days for controlled ovarian stimulation to a number of years for treatment of metastatic prostate cancer.
+Therefore, preparations have been developed with a range of durations of action from several hours (for daily administration) to 1, 4, 6, or 12 months (depot forms).
+The physiologic actions of GnRH exhibit complex dose-response relationships that change dramatically from the fetal period through the end of puberty.
+This is not surprising in view of the complex role that GnRH plays in normal reproduction, particularly in female reproduction.
+Pulsatile GnRH release occurs and is responsible for stimulating LH and FSH production during the fetal and neonatal period.
+Endometriosis—Endometriosis is defined as the presence of estrogen-sensitive endometrium outside the uterus that results in cyclical abdominal pain in premenopausal women.
+Uterine leiomyomata (uterine fibroids)—Uterine leiomyomata are benign, estrogen-sensitive, smooth muscle tumors in the uterus that can cause menorrhagia, with associated anemia and pelvic pain.
+Treatment for 3–6 months with a GnRH agonist reduces fibroid size and, when combined with supplemental iron, improves anemia.
+The effects of GnRH agonists are temporary, with gradual recurrent growth of leiomyomas to previous size within several months after cessation of treatment.
+GnRH agonists have been used widely for preoperative treatment of uterine leiomyomas, both for myomectomy and hysterectomy.
+Prostate cancer—Androgen deprivation therapy is the primary medical therapy for prostate cancer.
+Ganirelix and cetrorelix are approved for use in controlled ovarian stimulation procedures, whereas degarelix and abarelix are approved for men with advanced prostate cancer.
+Advanced Prostate Cancer
+
+Degarelix and abarelix are approved for the treatment of symptomatic advanced prostate cancer.
+During the treatment of men with prostate cancer, degarelix caused injection-site reactions and increases in liver enzymes.
+Like continuous treatment with a GnRH agonist, degarelix and abarelix lead to signs and symptoms of androgen deprivation, including hot flushes and weight gain.
+Acromegaly
+
+A dopamine agonist alone or in combination with pituitary surgery, radiation therapy, or octreotide administration can be used
+
+A Dopamine agonist therapy during the early weeks of pregnancy 0 2 4 6 8 1012141618202224 Weeks of cabergoline therapy has not been associated with an increased risk of spontaneous abortion or congenital malformations.
+Oxytocin stimulates muscular contractions in the uterus and myoepithelial contractions in the breast.
+Thus, it is involved in parturition and the letdown of milk.
+Dreicer R et al: New data, new paradigms for treating prostate cancer patients—
+
+VI: Novel hormonal therapy approaches.
+Urology 2011;78(5 Suppl):S494.
+Gabe SG et al: Obstetrics: Normal and Problem Pregnancies, 6th ed.
+Churchill Livingstone, 2012.
+Han TS, Bouloux PM: What is the optimal therapy for young males with hypogonadotropic hypogonadism?
+Clin Endocrinol 2010;72:731.
+Thyroid deprivation in early life results in irreversible mental retardation and dwarfism—typical of congenital cretinism.
+Effects on growth and calorigenesis are accompanied by a pervasive influence on metabolism of drugs as well as carbohydrates, fats, proteins, and vitamins.
+In addition, methimazole has been, albeit rarely, associated with congenital malformations.
+Congenital adrenal hyperplasia—This group of disorders is characterized by specific defects in the synthesis of cortisol.
+In pregnancies at high risk for congenital adrenal hyperplasia, fetuses can be protected from genital abnormalities by administration of dexamethasone to the mother.
+The most common defect is a decrease in or lack of P450c21 (21α-hydroxylase) activity.
+The adrenal becomes hyper-plastic and produces abnormally large amounts of precursors such as 17-hydroxyprogesterone that can be diverted to the androgen pathway, which leads to virilization and can result in ambiguous genitalia in the female fetus.
+When first seen, the infant with congenital adrenal hyperplasia may be in acute adrenal crisis and should be treated as described above, using appropriate electrolyte solutions and an intravenous preparation of hydrocortisone in stress doses.
+Recently, new timed-release hydrocortisone tablets were developed for the replacement treatment of Addisonian and congenital adrenal hyperplasia patients.
+The secretion of DOC may be markedly increased in abnormal conditions such as adrenocortical carcinoma and congenital adrenal hyperplasia with reduced P450c11 or P450c17 activity.
+This compound, a potent steroid with both glucocorticoid and mineralocorticoid activity, is the most widely used mineralocorticoid.
+Oral doses of 0.1 mg two to seven times weekly have potent salt-retaining activity and are used in the treatment of adrenocortical insufficiency associated with mineralocorticoid deficiency.
+These dosages are too small to have important anti-inflammatory or antigrowth effects.
+Abiraterone is an orally active steroid prodrug and is approved for the treatment of refractory prostate cancer.
+Merke DP et al: Future directions in the study and management of congenital adrenal hyperplasia due to 21-hydroxylase deficiency.
+Ann Intern Med 2002;136:320.
+Nader N, Chrousos GP, Kino T: Interactions of the circadian CLOCK system and the HPA axis.
+Trends Endocrinol Metab 2010;21:277.
+Papanastasiou L et al: Primary aldosteronism in hypertensive patients: Clinical implications and target therapy.
+Eur J Clin Invest.
+2014;44:697.
+Pervanidou P, Kanaka-Gantenbein C, Chrousos GP: Assessment of metabolic profile in a clinical setting.
+Curr Opin Clin Nutr Metab Care 2006;9:589.
+■ THE OVARY (ESTROGENS, PROGESTINS, OTHER OVARIAN HORMONES, ORAL CONTRACEPTIVES, INHIBITORS & ANTAGONISTS, & OVULATIONINDUCING AGENTS)
+
+The ovary has important gametogenic functions that are integrated with its hormonal activity.
+In the human female, the gonad is relatively quiescent during childhood, the period of rapid growth and maturation.
+At puberty, the ovary begins a 30to 40-year period of cyclic function called the menstrual cycle because of the regular episodes of bleeding that are its most obvious manifestation.
+It then fails to respond to gonadotropins secreted by the anterior pituitary gland, and the cessation of cyclic bleeding that occurs is called menopause.
+The ovary normally ceases its gametogenic and endocrine function with time.
+Although the ovary ceases to secrete estrogen, significant levels of estrogen persist in many women as a result of conversion of adrenal and ovarian steroids such as androstenedione to estrone and estradiol in adipose and possibly other nonendocrine tissues.
+A.
+A minority of these result from inflammatory or neoplastic processes that influence the functions of the uterus, ovaries, or pituitary.
+The ovary also gives rise to androgen-producing neoplasms such as arrhenoblastomas, as well as to estrogen-producing granulosa cell tumors.
+Estradiol is the major secretory product of the ovary.
+Although some estrone is produced in the ovary, most estrone and estriol are formed in the liver from estradiol or in peripheral tissues from androstenedione and other androgens (see Figure 39–1).
+They stimulate the development of the vagina, uterus, and uterine tubes as well as the secondary sex characteristics.
+Larger quantities also stimulate development of pigmentation in the skin, most prominent in the region of the nipples and areolae and in the genital region.
+C.
+Postmenopausal Hormonal Therapy
+
+In addition to the signs and symptoms that follow closely upon the cessation of normal ovarian function—such as loss of menstrual periods, vasomotor symptoms, sleep disturbances, and genital atrophy—there are longer-lasting changes that influence the health and well-being of postmenopausal women.
+Daily therapy with 0.625 mg of conjugated equine estrogens and 2.5–5 mg of medroxyprogesterone will eliminate cyclic bleeding, control vasomotor symptoms, prevent genital atrophy, maintain bone density, and show a favorable lipid profile with a small decrease in LDL and an increase in HDL concentrations.
+These women have endometrial atrophy on biopsy.
+About half of these patients experience breakthrough bleeding during the first few months of therapy.
+About 70–80% become amenorrheic after the first 4 months, and most remain so.
+The main disadvantage of continuous therapy is the need for uterine biopsy if bleeding occurs after the first few months.
+Other Uses
+
+Estrogens combined with progestins can be used to suppress ovulation in patients with intractable dysmenorrhea or when suppression of ovarian function is used in the treatment of hirsutism and amenorrhea due to excessive secretion of androgens by the ovary.
+This agent should be used only in the treatment of cancer (eg, of the prostate) or as a “morning after” contraceptive (see page 736).
+C.
+They should be avoided in patients with undiagnosed genital bleeding, liver disease, or a history of thromboembolic disorder.
+synthesized in the ovary, testis, and adrenal cortex from circulating cholesterol.
+Large amounts are also synthesized and released by the placenta during pregnancy.
+In the ovary, progesterone is produced primarily by the corpus luteum.
+The normal ovary produces small amounts of androgens, including testosterone, androstenedione, and dehydroepiandrosterone.
+The normal woman produces less than 200 mcg of testosterone in 24 hours, and about one-third of this is probably formed in the ovary directly.
+The physiologic significance of these small amounts of androgens is not established, but they may be partly responsible for normal hair growth at puberty, for stimulation of female libido, and, possibly, for metabolic effects.
+Androgen production by the ovary may be markedly increased in some abnormal states, usually in association with hirsutism and amenorrhea as noted above.
+The ovary also produces inhibin and activin.
+These peptides consist of several combinations of α and β subunits and are described in greater detail later.
+The αβ dimer (inhibin) inhibits FSH secretion while the ββ dimer (activin) increases FSH secretion.
+Studies in primates indicate that inhibin has no direct effect on ovarian steroidogenesis but that activin modulates the response to LH and FSH.
+For example, simultaneous treatment with activin and human FSH enhances FSH stimulation of progesterone synthesis and aromatase activity in granulosa cells.
+When combined with LH, activin suppressed the LH-induced progesterone response by 50% but markedly enhanced basal and LH-stimulated aromatase activity.
+Activin may also act as a growth factor in other tissues.
+The physiologic roles of these modulators are not fully understood.
+Relaxin is another peptide that can be extracted from the ovary.
+It is found in the ovary, placenta, uterus, and blood.
+Relaxin synthesis has been demonstrated in luteinized granulosa cells of the corpus luteum.
+It has been shown to increase glycogen synthesis and water uptake by the myometrium and to decrease uterine contractility.
+Several other nonsteroidal substances such as corticotropinreleasing hormone, follistatin, and prostaglandins are produced by the ovary.
+These probably have paracrine effects within the ovary.
+Effects on the Ovary
+
+Chronic use of combination agents depresses ovarian function.
+Follicular development is minimal, and corpora lutea, larger follicles, stromal edema, and other morphologic features normally seen in ovulating women are absent.
+The ovaries usually become smaller even if enlarged before therapy.
+The great majority of patients return to normal menstrual patterns when these drugs are discontinued.
+About 75% will ovulate in the first posttreatment cycle and 97% by the third posttreatment cycle.
+Effects on the Uterus
+
+After prolonged use, the cervix may show some hypertrophy and polyp formation.
+There are also important effects on the cervical mucus, making it more like postovulation mucus, ie, thicker and less copious.
+Hot flushes and nausea and vomiting occur in 25% CH3GnRH FSH, LH Estradiol Estrone Estriol Fulvestrant SERMs Estrogen response element Testosterone Progesterone Oral––(Luteal phase) Androstenedione –+danazol –––+/–+/AnteriorpituitaryOvary
+
+FIGURE 40–5 Control of ovarian secretion and the actions of its hormones.
+In the follicular phase the ovary produces mainly estrogens; in the luteal phase it produces estrogens and progesterone.
+However, this agonist activity also affects the uterus and may increase the risk of endometrial cancer.
+It is also contraindicated during pregnancy and breast-feeding, as it may produce urogenital abnormalities in the offspring.
+The majority of patients suffer from polycystic ovary syndrome, a common disorder affecting about 7% of women of reproductive age.
+The syndrome is characterized by gonadotropin-dependent ovarian hyperandrogenism associated with anovulation and infertility.
+■ THE TESTIS (ANDROGENS & ANABOLIC STEROIDS, ANTIANDROGENS, & MALE CONTRACEPTION)
+
+The testis, like the ovary, has both gametogenic and endocrine functions.
+The onset of gametogenic function of the testes is controlled largely by the secretion of FSH by the pituitary.
+The Sertoli cells in the testis synthesize and secrete a variety of active proteins, including müllerian duct inhibitory factor, inhibin, and activin.
+As in the ovary, inhibin and activin appear to be the product of three genes that produce a common α subunit and two β subunits, A and B.
+Activin is composed of the two β subunits (βAβB).
+There are two inhibins (A and B), which contain the α subunit and one of the β subunits.
+Activin stimulates pituitary FSH release and is structurally similar to transforming growth factor-β, which also increases FSH.
+In humans, the most important androgen secreted by the testis is testosterone.
+The pathways of synthesis of testosterone in the testes are similar to those previously described for the adrenal gland and ovary (Figures 39–1 and 40–2).
+The testis also secretes small amounts of another potent androgen, dihydrotestosterone, as well as androstenedione and dehydroepiandrosterone, which are weak androgens.
+Pregnenolone and progesterone and their 17-hydroxylated derivatives are also released in small amounts.
+Other effects include growth of the prostate and seminal vesicles, darkening of the skin, and increased skin circulation.
+Androgens play an important role in stimulating and maintaining sexual function in men.
+Androgens increase lean body mass and stimulate body hair growth and sebum secretion.
+In skin, prostate, seminal vesicles, and epididymis, it is converted
+
+CHAPTER 40 The Gonadal Hormones & Inhibitors 741
+
+TABLE 40–5 Androgens: Preparations available and relative androgenic:anabolic activity in animals.
+Administration of these drugs to pregnant women may lead to masculinization or undermasculinization of the external genitalia in the female and male fetus, respectively.
+Although the above-mentioned effects may be less marked with the anabolic agents, they do occur.
+Androgens should not be administered to male patients with carcinoma of the prostate or breast.
+As noted in Chapter 39, abiraterone, a newer 17α-hydroxylase inhibitor, has been approved for use in metastatic prostate cancer.
+Since dihydrotestosterone—not testosterone—appears to be the essential androgen in the prostate, androgen effects in this and similar dihydrotestosterone-dependent tissues can be reduced by an inhibitor of 5α-reductase (Figure 40–6).
+Finasteride has been reported to be moderately effective in reducing prostate size in men with benign prostatic hyperplasia and is
+
+Ketoconazole,
+
+Flutamide, cyproterone, (5) spironolactone Androgen-receptor complex
+
+Expression of appropriate genes in androgen-responsive cells
+
+FIGURE 40–6 Control of androgen secretion and activity and some sites of action of antiandrogens: (1) competitive inhibition of GnRH receptors; (2) stimulation (+, pulsatile administration) or inhibition via desensitization of GnRH receptors (–, continuous administration); (3) decreased synthesis of testosterone in the testis; (4) decreased synthesis of dihydrotestosterone by inhibition of 5α-reductase; (5) competition for binding to cytosol androgen receptors.
+approved for this use in the United States.
+The dosage is 5 mg/d.
+Dutasteride is a similar orally active steroid derivative with a slow onset of action and a much longer half-life than finasteride.
+It is approved for treatment of benign prostatic hyperplasia at a dosage of 0.5 mg daily.
+Bicalutamide, nilutamide, and enzalutamide are potent orally active antiandrogens that can be administered as a single daily dose and are used in patients with metastatic carcinoma of the prostate.
+Studies in patients with carcinoma of the prostate indicate that these agents are well tolerated.
+Bicalutamide is recommended (to reduce tumor flare) for use in combination with a GnRH analog and may have fewer gastrointestinal side effects than flutamide.
+A dosage of 150–200 mg/d (when used alone) is required to reduce prostate-specific antigen levels to those achieved by castration, but, in combination with a GnRH analog, 50 mg/d may be adequate.
+Nilutamide is administered in a dosage of 300 mg/d for 30 days followed by 150 mg/d.
+The dosage of enzalutamide is 160 mg/d orally.
+Cyproterone and cyproterone acetate are effective anti-androgens that inhibit the action of androgens at the target organ.
+The acetate form has a marked progestational effect that suppresses the feedback enhancement of LH and FSH, leading to a more effective antiandrogen effect.
+These compounds have been used in women to treat hirsutism and in men to decrease excessive sexual drive and are being studied in other conditions in which the reduction of androgenic effects would be useful.
+Retinoic acid is important in the maturation of sperm and the testis contains a unique isoform of the alcohol dehydrogenase enzyme that converts retinol to retinoic acid but no nontoxic inhibitor of this enzyme has been found to date.
+Cyproterone acetate, a very potent progestin and antiandrogen, also produces oligospermia; however, it does not cause reliable contraception.
+This compound destroys elements of the seminiferous epithelium but does not significantly alter the endocrine function of the testis.
+In Chinese studies, large numbers of men were treated with 20 mg/d of gossypol or gossypol acetic acid for 2 months, followed by a maintenance dosage of 60 mg/week.
+On this regimen, 99% of men developed sperm counts below 4 million/mL.
+Merke DP et al: Future directions in the study and management of congenital adrenal hyperplasia due to 21-hydroxylase deficiency.
+Ann Intern Med 2002;136:320.
+Naka KK et al: Effect of the insulin sensitizers metformin and pioglitazone on endothelial function in young women with polycystic ovary syndrome: A prospective randomized study.
+Fertil Steril 2011;95:203.
+Scher HI et al: Increased survival with enzalutamide in prostate cancer after chemotherapy.
+N Engl J Med 2012;367:1187.
+The main adverse effects are increased incidence of genital infections and urinary tract infections affecting about 8–9% of patients.
+Selective estrogen receptor modulators (SERMs) have been developed to retain the beneficial effects on bone while minimizing deleterious effects on breast, uterus, and the cardiovascular system (see Box: Newer Therapies for Osteoporosis and Chapter 40).
+The bisphosphonates are analogs of pyrophosphate in which the P-O-P bond has been replaced with a nonhydrolyzable P-C-P bond (Figure 42–4).
+Currently available bisphosphonates include etidronate, pamidronate, alendronate, risedronate, tiludronate,
+
+OHOH OH Etidronate: ethane-1-hydroxy-1,
+
+OHOH OH Pamidronate: 3-Amino-1-hydroxy-
+
+OHOH OH Alendronate: 4-Amino-1-hydroxy-butylidene
+
+FIGURE 42–4 The structure of pyrophosphate and of the first three bisphosphonates—etidronate, pamidronate, and alendronate—that were approved for use in the United States.
+ibandronate, and zoledronate.
+With the development of the more potent bisphosphonates, etidronate is seldom used.
+Results from animal and clinical studies indicate that less than 10% of an oral dose of these drugs is absorbed.
+It is at least as effective as the potent bisphosphonates in inhibiting bone resorption and has been approved for treatment of postmenopausal osteoporosis and some cancers (prostate and breast).
+This form of osteoporosis is due to reduced estrogen production and can be treated with estrogen (combined with a progestin in women with a uterus to prevent endometrial carcinoma).
+Penetration into the eye, the prostate, and the central nervous system is poor.
+However, with active inflammation of the meninges, as in bacterial meningitis, penicillin concentrations of 1–5 mcg/mL can be achieved with a daily parenteral dose of 18–24 million units.
+These concentrations are sufficient to kill susceptible strains of pneumococci and meningococci.
+Erythromycin is a traditional drug of choice in corynebacterial infections (diphtheria, corynebacterial sepsis, erythrasma) and in respiratory, neonatal, ocular, or genital chlamydial infections.
+While it was used in treatment of community-acquired pneumonia because its spectrum of activity includes pneumococcus, M pneumoniae, and L pneumophila, newer macrolides are better tolerated and more commonly selected.
+Macrolide resistance is increasing in pneumococci and M pneumoniae.
+Clindamycin, sometimes in combination with an aminoglycoside or cephalosporin, is used to treat penetrating wounds of the abdomen and the gut; infections originating in the female genital tract, eg, septic abortion, pelvic abscesses, or pelvic inflammatory disease; and lung and periodontal abscesses.
+Comparative trials have demonstrated similar efficacies of these three agents for the treatment of HSV, with shortening of the duration of symptoms by approximately 2 days, the time to lesion healing by 4 days, and the duration of viral shedding by 7 days in first episodes of genital herpes and shortening of the overall time course by 1–2 days in recurrent genital herpes.
+Treatment of first-episode genital herpes does not alter the frequency or severity of recurrent outbreaks.
+Long-term suppression with antiherpes agents in patients with frequent recurrences of genital herpes decreases the frequency of symptomatic recurrences and of asymptomatic viral shedding, thus decreasing the rate of sexual transmission.
+However, outbreaks may resume upon discontinuation of suppression.
+The efficacy of the anti-herpes agents in orolabial herpes is generally less than that in anogenital herpes.
+Integration (retroviruses) Transcription Blocked by INSTIs (HIV) Blocked by PIs (HIV, HCV) Blocked by NRTIs, NNRTIs (HIV), Nucleoside/nucleotide analogs (HSV, HBV) Viral attachment and entry Viral release Uncoating Nucleic acid synthesis Viral protein synthesis Packaging and assembly MammaliancellBlocked by amantadine, rimantadine (influenza) Blocked by enfuvirtide (HIV); docosanol (HSV), maraviroc (HIV), palivizumab (RSV) Blocked by neuraminidase inhibitors (influenza) Penetration Blocked by interferon-alfa (HBV, HCV)
+
+FIGURE 49–1 The major sites of antiviral drug action.
+Note: Interferon alfas are speculated to have multiple sites of action.
+(Modified and reproduced, with permission, from Trevor AJ, Katzung BG, Masters SB: Pharmacology: Examination & Board Review, 9th ed.
+McGraw-Hill, 2010.
+It is of no benefit in treating recurrent genital herpes.
+High doses of acyclovir cause chromosomal damage and testicular atrophy in rats, but there has been no evidence of teratogenicity, reduction in sperm production, or cytogenetic alterations in peripheral blood lymphocytes in patients receiving daily suppression of genital herpes for more than 10 years.
+A recent study found no evidence of increased birth defects in infants exposed to acyclovir during the first trimester.
+In fact, the American College of Obstetricians and Gynecologists recommends suppressive acyclovir therapy beginning at week 36 in pregnant women with active recurrent genital herpes to reduce the risk of recurrence at delivery and possibly the need for cesarean section.
+Concurrent use of nephrotoxic agents may enhance the potential for nephrotoxicity.
+Limited data in infants with symptomatic congenital neurologic CMV disease suggest that treatment with IV ganciclovir may reduce hearing loss.
+The risk of Kaposi’s sarcoma is reduced in AIDS patients receiving long-term ganciclovir, presumably because of activity against HHV-8.
+Genital ulcerations associated with foscarnet therapy may be due to high levels of ionized drug in the urine.
+High rates of fetal abnormalities, such as neural tube defects, occurred in pregnant monkeys exposed to efavirenz in doses roughly equivalent to the human dosage; several cases of congenital anomalies have been reported in humans.
+Efavirenz is one of the NNRTI agents recommended for use in pregnancy (Table 49–5), but should be initiated after the first 8 weeks due to birth defects observed in a primate study.
+As both an inducer and an inhibitor of CYP3A4, efavirenz induces its own metabolism and interacts with the metabolism of many other drugs (Tables 49–3 and 49–4).
+Co-administration with boceprevir, elvitegravir/cobicistat, etravirine, indinavir, itraconazole, ketoconazole, and simeprevir is contraindicated.
+Levels of efavirenz may be reduced by concomitant nevirapine.
+Levels of lopinavir/ritonavir, maraviroc, methadone, and telaprevir may be reduced when administered with efavirenz.
+Etravirine, a diarylpyrimidine, was designed to be effective against strains of HIV that had developed resistance to first-generation NNRTIs due to mutations such as K103N and Y181C.
+Although etravirine has a higher genetic barrier to resistance than the other NNRTIs, mutations selected by etravirine usually are associated with resistance to efavirenz, nevirapine, and delavirdine.
+Etravirine should be taken with a meal to increase systemic exposure.
+Since prolongation of the QT interval and torsades de pointes have rarely been reported, saquinavir should not be used in patients with congenital long QT syndrome, AV block, refractory hypokalemia or hypomagnesemia, or in combination with drugs that both increase saquinavir plasma concentrations and prolong the QT interval.
+The concurrent use of saquinavir and ritonavir may confer an increased risk of QT or PR prolongation.
+Saquinavir is subject to extensive first-pass metabolism by CYP3A4 and functions as a CYP3A4 inhibitor as well as a substrate; thus, there are many potential drug-drug interactions (Tables 49–3 and 49–4).
+Increased saquinavir levels when co-administered with omeprazole necessitate close monitoring for toxicities.
+Digoxin levels should be monitored.
+It is licensed for the prevention of RSV infection in high-risk infants and children, such as premature infants and those with bronchopulmonary dysplasia or congenital heart disease.
+A placebo-controlled trial using once-monthly intramuscular injections (15 mg/kg) for 5 months beginning at the start of the RSV season demonstrated a 55% reduction in the risk of hospitalization for RSV in treated patients, as well as decreases in the need for supplemental oxygen, the illness severity score, and need for intensive care.
+Although resistant strains have been isolated in the laboratory, no resistant clinical isolates have yet been identified.
+Imiquimod is an immune response modifier shown to be effective in the topical treatment of external genital and perianal warts (ie, condyloma acuminatum; see Chapter 61).
+The 5% cream is applied three times weekly and washed off 6–10 hours after each application.
+2Prophylaxis should be targeted to those with the following risk factors: prosthetic heart valves, previous bacterial endocarditis, congenital cardiac malformations, cardiac transplantation patients who develop cardiac valvulopathy.
+3Highly active antiretroviral therapy.
+See aidsinfo.nih.gov/ for updated guidelines.
+Artemisinins have been embryotoxic in animal studies, but rates of congenital abnormalities, stillbirths, and abortions were not elevated in women who received artemisinins during pregnancy, compared with those of controls.
+Based on this information and the significant risk of malaria during pregnancy, the WHO recommends artemisinin-based combination therapies for the treatment of uncomplicated falciparum malaria during the second and third trimesters of pregnancy (quinine plus clindamycin is recommended during the first trimester), and intravenous artesunate for the treatment of severe malaria during all stages of pregnancy.
+Quinine and quinidine remain important therapies for falciparum malaria—especially severe disease—although toxicity may complicate therapy.
+Quinine is derived from the bark of the cinchona tree, a traditional remedy for intermittent fevers from South America.
+The alkaloid quinine was purified in 1820 and has been used in the treatment and prevention of malaria since that time.
+Quinidine, the dextrorotatory stereoisomer of quinine, is at least as effective as parenteral quinine in the treatment of severe falciparum malaria.
+Toxoplasmosis—Pyrimethamine, in combination with sulfadiazine, is first-line therapy in the treatment of toxoplasmosis, including acute infection, congenital infection, and disease in immunocompromised patients.
+For immunocompromised patients, high-dose therapy is required followed by chronic suppressive therapy.
+Folinic acid is included to limit myelosuppression.
+The replacement of sulfadiazine with clindamycin provides an effective alternative regimen.
+Recent problems with pricing and availability of pyrimethamine in the USA made the use of this drug more difficult.
+5.
+Pneumocystosis—P jiroveci is the cause of human pneumocystosis and is now recognized to be a fungus, but this organism is discussed in this chapter because it responds to antiprotozoal drugs, not antifungals.
+First-line therapy of pneumocystosis is trimethoprim plus sulfamethoxazole (see also Chapter 46).
+Standard treatment includes high-dose intravenous or oral therapy (15 mg/kg trimethoprim and 75 mg/kg sulfamethoxazole per day in three or four divided doses) for 21 days.
+High-dose therapy entails significant toxicity, especially in patients with AIDS.
+Treatment lowers the risk of the development of congenital toxoplasmosis.
+HALOFANTRINE, LUMEFANTRINE, & PYRONARIDINE
+
+Halofantrine hydrochloride, a phenanthrene-methanol, is effective against erythrocytic (but not other) stages of all four human malaria species.
+Oral absorption is variable and enhanced by food.
+Because of toxicity concerns, it should not be taken with meals.
+The half-life is about 4 days and excretion is mainly in the feces.
+Halofantrine is not available in the USA (although it has been approved by the FDA), but it is available in malaria-endemic countries.
+Metronidazole is thus best avoided in pregnant or nursing women, although congenital abnormalities have not clearly been associated with use in humans.
+Iodoquinol (diiodohydroxyquin), a halogenated hydroxyquinoline, is an effective luminal amebicide.
+Pharmacokinetic data are incomplete but 90% of the drug is retained in the intestine and excreted in the feces.
+The remainder enters the circulation, has a half-life of 11–14 hours, and is excreted in the urine as glucuronides.
+Iodoquinol is effective against organisms in the bowel lumen but not against trophozoites.
+Infrequent adverse effects include diarrhea—which usually stops after several days—anorexia, nausea, vomiting, abdominal pain, headache, rash, and pruritus.
+Of note, p53 is mutated in up to 50% of all human solid tumors, including liver, breast, colon, lung, cervix, bladder, prostate, and skin.
+With present methods of treatment, when the tumor remains localized at the time of diagnosis, about one-third of patients are cured with local treatment strategies, such as surgery or radiotherapy.
+Drug Mechanism of Action Clinical Applications Acute Toxicity Delayed Toxicity
+
+Bleomycin Oxygen free radicals bind Hodgkin’s and non-Hodgkin’s Allergic reactions, Skin toxicity, pulmoto DNA causing singleand lymphoma, germ cell cancer, head fever, hypotension nary fibrosis, mucositis, double-strand DNA breaks and neck cancer alopecia
+
+Daunorubicin Oxygen free radicals bind AML, ALL Nausea and vomit-Cardiotoxicity (see to DNA causing singleand ing, fever, red urine text), alopecia, double-strand DNA breaks;
+
+Doxorubicin Oxygen free radicals bind to DNA causing singleand double-strand DNA breaks; inhibits topoisomerase II; intercalates into DNA
+
+Etoposide Inhibits topoisomerase II Breast cancer, non-small cell lung Hypersensitivity Neurotoxicity, fluid retencancer, prostate cancer, gastric cancer, tion, myelosuppression head and neck cancer, ovarian cancer,
+
+Breast cancer, Hodgkin’s and non-Hodg-Nausea, red urine Cardiotoxicity (see text), kin’s lymphoma, soft tissue sarcoma, (not hematuria) alopecia, myelosuppresovarian cancer, non-small cell and small sion, stomatitis cell lung cancer, thyroid cancer, Wilms’ tumor, neuroblastoma
+
+ALL, acute lymphoblastic leukemia; AML, acute myelogenous leukemia; CML, chronic myelogenous leukemia.
+Vincristine is another alkaloid derivative of Vinca rosea and is closely related in structure to vinblastine.
+Its mechanism of action, mechanism of resistance, and clinical pharmacology are identical to those of vinblastine.
+Despite these similarities to vinblastine, vincristine has a strikingly different spectrum of clinical activity and safety profile, which results, in large part, from its higher affinity for axonal microtubules.
+Paclitaxel has significant activity in a broad range of solid tumors, including ovarian, advanced breast, NSCLC and small cell lung cancer (SCLC), head and neck, esophageal, prostate, and bladder cancers, as well as AIDS-related Kaposi’s sarcoma.
+It is approved for use in combination with prednisone in the second-line therapy of hormone-refractory metastatic prostate cancer previously treated with a docetaxel-containing regimen.
+Doxorubicin is one of the most important anti-cancer drugs in clinical practice, with major clinical activity in cancers of the breast, endometrium, ovary, testicle, thyroid, stomach, bladder, liver, and lung; in soft tissue sarcomas; and in several childhood cancers, including neuroblastoma, Ewing’s sarcoma, osteosarcoma, and rhabdomyosarcoma.
+It is currently used in the treatment of advanced, hormone-refractory prostate cancer and low-grade non-Hodgkin’s lymphoma.
+Prostate cancer was the second cancer shown to be responsive to hormonal manipulation.
+The treatment of choice for patients with metastatic prostate cancer is elimination of testosterone production by the testes through either surgical or chemical castration.
+Hormonal treatment reduces symptoms—especially bone pain—in 70–80% of patients and may cause a significant reduction in the prostate-specific antigen (PSA) level, which is now widely accepted as a surrogate marker for response to treatment in prostate cancer.
+Unfortunately, nearly all patients with advanced prostate cancer eventually become refractory to hormone therapy.
+A regimen of mitoxantrone and prednisone is approved in patients with hormone-refractory prostate cancer because it provides effective palliation in those who experience significant bone pain.
+Estramustine is an antimicrotubule agent that produces an almost 20% response rate as a single agent.
+However, when used in combination with either etoposide or a taxane such as docetaxel or paclitaxel, response rates are more than doubled to 40–50%.
+The combination of docetaxel and prednisone was recently shown to confer survival advantage when compared with the mitoxantroneprednisone regimen, and this combination has now become the standard of care for hormone-refractory prostate cancer.
+Colorectal cancer (CRC) is the most common type of gastrointestinal malignancy.
+Kantoff PW et al: Prostate Cancer: Principles and Practice.
+Lippincott Williams &
+
+Wilkins, 2001.
+Kelsen DP et al: Gastrointestinal Oncology: Principles and Practices, 2nd ed.
+Lippincott Williams & Wilkins, 2007.
+Kufe D et al: Cancer Medicine, 7th ed.
+BC Decker, 2006.
+Mendelsohn J et al: The Molecular Basis of Cancer, 3rd ed.
+Saunders, 2008.
+Immunodeficiency diseases are either congenital or arise from extrinsic factors such as bacterial or viral infections or drug treatment.
+Examples of congenitally acquired immunodeficiency diseases include X-linked agammaglobulinemia, DiGeorge’s syndrome, and severe combined immunodeficiency disease (SCID) due to adenosine deaminase (ADA) deficiency.
+The success of thalidomide in myeloma has led to numerous clinical trials in other diseases such as myelodysplastic syndrome, acute myelogenous leukemia, and GVH disease, as well as in solid tumors like colon cancer, renal cell carcinoma, melanoma, and prostate cancer, with variable results to date.
+Capromab pendetide is a murine monoclonal antibody specific for prostate specific membrane antigen.
+It is coupled to isotopic indium (111In) and is used in immunoscintigraphy for patients with biopsy-confirmed prostate cancer and post-prostatectomy in patients with rising prostate-specific antibody level to determine extent of disease.
+There are some reports that GM-CSF can itself stimulate an antitumor immune response, resulting in tumor regression in melanoma and prostate cancer.
+It is important to emphasize that cytokine interactions with target cells often result in the release of a cascade of different endogenous cytokines, which exert their effects sequentially or simultaneously.
+For example, IFN-γ exposure increases the number of cell-surface receptors on target cells for TNF-α.
+Therapy with IL-2 induces the production of TNF-α, while experimental therapy with IL-12 induces the production of IFN-γ.
+Epidemiologic studies of workers who have been exposed to aliphatic hydrocarbon solvents that include dichloromethane, trichloroethylene, and tetrachloroethylene have found significant associations between the agents and renal, prostate, and testicular cancer.
+However, a large epidemiologic study recently demonstrated a statistically significant association between high and very high serum PFOA levels in workers and kidney cancer, and possibly prostate cancer, ovarian cancer, and non-Hodgkin’s lymphoma.
+There also may be modest associations with cholesterol elevation and uric acid abnormalities.
+Maternal Drug Actions
+
+The effects of drugs on the reproductive tissues (breast, uterus, etc) of the pregnant woman are sometimes altered by the endocrine environment appropriate for the stage of pregnancy.
+For example, vitamin A (retinol) 20-38 Full term Fetal period (weeks) Embryonic period (weeks) 3816987654321 Heart CNS Eye Eye Heart Arm Leg Teeth Ear External genitalia Central nervous system Arms Eyes Legs Teeth Palate External genitalia Ear Major morphologic abnormalities Prenatal death Usually not susceptible to teratogen Brain Physiologic defects and minor morphologic abnormalities Period of dividing zygote, implantation, and bilaminar embryo Palate Indicates common site of action of teratogen Heart
+
+FIGURE 59–1 Schematic diagram of critical periods of human development.
+(Reproduced, with permission, from Moore KL: The Developing Human: Clinically Oriented Embryology, 4th ed.
+Saunders, 1988.
+© Elsevier.) has been shown to have important differentiation-directing actions in normal tissues.
+Cases of methemoglobinemia have been reported in association with topical dapsone gel, and its use should be avoided in patients with congenital or idiopathic methemoglobinemia.
+Imiquimod is available as 5% cream (Aldara) for the treatment of external genital and perianal warts in adults, actinic keratoses on the face and scalp, and biopsy-proven primary superficial basal cell carcinomas on the trunk, neck, and extremities.
+Creams with lower concentrations of 2.5% and 3.75% (Zyclara) are available for the treatment of face and scalp actinic keratoses.
+For pediculosis capitis or pubis, 30 mL of shampoo is applied to dry hair on the scalp or genital area for 4 minutes and then rinsed off.
+No additional application is indicated unless living lice are present 1 week after treatment.
+Then reapplication may be required.
+Recent concerns about the toxicity of lindane have altered treatment guidelines for its use in scabies; the current recommendation calls for a single 60 mL application to the entire body from the neck down, left on for 8–12 hours, and then washed off.
+Patients should be retreated only if active mites can be demonstrated, and never within 1 week of initial treatment.
+Later phase of allergic contact dermatitis
+
+Later phase of irritant dermatitis
+
+Psoriasis, especially of genitalia and face
+
+Psoriasis of palms and soles
+
+Least responsive: Intralesional injection required
+
+In the first group of diseases, lowto medium-efficacy corticosteroid preparations often produce clinical remission.
+In the second group, it is often necessary to use high-efficacy preparations, occlusion therapy, or both.
+Once a remission has been achieved, every effort should be made to maintain the improvement with a low-efficacy corticosteroid.
+The limited penetration of topical corticosteroids can be overcome in certain clinical circumstances by the intralesional injection of relatively insoluble corticosteroids, eg, triamcinolone acetonide, triamcinolone diacetate, triamcinolone hexacetonide, and betamethasone acetate-phosphate.
+When these agents are injected into the lesion, measurable amounts remain in place and are gradually released for 3–4 weeks.
+This form of therapy is often effective for the lesions listed in Table 61–5 that are generally unresponsive to topical corticosteroids.
+The dosage of the triamcinolone salts should be limited to 1 mg per treatment site, ie, 0.1 mL of 10 mg/mL suspension, to decrease the incidence of local atrophy (see below).
+Pure podophyllotoxin (podofilox) is approved for use as either a 0.5% solution or gel (Condylox) for application by the patient in the treatment of genital condylomas.
+The low concentration of podofilox significantly reduces the potential for systemic toxicity.
+Most men with penile warts may be treated with less than 70 μL per application.
+At this dose, podofilox is not routinely detected in the serum.
+Treatment is self-administered in treatment cycles of twice-daily application for 3 consecutive days followed by a 4-day drug-free period.
+Local adverse effects include inflammation, erosions, burning pain, and itching.
+Sinecatechins 15% ointment (Veregen) is a prescription botanical drug product of a partially purified fraction of the water extract of green tea leaves from Camellia sinensis containing a mixture of catechins.
+Sinecatechins ointment is indicated for the topical treatment of external genital and perianal warts in immunocompetent patients 18 years and older.
+The mechanism of action is unknown.
+In a similar recommendation, oral acyclovir for OTC use in the treatment of recurrent genital herpes was not approved because of concerns about misdiagnosis and inappropriate use leading to increased viral resistance.
+There are three reasons why it is essential for clinicians to be familiar with the OTC class of products.
+First, many OTC medications are effective in treating common ailments, and it is important to be able to help the patient select a safe, effective product.
+Because health care insurance practices encourage clinicians to reduce costs, many providers will recommend effective OTC treatments, since these medications are rarely paid for by health plans.
+Second, many of the active ingredients contained in OTC medications may worsen existing medical conditions or interact with prescription medications (see Chapter 66, Important Drug Interactions & Their Mechanisms).
+Finally, the misuse or abuse of OTC products may actually produce significant medical complications.
+Phenylpropanolamine, for example, a sympathomimetic previously found in many cold, allergy, and weight control products, was withdrawn from the US market by the FDA based on reports that the drug increased the risk of hemorrhagic stroke.
+Dextromethorphan, an antitussive found in many cough and cold preparations, has been increasingly abused in high doses (eg, >5–10 times the recommended antitussive dose) by adolescents as a hallucinogen.
+Although severe complications associated with dextromethorphan as a single agent in overdose are uncommon, many dextromethorphan-containing products
+
+TABLE 63–1 Selected agents switched from prescription to over-the-counter status by the US Food and Drug Administration (2006–2017).
+are formulated with other ingredients (acetaminophen, antihistamines, and sympathomimetics) that can be fatal in overdose.
+Loperamide is sometimes used in large doses to create an opioid-like high or to self-treat opioid withdrawal symptoms.
+Use with caution in patients with heart disease; high blood pressure; diabetes; thyroid disease; trouble urinating due to an enlarged prostate gland.
+.Antihistamine
+
+Uses temporarily relieves these symptoms due to hay fever or other upper respiratory allergies: Sneezing
+
+Runny nose Itchy, watery eyes Itchy throat
+
+A breathing problem such as emphysema or chronic bronchitis Trouble urinating due to an enlarged prostate gland
+
+Ask a doctor or pharmacist before use if you are taking tranquilizers or sedatives
+
+Avoid alcoholic drinks Alcohol, sedatives, and tranquilizers may increase drowsiness Be careful when driving a motor vehicle or operating machinery Excitability may occur, especially in children
+
+If pregnant or breast-feeding, ask a health professional before use.
+Keep out of reach of children.
+In case of overdose, get medical help or contact a Poison Control Center right away.
+Inactive ingredients D&C yellow no.
+Serious adverse events are defined as death, a life-threatening event, hospitalization, a persistent or significant disability or incapacity, congenital anomaly or birth defect, or an adverse event that requires medical or surgical intervention to prevent such outcomes based on reasonable medical judgment.
+These reports are intended to identify trends in adverse effects and would help to alert the public to safety issues.
+Many US consumers have embraced the use of dietary supplements as a “natural” approach to their health care.
+Unfortunately, misconceptions regarding safety and efficacy of the agents are common, and the fact that a substance can be called “natural” does not of course guarantee its safety.
+In fact, botanicals may be inherently inert or toxic.
+If a manufacturer does not follow GMP, this can also result in intentional or unintentional plant species substitutions (eg, misidentification), adulteration with pharmaceuticals, or contamination.
+Adverse effects have been documented for a variety of dietary supplements; however, underreporting of adverse effects is likely since consumers do not routinely report, and do not know how to report an adverse effect if they suspect that the event was caused by consumption of a supplement.
+Furthermore, chemical analysis is rarely performed on the products involved, including those products that are described in the literature as being linked to an adverse event.
+This leads to confusion about whether the primary ingredient or an adulterant caused the adverse effect.
+E purpurea is ineffective in treating recurrent genital herpes.
+Adverse effects with oral commercial formulations are minimal and most often include unpleasant taste, gastrointestinal upset, or allergic reactions (eg, rash).
+In one large clinical trial, pediatric patients using an oral echinacea product were significantly more likely to develop a rash than those taking placebo.
+Induction of apoptosis has also been reported using silymarin in a variety of malignant human cell lines (eg, melanoma, prostate, colon, leukemia cells, bladder transitional-cell papilloma cells, cervical and hepatoma cells).
+Inhibition of cell growth and proliferation by inducing a G1 cell cycle arrest has also been claimed in cultured human breast and prostate cancer cell lines.
+Six months of treatment in patients with BPH also failed to affect prostate-specific antigen (PSA) levels, a marker that is typically reduced by enzymatic inhibition of 5α-reductase.
+In contrast, other researchers have reported a reduction in epidermal growth factor, DHT levels, and antagonist activity at the nuclear estrogen receptor in the prostate after 3 months of treatment with saw palmetto in patients with BPH.
+Seventeen trials compared saw palmetto monotherapy with placebo and found no significant improvement in most urologic symptoms (eg, international prostate symptom scores, peak flow, prostate size).
+Adverse effects are reported with an incidence of 1–3%.
+The most common include abdominal pain, nausea, diarrhea, fatigue, headache, decreased libido, and rhinitis.
+Because saw palmetto has no effect on the PSA marker, it will not interfere with prostate cancer screening using this test.
+Recommended dosage of a standardized dried extract (containing 85–95% fatty acids and sterols) is 160 mg orally twice daily.
+The lack of positive results as noted in the review of randomized controlled studies cited above indicates that the use of saw palmetto in prostate disease cannot be recommended.
+Passive immunization is useful for (1) individuals unable to form antibodies (eg, congenital agammaglobulinemia); (2) prevention of disease when time does not permit active immunization (eg, postexposure); (3) for treatment of certain diseases normally prevented by immunization (eg, tetanus); and (4) for treatment of conditions for which active immunization is unavailable or impractical (eg, snakebite).
+Complications from administration of human immunoglobulins are rare.
+The injections may be moderately painful, and rarely a sterile abscess may occur at the injection site.
+4Three HPV vaccines are available for use: (1) quadrivalent vaccine (HPV4) and (2) 9-valent vaccine (HPV9) for the prevention of cervical, vaginal, and vulvar cancers (in females) and genital warts (in males and females), and (3) bivalent vaccine (HPV2) for the prevention of cervical cancers in females.
+3Three HPV vaccines are available for use: (1) quadrivalent vaccine (HPV4) and (2) 9-valent vaccine (HPV9) for the prevention of cervical, vaginal, and vulvar cancers (in females) and genital warts (in males and females), and (3) bivalent vaccine (HPV2) for the prevention of cervical cancers in females.
+Adapted from MMWR Morb Mortal Wkly Rep 2013;62(Suppl 1).
+congenital heart disease, or a history of premature birth (≥35 weeks of gestation).

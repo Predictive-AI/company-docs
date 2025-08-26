@@ -1,0 +1,1369 @@
+The storage forms of these fuels are triglycerides (stored in adipose tissue), glycogen (stored in the liver and skeletal muscle), and protein.
+The maintenance of adequate levels of cellular fuels in the blood is a complex process involving the following tissues, organs, and organ systems:
+
+Liver: Converts precursors into fuel storage forms (e.g., glucose → glycogen) when food is ingested, and converts storage forms to cellular fuels during fasting (e.g., glycogen → glucose and amino acids → glucose).
+Skeletal muscle: Like the liver, stores fuel (glycogen and protein) and converts glycogen and protein to fuels (e.g., glucose) or fuel intermediates (e.g., protein → amino acids) during fasting.
+Gastrointestinal tract: Digests and absorbs fuel precursors.
+Adipose tissue: Stores fuel during feeding (e.g., fatty acids → triglycerides) and releases the fuels during fasting.
+Cardiovascular system: Delivers the fuels to the cells and to and from their storage sites.
+Stanton, PhD 29TheGastricPhaseoftheIntegratedResponsetoaMeal,529 30TheSmallIntestinalPhaseoftheIntegratedResponsetoaMeal,541 31TheColonicPhaseoftheIntegratedResponsetoaMeal,559 32TransportandMetabolicFunctionsoftheLiver,568
+
+Section 7: The Renal System, 580 37RoleoftheKidneysintheRegulationofAcid-BaseBalance,670
+
+Section 8: The Endocrine and Reproductive Systems, 685
+
+SECTION 1Cellular Physiology BRUCE M.
+KOEPPEN AND BRUCE A.
+STANTON
+
+Upon completion of this chapter, the student should be able to answer the following questions: 1.
+What organelles are found in a typical eukaryotic cell, and what is their function?
+2.
+Primary Functions of Some Eukaryotic Cellular Components and Compartments 1.1
+
+CytosolMetabolism, protein synthesis (free ribosomes)CytoskeletonCell shape and movement, intracellular transportNucleusGenome (22 autosomes and 2 sex chromosomes), DNA and RNA synthesisMitochondriaATP synthesis by oxidative phosphorylation, Ca2+ storageSmooth endoplasmic reticulumSynthesis of lipids, Ca2+ storageFree ribosomesTranslation of mRNA into cytosolic proteinsRough endoplasmic reticulumTranslation of mRNA into membrane associated proteins or for secretion out of the cellLysosomeIntracellular degradationEndosomeCellular uptake of cholesterol, removal of receptors from the plasma membrane, uptake of small molecules and water into the cell, internalization of large particles (e.g., bacteria, cell debris)Golgi apparatusModification, sorting, and packaging of proteins and lipids for delivery to other organelles within
+
+ATP, adenosine triphosphate; mRNA, messenger RNA.
+inner or outer surfaces of the membrane, often by binding molecules that contain a charged (or polar) hydrophilic to the integral membrane proteins.
+head and two (nonpolar) hydrophobic fatty acyl chains (
+
+Fig.
+1.3 ).
+They are widely distributed throughout the body (e.g., the brain, lungs, kidneys, salivary glands, gastrointestinal tract, and liver).
+Cells express different AQP isoforms, and some cells even express multiple isoforms.
+They transport a diverse group of molecules/ions, including Cl−, cholesterol, bile acids, drugs, iron, and organic anions.
+Because biologically important molecules enter and leave cells through membrane transporters, membrane transport is specific and regulated.
+Although some membrane transporters are ubiquitously expressed in all cells (e.g., Na+,K+-ATPase), the expression of many other transporters is limited to specific cell types.
+This opening of previously closed capillaries increases capillary density and thereby reduces the diffusion distance between the capillary and the muscle fiber so that oxygen and cellular fuels (e.g., fatty acids and glucose) can be delivered more quickly to the contracting muscle fiber.
+The cardiovascular system delivers nutrients to and removes waste products from the cells and tissues and keeps the extracellular fluid well mixed.
+Theactualvaluesshownareforanindividualweighing70kg.(ModifiedfromLevyMN,KoeppenBM,StantonBA.Berne & Levy’s Principles of Physiology.4thed.St.Louis:Mosby;2006.) example is the accumulation of fluid in the peritoneal cavity (ascites) of individuals with liver disease.
+Movement of Water Between Body Fluid Compartments
+
+Fig.
+For example, in the capillary sinusoids of the liver, endothelial cells are often separated by large gaps (discontinuous capillary).
+The close physical relationship between the nerve terminal and the target cell ensures that the neurotransmitter is delivered to a specific cell.
+Details on synaptic signaling are discussed in
+
+Chapter 6.
+Gap junctions also allow cells to be electrically coupled, which is vitally important for the coordinated activity of cardiac and smooth muscle cells (see
+
+The speed of a response to an extracellular signal depends on the mechanism of delivery.
+The more holes there are in the hose, the more water leaks out along its length (analogous to more loss of current when rm is low) and the less water is delivered to its nozzle.
+According to cable theory, the length constant can be related to axonal resistance and is equal to rm/ra .
+This relationship can be used to determine how changes in axonal diameter affect the length constant and, hence, how the decay of electrotonic potentials varies.
+An increase in the diameter of the axon reduces both ra and rm.
+However, rm is inversely proportional to diameter (because it is related to the circumference of the axon), whereas ra varies inversely to the diameter squared (because it is related to the cross-sectional area of the axon).
+Thus ra decreases more rapidly than rm does as axonal diameter increases, and the length constant therefore increases (
+
+Fig.
+5.3 ˜ = Distance over which response decays to 1 or ~ 37% of original size (Vo)
+
+Vo/e Vo/e Vo/e Vo/e Large-diameter axon ra is lowra is high˜Vo ˜˜˜˜ = 3 mm ˜ = 1 mm 1.
+2.
+•Fig.
+5.3 Comparison of the Length Constant to Axon Diameter.
+This entry of positive charge (Na+ current) enhances the depolarization by adding to the current pulse delivered by the electrode.
+The resulting depolarization is called a local response.
+The local response results from active changes in membrane properties (specifically, its Na+ conductance), whereas in a passive electrotonic response, the conductance to various ions remains constant.
+Nevertheless, the local response is not self-regenerating but, again, decreases in amplitude with distance.
+The change in membrane properties is insufficient for what is needed to generate an action potential.
+Suprathreshold Response: The Action Potential
+
+Local responses will increase in size as the amplitude of the depolarizing current pulse is increased, until the threshold membrane potential is reached, at which point a different sort of response, the action potential (or spike), can occur.
+5.3 ), which means that a greater amount of the current entering at one site is delivered to neighboring regions of the axon, which brings those regions to threshold more quickly, and thus the action potential is conducted faster along fibers with large diameters.
+Instead of just modulating firing rates, olivary afferent activity also acts to modify the effectiveness of the electrical coupling between olivary neurons and thus changes the patterns of synchronous activity delivered to the cerebellum.
+The vagus nerves innervate the heart, lungs, bronchi, liver, pancreas, and gastrointestinal tract from the esophagus to the splenic flexure of the colon.
+The dorsal motor nucleus supplies visceral organs in the neck (pharynx, larynx), thoracic cavity (trachea, bronchi, lungs, heart, and esophagus), and abdominal cavity (including much of the gastrointestinal tract, liver, and pancreas).
+Radialmuscle,irisα Contraction(mydriasis)++ —Sphinctermuscle,irisα —Contraction(miosis)+++ Ciliarymuscleβ Relaxationforfarvision+ Contractionfornearvision+++
+
+Sinoatrialnodeβ1Increaseinheartrate++ Decreaseinheartrate;vagalarrest+++ Atriaβ1IncreaseincontractilityandconductionDecreaseincontractilityand(usually)velocity++ increaseinconductionvelocity++ Atrioventricular(AV)nodeβ1IncreaseinautomaticityandDecreaseinconductionvelocity;AVblockconductionvelocity++ +++ His-Purkinjesystemβ1IncreaseinautomaticityandLittleeffectconductionvelocity+++ Ventriclesβ1Increaseincontractility,conductionSlightdecreaseincontractilityvelocity,automaticity,andrateofidioventricularpacemakers+++
+
+Coronaryα,β2Constriction+;dilation
+
+Skeletalmuscleα,β2Constriction++;dilation c,e
+
+Pulmonaryα,β2Constriction+;dilation
+
+Abdominalviscera,renalα,β2Constriction+++;dilation + —Salivaryglandsα Constriction+++ Dilation++ Veins (Systemic) α,β2Constriction++;dilation++ —
+
+Responses of Effector Organs to Autonomic Nerve Impulses—cont’d 11.1
+
+Effector Organs Receptor Type Adrenergic Impulses,a Responsesb Cholinergic Impulses,a Responsesb
+
+Bronchialmuscleβ2Relaxation+ Contraction++ Bronchialglands?Inhibition(?)Stimulation+++
+
+Motilityandtoneα2,β2Decrease(usually) + Increase+++ Sphinctersα Contraction(usually)+ Relaxation(usually)+ SecretionInhibition(?)Stimulation+++
+
+Motilityandtoneα2,β2Decrease + Increase+++ Sphinctersα Contraction(usually)+ Relaxation(usually)+ SecretionInhibition(?)Stimulation+++ Gallbladder and Ducts Relaxation+ Contraction+
+
+Motilityandtoneα Increase(usually)Increase(?)Uterus α,β2Pregnant:contraction(α);Variable nonpregnant:relaxation(β)Sex Organs, Male α Ejaculation+++ Erection+++ + Generalizedsecretion+++ Spleen Capsule α,β2Contraction+++;relaxation+ —
+
+Adrenal Medulla —SecretionofepinephrineandnorepinephrineLiver α,β2Glycogenolysis,gluconeogenesis β2Increasedsecretion+ —Fatcellsα,β1Lipolysis
+
+FromGoodmanLS,GilmanA.The Pharmacological Basis of Therapeutics.
+6thed.NewYork:Macmillan;1980.aAlongdash(—)signifiesnoknownfunctionalinnervation.bResponsesaredesignated+ to+++ toprovideanapproximateindicationoftheimportanceofadrenergicandcholinergicnerveactivityincontrolofthevariousorgansandfunctionslisted.cDilationpredominatesinsitubecauseofmetabolicautoregulatoryphenomena.dCholinergicvasodilationatthesesitesisofquestionablephysiologicalsignificance.eOvertheusualconcentrationrangeofphysiologicallyreleasedcirculatingepinephrine,aβ receptorresponse(vasodilation)predominatesinbloodvesselsofskeletalmuscleandtheliver,andanα receptorresponse(vasoconstriction)predominatesinbloodvesselsofotherabdominalviscera.Therenalandmesentericvesselsalsocontainspecificdopaminergicreceptors,activationofwhichcausesdilation,buttheirphysiologicalsignificancehasnotbeenestablished.fThesympatheticcholinergicsystemcausesvasodilationinskeletalmuscle,butthisisnotinvolvedinmostphysiologicalresponses.gIthasbeenproposedthatadrenergicfibersterminateatinhibitoryβ receptorsonsmoothmusclefibersandatinhibitoryα receptorsonparasympatheticcholinergic(excitatory)ganglioncellsoftheAuerbachplexus.hDependsonthestageofthemenstrualcycle,theamountofcirculatingestrogenandprogesterone,andotherfactors.iPalmsofthehandsandsomeothersites(“adrenergicsweating”).jThereissignificantvariationamongspeciesinthetypeofreceptorthatmediatescertainmetabolicresponses.
+β receptor activity is controlled in a number of ways.
+It can be antagonized by the action of α1 receptors.
+The β receptors can also be desensitized by phosphorylation with prolonged exposure to agonists.
+Regulation of β receptor numbers represents a third control mechanism.
+For example, β receptor numbers can be decreased by being internalized.
+Alternatively, β receptor numbers can be increased (upregulated) in certain circumstances: for example, after denervation.
+Note that the number of α receptors is likewise regulated.
+Sensory afferents also sense the concentrations of glucose and lipids in the intestines and the hepatic portal circulation and send this information to the solitary nucleus and, from there, to the hypothalamus, in a manner similar to that described for the stretch receptors.
+Fatigue may potentially occur at any of the points involved in muscle contraction, from the brain to the muscle cells, as well as in the cardiovascular and respiratory systems that maintain energy supplies (i.e., fatty acids and glucose) and oxygen delivery to the exercising muscle.
+Fig.16.13 alsotakeplaceinthecardiactissueofpatientswithcoronaryarterydisease.Whenregionalmyocardialbloodflowisdiminished,thesupplyofO2andmetabolicsubstratesdeliveredtotheischemictissuesisinsufficient.TheNa+,K+-ATPaseinthemembraneofcardiacmyocytesrequiresconsiderablemetabolicenergytomaintainthenormaltransmembranegradientsofNa+ andK+ .Whenbloodflowisinadequate,theactivityofNa+,K+-ATPaseisimpaired,andtheischemicmyocytesgainexcessNa+ andloseK+ tothesurroundinginterstitialspace.Asaconsequence,[K+]intheextracellularfluidsurroundingtheischemicmyocytesiselevated.Suchchangesinextracellular[K+]may,ifsufficientlylarge,disturbcardiacrhythmandconductioncritically(see
+
+Fig.16.13
+
+Because of the rapid development of artificial pacemakers and other electrical devices for correcting cardiac rhythm disturbances, detailed knowledge of cardiac excitability is essential.
+The principle is derived from the fact that the quantity of O2 delivered to the pulmonary capillaries via
+
+Terminal bronchiole To pulmonary veins From pulmonary artery Pulmonary artery q1 q2 O2 consumption 250 mL O2 /min [O2 ] pv 0.20 mL O2 /mL blood [O2 ] pa 0.15 mL O2 /mL blood q1 + q2 = q3 Alveolus q3 Pulmonary vein Alveoli •Fig.
+The rate of O2 delivery to the lungs (q1) equals the O2 concentration in pulmonary arterial blood ([O2]pa), multiplied by pulmonary arterial blood flow (Q), which equals cardiac output; that is,
+
+Equation 16.1
+
+If q2 is the net rate of O2 uptake by the pulmonary capillaries from the alveoli, then at steady state, q2 equals the O2 consumption of the body.
+The O2 is delivered to the myocardium and consumed in the mitochondria to make H2O, and the H2 is from the metabolism of carbon fuels (mainly fatty acids, glucose, and lactate) and the generation of the reduced form of nicotinamide adenine dinucleotide (NADH).
+Pyruvate dehydrogenase (PDH) regulates the oxidation of glucose and lactate.
+The activity of PDH is inhibited by product inhibition from acetyl–coenzyme A and NADH.
+Also, PDH activity is inhibited when phosphorylated by PDH kinase and activated when dephosphorylated by PDH phosphatase.
+ATP is formed from ADP and inorganic phosphate with the use of H+ .
+Of importance is that the rates of ATP formation and breakdown depend on an adequate delivery of O2 to the myocardium, which is a function of myocardial blood flow and oxygenation of arterial blood.
+An increase in ATP breakdown in the myocardium, such as occurs when heart rate, systolic blood pressure, and contractility are increased (as during exercise), necessitates an increase in O2 delivery to the myocardium so that the mitochondria can generate sufficient ATP by oxidative phosphorylation to meet the demand for ATP.
+Thus capillaries are in most instances parallel elements throughout the body, except in the renal vasculature (in which the peritubular capillaries are in series with the glomerular capillaries) and the splanchnic vasculature (in which the intestinal and hepatic capillaries are aligned in series with each other).
+The total hydraulic resistance of components arranged in series or in parallel can be derived in the same manner as those for analogous combinations of electrical resistance.
+Resistance of Vessels in Series
+
+In the system depicted in
+
+Fig.
+17.5 , three hydraulic resistances, R1, R2, and R3, are arranged in series.
+The pressure drop across the entire system (i.e., the difference between inflow pressure [Pi] and outflow pressure [Po]) consists of the sum of the pressure drops across each of the individual resistances (equation a in
+
+Fig.
+17.5 ).
+In the steady state, the flow (Q) through any given cross-section must equal the flow through any other cross-section.
+When each component in equation (a) is divided by Q (equation [b] in
+
+Fig.
+17.5 ), it is evident from the definition of resistance (
+
+Eq.
+17.5 ) that for resistances in series, the total resistance (Rt) of the entire system equals the sum of the individual resistances; that is,
+
+Equation 17.7
+
+Resistance of Vessels in Parallel
+
+For resistances in parallel, as illustrated in
+
+Fig.
+17.6 , inflow and outflow pressure is the same for all tubes.
+In steady state, the total flow (Qt) through the system equals the sum of the flows through the individual parallel elements (equation [a] in
+
+Fig.
+17.5).
+Because the pressure gradient (Pi − Po) is identical for all parallel elements, each term •Fig.
+17.6 Forresistances(R1,R2,andR3)arrangedinparallel,thereciprocalofthetotalresistance(Rt)equalsthesumofthereciprocalsoftheindividualresistances.P,pressure;Q,flow.
+in equation (a) may be divided by that pressure gradient to yield equation (b).
+From the definition of resistance, equation (c) in
+
+Fig.
+17.5 may be derived.
+According to this equation, for resistances in parallel, the reciprocal of the total resistance (Rt) equals the sum of the reciprocals of the individual resistances; that is,
+
+Equation 17.8
+
+In a few simple illustrations, some of the fundamental properties of parallel hydraulic systems become apparent.
+For example, if the resistances of the three parallel elements in
+
+Fig.
+17.6 were all equal, then
+
+Equation 17.9
+
+Therefore, from
+
+Eq.
+17.8,
+
+Equation 17.10
+
+When the reciprocals of these terms, are equated,
+
+Equation 17.11
+
+Thus the total resistance is less than the individual resistances.
+For any parallel arrangement, the total resistance must be less than that of any individual component.
+For example, consider a system in which a tube with very high resistance is added in parallel to a low-resistance tube.
+The total resistance of the system must be less than that of the low-resistance component by itself because the high-resistance component affords an additional pathway, or conductance, for flow of fluid.
+For example, liver capillaries are quite permeable, and albumin escapes from them at a rate several times greater than that from the less permeable muscle capillaries.
+In addition to clefts, some of the more porous capillaries (e.g., those in the kidneys and intestines) contain fenestrations 20 to 100 nm wide, whereas other capillaries (e.g., those in the liver) have a discontinuous endothelium (see
+
+Fig.
+17.27 ).
+The
+
+CHAPTER 17 Properties of the Vasculature largest lymphatic vessel, the thoracic duct, not only drains the lower extremities but also returns the protein lost through the permeable liver capillaries.
+Moreover, the thoracic duct carries substances absorbed from the gastrointestinal tract.
+The principal substance is fat, in the form of chylomicrons.
+The left coronary artery is dominant in another 20%, and the flow delivered by each main artery is approximately equal in the remaining 30%.
+Thus the supply of O2 to myocardial cells is flow limited; any substantial reduction in coronary blood flow curtails O2 delivery to the myocardium because O2 extraction is nearly maximal even when blood flow is normal.
+Prolongedreductionsincoronarybloodflow(myocardialischemia)maycriticallyandpermanentlyimpairthemechanicalandelectricalbehavioroftheheart.Diminishedcoronarybloodflowasaconsequenceofcoronaryarterydisease(usuallycoronaryatherosclerosis)isoneofthemostcommoncausesofseriouscardiacdisease.Theischemiamaybeglobal(affectsanentireventricle)orregional(affectssomefractionoftheventricle).TheimpairmentinmechanicalcontractionoftheaffectedmyocardiumisproducednotonlybythediminisheddeliveryofO2andmetabolicsubstratesbutalsobytheaccumulationofpotentiallyharmfulsubstances(e.g.,K+ ,lacticacid,H+)inthecardiactissues.Ifthereductionincoronaryflowtoanyregionoftheheartissufficientlysevereandprolonged,necrosisoftheaffectedcardiaccellsresults.
+Myocardial hibernation describesthephenomenoninwhichcellularmetabolismisdownregulatedincellswhosefunctionisimpairedbyinadequatedeliveryofO2andnutrients.Myocardialhibernationoccursmainlyinpatientswithcoronaryarterydisease.Thecoronarybloodflowinsuchpatientsisdiminishedpersistentlyandsignificantly,andthemechanicalfunctionoftheheartisimpaired.Ifcoronarybloodflowisrestoredtonormalbybypasssurgeryorangioplasty,mechanicalfunctionreturnstonormal.
+Normally, blood flow to the liver is approximately 25% of cardiac output.
+Hepatic blood flow is supplied by two sources: the portal vein (≈75%) and the hepatic artery.
+The hepatic artery delivers the remaining 25% of the blood, which is fully saturated with O2.
+Hence, approximately three fourths of the O2 used by the liver is derived from hepatic arterial blood.
+The small branches of the portal vein and hepatic artery give rise to terminal portal venules and hepatic arterioles (
+
+Fig.
+17.43 ).
+These terminal vessels enter the hepatic acinus (the functional unit of the liver) at its center.
+Blood flows from these terminal vessels into the sinusoid capillaries, which constitute the capillary network of the liver.
+The sinusoid capillaries radiate toward the periphery of the acinus, where they connect with the terminal hepatic venules.
+Blood from these terminal venules drains into progressively larger branches of the hepatic veins, which are tributaries of the inferior vena cava.
+•Fig.
+17.43 Microcirculation of the Hepatic Acinus.
+Arrows indicatethedirectionofbloodflowfromtheterminalportionsofthehepaticarteryandportalveintothesinusoidcapillaries.Themixtureofarterialandvenousbloodflowsintothecentralveinandthenpassesintothesublobularvein.(RedrawnfromRossMH,PawlingW.Histology:A Text and Atlas: With Correlated Cell and Molecular Biology.
+Philadelphia:LippincottWilliams&Wilkins;2006.) Periportal space (space of Mall) Capillary Terminal branch of hepatic artery Terminal branch of portal vein Portal canal Arteriosinusoidal branch Lymphatic vessel Bile ductule Inlet venule Hepatic sinusoid Terminal hepatic venule (central vein) Sublobular vein
+
+Mean blood pressure in the portal vein is approximately 10 mm Hg, and mean blood pressure in the hepatic artery is approximately 90 mm Hg.
+The resistance of the vessels upstream to the hepatic sinusoid capillaries is considerably greater than that of the downstream vessels.
+Consequently, the pressure in the sinusoid capillaries is only 2 or 3 mm Hg greater than that in the hepatic veins and inferior vena cava.
+The ratio of presinusoidal to postsinusoidal resistance is much greater in the liver than in almost any other vascular bed.
+However, changes in hepatic and central venous pressure are transmitted almost quantitatively to the hepatic sinusoid capillaries, and they profoundly affect the transsinusoidal exchange of fluids.
+Regulation of Flow
+
+Blood flow in the portal venous and hepatic arterial systems varies reciprocally.
+The hepatic arterial system is autoregulated, however, and adenosine may be involved in this adjustment of blood flow.
+The liver tends to maintain constant O2 consumption because O2 extraction from hepatic blood is very efficient.
+As the rate of O2 delivery to the liver varies, the liver compensates by an appropriate change in the fraction of O2 extracted from blood.
+The sympathetic nerves constrict the presinusoidal resistance vessels in the portal venous and hepatic arterial systems.
+Neural effects on the capacitance vessels are more important, however.
+The liver contains approximately 15% of the total blood volume of the body.
+In appropriate conditions, as in response to hemorrhage, approximately half of the hepatic blood volume can be rapidly expelled by constriction of the capacitance vessels (see also ).
+Hence, the liver is an important blood reservoir in humans.
+Whencentralvenouspressureiselevated,asincongestiveheartfailure,largevolumesofplasmawaterdiffusefromtheliverintotheperitonealcavity;thisaccumulationoffluidintheabdomenisknownasascites.
+Extensivefibrosisoftheliver,asinhepaticcirrhosis,markedlyincreaseshepaticvascularresistanceandtherebyraisespressuresubstantiallyintheportalvenoussystem.Theconsequentincreaseincapillaryhydrostaticpressurethroughthesplanchniccirculationalsoleadstoextensivefluidtransudationintotheabdominalcavity.Thepressuremaylikewiserisesubstantiallyinotherveinsthatanastomosewiththeportalvein.Forexample,theesophagealveinsmayenlargeconsiderablytoformesophagealvarices.Thesevaricesmayruptureandleadtosevere,frequentlyfatalinternalbleeding.TopreventthesegraveproblemsassociatedwithelevatedportalPvincirrhosisoftheliver,ananastomosis(portacavalshunt)isofteninsertedsurgicallybetweentheportalveinandtheinferiorvenacavatolowerportalPv.
+Fetal circulation differs from the circulation in postnatal infants.
+Oxygenated fetal blood from the placenta passes through the umbilical vein to the fetal liver.
+Approximately half the flow from the placenta passes through the liver, and the remainder bypasses the fetal liver and reaches the inferior vena cava through the ductus venosus (Fig.
+17.44 ).
+This blood merges with blood from the fetal liver through the hepatic veins.
+Thus the fetal tissues that receive the most highly saturated blood are the liver, heart, and upper parts of the body, including the head.
+Thenumbers representthepercentageofO2saturationofthebloodflowingintheindicatedbloodvessel.Fetalbloodthatleavestheplacentais80%saturated,butthesaturationofthebloodthatpassesthroughtheforamenovaleisreducedto67%.ThisreductioninO2saturationiscausedbythemixingofsaturatedbloodwithdesaturatedbloodreturningfromthelowerpartofthefetalbodyandtheliver.AdditionofthedesaturatedbloodfromthefetallungsreducestheO2saturationofleftventricularbloodto62%,whichisthelevelofsaturationofthebloodreachingthefetalheadandupperextremities.Thebloodintherightventricle—whichisamixtureofdesaturatedsuperiorvenacavalblood,coronaryvenousblood,andinferiorvenacavalblood—isonly52%saturatedwithO2.Whenthemajorportionofthisbloodtraversestheductusarteriosusandjoinsthatpumpedbytheleftventricle,theresultingO2saturationofthebloodtravelingtothelowerpartofthefetalbodyandbacktotheplacentais58%.Theinset atupperleftillustratesthedirectionofflowofamajorportionoftheinferiorvenacavalbloodthroughtheforamenovaletotheleftatrium.Arrows indicatethedirectionsofflow.(DatafromDawesGS,etal.J Physiol.
+The liver receives approximately 25% of cardiac output; approximately three fourths of this output is from the portal vein and approximately a fourth from the hepatic artery.
+When flow is diminished in either the portal or hepatic system, flow in the other system usually increases, but not proportionately.
+The liver tends to maintain constant O2 consumption, in part because its mechanism for extracting O2 from blood is so efficient.
+The liver normally contains approximately 15% of the total blood volume.
+When the metabolic rate of the tissue increases, or when O2 delivery to the tissue decreases, more vasodilator substances are released (see
+
+Chapter 17).
+Potassium, inorganic phosphate ions, and interstitial fluid osmolarity induce vasodilation.
+The vascular beds of the liver, lungs, and spleen are also important blood reservoirs.
+In humans, however, the volume changes in the spleen are considerably less extensive (see also the sections “ •Fig.
+Except for small, transient disparities, the heart cannot pump any more blood than is delivered to it through the venous system.
+Interplay of Central and Peripheral Factors in Control of the Circulation
+
+The primary function of the circulatory system is to deliver the nutrients needed for tissue metabolism and growth and to remove the products of metabolism.
+Increased cardiac output is the fundamental means by which more O2 is delivered to exercising muscles (see
+
+Fig.
+19.17 ).
+Therefore, O2 delivery to the active muscles (or blood flow because the arterial blood O2 content is normal) appears to be the limiting factor in muscle performance.
+The response of the cardiovascular system to regular exercise is to increase its capacity to deliver O2 to the active muscles and improve the ability of the muscle to use O2.
+Maximal
+
+VO2 varies with the level of physical conditioning.
+Train ing progressively increases maximal VO2, which reaches a plateau at the highest level of conditioning.
+In humans, the cutaneous, pulmonary, and hepatic branches of the vasculature constitute the principal blood reservoirs.
+Generalized arteriolar constriction is a prominent response to the reduced baroreceptor stimulation during hemorrhage.
+Furthermore, the diminished splanchnic flow swells the centrilobular cells in the liver.
+The resulting obstruction of the hepatic sinusoids causes portal venous pressure to rise, and this response intensifies intestinal blood loss.
+Reductions in arterial pressure below approximately 60 mm Hg do not evoke any additional responses through the baroreceptor reflexes because this pressure level constitutes the threshold for stimulation (see ).
+Cells of the MPS include the Kupffer cells of the liver, alveolar macrophages, microglia, and Langerhans cells.
+•Fig.
+The decreased O2 delivery to cells accelerates tissue production of lactic acid and other acid metabolites.
+Ordinarily, they are inactivated by the MPS, principally in the liver.
+Disruption of the intestinal epithelial barrier, together with depression of the MPS, allows these endotoxins to invade the general circulation.
+The limiting factor in exercise performance is delivery of blood to the active muscles.
+6.
+blood flow (e.g., decreased cardiac output) and reduced oxygen delivery to the tissues.
+Histotoxic hypoxia, the fourth category of hypoxia, occurs when the cellular machinery that uses oxygen to produce energy is poisoned, as in cyanide poisoning.
+In this situation, arterial and venous PO2 are normal or increased because oxygen is not being utilized.
+Carbon monoxide can be generated from a malfunctioning space heater, from car exhaust, or from a burning building.
+Individuals exposed to carbon monoxide experience headache, nausea, and dizziness, and if it is not recognized, such individuals may die.
+To understand the mechanisms involved in the transport of these gases, gas diffusion properties, as well as transport and delivery mechanisms, must be considered.
+Transport and delivery of O2 from the lungs to the tissue and vice versa for CO2 are dependent on basic gas diffusion laws.
+The clinical significance of the flat portion of the oxyhemoglobin dissociation curve (>60 mm Hg) is that a drop in PO2 over a wide range of partial pressures (100 to 60 mm Hg) has a minimal effect on Hgb saturation, which remains at 90% to 100%, a level sufficient for normal O2 transport and delivery.
+The clinical significance of the steep portion (<60 mm Hg) of the curve is that a large amount of O2 is released from Hgb with only a small change in PO2, which facilitates the release and diffusion of O2 into tissue.
+The point on the curve at which Hgb is 50% saturated with O2 is called the P50, and it is 27 mm Hg in normal adults.
+˜˜˜˜°°°°Temperature PCO2 2,3-DPG pH Decreased P50 (increased affinity) Temperature PCO2 2,3-DPG pH Increased P50 (decreased affinity) •Fig.
+24.5 Factorsthatshifttheoxyhemoglobindissociationcurvetotheright(decreasedaffinityofHgbforO2)ortotheleft(increasedaffinity).2,3-DPG,2,3-diphosphoglycerate;PCO2,partialpressureofcarbondioxide.
+Physiological Factors That Shift the Oxyhemoglobin Dissociation Curve
+
+The oxyhemoglobin dissociation curve can shift in numerous clinical conditions, either to the right or to the left (
+
+Fig.
+24.5 ).
+In this state, O2 dissociation and delivery to tissue are inhibited.
+Shifts to the right or left of the dissociation curve have little effect when they occur at O2 partial pressures within the normal range (80 to 100 mm Hg).
+However, at O2 partial pressures below 60 mm Hg (steep part of the curve), shifts in the oxyhemoglobin dissociation curve can dramatically influence O2 transport.
+This effect of CO2 on the affinity of Hgb for O2 is known as the Bohr effect, and it serves to enhance O2 uptake in the lungs and delivery of O2 to tissues.
+An increase in body temperature, as occurs during exercise, shifts the oxyhemoglobin dissociation curve to the right and enables more O2 to be released to tissues, where it is needed because the demand increases.
+This causes the dissociation curve to shift to the left, which further prevents the unloading and delivery of O2 to tissues.
+Oxygen Saturation, Content, and Delivery
+
+Each Hgb molecule can bind up to four O2 atoms, and each gram of Hgb can bind up to 1.34 mL of O2.
+The term O2 saturation (SO2) refers to the amount of O2 bound to Hgb in relation to the maximal amount of O2 (100% O2 capacity) that can bind Hgb.
+At 100% O2 capacity, the heme groups of the Hgb molecules are fully saturated with O2, and at 75% O2 capacity, three of the four heme groups are occupied.
+Binding of O2 to each heme group increases the affinity of the Hgb molecule to bind additional O2.
+24.7
+
+Oxygen delivery from the lungs to tissues is dependent on several factors, including cardiac output, the Hgb content of blood, and the ability of the lung to oxygenate the blood.
+Although Hgb levels are normally very stable, decreased O2 delivery, low Hgb concentration, and low PaO2 stimulate the secretion of erythropoietin.
+Low O2 delivery, low Hgb concentration, and low PaO2 stimulate the secretion of erythropoietin in the kidneys.
+8.
+Tissue hypoxia occurs when insufficient amounts of O2 are supplied to the tissue to conduct normal levels of aerobic metabolism.
+Butler JP, Tsuda A.
+The ability to exercise depends on the capacity of the cardiac and respiratory systems to increase delivery of O2 to tissues and remove CO2 from the body.
+Ventilation increases immediately when exercise begins, and this increase in minute ventilation closely matches the increases in O2 consumption and CO2 production that accompany exercise (
+
+Fig.
+25.7 ).
+Mucosal Immune System: Adaptive and Innate Immunity
+
+In nonmucosal tissues (e.g., spleen, liver, kidney), the body’s primary defense is the classical proinflammatory adaptive, antigen-specific immune response orchestrated in the local draining lymph nodes with afferent and efferent lymph flow.
+Most of the metabolic processing of inhaled or ingested xenobiotic compounds occurs enzymatically within the liver and intestinal tract with members of the cytochrome P-450 (CYP) enzyme families (e.g., CYP1, CYP2, CYP3).
+Thelungsplayakeyroleinthemetabolismofmanyprodrugs,whichareinactive,intoactivedrugs.Administrationofprodrugsimprovestheamountofactivedrugdeliveredtotheirtargetsinthebody.Inmanycases,inactiveprecursorprodrugsaredeliveredsystemicallyorlocally(throughinhalation)tothelungs,wheretheyareactivatedinsitu.Anexampleofthisisbeclomethasonedipropionate(Qvar,BeconaseAQ),amedicationinhaledbypatientswithasthma,whichisactivatedbyesteraseswithinthelungtotheactiveform17-beclamethasonemonopropionate.
+1.
+Controlled Pulmonary Drug Delivery.
+New York: Springer; 2011:21-51.
+RAYBOULD
+
+Chapter 27 Functional Anatomy and General Principles of Regulation in the Gastrointestinal Tract
+
+Chapter 28 The Cephalic, Oral, and Esophageal Phases of the Integrated Response to a Meal
+
+Chapter 29 The Gastric Phase of the Integrated Response to a Meal
+
+Chapter 30 The Small Intestinal Phase of the Integrated Response to a Meal
+
+Chapter 31 The Colonic Phase of the Integrated Response to a Meal
+
+Chapter 32 Transport and Metabolic Functions of the Liver
+
+Upon completion of this chapter the student should be able to answer the following questions: 1.
+What is the neural innervation of the GI tract, and how is GI function regulated?
+2.
+What are some examples of neural, paracrine, and humoral regulation of GI function?
+he gastrointestinal (GI) tract consists of the alimentary tract from the mouth to the anus and includes the associated glandular organs that empty their contents into the tract.
+The overall function of the GI tract is to absorb nutrients and water into the circulation and eliminate waste products.
+The major physiological processes that occur in the GI tract are motility, secretion, digestion, and absorption.
+Most of the nutrients in the diet of mammals are taken in as solids and as macromolecules that are not readily transported across cell membranes to enter the circulation.
+Thus digestion consists of physical and chemical modification of food such that absorption can occur across intestinal epithelial cells.
+Digestion and absorption require motility of the muscular wall of the GI tract to move the contents along the tract and to mix the food with secretions.
+Secretions from the GI tract and associated organs consist of enzymes, biological detergents, and ions that provide an intraluminal environment optimized for digestion and absorption.
+These physiological processes are highly regulated to maximize digestion and absorption, and the GI tract is endowed with complex regulatory systems to ensure this occurs.
+In addition the GI tract absorbs drugs administered by the oral or rectal routes.
+The GI tract also serves as an important organ for excretion of substances.
+It stores and excretes waste substances from ingested food materials and excretes products from the liver such as cholesterol, steroids, and drug metabolites (all sharing the common property of being lipid-soluble molecules).
+When considering the physiology of the GI tract, it is important to remember that it is a long tube that is in contact with the body’s external environment.
+As such, it is vulnerable to infectious microorganisms that can enter along with food and water.
+the portal circulation leading to the liver.
+Thus the liver is unusual in receiving a considerable part of its blood supply from other than the arterial circulation.
+This has major physiological implications in lipid metabolism and also in the ability of drugs to be delivered straight into the systemic circulation.
+The wall of the tubular gut is made up of layers consisting of specialized cells (
+
+Fig.
+27.2
+
+The mucosa is the innermost layer of the GI tract.
+It consists of the epithelium, the lamina propria, and the muscularis mucosae.
+The epithelium is a single layer of specialized cells that line the lumen of the GI tract.
+It forms a continuous layer along the tube and with the glands and organs that drain into the lumen of the tube.
+Within this cell layer are • Fig.
+27.2 General organization of the layers composing the wall of the GI tract.
+a number of specialized epithelial cells; the most abundant are cells termed absorptive enterocytes, which express many proteins important for digestion and absorption of macronutrients.
+In addition, GI hormones have effects on other tissues that have no direct role in digestion and absorption, including endocrine cells in liver and brain.
+EECs are packed with secretory granules, the products of which are released from the cell in response to chemical and mechanical stimuli to the wall of the GI tract (Fig.
+27.5 ).
+In addition, EECs can be stimulated by neural input or other factors not associated with a meal.
+The most common EECs in the gut wall are referred to as the “open” type; these cells have an apical membrane that is in contact with the lumen of the GI tract (generally regarded as the location where sensing occurs) and a basolateral membrane through which secretion occurs.
+There are also “closed”-type EECs that do not have part of their membrane in contact with the luminal surface of the gut; an example is the enterochromaffin-like (ECL) cell in the gastric epithelium, which secretes histamine.
+The vagus nerve, the 10th cranial nerve, innervates the esophagus, stomach, gallbladder, pancreas, first part of the intestine, cecum, and the proximal part of the colon.
+Increased parasympathetic outflow enhances salivary secretion, gastric acid secretion, pancreatic enzyme secretion, gallbladder contraction, and relaxation of the sphincter of Oddi (the sphincter between the common bile duct and duodenum).
+All these responses enhance the ability of the GI tract to receive and digest the incoming food.
+The salivary response is mediated via the ninth cranial nerve; the remaining responses are mediated via the vagus nerve.
+Many of the features of the oral phase are indistinguishable from the cephalic phase.
+The only difference is that food is in contact with the surface of the GI tract.
+Thus there are additional stimuli generated from the mouth, both mechanical and chemical (taste).
+However, many of
+
+CHAPTER 28 The Cephalic, Oral, and Esophageal Phases of the Integrated Response to a Meal the responses initiated by the presence of food in the oral cavity are identical to those initiated in the cephalic phase, because the efferent pathway is the same.
+The responses specifically initiated in the mouth, which consist mainly of the stimulation of salivary secretion, will be discussed next.
+The mouth is important for the mechanical disruption of food and for initiation of digestion.
+Chewing subdivides and mixes the food with the enzymes salivary amylase and lingual lipase and with the glycoprotein mucin, which lubricates food for chewing and swallowing.
+Minimal absorption occurs in the mouth, although alcohol and some drugs are absorbed from the oral cavity, and this can be clinically important.
+However, as with the cephalic phase, it is important to realize that stimulation of the oral cavity initiates responses in the more distal GI tract, including increased gastric acid secretion, increased pancreatic enzyme secretion, gallbladder contraction, and relaxation of the sphincter of Oddi, mediated via the efferent vagal pathway.
+Properties of Secretion
+
+Secretions in the GI tract come from glands associated with the tract (salivary glands, pancreas, and liver), from glands formed by the gut wall itself (e.g., submucosal glands in esophagus and duodenum), and from the intestinal mucosa itself.
+The exact nature of the secretory products can vary tremendously, depending on the function of that region of the GI tract.
+However, these secretions have several characteristics in common.
+Secretions from the GI tract and associated glands include water, electrolytes, protein, and humoral agents.
+Water is essential for generating an aqueous environment for efficient enzyme action.
+Secretion of electrolytes is important for generation of osmotic gradients to drive the movement of water.
+Digestive enzymes in secreted fluid catalyze the breakdown of macronutrients in ingested food.
+Moreover, many additional proteins secreted along the GI tract have specialized functions, some of which are fairly well understood, such as those of mucin and immunoglobulins, and others that are only just beginning to be understood, such as those of trefoil peptides.
+Secretion is initiated by multiple signals associated with the meal, including chemical, osmotic, and mechanical components.
+Secretion is elicited by the action of specific effector substances called secretagogues acting on secretory cells.
+The organic constituents are enzymes (for digestion), mucin (for lubrication and mucosal protection), and other factors such as growth factors, immunoglobulins, bile acids, and absorptive factors.
+During the cephalic and oral phases of the meal, considerable stimulation of salivary secretion takes place.
+Saliva has a variety of functions, including those important for the integrative responses to a meal and for other physiological processes (
+
+Box 28.1 ).
+Pepsinogens are converted to active pepsins by the cleavage of acid-labile linkages.
+The lower the pH, the more rapid the conversion.
+Pepsins also act proteolytically on pepsinogens to form more pepsin.
+Pepsins are most proteolytically active at pH 3 and below.
+Factors that magnify the harmful effect of H+ on the stomach/duodenum or act separately from H+ include pepsin, bile, the bacterium Helicobacter pylori, and the class of drugs known as nonsteroidal antiinflammatory drugs (NSAIDs).
+Indeed, ulcer disease is becoming more common as the population ages and has more need of NSAIDs for non-GI complaints such as arthritis.
+Alcohol, tobacco, and caffeine are also risk factors for ulcers.
+Infectious agents can also cause gastritis (inflammation of the gastric epithelium).
+H.
+pylori is a spiral bacterium that has now become widely recognized as one factor that can lead to gastritis, ulcer formation, and in humans, gastric carcinoma.
+H.
+How do bile acids assist with digestion and assimilation of lipids?
+4.
+What are the mechanisms that provide for appropriate levels of fluidity of the intestinal contents?
+5.
+The main characteristic of the small intestinal phase of the response to a meal is controlled delivery of chyme from the stomach to match the digestive and absorptive capacity of the intestine.
+These stimuli result in a set of changes that represent the intestinal phase of the response to the meal: (1) increased pancreatic secretion, (2) increased gallbladder contraction, (3) relaxation of the sphincter of Oddi, (4) regulation of gastric emptying, (5) inhibition of gastric acid secretion, and (6) interruption of the migrating motor complex (MMC).
+The goal of this chapter is to discuss how such changes are brought about and how they result ultimately in assimilation of nutrients.
+Changes in small intestinal function that occur after the meal has passed through will also be addressed.
+30.1 Ratesofemptyingofdifferentmealsfromadog’sstomach.Asolution(1%glucose)isemptiedfasterthanadigestiblesolid(cubedliver).Notethelagphaseforemptyingofthesolids,whichisrelatedtothetimeneededtoreduceparticlesbelow2mminsize.(AdaptedfromHinderRA,KellyKA.Am J Physiol 1977;233:E335.)100 80 60 40 20 21 3 4 % emptied Hours400 mL 1% glucose 50 g cubed liver Protein Glucose
+
+Thegastrointestinal(GI)tractplaysamajorroleinthesensingandsignalingofingestednutrientsbyactivatingneuralandendocrinepathwaysthatconnectwithothersignals,suchasfatenergystorageandutilization,whichtogetherregulateenergyhomeostasis.SatietysignalsfromtheGItractaregenerallyinvolvedinshort-termregulationoffoodintake,suchasindividualmealsizeandmealduration.Forexample,theluminalcontentsactivatevagalafferentpathways,leadingtosuppressionofmealsize.Inaddition,severalGIhormonesreleasedbynutrientsalsoinfluencefoodintake.Cholecystokinin(CCK)isawell-describedsatietyhormone;itisreleasedbynutrientsanddecreasesfoodintakeafterexogenousadministration.OtherGIhormonesinthisclassincludeglucagon-likepeptide1(GLP-1)andpeptideYY(PYY).Inbothleanandobesehumans,injectionofexogenousPYYinhibitsfoodintake.Along-actinganalogueofGLP-1,exendin-4,iscurrentlybeingusedasanagentforweightcontrolinhumans.
+antral pump), opening of the pylorus to allow the contents to pass, and simultaneous inhibition of duodenal segmental contractions.
+This hormone is physiologically important, in addition to its role in neural pathways, in the regulation of gastric emptying, gallbladder contraction, relaxation of the sphincter of Oddi, and pancreatic secretion.
+Recent evidence suggests that CCK acts both directly (inhibits gastric emptying) and indirectly (stimulates vagal afferent fiber discharge to produce an indirect vagovagal reflex–mediated decrease in gastric emptying).
+How then can gastric emptying proceed in the face of these inhibitory pathways?
+Surgicaltreatmentofobesity,so-calledbariatricsurgery,canachievesubstantialandlastingweightlossandalsohelpameliorateassociatedhealthproblemssuchasinsulinresistance,hyperlipidemia,andelevatedbloodpressure.Initially,surgeryinvolvedjejunoileal bypass, theremovalofasubstantialpartoftheabsorptivesmallintestine,butthisprocedureisassociatedwithmalabsorptionandsubsequentundesirablesequelaesuchasdiarrhea.Avarietyofrevisedsurgicalapproachestoobesityhavebeendevised,includingRoux-en-Ygastricbypassandverticalsleevegastrectomy.Themechanismsbywhichtheseproceduresarethoughttobesuccessfullieinthesmallsizeoftheresidualgastricpouch,wherebymealsizeisdecreasedbecauseofearlysatiety,andabeneficialeffectofthebypassontheprofilesofGIhormones.Recentdataimplythateffectsofsurgeryonbileacidsandthemicrobiomemayalsocontributetobothweightlossandmetabolicbenefits.
+Most of the nutrients ingested by humans are in the chemical form of macromolecules.
+However, such molecules are too large to be assimilated across the epithelial cells that line the intestinal tract and must therefore be broken down into their smaller constituents by processes of chemical and enzymatic digestion.
+Cysticfibrosis(CF)isageneticdiseasethataffectsthefunctionofavarietyofepithelialorgans,includingthelung,intestine,biliarysystem,andpancreas.Previouslythediseasewasalmostuniformlyfatalduringadolescenceasaresultofsevererespiratoryinfections.However,improvedantibiotics,drugsthatimproveclearanceofmucusfromthelungs,correctionofpancreaticinsufficiencyandundernutrition,andrecentUSFoodandDrugAdministration(FDA)approvalofdrugssuchasivacaftor(Kalydeco)andlumacaftor/ivacaftor(Orkambi)nowextendlifeintothefifthdecadeorlaterinsomepatients.CFiscausedbyamutationinCFTR, whichinthegutimpairstheabilitytohydrateandalkalinizetheluminalcontents.IntheGIsystemspecifically,thiscanresultinintestinalobstruction,duodenalmucosalinjury,anddamagetotheliverandbiliarysystemaswellasthepancreas.InmanyCFpatientstheendocrinepancreasisdysfunctional,andtheymustbegivendigestiveenzymesupplementstomaintainadequatenutrientdigestion.Inotherpatientswithmildermutations,pancreatitismaydeveloplaterinlifeintheabsenceofotherclassicCFsymptoms,presumablybecauseofretentionofdigestiveenzymesinthepancreas.Ineithercase,improvedrecognitionandtreatmentofthepulmonarycomplicationsofCFmeanthatGIsymptomssuchasliverfailure,reducedbileflow,pancreatitis,obstruction,andmaldigestion/malabsorptionofnutrientsareacquiringincreasedimportanceasfacetsofthediseasethatmustbemanagedinadults,oftenbymultidisciplinaryteamsofphysiciansandotherhealthcareprofessionals.
+CCK is the product of I cells, which are also localized in the small intestinal epithelium.
+Another important digestive juice that is mixed with the meal in the small intestinal lumen is bile.
+Bile is produced by the liver, and the mechanisms that are involved, as well as the specific constituents, will be discussed in greater detail in when we address the transport and metabolic functions of the liver.
+However, for purposes of the current discussion, bile is a secretion that serves to aid in digestion and absorption of lipids.
+Bile flowing out of the liver is stored and concentrated in the gallbladder until it is released in response to ingestion of a meal.
+Contraction of the gallbladder, as well as relaxation of the sphincter of Oddi, are evoked predominantly by CCK.
+When considering the small intestinal phase of meal assimilation, the bile constituents we are most concerned with are the bile acids.
+These form structures known as micelles that serve to shield the hydrophobic products of lipid digestion from the aqueous environment of the lumen.
+Bile acids are in essence biological detergents, and large quantities are needed on a daily basis for optimal lipid absorption—as much as 1 to 2 g/day.
+The majority of the bile acid pool is recycled from the intestine back to the liver after each meal via the enterohepatic circulation (Fig.
+30.7 ).
+Thus bile acids are synthesized in a conjugated form that limits their ability to passively cross the epithelium •Fig.
+30.7 Enterohepaticcirculationofbileacids.Activeuptakeofconjugatedbileacidsoccursviatheapicalsodium-dependentbileacidtransporter(asbt).
+lining the intestine so that they are retained in the lumen to participate in lipid assimilation (discussed in detail under that heading).
+However, when the meal contents reach the terminal ileum, after lipid absorption has been completed, the conjugated bile acids are reabsorbed by a symporter, the apical Na+-dependent bile acid transporter (asbt), that specifically takes up conjugated bile acids in association with sodium ions.
+Only a minor portion of the bile acid pool is left to spill over into the colon in health, and here bile acids become deconjugated and subject to passive reabsorption (see
+
+Fig.
+30.7).
+The net effect is to cycle the majority of the bile acid pool between the liver and intestine on a daily basis, coincident with signals arising in the postprandial period.
+Bile acids also exert biological actions beyond their role as detergents by binding to both cell surface and nuclear receptors in a variety of cell types throughout the body.
+In this way they regulate their own synthesis as well as other metabolic processes.
+The body, particularly the liver (see ), has substantial ability to interconvert various amino acids subject to the body’s needs.
+However, some amino acids, termed the essential amino acids, cannot be synthesized by the body either de novo or from other amino acids and thus must be obtained from the diet.
+The amino acids that must be obtained in this way in humans are shown in
+
+Fig.
+Amino acids liberated from these peptides that are not required by the enterocyte are in turn exported across the basolateral membrane and enter blood capillaries to be transported to the liver via the portal vein.
+PepT1 is also of clinical interest because it can mediate the uptake of so-called peptidomimetic drugs, which include a variety of antibiotics as well as cancer chemotherapeutic agents.
+The mechanisms by which amino acids and peptidomimetic drugs exit the enterocyte are not fully understood but are presumed to involve additional transport proteins.
+It is also important to consider that the intestine is presented daily not only with dietary lipid but also with lipid originating from the liver in biliary secretions, as described in more detail in .
+Indeed, the cholesterol supplied in bile exceeds that provided in the diet on a daily basis in all but the most egg-loving individuals.
+Finally, though present in only trace amounts, the fat-soluble vitamins (A, D, E, K) are essential nutrients that should be supplied in the diet to avoid disease.
+These substances are almost entirely insoluble in water and thus require special handling to promote their uptake into the body.
+Emulsification and Solubilization of Lipids
+
+When a fatty meal is ingested, the lipid becomes liquefied at body temperature and floats on the surface of the gastric contents.
+This would limit the area of the interface between the aqueous and lipid phases of the gastric contents and thus restrict access of enzymes capable of breaking down the lipid to forms that can be absorbed.
+This is because the lipolytic enzymes, as proteins, reside in the aqueous phase.
+Lipid absorption is also facilitated by formation of a micellar solution with the aid of bile acids supplied in biliary secretions.
+Details of this process will be discussed subsequently.
+Lipase also displays an apparent paradox in that it is inhibited by bile acids, which also form part of the small intestinal contents.
+Bile acids adsorb to the surface of the oil droplets and cause lipase to dissociate.
+Colipase is a bridging molecule that binds to bile acids and to lipase; it anchors lipase to the oil droplet even in the presence of bile acids.
+Interestingly this enzyme requires bile acids for activity (contrast with lipase, discussed earlier), and it is related to an enzyme produced in breast milk that plays an important role in lipolysis in neonates.
+As lipolysis proceeds, the products are abstracted from the lipid droplet, first into a lamellar (membrane) phase and subsequently into mixed micelles composed of lipolytic products as well as bile acids.
+The amphipathic (meaning they have both a hydrophobic and hydrophilic face) bile acids serve to shield the hydrophobic regions of lipolytic products from water while presenting their own hydrophilic faces to the aqueous environment (
+
+Fig.
+30.15 ).
+Micelles are truly in solution and thus markedly increase lipid solubility in the intestinal contents.
+This increases the rate at which molecules such as fatty acids diffuse to the absorptive epithelial surface.
+Thus patients who have insufficient output of bile acids (caused, for example, by a gallstone that obstructs bile output) do not normally show fat malabsorption.
+On the other hand, cholesterol and the fat-soluble vitamins are almost totally insoluble in water and accordingly require micelles to be absorbed even after they have been digested.
+Thus if luminal bile acid concentrations fall below the critical micellar concentration, patients can become deficient in fat-soluble vitamins.
+•Fig.
+30.15 Schematicdepictionofbileacids(A)andmixedmicelles(B).Bileacidsinsolutionareamphipathic.Mixedmicellesarecylindricalassemblagesofbileacidswithotherdietarylipids.
+Uptake of Lipids and Subsequent Handling
+
+The products of fat digestion are believed to be capable of crossing cell membranes readily because of their lipophilicity.
+However, recent evidence suggests that their uptake may alternatively or additionally be regulated via the activity of specific membrane transporters.
+A microvillus membrane fatty acid–binding protein (MVM-FABP) provides for the uptake of long-chain fatty acids across the brush border.
+Likewise, Niemann-Pick C1–like 1 (NPC1L1) has recently been identified as an uptake pathway for cholesterol in enterocytes and may be a therapeutic target in patients who suffer from pathological increases in circulating cholesterol (hypercholesterolemia).
+However, uptake of cholesterol overall is relatively inefficient because this molecule, along with plant sterols, can also be actively effluxed from enterocytes back into the cytosol by a heterodimeric complex of two ATP-binding cassette (ABC) transporters termed ABC G5 and G8.
+Arelativelynewtreatmentforhypercholesterolemiatargetsabsorptionofcholesterol,eitherderivedfromthedietorinbile,acrossthesmallintestinalepithelium.EzetimibeisadrugthatspecificallyblockscellularuptakeofcholesterolbyinhibitingtheactivityoftheNPC1L1proteinexpressedintheapicalmembraneofenterocytes.Inconjunctionwithotherdrugsdesignedtocounteratherosclerosis,thismaybeausefuladjunctinthatitcaninterrupttheenterohepaticcirculationaswellaspreventabsorptionofdietarycholesterol.Clinicalstudiessuggestthatezetimibemaysynergisticallyimprovetheefficacyofotherstrategiesdesignedtoreducecirculatinglevelsoflow-densitylipoproteincholesterolinthoseatriskforcardiovasculardisease,suchastheuseofstatindrugs.
+Lipids also differ from carbohydrates and proteins in terms of their fate after absorption into the enterocyte.
+Unlike monosaccharides and amino acids, which leave the enterocyte in molecular form and enter the portal circulation, the products of lipolysis are reesterified in the enterocyte to form triglycerides, phospholipids, and cholesterol esters.
+These metabolic events take place in the smooth endoplasmic reticulum.
+Concurrently the enterocyte synthesizes a series of proteins known as apolipoproteins in the rough endoplasmic reticulum.
+These proteins are then combined with the resynthesized lipids to form a structure known as a chylomicron, which consists of a lipid core (predominantly triglyceride with much less cholesterol, phospholipid, and fat-soluble vitamin esters) coated by the apolipoproteins.
+The chylomicrons are then exported from the enterocyte by a process of exocytosis.
+However, on entering the lamina propria, they are too large (≈750–5000 Å in diameter) to permeate through the intercellular spaces of the mucosal capillaries.
+Instead they are taken up into lymphatics in the lamina propria and therefore bypass the portal circulation and, at least for their first pass, the liver.
+A diet rich in medium-chain triglycerides may be of particular benefit in patients with inadequate bile acid pools.
+This makes sense as a mechanism to match nutrient delivery to the available capacity to digest and absorb the components of the meal.
+•Fig.
+The presence of chyme in the duodenum retards additional gastric emptying, thus helping match nutrient delivery to the ability of the small intestine to digest and absorb such substances.
+3.
+Digestion and absorption in the small intestine are aided by two digestive juices derived from the pancreas (pancreatic juice) and liver (bile).
+Bile is produced by the liver and stored in the gallbladder until needed in the postprandial period.
+Bile acids, important components of bile, are biological detergents that solubilize the products of lipid digestion.
+•Fig.
+Colonic bacteria also metabolize other endogenous substances such as bile acids and bilirubin, thereby influencing their disposition.
+This negative feedback mechanism matches the rate of delivery of colonic contents to the segment’s capacity to process and absorb the useful components.
+They form secondary bile acids and deconjugate bile acids that have escaped uptake in the terminal ileum, so they can be reabsorbed.
+How does the liver contribute metabolic, detoxification, and excretory functions that are vital to life?
+2.
+What cell types make up the liver, what is their unusual arrangement, and what is the liver’s unique portal blood supply?
+3.
+What is the function of bile as an excretory fluid, what are the mechanisms that underlie its formation, and what is the role of the enterohepatic circulation?
+4.
+How is bile is stored and concentrated in the gallbladder, and what are the mechanisms that coordinate gallbladder emptying with ingestion of a meal?
+5.
+How are ammonia and bilirubin eliminated from the body?
+Overview of the Liver and Its Functions
+
+The liver is a large multilobed organ located in the abdominal cavity whose function is intimately associated with that of the gastrointestinal system.
+The liver serves as the first site of processing for most absorbed nutrients and also secretes bile acids, which as we learned in , play a critical role in absorption of lipids from the diet.
+In addition the liver is a metabolic powerhouse, critical for disposing of a variety of metabolic waste products and xenobiotics from the body by converting them to forms that can be excreted.
+The liver stores or produces numerous substances needed by the body, such as glucose, amino acids, and plasma proteins.
+In general, key functions of the liver can be divided into three areas: (1) contributions to whole-body metabolism, (2) detoxification, and (3) excretion of protein-bound/lipid-soluble waste products.
+In this chapter we discuss the structural and molecular features of the liver and biliary system that subserve these functions, as well as their regulation.
+Although the liver contributes in a pivotal way to the maintenance of whole-body biochemical status, a complete discussion of all the underpinning reactions is beyond the scope of this chapter.
+We will confine our discussion primarily to hepatic functions that relate to gastrointestinal physiology.
+Metabolic Functions of the Liver
+
+Hepatocytes contribute to metabolism of the major nutrients: carbohydrates, lipids, and proteins.
+Thus the liver plays an important role in glucose metabolism by engaging in gluconeogenesis, conversion of other sugars to glucose.
+The liver also stores glucose as glycogen at times of glucose excess (e.g., postprandial period) and then releases stored glucose into the bloodstream as it is needed.
+This process is referred to as the glucose buffer function of the liver.
+When hepatic function is impaired, glucose concentrations in blood may rise excessively after ingestion of carbohydrate; conversely, between meals, hypoglycemia may be seen because of an inability of the liver to contribute to carbohydrate metabolism and interconversion of one sugar to another.
+Hepatocytes also participate in lipid metabolism.
+They are a particularly rich source of the metabolic enzymes engaged in fatty acid oxidation to supply energy for other body functions.
+Hepatocytes also convert products of carbohydrate metabolism to lipids that can be stored in adipose tissue and synthesize large quantities of lipoproteins, cholesterol, and phospholipids, the latter two being important in the biogenesis of cell membranes.
+In addition, hepatocytes convert a considerable portion of synthesized cholesterol to bile acids, which will be discussed in more detail later in this chapter.
+The liver also plays a vital role in protein metabolism.
+The liver synthesizes all the nonessential amino acids (see ) that do not need to be supplied in the diet, in addition to participating in interconverting and deaminating amino acids so the products can enter biosynthetic pathways for carbohydrate synthesis.
+With the exception of immunoglobulins, the liver synthesizes almost all the proteins present in plasma (especially albumin, which determines plasma oncotic pressure) as well as most of the important clotting factors.
+Patients suffering from liver disease may develop peripheral edema secondary to hypoalbuminemia and are also susceptible to bleeding disorders.
+Finally, the liver is the critical site for disposal of the ammonia generated from protein catabolism.
+This is accomplished by converting ammonia to urea, which is •Fig.
+The Liver and Detoxification
+
+The liver serves both as a gatekeeper, by limiting entry of toxic substances into the bloodstream, and as a garbage disposal, by extracting potentially toxic metabolic products produced elsewhere in the body and converting them to chemical forms that can be excreted.
+The liver fulfills these functions in part because of its unusual blood supply.
+Unlike all other organs, the majority of blood arriving at the liver is venous in nature and is supplied via the portal vein from the intestine (
+
+Fig.
+32.1 ).
+As such, the liver is strategically located to receive both absorbed nutrients and potentially harmful absorbed molecules such as drugs and bacterial toxins.
+Depending on the efficiency with which these molecules are extracted by hepatocytes and subjected to first-pass metabolism, little or none of the absorbed substance may make it into the systemic circulation.
+CHAPTER 32 Transport and Metabolic Functions of the Liver
+
+The liver has two levels at which it removes and metabolizes/detoxifies substances originating from the portal circulation.
+The first of these is physical.
+Blood arriving in the liver percolates among cells of the macrophage lineage, known as Kupffer cells.
+The products of these reactions are then excreted into bile or returned to the bloodstream to ultimately be excreted by the kidneys.
+We will return to the precise mechanisms involved in detoxification of some key metabolic waste products later in this chapter.
+Role of the Liver in Excretion
+
+The kidneys play an important role in excretion of water-soluble catabolites, as discussed in the renal section.
+Only relatively small water-soluble catabolites can be excreted by the process of glomerular filtration.
+The mechanism involves the liver, which excretes these substances in bile.
+Hepatocytes take up these substances with high affinity by virtue of an array of basolateral membrane transporters, and the substances are subsequently metabolized at the level of microsomes and in the cytosol (
+
+Table 32.1 ).
+Ultimately, substances destined for excretion in bile are exported across the canalicular membrane of hepatocytes via a different array of transporters.
+The features of bile allow solubilization of even lipophilic substances, which can then be excreted into the intestine and ultimately leave the body in feces.
+Structural Features of the Liver and Biliary System
+
+Hepatocytes, the major cell type in the liver, are arranged in anastomosing cords that form plates around which large volumes of blood circulate (
+
+Fig.
+32.2 ).
+The liver receives a high blood flow that is disproportionate to its mass, which ensures that hepatocytes receive high quantities of both O2 and nutrients.
+Hepatocytes receive more than 70% of their •Fig.
+32.2 Diagrammaticrepresentationofahepaticlobule.Platesofhepatocytesarearrayedradiallyaroundacentralvein.Branchesoftheportalveinandhepaticarteryarelocatedontheperipheryofthelobuleandformthe“portaltriad”togetherwiththebileduct.Bloodfromtheportalveinandhepaticarterypercolatesaroundthehepatocytesviathesinusoidsbeforedrainingintothecentralvein.(ModifiedfromBloomW,FawcettDW.A Textbook of Histology.
+The plates of hepatocytes that constitute the liver parenchyma are supplied by a series of sinusoids, which are low-resistance cavities supplied by branches of both the portal vein and hepatic artery.
+During fasting, many sinusoids are collapsed, but more can gradually be recruited as portal blood flow increases during the period after a meal when absorbed nutrients are transported to the liver.
+The low resistance of the sinusoidal cavities means that blood flow through the liver can increase considerably without •Fig.
+32.3 Interrelationshipsofthemajorcelltypesintheliver.
+a concomitant increase in pressure.
+Eventually the blood drains into central branches of the hepatic vein.
+Hepatic endothelial cells contain specialized openings known as fenestrations that are large enough to permit passage of molecules as big as albumin.
+The space of Disse is also the location of another important hepatic cell type, the stellate cell.
+Stellate cells serve as storage sites for retinoids and in addition are the source of key growth factors for hepatocytes.
+Under abnormal conditions, stellate cells are activated to synthesize large quantities of collagen, which contributes to the hepatic dysfunction.
+Ifthecirculationoftheliver(particularlyitssinusoids)iscompressedbyfibrosis,theliverlosesitsabilitytoaccommodatetheincreasesinbloodflowthatoccurafteramealwithoutaconcomitantincreaseinpressure.Becauseofthefenestrations,albuminescapesfromthecirculationandalbumin-richfluidweepsfromthesurfaceoftheliverintotheabdominalcavity,whereitoverwhelmsthelymphaticdrainage.Thisconditionisknownasascites andisreflectedinaconsiderableincreaseinthegirthofmanypatientswithliverdisease.Aspressureintheliverbuilds,newcollateralbloodvesselsforminanattempttocircumventtheobstructionandreducetheportalhypertension.Someofthesevesselsaredirectedtoabdominalstructuresand,becauseoftheirthinweakwalls,arepronetorupture.Aparticularexampleisformationofhigh-pressurecollateralstotheesophagus,whichcanthenbecomevaricesthatbleedintothelumen.Bleedingintotheesophageallumenisveryhardtocontrolandisthusamedicalemergency.Evenintheabsenceofbleeding,moreover,theformationofcollateralbloodvesselsbypassestheremainingmetaboliccapacityoftheliver,andlevelsoftoxinssuchasammoniaareincreasedandcanexertadverseeffectselsewhereinthebody.
+Infectionoftheliverwithcertainvirusesoroverexposuretotoxicsubstancessuchasalcoholkillshepatocytesandactivateshepaticstellatecells,whichsynthesizeexcessiveamountsofcollagenthatresultinthehistologicappearanceoffibrosis.Iftheinsultischronic,thefibrosiseventuallybecomesirreversible,aconditionknownascirrhosis.
+Thefibroticscarredareascrowdoutthehepatocytemass,therebyreducingthesynthetic,metabolic,andexcretorycapacityoftheliver.Fibroticmassespressonthesinusoidsandpreventthemfromexpandingasportalbloodflowtotheliverincreasesduringthepostprandialperiod.Edemamaydevelopinpatientswithchronicliverinjuryasaresultofreducedlevelsofalbumininblood,andascitesmaythendevelop,inwhichfluidaccumulatesintheperitonealcavitysecondarytoincreasedportalpressure.Eventually,accumulationoftoxicsubstancesinthebloodstreamcanleadtojaundice,itching,andneurologicalcomplications.Ifhepaticfunctionbecomescompromisedbeyondacertainlevel,theonlyeffectivetreatmentislivertransplantation.
+Hepatocytes are also the origination point for the biliary system.
+Although hepatocytes are considered to be epithelial cells with basolateral and apical membranes, the spatial arrangement of these two cell domains differs from that seen in simple columnar epithelium, such as that lining the gastrointestinal tract.
+Rather, in the liver the apical surface of the hepatocyte occupies only a small fraction of the cell membrane, and the apical membranes of adjacent cells oppose each other to form a channel between the cells known as the canaliculus (see
+
+Fig.
+32.3 ).
+The role of canaliculi is to drain bile from the liver, and these canaliculi drain into biliary ductules that are lined by classic columnar epithelial cells known as cholangiocytes.
+Ultimately the biliary ductules drain into large bile ducts that coalesce into the right and left hepatic ducts to permit exit of bile from the liver.
+These in turn form the common hepatic duct, from which bile can flow into either the gallbladder (via the cystic duct) or the intestine (via the common bile duct;
+
+Fig.
+32.4 ) on the basis of prevailing pressure relationships.
+One other feature of the structural organization of the liver bears emphasis because of its clinical significance.
+Branches of the hepatic vein, hepatic artery, and bile ducts run in parallel in the so-called hepatic triad.
+Hepatocytes lying closest to this triad are referred to as periportal, or zone 1, and have the greatest supply of oxygen and nutrients.
+In contrast, hepatocytes lying closest to branches of the hepatic vein are referred to as pericentral, or zone 3.
+The latter cells are more sensitive to ischemia, whereas the former are more sensitive to oxidative injury.
+Thus the location of damaged cells on biopsy may provide clues to the cause of a given case of liver injury.
+Zone 1 cells are most active in detoxification functions in normal circumstances, but •Fig.
+32.4 Functionalanatomyofthebiliarysystem.Right and left hepatic ducts from liver Common hepatic duct Common bile duct Cystic duct Sphincter of Oddi Duodenum Gallbladder zone 2 (intermediate between zones 1 and 3) and zone 3 cells can progressively be recruited in cases of liver disease.
+Conversely, zone 3 cells are thought to be most active in bile acid synthesis.
+Bile is the excretory fluid of the liver that plays an important role in lipid digestion.
+Bile formation begins in hepatocytes, which actively transport solutes into bile canaliculi across their apical membranes.
+Bile is a micellar solution in which the major solutes are bile acids, phosphatidylcholine, and cholesterol in an approximate ratio of 10:3:1, respectively.
+Secretion of these solutes drives concomitant movement of water and electrolytes across the tight junctions that link adjacent hepatocytes to form canalicular bile.
+The majority of bile flow is driven by the secretion of bile acids across the apical membrane of hepatocytes via an adenosine triphosphatase (ATPase) transporter known as the bile salt export pump (BSEP; see
+
+Table 32.1 ).
+The composition of the resulting fluid can be modified further as it flows through the biliary ductules (resulting in hepatic bile) and still further on storage in the gallbladder (gallbladder bile).
+Ultimately bile becomes a concentrated solution of biological detergents that aids in solubilization of the products of lipid digestion in the aqueous environment of the intestinal lumen, thereby enhancing the rate at which lipids are transferred to the absorptive epithelial surface.
+It also serves as a medium in which metabolic waste products are exported from the body.
+Thoughrare,avarietyoffamilialsyndromesthataremanifestedasprogressivecholestasishavetaughtusagreatdealaboutthemolecularnatureofthetransportersthatdeliverbileconstituentsintothecanaliculus.Forexample, (PFICII)hasbeenmappedtoamutationinBSEP thatresultsinanalmosttotalabsenceofbileacidsinbile.Cholestasisdevelopsinpatientswiththisdisorder,buttheyhaverelativelylittleifanyevidenceofbileductinjury.TypeIIIPFIContheotherhandisamuchmoreaggressivediseaseinwhichcholestasisisaccompaniedbyearlyincreasesincirculatingγ-glutamyltranspeptidase.Themolecularculpritisamutationthatabolishesexpressionofmultidrug resistance protein 3 (MDR3).Intheabsenceofthistransporter,phosphatidylcholineisnolongerabletoenterbile,thusillustratingtheimportanceofthislipidinprotectingcholangiocytesfromtheinjuriouseffectsofbileacids,becausemixedmicellescannotforminitsabsence.
+Bile acids are produced by hepatocytes as end products of cholesterol metabolism.
+Cholesterol is selectively metabolized by a series of enzymes that result in formation of bile acid (
+
+Fig.
+32.5 ).
+The initial and rate-limiting step is addition of a hydroxyl group to the 7 position of the steroid nucleus by the enzyme cholesterol 7α-hydroxylase.
+The side chain of the product of this reaction is then shortened and a carboxylic acid function added by C27 dehydroxylase to yield chenodeoxycholic acid, a dihydroxy bile acid.
+Alternatively the product is further hydroxylated at the 12 position and then acted on by C27 dehydroxylase to yield cholic acid, a trihydroxy bile acid.
+Bile acid synthesis can be up-or downregulated depending on the body’s requirements (Fig.
+32.6 ).
+For example, if bile acid levels are reduced in the blood flowing to the liver, synthesis can be increased up to 10-fold.
+Conversely, feeding of bile acids profoundly suppresses new synthesis of bile acids by hepatocytes.
+The mechanisms underlying these changes in bile acid synthesis relate to changes in expression of the enzymes involved.
+Bile acids activate a variety of cell surface and nuclear receptors in hepatocytes, leading ultimately to activation of specific transcription factors that regulate enzyme abundance.
+Chenodeoxycholic acid and cholic acid are defined as primary bile acids because they are synthesized by the hepatocyte (see
+
+Fig.
+32.5 ).
+Collectively these three products of bacterial metabolism are referred to as secondary bile acids.
+One additional important biochemical modification occurs for both primary and secondary bile acids in the hepatocyte (see
+
+Fig.
+32.5 ).
+These molecules are conjugated with either glycine or taurine, which significantly depresses their pKa.
+The result is that conjugated bile acids are almost totally ionized at the pH prevailing in the small intestinal lumen and thus cannot passively traverse cell membranes.
+Consequently the conjugated bile acids are retained in the intestinal lumen until they are actively absorbed in the terminal ileum via the apical sodium-dependent bile salt transporter (asbt).
+Conjugated bile acids that escape this uptake step are deconjugated by bacterial enzymes in the colon, and the resulting unconjugated forms are passively reabsorbed across the colonic epithelium because they are no longer charged.
+Hepatic Aspects of Enterohepatic Circulation of Bile Acids
+
+Bile acids assist in digestion and absorption of lipids by acting as detergents rather than enzymes, and thus a significant mass of these molecules is required to solubilize all dietary lipids.
+Via the enterohepatic circulation, actively reabsorbed conjugated bile acids travel through the portal blood back to the hepatocyte, where they are efficiently taken up by basolateral transporters that may be Na+ dependent or independent (see
+
+Table 32.1 ).
+Similarly, bile acids that are deconjugated in the colon also return to the hepatocyte, where they are reconjugated to be secreted into bile.
+In this way a pool of circulating primary and secondary
+
+Cholesterol Major bile acids Cholic acid HO Primary Secondary OH OH COOH C27 dehydroxylase 7˜-Hydroxylase (12˜-hydroxylase) HO HO OH COOH Chenodeoxycholic acid Deoxycholic acid Conjugation of bile acids HO OH COOH HO OH 3 7 12 OH C O O OH C O–H CH2N H Glycine, pKa˜3.7 Taurine, pKa˜1.5 or SO2O–HN CH2CH2 H HO OH COOH Ursodeoxycholic acid HO COOH Lithocholic acid Liver Colon (bacteria) •Fig.
+32.5 Structuresofthemajorprimaryandsecondarybileacidsofbile.Primarybileacidsaresynthesizedintheliver.Secondarybileacidsareproducedwhenintestinalbacteriaactonprimarybileacids.Atthebottomofthefiguretheconjugationofcholicacidwithglycineortaurineisshown.
+bile acids is produced, and daily synthesis is then equal only to the minor fraction (≈10%/day, or 200–400 mg) that escapes uptake and is lost in stool (
+
+Fig.
+32.7 ).
+The only exception to this rule is lithocholic acid, which is preferentially sulfated in the hepatocyte rather than being conjugated with glycine or taurine.
+The majority of the sulfate conjugates are lost from the body after each meal because they are not substrates for asbt, thereby avoiding accumulation of a potentially toxic molecule.
+Some comment should also be made with respect to the role of bile acids in whole-body cholesterol homeostasis.
+The pool of cholesterol in the body reflects its daily synthesis as well as the relatively minor component derived from inefficient dietary uptake, balanced against loss from the body, which can only occur in health via bile (
+
+Fig.
+32.8 ).
+Cholesterol can be excreted in two forms, either as the native molecule or after its conversion to bile acids.
+The latter account for up to a third of the cholesterol excreted per day despite enterohepatic recycling.
+Thus one strategy for treating hypercholesterolemia is to interrupt the enterohepatic circulation of bile acids, which drives increased conversion of cholesterol to bile acids; the bile acids are then lost from the body in feces.
+As noted earlier, bile also contains cholesterol and phosphatidylcholine.
+Cholesterol transport across the canalicular membrane is mediated at least in part by a heterodimer of the active transporters we discussed in as participating in the efflux of cholesterol from the small intestinal epithelial cells, namely, ABC G5 and ABC G8 (see 32.1 ).
+Phosphatidylcholine derives from the inner leaflet of the canalicular membrane and is specifically “flipped” across the membrane by another ABC family transporter called multidrug resistance protein 3 (MDR3).
+Furthermore, 5.0
+
+Limit of intestinal absorption 0.5 30 0.0 0.25 0.5 0.75 1.0 1.25 Diet Hepatic and extra-hepatic synthesis To bile As bile acids As cholesterol In health, input = output Cholesterol (g/day) 0.5 •Fig.
+32.6 Relationshipbetweenratesofbileacidsynthesisandsecretion.Thebileacidsecretionratenormallyaverages30g/24h,whereasthesynthesisrateaverages0.5g/24h.Thepairsofverticalandhorizontaldottedlinesdepictthenormalrangeforbileacidsecretionandsynthesis,respectively.Increasedsecretion(simulatedbybileacidfeeding)increasestherateofreturnofbileacidstotheliverviaportalblood,whichexertsanegativefeedbackonsynthesis.Conversely,interruptionoftheenterohepaticcirculation,suchasafterilealresection,canincreasesynthesistovaluesmorethan10-foldhigherthannormal.(FromCareyMC,CahalaneMJ.In:AriasIMetal.[eds].The Liver: Biology and Pathobiology.
+2nded.NewYork:RavenPress;1988.) •Fig.
+32.8 Dailycholesterolbalanceinhealthyadulthumans.
+•Fig.
+32.9 Pathwaysforentryofsolutesintobile.(ModifiedfromBarrettKE.Gastrointestinal Physiology.
+NewYork:McGraw-Hill;2006.) because mixed micelles composed of bile acids, phosphatidylcholine, and cholesterol are osmotically active and the tight junctions that link adjacent hepatocytes are relatively leaky, water is drawn into the canalicular lumen, as well as other plasma solutes (e.g., Ca++, glucose, glutathione, amino acids, urea) at concentrations essentially approximating •Fig.
+32.7 Relativeamountsofbileacidsindifferentbodypoolsand theenterohepaticcirculation.Therelativeamountsareindicatedbythe widthofthegreenlines.Thusthefigureillustratesthatthemajorityof thebileacidpoolcirculatesbetweentheliver,gallbladder,andsmall
+
+Fig.
+32.9 ).
+Finally, conjugated bilirubin, which is water soluble, and a variety of additional organic and xenobiotics are secreted into bile across the apical intestine,ratherthanbeinginthesystemiccirculation.membrane of the hepatocyte.
+•Fig.
+32.10 Themajortransportprocessesofcholangiocytesthatsecreteanalkaline-richfluidandreclaimusefulsubstances.AQP,aquaporin;CFTR,cysticfibrosistransmembraneconductanceregulator;GGT,γ-glutamyltranspeptidase;NKCC1,sodium/potassium/2chloridecotransporter1;NBC,sodium/bicarbonatecotransporter;NHE1,sodium/hydrogenexchanger1,SGLT-1,sodium-glucosecotransporter1;GLUT1,glucosetransporter1.
+The cholangiocytes lining the biliary ductules are specifically designed to modify the composition of bile (
+
+Fig.
+32.10 ).
+Useful solutes (e.g., glucose, amino acids) are reclaimed by the activity of specific transporters.
+Chloride ions in bile are also exchanged for HCO3 − , rendering the bile slightly alkaline and reducing the risk of precipitation of Ca++ .
+Glutathione is broken down on the surface of cholangiocytes into its constituent amino acids by the enzyme γ-glutamyl transpeptidase (GGT), and the products are reabsorbed.
+Bile is also diluted at this site, in concert with ingestion of a meal, in response to hormones such as secretin that increase HCO3 − secretion and stimulate insertion of aquaporin water channels into the cholangiocyte’s apical membrane.
+Flow of bile is thereby increased during the postprandial period when bile acids are needed to aid in assimilation of lipid.
+Role of the Gallbladder
+
+Finally, bile enters the ducts and is conveyed toward the intestine.
+However, in the period between meals, outflow is blocked by constriction of the sphincter of Oddi, and thus bile is redirected to the gallbladder.
+The gallbladder is a muscular sac lined with high-resistance epithelial cells.
+During gallbladder storage, bile becomes concentrated because sodium ions are actively absorbed in exchange for protons, and bile acids, as the major anions, are too large to exit across the gallbladder epithelial tight junctions (Fig.
+32.11 ).
+However, although the concentration of bile acids can rise more than 10-fold, bile remains isotonic because a •Fig.
+32.11 Mechanismsaccountingforconcentrationofbileduringstorageinthegallbladder.NHE,sodium/hydrogenexchanger;BA−,bileacidanion;AQP1,aquaporin1.
+single micelle acts as only one osmotically active particle.
+Any additional bile acid monomers that become available as a result of concentration are thus immediately incorporated into existing mixed micelles.
+This also reduces to some extent the risk that cholesterol will precipitate from bile.
+However, cholesterol is supersaturated in the bile of many adults, with precipitation normally being inhibited by the presence of antinucleating proteins.
+Prolonged storage of bile increases the chance that nucleation can occur, thus making a good case for never skipping breakfast and perhaps explaining why gallstone disease is relatively prevalent in humans.
+Humansareunusuallysusceptibletogallstones, whichrepresentprecipitatedbileconstituentsthataccumulateinthegallbladderorelsewhereinthebiliarytree.GallstonesarecomposedpredominantlyofcholesterolorCa++ bilirubinate(cholesterolvs.pigmentstones,respectively).Theirsignificanceliesintheirpropensitytoobstructbiliaryflowandtherebyresultinpain,poortoleranceoflargefattymeals,retentionofbiliaryconstituents,and(ifleftuntreated)liverinjury.Insusceptibleindividuals,mechanismsthatnormallypreventnucleationofsaturatedbileareeitherdefectiveorovercome,andsmallcrystalsformandcangrowintogallstones.Humanbileisoftensupersaturatedintermsofitscholesterolcontent,thusincreasingtheriskforstoneformation,particularlyduringprolongedfasting.Cholesterolgallstonesareespeciallycommoninmiddle-agedwomenwhoareobese,particularlythosewhohavebornechildren.Thisincreasedprevalenceisapparentlydueatleastinparttotheabilityofestrogentoincreasehepaticcholesterolsecretion.Inseverecasesofgallstonediseasethegallbladdermayberemovedsurgically,whichisusuallyaccomplishedlaparoscopically.SmallgallstonesthathavelodgedinthebiliarytreecansometimesberetrievedendoscopicallybyinsertingasmallsnarethroughthesphincterofOddifromanendoscope.
+Bile is secreted from the gallbladder in response to signals that simultaneously relax the sphincter of Oddi and contract the smooth muscle that encircles the gallbladder epithelium (
+
+Fig.
+32.12 ).
+A critical mediator of this response is cholecystokinin.
+In addition, intrinsic neural reflexes and vagal pathways, some of which themselves are stimulated by the ability of cholecystokinin to bind to vagal afferents, also contribute to gallbladder contractility.
+The net result is ejection of a concentrated bolus of bile into the duodenal lumen, where the constituent mixed micelles can aid in lipid uptake.
+Then, when no longer needed, the bile acids are reclaimed and reenter the enterohepatic circulation to begin the cycle again.
+However, the other components of bile are largely lost in stool, thus providing for their excretion from the body.
+Bilirubin Formation and Excretion by the Liver
+
+The liver is also important for excretion of bilirubin, which is a metabolite of heme that is potentially toxic to the body.
+Indeed, red blood cells account for 80% of bilirubin production, with the remainder coming from additional heme-containing proteins in other tissues such as skeletal muscle and the liver.
+32.12 Neurohumoralcontrolofgallbladdercontractionandbiliarysecretion.ThepathwayalsoinvolvesrelaxationofthesphincterofOdditopermitoutflowofbileintotheduodenum.ACh,acetylcholine;CCK,cholecystokinin;NO,nitricoxide;VIP,vasoactiveintestinalpolypeptide.
+Bilirubin and its metabolites are also notable for the fact that they provide color to bile, feces, and to a lesser extent urine.
+By the same token, when bilirubin accumulates in the circulation as a result of liver disease, it is responsible for the common symptom of jaundice, or yellowing of the skin and conjunctiva.
+Bilirubin is synthesized from heme by a two-stage reaction that takes place in phagocytic cells of the reticuloendothelial system, including Kupffer cells and cells in the spleen (
+
+Fig.
+32.13 ).
+The enzyme heme oxygenase that is present in these cells liberates iron from the heme molecule and produces the green pigment biliverdin.
+This in turn can be reduced to form yellow bilirubin.
+When this complex reaches the liver, it enters the space of Disse, where bilirubin is selectively taken up across the basolateral membrane of hepatocytes via an OATP transporter (see
+
+Table 32.1 ).
+In the microsomal compartment, bilirubin is then conjugated with one or two molecules of glucuronic acid to enhance its aqueous solubility.
+The reaction is catalyzed by UDP glucuronyl transferase (UGT).
+This enzyme is synthesized only slowly after birth, which explains why mild jaundice is relatively common in •Fig.
+32.13 Conversionofhemetobilirubin.Thereactionsinsidethedashedboxoccurincellsofthereticuloendothelialsystem.NADP+,oxidizedformofnicotinamideadeninedinucleotidephosphate;NADPH,reducedformofnicotinamideadeninedinucleotidephosphate.
+newborn infants.
+The bilirubin conjugates are then secreted into bile by a multidrug resistance–associated protein (MRP2) located in the canalicular membrane.
+Notably the conjugated forms of bilirubin cannot be reabsorbed from the intestine, thereby ensuring they can be excreted.
+Measurement of bilirubin in plasma, as well as assessment of whether it is unconjugated or conjugated, is an important tool in the evaluation of liver disease.
+The presence of unconjugated bilirubin, which is essentially fully albumin bound and cannot be excreted in urine, reflects either loss of UGT (or a normal temporary delay in its maturation in infants) or a sudden oversupply of heme that overwhelms the conjugation mechanism (such as occurs in transfusion reactions or in Rhesus-incompatible newborns).
+Conjugated bilirubinemia on the other hand is characterized by the presence of bilirubin in urine, to which it imparts a dark coloration.
+This is indicative of genetic defects in the transporter that mediates bilirubin glucuronide/diglucuronide secretion into the canaliculus, or it may be due to blockage to the flow of bile, perhaps
+
+CHAPTER 32 Transport and Metabolic Functions of the Liver caused by an obstructing gallstone.
+In both cases, bilirubin conjugates are formed in the liver, but with no means of exit they regurgitate back into plasma for urinary excretion.
+Crigler-Najjar syndrome isaconditionassociatedwithmutationsinthehepatocyteenzymeUGT.IntypeICrigler-Najjarsyndrome,acongenitalmissensemutationresultsincompletelackofthisenzyme,whereaspatientswithtypeIICrigler-NajjarsyndromehaveamildermutationthatreducesUGTlevelstoabout10%ofthoseseeninnormalindividuals.Thuswithvaryingdegreesofseverity,Crigler-Najjarsyndromeimpairstheabilityofhepatocytestoconjugatebilirubin.Theunconjugatedbilirubinregurgitatesbackintothecirculationandbindstoalbumin,withanassociatedriskofneurologicalinjuryiflevelsriseprecipitously.TheonlyeffectivetreatmentoftypeICrigler-Najjarsyndromeatpresentislivertransplantation,althoughgenetherapymaybeapromisingoptioninthenearfuture.ThosewithtypeIIdiseasecansometimesbemanagedeffectivelywithbluelight.Thisconvertscirculatingunconjugatedbilirubintoformsthataremorewatersolubleandthuslessfirmlyboundtoalbumin,whichcanbeexcretedinurine.
+Ammonia Handling by the Liver
+
+Ammonia (NH3) is a small neutral metabolite that arises from protein catabolism and bacterial activity and is highly membrane permeant.
+The liver is a critical contributor to prevention of ammonia accumulation in the circulation, which is important because like bilirubin, ammonia is toxic to the central nervous system.
+The liver eliminates ammonia from the body by converting it to urea via a series of enzymatic reactions known as the urea, or Krebs-Henseleit, cycle (Fig.
+32.14 ).
+The liver is the only tissue in the body that can convert ammonia to urea.
+Ammonia is derived from two major sources.
+However, the remainder of the ammonia generated crosses the colonic epithelium passively and is transported to the liver via the portal circulation.
+A small amount of ammonia (≈10%) is derived from deamination of amino acids in the liver, by metabolic processes in muscle cells, and via release of glutamine from senescent red blood cells.
+The “mass balance” for ammonia handling in a healthy adult is presented in
+
+Fig.
+32.15 .
+As just noted, ammonia is a small neutral molecule that readily crosses cell membranes without the benefit of a specific transporter, although some membrane proteins transport ammonia, including certain aquaporins.
+Whatever the mechanism for transport, the physicochemical properties of ammonia ensure that it is efficiently extracted from portal and systemic circulation •Fig.
+32.14 Theureacycle.ADP,adenosinediphosphate;ATP,adenosinetriphosphate.
+If the metabolic capacity of the liver is compromised acutely, coma and death can rapidly ensue.
+In chronic liver disease, patients may experience a gradual decline in mental function that reflects the action of both ammonia and other toxins that cannot be cleared by the liver, in a condition known as hepatic encephalopathy.
+Development of confusion, dementia, and eventually coma in a patient with liver disease is evidence of significant progression, and these symptoms can prove fatal if left untreated.
+Clinical Assessment of Liver Function
+
+Given the importance of the liver for homeostasis, tests of liver function are a mainstay of clinical diagnosis.
+Such tests have several goals: (1) to assess whether hepatocytes have been injured or are dysfunctional, (2) to determine whether bile excretion has been interrupted, and (3) to evaluate whether cholangiocytes have been injured or are dysfunctional.
+Liver function tests are also used to monitor responses to therapy or rejection reactions after liver trans •Fig.
+32.15 Ammoniahomeostasisinhealth.(RedrawnfromBarrettKE.Gastrointestinal Physiology.
+NewYork:McGraw-Hill;2006.) by hepatocytes, where it then enters the urea cycle to be converted to urea (see
+
+Fig.
+32.14 ) and is subsequently transported back into the systemic circulation.
+Nevertheless, liver function tests are discussed briefly because of their link to hepatic physiology.
+Tests for hepatocyte injury rely on markers that are specific for this cell type.
+Alkaline phosphatase is expressed in the canalicular membrane, and elevations of this enzyme in plasma suggest localized obstruction to bile flow.
+Similarly, increased levels of GGT are seen when there is damage to cholangiocytes.
+Measurement of bilirubin in the circulation or in urine also provides insight into liver function.
+In addition, measurement of any of the other characteristic secreted products of the liver can be used to diagnose liver disease.
+If results of these tests are abnormal, when considered together with other aspects of the clinical picture, a diagnosis of liver
+
+CHAPTER 32 Transport and Metabolic Functions of the Liver disease may be established.
+Blood glucose and ammonia levels are frequently monitored in patients with chronic liver disease.
+Finally, imaging tests and histological examination of biopsy specimens of liver parenchyma, usually obtained percutaneously, are also important in evaluating and monitoring patients with suspected or proven liver disease.
+1.
+Vital functions of the liver include carbohydrate, lipid, and protein metabolism and synthesis; detoxification of unwanted substances; and excretion of circulating substances that are lipid soluble and carried in the bloodstream bound to albumin.
+The liver also synthesizes the majority of plasma proteins, including albumin.
+2.
+Liver function depends on its unique anatomy, its constituent cell types (especially hepatocytes), and the unusual arrangement of its blood supply.
+3.
+Substances are excreted from the liver in bile.
+Bile flow is driven by the presence of bile acids, which are
+
+Feranchak AP.
+Bile secretion and cholestasis.
+In: Podolsky DK, et al., eds.
+Yamada’s Textbook of Gastroenterology.
+6th ed.
+Hoboken, NJ: Wiley Blackwell; 2015.
+Kanel GC.
+Liver: anatomy, microscopic structure, and cell types.
+In: Podolsky DK, et al., eds.
+Yamada’s Textbook of Gastroenterology.
+6th ed.
+Hoboken, NJ: Wiley Blackwell; 2015.
+amphipathic end products of cholesterol metabolism that are produced by hepatocytes.
+Bile acids circulate between the liver and intestine to conserve their mass, and water-insoluble metabolites (e.g., cholesterol) are carried in bile in the form of mixed micelles.
+4.
+Bile is stored in the gallbladder between meals, where it is concentrated and released when hormonal and neural signals simultaneously contract the gallbladder and relax the sphincter of Oddi.
+5.
+The liver is critical for disposing of certain substances that would be toxic if allowed to accumulate in the bloodstream, including bilirubin and ammonia.
+Parekh PJ, Balart LA.
+Ammonia and its role in the pathogenesis of hepatic encephalopathy.
+Clin Liver Dis.
+2015;19:529-537.
+Wolkoff AW.
+Organic anion uptake by hepatocytes.
+Compr Physiol.
+2014;4:1715-1735.
+Wu T, et al.
+Normal pH is maintained by buffers within body fluids and by the coordinated action of the lungs, liver, and kidneys.
+This capillary network conveys oxygen and important nutrients to the nephron segments in the cortex, delivers substances to individual nephron segments for secretion (i.e., movement of a substance from blood into tubular fluid), and serves as a pathway for return of reabsorbed water and solutes to the circulatory system.
+A few species, including humans,
+
+Polycystin 1 (encoded by the PKD1 gene) and polycystin 2 (encoded by the PKD2 gene) are expressed in the membrane of primary cilia and mediate entry of Ca++ into cells.
+PKD1 and PKD2 are thought to play an important role in flow-dependent K+ secretion by principal cells of the collecting duct.
+As described in more detail in
+
+Chapter 36, increased flow of tubule fluid in the collecting duct is a strong stimulus for secretion of K+ .
+Increased flow bends the primary cilium in principal cells, which activates the PKD1/PKD2 Ca++-conducting channel complex and allows Ca++ to enter the cell and increase intracellular [Ca++].
+Cysts are also seen in the liver and other organs in this condition.
+Although less than 0.7% of the renal blood flow (RBF) enters the vasa recta, these vessels serve important functions in the renal medulla that include (1) conveying oxygen and important metabolic substrates to support nephron function, (2) delivering substances to the nephron for secretion, (3) serving as a pathway for return of reabsorbed water and solutes to the circulatory system, and (4) concentrating and diluting urine (urine concentration and dilution are discussed in more detail in
+
+Ultrastructure of the Glomerulus
+
+The first step in urine formation begins with passive movement of a plasma ultrafiltrate from the glomerular capillaries (i.e., glomerulus) into Bowman’s space.
+delivers O2, nutrients, and hormones to cells along the nephron and returns CO2, reabsorbed fluid, and solutes to the general circulation 5.
+33.20 Cellular mechanism whereby an increase in delivery of NaCl to the macula densa causes vasoconstriction of the afferent arteriole of the same nephron (i.e., tubuloglomerular feedback).
+An increase in GFR elevates [NaCl] in tubule fluid at the macula densa.
+This in turn enhances uptake of NaCl across the apical cell membrane of macula densa cells via the 1Na+-1K+-2Cl− (NKCC2) symporter, which leads to an increase in [ATP] and [adenosine] (ADO) release.
+Disruption of the glomerular filtration barrier to proteins increases the filtration of proteins and 610 SECTION7Berne & Levy Physiology • BOX 34.2 Some Organic Cations Secreted by Proximal Tubule • BOX 34.1 Some Organic Anions Secreted by Proximal Tubule cAMP, cGMPBile saltsHippuratesOxalateProstaglandins: PGE2, PGF2α UrateVitamins: ascorbate, folate
+
+AcetazolamideAcyclovirAmoxicillinCaptoprilChlorothiazideFurosemideLosartanPenicillinProbenecidSalicylate (aspirin)HydrochlorothiazideSimvastatinBumetanideNonsteroidal antiinflammatory drugs (NSAIDs): indomethacin cAMP, cyclic adenosine monophosphate; cGMP, cyclic guanosine monophosphate.
+Angiotensin II stimulation of proximal tubule NaCl and water reabsorption also reduces delivery of NaCl and fluid to the collecting duct, which also suppresses K+ secretion in this segment (see for more details).
+The corresponding integrated physiological response to hyperkalemia is depicted in
+
+Fig.
+34.10B .
+During hyperkalemia, aldosterone stimulates ROMK mediated K+ secretion by principal cells in the collecting duct by activating WNK.
+The involvement of these gut-derived hormones helps explain why the natriuretic response of the kidneys to an oral NaCl load is more pronounced than when delivered intravenously.
+Catecholamines stimulate reabsorption of NaCl.
+Recently, AVP receptor antagonists (e.g., the nonpeptide antagonists conivaptan [Vaprisol] and tolvaptan [Samsca and Jinarc]) have been developed that can be used to treat SIADH and other conditions in which AVP-dependent water retention by the kidneys occurs (e.g., congestive heart failure and hepatic cirrhosis).
+the water permeability of the latter portion of the distal tubule and collecting duct.
+In addition, and importantly, AVP increases the permeability of the medullary portion of the collecting duct to urea.
+Finally, AVP stimulates NaCl reabsorption by the thick ascending limb of Henle’s loop, distal tubule, and collecting duct.
+In the absence of AVP, the apical membrane of principal cells (see ), located in the latter portion of the distal tubule and along the collecting duct, is relatively impermeable to water.
+This reflects the fact that in the absence of AVP the apical membrane of these cells contains few water channels (aquaporins).
+By contrast, in conditions associated with water retention (e.g., congestive heart failure, hepatic cirrhosis, pregnancy) AQP2 expression is increased.
+CHAPTER 35 Control of Body Fluid Osmolality and Volume 629 • Fig.
+35.5 Action of AVP via the V2 receptor on the principal cell of the late distal tubule and collecting duct.
+See text for details.
+AC, adenylcyclase; cAMP, cyclic adenosine monophosphate; CREB-P, phosphorylated cAMP response element binding protein; CRE, cAMP response element; P, phosphorylated proteins; AQP2, aquaporin 2; AP2, aquaporin 2 gene.
+(Adapted from Brown D, Nielsen S.
+The cell biology of vasopressin action.
+In: Brenner BM [ed].
+In comparing the two conditions just described, it should be apparent that a relatively constant volume of dilute tubular fluid is delivered to the AVP-sensitive portions of the nephron (latter portion of the distal tubule and collecting duct).
+Alternatively, reduced blood flow reduces oxygen delivery to the nephron segments within the medulla.
+An adequate amount of tubular fluid must be delivered to the aforementioned nephron sites for maximal separation of solute and water.
+Factors that reduce delivery (e.g., decreased GFR or enhanced proximal tubule reabsorption) impair the kidneys’ ability to maximally excrete solute-free water.
+An adequate amount of tubular fluid must be delivered to those nephron segments that separate solute from water; the most important segment in this regard is the
+
+In response to elevated AVP levels In response to decreased AVP levelsthe kidneys retain 1 L of water the kidneys excrete 1 L of waterreturning osmolality and [Na˜] returning osmolality and [Na˜]to normal, but increasing ECF volume.
+to normal, but reducing ECF volume.
+• Fig.
+35.9 Impact of changes in Na+ balance on ECFV.
+(1) Addition of NaCl (without water) to the ECF increases the [Na+] and osmolality.
+Delivery of tubular fluid to Henle’s loop depends on GFR and proximal tubule reabsorption.
+2.
+However, in some pathological conditions (e.g., congestive heart failure, hepatic cirrhosis), renal excretion of NaCl does not reflect the ECFV.
+In both of these situations the volume of the ECF is increased.
+The juxtaglomerular apparatus (JGA) of the kidneys (see ), particularly the afferent arteriole, responds fThe liver and central nervous system also have sensors that respond to changes in blood pressure and [Na+] and then signal the kidneys to alter NaCl excretion.
+Delivery of NaCl to the macula densa.
+Delivery of NaCl to the macula densa regulates GFR by a process termed tubuloglomerular feedback (see ).
+In addition the macula densa plays a role in renin secretion.
+When NaCl delivery to the macula densa is decreased, renin secretion is enhanced.
+Conversely, an increase in NaCl delivery inhibits renin secretion.
+The reduced delivery of NaCl to the macula densa stimulates renin secretion, which acts through angiotensin II (a potent vasoconstrictor) to increase blood pressure and thereby maintain tissue perfusion.
+Its substrate is a circulating protein, angiotensinogen, which is produced by the liver.
+Angiotensinogen is cleaved by renin to yield a 10–amino acid peptide, angiotensin I.
+Na+ reabsorption by the proximal tubule and loop of Henle is regulated so that a relatively constant portion of the filtered load of Na+ is delivered to the distal tubule.
+The combined action of the proximal tubule and loop of Henle reabsorbs approximately 92% of the filtered load of Na+ , and thus 8% of the filtered load is delivered to the distal tubule.
+2.
+Reabsorption of this remaining portion of the filtered load of Na+ by the distal tubule and collecting duct is regulated so that the amount of Na+ excreted in the urine matches the amount ingested in the diet.
+Mechanisms for Maintaining Constant Delivery of NaCl to the Distal Tubule
+
+A number of mechanisms maintain a constant delivery of Na+ to the beginning of the distal tubule.
+These processes are autoregulation of the GFR (and thus the filtered load of Na+), glomerulotubular balance, and load dependency of Na+ reabsorption by the loop of Henle.
+Autoregulation of the GFR (see ) allows maintenance of a relatively constant filtration rate over a wide range of perfusion pressures.
+Because the filtration rate is constant, the filtered load of Na+ is also constant.
+Despite the autoregulatory control of GFR, small variations occur.
+The final mechanism that helps maintain constant delivery of Na+ to the distal tubule and collecting duct involves the ability of the loop of Henle to increase its reabsorptive rate in response to increased delivery of Na+ .
+Regulation of Distal Tubule and Collecting Duct NaCl Reabsorption
+
+When delivery of Na+ is constant, small adjustments in Na+ reabsorption, primarily by the ASDN, are sufficient to balance excretion with intake.
+Aldosterone is the primary regulator of Na+ reabsorption by the ASDN and thus of NaCl excretion.
+When aldosterone levels are elevated, Na+ reabsorption by these segments is increased (Na+ excretion is decreased).
+When aldosterone levels are decreased, Na+ reabsorption is decreased (NaCl excretion is increased).
+Both the increase in the filtered load and the decrease in NaCl reabsorption by the proximal tubule result in delivery of more NaCl to the loop of Henle.
+Because activation of sympathetic nerves and angiotensin II and aldosterone stimulate NaCl reabsorption by the thick ascending limb of the loop of Henle, the reduced nerve activity and low angiotensin II and aldosterone levels that occur with ECFV expansion reduce NaCl reabsorption by the thick ascending limb.
+Thus the fraction of the filtered load delivered to the distal tubule is increased.
+3.
+Na+ reabsorption decreases in the distal tubule and collecting duct.
+As noted, the amount of Na+ delivered to the distal tubule exceeds that observed in the euvolemic state (i.e., the amount of Na+ delivered to the distal tubule varies in proportion to the degree of ECFV expansion).
+This increased load of Na+ overwhelms the reabsorptive capacity of the distal tubule and the collecting duct, and this capacity is also impaired by reduced levels of angiotensin II and aldosterone, as well as increased levels of natriuretic peptides.
+The final component in the response to ECFV expansion is increased excretion of water.
+In brief, the renal response to ECFV expansion involves the integrated action of all parts of the nephron; (1) the amount of Na+ filtered is increased, (2) Na+ reabsorption by the proximal tubule and loop of Henle is reduced (glomerulotubular balance does not occur under this condition), and (3) reabsorption of Na+ by the distal tubule and collecting duct is decreased (while the delivery of Na+ is increased), primarily secondary to a reduction in aldosterone.
+In summary, ECFV expansion leads to a reduction in Na+ reabsorption by both the proximal tubule and the ASDN, which results in excretion of a larger fraction of the filtered Na+ , thereby restoring euvolemia.
+The small amount of Na+ that is delivered to the ASDN, owing to decreased filtration and increased reabsorption by the proximal tubule and loop of Henle, is almost completely reabsorbed because transport in the segments of the ASDN is enhanced.
+Stimulation of Na+ reabsorption by the ASDN is primarily the result of increased aldosterone levels, although increased sympathetic nerve activity and increased angiotensin II levels may also contribute to this response.
+Lastly, levels of natriuretic peptides, which inhibit collecting duct reabsorption, are reduced.
+Because Na+ with its anions are the major determinant filtered amount of Na+ is decreased, (2) reabsorption in the proximal tubule and loop of Henle is enhanced (GFR is decreased, whereas proximal reabsorption is increased, and thus glomerulotubular balance does not occur under this condition), and (3) delivery of Na+ to the ASDN is reduced.
+This decreased delivery, together with enhanced Na+ and water reabsorption by the ASDN, virtually eliminates Na+ from the urine and reduces urine volume.
+of ECF osmolality, disorders of water balance manifest as changes in ECF [Na+].
+Positive water balance (intake > excretion) results in a decrease in body fluid osmolality and hyponatremia.
+Negative water balance (intake < excretion) results in an increase in body fluid osmolality and hypernatremia.
+3.
+The volume of the ECF is determined by the amount of Na+ in this compartment.
+To maintain a constant ECFV (i.e., euvolemia) NaCl excretion must match NaCl intake.
+Regulation of Plasma [K+]
+
+Several hormones, including epinephrine, insulin, and aldosterone, increase uptake of K+ into skeletal muscle, liver, bone, and red blood cells (Box 36.1
+
+Fig.
+36.3 ) by stimulating Na+,K+-ATPase, the 1Na+/1K+/2Cl− symporter, and the Na+/Cl− symporter in these cells.
+Acute stimulation of K+ uptake (i.e., within minutes) is mediated by increased activity of existing Na+,K+-ATPase, 1Na+/1K+/2Cl− , and Na+/Cl− transporters, whereas a chronic increase in K+ uptake (i.e., within hours to days) is mediated by an increase in the quantity of Na+,K+-ATPase.
+Stimulation of α-adrenoceptors releases K+ from cells, especially in the liver, whereas stimulation of β2-adrenoceptors promotes K+ uptake by cells.
+For example, activation of β2-adrenoceptors after exercise is important in preventing hyperkalemia.
+The calbindin-Ca++ complex carries Ca++ across the cell and delivers Ca++ to the basolateral membrane, where it is extruded from the cell primarily by the 3Na+/1Ca++ antiporter (NCX1); however, plasma membrane Ca++-ATPase isoform 1b (PMCA1b) may also contribute.
+Inside cells, Ca++ binds to calbindin (calbindin-D28K), and the Ca++-calbindin complex diffuses across the cell to deliver Ca++ to the basolateral membrane.
+Ca++ is transported across the basolateral membrane primarily by a 3 (or 4) Na+/Ca++ antiporter (NCX1) and also by a Ca++-H+-ATPase (PMCa1b).
+Although the emphasis is on the role of the kidneys in this process, the roles of the lungs and liver are also considered.
+In addition the impact of diet and cellular metabolism on acid-base balance is presented.
+Finally, disorders of acid-base balance are considered, primarily to illustrate the physiological processes involved.
+Throughout this chapter, acid is defined as any substance that adds H+ to body fluids, whereas alkali is defined as a substance that removes H+ from body fluids.
+The HCO3 − Buffer System
+
+Bicarbonate (HCO3 −) is an important buffer of the ECF.
+IntheabsenceofadequatelevelsofO2(hypoxia),anaerobicmetabolismbycellscanalsoleadtoproductionoforganicacids(e.g.,lacticacid)ratherthanCO2+ H2O.Thisfrequentlyoccursinnormalindividualsduringvigorousexercise.Poortissueperfusion,suchasoccurswithreducedcardiacoutput,canalsoleadtoanaerobicmetabolismbycellsandthustoacidosis.IntheseconditionstheorganicacidsaccumulateandthepHofbodyfluidsdecreases(acidosis).Treatment(e.g.,administrationofinsulininthecaseofdiabetes)orimproveddeliveryofadequatelevelsofO2totissues(e.g.,inthecaseofpoortissueperfusion)resultsinthemetabolismoftheseorganicacidstoCO2+ H2O,whichconsumesH+ andtherebyhelpscorrecttheacid-basedisorder.
+Nonvolatile acids do not circulate throughout the body but are immediately neutralized by the HCO3 − in ECF.
+Equation 37.5
+
+Equation 37.6
+
+This neutralization process yields the Na+ salts of the strong acids and removes HCO3 − from the ECF.
+Thus HCO3 − minimizes the effect of these strong acids on the pH of ECF.
+As noted previously, ECF contains approximately 350 mEq of HCO3 − .
+If this HCO3 − were not replenished, the daily production of nonvolatile acids (≈70 mEq/day) would deplete the ECF of HCO3 − within 5 days.
+Because HCO3 − is freely filtered at the glomerulus, approximately 4320 mEq/day is delivered to the nephrons and is then reabsorbed.
+Fig.
+In so doing, more Pi is delivered to the distal nephron, where it serves as a urinary buffer and thus increases the capacity of the kidneys to excrete titratable acid.
+If NH4 + is not excreted in urine but instead enters the systemic circulation, it is converted into urea by the liver.
+This conversion process generates H+ , which is then buffered by HCO3 − .
+Instead it will be returned to the systemic circulation, where as described previously, it will be converted to urea by the liver and consume HCO3 − in the process.
+Thus new HCO3 − is produced during the metabolism of glutamine by cells of the proximal tubule.
+However, the overall process is not complete until the NH4 + is excreted (i.e., production of urea from NH4 + by the liver is prevented).
+Thus NH4 + excretion in urine can be used as a marker of glutamine metabolism in the proximal tubule.
+These include cells within the heart that produce atrial natriuretic peptide, liver cells that produce insulin-like growth factor type 1 (IGF-1), cells within the kidney that produce erythropoietin, and numerous cell types within the gastrointestinal tract that produce gastrointestinal hormones.
+Another example is activation of vitamin D by two subsequent hydroxylation reactions in the liver and kidneys to produce the highly bioactive hormone 1,25-dihydroxyvitamin D (vitamin D).
+Alterations in hormone levels lead to changes in the physiological characteristics of target organs (e.g., decreased hepatic gluconeogenesis, increased uptake of glucose by muscle) that directly regulate the parameter (in this case, blood glucose level) in question.
+38.4
+
+Hormones Produced to a Significant Degree by Peripheral Conversion
+
+LungsAngiotensinIIKidney1,25-DihydroxyvitaminD(vitaminD)Adipose,mammaryglands,otherorgansEstradiol-17β Liver,sebaceousgland,otherorgansTestosteroneGenitalskin,prostate,otherorgans5-Dihydrotestosterone(DHT)ManyorgansTriiodothyronine •Fig.
+Major medical or surgical stress overrides the circadian clock and causes a pattern of persistent and exaggerated hormone release and metabolism that mobilizes endogenous fuels, such as glucose and free fatty acids, and augments their delivery to critical organs.
+Growth and reproductive processes, in contrast, are suppressed.
+Regulated exocytosis requires energy, Ca++ , an intact cytoskeleton (microtubules, microfilaments), and the presence of coat proteins that specifically deliver secretory vesicles to the cell membrane.
+Excretion of hormones from the body typically involves inactivating modifications, followed by glucuronide or sulfate conjugation in the liver, which is often coupled to biliary excretion.
+Transport of Hormones in the Circulation
+
+A significant fraction of steroid and thyroid hormones is transported in blood that is bound to plasma proteins that are produced in a regulated manner by the liver.
+Membrane receptors can also rapidly regulate gene expression through either mobile kinases (e.g., cyclic adenosine monophosphate–dependent protein kinase [PKA], mitogen-activated protein kinases [MAPKs]) or mobile transcription factors (e.g., signal transducer and activator of transcription proteins [STATs], Mothers against decapentaplegic homologs [Smads]).
+Integrate the changes in fuel utilization and hormonal signaling in hepatocytes during the interdigestive and fasting phases that allow for and promote hepatic glucose production and ketogenesis.
+8.
+Compare signaling pathways that have orexigenic and anorexigenic actions via the hypothalamus.
+9.
+These FFAs are typically esterified to glycerol-3-phosphate (G3P) to form triglyceride (TG), which accumulates as intrahepatic TG during the digestive phase (see
+
+Fig.
+39.3A ).
+As discussed later for insulin signaling, an excessive accumulation of intrahepatic TG (i.e., fatty liver, hepatic steatosis) can result in insulin resistance.
+During the digestive phase, AAs are used in multiple anabolic pathways to regenerate degraded molecules, including other AAs, proteins, nucleotides and nucleic acids, glutathione, and complex lipids.
+FFAs represent the most efficient fuel type in terms of ATP molecules made per carbon of fuel.
+However, utilization of FFAs competes effectively with glucose utilization in the mitochondria.
+High FFA levels during the digestive phase would promote a greater magnitude and duration of the glucose surge, thereby contributing to hyperglycemia.
+Thus most of the FFAs in an average meal are prevented from entering the circulation by their reesterification into TG and packaging into chylomicrons within the intestinal enterocyte.
+Two general processes contribute to maintenance of blood glucose during the fasting phase: hepatic glucose production and glucose sparing.
+Hepatic glucose production is in turn based on two metabolic pathways.
+The first is the rapid catabolic process of glycogenolysis (pathway 9 in
+
+Fig.
+39.3B ).
+Hepatocytes express the enzyme glucose-6-phosphatase (G6Pase) (pathway 11 in
+
+Fig.
+39.3B ), allowing them to convert G6P back to glucose, which can then exit the cell through a bidirectional GLUT transporter.
+3rded.Philadelphia:Mosby/Elsevier;2009.) lived because the liver glycogen supply becomes exhausted by about 8 hours.
+The second metabolic contribution to hepatic glucose production during the fasting phase is the gradual pathway of gluconeogenesis (pathway 10 in
+
+Fig.
+39.3B ).
+The onset of gluconeogenesis during fasting is slower than glycogenolysis, but gluconeogenesis continues essentially nonstop throughout a fasting phase (
+
+Fig.
+39.4 ).
+Gluconeogenesis requires precursors, especially lactate, “gluconeogenic” AAs, and glycerol.
+How are these precursors supplied during the fasting phase?
+The glycerol and gluconeogenic AAs are released from cells and circulate to the liver, where they are subsequently used for gluconeogenesis.
+Gluconeogenesis eventually supplants glycogenolysis and can continue as long as precursors flow into the liver.
+Glucose sparing represents the other general process that contributes to maintenance of adequate circulating glucose levels during the fasting phase.
+Thus alternative fuels need to be delivered to skeletal muscle and adipocytes.
+The nongluconeogenic fuels (i.e., cannot be used for gluconeogenesis by the liver) are FFAs and KBs.
+FFAs are
+
+Fig.
+39.3B are also released after packaging of intrahepatic TGs into cussed later).
+KBs are produced by hepatocytes from acetyl
+
+CoA, which in turn originates from FFAs and ketogenic
+
+AAs, both of which become abundant during the fasting phase.
+Thus glucose sparing depends on catabolic adipocyte metabolism, which results in lipolysis of stored TGs and release of FFAs.
+FFAs are imported by hepatocytes, which use FFAs to produce acetyl CoA.
+Protein degradation in available for ketogenesis.
+High levels of intramitochondrial acetyl CoA in the hepatocyte not only provides ample carbons for ATP synthesis but serves to: (1) inhibit conver sion of pyruvate to acetyl CoA, (2) promote conversion of pyruvate to oxaloacetate for gluconeogenesis, and (3) promote synthesis of KBs (see
+
+Fig.
+39.3B ).
+The hormones that drive glycogenolysis, gluconeogen esis, lipogenesis, and hepatic ketogenesis as well as VLDL production by the liver during the fasting phase are glucagon and catecholamines.
+39.5 TheisletsofLangerhans(endocrinepancreas)fromrat.A, Pancreashistologyshowingexocrineaciniwheredigestiveenzymesareproducedtobedeliveredtotheduodenumviathepancreaticduct,andanendocrineisletwhereinsulinandglucagonareproducedanddeliveredtothecirculationuponuptakebyarichcapillarybed.B, Stainingofendocrineisletforinsulinwithinbetacells;thesearethemostnumerouscelltypeandareprimarilylocatedcentrallywithintheislet.C, Stainingofendocrineisletforglucagonwithalphacells;thesearemuchlessnumerousthanbetacellsandareprimarilylocatedalongtheperipheryoftheislet.
+•Fig.
+It is degraded by insulin-degrading enzyme (IDE; also called insulinase) in the liver, kidney, and other tissues.
+Because insulin is secreted into the hepatic portal vein, it is exposed to liver IDE before it enters the peripheral circulation.
+About half the insulin is degraded before leaving the liver.
+Thus peripheral tissues are exposed to significantly less serum insulin concentrations than the liver.
+Insulingeneexpressionandisletcellbiogenesisaredependentonseveraltranscriptionfactorsspecifictothepancreas,liver,andkidney.Thesetranscriptionfactorsincludehepatocyte nuclear factor 4α (HNF-4α), HNF-1α, insulin promoter factor 1 (IPF-1), HNF-1β, and neurogenic differentiation 1/beta cell E-box trans-activator 2 (NeuroD1/β2).
+SREBP1 is especially important for insulin effects on the liver, where it orchestrates glycolysis and de novo lipogenesis (DNL) for production of phospholipids, FAs, and TGs from excessive ingested glucose and fructose.
+InsR/Akt signaling stimulates SREBP1 directly as well as indirectly through activation of mTORC1, which also activates SREBP1.
+SREBP1 also induces the enzyme that catalyzes the first reaction in the oxidative arm of the pentose phosphate pathway (PPP).
+This reaction generates the coenzyme NADPH, which is required for DNL.
+5.
+inactivation of the transcription factor FOXO1.
+Glucagon is the primary counterregulatory hormone that increases blood glucose levels, primarily through its effects on liver glucose output.
+Glucagon also enhances intramitochondrial fatty acid oxidation and ketogenesis in hepatocytes.
+Glucagon is a member of the secretin gene family.
+The precursor preproglucagon harbors the AA sequences for glucagon, GLP-1, and GLP-2 (
+
+Fig.
+39.11 ).
+Preproglucagon is proteolytically cleaved in the alpha cell in a cell-specific manner to produce the peptide glucagon.
+Glucagon circulates in an unbound form and has a short half-life of about 6 minutes.
+The predominant site of glucagon degradation is the liver, which degrades as much as 80% of circulating glucagon in one pass.
+Because glucagon enters the hepatic portal vein and is carried to the liver before reaching the systemic circulation, a large portion of the hormone never reaches the systemic circulation.
+The liver is the primary target organ of glucagon, with lesser effects on adipocytes.
+The direct metabolic actions of catecholamines are mediated primarily by α1-, β2-, and β3-adrenergic receptors located on muscle, adipose, and liver tissue (see later).
+Like the glucagon receptor, β-adrenergic receptors (β2 and β3) increase intracellular cAMP.
+The α1-adrenergic receptor is also expressed by some organs, especially the liver.
+Fasting Phases
+
+Some of the key metabolic steps regulated by insulin and glucagon (and catecholamines) in the liver are as follows (refer to
+
+Fig.
+39.13 for numbered reactions; D denotes digestive phase, F denotes fasting phase): 1.
+Trapping vs.
+releasing intracellular glucose.
+Although glucose enters hepatocytes through insulin-independent GLUT2 transporters, insulin increases hepatic retention and utilization of glucose by increasing expression of glucokinase (reaction 1D).
+Increasing synthesis of intrahepatic TG.
+During the digestive phase, some acetyl CoA is transferred from the mitochondria to the cytosol in the form of citrate, which is then converted back to acetyl CoA and oxaloacetate by the cytosolic enzyme ATP-citrate lyase (reaction 8D).
+Insulin also stimulates palmitoyl-CoA desaturase, which produces unsaturated fatty acids, and glycerol phosphate–fatty acyl transferases that esterify FFAs to G3P to form intrahepatic TG.
+Palmitate synthesis requires the coenzyme NADPH.
+A major source of NADPH is the pentose phosphate pathway (PPP; see
+
+Fig.
+39.12 ).
+The first reaction converts G6P to 6-phosphogluconolactone by the enzyme glucose-6-phosphate dehydrogenase (G6PD; reaction 4D).
+FFAs are converted to TGs by the liver (reaction 11D) and are either stored in the liver or transported to adipose tissue and muscle in the form of VLDL (see later).
+This keeps the liver from secreting VLDL during a meal when the blood is rich with chylomicrons.
+Fibrate drugs activate PPARα, promoting oxidation of intrahepatic TG and ameliorating insulin resistance.
+Reactions/pathways:1D,synthesisoflipoproteinlipase(LPL)andLPLsecretionintosubcapillaryspace,bindingtoGPI-anchoredprotein(red box), andmigrationtoluminalsideofcapillaryendothelialcell;2D,lipolysisofchylomicronTGandreleasingfreeFFA(afterdigestion,chylomicronremnantisclearedfromcirculationbyliver);3D,activationofimportedFFAsbytransfertoacetylCoAtoformfattyacylCoA;4D,esterificationoffattyacylCoAstoG3PtoformTG(TGdropletsarecoveredandstabilizedbyperilipins[PL]);5D,dephosphorylationandinactivationofhormone-sensitivelipase(HSL),whichpromotesstorageofTG;1F,phosphorylationandactivationofHSL,whichcontributestocompletelipolysisofTG(ATGL,adipocyteTGlipase;HSL,diacylglyceridelipase;MGL,monoacylglyceridelipase);2F,finalstepinTGlipasebyMGLreleasesFFAandglycerol.
+714 SECTION8Berne & Levy Physiology •Fig.
+39.16 Roleoflipoproteinsinenergymetabolism.A,Digestivephase.B,Fastingphase.Dietary fats Adipose capillaries Dietary sugar & carbs Glucose fructose CM Adipose capillaries LPL CR Cardiac muscle capillaries LPL FFAs FFAs A B FFAs FFAs Cardiac & skel muscle capillaries LPL Cardiac & skeletal muscle Steroidogenic cells Growing cells FFAs TG TG Adipocyte Adipocyte TG Liver VLDL Glucose fructose Cardiac muscle ATP Skeletal muscle ATP KBs TG Liver ATP CHOL ATP IDL LDL IDL within adipocytes and its migration to the apical side of endothelia in adipose capillaries (reaction 1D).
+The chylomicron remnants (discussed later) are removed by the liver.
+Although the liver uses AAs for ATP synthesis, insulin also promotes synthesis of proteins during the digestive phase and attenuates the activity of urea cycle enzymes in the liver.
+Glucagon and catecholamines activate proteosomal degradation of proteins and release of AAs during the fasting phase.
+Metabolic Roles of Lipoproteins: Digestive vs.
+Fasting Phases
+
+This section deals with lipoproteins in some detail.
+For more details, consult a biochemistry textbook.
+The TG-rich lipoproteins are chylomicrons and VLDL and primarily function to deliver FFAs (as TG) to skeletal and cardiac muscle for energy and to adipocytes for storage.
+The cholesterol-rich lipoproteins include low-density lipoprotein (LDL) and high-density lipoprotein (HDL), which deliver cholesterol to proliferating cells, steroidogenic cells, and bile-producing hepatocytes.
+HDL also removes excess cholesterol (i.e., from macrophage-engulfed dead cells) from the periphery.
+There are also “remnants” of lipoproteins that have their lipid cargo partially digested and then cleared from the circulation by the liver.
+Digestive Phase: Chylomicrons and Chylomicron Remnants
+
+TGs in a meal are enzymatically digested to FFAs and 2-monoglycerides within the lumen of the intestine.
+•Fig.
+39.17 Leptinandhypothalamiccentersinvolvedinregulationofappetite.Seetextforexplanationsofabbreviations.
+Intestinal enterocytes import both of these lipids and reesterify them to form TGs.
+TGs, along with fat-soluble vitamins, cholesterol, cholesterol esters, and phospholipids, are complexed with the protein ApoB48 to form chylomicrons.
+Remaining FFAs that are released after endocytosis of CRs are reesterified into intrahepatic TG.
+Fasting Phase: VLDL, IDL, and LDL
+
+The source of circulating TG during the fasting phase is primarily the liver (see
+
+Fig.
+39.17 ).
+During the digestive phase, intrahepatic TGs accumulate from de novo lipogenesis using the carbons in cytosolic citrate and from endocytosed CRs.
+Intrahepatic TG, along with other lipids including cholesterol and cholesterol esters, is exported by hepatocytes as VLDL.
+VLDL particles are assembled as lipids complexed to the ApoB100 protein.
+Expression of ApoB100, along with other components involved in VLDL assembly, is stimulated by transcription factor FOXO1.
+This means that hepatic VLDL production is minimal during the time when blood is rich in chylomicrons.
+IDL circulates to the liver, where it s processed in one of two ways (see
+
+Fig.
+39.17 ).
+About half of the IDL binds to one of several ApoErecognizing receptors, undergoes receptor-mediated endocytosis, and is digested in endolysosomes.
+The other half of the IDL undergoes further digestion from the hepatocyte-specific LPL-related enzyme hepatic lipase.
+Hepatic lipase extracts most of the remaining TG in the IDL, forming the final remnant of VLDL, LDL.
+LDL is TG poor but cholesterol rich.
+It should be noted that both mature chylomicrons and VLDL can receive additional cholesterol from HDL while in the circulation through the action of cholesterol ester transport protein (CETP), so cholesterol content of the remnant particles (ChyR, IDL, and LDL) can vary.
+In any case the LDL particle is a small, dense, cholesterol-rich particle that is potentially very atherogenic in the face of endothelial damage.
+LDL particles are safely imported into cells through the LDL receptor.
+It should be noted that in the conversion of IDL to LDL, the ApoE protein disassociates from the particle.
+The major site of LDL uptake is the liver, which secretes cholesterol as well as cholesterol-based bile acids, as bile into the biliary tree.
+Some cholesterol is excreted by the intestines.
+Leptin protects peripheral tissues (e.g., liver, skeletal muscle, cardiac muscle, beta cells) from accumulation of too much lipid by directing storage of excess caloric intake into adipose tissue.
+Thus it is sometimes
+
+SREBP2 wasdiscoveredasatranscriptionfactorthatresidesinthemembraneoftheendoplasmicreticulum(ER).Inthepresenceofhighintracellularcholesterol,SREBP2isheldintheERbyalipid-sensingproteincalledSCAP (SREBPcleavage–activatingprotein).Inresponsetodepletedsterols,SCAPescortsSREBP2totheGolgi,whereSREBPiscleavedsequentiallybyproteasesandreleasedintothecytoplasm.SREBP2thentranslocatestothenucleusandincreasesthetranscriptionofgenesinvolvedinsynthesisanduptakeofcholesterol.AmorerecentlydiscoveredmemberofthistranscriptionfactorfamilyisSREBP1C, whichishighlyexpressedinadiposeandliver.IncontrasttoSREBP2,SREBP1CstimulatesgenesinvolvedinsynthesisofFAandTG.RegulationofSREBP1CoccursatthetranscriptionalleveloftheSREBP1C gene,withcleavageinducedbypolyunsaturatedfattyacidsandactivationbytheMAPKpathway.
+Unlikesteroidandthyroidhormonereceptors,PPARsbindtoligandsinthemicromolarrange(i.e.,withloweraffinity).PPARsbindsaturatedandunsaturatedfattyacidsaswellasnaturalandsyntheticprostanoids.PPARγ ishighlyexpressedinadiposetissueandatalowerlevelinskeletalmuscleandliver.Itsnaturalligandsincludeseveralpolyunsaturatedfattyacids.PPARγ regulatesgenesthatpromotefatstorage.ItalsosynergizeswithSREBP1Ctopromotedifferentiationofadipocytesfrompreadipocytes.Tissue-specificknockoutofPPARγ inmiceandPPARγ-dominantnegativemutationsinhumansgiverisetolipodystrophy (i.e.,lackofwhiteadiposetissue),whichleadstodepositsofTGinmuscleandliver(calledsteatosis),insulinresistance,diabetes,andhypertension.
+referred to as an adipocytokine.
+Circulating levels of leptin have a direct relationship with adiposity and nutritional status.
+The preponderance of stored energy consists of fat, and individuals vary greatly in the amount and percentage
+
+Thethiazolidinediones areexogenousligandsforPPARγ.Althoughtheypromoteweightgain,moderatelevelsofthiazolidinedionessignificantlyimproveinsulinsensitivity.PPARγ alsostimulatessecretionofadiponectin, whichpromotesoxidationoflipidsinmuscleandfatandtherebyimprovesinsulinsensitivity.PPARα isabundantlyexpressedinliverandtoalesserextentinskeletalandcardiacmuscleandkidney.PPARα promotesuptakeandoxidationofFFAs.ThusPPARα isanantisteatoticmolecule.Thefibrates areexogenousligandsofPPARα andareusedtoreduceTGdepositsinmuscleandliver,therebyimprovinginsulinsensitivity.Athirdmember,PPARδ, similarlypromotesfattyacidoxidationinadiposeandmuscletissue.PPARδ promotesdevelopmentofslow-twitchoxidativemusclefibersandincreasesmusclestamina.PPARδ hasapositiveeffectonlipoproteinmetabolismbyincreasingproductionofApoAapoproteinsandthenumberofHDLparticles.
+Anotherfamilyoflipid-sensingtranscriptionfactorsistheliver X receptor (LXR) family,whichiscomposedofLXRα andLXRβ.LXRα isexpressedprimarilyinadiposetissue,liver,intestine,andkidney,whereasLXRβ isubiquitouslyexpressed.LXRsarerelatedtoPPARsinthattheyaremembersofthenuclearhormonereceptorfamilyandheterodimerizewithRXR.LXRsarecholesterolsensors.Inhigh-cholesterolconditions,LXRsupregulateexpressionofATP-bindingcassette(ABC)proteins.Inthefaceofexcesscholesterol,LXRsalsoincreaseABCproteinexpressioninthegastrointestinaltract,whichpromoteseffluxofcholesterolfromenterocytestothelumenforexcretion.Mutationsinthesetransporters(ABCG5andABCG8)causesitosterolemia, characterizedbyexcessiveabsorptionofcholesterolandplantsterols.Intheliver,LXRspromoteconversionofcholesteroltobileacidsforexcretionortocholesterolestersforstorage.Inthelatteraction,LXRsincreaseSREBP1Cexpression,therebyincreasingthefattyacylCoAsneededforesterification.
+of body weight that is accounted for by adipose tissue.
+Thisfunction,whichisspecificallyapartofglucometabolic regulation by insulin, maybeduetoexcessiveaccumulationofTGinmuscleinobeseindividuals.Excessivecaloricintakeinduceshyperinsulinemia.Initiallythisleadstoexcessiveglucoseuptakeintoskeletalmuscle.Justasintheliver,excessivecaloriesintheformofglucosepromotelipogenesisand,throughgenerationofmalonylCoA,repressionoffattyacylCoAoxidation.ByproductsoffattyacidandTGsynthesis(e.g.,diacylglycerol,ceramide)mayaccumulateandstimulatesignalingpathways(e.g.,proteinkinaseC–dependentpathways)thatantagonizesignalingfromtheInsRorIRSproteins,orboth.Thusinsulinresistanceintheskeletalmuscleofobeseindividualsmaybeduetolipotoxicity.
+2.
+Decreased ability of insulin to repress hepatic glucose production.
+Thelivermakesglucosebyglycogenolysisintheshorttermandbygluconeogenesisinthelongterm.Theabilityofinsulintorepresskeyhepaticenzymesinboththesepathwaysisattenuatedininsulin-resistantindividuals.Insulinresistanceinthelivermayalsobeduetolipotoxicityinobeseindividuals(e.g.,fatty liver orhepatic steatosis).Visceraladiposetissueislikelytoaffectinsulinsignalingattheliverinseveralways,inadditiontotheeffectsoflipotoxicity.Forexample,visceraladiposetissuereleasesthecytokinetumor necrosis factor (TNF)-α, whichhasbeenshowntoantagonizeinsulinsignalingpathways.Also,TGinvisceraladiposetissuehasahighrateofturnover(possiblybecauseofrichsympatheticinnervation),sotheliverisexposedtohighlevelsofFFAs,whichfurtherexacerbateshepaticlipotoxicity.
+3.
+HighHSLandlowLPLaremajorfactorsinthedyslipidemiaassociatedwithinsulinresistanceanddiabetes.AlthoughthefactorsthatresisttheactionsofinsulinonHSLandLPLarenotcompletelyunderstood,thereisevidenceforincreasedproductionofparacrinediabetogenicfactorsinadiposetissue,suchasTNF-α.ThedyslipidemiaischaracterizedashypertriglyceridemiawithlargeTG-richVLDLparticlesproducedbytheliver.BecauseoftheirhighTGcontent,largeVLDLsandIDLsaredigestedveryefficiently,therebygivingrisetosmall,denseLDLparticlesthatareveryatherogenic.Inaddition,HDLtakesonexcessTGinexchangeforcholesterolesters,whichappearstoshortenthecirculatinghalf-lifeofHDLandApoAproteins.ThustherearelowerlevelsofHDLparticles,whichnormallyplayaprotectiveroleagainstvasculardisease.T1DM ischaracterizedbydestructionofbetacells,almost alwaysbyanautoimmunemechanism.T1DMisalsotermedinsulin-dependent diabetes mellitus.
+CharacteristicsofT1DMare: 1.
+These depots receive different blood supplies that are drained in a fundamentally different way in that venous return from intraabdominal fat leads into the hepatic portal system.
+Thus intraabdominally derived FFAs are mostly cleared by the liver, whereas subcutaneous fat is the primary site for providing FFAs to muscle during exercise or fasting.
+Additionally the liver makes KBs for other tissues to oxidize for energy in times of fasting.
+3.
+Some cell types are limited in the energy substrates they can oxidize for energy.
+During the digestive phase, insulin acts on the liver to promote trapping of glucose as G6P.
+Insulin also increases glycogenesis, glycolysis, and de novo lipogenesis (DNL) in the liver.
+The primary target organ for glucagon is the liver.
+Glucagon increases liver glucose output by increasing glycogenolysis and gluconeogenesis.
+It increases β-oxidation of fatty acids and ketogenesis.
+16.
+Glucagon regulates hepatic metabolism both by regulation of gene expression and through posttranslational PKA-dependent pathways.
+17.
+Molecular mechanism of PPARα action and its impact on lipid metabolism, inflammation and fibrosis in nonalcoholic fatty liver disease.
+J Hepatol.
+2015;62:720-733.
+Upon completion of this chapter the student should be able to answer the following questions: 1.
+Describe the pool of serum calcium and phosphate, including ionized, complexed, and protein bound.
+Describe the normal concentration ranges of these ions and the major routes of influx and efflux.
+2.
+InadditiontoinhibitingPTHsecretion,activationoftheCaSRalsopromotesdegradationofstoredPTHintheparathyroidchiefcell.Asaresult,biologicallyinactivecarboxyterminalPTHfragmentsaresecretedfromtheparathyroidglandandarealsoproducedbyperipheralmetabolismofPTHbytheliverandkidney.ThereforecurrentPTHassaysusetwoantibodiesthatrecognizeepitopesfrombothendsofthemoleculetoaccuratelymeasureintactPTH[1-84].
+Overalongertimeframe,PTHproductionisalsoregulatedatthelevelofmRNAstabilityandgenetranscription(see
+
+Fig.
+Vitamin D is transported in blood from the skin to the liver.
+Dietary vitamin D reaches the liver directly via transport in the portal circulation and indirectly via chylomicrons (see
+
+Fig.
+40.6 ).
+In the liver, vitamin D is hydroxylated at the 25-carbon position to yield 25-hydroxyvitamin D.
+The hepatic 25-hydroxylase is constitutively expressed and unregulated, so circulating levels of 25-hydroxyvitamin D reflect the amount of precursor available for 25-hydroxylation.
+For this reason, and because of its relatively long half-life in the circulation (2–3 weeks), measurement of 25-hydroxyvitamin D levels is used to assess vitamin D status.
+DBP is a serum glycoprotein that is synthesized by the liver.
+DBP binds more than 85% of 1,25-hydroxyvitamin D and 24,25-dihydroxyvitamin D.
+It is hydroxylated to 25-hydroxycholecalciferol in the liver and activated by renal 1α-hydroxylase to 1,25-dihydroxyvitamin D.
+5.
+1,25-Dihydroxyvitamin D promotes intestinal Ca++ absorption and modestly increases Pi absorption.
+6.
+Philadelphia: Saunders; 2003.)
+
+X Primary Endocrine Disease (Thyroid, adrenal cortex, gonads, liver) •Fig.
+At the pituitary, high estrogen levels greatly increase the sensitivity of the gonadotrope to GnRH, both by increasing GnRH receptor levels and by enhancing postreceptor signaling (see
+
+The Somatotrope
+
+The somatotrope produces GH (somatotropin) and is part of the hypothalamic-pituitary-liver axis (
+
+Fig.
+41.17 ).
+A major target of GH is the liver, where it stimulates production of insulinlike growth factor (IGF)-I.
+The liver and kidney are major sites of GH degradation.
+GH secretion is under dual positive/negative control by the hypothalamus (see
+
+Fig.
+41.17 ).
+The hypothalamus predominantly stimulates GH secretion via the peptide growth •Fig.
+41.17 Hypothalamic-pituitary-liveraxis.ALS,acidlabilesubunit;GHBP,growthhormone–bindingprotein;GHRH,growthhormone–releasinghormone;IGFBP,insulinlikegrowthfactor–bindingprotein;IGF-I,insulinlikegrowthfactorI;SS,somatostatin.(FromPorterfieldSP,WhiteBA.Endocrine Physiology.
+GH stimulates IGF-I pro duction by the liver, and IGF-I then inhibits GH synthesis and secretion by the pituitary and hypothalamus in a classic “long feedback” loop.
+In addition, GH itself exerts negative feedback on release of GHRH through a “short feedback” loop.
+GH also increases somatostatin release.
+It was originally proposed that IGF-I is produced exclusively in the liver upon GH stimulation.
+During puberty, when GH levels increase (
+
+Fig.
+41.19 ), IGF-I levels increase in parallel.
+However, it is now known that IGFs are produced in many extrahepatic tissues, exhibiting both autocrine and paracrine actions.
+Some of these are under the control of GH, whereas others are not.
+The liver appears to be the predominant source of the circulating pool of IGF-I (see
+
+Fig.
+41.19 •Fig.
+41.18 LifetimepatternofGHsecretion.GHlevelsarehigherinchildrenthaninadults,withapeakperiodduringpuberty.GHsecretiondeclineswithaging.
+Essentially all circulating IGFs are transported in serum bound to IGF binding proteins (IGFBP).
+IGFBP-3 binds to IGF then associates with another protein called the acid labile subunit (ALS) (see
+
+Fig.
+41.19 ).
+GH stimulates hepatic production of IGF-I, IGFBP-3, and ALS.
+The IGFBP-3/ALS/IGF-I complex mediates transport and bioavailability of IGF-I.
+Although IGFBPs generally inhibit IGF action, they greatly increase the biological half-life of IGFs (up to 12 hours).
+IGFBP proteases degrade IGFBP and play a role in locally generating free (i.e., active) IGFs.
+41.19 RelationshipofGHandIGF-I.GHhasdirectendocrineactionsongrowthandstimulatestheproductionofIGF-I,IGFBP-3andALSintheliver.CirculatingIGF-Iexertsendocrineactionsontargetorgans.IGF-1isalsoproducedlocallyinbone,whereitexertsparacrineeffects.Part,butnotallofthislocalIGF-IproductionisGH-dependent.
+GH acts through a specific GH receptor (GHR) that is a member of the cytokine receptor family.
+A GHR dimer binds to GH, which triggers activation of the JAK/STAT signaling pathway (see
+
+Fig.
+41.17 ).
+This results in phosphorylation of STAT5b, which translocates to the nucleus to stimulate transcription of GH-responsive genes.
+Additional signaling pathways activated by GH include MAPK and PI3K among others.
+These conditions are appropriate for growth, and GH in turn stimulates IGF-I production by the liver.
+41.20 BiologicaleffectsofGHandIGF-I.Anabolicgrowth-promotingeffectsthatoccurwhennutritionalstatusisfavorableareindicatedbygreenarrowheads.MetaboliceffectsofGHthatmobilizefatwhilesparingglucoseandproteinduringfastingaredenotedbyredarrowheads.IGFBP,insulinlikegrowthfactor–bindingprotein.Adipose tissue GH Liver Muscle ˜ Lean body mass ˛ Adiposity ˛ Glucose uptake ˜ Lipolysis ˜ RNA synthesis ˜ Protein synthesis ˜ Gluconeogenesis ˜ IGFBP ˜ IGFs ˛ Glucose uptake ˜ Amino acid uptake ˜ Protein synthesis IGF-I fed state fasted state Kidney Pancreas Intestine Islets Parathyroids Skin Connective tissue Bone, heart, lung ˜ Protein synthesis ˜ RNA synthesis ˜ DNA synthesis ˜ Cell size and number ˜ Amino acid uptake ˜ Protein synthesis ˜ RNA synthesis ˜ DNA synthesis ˜ Collagen ˜ Chondroitin sulfate ˜ Cell size and number ˜ Linear growth Chondrocytes ˜ Organ size ˜ Organ function ˜ Caloric mobilization (e.g., lipids) •Fig.
+This involves coordinated direct actions of GH on the liver, muscle, and adipose tissue (see
+
+Fig.
+41.20 , red arrowheads).
+Fatty acid uptake and β-oxidation increase in skeletal muscle and liver.
+Liver glucose output increases, but this is not an effect of GH on glycogenolysis.
+The increase in fatty acid oxidation and hence the rise in liver acetyl CoA stimulate gluconeogenesis.
+GH also directly stimulates expression of the gluconeogenic enzyme PEPCK through activation of STAT5b.
+These actions increase glucose production by the liver from substrates such as lactate and glycerol.
+The latter is released into the circulation as a result of GH-induced lipolysis in adipocytes.
+GH antagonizes the action of insulin at the postreceptor level in skeletal muscle and adipose tissue (but not the liver).
+GHisnecessaryforgrowthbeforeadulthood.GHdeficienciesresultinseveregrowthdeficits,andexcessesresultingigantism.ExcessGHinadulthoodafterepiphysealclosurecausesacromegaly, characterizedbyinsidiousenlargementofthehandsandfeet,coarseningoffacialfeatures,insulinresistance,anddiabetes.GeneticdisordersoftheGH–IGF-Iaxiscauseseveregrowthimpairment.IdentifiedmutationscausingisolatedGHdeficiencymostcommonlyoccurintheGHandGHRHreceptorgenes.ThesepatientscanbetreatedwithrecombinanthGHtorestorefunctionofthedownstreamaxis.InLaronsyndrome,amutationoftheGHreceptorcausesGHresistance.InthisinstancetheliverdoesnotproduceIGF-I;thisisduetoalackofresponsivenesstoGH.ThesepatientscanbetreatedwithIGF-I,butwithoutthedirectactionsofGH,theeffectivenessofthetreatmentislimited.OtherdownstreamgeneticmutationsthathavebeenreportedincludethoseinSTAT5B,IGF-I,andALS.
+Philadelphia: Churchill Livingstone; 2005.) conversion of T4 to T3 by type 1 deiodinase (D1) occurs in tissues with high blood flow and rapid exchange with plasma, such as the liver and kidneys.
+This process supplies basal circulating T3 for uptake by other tissues in which local T3 generation is low or absent.
+The major binding protein is thyroxine-binding globulin (TBG), which is synthesized Secreted T4 and T3 circulate in the bloodstream almost in the liver and binds one molecule of T4 or T3.
+About 70% entirely bound to proteins.
+TheprimaryclinicalstatefoundinGravesdiseaseisthyrotoxicosis—thestateofexcessivethyroidhormoneinbloodandtissues.Apatientwiththyrotoxicosispresentsoneofthemoststrikingpicturesinclinicalmedicine.Thelargeincreaseinmetabolicrateismanifestedasweightlossdespiteincreasedfoodintake.Excessheatproductioncausesdiscomfortinwarmenvironments,sweating,andgreaterintakeofwater.Theincreaseinadrenergicactivityproducesarapidheartrate,hyperkinesis,tremor,nervousness,andawide-eyedstare.Weaknessiscausedbyalossofmusclemassaswellasimpairedmusclefunction.Othersymptomsincludealabileemotionalstate,breathlessnessduringexercise,anddifficultyswallowingorbreathingbecauseofcompressionoftheesophagusortracheabytheenlargedthyroidgland.Themostcommoncardiovascularsignissinustachycardia.There
+
+Perhaps the most clinically important actions of thyroid hormone are those on cardiovascular physiology.
+T3 increases cardiac output, thereby ensuring sufficient O2 delivery to tissues (
+
+Fig.
+42.11).
+T3 potentiates the respective stimulatory effects of epinephrine, norepinephrine, glucagon, cortisol, and growth hormone on gluconeogenesis,
+
+CHAPTER 42 The Thyroid Gland lipolysis, ketogenesis, and proteolysis of the labile protein pool.
+In addition, thyroid hormone stimulates synthesis of bile acids from cholesterol and promotes biliary secretion.
+Thyroid hormone stimulates O2 utilization and enhances O2 delivery.
+For example, thyroid hormone stimulates hepatic synthesis and release of sex steroid–binding globulin.
+TheTRfamilybelongstothenuclearhormonereceptorsuperfamilyoftranscriptionfactors(seealso ).Inhumanstherearetwothyroidhormonereceptorgenes,THRA andTHRB, locatedonchromosomes17and3,respectively,thatencodethenuclearthyroidhormonereceptors.THRAencodesTRα, whichisalternativelysplicedtoformtwomainisoforms.TRα1isabonafideTR,whereastheotherisoformdoesnotbindT3.THRBencodesTRβ1 andTRβ2, whicharehigh-affinityreceptorsforT3.ThetissuedistributionofTRα1andTRβ1iswidespread.TRα1isstronglyexpressedincardiacandskeletalmuscle.TRα1istheprimarymediatorofthyroidhormoneactionontheheart.Incontrast,TRβ1isexpressedmainlyinbrain,liver,andkidney.TRβ2expressionisrestrictedtothepituitaryandcriticalareasofthehypothalamus,aswellasthecochleaandretina.T3actingviaTRβ2isresponsibleforinhibitingexpressionoftheprepro-TRHgeneintheparaventricularneuronsofthehypothalamusandtheβ subunitTSHgeneinpituitarythyrotropes.Thusthenegative-feedbackeffectsofthyroidhormoneonbothTRHandTSHsecretionarelargelymediatedbyTRβ2.
+•Fig.
+Epinephrine increases blood glucose by increasing hepatic glycogenolysis and gluconeogenesis.
+The promotion of lipolysis in adipose tissue is also coordinated with an epinephrine-induced increase in hepatic ketogenesis.
+However, the predominant fate of adrenal catecholamines is methylation by COMT in nonneuronal tissues such as the liver and kidney.
+4thed.Philadelphia:Mosby;2013.)Bronchiole (˜2) Dilation ° Exchange of O2 and CO2 ° Cardiac output ° Venous return GI and urinary tracts (˜2) ˝ Motility ˝ Energy usage ° Blood glucose ° Blood ketones ° Blood FFAs ° Blood lactate ° Blood glycerol Adipose (˜2, ˜3) ° Lipolysis ˝ Glucose uptake Liver (˜2) ° Glycogenolysis ° Gluconeogenesis ° Ketogenesis Hormonal reinforcement Skeletal muscle (˜2) ° Glycogenolysis ˝ Glucose uptake ˜ Cells (˙2) ˝ Insulin secretion ˙ Cells (˜2) ° Glucagon secretion ° Blood glucagon/insulin ratio ° Nutrient supply to muscle and adequate supply of oxygen and glucose to brain ˝ Blood flow to GI tract ° Blood flow to skeletal muscle Splanchnic arterioles (˙) Vasoconstriction Skeletal muscle arterioles (˜2) Vasodilation Veins and lymphatics (˙) Vasoconstriction Heart (˜1) (+)ˆve Inotropic (+)ˆve Chronotropic (+)ˆve Lusitropic •Fig.
+The liver is the predominant site of steroid inactivation.
+This conversion occurs in tissues expressing the glucocorticoid receptor (GR), including liver, adipose tissue, and the CNS, as well as in skin.
+Cortisol enhances gene expression of the key hepatic gluconeogenic enzyme phosphoenolpyruvate carboxykinase (PEPCK).
+Cortisol inhibits protein synthesis and increases proteolysis, especially in skeletal muscle, thereby providing a rich source of carbon for hepatic gluconeogenesis.
+Fig.
+Stress during interdigestive period (e.g., elderly person slips on ice and dislocates hip) Liver ˜ Glycogenolysis ˜ Gluconeogenesis
+
+Metabolic responses to stress ensure sufficient energy to meet increased demand on body, and will maintain adequate blood glucose levels necessary for conscious, deliberate action by the individual.
+Almost all aldosterone is inactivated by the liver in one pass, conjugated to a glucuronide group, and excreted by the kidney.
+Cortisone can be converted back to cortisol by 11β-HSD1, which is expressed in several glucocorticoidresponsive tissues, including the liver and skin.
+During stress, cortisol increases blood glucose by increasing gluconeogenesis in the liver and breaking muscle protein down to supply gluconeogenic precursors.
+Major sites of 5α-reductase 2 expression are the male urogenital tract, genital skin, hair follicles, and liver.
+Androgens are conjugated with glucuronate or sulfate in the liver, and these conjugated steroids are excreted in urine.
+Liver: The overall effect of estradiol-17β on the liver is to improve circulating lipoprotein profiles.
+Estrogen increases expression of the LDL receptor, thereby increasing clearance of cholesterol-rich LDL particles by the liver.
+Estrogen regulates hepatic production of several transport proteins, including cortisol-binding protein, thyroid hormone–binding protein, and SHBG.
+Estrogens and progestins are degraded in the liver to inactive metabolites, conjugated with sulfate or glucuronide, and excreted in urine.
+Indeed, it is the endocrine function of fetal placental tissue that maintains a quiescent gravid uterus, (2) alters maternal physiology to ensure fetal nutrition in utero, (3) alters maternal pituitary function and mammary gland development to ensure ongoing fetal nutrition after birth, and determines the time of labor and delivery (also called parturition).
+44.35 Productionofprogesteronebysyncytiotrophoblastandestrogensbyfetoplacentalunit.Intervillous space (Maternal) Sycytiotrophoblast Cholesterol pregnenolone Fetal zone adrenal cortex Pregnenolone Pregnenolone-s 17OH-Pregnenolone-s Sulfo-Transferase CYP11A1 Star-related protein CYP11A1 Star protein CYP17 (Hydroxylase) CYP17 (17/20 lyase) ACTH Cholesterol Fetal pituitary CYP19 Aromatase E3 E2 E1 CYP19 Aromatase Sulfatase 16OH DHEA 16OH A'DIONE 16OH T Progesterone 16OH DHEAS DHEAS DHEAS DHEAS DHEAS16OH DHEAS Fetal liver DHEA A'DIONE T 3˜HSD 3˜HSD 17˜HSD Actions in maternal compartment Actions in maternal compartment Peripheral conversion to E2 MC2R
+
+Progesterone is released primarily into the maternal circulation and is required for implantation and maintenance of pregnancy.
+The second fate of DHEAS is 16-hydroxylation in the fetal liver by the enzyme CYP3A7.
+If the diabetes resolves spontaneously with delivery, the condition is referred to as gestational diabetes.
+Labor consists of three stages: strong uterine contractions that force the fetus against the cervix, with dilation and thinning of the cervix (several hours); delivery of the fetus (<1 hour); and delivery of the placenta, along with contractions of the myometrium to halt bleeding (<10 minutes).
+Control of parturition in humans is complex, and the exact mechanisms underlying its control are not well understood.
+Oxytocin is released in response to stretch of the cervix through a neuroendocrine reflex; it stimulates uterine contractions and thereby facilitates delivery.
+Oxytocin can be used to induce parturition, and uterine sensitivity to oxytocin increases before parturition.
+Because maternal serum oxytocin levels do not increase until after parturition has begun, oxytocin is not thought to initiate parturition.
+Prostaglandins and other cytokines increase uterine motility, and levels of these compounds increase during parturition, thereby facilitating delivery.
+Their exact role in initiating parturition is not known.
+Prostaglandin levels in amniotic fluid, fetal membranes, and uterine decidua increase before the onset of labor.
+Prostaglandin F2α and prostaglandin E2 increase uterine motility.
+Large doses of these compounds have been used to induce labor.
+The tendency for early delivery can be a result of increased uterine size, increased fetal production of chemicals stimulating delivery, or both.
+CHAPTER 44 The Male and Female Reproductive Systems 825 • Fig.
+Estrogen production requires placental cells (syncytiotrophoblasts) as well as the fetal adrenal and liver—collectively called the fetoplacental unit.
+29.

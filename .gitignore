@@ -69,3 +69,11 @@ logs/
 *.pem
 credentials/
 secrets/
+
+# 대용량 파일 임시 저장 (LFS 전용)
+# 주의: 50MB 이상 파일들은 .gitattributes에서 LFS로 처리됨
+temp_large_files/
+
+# GitHub 용량 제한 관련
+# 개별 파일 100MB 이상은 반드시 LFS 사용
+# 저장소 전체 권장 크기: 1GB 미만

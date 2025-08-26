@@ -1,0 +1,708 @@
+They are commonly located on cells that must transport large quantities of ions, water, and molecules (e.g., epithelial cells lining the small intestine and cells of the renal proximal tubule).
+The core of the microvilli is composed of actin filaments and a number of accessory proteins.
+This actin core is connected to the cytoskeleton of the cell via the terminal web (a network of actin fibers at
+
+Epithelialcelltightjunctions(alsocalledzonula occludens)arecomposedofseveralintegralmembraneproteins,includingoccludins, claudins, andseveralmembersoftheimmunoglobulinsuperfamily(e.g.,thejunctional adhesion molecule [JAM]).Occludinsandclaudinsaretransmembraneproteinsthatspanthemembraneofonecellandlinktotheextracellularportionofthesamemoleculeintheadjacentcell.Cytoplasmiclinkerproteins(e.g.,tightjunctionprotein[ZO-1,ZO-2,andZO-3])thenlinkthemembranespanningproteinstothecytoskeletonofthecell.
+Examples of such epithelia include the proximal tubule of the renal nephron and the early segments of the small intestine (e.g., duodenum and jejunum).
+If the epithelium must establish large transepithelial gradients for solutes, water, or both, the tight junctions typically have low permeability (i.e., are tight).
+The stimulation of HCl secretion in the stomach by histamine is an example of this process.
+Cells that are located near the epithelial cells of the stomach release histamine, which acts on the HCl-secreting cells of the stomach (parietal cells) and stimulates them to secrete HCl.
+When acted upon by a regulatory signal, the epithelial cell may respond in several different ways, including: • Retrieval of transporters from the membrane, by endocytosis, or insertion of transporters into the membrane from an intracellular vesicular pool, by a process called
+
+Change in activity of membrane transporters (e.g., channel gating)
+
+Synthesis of specific transporters, and their insertion into the membrane
+
+Na+ The first two mechanisms can occur quite rapidly (seconds 2Cl– to minutes), but the synthesis of transporters takes addi-K+ tional time (minutes to days).
+The body maintains steady-state balance for water and a number of important solutes.
+This occurs when input into the body equals output from the body.
+For each solute and water, there is a normal set point.
+Deviations from this set point are monitored (i.e., when input ≠ output), and effector mechanisms are activated that restore balance.
+This balance is achieved by adjustment of either intake or excretion of water and solutes.
+Thereafter, input and output are again equal to maintain balance.
+The Na+,K+-ATPase and K+-selective channels are critically important in establishing and maintaining the intracellular composition, the membrane potential (Vm), and cell volume.
+Na+,K+-ATPase converts the energy in
+
+Altenberg GA, Ruess L.
+Mechanisms of water transport across cell membranes and epithelia.
+In: Alpern R, Moe O, Kaplan M, eds.
+For example, enterochromaffin-like cells in the stomach secrete histamine, which stimulates the production of acid by neighboring parietal cells (see for details).
+Autocrine signaling involves the release of a molecule that affects the same cell or other cells of the same type (e.g., cancer cells).
+In synaptic signaling (see
+
+Fig.
+Both COX1 and COX2 facilitate the production of prostanoids that protect the stomach.
+Several lines of evidence suggest that both COX1 and COX2 must be inhibited to elicit damage to the gastrointestinal tract.
+Consequently, the negative effects of NSAIDs on the gastric mucosa (e.g., increased incidence of gastrointestinal bleeding) are most likely due to inhibition of COX1 and COX2 by these nonselective COX inhibitors.
+Selective COX2 inhibitors (e.g., celecoxib, rofecoxib) are very effective in selectively inhibiting COX2 and are used extensively to reduce the inflammatory response.
+Because COX2 inhibitors are thought to lack the negative effects elicited by NSAIDs on the gastrointestinal tract, their use has increased dramatically.
+However, in 2005, the U.S.
+In service of its homeostatic function, the autonomic nervous system mediates visceral reflexes (e.g., the gastrocolic reflex, where stomach distention triggers peristalsis in the intestines) and provides sensory information to the CNS for the perception of the state of our viscera, a percept known to anyone who has eaten too much at a meal.
+More generally, activation of autonomic receptors can evoke a variety of sensory experiences such as pain, hunger, thirst, nausea, and a sense of visceral distention; these perceptions can then lead to compensatory voluntary behaviors that assist in maintaining homeostasis.
+In addition to its central role in homeostasis, the autonomic nervous system also participates in appropriate and coordinated responses to external stimuli that are required for the optimal functioning of the somatic nervous system in performing voluntary behaviors.
+For example, the autonomic nervous system helps regulate pupil size in response to different intensities of ambient light, thus helping the visual system to operate over a large range of light intensity.
+In this chapter, the enteric nervous system is also considered part of the autonomic nervous system, although it is sometimes considered a separate entity (see also ).
+In addition, because the autonomic nervous system is under CNS control, the central components of the autonomic nervous system are discussed in this chapter.
+These central components include the hypothalamus and higher levels of the limbic system, which are associated with emotions (see ) and with many visceral types of behavior (e.g., feeding, drinking, thermoregulation, reproduction, defense, and aggression) that have survival value.
+Activation of M1 receptors enhances the secretion of gastric acid in the stomach.
+First, the stomach wall has stretch receptors that signal distention as food fills the stomach.
+From there the information is relayed to several brain areas, including the hypothalamus, either directly or via a relay in the parabrachial nucleus, to organize autonomic responses to the ingested material, and the thalamus and cortex, for conscious awareness of the fullness of the stomach.
+In the hypothalamus, the paraventricular, dorsomedial, and arcuate nuclei and the lateral hypothalamus are the major targets of these signals.
+In addition, the stomach and gut release a number of hormones in response to feeding, including cholecystokinin, peptide YY, glucagonlike peptide-1 (GLP-1), and ghrelin.
+The varied arrangement of
+
+Normally partially contracted (tone) Blood vessels, airways Stomach, intestines Esophagus, urinary bladder Phasically active or defecation.
+17.42 Microcirculation Pattern of the Small Intestine.
+Oxygen consumption by the small intestine is more rigorously controlled than is blood flow.
+Experiments have shown that O2 uptake of the small intestine remains constant when arterial perfusion pressure is varied between 30 and 125 mm Hg.
+Essentially the GI tract is a hollow tube divided into major functional segments; the major structures along the tube are the mouth, pharynx, esophagus, stomach, duodenum, jejunum, ileum, colon, rectum, and anus (
+
+Fig.
+27.1 ).
+Together the duodenum, jejunum, and ileum make up the small intestine, and the colon is sometimes referred to as the large intestine.
+Associated with the tube are blind-ending glandular structures that are invaginations of the lining of the tube; these glands empty their secretions into the gut lumen (e.g., Brunner’s glands in the duodenum, which secrete copious amounts of HCO3 −).
+One important function is storage; the stomach and colon are important storage organs for processed food (also referred to as chyme) and exhibit specialization in terms of both their functional anatomy (e.g., shape and size) and control mechanisms (characteristics of smooth muscle to produce tonic contractions) that enable them to perform this function efficiently.
+The predominant function of the small intestine is digestion and absorption; the major specialization of this region of the GI tract is a large surface area over which absorption can occur.
+In humans and most mammals, the circular muscle layer of the small intestine is subdivided into an inner dense circular layer that consists of smaller, more closely packed cells, and an outer circular layer.
+One of the most well-characterized GI hormones is gastrin, which is released from endocrine cells located in the wall of the distal part of the stomach.
+Release of gastrin is stimulated by activation of parasympathetic outflow to the GI tract, and gastrin potently stimulates gastric acid secretion in the postprandial period.
+•Fig.
+27.4 ThethreemechanismsbywhichfunctionintheGItractisregulatedintheintegratedresponsetoameal.
+In the stomach, histamine is stored and released by ECL cells located in the gastric glands.
+Histamine diffuses through the interstitial space in the lamina propria to neighboring parietal cells and stimulates production of acid.
+For example, cholecystokinin, which is released from the duodenum in response to dietary protein and lipid, acts locally on nerve terminals in a paracrine fashion and also affects the pancreas.
+The vagus nerve, the 10th cranial nerve, innervates the esophagus, stomach, gallbladder, pancreas, first part of the intestine, cecum, and the proximal part of the colon.
+An example of an important vagovagal reflex is the gastric receptive relaxation reflex, in which distention of the stomach results in relaxation of the smooth muscle in the stomach; this allows filling of the stomach to occur without an increase in intraluminal pressure.
+In general, as with other visceral organ systems, the parasympathetic and sympathetic nervous systems tend to work in opposition.
+Increased parasympathetic outflow enhances salivary secretion, gastric acid secretion, pancreatic enzyme secretion, gallbladder contraction, and relaxation of the sphincter of Oddi (the sphincter between the common bile duct and duodenum).
+All these responses enhance the ability of the GI tract to receive and digest the incoming food.
+The salivary response is mediated via the ninth cranial nerve; the remaining responses are mediated via the vagus nerve.
+Many of the features of the oral phase are indistinguishable from the cephalic phase.
+The only difference is that food is in contact with the surface of the GI tract.
+Thus there are additional stimuli generated from the mouth, both mechanical and chemical (taste).
+However, many of
+
+CHAPTER 28 The Cephalic, Oral, and Esophageal Phases of the Integrated Response to a Meal the responses initiated by the presence of food in the oral cavity are identical to those initiated in the cephalic phase, because the efferent pathway is the same.
+The responses specifically initiated in the mouth, which consist mainly of the stimulation of salivary secretion, will be discussed next.
+The mouth is important for the mechanical disruption of food and for initiation of digestion.
+Chewing subdivides and mixes the food with the enzymes salivary amylase and lingual lipase and with the glycoprotein mucin, which lubricates food for chewing and swallowing.
+Minimal absorption occurs in the mouth, although alcohol and some drugs are absorbed from the oral cavity, and this can be clinically important.
+Properties of Secretion
+
+Secretions in the GI tract come from glands associated with the tract (salivary glands, pancreas, and liver), from glands formed by the gut wall itself (e.g., submucosal glands in esophagus and duodenum), and from the intestinal mucosa itself.
+The exact nature of the secretory products can vary tremendously, depending on the function of that region of the GI tract.
+However, these secretions have several characteristics in common.
+Secretions from the GI tract and associated glands include water, electrolytes, protein, and humoral agents.
+Water is essential for generating an aqueous environment for efficient enzyme action.
+Secretion of electrolytes is important for generation of osmotic gradients to drive the movement of water.
+Digestive enzymes in secreted fluid catalyze the breakdown of macronutrients in ingested food.
+Moreover, many additional proteins secreted along the GI tract have specialized functions, some of which are fairly well understood, such as those of mucin and immunoglobulins, and others that are only just beginning to be understood, such as those of trefoil peptides.
+Secretion is initiated by multiple signals associated with the meal, including chemical, osmotic, and mechanical components.
+Secretion is elicited by the action of specific effector substances called secretagogues acting on secretory cells.
+Two examples of different secretions include acid (HCl) in the stomach, which is important to activate pepsin and start protein digestion, and HCO3 − in the duodenum, which neutralizes gastric acid and provides optimal conditions for the action of digestive enzymes in the small intestine.
+Organic secretory components are also gland or organ specific and depend on the function of that region of the gut.
+There are three kinds of ducts in the gland that transport secretions from the acinus to the opening in the mouth and also modify the secretion: intercalated ducts drain acinar fluid into larger •BOX 28.1FunctionsofSalivaandChewing
+
+Disruption of food to produce smaller particles Formation of a bolus for swallowing Initiation of starch and lipid digestion Facilitation of taste Production of intraluminal stimuli in the stomach Regulation of food intake and ingestive behavior Cleansing of the mouth and selective antibacterial action Neutralization of refluxed gastric contents Mucosal growth and protection in the rest of the GI tract Aid in speech 522 SECTION6Berne & Levy Physiology • Fig.28.1General structure of tubuloalveolar secretory glands (e.g., salivary glands, pancreas) associ-ated with the digestive tract.
+Demilune of serous cells Serous cell Basement membrane Intercalated duct Mucous cell Salivary duct (secretory) ducts, the striated ducts, which then empty into even larger excretory ducts.
+In addition, a single large duct from each gland drains saliva to the mouth.
+The ductal cells lining the striated ducts, in particular, modify the ionic composition and osmolarity of saliva.
+Composition of Saliva
+
+The important properties of saliva are a large flow rate relative to the mass of gland, low osmolarity, high K+ concentration, and organic constituents, including enzymes (amylase, lipase), mucin, and growth factors.
+The latter are not important in the integrated response to a meal but are essential for long-term maintenance of the lining of the GI tract.
+The inorganic composition is entirely dependent on the stimulus and the rate of salivary flow.
+In humans, salivary secretion is always hypotonic.
+The major components are − , Ca++ , Mg++
+
+Na+ , K+ , HCO3 , and Cl− .
+Fluoride can be secreted in saliva, and fluoride secretion forms the basis of oral fluoride treatment for prevention of dental caries.
+The concentration of ions varies with the rate of secretion; the flow rate of salivary secretion is stimulated during the postprandial period.
+The primary secretion is produced by acinar cells in the secretory end pieces (or acini) and is modified by duct cells as saliva passes through the ducts.
+The swallowing reflex is a rigidly ordered sequence of events that propel food from the mouth to the pharynx and from there to the stomach.
+This reflex also inhibits respiration and prevents entrance of food into the trachea during swallowing.
+It occurs when the lower esophageal sphincter allows the acidic contents of the stomach to reflux back into the distal part of the esophagus.
+This region of the esophagus, unlike the stomach, does not have a robust system to protect the mucosal lining.
+Thus the acid will activate pain fibers and thereby result in discomfort and pain.
+This is not an uncommon phenomenon, even in healthy individuals.
+In the long term, continual reflux can result in damage to the esophageal mucosa.
+In this case, this condition is classed as GERD and can be treated by H2 receptor antagonists that reduce gastric acid secretion (e.g., ranitidine [Zantac]) or by proton pump inhibitors (e.g., omeprazole [Prilosec]).
+The esophagus, the UES, and the lower esophageal sphincter (LES) serve two main functions (
+
+Fig.
+28.6 ).
+First, they propel food from the mouth to the stomach.
+Second, the sphincters protect the airway during swallowing and protect the esophagus from acidic gastric secretions.
+The changes in function resulting from mechanosensitive stimuli and activation of reflex pathways are peristalsis of striated and smooth muscle, relaxation of the LES, and relaxation of the proximal portion of the stomach.
+Motor Activity During the Esophageal Phase
+
+The UES, esophagus, and LES act in a coordinated manner to propel material from the pharynx to the stomach.
+Distention of the esophagus by the moving bolus initiates another • Fig.28.6The esophagus and associated sphincters have multiple functions involved in movement of food from the mouth to the stomach and also in protection of the airway and esophagus.
+PropulsivefunctionsProtectiveeffectsFood transfer to esophagus Allows entry of food into esophagus Transports bolus from pharynx to stomach Allows entry of food into stomach Protects airway from swallowed material Protects airway from gastric reflux Clears material refluxed from stomach Protects esophagus from gastric reflux LES Esophagus UES Pharynx
+
+CHAPTER 28 The Cephalic, Oral, and Esophageal Phases of the Integrated Response to a Meal • Fig.
+28.7 Changes in pressure in the different regions of the pharynx, esophagus, and associated sphincters initiated during a swallow.
+The pressure trace is a diagrammatic representation from that obtained during manometry in an awake human.
+Stimulation of the pharynx by the presence of a bolus initiates a decrease in pressure (= opening) of the UES and a peristaltic wave of contraction along the esophagus.
+28.8 Swallowing in the form of pharyngeal stimulation induces neural reflex relaxation of the LES and the proximal part of the stomach to allow entry of food.
+wave called secondary peristalsis.
+Stimulation of the pharynx by the swallowed bolus also produces reflex relaxation of the LES and the most proximal region of the stomach.
+Thus when the bolus reaches the LES, it is already relaxed to allow passage of the bolus into the stomach.
+Similarly the portion of the stomach that receives the bolus is relaxed.
+In addition, esophageal distention produces further receptive relaxation of the stomach.
+The proximal part of the stomach relaxes at the same time as the LES; this occurs with each swallow, and its function is to allow the stomach to accommodate large volumes with a minimal rise in intragastric pressure.
+This process is called receptive relaxation (
+
+Fig.
+28.8
+
+The LES also has important protective functions.
+It is involved in preventing acid reflux from the stomach back into the esophagus.
+An insufficient tonic contraction of the LES is associated with reflux disease, a gradual erosion of the esophageal mucosa, which is not as well protected as the gastric and duodenal mucosa.
+Salivary secretion has important functions and, together with chewing of the food, allows the formation of a bolus that can be swallowed and passed along the esophagus to the stomach.
+3.
+The ionic composition of salivary secretion varies with the flow rate, which is stimulated during a meal.
+The primary secretion comes from cells in the acini and is modified by epithelial cells as it passes through the ducts.
+4.
+Regulation of salivary secretion is exclusively neural; parasympathetic innervation is most important in the response to food.
+Catalan MA, et al.
+Salivary gland secretion.
+In: Johnson LR, ed.
+Physiology of the GI Tract.
+5th ed.
+Waltham, MA: Academic Press; 2012.
+5.
+The swallowing reflex is a rigidly ordered sequence of events that propel food from the mouth to the pharynx and from there to the stomach.
+6.
+The major function of the esophagus is to propel food from the mouth to the stomach.
+The esophagus has sphincters at either end that are involved in protective functions important in swallowing and preserving the integrity of the esophageal mucosa.
+7.
+Esophageal peristalsis (primary) is stimulated by mechanical stimulation of the pharynx, and secondary peristalsis is stimulated by distention of the esophageal wall.
+8.
+Esophageal function and the associated sphincters are regulated by extrinsic and intrinsic neural pathways.
+Lee MG, et al.
+What are the major functions of the monogastric stomach?
+2.
+What are the gross functional regions of the stomach?
+3.
+What is the role of the gastric epithelium in digestion and absorption?
+4.
+What is the role of the proton pump in parietal cell function?
+5.
+What are some examples of how gastric acid secretion is regulated during the postprandial period?
+6.
+What are the differences between gastric mucosal protection and defense?
+7.
+n this chapter, gastrointestinal (GI) tract physiology when food is in the stomach (i.e., the gastric phase of digestion) will be discussed.
+This includes gastric function and its regulation, in addition to changes in function that occur in more distal regions of the GI tract.
+The main functions of the stomach are to act as a temporary reservoir for the meal and to initiate protein digestion through secretion of acid and the enzyme precursor pepsinogen.
+Other functions are listed in
+
+Box 29.1
+
+Food entering the stomach from the esophagus causes mechanical stimulation of the gastric wall via distention and stretching of smooth muscle.
+Food—predominantly oligopeptides and amino acids—also provides chemical stimulation when present in the gastric lumen.
+Motor responses (changes in activity of smooth muscle) include inhibition of motility of the proximal part of the stomach (receptive relaxation) and stimulation of motility of the distal part of the stomach, which causes antral peristalsis.
+These changes in motility play important roles in storage and mixing of the meal with secretions and are also involved in regulating the flow of contents out of the stomach.
+Functional Anatomy of the Stomach
+
+The stomach is divided into three regions: the cardia, the corpus (also referred to as the fundus or body), and the antrum (
+
+Fig.
+29.1 ).
+However, when discussing the physiology of the stomach, it is helpful to think of it as subdivided into two functional regions: the proximal and distal parts of the stomach.
+The proximal portion of the stomach (called proximal because it is the most cranial) and the distal portion of the stomach (furthest away from the mouth) have quite different functions in the postprandial response to a meal, which will be discussed later.
+The lining of the stomach is covered with a columnar epithelium folded into gastric pits; each pit is the opening of a duct into which one or more gastric glands empty (Fig.
+29.2 ).
+The gastric pits account for a significant fraction of the total surface area of the gastric mucosa.
+The gastric mucosa is divided into three distinct regions based on the structure of the glands.
+The remainder of the gastric mucosa is divided into the oxyntic or parietal (acid-secreting) gland region, located above the gastric notch (equivalent to the proximal part of the stomach), and the pyloric gland region, located below the notch (equivalent to the distal part of the stomach).
+The structure of a gastric gland from the oxyntic glandular region is illustrated in
+
+Fig.
+29.2 .
+Surface epithelial cells extend slightly into the duct opening.
+The opening of the gland is called the isthmus and is lined with surface mucous cells and a few parietal cells.
+Mucous neck cells are located in the narrow neck of the gland.
+Parietal or oxyntic cells, which secrete HCl and intrinsic factor (involved in absorption of vitamin B12), and chief or peptic cells, which secrete pepsinogens, are located deeper in the gland.
+Oxyntic glands also contain enterochromaffin-like (ECL) cells that secrete histamine, and D cells that secrete somatostatin.
+Parietal cells are particularly numerous in glands in the fundus, whereas mucus-secreting cells are more numerous in glands •BOX 29.1FunctionsoftheStomach
+
+Storage—acts as temporary reservoir for the meal
+
+Secretion of H+ to kill microorganisms and convert pepsinogen to its active form
+
+Secretion of intrinsic factor to absorb vitamin B12 (cobalamin)
+
+Secretion of mucus and HCO3 − to protect the gastric mucosa
+
+Secretion of water for lubrication and to provide aqueous suspension of nutrients
+
+Motor activity for mixing secretions (H+ and pepsin) with ingested food
+
+Coordinated motor activity to regulate the emptying of contents into the duodenum of the pyloric (antral) glandular region.
+The fluid secreted into the stomach is called gastric juice.
+Gastric juice is a mixture of the secretions of the surface epithelial cells and the secretions of gastric glands.
+One of the most important components of gastric juice is H+, which is secreted against a very large concentration gradient.
+Thus H+ secretion by the parietal mucosa is an energy-intensive process.
+The cytoplasm of the parietal cell is densely packed with mitochondria, which have been estimated to fill 30% to 40% of the cell’s volume.
+One major function of H+ is conversion of inactive pepsinogen (the major enzyme product of the stomach) to pepsins, which initiate protein digestion in the stomach.
+The stomach also secretes significant amounts of HCO3 − and mucus, which are important for protection of the gastric mucosa against the acidic and peptic luminal environment.
+The gastric epithelium also secretes intrinsic factor, which is necessary for absorption of vitamin B12 (cobalamin).
+The functions of other components of gastric juice are redundant with secretions provided more distally in the GI tract.
+Composition of Gastric Secretions
+
+Like other GI secretions, gastric juice consists of inorganic and organic constituents together with water.
+Among the important components of gastric juice are HCl, salts, • Fig.29.1The three functional regions of the stomach.
+29.2 Representation of the structure of the gastric mucosa showing a section through the wall of the stomach (A) and detail of the structure of gastric glands and cell types in the mucosa (B).
+pepsins, intrinsic factor, mucus, and HCO3 − .
+Secretion of all these components increases after a meal.
+Inorganic Constituents of Gastric Juice
+
+The ionic composition of gastric juice depends on the rate of secretion.
+The higher the secretory rate, the higher the concentration of H+ ions.
+At lower secretory rates, [H+] decreases and [Na+] increases.
+The total number of parietal cells in the stomach of normal individuals varies greatly, and this variation is partly responsible for the wide range in basal and stimulated rates of HCl secretion.
+Organic Constituents of Gastric Juice
+
+The predominant organic constituent of gastric juice is pepsinogen, the inactive proenzyme of pepsin.
+Pepsins, often collectively called “pepsin,” are a group of proteases secreted by the chief cells of the gastric glands.
+Pepsinogens are contained in membrane-bound zymogen granules in the chief cells.
+Zymogen granules release their contents by exocytosis when chief cells are stimulated to secrete 29.1 Response to a Meal
+
+Table 29.1 ).
+Intrinsic factor, a glycoprotein secreted by parietal cells of the stomach, is required for normal absorption of vitamin B12.
+Intrinsic factor is released in response to the same stimuli that elicit secretion of HCl by parietal cells.
+Cellular Mechanisms of Gastric Acid Secretion
+
+Fig.
+29.3 ).
+Branching secretory canaliculi course through the cytoplasm • Fig.
+29.3
+
+Parietal cell ultrastructure.
+A, A resting parietal cell showing the tubulovesicular apparatus in the cytoplasm and the intracellular canaliculus.
+B, An activated parietal cell that is secreting acid.
+The tubulovesicles have fused with the membranes of the intracellular canaliculus, which is now open to the lumen of the gland and lined with abundant long microvilli.
+• Fig.
+29.4
+
+Mechanism of H+ and Cl− secretion by an activated parietal cell in the gastric mucosa.
+ATP, adenosine triphosphate.
+and are connected by a common outlet to the cell’s luminal surface.
+Microvilli line the surfaces of the secretory canaliculi.
+The cytoplasm of unstimulated parietal cells contains numerous tubules and vesicles called the tubulovesicular system.
+The membranes of tubulovesicles contain the transport proteins responsible for secretion of H+ and Cl− into the lumen of the gland.
+When parietal cells are stimulated to secrete HCl (see
+
+Fig.
+HCO3 − is entrapped by the viscous mucus that coats the surface of the stomach; thus the mucus secreted by the resting mucosa lines the stomach with a sticky alkaline coat.
+When food is eaten, rates of secretion of both mucus and HCO3 − increase.
+Secretion of Mucus
+
+Secretions that contain mucins are viscous and sticky and are collectively termed mucus.
+Mucins are secreted by mucous neck cells located in the necks of gastric glands and by the surface epithelial cells of the stomach.
+Mucus is stored in large granules in the apical cytoplasm of mucous neck cells and surface epithelial cells and is released by exocytosis.
+Gastric mucins are about 80% carbohydrate by weight and consist of four similar monomers of about 500,000 Da each that are linked together by disulfide bonds (Fig.
+29.5
+
+These tetrameric mucins form a sticky gel that adheres to the surface of the stomach.
+Mucus is secreted at a significant rate in the resting stomach.
+The stimulation that occurs in the cephalic and oral phases (before food reaches the stomach) results in stimulation of parietal cells to secrete acid and chief cells to secrete pepsinogen.
+Thus when food reaches the stomach, protein digestion is initiated by generating protein hydrolysate, which further stimulates secretion of gastrin from the mucosa of the gastric antrum.
+In addition, gastric distention activates a vagovagal reflex that further stimulates gastric acid and pepsinogen secretion.
+Hence activation of parasympathetic (vagal) outflow to the stomach is very efficient at stimulating the parietal cell to secrete acid (
+
+Fig.
+29.7
+
+In the gastric phase the presence of food in the stomach is detected and activates vagovagal reflexes to stimulate secretion.
+Food in the stomach results in distention and stretch, which are detected by afferent (or sensory) nerve endings in the gastric wall.
+Activation of vagal parasympathetic preganglionic outflow to the stomach acts in three ways to stimulate gastric acid secretion.
+There is also an important negative feedback mechanism whereby the presence of acid in the distal part of the stomach (antrum) induces a feedback loop to inhibit the parietal cell such that meal-stimulated H+ secretion does not go unchecked.
+29.10
+
+Digestion in the Stomach
+
+Some digestion of nutrients occurs in the stomach.
+However, this is not required for full digestion of a meal; intestinal digestion is sufficient.
+Some amylase-mediated digestion of carbohydrates occurs in the stomach.
+Amylase is sensitive to pH and inactivated at low pH; however, some amylase is active even in the acidic gastric environment of the stomach because of substrate protection.
+Thus when carbohydrate occupies the active site of amylase, it protects the enzyme from degradation.
+Digestion of lipids also starts in the stomach.
+The mixing patterns of gastric motility result in formation of an emulsion of lipids and gastric lipase, which attaches to the surface of lipid droplets in the emulsion and generates free fatty acids and monoglyceride from dietary triglyceride.
+However, the extent of hydrolysis of triglyceride is approximately 10%, and hydrolysis is not essential for normal digestion and absorption of dietary lipids.
+Moreover, as discussed in the next chapter, the products of lipolysis are not available for absorption in the stomach because of its low luminal pH.
+Mucus and HCO3 − protect the surface of the stomach from the effects of H+ and pepsins.
+The protective mucus gel that forms on the luminal surface of the stomach, as well as alkaline secretions entrapped within it, constitute a gastric mucosal barrier that prevents damage to the mucosa by gastric contents (
+
+Fig.
+29.11 ).
+The mucus gel layer, which is about 0.2 mm thick, effectively separates the HCO3 −-rich secretions of the surface epithelial cells from the acidic contents of the gastric lumen.
+In addition, smooth muscle activity in the stomach and colon subserves a storage function.
+• Fig.29.11The surface of the stomach is protected by the gastric mucosal barrier.
+The frequency of slow waves is 3 to 5 per minute in the stomach and about 12 to 20 per minute in the small intestine; it decreases to 6 to 8 per minute in the colon.
+The frequency of the slow wave is set by a pacemaker region in the different regions of the GI tract (see
+
+Fig.
+29.13 ).
+Slow waves are thought to be generated by ICCs.
+A healthy stomach/duodenum has ample natural protection against the destructive effects of H+ .
+Factors that magnify the harmful effect of H+ on the stomach/duodenum or act separately from H+ include pepsin, bile, the bacterium Helicobacter pylori, and the class of drugs known as nonsteroidal antiinflammatory drugs (NSAIDs).
+Indeed, ulcer disease is becoming more common as the population ages and has more need of NSAIDs for non-GI complaints such as arthritis.
+Alcohol, tobacco, and caffeine are also risk factors for ulcers.
+Infectious agents can also cause gastritis (inflammation of the gastric epithelium).
+H.
+pylori is a spiral bacterium that has now become widely recognized as one factor that can lead to gastritis, ulcer formation, and in humans, gastric carcinoma.
+H.
+pylori exists in the stomach because it secretes an enzyme, urease, that converts urea to NH3, which is used to buffer H+ by forming NH4 + .
+The tone of GI smooth muscle is altered by neuroeffectors, hormones, paracrine substances, and drugs and is important in the sphincters and also in regions where storage of contents is important, such as the stomach and colon.
+Specialized Patterns of Motility
+
+Peristalsis is a moving ring of contraction that propels material along the GI tract.
+Functional Anatomy of the Stomach
+
+As discussed, the stomach is divided into two functional regions—proximal and distal, with sphincters at either end.
+The LES and cardia (defined as the region of the stomach immediately surrounding the LES) have important functions.
+Relaxation of the LES and cardia allows entry of food from the esophagus into the stomach and the release of gas, called belching.
+By maintaining tone, reflux of contents from the stomach back into the esophagus is prevented.
+The proximal part of the stomach (the fundus together with the corpus or body) produces slow changes in tone compatible with its reservoir function.
+It is important for receiving and storing food and for mixing the contents with gastric juice (
+
+Table 29.2 ).
+Generation of tone in the proximal portion of the stomach is also an important driving force in the regulation of gastric emptying.
+Low tone and consequently low intragastric pressure are associated with delayed or slow gastric emptying, and an increase in tone in this region is required for gastric emptying to occur.
+The distal part of the stomach is important in the mixing of gastric contents and for propulsion through the pylorus and into the duodenum.
+The muscle layers in the region of the gastric antrum are much thicker than in the more proximal regions of the stomach, and thus the antrum is capable of producing strong phasic contractions.
+Contractions initiated by the slow wave begin in the midportion of the stomach and move toward the pylorus.
+The strength of these contractions varies during the postprandial period.
+In the gastric phase of the meal the pylorus is usually closed, and these antral contractions serve to mix the gastric contents and reduce the size of solid particles (grinding).
+However, eventually these antral contractions are also important in emptying the stomach of its contents.
+Regulation of emptying of contents into the small intestine, an important part of gastric motor function, will be considered in detail in the discussion of the duodenal phase of the meal, because the controls are generated in the duodenum.
+The stimuli regulating gastric motor function that result from the presence of the meal in the stomach are both mechanical and chemical and include distention and the presence of products of protein digestion (amino acids and small peptides).
+Activation of enteric neurons produces both inhibitory and excitatory effects on gastric smooth muscle; these effects vary depending on the region of the stomach.
+Thus distention of the gastric wall results in inhibition of smooth muscle in the proximal portion of the stomach and subsequent reflex accommodation, which allows entry and storage of the meal to occur with minimal increase in intragastric pressure.
+In contrast, the predominant motor pattern of the distal part of the stomach in the gastric phase of the meal is activation of smooth muscle to produce and strengthen the antral contractions.
+Thus antral contractions will tend to move the contents toward the pylorus; however, because the pylorus is closed, the contents will be returned to the more proximal part of the stomach.
+In this way the gastric contents will be mixed.
+In addition, antral contractions can occlude the lumen, and thus larger particles will be dispersed, a process referred to as grinding (
+
+Fig.
+29.14
+
+Onset of terminal Complete terminal antral contraction antral contraction • Force for retropulsion is increased pressure in terminal antrum as the antral contraction approaches the closed pylorus.
+•Fig.29.14Coordinated activity in the smooth muscle of the proximal and distal portions of the stomach and the pyloric sphincter results in mixing and grinding in the gastric antrum.
+The peristaltic wave moves down the gastric body and antrum toward the pylorus.
+If the pylorus is closed, the contents of the gastric antrum are retropulsed back into the more proximal part of the stomach.
+This pattern of motility results in grinding and mixing of the food with secretions from the gastric wall and eventually leads to a reduction in particle size and the presence of digestive products that will empty into the duodenum.
+1.
+The main functions of the stomach are storage and initiation of protein digestion.
+2.
+Regulation of gastric function is driven by extrinsic and intrinsic neural pathways together with key humoral (gastrin) and paracrine (histamine) mediators.
+3.
+The key secretions from the stomach are acid and pepsinogen, which together begin protein digestion.
+4.
+The stomach also secretes intrinsic factor, which is involved in absorption of vitamin B12.
+Huizinga JD, Chen JH.
+Interstitial cells of Cajal: update on basic and clinical science.
+Curr Gastroenterol Rep.
+2014;16:363.
+Hunt RH, et al.
+The stomach in health and disease.
+Gut.
+2015;64:1650-1668.
+Said H, et al.
+Gastroduodenal mucosal defense mechanisms.
+Curr Opin Gastroenterol.
+2015;31:486-491.
+6.
+The gastric epithelium secretes HCO3 − and mucus to form a gel-like mucosal barrier that protects it against the acidic and peptic luminal contents.
+7.
+The proximal part of the stomach undergoes a slow change in tone compatible with its storage function.
+10.
+The distal part of the stomach undergoes phasic contractions that can vary considerably in strength.
+11.
+Gastric emptying is regulated by vagovagal reflexes.
+Sanders KM, et al.
+How are the various components of a mixed meal digested and absorbed in the small intestine?
+2.
+What are the motor patterns of the small intestine in the postprandial period as well as during fasting, and what functions do these patterns subserve?
+he small intestine is the critical portion of the intestinal tract for assimilation of nutrients.
+In this site the meal is mixed with a variety of secretions that permit its digestion and absorption, and motility functions ensure adequate mixing and exposure of the intestinal contents (chyme) to the absorptive surface.
+The small intestine has many specializations that enable it to perform its functions efficiently.
+One of the most obvious specializations is the substantial surface area of the mucosa; this is achieved in a number of different ways.
+The small intestine is essentially a long tube that is coiled inside the abdominal cavity, there are folds of the full thickness of the mucosa and submucosa, the mucosa has finger-like projections called villi, and finally, each epithelial cell has microvilli on its apical surface.
+Thus a large surface area exists over which digestion and absorption occur.
+The main characteristic of the small intestinal phase of the response to a meal is controlled delivery of chyme from the stomach to match the digestive and absorptive capacity of the intestine.
+In addition there is further stimulation of pancreatic and biliary secretion and emptying of these secretions into the small intestine.
+Therefore the function of this region is highly regulated by feedback mechanisms that involve hormonal, paracrine, and neural pathways.
+The stimuli that regulate these processes are both mechanical and chemical and include distention of the intestinal wall and the presence of increased [H+], high osmolarity, and nutrients in the intestinal lumen.
+Gastric Emptying in the Small Intestinal Phase
+
+Immediately after a meal the stomach may contain up to a liter of material that will empty slowly into the small intestine.
+The rate of gastric emptying is dependent on the macronutrient content of the meal and the amount of solids it contains.
+Thus solids and liquids of similar nutritional composition will empty at different rates.
+Liquids empty rapidly, but solids do so only after a lag phase, which means that after a solid meal, there is a period of time during which little or no emptying occurs (Fig.
+30.1
+
+Regulation of gastric emptying is achieved by alterations in motility of the proximal part of the stomach (fundus and corpus) and distal part of the stomach (antrum and pylorus) as well as in the duodenum.
+Motor function in these regions is highly coordinated.
+Recall that during the esophageal and gastric phase of the meal, the predominant reflex response is receptive relaxation.
+At the same time, peristaltic movements in the more distal part of the stomach (antrum) mix the gastric contents with gastric secretions.
+The pyloric sphincter is largely closed.
+Even if it opens periodically, little emptying will occur, because the proximal portion of the stomach is relaxed and the antral pump (antral contractions) is not very strong.
+Subsequently, gastric emptying is brought about by an increase in tone (intraluminal pressure) in the proximal portion of the stomach, increased strength of antral contractions (increased strength of the •Fig.
+30.1 Ratesofemptyingofdifferentmealsfromadog’sstomach.Asolution(1%glucose)isemptiedfasterthanadigestiblesolid(cubedliver).Notethelagphaseforemptyingofthesolids,whichisrelatedtothetimeneededtoreduceparticlesbelow2mminsize.(AdaptedfromHinderRA,KellyKA.Am J Physiol 1977;233:E335.)100 80 60 40 20 21 3 4 % emptied Hours400 mL 1% glucose 50 g cubed liver Protein Glucose
+
+Thegastrointestinal(GI)tractplaysamajorroleinthesensingandsignalingofingestednutrientsbyactivatingneuralandendocrinepathwaysthatconnectwithothersignals,suchasfatenergystorageandutilization,whichtogetherregulateenergyhomeostasis.SatietysignalsfromtheGItractaregenerallyinvolvedinshort-termregulationoffoodintake,suchasindividualmealsizeandmealduration.Forexample,theluminalcontentsactivatevagalafferentpathways,leadingtosuppressionofmealsize.Inaddition,severalGIhormonesreleasedbynutrientsalsoinfluencefoodintake.Cholecystokinin(CCK)isawell-describedsatietyhormone;itisreleasedbynutrientsanddecreasesfoodintakeafterexogenousadministration.OtherGIhormonesinthisclassincludeglucagon-likepeptide1(GLP-1)andpeptideYY(PYY).Inbothleanandobesehumans,injectionofexogenousPYYinhibitsfoodintake.Along-actinganalogueofGLP-1,exendin-4,iscurrentlybeingusedasanagentforweightcontrolinhumans.
+antral pump), opening of the pylorus to allow the contents to pass, and simultaneous inhibition of duodenal segmental contractions.
+Liquids and the semiliquid chyme flow down the pressure gradient from the stomach to the duodenum.
+As the meal enters the small intestine, it feeds back via both neural and hormonal pathways to regulate the rate of gastric emptying based on the chemical and physical composition of the chyme.
+Afferent neurons, predominantly of vagal origin, respond to nutrients, [H+], and the hyperosmotic content of chyme as it enters the duodenum.
+Reflex activation of vagal efferent outflow decreases the strength of antral contractions, contracts the pylorus, and decreases proximal gastric motility (with a decrease in intragastric pressure), thereby resulting in inhibition (slowing) of gastric emptying.
+This same pathway is responsible for the inhibition of gastric acid secretion that occurs when nutrients are in the duodenal lumen.
+The amount of chyme in the duodenum decreases as it passes further down the small intestine into the jejunum; thus the strength of intestinal feedback inhibition fades as there is less activation of duodenal sensory mechanisms by nutrients.
+At this time, intragastric pressure in the proximal portion of the stomach increases, thereby moving material into the antrum and toward the antral pump.
+Antral peristaltic contractions again deepen and culminate in opening of the pylorus and release of gastric contents into the duodenum.
+The pancreatic acinar cells line the blind ends of a branching ductular system that eventually empties into the main pancreatic duct and from there into the small intestine under control of the sphincter of Oddi.
+30.2 Locationsofimportanttransportprocessesinvolvedintheelaborationofpancreaticjuice.AcinarfluidisisotonicandresemblesplasmainitsconcentrationsofNa+ ,K+ ,Cl− ,andHCO3− .SecretionofacinarfluidandtheproteinsitcontainsisstimulatedprimarilybyCCK.Thehormonesecretinstimulatessecretionofwaterandelectrolytesfromthecellsthatlinetheextralobularducts.Thesecretin-stimulatedsecretionisricherinHCO3− thantheacinarsecretionbecauseofCl−/HCO3− exchange.(AdaptedfromSwansonCH,SolomonAK.J Gen Physiol 1973;62:407.) system designed to respond to luminal acid in the small intestine and secrete just enough bicarbonate to restore pH to neutrality (
+
+Fig.
+30.3 ).
+30.3 ParticipationofsecretinandHCO3−secretioninaclassicnegative-feedbackloopthatrespondstoafallinluminalpHintheduodenum.˜ pH in duodenum S cells Ductular bicarbonate secretion Secretin release ˜°°° •Fig.
+Both CCK-releasing peptide and monitor peptide can also be released in response to neural input, which is particularly important in initiating pancreatic secretion during the cephalic and gastric phases, thereby preparing the system to digest the meal as soon as it enters the small intestine.
+What is the significance of these CCK-releasing factors?
+The net effect is that the releasing factors will be protected from breakdown while the meal is in the small intestine and are therefore available to continue stimulation of CCK release from I cells.
+However, once the meal has been digested and absorbed, the releasing factors are degraded and the signal for release of CCK is shut off.
+NewYork:McGraw-Hill;2006.) the wall of the small intestine are responsive to CCK by virtue of their expression of CCK1 receptors.
+However, when the meal contents reach the terminal ileum, after lipid absorption has been completed, the conjugated bile acids are reabsorbed by a symporter, the apical Na+-dependent bile acid transporter (asbt), that specifically takes up conjugated bile acids in association with sodium ions.
+The most important physiological function of the small intestine is to take up the products of digestion of ingested nutrients.
+Quantitatively the most significant nutrients (macronutrients) fall into three classes: carbohydrates, proteins, and lipids.
+The small intestine is critical not only
+
+The Small Intestinal Phase of the Integrated Response to a Meal for absorption of nutrients into the body but also for the final stages of their digestion into molecules that are simple enough to be transported across the intestinal epithelium.
+We will consider the processes involved in assimilation of each of these nutrients in turn, beginning with carbohydrates.
+Carbohydrate digestion occurs in two phases: in the lumen of the intestine and then on the surface of enterocytes in a process known as brush border digestion.
+The latter is important in generating simple absorbable sugars only at the point where they can be absorbed.
+This may therefore limit their exposure to the small number of bacteria present in the small intestinal lumen that might otherwise use these sugars as nutrients.
+Digestion of Carbohydrates
+
+Dietary carbohydrates are composed of several different molecular classes.
+Starch, the first of these, is a mixture of both straightand branched-chain polymers of glucose.
+The straight-chain polymers are called amylose and the branched-chain molecules are called amylopectin (Fig.
+30.8 ).
+Starch is a particularly important source of calories, especially in developing countries, and is found predominantly in cereal products.
+Disaccharides are a second class of carbohydrate nutrients that includes sucrose (consisting of glucose and fructose) and lactose (consisting of glucose and galactose), the latter being an important caloric source in infants.
+It is, however, a key principle that the intestine can absorb only monosaccharides and not larger carbohydrates.
+Finally, many food items of vegetable origin contain dietary fiber, which consists of carbohydrate polymers that cannot be digested by human enzymes.
+Pepsin is highly specialized to act in the stomach, since it is activated by low pH.
+The enzyme cleaves proteins at sites of neutral amino acids, with a preference for aromatic or large aliphatic side chains.
+Because such amino acids occur only relatively infrequently in a given protein, pepsin is not capable of digesting protein fully into a form that can be absorbed by the intestine.
+Instead it yields a mixture of intact protein, large peptides (the majority), and a limited number of free amino acids.
+On moving into the small intestine, the partially digested protein encounters the proteases provided in pancreatic juice.
+Recall that these enzymes are secreted in inactive forms.
+How then are they activated to begin the process of protein digestion?
+In fact, activation of proteases is delayed until these enzymes are in the lumen by virtue of the localized presence of an activating enzyme, enterokinase, only on the brush border of small intestinal epithelial cells (
+
+Fig.
+30.12 ).
+Enterokinase cleaves trypsinogen to yield active trypsin.
+30.11 Hierarchyofproteasesandpeptidasesthatfunctioninthestomachandsmallintestinetodigestdietaryprotein.Proteinsareabsorbedaseithersingleaminoacids(70%)orshortpeptides(30%).(AdaptedfromVanDykeRW.In:SleisengerMH,FordtranJS[eds].Gastrointestinal Disease.
+4thed.
+Philadelphia:Saunders;1989.) •Fig.
+30.12 Conversionoftheinactiveproenzymesofpancreaticjuicetoactiveenzymesbytheactionoftrypsin.Trypsinogeninpancre-aticjuiceisproteolyticallyconvertedtoactivetrypsinbyenterokinaseexpressedonthesurfaceofepithelialcellsoftheduodenumandjejunum.Trypsinthenactivatestheotherproenzymesasshown.
+amino acids.
+30.13 Luminaldigestionofpeptidesresultingfrompartialproteolysisinthestomach.AA,aminoacid.(RedrawnfromBarrettKE.Gastrointestinal Physiology.
+NewYork:McGraw-Hill;2006.)Peptide with C-terminal neutral AA Carboxypeptidase AChymotrypsin Elastase Large peptides Trypsin Peptide with C-terminal basic AA Short peptides free neutral and basic AAs SerArg Carboxypeptidase B Ser Arg •Fig.
+30.14 Awidevarietyofdipeptidesandtripeptidesaretakenupacrossthebrushbordermembranebytheproton-coupledsymporterknownaspeptide transporter 1 (PepT1).Theprotongradientiscreatedbytheactionofsodium/hydrogenexchangers(NHEs)intheapicalmembrane.Peptidesarelargelydigestedinthecytosoltotheirconstituentaminoacidsforexporttothebody,butasmallproportionmaybeexportedintact.
+The small intestine is also notable for its ability to take up short peptides (see
+
+Fig.
+30.14 ).
+The primary transporter responsible for such uptake is called peptide transporter 1 (PepT1) and is a symporter that transports peptides in conjunction with protons.
+The mixing action of the stomach churns the dietary lipid into a suspension of fine droplets, which vastly increases the surface area of the lipid phase.
+Digestion of Lipids
+
+Lipid digestion begins in the stomach.
+Gastric lipase is released in large quantities from gastric chief cells; it adsorbs to the surface of fat droplets dispersed in the gastric contents and hydrolyzes component triglycerides to diglycerides and free fatty acids.
+However, little lipid assimilation can take place in the stomach because of the acidic pH of the lumen, which results in protonation of the free fatty acids released by gastric lipase.
+Lipolysis is also incomplete in the stomach because gastric lipase, despite its optimum catalytic activity at acidic pH, is not capable of hydrolyzing the second position of the triglyceride ester, which means that the molecule cannot be fully broken down into components that can be absorbed into the body.
+There is also little if any breakdown of cholesterol esters or the esters of fat-soluble vitamins.
+The majority of lipolysis takes place in the small intestine in health.
+This enzyme differs from the stomach enzyme in that it is capable of hydrolyzing both the 1 and 2 positions of triglyceride to yield a large quantity of free fatty acids and monoglycerides.
+At neutral pH, the head groups of the free fatty acids are charged, and thus these molecules migrate to the surface of the oil droplets.
+Predictably this enzyme would be quite toxic in the absence of dietary substrates, and thus it is secreted as an inactive pro-form that is activated only when it reaches the small intestine.
+Nevertheless, given the very large surface area of the small intestine and the appreciable molecular solubility of the products of triglyceride hydrolysis, micelles are not essential for the absorption of triglyceride.
+The foregoing description of digestion has stressed that these processes take place in the small intestine in an aqueous •Fig.
+The fluidity of intestinal contents, especially in the small intestine, is important in allowing the meal to be propelled along the length of the intestine and to permit digested nutrients to diffuse to their site of absorption.
+Part of this fluid is derived from oral intake, but in most adults this consists of only about 1 to 2 L/day derived from both food and drink (Fig.
+30.16 ).
+Additional fluid is supplied by the stomach and the small intestine themselves, as well as the organs that drain into the GI tract.
+In total, these secretions add another 8 L, which means that the intestine is presented with approximately 9 to 10 L of fluid on a daily basis.
+During the postprandial period, such absorption is promoted in the small intestine predominantly via the osmotic effects of nutrient absorption.
+An osmotic gradient is established across the intestinal epithelium that simultaneously drives movement of water across the tight junctions.
+The generic mechanism for nutrient-driven Na+ and water absorption in the small intestine is diagrammed in
+
+Fig.
+30.17 .
+Moreover, in the period between meals, when nutrients are absent, fluid absorption can still occur via the coupled uptake of Na+ and Cl− mediated by the cooperative interaction of a Na+/H+ antiporter (NHE-3) and a Cl−/ HCO3 − antiporter (see
+
+Fig.
+30.17
+
+Even though net water and electrolyte transport in the small intestine is predominantly absorptive, this does not imply that the tissue fails to participate in electrolyte secretion.
+Secretion is regulated in response to signals derived from the luminal contents and in response to deformation of the mucosa and intestinal distention.
+Critical secretagogues include acetylcholine, VIP, prostaglandins, and serotonin.
+Secretion ensures that the intestinal contents are appropriately fluid while digestion and absorption are ongoing and is important to lubricate the passage of food particles along the length of the intestine.
+For example, some clinical evidence suggests that constipation and intestinal obstruction, the latter observed in cystic fibrosis, can result when secretion is abnormally low.
+The majority of the intestinal •Fig.
+30.17 MechanismsofNaClabsorptioninthesmallintestine.DRA,downregulatedinadenoma;GLUT2,glucosetransporter2;KCC1,potassium/chloridecotransporter1;NHE-3,sodium/hydrogenexchanger3;PAT1,putativeaniontransporter1;SGLT1,sodium/glucosetransporter1.SGLT1H˜2K˜KCC1NHE 3DRA?PAT1?ATPHCO3°GLUT2Glucose secretory flow of fluid into the lumen is driven by active secretion of chloride ions via the mechanism diagrammed in
+
+Fig.
+30.18 .
+In cystic fibrosis the loss of CFTR Cl channels can partially be compensated for by accessory chloride channels, such as the TMEM16A channel that is activated by elevations in cytoplasmic calcium.
+Some segments of the intestine may engage in additional secretory mechanisms, such as secretion of bicarbonate ions via the mechanisms shown in
+
+Fig.
+30.19.
+Bicarbonate secretion protects the epithelium, particularly in the most proximal portions of the duodenum immediately downstream from the pylorus, from damage caused by acid and pepsin.
+Absorption of Minerals and Water-Soluble Vitamins
+
+The small intestine is also an important site for absorption of water-soluble vitamins (e.g., vitamin C, cobalamin) and minerals such as calcium, magnesium, and iron.
+In general these substances are taken up from the luminal contents via the activity of specific transporters.
+Their uptake is •Fig.
+30.18 MechanismofCl−secretioninthesmallandlargeintestines.CFTR,cysticfibrosistransmembraneconductanceregula-tor;NKCC1,sodium/potassium/2chloridecotransporter1.Notethatadditionalchloridechannels(notshown),suchasthoseregulatedbyintracellularcalciumconcentration,mayalsoexistintheapicalmembraneandcontributetooveralltransport.˜Ca˜˜Cl°2K˜˜˜cAMPNKCC1ATP˜ also controlled by feedback mechanisms that sense the concentration of the relevant substrate in the circulation and adjust the expression of transporters and accessory molecules accordingly.
+Motor Patterns of the Small Intestine
+
+The smooth muscle layers in the small intestine produce motility patterns that mix chyme with the various digestive secretions and propel fluid along the length of the intestine so that nutrients (along with water and electrolytes) can be absorbed.
+Motor patterns of the small intestine during the postprandial period are directed predominantly toward mixing and consist largely of segmenting and retropulsive contractions that retard the meal while digestion is still ongoing.
+Segmentation is a stereotypical pattern of rhythmic contractions that is displayed in
+
+Fig.
+30.20 and presumably reflects programmed activity of the enteric nervous system superimposed on the basic electrical rhythm.
+Hormonal mediators of this fed pattern of motility are poorly defined, although CCK contributes.
+CCK also plays important roles in slowing gastric emptying when the meal is in the small intestine, as described at the beginning of this chapter.
+30.19 Mechanismsofbicarbonatesecretionintheduodenum.CA,carbonicanhydrase;CFTR,cysticfibrosistransmembranecon-ductanceregulator;DRA,downregulatedinadenoma;NBC-1,sodium/bicarbonatecotransporter1;NHE-1,sodium/hydrogenexchanger-1;PAT1,putativeaniontransporter1.3Na˜Na˜Na˜H˜Cl°Cl°K˜NBC-1 NHE-1 DRA?
+PAT1?
+30.20 A,Radiographicviewshowingthestomachandsmallintestinefilledwithbariumcontrastmediuminanormalindividual.Notethesegmentationoftheintestine.B,Sequenceofsegmentalcontractionsinthesmallintestine.Lines1to4representsequentialtimepoints.Thedottedlinesindicatewherecontractionswilloccurnext;thearrowsdepictthedirectionofmovementoftheintestinalcontents.(A,FromGardenerEMetal.Anatomy: A Regional Study of Human Structure.
+4thed.Philadelphia:Saunders;1975;B,redrawnfromCannonWB.
+Am J Physiol 1902;6:251.) •Fig.
+30.21 Peristalticmotilityintheintestinepropelsintestinalcontentsalongthelengthofthesmallintestine.
+On leaving the stomach, the meal enters the small intestine, which consists (sequentially) of the duodenum, jejunum, and ileum.
+The principal function of the small intestine is to digest and absorb the nutrients contained in the meal.
+2.
+The presence of chyme in the duodenum retards additional gastric emptying, thus helping match nutrient delivery to the ability of the small intestine to digest and absorb such substances.
+3.
+Digestion and absorption in the small intestine are aided by two digestive juices derived from the pancreas (pancreatic juice) and liver (bile).
+These secretions are triggered by hormonal and neural signals activated by the presence of the meal in the small intestine.
+4.
+30.22 Migratingmotorcomplexesintheduodenumandjejunumasrecordedfromafastinghumansubjectbymanometry.D1,D2,J1,J2,andJ3indicatesequentialrecordingpointsalongthelengthoftheduodenumandjejunum.Theintensecontractions(phaseIII)propagateaborally.(RedrawnfromSofferEEetal.
+Am J Gastroenterol 1998;93:1318.) 6.
+Carbohydrates and proteins, water-soluble macromolecules, are digested and absorbed by broadly analogous mechanisms.
+Lipids, the third macronutrient, require special mechanisms to transfer the products of lipolysis to the epithelial surface where they can be absorbed.
+The small intestine also absorbs fatand water-soluble vitamins, as well as minerals such as calcium, magnesium, and iron.
+7.
+The small intestine transfers large volumes of fluid into and out of the lumen on a daily basis to facilitate digestion and absorption of nutrients, driven by active transport of ions and other electrolytes.
+8.
+The motor patterns of the small intestine vary depending on whether a meal has been ingested.
+Immediately after a meal, motility is directed to retaining the meal in the small intestine, mixing it with digestive juices, and providing sufficient time for absorption of nutrients.
+During fasting, a “housekeeper” complex of intense contractions (the migrating motor complex) sweeps periodically along the length of the stomach and small intestine to clear them of undigested residues.
+Abumrad NA, Davidson NO.
+Role of the gut in lipid homeostasis.
+Physiol Rev.
+2012;92:1061-1085.
+Argent BE, et al.
+Electrolyte secretion and absorption in the small intestine and colon.
+In: Podolsky DK, et al., eds.
+Yamada’s Textbook of Gastroenterology.
+6th ed.
+Hoboken, NJ: Wiley Blackwell; 2015.
+Bharucha AE, Hasler WL.
+Motility of the small intestine and colon.
+In: Podolsky DK, et al., eds.
+Yamada’s Textbook of Gastroenterology.
+6th ed.
+Hoboken, NJ: Wiley Blackwell; 2015.
+Ganapathy V.
+Protein digestion and absorption.
+In: Johnson LR, ed.
+Physiology of the GI Tract.
+5th ed.
+Waltham, MA: Academic Press; 2012.
+Liddle RA.
+For example, when the stomach is filled with freshly masticated food, the presence of the meal triggers a long reflex arc that results in increased colonic motility (the gastrocolic reflex) and eventually evacuation of the colonic contents to make way for the residues of the next meal.
+Similarly the presence of luminal contents in the colon causes release of both endocrine and neurocrine mediators that slow propulsive motility and decrease electrolyte secretion in the small intestine.
+Distention of the stomach activates a generalized increase in colonic motility and mass movement of fecal material, as described in more detail later.
+Peptide YY is synthesized by enteroendocrine cells localized in the terminal ileum and colon and is released in response to lipid in the lumen.
+It decreases gastric emptying and intestinal propulsive motility.
+Peptide YY also reduces Cl− and thus fluid secretion by intestinal epithelial cells.
+Thus peptide YY has been characterized as an “ileal brake” in that it is released if nutrients, especially fat, are not absorbed by the time the meal reaches the terminal ileum and proximal part of the colon.
+By reducing propulsion of the intestinal contents, in part by limiting their fluidity and distention-induced motility, peptide YY provides more time for the meal to be retained in the small intestine where its constituent nutrients can be digested and absorbed.
+31.1 Majoranatomicsubdivisionsofthecolon.Sigmoid colon Cecum Rectum Ileocecal valve Terminal ileum •Fig.
+that in the small intestine.
+Although the circular and longitudinal muscle layers of the colon are electrically coupled, this process is less efficient than in the small intestine.
+Thus propulsive motility in the colon is less effective than in the small intestine.
+Activity of the enteric nervous system also provides for the segmenting contractions that form the haustra.
+Note that the basal electrical rhythm that governs the rate and origination sites of smooth muscle contraction in the small intestine does not traverse the ileocecal valve to continue into the colon.
+Therefore any illness that results in stimulation of active fluid secretion in the small intestine will cause diarrhea only when the reserve capacity of 4 to 6L is exceeded.
+These molecules are absorbed from the lumen by surface (and perhaps crypt) epithelial cells in an Na+-dependent fashion by a family of symporters related to the Na+-glucose symporter in the small intestine, and known as sodium-monocarboxylate transporters (SMCTs).
+Fluid secretion in the colon is driven by Cl− ion secretion, by the same mechanism driving fluid secretion in the small intestine, and is subject to the same regulation (see
+
+Fig.
+30.18).
+Indeed, some cases of constipation may reflect abnormalities in epithelial transport, and constipation that results from abnormally slow motility can be treated by agents that stimulate Cl− secretion.
+Conversely, excessive Cl− secretion can be one mechanism underlying diarrhea.
+Indeed, the large intestine (and to a lesser extent the distal portion of the small intestine) is an unusual organ in that it maintains a symbiotic relationship with such an extensive microbiota, whereas other body compartments are largely sterile.
+They form secondary bile acids and deconjugate bile acids that have escaped uptake in the terminal ileum, so they can be reabsorbed.
+Motility of the small intestine and colon.
+In: Podolsky DK, et al., eds.
+Yamada’s Textbook of Gastroenterology.
+6th ed.
+Hoboken, NJ: Wiley Blackwell; 2015.
+3.
+32.4 Functionalanatomyofthebiliarysystem.Right and left hepatic ducts from liver Common hepatic duct Common bile duct Cystic duct Sphincter of Oddi Duodenum Gallbladder zone 2 (intermediate between zones 1 and 3) and zone 3 cells can progressively be recruited in cases of liver disease.
+Consequently the conjugated bile acids are retained in the intestinal lumen until they are actively absorbed in the terminal ileum via the apical sodium-dependent bile salt transporter (asbt).
+32.12 Neurohumoralcontrolofgallbladdercontractionandbiliarysecretion.ThepathwayalsoinvolvesrelaxationofthesphincterofOdditopermitoutflowofbileintotheduodenum.ACh,acetylcholine;CCK,cholecystokinin;NO,nitricoxide;VIP,vasoactiveintestinalpolypeptide.
+The second couples secretion of H+ with reabsorption of via an H+-K+-ATPase similar to those found in the stomach and colon (HKα1 and HKα2).
+Lactate is also produced by glycolytic skeletal muscle fibers during exercise (exercise tends to occur more frequently during the interdigestive and fasting phases as opposed to “on a full stomach”), although much of this lactate is utilized by aerobic skeletal muscle and cardiac muscle during exercise.
+But additionally the overall anabolism of the digestive phase switches over to a general catabolism during the fasting phase (see
+
+Fig.
+39.3B ).
+TGs within adipocytes undergo lipolysis to FFAs and glycerol, and there is a general net proteolysis with the release of AAs during the fasting state.
+39.5 TheisletsofLangerhans(endocrinepancreas)fromrat.A, Pancreashistologyshowingexocrineaciniwheredigestiveenzymesareproducedtobedeliveredtotheduodenumviathepancreaticduct,andanendocrineisletwhereinsulinandglucagonareproducedanddeliveredtothecirculationuponuptakebyarichcapillarybed.B, Stainingofendocrineisletforinsulinwithinbetacells;thesearethemostnumerouscelltypeandareprimarilylocatedcentrallywithintheislet.C, Stainingofendocrineisletforglucagonwithalphacells;thesearemuchlessnumerousthanbetacellsandareprimarilylocatedalongtheperipheryoftheislet.
+•Fig.
+One clinically relevant incretin hormone is glucagon-like peptide 1 (GLP-1), which is released by L cells of the ileum in response to glucose in the ileal lumen (
+
+Fig.
+39.9 ).
+The recently discovered hormone ghrelin is an acylated peptide with potent orexigenic activity that arises in cells of the oxyntic glands in the stomach.
+3rded.Philadelphia:Mosby;2007.) and to a lesser extent Pi absorption by the small intestine.
+Thus the primary action of 1,25-dihydroxyvitamin D is to regulate gene expression in its target tissues, including the small intestine, bone, kidneys, and parathyroid gland.
+The genomic actions of 1,25-dihydroxyvitamin D mediated by the VDR occur over a period of hours to days.
+1,25-Dihydroxyvitamin D also has rapid effects (seconds to minutes).
+For example, 1,25-dihydroxyvitamin D rapidly induces absorption of Ca++ by the duodenum.
+Regulation of [Ca++] and [Pi] by Small Intestine and Bone
+
+An overview of the regulation of [Ca++] and Pi] by the action of PTH and 1,25-dihydroxyvitamin D on the small intestine, bone, and parathyroid glands is summarized in
+
+Table 40.2 and in the following paragraphs.
+Most Ca++ absorption takes place in the proximal small intestine.
+Importantly, absorption of Ca++ is stimulated by 1,25-dihydroxyvitamin D, so absorption is more efficient in the face of declining dietary Ca++ .
+Ca++ is absorbed from the duodenum and jejunum by both a Ca++-regulated and a hormonally regulated transcellular route and by a passive paracellular route.
+The transcellular route of Ca++ absorption is summarized in
+
+Fig.
+40.8 .
+Movement of Ca++ from the gastrointestinal lumen into the enterocyte, which is driven by both chemical and electrical gradients, occurs via apical calcium channels called TRPV5 and TRPV6.
+Once inside the cell, Ca++ ions bind to calbindin-D9K, which maintains a low cytoplasmic [Ca++], preserving the favorable transluminal membrane Ca++ gradient.
+1,25-Dihydroxyvitamin D stimulates expression of all the components involved in absorption of Ca++ by the small intestine.
+The fraction of dietary Pi absorbed by the jejunum remains relatively constant at about 70% and is under minor hormonal control by 1,25-dihydroxyvitamin D.
+The limiting process in transcellular Pi absorption is transport across the apical brush border, which is mediated by the Na+/Pi cotransporter (NPT2).
+1,25-Dihydroxyvitamin D stimulates absorption of Ca and Pi in the small intestine and upregulates osteoblast expression of RANKL, thereby amplifying the effect of PTH on bone resorption.
+Ghrelin is primarily produced by the stomach but is also expressed in the hypothalamus.
+Ghrelin increases appetite and may serve as a signal to coordinate nutrient acquisition with growth.
+The primary negative feedback on the somatotrope is exerted by IGF-I (see
+
+Fig.
+41.17).

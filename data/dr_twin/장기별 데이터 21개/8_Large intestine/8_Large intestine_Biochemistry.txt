@@ -1,0 +1,69 @@
+However, because only monosaccharides are absorbed, any deficiency (genetic or acquired) in a specific disaccharidase activity of the intestinal mucosa causes the passage of undigested carbohydrate into the large intestine.
+As a consequence of the presence of this osmotically active material, water is drawn from the mucosa into the large intestine, causing osmotic diarrhea.
+This is reinforced by the bacterial fermentation of the remaining carbohydrate to two-and three-carbon compounds (which are also osmotically active) plus large volumes of carbon dioxide and hydrogen gas (H2), causing abdominal cramps, diarrhea, and flatulence.
+1.
+Digestive enzyme deficiencies: Genetic deficiencies of the individual disaccharidases result in disaccharide intolerance.
+If carbohydrate degradation is deficient (as a result of heredity, disease, or drugs that injure the intestinal mucosa), undigested carbohydrate will pass into the large intestine, where it can cause osmotic diarrhea.
+Bacterial fermentation of the material produces large volumes of carbon dioxide and hydrogen gas, causing abdominal cramps, diarrhea, and flatulence.
+Lactose intolerance, primarily caused by the age-dependent loss of lactase (adult-type hypolactasia), is by far the most common of these deficiencies.
+Choose the ONE best answer.
+.1.
+Which of the following statements best describes glucose?
+A.
+It is a C-4 epimer of galactose.
+B.
+The number before the colon indicates the number of carbons in the chain, and those after the colon indicate the numbers and positions (relative to the carboxyl end) of double bonds.
+For example, as denoted in Figure 16.4, arachidonic acid, 20:4(5,8,11,14), is 20 carbons long and has four double bonds (between carbons 5–6, 8–9, 11–12, and 14–15).
+[Note: Carbon 2, the carbon to which the carboxyl group is attached, is also called the α-carbon, carbon 3 is the βcarbon, and carbon 4 is the γ-carbon.
+The carbon of the terminal methyl group is called the ω-carbon regardless of the chain length.] The double bonds in a fatty acid can also be referenced relative to the ω (methyl) end of the chain.
+Arachidonic acid is referred to as an ω-6 fatty acid because the terminal double bond is six bonds from the ω end (Fig.
+16.5A).
+[Note: The equivalent designation of n-6 may also be used (Fig.
+16.5B).] Another ω-6 fatty acid is the essential linoleic acid 18:2(9,12).
+In contrast, α-linolenic acid, 18:3(9,12,15), is an essential ω-3 fatty acid.
+C.
+Essential fatty acids
+
+Linoleic acid, the precursor of ω-6 arachidonic acid that is the substrate for prostaglandin synthesis (see p.
+213), and α-linolenic acid, the precursor of ω-3 fatty acids that are important for growth and development, are dietary essentials in humans because we lack the enzymes needed to synthesize them.
+Plants provide us with these essential fatty acids.
+[Note: Arachidonic acid becomes essential if linoleic acid is deficient in the diet.
+See p.
+Soluble fiber is the edible part of plants that is resistant to digestion and absorption in the human small intestine but is completely or partially fermented by bacteria to short-chain fatty acids in the large intestine.
+Insoluble fiber passes through the digestive track largely unchanged.
+Dietary fiber provides little energy but has several beneficial effects.
+First, it adds bulk to the diet (Fig.
+27.17).
+Fiber can absorb 10–15 times its own weight in water, drawing fluid into the lumen of the intestine and increasing bowel motility and promoting bowel movements (laxation).
+Soluble fiber delays gastric emptying and can result in a sensation of fullness (satiety).
+Although HNPCC confers an increased risk for developing colon cancer (as well as other cancers), only about 5% of all colon cancer is the result of mutations in MMR.
+B.
+Nucleotide excision repair
+
+Exposure of a cell to UV radiation can result in the covalent joining of two adjacent pyrimidines (usually thymines), producing a dimer.
+These intrastrand cross-links prevent DNA pol from replicating the DNA strand beyond the site of dimer formation.
+Thymine dimers are excised in bacteria by UvrABC proteins in a process known as nucleotide excision repair (NER), as illustrated in Figure 30.29.
+A related pathway is present in humans (see 2.
+below).
+[Note: Transcription-coupled repair, a type of NER, fixes DNA lesions encountered during RNA synthesis.] 1.
+Recognition and excision of UV-induced dimers: A UV-specific endonuclease (called uvrABC excinuclease) recognizes the bulky dimer and cleaves the damaged strand on both the 5′-side and 3′-side of the lesion.
+A short oligonucleotide containing the dimer is excised, leaving a gap in the DNA strand.
+This gap is filled in using a DNA pol I and DNA ligase.
+NER occurs throughout the cell cycle.
+2.
+A labeled antibody is used to identify which bacterial colony produces the protein and, therefore, contains the cDNA of interest.
+V.
+SOUTHERN BLOTTING
+
+Southern blotting is a technique that combines the use of restriction enzymes, electrophoresis, and DNA probes to generate, separate, and detect pieces of DNA.
+A.
+Procedure
+
+This method, named after its inventor, Edward Southern, involves the following steps (Fig.
+34.13).
+First, DNA is extracted from cells, for example, a patient’s WBC.
+Second, the DNA is cleaved into many fragments using a restriction enzyme.
+Third, the resulting fragments (all of which are negatively charged) are separated on the basis of size by electrophoresis.
+[Note: Because the large fragments move more slowly than the smaller ones, the lengths of the fragments, usually expressed as the number of base pairs, can be calculated from comparison of the position of the band relative to standard fragments of known size.] The DNA fragments in the gel are denatured and transferred (blotted) to a nitrocellulose membrane for analysis.
+If the original DNA represents the individual’s entire genome, the enzymic digest contains ≥106 fragments.
+The gene of interest is on only one (or a few if the gene itself was fragmented) of these pieces of DNA.

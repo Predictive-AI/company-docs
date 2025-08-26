@@ -1,0 +1,286 @@
+Such structures include mannose-rich oligosaccharides, peptidoglycans, and lipopolysaccharides of the bacterial cell wall, as well as unmethylated CpG DNA common to many pathogens.
+All of these microbial elements have been conserved during evolution, making them excellent targets for recognition because they do not change (Fig.
+1.9).
+Some PRRs are transmembrane proteins, such as the Toll-like receptors (TLRs) that detect PAMPs derived from extracellular bacteria or bacteria taken into vesicular pathways by phagocytosis.
+Some, like the mannose and glucan receptors and the scavenger receptor, bind cell-wall carbohydrates of bacteria, yeast, and fungi.
+The peripheral lymphoid organs comprise the lymph nodes, the spleen, and the mucosal lymphoid tissues of the gut, the nasal and respiratory tract, the urogenital tract, and other mucosa.
+these migrate directly from the sinuses into the cellular parts of the node.
+Similar but more diffuse aggregates of lymphocytes are present in the respiratory tract and other mucosa: nasal-associated lymphoid tissue (NALT) and bronchus-associated lymphoid tissue (BALT) are present in the respiratory tract.
+Skin Gut Lungs Eyes/nose/oral cavity Mechanical Epithelial cells joined by tight junctions Longitudinal fow of air or fuid Longitudinal fow of air or fuid Normal microbiota Movement of mucus by cilia Fatty acids Low pH Pulmonary surfactant Enzymes (pepsin) Enzymes in tears and saliva (lysozyme) Microbiological Chemical ˜-defensins Lamellar bodies Cathelicidin Histatins ˜-defensins °-defensins Cathelicidin Tears Nasal cilia °-defensins (cryptdins) RegIII (lecticidins) Cathelicidin
+
+Anatomic barriers and initial chemical defenses.
+Fig.
+2.6 Epithelia form specialized physical and chemical barriers that provide innate defenses in different locations.
+The lectin pathway is initiated by soluble carbohydrate-binding proteins—mannose-binding lectin (MBL) and the ficolins—that bind to particular carbohydrate structures on microbial surfaces.
+Specific proteases, called MBL-associated serine proteases (MASPs), that associate with these recognition proteins then trigger the cleavage of complement proteins and activation of the pathway.
+The lectin pathway of complement activation (top left) is triggered by the binding of mannose-binding lectin (MBL) or ficolins to carbohydrate residues in microbial cell walls and capsules.
+Similarly, the glycans of yeast surface proteins commonly terminate in mannose residues rather than the sialic acid residues (N-acetylneuraminic acid) that terminate the glycans of vertebrate cells (Fig.
+2.18).
+In many yeasts this is processed to high-mannose glycans (middle panel).
+The first such receptor to be discovered was mannose-binding lectin (MBL), which is shown in Fig.
+A single carbohydrate-recognition domain of MBL has a low affinity for mannose, fucose, and N-acetylglucosamine (GlcNAc) residues, which are common on microbial glycans, but does not bind sialic acid residues, which terminate vertebrate glycans.
+Thus, multimeric MBL has high total binding strength, or avidity, for repetitive carbohydrate structures on a wide variety of microbial surfaces, including Gram-positive and Gram-negative bacteria, mycobacteria, yeasts, and some viruses and parasites, while not interacting with host cells.
+Although related in overall shape and function to MBL, they have a fibrinogen-like domain, rather than a lectin domain, attached to
+
+Mannose-binding lectin (MBL) (left panels) is an oligomeric protein in which two to six clusters of carbohydrate-binding heads arise from a central stalk formed from the collagen-like tails of the MBL monomers.
+An MBL monomer is composed of a collagen region (red), an α-helical neck region (blue), and a carbohydrate-recognition domain (yellow).
+Three MBL monomers associate to form a trimer, and between two and six trimers assemble to form a mature MBL molecule (bottom left panel).
+An MBL molecule associates with MBL-associated serine proteases (MASPs).
+MBL binds to bacterial surfaces that display a particular spatial arrangement of mannose or fucose residues.
+The ficolins (right panels) resemble MBL in their overall structure, are associated with MASP-1 and MASP-2, and can activate C4 and C2 after binding to carbohydrate molecules present on microbial surfaces.
+The carbohydrate-binding domain of ficolins is a fibrinogenlike domain, rather than the lectin domain present in MBL.
+Fig.
+2.19 Mannose-binding lectin and ficolins form complexes with serine proteases and recognize particular carbohydrates on microbial surfaces.
+The fibrinogen-like domain gives ficolins a general specificity for oligosaccharides containing acetylated sugars, but it does not bind mannose-containing carbohydrates.
+Humans have three ficolins: L-ficolin (ficolin-2), M-ficolin (ficolin-1), and H-ficolin (ficolin-3).
+This susceptibility illustrates the particular importance of innate defense mechanisms in early childhood, when adaptive immune responses are not yet fully developed
+
+Binding of mannose-binding lectin or ficolins to their carbohydrate cleaves many molecules of C3 to produce C3b, which binds to the ligands on microbial surfaces induces MASP-1 to cleave and activate pathogen surface, and C3a, an inflammatory mediator.
+The covalent the serine protease MASP-2.
+The greatest divergence between the pathways is in their initiation: in the classical pathway the C1 complex binds either to certain pathogens or to bound antibody, and in the latter circumstance it serves to convert antibody binding into enzyme activity on a specific surface; in the lectin pathway, mannose-binding lectin (MBL) associates with a serine protease, activating MBL-associated serine protease (MASP), to serve the same function as C1r:C1s; in the alternative pathway this enzyme activity is provided by factor D.
+Fig.
+2.29 Complement component C5 is cleaved when captured by a C3b molecule that is part of a C5 convertase complex.
+As shown in the top panel, C5 convertases are formed when C3b binds either the classical or lectin pathway C3 convertase C4b2a to form C4b2a3b, or the alternative pathway C3 convertase C3bBb to form C3b2Bb.
+C5 binds to C3b in these complexes (center panel).
+The bottom panel shows that C5 is cleaved by the active enzyme C2a or Bb to form C5b and the inflammatory mediator C5a.
+Unlike C3b and C4b, C5b is not covalently bound to the cell surface.
+The production of C5b initiates the assembly of the terminal complement components.
+the most primitive modern representatives—because genomic evidence of C3, factor B, and some later-acting complement components has been found in the Anthozoa (corals and sea anemones).
+Histatins 2.2 Short Answer: Why is the capacity of mannose-binding lectin (MBL) trimers to oligomerize important for their function?
+2.3 Multiple Choice: Choose the option that correctly describes ficolins.
+A.
+Structural insight into mannose-binding lectin-associated serine protease-2 activations.
+J.
+Biol.
+Chem.
+2005, 280:33435–33444.
+Héja, D., Kocsis, A., Dobó, J., Szilágyi, K., Szász, R., Závodszky, P., Pál, G., Gál, P.: Revised mechanism of complement lectin-pathway activation revealing the role of serine protease MASP-1 as the exclusive activator of MASP-2.
+Proc.
+Natl Acad.
+Sci.
+USA 2012, 109:10498–10503.
+Wright, J.R.: Immunoregulatory functions of surfactant proteins.
+Nat.
+Rev.
+Immunol.
+2005, 5:58–68.
+2-7 The classical pathway is initiated by activation of the C1 complex and is homologous to the lectin pathway.
+McGrath, F.D., Brouwer, M.C., Arlaud, G.J., Daha, M.R., Hack, C.E., and Roos, A.: Evidence that complement protein C1q interacts with C-reactive protein through its globular head region.
+J.
+Immunol.
+2006, 176:2950–2957.
+2-8 Complement activation is largely confined to the surface on which it is initiated.
+Varsano, S., Frolkis, I., Rashkovsky, L., Ophir, D., and Fishelson, Z.: Protection of human nasal respiratory epithelium from complement-mediated lysis by cell-membrane regulators of complement activation.
+Am.
+J.
+Respir.
+Cell Mol.
+Biol.
+1996, 15:731–737.
+MOVIE 3.1
+
+MOVIE 3.2 lipid receptor (CD36) scavenger receptors (SR-A I/II, MARCO) mannose receptor CTLD Dectin-1 Bound material is internalized in phagosomes and broken down in phagolysosomes Macrophages have phagocytic receptors that bind microbes and their components mannose receptor Dectin-1 (˜-glucan receptor) scavenger receptor complement receptor Fc receptor complement receptor lipid receptor
+
+The process of phagocytosis is initiated when certain receptors on the surface of the cell—typically a macrophage, neutrophil, or dendritic cell—interacts with the microbial surface.
+Another C-type lectin, the mannose receptor (MR) expressed by macrophages and dendritic cells, recognizes various mannosylated ligands, including some present on fungi, bacteria, and viruses; it was once suspected to have an important role in resistance to microbes.
+However, experiments with mice that lack this receptor do not support this idea.
+The macrophage mannose receptor is now thought to function mainly as a clearance receptor for host glycoproteins such as β-glucuronidase and lysosomal hydrolases, which have mannose-containing carbohydrate side chains and whose extracellular concentrations are raised during inflammation.
+A second set of phagocytic receptors on macrophages, called scavenger receptors, recognize various anionic polymers and acetylated low-density lipoproteins.
+These receptors are structurally heterogeneous, consisting of at least six different molecular families.
+Class A scavenger receptors are membrane proteins composed of trimers of collagen domains (see Fig.
+3.2).
+Fig.
+3.2 Macrophages express receptors that enable them to take up microbes by phagocytosis.
+The macrophage mannose receptor contains many CTLDs, with a fibronectin-like domain and a cysteine-rich region at its amino terminus.
+Class A scavenger receptors such as MARCO are built from collagen-like domains and form trimers.
+The receptor protein CD36 is a class B scavenger receptor that recognizes and internalizes lipids.
+Various complement receptors bind and internalize complement-coated bacteria.
+Third panel: phagocytosis of receptor-bound material is taken into intracellular phagosomes, which fuse with lysosomes to form an acidified phagolysosome in which the ingested material is broken down by lysosomal hydrolases.
+Mannose-binding lectin (MBL) is another acute-phase protein; it serves as an innate recognition molecule that can activate the lectin pathway of complement (see Section 2-6).
+By recognizing mannose residues on microbial surfaces, MBL can act as an opsonin that is recognized by monocytes, which do not express the macrophage mannose receptor.
+Two other proteins with opsonizing properties that are also produced in increased amounts during an acute-phase response are the surfactant proteins, SP-A and SP-D.
+They are, for example, found along with macrophages in the alveolar fluid of the lung, where they are secreted by
+
+Liver Activation of complement Opsonization Bone marrow endothelium Phagocytosis Hypothalamus Decreased viral and bacterial replication Increased antigen processing Increased speciÿc immune response Fat, muscle Dendritic cells Acute-phase proteins (C-reactive protein, mannose-binding lectin) Neutrophil mobilization Increased body temperature Protein and energy mobilization to allow increased body temperature TNF-˜stimulates migration to lymph nodes and maturation Initiation of adaptive immune response IL-1˜/IL-6/TNF-°
+
+Fig.
+They include serum amyloid protein (SAP) (in mice but not humans), C-reactive protein (CRP), fibrinogen, and mannose-binding lectin (MBL).
+CRP binds phosphocholine on certain bacterial and fungal surfaces but does not recognize it in the form in which it is found in host cell membranes (middle panel).
+SAP and CRP are homologous in structure; both are pentraxins, forming five-membered discs, as shown for SAP (lower panel).
+SAP both acts as an opsonin in its own right and activates the classical complement pathway by binding C1q to augment opsonization.
+Furthermore, cytokines released by tissue phagocytic cells can induce more systemic effects, including fever and the production of acute-phase response proteins, including mannose-binding lectin, C-reactive protein, fibrinogen, and pulmonary surfactant proteins, which add to a general state of augmented innate immunity.
+Lee, S.J., Evers, S., Roeder, D., Parlow, A.F., Risteli, J., Risteli, L., Lee, Y.C., Feizi, T., Langen, H., and Nussenzweig, M.C.: Mannose receptor‑mediated regulation of serum glycoprotein homeostasis.
+Science 2002, 295:1898–1901.
+Linehan, S.A., Martinez-Pomares, L., and Gordon, S.: Macrophage lectins in host defence.
+Microbes Infect.
+2000, 2:279–288.
+For example, the class Ib gene M10 encodes a protein that functions in the vomeronasal organ as a chaperone to escort certain types of pheromone receptors to the cell surface.
+M10 could potentially influence mating preference, a trait that has been linked to the MHC region in rodents.
+The HFE gene, encoding the hemochromatosis protein, lies some 4 million base pairs from HLA-A.
+Its protein product is expressed in cells of the intestinal cells (see the text and Section 3-24).
+CD1 proteins can thus bind lipids delivered into and processed within the endocytic pathway, such as by the internalization of mycobacteria or the ingestion of mycobacterial lipoarabinomannans mediated by mannose receptors.
+Developing B-lineage cells make contact with reticular stromal cells in the trabecular spaces, and as they mature they move toward the central sinus of the marrow cavity.
+They leave the marrow via sinusoids that enter the central sinus, enter the circulation, and are carried by the venous blood supply to the spleen.
+Jacobsen, K., Kravitz, J., Kincade, P.W., and Osmond, D.G.: Adhesion receptors on bone-marrow stromal cells—in vivo expression of vascular cell adhesion molecule-1 by reticular cells and sinusoidal endothelium in normal and γ-irradiated mice.
+The antigen is conducted via afferent lymphatics to the subcapsular sinus, from which it is delivered to T-cell zones, where T cells can recognize it on the surface of dendritic cells; or, in the case of B cells, it is detected as a free antigen at the border of the T-cell zone and B-cell follicles.
+In the spleen (middle panel), antigen is delivered via arterioles that branch from the central arteriole to the marginal sinus, which is the boundary between the white pulp and red pulp, with which the marginal sinus communicates.
+In the marginal sinus, antigen can be taken up by marginal zone B cells, macrophages, or dendritic cells, which can transport antigen into either T-cell zones (periarteriolar lymphoid sheath, or paLs) or B-cell follicles.
+T and B cells enter the spleen via the same route as antigen, and leave the marginal sinus to travel to either the paLs or the B-cell follicles.
+Each area of white pulp is demarcated from the red pulp by a marginal sinus, a vascular network that is formed from branches of the central arteriole.
+Circulating T and B cells are initially delivered to the marginal sinus, which is a highly organized region of cells that is specialized for the capture of blood-borne antigens or intact microbes, such as viruses and bacteria.
+It is rich in macrophages and contains a unique population of B cells, the marginal zone B cells, which do not recirculate.
+From the marginal sinus, T and B cells migrate centrally toward the central arteriole, where they bifurcate into T-cell zones that are clustered around the central arteriole—the so-called periarteriolar lymphoid sheath (PALS)— and B-cell zones, or follicles, that are located more peripherally.
+Lymph conducted to lymph nodes by afferent lymphatic vessels enters into the subcapsular space, which is also known as the marginal sinus, and brings in antigen and antigen-bearing dendritic cells from the tissues.
+T cells exit from a lymph node via the cortical sinuses, which lead into the medullary sinus and then the efferent lymphatic vessel.
+Macrophages are distributed throughout the lymph node but are concentrated mainly in the marginal sinus, where the afferent lymph collects before percolating through the lymphoid tissue, and also in the medullary cords, where the efferent lymph collects before passing via the efferent lymphatics into the blood.
+Like macrophages, dendritic cells are very active in ingesting antigens by phagocytosis using complement receptors and Fc receptors (which recognize the constant regions of antibodies in antigen:antibody complexes), and C-type lectins, which recognize carbohydrates and on dendritic cells include the mannose receptor, DEC 205, langerin, and Dectin-1.
+Examples include the lectin DC-SIGN, which binds mannose and fucose residues present on a wide range of pathogens; and Dectin-1, which recognizes β-1,3-linked glucans found in fungal cell walls (see Fig.
+3.2).
+Other receptors that can bind pathogens, such as receptors for complement, or phagocytic receptors such as the mannose receptor, may contribute to dendritic cell activation as well as to phagocytosis.
+Whereas T cells must cross the wall of high endothelial venules to leave the blood and reach the T-cell zones, dendritic cells entering via the afferent lymphatics migrate directly into the T-cell zones from the marginal sinus.
+They are present in many areas of the lymph node, including the marginal sinus, where the afferent lymph enters the lymphoid tissue, and in the medullary cords, where the efferent lymph collects before flowing into the blood.
+However, they are largely sequestered from T-cell zones and are inefficient activators of naive T cells.
+The Kupffer cells of the liver sinusoids and the macrophages of the splenic red pulp, in particular, remove large numbers of dying cells from the blood daily.
+Kupffer cells express little MHC class II and no TLR-4, the receptor that signals the presence of bacterial LPS.
+Opsonized particulate antigens can also be taken up by specialized macrophages residing in the subcapsular sinus (SCS) of lymph nodes and the marginal sinus of the spleen, regions that are both adjacent to the B-cell
+
+BAFF (B-cell activating factor, also called B-lymphocyte stimulator, or BLyS) and APRIL (a proliferation-inducing ligand) are both members of the TNF superfamily of cytokines.
+They are initially produced as membrane-bound trimers by several cell types.
+BAFF is produced by FDCs and other cells in the B-cell follicle, where it supports B-cell survival.
+Its main receptor, BAFF-R, signals in a manner similar to CD40 (see Fig.
+7.31) through TRAF3 and NIK to activate both the non-canonical NFκB pathway, leading to the RelB:p52 transcription factor, and the canonical p50:p65 NFκB pathway.
+The low endocytic and Antigen preservation by
+
+Opsonized antigens entering lymph degradative activity of subcapsular macrophages nodes from afferent lymphatics bind subcapsular macrophages also allows antigen to be to the complement receptors on the preserves the antigens transported into the follicle surface of macrophages present in trapped on their surfaces, to become localized on the the subcapsular sinus allowing B cells to surface of follicular follicles (Fig.
+10.7).
+10.7 Opsonized antigens are captured and preserved by subcapsular sinus macrophages.
+Macrophages residing in the lymph node subcapsular sinus (SCS) express complement receptors 1 and 2 (CR1 and CR2, respectively), are poorly endocytic, and have reduced levels of lysosomal enzymes compared with macrophages in the medulla.
+Decreased expression of CCR7 causes B cells to move away from the boundary with the T-cell zone: EBI2 directs their migration back to the interfollicular regions and the subcapsular sinus in the lymph nodes, or, in the spleen, to the splenic bridging channels, a region between the T-cell area and the red pulp.
+Complement activation can proceed in the absence of antibody via the lectin pathway through the actions of mannose-binding lectin (MBL) and ficolins.
+Subcapsular sinuses of lymph nodes and marginal sinuses of the spleen are functionally similar areas filled with specialized macrophages that retain but do not digest antigens.
+C.
+ICOS signaling in T cells is essential for their completion of TFH differentiation and expression of the transcription factors Bcl-6 and c-Maf.
+D.
+Iannacone, M., Moseman, E.A., Tonti, E., Bosurgi, L., Junt, T., Henrickson, S.E., Whelan, S.P., Guidotti, L.G., and von Andrian, U.H.: Subcapsular sinus macrophages prevent CNS invasion on peripheral infection with a neurotropic virus.
+Nature 2010, 465:1079–1083.
+Yoshinaga, S.K., Whoriskey, J.S., Khare, S.D., Sarmiento, U., Guo, J., Horan, T., Shih, G., Zhang, M., Coccia, M.A., Kohno, T., et al.: T-cell co-stimulation through B7RP-1 and ICOS.
+Nature 1999, 402:827–832.
+respiratory tract gastrointestinal tract urogenital tract conjunctiva esophagus stomach intestine sinus middle ear trachea lungs oral cavity lachrymal gland salivary gland Mucosal tissues of the human body mammary gland kidney uterus bladder vagina Fig.
+Worldwide deaths annually from mucosal infections Acute respiratory infections (4 million) Diarrheal diseases (2.2 million) Tuberculosis (1.5 million) HIV/AIDS (2 million) Measles (400,000) Hepatitis B (103,000*) Whooping cough (294,000) Roundworm and hookworm (6000) 0 4 million3 million2 million1 million
+
+Because of their physiological functions in gas exchange (the lungs), food absorption (the gut), sensory activities (eyes, nose, mouth, and throat), and reproduction (uterus and vagina), the mucosal surfaces are thin and permeable barriers to the interior of the body.
+The importance of these tissues to life means that effective defense mechanisms are essential to protect them from invasion.
+The adenoids lie at either side of the base of the nose, while the palatine tonsils lie at either side of the back of the oral cavity.
+In some species such as mice, isolated lymphoid follicles are also found in the lining of the nose, and in the wall of the upper respiratory tract; those in the nose are called nasal-associated lymphoid tissues (NALT), while those in the upper respiratory tract are known as bronchus-associated lymphoid tissues (BALT).
+The term mucosa-associated lymphoid tissues (MALT) is sometimes used to refer collectively to all such tissues found in mucosal organs, although defined organized lymphoid tissues are not found in the nose or respiratory tract in adult humans unless infection is present.
+A further example has been shown in experimental animals, in which nasal immunization has a special ability to prime immune responses in the urogenital tract against HIV.
+The mechanisms behind this are unknown.
+In the liver these small veins (sinusoids) are lined by an endothelium that allows the antibodies access to underlying hepatocytes, which have pIgR on their surface.
+Recent studies have also shown increased abundance of Prevotella copri in a number of patients with newly diagnosed rheumatoid arthritis, but much more work needs to be done to confirm these associations and to find if there are similar effects in other diseases.
+CVIDs are a clinically and genetically heterogeneous group of disorders that typically go undiagnosed until late childhood or adulthood, because the immune deficiency is relatively mild.
+Unlike other causes of immunoglobulin deficiency, patients with CVID can have defects in immunoglobulin production that are limited to one or more isotypes (see Fig.
+13.5).
+IgA deficiency, the most common primary immunodeficiency, exists in both sporadic and familial forms, and both autosomal recessive and autosomal dominant inheritance have been described.
+The etiology of IgA deficiency in most patients is not understood, and these patients are asymptomatic.
+Deficiency of mannose-binding lectin (MBl), the recognition molecule of the mannose-binding lectin pathway, is associated with bacterial infections, mainly in early childhood.
+Defects in the membrane-attack components are associated only with susceptibility to strains of Neisseria species, the causative agents of meningitis and gonorrhea, implying that the effector pathway is important chiefly in defense against these organisms.
+dendritic cells).
+This results in heightened susceptibility to intracellular bacteria, particularly atypical Mycobacterium spp., without the myeloproliferative syndrome seen in patients with the autosomal recessive variant.
+and tissue damage.
+Deficiencies in mannosebinding lectin (MBL), which initiates complement activation independently of antibody (see Section 26), are relatively common (found in 5% of the population).
+EBV enters latency in B cells after a primary infection that often passes without being diagnosed.
+HIV can attach to dendritic cells by the binding of viral gp120 to Ctype lectin receptors such as langerin (CD207), the mannose receptor (CD206), and DCSIGN.
+A portion of the bound virus is rapidly taken up into vacuoles, where it can remain for days in an infectious state.
+Dahl, M., Tybjaerg-Hansen, A., Schnohr, P., and Nordestgaard, B.G.: A population-based study of morbidity and mortality in mannose-binding lectin deficiency.
+J.
+Exp.
+Med.
+2004, 199:1391–1399.
+Walport, M.J.: Complement.
+First of two parts.
+N.
+Engl.
+J.
+Med.
+2001, 344:1058–1066.
+Walport, M.J.: Complement.
+Second of two parts.
+N.
+Engl.
+J.
+Med.
+2001, 344:1140–1144.
+In hay fever (allergic rhinoconjunctivitis), for example, symptoms occur when allergenic proteins leached out of grass or weed pollen grains come into contact with the mucous membrane of the nose and eyes.
+The most common forms of allergic response in developed countries are to airborne allergens, causing symptoms that affect predominantly the nasal passages (allergic rhinitis), the eyes (allergic conjunctivitis), or the lower airways and lungs (asthma).
+On contact with the mucus-covered epithelia of the eyes, nose, or airways, the soluble allergen is eluted from the particle and diffuses into the mucosa, where it can be picked up by dendritic cells and provoke sensitization (see Fig.
+14.2).
+One ubiquitous protease allergen is the cysteine protease Der p 1, which is present in the feces of the house dust mite Dermatophagoides pteronyssinus.
+Der p 1 provokes allergic reactions in about 20% of the North American population.
+This enzyme has been found to cleave occludin, a protein component of intercellular tight junctions in the airway mucosa.
+This reveals one possible reason for the allergenicity of certain enzymes.
+The consequences of IgE-mediated mast-cell activation depend on the dose of antigen and its route of entry; symptoms range from the swollen eyes and rhinitis associated with contact of pollen with the conjunctiva of the eye and the nasal epithelium, to the life-threatening circulatory collapse that occurs in anaphylaxis (Fig.
+14.8).
+Increased ˜uid in tissues causing increased ˜ow of lymph to lymph nodes, increased cells and protein in tissues, increased effector response in tissues Hypotension potentially leading to anaphylactic shock Congestion and blockage of airways (wheezing, coughing, phlegm) Swelling and mucus secretion in nasal passages Ocular itching Sneezing Expulsion of gastrointestinal tract contents (diarrhea, vomiting) Decreased airway diameter, increased mucus secretion Eyes, nasal passages, and airways Mast-cell activation and granule release Increased ˜uid secretion, increased peristalsis Increased blood ˜ow, increased permeability Gastrointestinal tract Blood vessels 14-6 Most IgE is cell-bound and engages effector mechanisms of the immune system by pathways different from those of other antibody isotypes.
+Antibodies engage effector cells such as mast cells by binding to receptors specific for their Fc constant regions.
+Outfow of fuid into production and nasal irritation.
+gut causes diarrhea.
+Inhaled allergen that penetrates respiratory mucosal epithelia activates mainly mucosal mast cells, causing increased secretion of mucus by the mucosal epithelium and irritation in the nasal mucosa, leading to allergic rhinitis—or to asthma if constriction of smooth muscle in the lower airways occurs.
+This results from the activation of mucosal mast cells beneath the nasal epithelium by allergens such as pollens that, when they contact the epithelium, release their soluble protein contents, which then diffuse across the mucous membranes of the nasal passages.
+Allergic rhinitis is characterized by intense itching and sneezing; local edema leading to blocked nasal passages; a nasal discharge, which is typically rich in eosinophils; and irritation of the nasal mucosa as a result of histamine release.
+The TH1-mediated hypersensitivity reaction in the skin provoked by mycobacterial tuberculin is used to diagnose previous exposure to Mycobacterium tuberculosis.
+Eckman, J.A., Sterba, P.M., Kelly, D., Alexander, V., Liu, M.C., Bochner, B.S., MacGlashan, D.W., and Saini, S.S.: Effects of omalizumab on basophil and mast cell responses using an intranasal cat allergen challenge.
+J.
+Allergy Clin.
+Immunol.
+2010, 125:889–895.
+Top row of panels: a lentivirus, a type of retrovirus, is used to express the gene encoding CART-19 in the T cells harvested from a patient diagnosed with ALL.
+After in vitro activation and expansion, the transfected CART-19 cells are infused into the patient and exert cytotoxic actions against CD19-expressing tumor cells as well as nontransformed B cells.
+Immunodeficient infants who are vaccinated with live attenuated polio virus before their inherited immunoglobulin deficiencies have been diagnosed are at risk because they cannot clear the virus from their gut, and there is therefore an increased chance that mutations associated with the continuing uncontrolled replication of the virus in the gut will revert the virus to a virulent form and lead to fatal paralytic disease.
+An empirical approach to attenuation is still in use but might be superseded by two new approaches that use recombinant DNA technology.
+One is the isolation and in vitro mutagenesis of specific viral genes.
+The mutated genes are used to replace the wild-type genes in a reconstituted virus genome, and this
+
+Fig.
+16.24 Viruses are traditionally attenuated by selecting in cells of a different species, until it grows only poorly in human for growth in nonhuman cells.
+To produce an attenuated virus, cells.
+The adaptation is a result of mutation, usually a combination the virus must first be isolated by growing it in cultured human cells.
+of several point mutations.
+It is usually difficult to tell which of the The adaptation to growth in cultured human cells can cause some mutations in the genome of an attenuated viral stock are critical to attenuation in itself; the rubella vaccine, for example, was made in attenuation.
+An attenuated virus will grow poorly in the human host this way.
+Intranasally administered live-attenuated vaccine against influenza virus induces mucosal antibodies, which are more effective than systemic antibodies in the control of upper respiratory tract infection.
+These molecules can be used as adjuvants for oral or nasal vaccines.
+In mice, nasal insufflation of either of these mutant toxins together with tetanus toxoid resulted in the development of protection against lethal challenge with tetanus toxin.
+16-26 Bordetella pertussis vaccination illustrates the importance of the perceived safety of a vaccine.
+The history of vaccination against the bacterium that causes whooping cough, Bordetella pertussis, illustrates the challenges of developing and disseminating an effective vaccine, as well as the public appeal of acellular conjugate vaccines over attenuated live organisms.
+Kloor, M., Becker, C., Benner, A., Woerner, S.M., Gebert, J., Ferrone, S., and von Knebel Doeberitz, M: Immunoselective pressure and human leukocyte antigen class I antigen machinery defects in microsatellite unstable colorectal cancers.
+Cancer Res.
+2005, 65:6418–6424.
+Koblish, H.K., Hansbury, M.J., Bowman, K.J., Yang, G., Neilan, C.L., Haley, P.J., Burn, T.C., Waeltz, P., Sparks, R.B., Yue, E.W., et al.
+: Hydroxyamidine inhibitors of indoleamine-2,3-dioxygenase potently suppress systemic tryptophan catabolism and the growth of IDO-expressing tumors.
+Mol.
+Cancer.
+Ther.
+2010, 9:489–498.
+Douce, G., Fontana, M., Pizza, M., Rappuoli, R., and Dougan, G.: Intranasal immunogenicity and adjuvanticity of site-directed mutant derivatives of cholera toxin.
+Infect.
+Immun.
+1997, 65:2821–2828.
+The most common routes by which antigen is introduced experimentally or as a vaccine into the body are into tissue by subcutaneous (s.c.) injection into the fatty layer just below the dermis or by intradermal (i.d.) or intramuscular (i.m.) injection; directly into the bloodstream by intravenous (i.v.) injection or transfusion; into the gastrointestinal tract by oral administration; and into the respiratory tract by intranasal (i.n.) administration or inhalation.
+An example is mannose-binding lectin.
+adenoids Paired mucosa-associated lymphoid tissues located in the nasal cavity.
+It is usually manifested together with nasal allergy symptoms as allergic rhinoconjunctivitis or hay fever.
+allergic rhinitis An allergic reaction in the nasal mucosa that causes excess mucus production, nasal itching, and sneezing.
+An example is mannose-binding lectin (MBL).
+Kupffer cells Phagocytes lining the hepatic sinusoids; they remove debris and dying cells from the blood, but are not known to elicit immune responses.
+lectin pathway Complement activation pathway that is triggered by mannose-binding lectins (MBLs) or ficolins bound to bacteria.
+lentiviruses A group of retroviruses that include the human immunodeficiency virus, HIV-1.
+They cause disease after a long incubation period.
+lethal factor An endopeptidase produced by Bacillus anthracis that cleaves NLRP1, inducing cell death within the infected cell, typically a macrophage.
+leucine-rich repeat (LRR) Protein motifs that are repeated in series to form, for example, the extracellular portions of Toll-like receptors.
+mannose-binding lectin (MBL) Mannose-binding protein present in the blood.
+It can opsonize pathogens bearing mannose on their surfaces and can activate the complement system via the lectin pathway, an important part of innate immunity.
+mannose receptor (MR) A receptor on macrophages that is specific for mannose-containing carbohydrates that occur on the surfaces of pathogens but not on host cells.
+marginal sinus A blood-filled vascular network that branches from the central arteriole and demarcates each area of white pulp in the spleen.
+MASP-1, MASP-2, MASP-3 Serine proteases of the classical and lectin pathway of complement activation that bind to C1q, ficolins, and mannosebinding lectin, and function in their activation to cleave C4.
+nasal-associated lymphoid tissue (NALT) Organized lymphoid tissues found in the upper respiratory tract.
+subcapsular sinus (SCS) The site of lymphatic entry in lymph nodes lined by phagocytes, including subcapsular macrophages which capture particulate and opsonized antigens draining in from tissues.

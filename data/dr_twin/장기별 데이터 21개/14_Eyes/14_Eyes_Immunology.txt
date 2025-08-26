@@ -1,0 +1,304 @@
+these include lymph nodes, spleen, and lymphoid tissues associated with mucosa, such as the gut-associated tonsils, Peyer’s patches, and appendix.
+villusgerminal center T cells follicle-associated epithelium subepithelial dome follicle efferent lymphatics Peyer’s patches are covered by an epithelial layer containing specialized cells called M cells, which have characteristic membrane ruf˜es M cell a dome TDA GC epithelium M cell b c
+
+Fig.
+1.24 Organization of a Peyer’s patch in the gut mucosa.
+As the diagram on the left shows, a Peyer’s patch contains numerous B-cell follicles with germinal centers.
+the areas between follicles are occupied by t cells and are therefore called the t-cell dependent areas.
+the layer between the surface epithelium and the follicles is known as the subepithelial dome, and is rich in dendritic cells, t cells, and B cells.
+Peyer’s patches have no afferent lymphatics, and the antigen enters directly from the gut across a specialized epithelium made up of so-called microfold (m) cells.
+As in the lymph nodes, lymphocytes enter Peyer’s patches from the blood across the walls of high endothelial venules (not shown), and leave via the efferent lymphatic.
+the light micrograph in panel a shows a section through a Peyer’s patch in the gut wall of a mouse.
+the Peyer’s patch can be seen lying beneath the epithelial tissues.
+gC, germinal center; tdA, t-cell dependent area.
+Panel b, a scanning electron micrograph of the follicle-associated epithelium boxed in panel a, shows the m cells, which lack the microvilli and the mucus layer present on normal epithelial cells.
+The gut-associated lymphoid tissues (GALT) include the tonsils, adenoids, appendix, and specialized structures in the small intestine called Peyer’s patches, and they collect antigen from the epithelial surfaces of the gastrointestinal tract.
+In Peyer’s patches, which are the most important and highly organized of these tissues, the antigen is collected by specialized epithelial cells called microfold or M cells (Fig.
+1.24).
+Dendritic cells resident within the Peyer’s patch present the antigen to T lymphocytes.
+Lymphocytes enter Peyer’s patches from the blood and leave through efferent lymphatics.
+Effector lymphocytes generated in Peyer’s patches travel through the lymphatic system and into the bloodstream, from where they are disseminated back into mucosal tissues to carry out their effector actions.
+Like the Peyer’s patches, these mucosal lymphoid tissues are also overlaid by M cells, through which inhaled microbes and antigens that become trapped in the mucous covering of the respiratory tract can pass.
+Skin Gut Lungs Eyes/nose/oral cavity Mechanical Epithelial cells joined by tight junctions Longitudinal fow of air or fuid Longitudinal fow of air or fuid Normal microbiota Movement of mucus by cilia Fatty acids Low pH Pulmonary surfactant Enzymes (pepsin) Enzymes in tears and saliva (lysozyme) Microbiological Chemical ˜-defensins Lamellar bodies Cathelicidin Histatins ˜-defensins °-defensins Cathelicidin Tears Nasal cilia °-defensins (cryptdins) RegIII (lecticidins) Cathelicidin
+
+Anatomic barriers and initial chemical defenses.
+Fig.
+2.6 Epithelia form specialized physical and chemical barriers that provide innate defenses in different locations.
+Gain-of-function mutations in human NOD2 are associated with the inflammatory disorders early-onset sarcoidosis and Blau syndrome, which are characterized by spontaneous inflammation in tissues such as the liver, or in the joints, eyes, and skin.
+In sheep and cows, immunoglobulin diversification is the result of somatic hypermutation, which occurs in an organ known as the ileal Peyer’s patch.
+Chien, Y.H., Meyer, C., and Bonneville, M.: γδ T cells: first line of defense and beyond.
+Annu.
+Rev.
+Immunol.
+2014, 32:121–155.
+Padovan, E., Casorati, G., Dellabona, P., Meyer, S., Brockhaus, M., and Lanzavecchia, A.: Expression of two T-cell receptor α chains: dual receptor T cells.
+Science 1993, 262:422–424.
+Adaptive immune responses are initiated in the secondary lymphoid organs—lymph nodes, spleen, and the mucosa-associated lymphoid tissues (MALTs) such as the Peyer’s patches in the gut.
+In the intestines (lower panel), antigens are transported from the lumen via the microfold or M cells—specialized epithelium that overlays peyer’s patches—to dendritic cells that reside in the subepithelial dome.
+antigen-loaded dendritic cells are then surveyed by T cells in T-cell zones, and if the antigens they bear are not recognized by T cells locally, the dendritic cells can migrate to mesenteric lymph nodes to be further surveyed.
+as for lymph nodes, T and B cells enter the peyer’s patches via hevs in the T-cell zones.
+Peyer’s patches are part of the MALT and are lymph node-like structures interspersed at intervals just beneath the gut epithelium.
+They have B-cell follicles and T-cell zones (see Fig.
+Peyer’s patches and similar tissue present in the tonsils provide specialized sites where B cells can become committed to the synthesis of IgA.
+As the lymphatic vessels form, hematopoietic cells called lymphoid tissue inducer (LTi) cells arise in the fetal liver and are carried in the bloodstream to sites of prospective lymph nodes and Peyer’s patches.
+LTi cells initiate the formation of lymph nodes and Peyer’s patches by interacting with stromal cells and inducing the production of cytokines and chemokines, which recruit other lymphoid cells to these sites.
+Members of the tumor necrosis factor (TNF)/ TNF receptor (TNFR) family of cytokines turn out to be critically involved in the interactions between LTi cells and stromal cells.
+Peyer’s patches also do not form in the absence of LT-β.
+The effects of the LT knockouts are not reversible in adult animals; there are certain critical developmental periods during which the absence or inhibition of these LT-family proteins will permanently prevent the development of lymph nodes and Peyer’s patches.
+This induces the stromal cells to express adhesion molecules and chemokines such as CXCL13 (B-lymphocyte chemokine, BLC), which in turn recruits more LTi cells, which have receptors for these molecules, eventually generating large clusters of cells that will become lymph nodes or Peyer’s patches.
+The knockout mice do have lymph nodes and Peyer’s patches, because they express LTs, but these structures lack FDCs.
+A third, MAdCAM-1, is expressed on endothelium in mucosae, and guides lymphocyte entry into mucosal lymphoid tissue such as the Peyer’s patches in the gut.
+Lymphocyte peyer’s patch adhesion molecule (LpaM-1, or integrin α4:β7) is expressed by a subset of naive T cells and contributes to lymphocyte entry into mucosal lymphoid tissues by supporting adhesive interactions with vascular addressin MadCaM-1.
+vLa-4 (integrin α4:β1) is expressed strongly after T-cell activation.
+Lymphoid tissue inducer (LTi) cells expressing lymphotoxin-β (LT-β) interact with stromal cells expressing the LT-β receptor in the developing embryo to induce chemokine production, which in turn initiates formation of the lymph nodes and Peyer’s patches.
+Grakoui, A., Donermeyer, D.L., Kanagawa, O., Murphy, K.M., and Allen, P.M.: TCR-independent pathways mediate the effects of antigen dose and altered peptide ligands on Th cell polarization.
+J.
+Immunol.
+1999, 162:1923–1930.
+Harrington, L.E., Hatton, R.D., Mangan, P.R., Turner, H., Murphy, T.L., Murphy, K.M., and Weaver, C.T.: Interleukin 17-producing CD4+ effector T cells develop via a lineage distinct from the T helper type 1 and 2 lineages.
+Nat.
+Immunol.
+2005, 6:1123–1132.
+Grossman, W.J., Revell, P.A., Lu, Z.H., Johnson, H., Bredemeyer, A.J., and Ley, T.J.: The orphan granzymes of humans and mice.
+Curr.
+Opin.
+Immunol.
+2003, 15:544–552.
+Lieberman, J.: The ABCs of granule-mediated cytotoxicity: new weapons in the arsenal.
+Nat.
+Rev.
+Immunol.
+2003, 3:361–370.
+Victora, G.D., Schwickert, T.A., Fooksman, D.R., Kamphorst, A.O., Meyer-Hermann, M., Dustin, M.L., and Nussenzweig, M.C.: Germinal center dynamics revealed by multiphoton microscopy with a photoactivatable fluorescent reporter.
+Cell 2010, 143:592–605.
+Memory B cells recirculate through the same secondary lymphoid compartments as naive B cells, principally the follicles of the spleen, lymph nodes, and the Peyer’s patches of the gut mucosa.
+It also includes the exocrine glands associated with these organs, such as the conjunctivae and lacrymal glands of the eye, the salivary glands, and the lactating breast (Fig.
+12.1).
+Worldwide deaths annually from mucosal infections Acute respiratory infections (4 million) Diarrheal diseases (2.2 million) Tuberculosis (1.5 million) HIV/AIDS (2 million) Measles (400,000) Hepatitis B (103,000*) Whooping cough (294,000) Roundworm and hookworm (6000) 0 4 million3 million2 million1 million
+
+Because of their physiological functions in gas exchange (the lungs), food absorption (the gut), sensory activities (eyes, nose, mouth, and throat), and reproduction (uterus and vagina), the mucosal surfaces are thin and permeable barriers to the interior of the body.
+The importance of these tissues to life means that effective defense mechanisms are essential to protect them from invasion.
+The intestinal mucosa of the small intestine to mesenteric lymph node isolated lymphoid follicle Intestinal lumen Peyer’s patch subepithelial dome crypt follicle (B cells) T-cell area lamina propria lamina propria lymphocyte epithelium intraepithelial lymphocyte lymphatic villus Scattered lymphoid cells Organized lymphoid tissues Intestinal lymphocytes are found in organized tissues where immune responses are induced, and scattered throughout the intestine, where they carry out effector functions
+
+Fig.
+Lymphocytes are found in several discrete compartments in the intestine, with the organized lymphoid tissues such as Peyer’s patches and isolated lymphoid follicles forming what is known as the gut‑associated lymphoid tissues (GALT).
+These tissues lie in the wall of the intestine itself, separated from the contents of the intestinal lumen by the single layer of epithelium.
+The draining lymph nodes for the gut are the mesenteric lymph nodes, which are connected to Peyer’s patches and the intestinal mucosa by afferent lymphatic vessels and are the largest lymph nodes in the body.
+Peyer’s patches and mesenteric lymph nodes contain discrete T‑cell areas (blue) and B‑cell follicles (yellow), while the isolated follicles comprise mainly B cells.
+The GALT comprises the Peyer’s patches, which are present only in the small intestine; isolated lymphoid follicles (ILF), which are found throughout the intestine; the appendix (in humans); and the tonsils and adenoids in the throat.
+The palatine tonsils, adenoids, and lingual tonsils are large aggregates of lymphoid tissue covered by a layer of squamous epithelium and form a ring, known as Waldeyer’s ring, at the back of the mouth around the entrance of the gut and airways (Fig.
+12.6).
+The tonsils and adenoids form a ring of lymphoid tissues, Waldeyer’s ring, around the entrance of the gut and airway adenoid palatine tonsil lingual tonsil tongue
+
+Fig.
+12.6 A ring of lymphoid organs called Waldeyer’s ring surrounds the entrance to the intestine and respiratory tract.
+The first panel illustrates the passage of antigen through M cells in the follicle‑associated epithelium of Peyer’s patches.
+The top right micrograph of a Peyer’s patch stained with fluorescently labeled antibodies shows epithelial cells (cytokeratin, dark blue), with M‑cell pockets inferred from the presence of T cells (CD3, red) and B cells (CD20, green).
+At bottom right, Peyer’s patch follicle epithelium shows CX3CR1expressing myeloid cells (green), which include some dendritic cells, interacting with M cells identified by expression of peptidoglycan recognition protein‑S (red) and apical staining for the UEA‑1 lectin (cyan).
+Some CX3CR1‑expressing cells extend processes into the M cells (arrows).
+Top right, micrograph from Espen, S., et al.: Immunol.
+Today 1999, 20:141–151.
+Bottom right, micrograph from Wang et al.: J.
+Immunol.
+2011, 187:5277–5285.
+The Peyer’s patches of the small intestine, the lymphoid tissue of the appendix, and the isolated lymphoid follicles are located within the intestinal wall.
+Peyer’s patches are important sites for the initiation of immune responses in the gut.
+Visible to the naked eye, they have a distinctive appearance, forming dome-like aggregates of lymphoid cells that project into the intestinal lumen (see Fig.
+1.24).
+There are 100–200 Peyer’s patches in the human small intestine.
+They are much richer in B cells than the systemic peripheral lymphoid organs, each Peyer’s patch consisting of a large number of B-cell follicles with germinal centers, with small T-cell areas between and immediately below the follicles (see Fig.
+12.5).
+The subepithelial dome area lies immediately beneath the epithelium and is rich in dendritic cells, T cells, and B cells.
+They are therefore directly exposed to microorganisms and particles within the gut lumen and are the preferred route by which antigens such as microbes enter the Peyer’s patch from the lumen (Fig.
+12.7).
+Like Peyer’s patches, these follicles have an epithelium containing M cells that lies over the organized lymphoid tissue.
+Peyer’s patches, in contrast, are already present in the fetal gut, although their full development is not completed until after birth.
+Peyer’s patches and isolated lymphoid follicles are connected by lymphatics to the draining lymph nodes.
+The mesenteric lymph nodes and Peyer’s patches differentiate independently of the systemic immune system during fetal development, and their development involves distinct chemokines and receptors of the tumor necrosis factor (TNF) family (see Section 9-2).
+Peyer’s patches and isolated lymphoid follicles are highly adapted for the uptake of antigen from the intestinal lumen.
+The M cells in the follicle-associated epithelium are continually taking up molecules and particles from the gut lumen by endocytosis or phagocytosis (see Fig.
+12.7).
+For several bacteria this may involve specific recognition of the bacterial FimH protein found in type 1 pili by a glycoprotein (GP2) on the M cell.
+This material is transported through the interior of the cell in membrane-bound vesicles to the basal cell membrane, where it is released into the extracellular space—a process known as transcytosis.
+The antigen-loaded dendritic cells then migrate from the dome region to the T-cell areas of the Peyer’s patch, where they meet naive, antigen-specific T cells.
+Together, the dendritic cells and primed T cells then activate B cells and initiate class switching to IgA.
+Naive T cells carry the chemokine receptor CCR7 and L‑selectin, which direct their entry into Peyer’s patches via high endothelial venules (HEVs).
+After activation, but before full differentiation, the primed T cells exit from the Peyer’s patch via the draining lymphatics, passing through the mesenteric lymph node to enter the thoracic duct.
+Naive T cells and B cells circulating in the bloodstream are not predetermined as to which compartment of the immune system they will end up in, and they enter Peyer’s patches and mesenteric lymph nodes through high endothelial venules (HEVs) (see Fig.
+9.4).
+In the Peyer’s patches, this is assisted by binding of the mucosal vascular addressin MAdCAM-1 on HEVs to the L-selectin expressed on naive T cells.
+CXCR5 responding to CXCL13 produced in B-cell follicles is also important for recruitment of naive B cells to Peyer’s patches and isolated lymphoid follicles of the intestine.
+Left panel: T and B lymphocytes primed by antigen in the Peyer’s patches or mesenteric lymph nodes arrive as effector lymphocytes in the bloodstream supplying the intestinal wall (see Fig.
+12.8).
+Although some T and B lymphocytes initially activated in Peyer’s patches may migrate directly into adjacent parts of the lamina propria, most leave via the lymphatics, pass through mesenteric lymph nodes, and eventually end up in the thoracic duct.
+Antigen-specific naive B cells in the follicular areas of Peyer’s patches undergo isotype switching from IgM to IgA production there, but they only differentiate fully into IgAproducing plasma cells once they have returned to the lamina propria.
+As a result, plasma cells are rarely found in Peyer’s patches, and this is also true of effector T cells, which also only differentiate fully after arrival in the mucosa.
+Thus, effector T and B cells primed in lymphoid organs draining the small intestine (mesenteric lymph nodes and Peyer’s patches) are most likely to return to the small intestine; similarly, those primed in the respiratory tract migrate most efficiently back to the respiratory mucosa.
+Within Peyer’s patches, dendritic cells are found in two main areas.
+In mice, the most abundant subset of dendritic cells in the Peyer’s patch expresses CD11b (αM integrin) and, when activated, tends to produce IL-23.
+This promotes development of TH17 cells and stimulates ILC3 cells, both of which produce IL-17 and IL-22 (see Sections 3-23 and 11-2).
+These dendritic cells express CCR6, the receptor for CCL20 produced by follicle-associated epithelial cells.
+However, during infection by a pathogen such as Salmonella, dendritic cells are rapidly recruited into the epithelial layer of the Peyer’s patch in response to the CCL20 that is released in increased quantities by epithelial cells in the presence of the bacteria.
+Also in the T-cell area of Peyer’s patches are the less abundant CD11b-negative subset of dendritic cells, whose development requires the factor BATF3 and which produce the cytokine IL-12 (see Sections 6-5 and 9-9).
+Dendritic cells are also abundant in the wall of the small intestine outside Peyer’s patches, mainly in the lamina propria.
+Top row, first panel: soluble antigens such as food proteins can be transported directly across or between enterocytes, or taken up by M cells in the surface epithelium outside Peyer’s patches.
+Both the generation of Treg cells and their expression of gut-homing molecules require that the dendritic cells produce retinoic acid, which is derived from the metabolism of dietary vitamin A through the action of retinal dehydrogenases.
+Retinoic acid-producing dendritic cells are also found in Peyer’s patches, and may also be important for generating regulatory T cells either in the Peyer’s patch itself, or after they migrate to the mesenteric lymph node.
+The induction of regulatory T cells in intestinal tissues is assisted by transforming growth factor-β (TGF-β), which is produced by dendritic cells.
+The total surface area provided by M cells in the epithelium of Peyer’s patches for antigen to the intestinal immune system is limited, and the lamina propria itself is covered by an intact epithelium.
+Alternatively, M cells may reside in the surface epithelium of the mucosa outside Peyer’s patches.
+The naive B-cell precursors of the IgA-secreting mucosal plasma cells are activated in Peyer’s patches and mesenteric lymph nodes.
+Class switching of activated B cells to IgA is controlled by the cytokine TGF-β.
+Fourth panel: antigen bound to secretory IgA in the lumen can bind via carbohydrate residues on the Fc portion of IgA to Dectin‑1 on M cells in Peyer’s patches and be transported to underlying dendritic cells.
+Binding of the IgA‑containing complex to DC‑SIGN on the dendritic cells induces them to produce anti‑inflammatory IL‑10.
+between the host and the commensal microbiota.
+It does this in a number of ways (Fig.
+12.12).
+They are derived from naive CD8 T cells that were activated by antigen in the Peyer’s patches or mesenteric lymph nodes, and they function as conventional class I MHC-restricted cytotoxic T cells, killing virus-infected cells, for example (Fig.
+12.14, top panels).
+They also secrete effector cytokines such as IFN-γ.
+Its unique features include distinctive routes and processes for the uptake and presentation of antigens, exploitation of M cells to transport antigens across the epithelium of Peyer’s patches, and retinoic acid-producing dendritic cells that imprint the T and B cells they activate with gut-homing properties.
+Dendritic cells also favor the generation of FoxP3-positive Treg cells in the normal gut.
+Mice lacking NOD2 also show increased translocation of bacteria across the epithelium and out of Peyer’s patches.
+A defect in recognition of the commensal microbiota by NOD2 also seems to be important in Crohn’s disease, as up to 25% of patients carry a mutation in the NOD2 gene that renders the NOD2 protein nonfunctional.
+Shigella cell-wall peptides bind and oligomerize NOD1, activating the NF˜B pathway RIPK2 I˜K I˜B NF˜B NOD1
+
+Ligation of TLRs or NOD proteins in epithelial cells stimulates the production of cytokines, such as IL-1 and IL-6, and the production of chemokines.
+Dendritic cells activated in Peyer’s patches migrate to the T-cell-dependent areas of the patch, whereas dendritic cells that encounter antigen in the lamina propria migrate to the mesenteric lymph node under control of CCR7.
+The effector T cells activated in these ways acquire gut-homing molecules such as α4:β7 and CCR9 due to the presence of retinoic acid, ensuring that they return to the gut wall to encounter the invading organisms.
+Similarly, IgA-producing B lymphocytes are generated in Peyer’s patches and mesenteric lymph nodes, generating plasma cells that accumulate in the lamina propria.
+Recognition of the microbiota by the adaptive immune system is dependent on the uptake and intracellular transport of organisms by local dendritic cells that remain in Peyer’s patches or migrate no further than the mesenteric lymph node (see Fig.
+12.21), which acts to prevent wider dissemination of the microbiota.
+Because commensal microbes are noninvasive, dendritic cells are not fully activated and induce a finely balanced response, comprising secretory IgA antibodies that enter intestinal secretions and are directed at commensal bacteria.
+Antigens are taken up by dendritic cells in Peyer’s patches and isolated follicles under noninflammatory conditions (left panel).
+TH17 and FoxP3+ regulatory T cells in the intestine can enter germinal centers in Peyer’s patches and acquire the functions of follicular helper T cells, leading to selective IgA switching.
+In the intestine, Peyer’s patches do not develop normally and isolated lymphoid follicles are absent.
+Microfold cells have a folded luminal surface and possess a thick layer of mucus that allows the entry of microbes to Peyer’s patches.
+B.
+Microfold cells recognize several bacterial proteins by GP2 and release the material to the extracellular space by a process called transcytosis.
+C.
+CD11b+ dendritic cells stimulate ILC3s and are the main source for IL‑12 in Peyer’s patches.
+B.
+CD11b– dendritic cells require BATF3 for their development.
+C.
+Retinoic acid production by naive T cells is required for dendritic cells for the generation of Treg cells.
+D.
+CCL20 prevents entrance of dendritic cells into the epithelial layer of Peyer’s patches.
+coli heat-labile toxin, and non-toxic derivatives induce dendritic cell migration into the follicle-associated epithelium of Peyer’s patches.
+Mucosal Immunol.
+2008, 1:59–67.
+Lelouard, H., Fallet, M., de Bovis, B., Meresse, S., and Gorvel, J.P.: Peyer's patch dendritic cells sample antigens by extending dendrites through M cell-specific transcellular pores.
+Gastroenterology 2012, 142:592–601.
+Mabbott, N.A., Donaldson, D.S., Ohno, H., Williams, I.R., and Mahajan, A.
+Microfold (M) cells: important immunosurveillance posts in the intestinal epithelium.
+Mucosal Immunol.
+2013, 6:666–677.
+Sato, S., Kaneto, S., Shibata, N., Takahashi, Y., Okura, H., Yuki, Y., Kunisawa, J., and Kiyono, H.: Transcription factor Spi-B-dependent and -independent pathways for the development of Peyer’s patch M cells.
+Mucosal Immunol.
+2013, 6:838–846.
+Salazar-Gonzalez, R.M., Niess, J.H., Zammit, D.J., Ravindran, R., Srinivasan, A., Maxwell, J.R., Stoklasek, T., Yadav, R., Williams, I.R., Gu, X., et al.: CCR6-mediated dendritic cell activation of pathogen-specific T cells in Peyer’s patches.
+Zhao, X., Sato, A., Dela Cruz, C.S., Linehan, M., Luegering, A., Kucharzik, T., Shirakawa, A.K., Marquez, G., Farber, J.M., Williams, I., et al.: CCL9 is secreted by the follicle-associated epithelium and recruits dome region Peyer’s patch CD11b+ dendritic cells.
+J.
+Immunol.
+2003, 171:2797–2803.
+Salazar-Gonzalez, R.M., Niess, J.H., Zammit, D.J., Ravindran, R., Srinivasan, A., Maxwell, J.R., Stoklasek, T., Yadav, R., Williams, I.R., Gu, X., et al.: CCR6-mediated dendritic cell activation of pathogen-specific T cells in Peyer’s patches.
+Hirota, K., Turner, J.E., Villa, M., Duarte, J.H., Demengeot, J., Steinmetz, O.M., and Stockinger, B.: Plasticity of Th17 cells in Peyer's patches is responsible for the induction of T cell-dependent IgA responses.
+Nat.
+Immunol.
+2013, 14:372–379.
+The hair is typically a metallic silver color, vision is poor because of abnormalities in retinal pigment cells, and platelet dysfunction causes increased bleeding.
+Kordelas, L.,Verheyen, J., and Esser, S.: Shift of HIV tropism in stem-cell transplantation with CCR5 Delta32 mutation.
+N.
+Engl.
+J.
+Med.
+2014, 371:880–882.
+Lundgren, J.D., and Mocroft, A.: The impact of antiretroviral therapy on AIDS and survival.
+J.
+HIV Ther.
+2006, 11:36–38.
+Perelson, A.S., Essunger, P., Cao, Y.Z., Vesanen, M., Hurley, A., Saksela, K., Markowitz, M., and Ho, D.D.: Decay characteristics of HIV-1-infected compartments during combination therapy.
+Nature 1997, 387:188–191.
+Barouch, D.H., Kunstman, J., Kuroda, M.J., Schmitz, J.E., Santra, S., Peyerl, F.W., Krivulka, G.R., Beaudry, K., Lifton, M.A., Gorgone, D.A., et al.: Eventual AIDS vaccine failure in a rhesus monkey by viral escape from cytotoxic T lymphocytes.
+Nature 2002, 415:335–339.
+In hay fever (allergic rhinoconjunctivitis), for example, symptoms occur when allergenic proteins leached out of grass or weed pollen grains come into contact with the mucous membrane of the nose and eyes.
+All IgE-mediated responses involve mast-cell degranulation, but the symptoms experienced by the patient can be very different depending, for example, on whether the allergen is injected directly into the bloodstream, is eaten, or comes into contact with the mucosa of the ocular or respiratory tract.
+IgE is prominent in the defense against extracellular parasitic organisms, especially helminths and protozoa (see Section 11-9).
+The most common forms of allergic response in developed countries are to airborne allergens, causing symptoms that affect predominantly the nasal passages (allergic rhinitis), the eyes (allergic conjunctivitis), or the lower airways and lungs (asthma).
+On contact with the mucus-covered epithelia of the eyes, nose, or airways, the soluble allergen is eluted from the particle and diffuses into the mucosa, where it can be picked up by dendritic cells and provoke sensitization (see Fig.
+14.2).
+The consequences of IgE-mediated mast-cell activation depend on the dose of antigen and its route of entry; symptoms range from the swollen eyes and rhinitis associated with contact of pollen with the conjunctiva of the eye and the nasal epithelium, to the life-threatening circulatory collapse that occurs in anaphylaxis (Fig.
+14.8).
+Increased ˜uid in tissues causing increased ˜ow of lymph to lymph nodes, increased cells and protein in tissues, increased effector response in tissues Hypotension potentially leading to anaphylactic shock Congestion and blockage of airways (wheezing, coughing, phlegm) Swelling and mucus secretion in nasal passages Ocular itching Sneezing Expulsion of gastrointestinal tract contents (diarrhea, vomiting) Decreased airway diameter, increased mucus secretion Eyes, nasal passages, and airways Mast-cell activation and granule release Increased ˜uid secretion, increased peristalsis Increased blood ˜ow, increased permeability Gastrointestinal tract Blood vessels 14-6 Most IgE is cell-bound and engages effector mechanisms of the immune system by pathways different from those of other antibody isotypes.
+Antibodies engage effector cells such as mast cells by binding to receptors specific for their Fc constant regions.
+A similar reaction to airborne allergens deposited on the conjunctiva of the eye is called allergic conjunctivitis.
+Meyers, D.A., Bleecker, E.R., Holloway, J.W., and Holgate, S.T.: Asthma genetics and personalized medicine.
+Lancet Respir.
+Med.
+2014, 2:405–415.
+Minelli, C., Granell, R., Newson, R., Rose-Zerilli, M.-J., Torrent, M., Ring, S.M., Holloway, J.W., Shaheen, S.O., and Henderson, J.A.: Glutathione-S-transferase genes and asthma phenotypes: a Human Genome Epidemiology (HuGE) systematic review and meta-analysis including unpublished data.
+Int.
+J.
+Epidemiol.
+2010, 39:539–562.
+Morahan, G., Huang, D., Wu, M., Holt, B.J., White, G.P., Kendall, G.E., Sly, P.D., and Holt, P.G.: Association of IL12B promoter polymorphism with severity of atopic and non-atopic asthma in children.
+Lancet 2002, 360:455–459.
+Bohm, L., Meyer-Martin, H., Reuter, S., Finotto, S., Klein, M., Schild, H., Schmitt, E., Bopp, T., and Taube, C.: IL-10 and regulatory T cells cooperate in allergen-specific immunotherapy to ameliorate allergic asthma.
+J.
+Immunol.
+2015, 194:887–897.
+Meyer, E.H., DeKruyff, R.H., and Umetsu, D.T.: T cells and NKT cells in the pathogenesis of asthma.
+Annu.
+Rev.
+Med.
+2008, 59:281–292.
+Newcomb, D.C., and Peebles, R.S., Jr.: Th17-mediated inflammation in asthma.
+Curr.
+Opin.
+Immunol.
+2013, 25:755-760.
+Peebles, R.S.
+Although the thymus expresses many genes, and thus self proteins, common to all cells, it is not obvious how antigens that are specific to specialized tissues, such as retina or ovary (first panel), gain access to the thymus to promote the negative selection of immature autoreactive thymocytes.
+It is now known that a gene called AIRE promotes the expression of many tissue‑specific proteins in thymic medullary cells.
+For instance, grafts placed in the brain and anterior chamber of the eye do not induce rejection.
+Such locations are termed immunologically privileged sites (Fig.
+15.7).
+Further evidence comes from the eye disease sympathetic ophthalmia (Fig.
+15.8).
+If one eye is ruptured by a blow or other trauma, an autoimmune response to eye proteins can occur, although this happens only rarely.
+Once the response is induced, it often attacks both eyes.
+Immunosuppression—and, rarely, removal of the damaged eye, the source of antigen—is required to preserve vision in the undamaged eye.
+Unsurprisingly, effector T cells can enter immunologically privileged sites when such sites become infected.
+In the disease sympathetic ophthalmia, trauma to one eye releases the sequestered eye antigens into the surrounding tissues, making them accessible to T cells.
+The effector cells that are elicited attack the traumatized eye, and also infiltrate and attack the healthy eye.
+Mutations in the same gene are also the cause of a dominantly inherited granulomatous disease named Blau syndrome, in which granulomas typically develop in the skin, eyes, and joints.
+Whereas CD results from a loss of function of NOD2, it is thought that Blau syndrome results from a gain of function.
+goblet cell intestinal epithelial cells homeostatic dendritic cell TregTH17TH1 anti-infammatory activated phagocytic cell macrophage auto-phagosome (ATG16L1 IRGM) Paneth cell antimicrobial peptides NOD2 bacteriaintestinal lumen mucus layer intestinal lamina propria pro-infammatory IL-6, TGF-˜IL-1˜, IL-23 TGF-˜RAIL-12
+
+NOD2 is an intracellular receptor for the muramyl dipeptide derived from bacterial peptidoglycan, and its stimulation activates the transcription factor NFκB and the expression of genes encoding pro-inflammatory cytokines and chemokines (see Section 3-8 and Fig.
+12.15).
+Transplantation of the cornea is even more frequent; this tissue is a special case because it is not vascularized, and corneal grafts between unrelated people are usually successful without immunosuppression.
+Many problems other than graft rejection are associated with organ transplantation.
+First, donor organs are difficult to obtain.
+Collectively, then, both maternal and fetal factors contribute to the formation of an immunologically privileged site akin to other sites of local immune suppression that allow prolonged acceptance of tissue grafts, such as the eye (see Section 15-5).
+Summary.
+Clinical transplantation is now an everyday reality, its success built on MHC matching, immunosuppressive drugs, and advances in surgical techniques.
+However, even accurate MHC matching does not prevent graft rejection; other genetic differences between host and donor can result in allogeneic proteins whose peptides are presented by MHC molecules on the grafted tissue, and responses to these can lead to rejection.
+allergic conjunctivitis An allergic reaction involving the conjunctiva of the eye that occurs in sensitized individuals exposed to airborne allergens.
+gut-associated lymphoid tissues (GALT)   Lymphoid tissues associated with the gastrointestinal tract, comprising Peyer’s patches, the appendix, and isolated lymphoid follicles found in the intestinal wall, where adaptive immune responses are initiated, and by lymphatics to mesenteric lymph nodes.
+GVHD See graft-versus-host disease.
+H-2 locus, H-2 genes The major histocompatibility complex of the mouse.
+Haplotypes are designated by a lower-case superscript, as in H-2b.
+H-2DM See HLA-DM.
+H-2O See HLA-DO.
+H2-M3 A nonclassical MHC class Ib protein in mice that can bind and present peptides having an N-formylated amino terminus for recognition by CD8 T cells.
+The main peripheral, or secondary, lymphoid organs, in which adaptive immune responses are initiated, are the lymph nodes, spleen, and mucosa-associated lymphoid organs such as tonsils and Peyer’s patches.
+M cells Specialized epithelial cell type in the intestinal epithelium over Peyer’s patches, through which antigens and pathogens enter from the gut.
+MD-2 Accessory protein for TLR-4 activity.
+In humans, NALT consists of Waldeyer’s ring, which includes the adenoids, palatine, and lingual tonsils, plus other similarly organized lymphoid tissue located around the pharynx.
+Peyer’s patches Organized peripheral lymphoid organs under the epithelium in the small intestine, especially the ileum, and in which an adaptive immune response can be initiated.
+Sjögren’s syndrome An autoimmune disease in which exocrine glands, particularly the lacrimal glands of the eyes and salivary glands of the mouth, are damaged by the immune system.
+This results in dry eyes and mouth.
+sympathetic ophthalmia Autoimmune response that occurs in the other eye after one eye is damaged.
+syngeneic graft A graft between two genetically identical individuals.
+It is accepted as self.

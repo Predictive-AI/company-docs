@@ -1,0 +1,953 @@
+Endocrine system: Maintains the blood levels of the cellular fuels by controlling and regulating their storage and their release from storage (e.g., insulin and glucagons).
+Endocytosis is the process whereby a piece of the plasma membrane pinches off and
+
+Cystic fibrosis isanautosomalrecessivediseasecharacterizedbychroniclunginfections,pancreaticinsufficiency,andinfertilityinboysandmen.Deathusuallyoccursbecauseofrespiratoryfailure.Itismostprevalentinwhitepeopleandisthemostcommonlethalgeneticdiseaseinthispopulation,occurringin1per3000livebirths.Itisaresultofmutationsinageneonchromosome7thatcodesforanABCtransporter.Todate,morethan1000mutationsinthegenehavebeenidentified.Themostcommonmutationisadeletionofaphenylalanineatposition508(F508del).Becauseofthisdeletion,degradationoftheproteinbytheendoplasmicreticuluminenhanced,and,asaresult,thetransporterdoesnotreachtheplasmamembrane.Thistransporter,calledcystic fibrosis transmembrane conductance regulator (CFTR), normallyfunctionsasaCl− channelandalsoregulatesothermembranetransporters(e.g.,theepithelialNa+ channel[ENaC]).Thusinindividualswithcysticfibrosis,epithelialtransportisdefective,whichisresponsibleforthepathophysiologicprocess.Forexample,inpatientsnotaffectedbycysticfibrosis,theepithelialcellsthatlinetheairwayofthelungarecoveredwithalayerofmucusthatentrapsinhaledparticulatesandbacteria.Ciliaontheepithelialcellsthentransporttheentrappedmaterialoutofthelung,aprocesstermedmucociliary transport (see formoredetails).Inpatientswithcysticfibrosis,theinabilitytosecreteCl− ,Na+ ,andH2Oresultsinanincreaseintheviscosityoftheairwaysurfacemucus;thustheciliacannottransporttheentrappedbacteriaandotherpathogensoutofthelung.Thisinturnleadstorecurrentandchroniclunginfections.Theinflammatoryprocessthataccompaniestheseinfectionsultimatelydestroysthelungtissue,causingrespiratoryfailureanddeath.In2015,the
+
+U.S.FoodandDrugAdministrationapprovedlumacaftor/ivacaftor(Orkambi),adrugthatincreasestheamountofF508delCFTRintheplasmamembraneoflungepithelialcells.
+Regulated secretion occurs in endocrine cells, neurons, and exocrine glandular cells (e.g., pancreatic acinar cells).
+It is in contact with the external environment (e.g., air within the alveoli and larger airways of the lungs and the contents of the gastrointestinal tract) or with extracellular fluids (e.g., glomerular filtrate in the nephrons of the kidneys and the secretions of the ducts of the pancreas or sweat glands).
+The basal side of the epithelium rests on a basal lamina, which is secreted by the epithelial cells, and this in turn is attached to the underlying connective tissue.
+Epithelial cells are connected to one another and to the underlying connective tissue by a number of specialized junctions (see
+
+Fig.
+2.8 ).
+The adhering junction, desmosomes, and hemidesmosomes provide mechanical adhesion by linking together the cytoskeleton of adjacent cells (adhering junction and desmosome) or to the underlying connective tissue (hemidesmosome).
+The gap junction and tight junction play important physiological roles.
+Gap junctions provide low-resistance connections between cells.
+The functional unit of the gap junction is the connexon.
+The connexon is composed of six integral gGap junctions are not limited to epithelial cells.
+Cells in higher animals release into the extracellular space hundreds of chemicals, including (1) peptides and proteins (e.g., insulin); (2) amines (e.g., epinephrine and norepinephrine); (3) steroid hormones (e.g., aldosterone, estrogen); and (4) small molecules, including amino acids, nucleotides, ions (e.g., Ca++), and gases, such as nitric oxide and carbon dioxide.
+Secretion of signaling molecules is • Fig.
+3.1 An Overview of How Cells Communicate.
+For example, beta cells in the pancreas release insulin, which stimulates glucose uptake into cells.
+The ability of a cell to respond to a specific signaling molecule depends on the expression of receptors that bind the signaling molecule with high affinity and specificity.
+New York: Garland Science; 2015.)
+
+CHAPTER 3 Signal Transduction, Membrane Receptors, Second Messengers, and Regulation of Gene Expression
+
+Nuclear receptors Extracellular ligand:
+
+GABA ACh (muscle) ATP Glutamate: NMDA
+
+Intracellular ligand:
+
+Neurotransmitters (ACh) Peptides (PTH, oxytocin) Odorants Cytokines, lipids
+
+ANP TGF-β Insulin, EGF Interleukin-6, erythropoietin Steroid hormones:
+
+Miscellaneous hormones:
+
+Membrane currents: Cl− Na+ , K+ , Ca++ Ca++ , Na+ , K+ Na+ , K+ , Ca++
+
+K+ Na+ , K+ Ca++ βγ Subunits activate ion channels α Subunit activates enzymes:
+
+Cyclases that generate cAMP, cGMP, phospholipases that generate InsP3 and diacylglycerol, and phospholipases that generate arachidonic acid and its metabolites.
+Four of these classes are discussed next, including receptors that mediate the cellular responses to atrial natriuretic peptide (ANP) and nitric oxide (guanylyl cyclase receptors); transforming growth factor-β (TGF-β; threonine/serine kinase receptors); EGF, platelet-derived growth factor (PDGF), and insulin (tyrosine kinase receptors); and interleukins (tyrosine kinase–associated receptors).
+There are two isoforms of cyclooxygenase: COX1 and COX2.
+Mutations in Ras genes that inhibit GTPase activity, as well as overexpression of Ras proteins as a result of transcriptional activation, lead to continuous cell proliferation, a major step in the development of cancer in many organs, including the pancreas, colon, and lungs.
+In addition, mutations in and overexpression of GEFs, which facilitate exchange of GTP for GDP, and GTPase-activating proteins, which accelerate GTP hydrolysis, may also be oncogenic (see
+
+Fig.
+Activation of the insulin receptor (which is tetrameric and composed of two α and two β subunits) by insulin is an example of the other type of tyrosine kinase receptor.
+Binding of insulin to the α subunits produces a conformational change that facilitates interaction between the two α and β pairs.
+Binding of insulin to its receptor causes autophosphorylation of tyrosine residues in the catalytic domains of the β subunits, and the activated receptor then phosphorylates cytoplasmic proteins to initiate its cellular effects, including stimulating the absorption of glucose from the blood into skeletal muscle and fat tissue.
+The tyrosine kinase–associated receptors have no intrinsic kinase activity but associate with proteins that do have
+
+CHAPTER 3 Signal Transduction, Membrane Receptors, Second Messengers, and Regulation of Gene Expression tyrosine kinase activity, including tyrosine kinases of the Src family and Janus family.
+Many growth factors, including EGF, PDGF, NGF, and insulin, bind to and activate enzyme-linked receptors that have tyrosine kinase activity.
+Activation of tyrosine kinases initiates a cascade of events that enhance the activity of the small GTP-binding protein Ras, which in a series of steps and intermediary proteins phosphorylates the mitogenactivated protein kinase, which then translocates to the nucleus and stimulates transcription of genes that stimulate cell growth.
+There are four subtypes of enzyme-linked receptors that mediate the cellular response to a wide variety of signals, including ANP, nitric oxide, TGF-β, PDGF, insulin, and interleukins.
+4.
+The vagus nerves innervate the heart, lungs, bronchi, liver, pancreas, and gastrointestinal tract from the esophagus to the splenic flexure of the colon.
+The dorsal motor nucleus supplies visceral organs in the neck (pharynx, larynx), thoracic cavity (trachea, bronchi, lungs, heart, and esophagus), and abdominal cavity (including much of the gastrointestinal tract, liver, and pancreas).
+Electrical stimulation of the dorsal motor nucleus results in gastric acid secretion, as well as secretion of insulin and glucagon by the pancreas.
+These lesions were also shown to alter autonomic activity, increasing parasympathetic and decreasing sympathetic tone, both of which lead to high blood insulin levels, which in turn promote energy conservation and storage (see ).
+These observations led to the idea that the ventromedial hypothalamus contains a satiety center.
+However, an alternative interpretation is that the primary controlled variable may not be simply eating behavior per se but rather body weight and, even more specifically, body fat levels (i.e., adiposity).
+Thus modulation of feeding behavior may be just one of several actions used to defend a body weight set point.
+Evidence for this is that although lesions cause an initial period of dynamic weight gain in which hyperphagia is present, this is followed by a static period in which the higher weight is maintained without hyperphagia.
+Moreover, animals with a lesion in the ventromedial hypothalamus that are fed a fixed (normal) amount of food to prevent hyperphagia nonetheless become obese, which implies changes in the regulation of other metabolic processes.
+Last, lesions of the ventromedial hypothalamus have been shown to alter levels of energy expenditure.
+In contrast to lesions of the ventromedial hypothalamus, those of the lateral hypothalamus suppress food intake (hypophagia) and lead to a decrease in body weight; indeed, animals can starve to death after such lesions.
+In normal individuals, blood insulin levels are correlated with adiposity (in addition to varying acutely with blood levels of glucose and other substances).
+Similarly, high insulin levels promote energy storage processes.
+The ability of leptin and insulin to regulate body weight has been linked to their actions on the hypothalamus, particularly the arcuate nucleus, whose neurons express receptors for both hormones (see also ).
+Two major classes of arcuate nucleus neurons that respond to leptin and insulin have been identified.
+Neurons that express proopiomelanocortin (POMC) and cocaine-and amphetamine-related transcript (CART) are stimulated by leptin and insulin, and their activity leads to increased catabolism.
+In contrast, the activity of a second group of neurons, those that express neuropeptide Y (NPY) and agouti-related peptide (AgRP), triggers anabolic processes but is inhibited by leptin and insulin.
+Thus increased body fat levels lead to high leptin and insulin levels, which in turn both (1) increase the activity of POMCand CART-expressing neurons, leading to increased catabolism, and (2) decrease the activity of NPYand AgRP-expressing neurons, leading to decreased anabolism; both of which act to return body fat levels to their set point.
+Lowering body fat levels would result in a sequence of events opposite to that just described to increase body fat levels to their original level or set point.
+However, the paraventricular neurons involved in body weight regulation are a distinct subset of neurons that project down to the brainstem and spinal cord, where they probably synapse with autonomic and preautonomic nuclei that control parasympathetic vagal fibers to the pancreas, which act to stimulate insulin release, and sympathetic fibers, which act to inhibit its release.
+Regulation of Water Intake
+
+Water intake also depends on a servomechanism.
+Muscle cells can also take up glucose from blood, a process that is stimulated by insulin (see
+
+Chapter 39).
+The cytosolic enzyme phosphory lase releases glucose 1-phosphate residues from glycogen, which are then metabolized by a combination of glycolysis (in the cytosol) and oxidative phosphorylation (in the mitochondria) to yield the equivalent of 37 mol of ATP per mole of glucose 1-phosphate.
+AKT, a serine/threonine-specific protein kinase (protein kinase B); AMPK, 5′ adenosine monophosphate–activated protein kinase; ATP, adenosine triphosphate; CaM kinase, Ca++/calmodulin-dependent protein kinase; CREB, cAMP response element binding protein; ERRα, estrogen-related receptor-α; FoxO, forkhead box O class of transcription factors; FoxO-P, phosphorylated FoxO; Glut-4, glucose transporter type 4; HDAC5, histone deacetylase 5; IGF-1, insulin-like growth factor 1; MEF2, myocyte enhancer factor 2; mTOR, mammalian target of rapamycin; Nrf1, Nrf2, and Nrf2α, nuclear respiratory factors 1, 2, and 2α; PGC-1α, peroxisome proliferator-activated receptor γ coactivator 1α; PI3K, phosphatidylinositol-3-kinase; Tn I, troponin I.
+(A, From Sandri M, et al.
+Insulin reduces the glucose threshold and increases the rate of glucose uptake by the heart.
+Cardiac utilization of lactate occurs in most circumstances; insulin does not affect its uptake by the myocardium.
+Under hypoxic conditions, glucose utilization is facilitated by an increase in the rate of transport across the myocardial cell wall.
+The physical demands imposed by the developing cardiovascular system, together with increased levels of soluble factors (e.g., growth hormone, insulin-like growth factor-1), account for physiological hypertrophy by which left ventricular mass more than doubles during the period from birth to early adulthood.
+The consequent reduction in total peripheral resistance increases cardiac output, as explained in
+
+Insulin has a positive inotropic effect on the heart.
+The effect of insulin is evident even when hypoglycemia is prevented by glucose infusions and when β-adrenergic receptors are
+
+CHAPTER 18 Regulation of the Heart and Vasculature blocked.
+Indeed, the positive inotropic effect of insulin is potentiated by β-adrenergic receptor antagonists.
+The enhanced contractility cannot be explained satisfactorily by the concomitant augmentation of glucose transport into myocardial cells.
+Certain hormones—such as epinephrine, adrenocortical steroids, thyroid hormones, insulin, glucagon, and anterior pituitary hormones—regulate myocardial performance.
+Additionally there are glandular organs attached to the tube via ducts through which secretions empty into the gut lumen—for example, the salivary glands and pancreas.
+The major structures along the GI tract have many functions.
+Thus the GI tract has to communicate with associated organs such as the pancreas.
+Finally, because the GI tract is essentially a long tube, there have to be mechanisms by which events occurring in the proximal portion of the GI tract are signaled to the more distal parts, and vice versa.
+Hormones released from the GI tract have effects on cells located in other regions of the GI tract and also on glandular structures associated with the GI tract, such as the pancreas.
+For example, cholecystokinin, which is released from the duodenum in response to dietary protein and lipid, acts locally on nerve terminals in a paracrine fashion and also affects the pancreas.
+Glucagon-likepeptide1(GLP-1)isaregulatorypeptidereleasedfromEECscellsinthegutwallinresponsetothepresenceofluminalcarbohydrateandlipids.GLP-1arisesfromdifferentialprocessingoftheglucagongene,thesamegenethatisexpressedinthepancreasandthatgivesrisetoglucagon.GLP-1isinvolvedinregulationofthebloodglucoselevelviastimulationofinsulinsecretionandalsoinsulinbiosynthesis.AgonistsoftheGLP-1receptorimproveinsulinsensitivityindiabeticanimalmodelsandhumansubjects.AdministrationofGLP-1alsoreducesappetiteandfoodintakeanddelaysgastricemptying,responsesthatmaycontributetoimprovingglucosetolerance.Long-actingagonistsfortheGLP-1receptor(e.g.,exenatide)havebeenapprovedforthetreatmentoftype2diabetes.
+Neural regulation of the GI tract is surprisingly complex.
+The gut is innervated by two sets of nerves, the extrinsic and intrinsic nervous systems.
+The extrinsic nervous system is defined as nerves that innervate the gut, with cell bodies located outside the gut wall; these extrinsic nerves are part of the autonomic nervous system (ANS).
+The intrinsic nervous system, also referred to as the enteric nervous system, has cell bodies that are contained within the wall of the gut (submucosal and myenteric plexuses).
+Some GI functions are highly dependent on the extrinsic nervous system, yet others can take place independently of the extrinsic nervous system and are mediated entirely by the ENS.
+However, extrinsic nerves can often modulate intrinsic nervous system function (
+
+Fig.
+27.6 •Fig.
+27.6 HierarchicalneuralcontrolofGIfunction.StimulitotheGItractfromameal(e.g.,chemical,mechanical,osmotic)willactivateboththeintrinsicandextrinsicsensory(afferent)pathways,whichinturnwillactivatetheextrinsicandintrinsicneuralreflexpathways.
+Extrinsic neural innervation to the gut is via the two major subdivisions of the ANS, namely, parasympathetic and sympathetic innervation (
+
+Fig.
+27.7 ).
+Parasympathetic innervation to the gut is via the vagus and pelvic nerves.
+The vagus nerve, the 10th cranial nerve, innervates the esophagus, stomach, gallbladder, pancreas, first part of the intestine, cecum, and the proximal part of the colon.
+Increased parasympathetic outflow enhances salivary secretion, gastric acid secretion, pancreatic enzyme secretion, gallbladder contraction, and relaxation of the sphincter of Oddi (the sphincter between the common bile duct and duodenum).
+All these responses enhance the ability of the GI tract to receive and digest the incoming food.
+The salivary response is mediated via the ninth cranial nerve; the remaining responses are mediated via the vagus nerve.
+Many of the features of the oral phase are indistinguishable from the cephalic phase.
+The only difference is that food is in contact with the surface of the GI tract.
+Thus there are additional stimuli generated from the mouth, both mechanical and chemical (taste).
+However, many of
+
+CHAPTER 28 The Cephalic, Oral, and Esophageal Phases of the Integrated Response to a Meal the responses initiated by the presence of food in the oral cavity are identical to those initiated in the cephalic phase, because the efferent pathway is the same.
+The responses specifically initiated in the mouth, which consist mainly of the stimulation of salivary secretion, will be discussed next.
+The mouth is important for the mechanical disruption of food and for initiation of digestion.
+Chewing subdivides and mixes the food with the enzymes salivary amylase and lingual lipase and with the glycoprotein mucin, which lubricates food for chewing and swallowing.
+Minimal absorption occurs in the mouth, although alcohol and some drugs are absorbed from the oral cavity, and this can be clinically important.
+However, as with the cephalic phase, it is important to realize that stimulation of the oral cavity initiates responses in the more distal GI tract, including increased gastric acid secretion, increased pancreatic enzyme secretion, gallbladder contraction, and relaxation of the sphincter of Oddi, mediated via the efferent vagal pathway.
+Properties of Secretion
+
+Secretions in the GI tract come from glands associated with the tract (salivary glands, pancreas, and liver), from glands formed by the gut wall itself (e.g., submucosal glands in esophagus and duodenum), and from the intestinal mucosa itself.
+The exact nature of the secretory products can vary tremendously, depending on the function of that region of the GI tract.
+However, these secretions have several characteristics in common.
+Secretions from the GI tract and associated glands include water, electrolytes, protein, and humoral agents.
+Water is essential for generating an aqueous environment for efficient enzyme action.
+Secretion of electrolytes is important for generation of osmotic gradients to drive the movement of water.
+Digestive enzymes in secreted fluid catalyze the breakdown of macronutrients in ingested food.
+Moreover, many additional proteins secreted along the GI tract have specialized functions, some of which are fairly well understood, such as those of mucin and immunoglobulins, and others that are only just beginning to be understood, such as those of trefoil peptides.
+Secretion is initiated by multiple signals associated with the meal, including chemical, osmotic, and mechanical components.
+Secretion is elicited by the action of specific effector substances called secretagogues acting on secretory cells.
+There are three kinds of ducts in the gland that transport secretions from the acinus to the opening in the mouth and also modify the secretion: intercalated ducts drain acinar fluid into larger •BOX 28.1FunctionsofSalivaandChewing
+
+Disruption of food to produce smaller particles Formation of a bolus for swallowing Initiation of starch and lipid digestion Facilitation of taste Production of intraluminal stimuli in the stomach Regulation of food intake and ingestive behavior Cleansing of the mouth and selective antibacterial action Neutralization of refluxed gastric contents Mucosal growth and protection in the rest of the GI tract Aid in speech 522 SECTION6Berne & Levy Physiology • Fig.28.1General structure of tubuloalveolar secretory glands (e.g., salivary glands, pancreas) associ-ated with the digestive tract.
+Demilune of serous cells Serous cell Basement membrane Intercalated duct Mucous cell Salivary duct (secretory) ducts, the striated ducts, which then empty into even larger excretory ducts.
+In addition, a single large duct from each gland drains saliva to the mouth.
+The ductal cells lining the striated ducts, in particular, modify the ionic composition and osmolarity of saliva.
+Composition of Saliva
+
+The important properties of saliva are a large flow rate relative to the mass of gland, low osmolarity, high K+ concentration, and organic constituents, including enzymes (amylase, lipase), mucin, and growth factors.
+The latter are not important in the integrated response to a meal but are essential for long-term maintenance of the lining of the GI tract.
+The inorganic composition is entirely dependent on the stimulus and the rate of salivary flow.
+In humans, salivary secretion is always hypotonic.
+The major components are − , Ca++ , Mg++
+
+Na+ , K+ , HCO3 , and Cl− .
+Fluoride can be secreted in saliva, and fluoride secretion forms the basis of oral fluoride treatment for prevention of dental caries.
+The concentration of ions varies with the rate of secretion; the flow rate of salivary secretion is stimulated during the postprandial period.
+The primary secretion is produced by acinar cells in the secretory end pieces (or acini) and is modified by duct cells as saliva passes through the ducts.
+Although salivary amylase begins the process of digestion of carbohydrates, it is not required in healthy adults because of the excess of pancreatic amylase.
+Molecular mechanism of pancreatic and salivary gland fluid and HCO3 secretion.
+Physiol Rev.
+2012;92:39-74.
+Mittal RK.
+Motor Function of the Pharynx, Esophagus, and its Sphincters.
+San Rafael, CA: Morgan & Claypool Life Sciences; 2011.
+Upon completion of this chapter the student should be able to answer the following questions: 1.
+Pepsins may digest as much as 20% of the protein in a typical meal but are not required for digestion, because their function can be replaced by that of pancreatic proteases.
+When the pH of the duodenal lumen is neutralized, pepsins are inactivated by the neutral pH.
+What are the constituents and functions of pancreatic juice, and how is their secretion controlled?
+3.
+In addition there is further stimulation of pancreatic and biliary secretion and emptying of these secretions into the small intestine.
+Therefore the function of this region is highly regulated by feedback mechanisms that involve hormonal, paracrine, and neural pathways.
+The stimuli that regulate these processes are both mechanical and chemical and include distention of the intestinal wall and the presence of increased [H+], high osmolarity, and nutrients in the intestinal lumen.
+These stimuli result in a set of changes that represent the intestinal phase of the response to the meal: (1) increased pancreatic secretion, (2) increased gallbladder contraction, (3) relaxation of the sphincter of Oddi, (4) regulation of gastric emptying, (5) inhibition of gastric acid secretion, and (6) interruption of the migrating motor complex (MMC).
+The goal of this chapter is to discuss how such changes are brought about and how they result ultimately in assimilation of nutrients.
+Changes in small intestinal function that occur after the meal has passed through will also be addressed.
+This hormone is physiologically important, in addition to its role in neural pathways, in the regulation of gastric emptying, gallbladder contraction, relaxation of the sphincter of Oddi, and pancreatic secretion.
+Recent evidence suggests that CCK acts both directly (inhibits gastric emptying) and indirectly (stimulates vagal afferent fiber discharge to produce an indirect vagovagal reflex–mediated decrease in gastric emptying).
+How then can gastric emptying proceed in the face of these inhibitory pathways?
+Surgicaltreatmentofobesity,so-calledbariatricsurgery,canachievesubstantialandlastingweightlossandalsohelpameliorateassociatedhealthproblemssuchasinsulinresistance,hyperlipidemia,andelevatedbloodpressure.Initially,surgeryinvolvedjejunoileal bypass, theremovalofasubstantialpartoftheabsorptivesmallintestine,butthisprocedureisassociatedwithmalabsorptionandsubsequentundesirablesequelaesuchasdiarrhea.Avarietyofrevisedsurgicalapproachestoobesityhavebeendevised,includingRoux-en-Ygastricbypassandverticalsleevegastrectomy.Themechanismsbywhichtheseproceduresarethoughttobesuccessfullieinthesmallsizeoftheresidualgastricpouch,wherebymealsizeisdecreasedbecauseofearlysatiety,andabeneficialeffectofthebypassontheprofilesofGIhormones.Recentdataimplythateffectsofsurgeryonbileacidsandthemicrobiomemayalsocontributetobothweightlossandmetabolicbenefits.
+Most of the nutrients ingested by humans are in the chemical form of macromolecules.
+However, such molecules are too large to be assimilated across the epithelial cells that line the intestinal tract and must therefore be broken down into their smaller constituents by processes of chemical and enzymatic digestion.
+Secretions arising from the pancreas are quantitatively the largest contributors to enzymatic digestion of the meal.
+The pancreas also provides additional important secretory products that are vital for normal digestive function.
+Such products include substances that regulate the function or secretion (or both) of other pancreatic products, as well as water and bicarbonate ions.
+The latter are involved in neutralizing gastric acid so that the small intestinal lumen has a pH approaching 7.0.
+This is important because pancreatic enzymes are inactivated by high levels of acidity and also because neutralization of gastric acid reduces the likelihood that the small intestinal mucosa will be injured by such acid acting in combination with pepsin.
+Quantitatively the pancreas is the largest contributor to the supply of bicarbonate ions needed to neutralize the gastric acid load, although the biliary ductules and duodenal epithelial cells also contribute.
+As in the salivary glands, the pancreas has a structure that consists of ducts and acini.
+The pancreatic acinar cells line the blind ends of a branching ductular system that eventually empties into the main pancreatic duct and from there into the small intestine under control of the sphincter of Oddi.
+Also in common with salivary glands, a primary secretion arises in the acini, which is subsequently modified as it passes through the pancreatic ducts.
+In general the acinar cells supply the organic constituents of the pancreatic juice in a primary secretion whose ionic composition is comparable to that of plasma, whereas the ducts dilute and alkalinize the pancreatic juice while reabsorbing chloride ions (Fig.
+30.2 ).
+The major constituents of pancreatic juice, which amounts to approximately 1.5 L/day in adult humans, are listed in
+
+Box 30.1 .
+This list also outlines the functions of pancreatic secretory products.
+Many of the digestive enzymes produced by the pancreas, particularly the proteolytic enzymes, are produced as inactive precursor forms.
+Storage in these inactive forms is critically important in preventing the pancreas from digesting itself.
+Pancreatitis canresultwhenenzymessecretedbypancreaticacinarcellsbecomeproteolyticallyactivatedbeforetheyhavereachedtheirappropriatesiteofactioninthesmallintestinallumen.Indeed,pancreaticjuicecontainsavarietyoftrypsininhibitorstoreducetheriskofprematureactivation,becausetrypsinistheactivatorofotherpro-formsofenzymessecretedinpancreaticjuice.Asecondlevelofprotectionliesinthefactthattrypsincanbedegradedbyothertrypsinmolecules.Despitethesedefenses,someindividualsaresusceptibletohereditarypancreatitisthatoccursspontaneouslyintheabsenceofknownriskfactors.Insomeofthesepatientsthereisamutationintrypsinthatrendersitresistanttodegradationbyothertrypsinmolecules.Othersharbormutationsintrypsininhibitors,renderingtheinhibitorsinactive.Inanyevent,ifotherdefenseshavebeenbreachedandtrypsinbecomesactiveprematurely,aviciouscycleofenzymeactivationensuesandboutsofpancreatitisfollow.
+Characteristics and Control of Ductular Secretion
+
+In this section we consider how the pancreatic ductular cells contribute to the flow and composition of pancreatic juice in the postprandial period.
+The ducts of the pancreas can be considered the effector arm of a pH regulatory
+
+Lobules of acinar and ductal parenchyma
+
+Secretion of H2O and –
+
+Extralobular HCO3 in response to ductal system absorption of Cl˜ Cl˜
+
+Direction of fluid movement •Fig.
+30.2 Locationsofimportanttransportprocessesinvolvedintheelaborationofpancreaticjuice.AcinarfluidisisotonicandresemblesplasmainitsconcentrationsofNa+ ,K+ ,Cl− ,andHCO3− .SecretionofacinarfluidandtheproteinsitcontainsisstimulatedprimarilybyCCK.Thehormonesecretinstimulatessecretionofwaterandelectrolytesfromthecellsthatlinetheextralobularducts.Thesecretin-stimulatedsecretionisricherinHCO3− thantheacinarsecretionbecauseofCl−/HCO3− exchange.(AdaptedfromSwansonCH,SolomonAK.J Gen Physiol 1973;62:407.) system designed to respond to luminal acid in the small intestine and secrete just enough bicarbonate to restore pH to neutrality (
+
+Fig.
+30.3 ).
+This regulatory function also requires mechanisms to sense luminal pH and convey this information to the pancreas as well as other epithelia (e.g., biliary ductules and the duodenal epithelium itself) capable of secreting bicarbonate.
+Secretin increases cyclic adenosine monophosphate (cAMP) in the ductular cells and thereby opens cystic fibrosis transmembrane conductance regulator (CFTR) • BOX 30.1 Products of Pancreatic Acinar Cells
+
+Precursors of Proteases channels (Fig.
+30.4 ) and causes an outflow of Cl− into the duct lumen.
+This secondarily drives the activity of an adjacent antiporter that exchanges the chloride ions for bicarbonate.
+CFTR is also permeable to bicarbonate.
+Thus the bicarbonate secretory process is dependent on CFTR, which provides an explanation for the defects in pancreatic function seen in the disease cystic fibrosis, in which CFTR is mutated.
+The bicarbonate needed for this secretory process is derived from two sources.
+Some is taken up across the basolateral membrane of the ductular epithelial cells via the sodium-bicarbonate cotransporter type 1 (NBC-1) symporter.
+Recall that the process of gastric acid secretion results in an increase in circulating bicarbonate ions, which can serve as a source of bicarbonate to be secreted by the pancreas.
+However, bicarbonate can also be generated intracellularly via the activity of the enzyme carbonic anhydrase.
+The net effect is to move HCO3 − into the lumen and thereby increase the pH and volume of pancreatic juice.
+•Fig.
+30.4 Iontransportpathwaysinpancreaticductcells.CA,carbonicanhydrase;CFTR,cysticfibrosistransmembraneconductanceregulator;NBC-1,sodium/bicarbonatecotransporter(symporter)type1;NHE-1,sodium-hydrogenexchanger(antiporter)type1.NBC-1 NHE-1 Duct cell 2K˜Cl °HCO3 Duct lumen CFTR Na˜Na˜3Na˜2HCO3 H2CO3 CO2 ˜ H2O H2O ˜CO2 ˜H˜H2CO3 CA Cl °Na˜K˜H2O °2HCO3 °H˜˜ HCO3 °°HCO3°
+
+Characteristics and Control of Acinar Secretion
+
+In contrast to the pancreatic ductules, where secretin is the most important physiological agonist, CCK plays the predominant role at the level of the acinar cells.
+Thus it is important to understand how release of CCK is controlled during the small intestinal phase of the response to a meal.
+Cysticfibrosis(CF)isageneticdiseasethataffectsthefunctionofavarietyofepithelialorgans,includingthelung,intestine,biliarysystem,andpancreas.Previouslythediseasewasalmostuniformlyfatalduringadolescenceasaresultofsevererespiratoryinfections.However,improvedantibiotics,drugsthatimproveclearanceofmucusfromthelungs,correctionofpancreaticinsufficiencyandundernutrition,andrecentUSFoodandDrugAdministration(FDA)approvalofdrugssuchasivacaftor(Kalydeco)andlumacaftor/ivacaftor(Orkambi)nowextendlifeintothefifthdecadeorlaterinsomepatients.CFiscausedbyamutationinCFTR, whichinthegutimpairstheabilitytohydrateandalkalinizetheluminalcontents.IntheGIsystemspecifically,thiscanresultinintestinalobstruction,duodenalmucosalinjury,anddamagetotheliverandbiliarysystemaswellasthepancreas.InmanyCFpatientstheendocrinepancreasisdysfunctional,andtheymustbegivendigestiveenzymesupplementstomaintainadequatenutrientdigestion.Inotherpatientswithmildermutations,pancreatitismaydeveloplaterinlifeintheabsenceofotherclassicCFsymptoms,presumablybecauseofretentionofdigestiveenzymesinthepancreas.Ineithercase,improvedrecognitionandtreatmentofthepulmonarycomplicationsofCFmeanthatGIsymptomssuchasliverfailure,reducedbileflow,pancreatitis,obstruction,andmaldigestion/malabsorptionofnutrientsareacquiringincreasedimportanceasfacetsofthediseasethatmustbemanagedinadults,oftenbymultidisciplinaryteamsofphysiciansandotherhealthcareprofessionals.
+CCK is the product of I cells, which are also localized in the small intestinal epithelium.
+The second releasing factor, monitor peptide, is released by pancreatic acinar cells into pancreatic juice.
+Both CCK-releasing peptide and monitor peptide can also be released in response to neural input, which is particularly important in initiating pancreatic secretion during the cephalic and gastric phases, thereby preparing the system to digest the meal as soon as it enters the small intestine.
+What is the significance of these CCK-releasing factors?
+Their primary role is to match CCK release, as well as the resulting availability of pancreatic enzymes, to the need for these enzymes to digest the meal in the small intestinal lumen (
+
+Fig.
+30.5 ).
+Because the releasing factors are peptides, they will be subject to proteolytic degradation by enzymes such as pancreatic trypsin in exactly the same way as dietary protein.
+However, when dietary protein is ingested, it is present in much greater amounts in the lumen than the releasing factors and thus “competes” with the releasing factors for proteolytic degradation.
+CCK evokes secretion by pancreatic acinar cells in two ways.
+However, CCK also stimulates neural reflex pathways that impinge on the pancreas.
+Vagal afferent nerve endings in •Fig.
+30.6 Receptorsofthepancreaticacinarcellandregulationofsecretion.ThethickblackarrowindicatesthatCa++-dependentsignalingpathwaysplaythemostprominentrole.ACh,acetylcholine;CCK,cholecystokinin;GRP,gastrin-releasingpeptide;VIP,vasoactiveintestinalpolypeptide;M3,M3muscarinicreceptor;CCK-1;CCKreceptortype1.(RedrawnfromBarrettKE.Gastrointestinal Physiology.
+As described earlier for the effect of CCK on gastric emptying, binding of CCK activates a vagovagal reflex that can further enhance acinar cell secretion via activation of pancreatic enteric neurons and release of a series of neurotransmitters such as acetylcholine, gastrin-releasing peptide, and vasoactive intestinal polypeptide (VIP).
+The secretory products of pancreatic acinar cells are largely presynthesized and stored in granules that cluster toward the apical pole of acinar cells (
+
+Fig.
+30.6 ).
+The most potent stimuli of acinar cell secretion, including CCK, acetylcholine, and gastrin-releasing peptide (GRP), act by mobilizing intracellular Ca++ .
+Glycosylation of these hydrolases is believed to protect them to some extent from degradation by luminal pancreatic proteases.
+However, between meals the hydrolases are degraded and must therefore be resynthesized by the enterocyte to participate in digesting the next carbohydrate meal.
+Sucrase/isomaltase and glucoamylase are synthesized in quantities that are in excess of requirements, and assimilation of their products into the body is limited by the availability of specific membrane transporters for these monosaccharides (see
+
+Uptake of Carbohydrates).
+Lactase, in contrast, shows a developmental decline in expression after weaning.
+The relative paucity of lactase means that digestion of lactose, rather than uptake of the resulting products, is rate limiting for assimilation.
+If lactase levels fall below a certain threshold, the disease of lactose intolerance results.
+•Fig.
+30.8 Structureofamylopectinandtheactionofamylase.Thebluecirclesrepresentglucosemonomerslinkedbyα-1,4bonds.Theblackcirclesrepresentglucoseunitslinkedbyα-1,6bondsatthebranchpoints.
+Salivary amylase, however, is not essential for starch digestion, although it may assume greater importance in neonates or patients in whom the output of pancreatic enzymes is impaired by disease.
+Quantitatively the most significant contributor to the luminal digestion of starch is pancreatic amylase.
+Both enzymes hydrolyze internal α-1,4 bonds in both amylose and amylopectin, but not external bonds nor the α-1,6 bonds that form the branch points in the amylopectin molecule (see
+
+Fig.
+30.8 ).
+Thus digestion of starch by amylase is of necessity incomplete and results in short oligomers of glucose, including dimers (maltose) and trimers (maltotriose), as well as the simplest branching structures, which are called α-limit dextrins.
+Thus to allow absorption of its constituent monosaccharides, starch must also undergo brush border digestion.
+At the brush border, straight-chain glucose oligomers can be digested by the hydrolases glucoamylase, sucrase, or isomaltase (see
+
+Table 30.1 ).
+All yield free glucose monomers, which can then be absorbed by the mechanisms discussed later.
+For α-limit dextrins, on the other hand, isomaltase activity is critical because it is the only enzyme that can cleave α-1,6 bonds that make up the branch points as well as α-1,4 bonds.
+On moving into the small intestine, the partially digested protein encounters the proteases provided in pancreatic juice.
+Recall that these enzymes are secreted in inactive forms.
+How then are they activated to begin the process of protein digestion?
+In fact, activation of proteases is delayed until these enzymes are in the lumen by virtue of the localized presence of an activating enzyme, enterokinase, only on the brush border of small intestinal epithelial cells (
+
+Fig.
+30.12 ).
+Enterokinase cleaves trypsinogen to yield active trypsin.
+Trypsin in turn cleaves all the other protease precursors secreted by the pancreas, thereby resulting in a mixture of enzymes that can almost completely digest the vast majority of dietary proteins.
+Trypsin is an endopeptidase that cleaves proteins only at internal bonds within the peptide chain rather than releasing individual amino acids from the end of the chain.
+Trypsin is specific for cleavage at basic amino acids, and such cleavage results in a set of shorter peptides with a basic amino acid at their C-terminus.
+The two other pancreatic endopeptidases, chymotrypsin and elastase, have a similar mechanism of action but cleave at sites of neutral •Fig.
+30.12 Conversionoftheinactiveproenzymesofpancreaticjuicetoactiveenzymesbytheactionoftrypsin.Trypsinogeninpancre-aticjuiceisproteolyticallyconvertedtoactivetrypsinbyenterokinaseexpressedonthesurfaceofepithelialcellsoftheduodenumandjejunum.Trypsinthenactivatestheotherproenzymesasshown.
+amino acids.
+The peptides that result from endopeptidase activity are then acted on by pancreatic ectopeptidases.
+These enzymes cleave single amino acids from the end of a peptide chain, and those present in pancreatic juice are specific for either neutral (carboxypeptidase A) or basic (carboxypeptidase B) amino acids situated at the C-terminus.
+Thus the products that result after digestion of a protein meal by gastric and pancreatic secretions include neutral and basic amino acids, as well as short peptides that have acidic amino acids at their C-termini and thus are resistant to carboxypeptidase A or
+
+B (Fig.
+30.13
+
+The final phase of protein digestion takes place at the brush border.
+Mature enterocytes express a variety of peptidases on their brush borders, including both amino-peptidases and carboxypeptidases that generate products suitable for uptake across the apical membrane (see
+
+Fig.
+30.11 ).
+However, it should be noted that even with the substantial complement of active proteolytic enzymes, some dietary peptides are either relatively or totally resistant to hydrolysis.
+In particular, peptides containing either proline or glycine are digested very slowly.
+Fortunately the intestine can take up short peptides in addition to single amino acids.
+The majority of peptides taken up into the enterocyte in their intact form are then subjected to a final stage of digestion in the cytosol of the enterocyte to liberate their constituent amino acids for use in the cell or elsewhere in the body (Fig.
+30.14 ).
+Indeed, gastric lipolysis is dispensable in healthy individuals because of the marked excess of pancreatic enzymes.
+Pancreatic juice contains three important lipolytic enzymes that are optimized for activity at neutral pH.
+The first of these is pancreatic lipase.
+However, lipase activity is sustained by an important cofactor, colipase, which is also supplied in pancreatic juice.
+Pancreatic juice also contains two additional enzymes that are important in fat digestion.
+The first of these is phospholipase A2, which hydrolyzes phospholipids such as those present in cell membranes.
+Furthermore, pancreatic juice contains a relatively nonspecific cholesterol esterase that can break down esters of cholesterol, as its name implies, as well as esters of fat-soluble vitamins and even triglycerides.
+Digestion and absorption in the small intestine are aided by two digestive juices derived from the pancreas (pancreatic juice) and liver (bile).
+Pancreatic secretions arise from the acini and contain various proteins capable of digesting the meal or acting as important cofactors.
+The secretion is diluted and alkalinized as it passes through the pancreatic ducts.
+5.
+Cell physiology of the pancreatic ducts.
+In: Johnson LR, ed.
+Physiology of the GI Tract.
+5th ed.
+Waltham, MA: Academic Press; 2012.
+Barrett KE, Keely SJ.
+Regulation of pancreatic secretion.
+In: Johnson LR, ed.
+Physiology of the GI Tract.
+5th ed.
+Waltham, MA: Academic Press; 2012.
+Wright EM, Sala-Rabanal M, Loo DDF, Hirayama BA.
+Sugar absorption.
+In: Johnson LR, ed.
+Physiology of the GI Tract.
+5th ed.
+Waltham, MA: Academic Press; 2012.
+Upon completion of this chapter the student should be able to answer the following questions: 1.
+They convert bilirubin into urobilinogen (see ) and salvage nutrients that are resistant to pancreatic and brush border hydrolases, such as dietary fiber.
+Regulation of Plasma [K+]
+
+Several hormones, including epinephrine, insulin, and aldosterone, increase uptake of K+ into skeletal muscle, liver, bone, and red blood cells (Box 36.1
+
+Fig.
+36.3 ) by stimulating Na+,K+-ATPase, the 1Na+/1K+/2Cl− symporter, and the Na+/Cl− symporter in these cells.
+Acute stimulation of K+ uptake (i.e., within minutes) is mediated by increased activity of existing Na+,K+-ATPase, 1Na+/1K+/2Cl− , and Na+/Cl− transporters, whereas a chronic increase in K+ uptake (i.e., within hours to days) is mediated by an increase in the quantity of Na+,K+-ATPase.
+The rise in plasma [K+] that follows K+ absorption by the GI tract stimulates secretion of insulin from the pancreas, release of aldosterone from the adrenal cortex, and secretion of epinephrine from the adrenal medulla (see
+
+Fig.
+36.3 ).
+Whereas insulin and epinephrine act within a few minutes, aldosterone requires about an hour to stimulate uptake of K+ into cells.
+Insulin also stimulates uptake of K+ into cells.
+The importance of insulin is illustrated by two observations.
+First, the rise in plasma [K+] after a K+-rich meal is greater in patients with diabetes mellitus (i.e., insulin deficiency) than in healthy people.
+Second, insulin (and glucose to prevent insulin-induced hypoglycemia) can be infused to correct hyperkalemia.
+Insulin is the most important hormone that shifts K+ into cells after ingestion of K+ in a meal.
+In patients with chronic kidney disease, although insulin-stimulated glucose uptake into cells is impaired, insulin stimulation of K+ uptake into cells is normal.
+• Fig.
+36.3 Overview of K+homeostasis.
+An increase in plasma insulin, epinephrine, or aldosterone stimulates movement of K+into cells and decreases plasma [K+], whereas a fall in plasma concentration of these hormones has the opposite effect and increases plasma [K+].
+Diet 100 mEq of K+/day Feces 5–10 mEq of K+/day Urine 90–95 mEq of K+/day Intestinal absorption 90 mEq of K+/day Extracellular fluid 65 mEq of K+ Tissue stores 3435 mEq of K+ Insulin Epinephrine Aldosterone Plasma [K+] AVP Aldosterone
+
+Aldosterone, like catecholamines and insulin, also promotes uptake of K+ into cells.
+A rise in aldosterone levels (e.g., primary aldosteronism) causes hypokalemia, whereas a fall in aldosterone levels (e.g., Addison’s disease) causes hyperkalemia.
+As discussed later and as illustrated in
+
+Fig.
+Second, organic anions may stimulate insulin secretion, which moves K+ into cells.
+This movement may counteract the direct effect of the acidosis, which moves K+ out of cells.
+In patients with diabetes mellitus who do not take insulin, plasma [K+] is often elevated, in part because of the lack of insulin and in part because of the increase in plasma [glucose] (i.e., from a normal value of ≈ 100 mg/ dL to as high as ≈ 1200 mg/dL in some cases), which increases plasma osmolality.
+Hypoosmolality has the opposite action.
+However, vigorous exercise can lead to life-threatening hyperkalemia in individuals (1) who have endocrine disorders that affect release of insulin, epinephrine (a β-adrenergic agonist), or aldosterone; (2) whose ability to excrete K+ is impaired (e.g., renal failure); or (3) who take certain medications, such as β1-adrenergic blockers.
+The extent to which these pathophysiological states alter plasma [K+] depends on the integrity of the homeostatic mechanisms that regulate plasma [K+] (e.g., secretion of epinephrine, insulin, and aldosterone).
+Less common causes of hyperkalemia occur in people with deficiencies in insulin, epinephrine, and aldosterone secretion or in people with metabolic acidosis caused by inorganic acids.
+K+ homeostasis is maintained by the kidneys, which adjust K+ excretion to match dietary K+ intake, and by the hormones insulin, epinephrine, and aldosterone, which regulate the distribution of K+ between the ICF and ECF compartments.
+When tissue perfusion is adequate, O2 is available to tissues, and insulin is present at normal levels, carbohydrates and fats are metabolized to CO2 and H2O.
+On a daily basis, 15 to 20 moles of CO2 are generated through this process.
+Wheninsulinlevelsarenormal,carbohydratesandfatsarecompletelymetabolizedtoCO2+ H2O.However,ifinsulinlevelsareabnormallylow(e.g.,diabetesmellitus),cellularmetabolismleadstoproductionofseveralorganicketoacids(e.g.,β-hydroxybutyricacidandacetoaceticacidfromfattyacids).
+IntheabsenceofadequatelevelsofO2(hypoxia),anaerobicmetabolismbycellscanalsoleadtoproductionoforganicacids(e.g.,lacticacid)ratherthanCO2+ H2O.Thisfrequentlyoccursinnormalindividualsduringvigorousexercise.Poortissueperfusion,suchasoccurswithreducedcardiacoutput,canalsoleadtoanaerobicmetabolismbycellsandthustoacidosis.IntheseconditionstheorganicacidsaccumulateandthepHofbodyfluidsdecreases(acidosis).Treatment(e.g.,administrationofinsulininthecaseofdiabetes)orimproveddeliveryofadequatelevelsofO2totissues(e.g.,inthecaseofpoortissueperfusion)resultsinthemetabolismoftheseorganicacidstoCO2+ H2O,whichconsumesH+ andtherebyhelpscorrecttheacid-basedisorder.
+Nonvolatile acids do not circulate throughout the body but are immediately neutralized by the HCO3 − in ECF.
+Equation 37.5
+
+Equation 37.6
+
+This neutralization process yields the Na+ salts of the strong acids and removes HCO3 − from the ECF.
+Thus HCO3 − minimizes the effect of these strong acids on the pH of ECF.
+As noted previously, ECF contains approximately 350 mEq of HCO3 − .
+If this HCO3 − were not replenished, the daily production of nonvolatile acids (≈70 mEq/day) would deplete the ECF of HCO3 − within 5 days.
+37.5 ExamplesofcellularH+ andHCO3− sensors.ATP,adenosinetriphosphate;cAMP,cyclicadenosinemonophosphate;GPCR,Gprotein–coupledreceptor;IRR,insulinreceptor–relatedreceptor;Pyk2,nonreceptortyrosinekinase;sAC,solubleadenylylcyclase.(Adaptedfrom:LevinLR,BuckJ.Annu Rev Physiol 2015;77:347.)
+
+Fig.37.5 ).Forexample,aGprotein–coupledH+ receptor(GPCR–GPR4)hasbeenlocalizedtothecollectingduct.ActivationofthisreceptorbyanincreaseinECF[H+]stimulatesH+ secretion.Alsointhecollectingduct,HCO3−-secretingintercalatedcells(B-orβ-ICs)expressabasolateralinsulin-relatedreceptor(IRR)thatisatyrosinekinase.ItisactivatedbyanincreaseinECF[HCO3−]andstimulatesHCO3− secretionbythecell.Asolubleadenylylcyclase(sAC)regulatedbyintracellularHCO3− appearstoalsoplayarollinregulatingcollectingductH+ secretion.Intheproximaltubule,basolateralmembranereceptortyrosinekinases(ErbB1andErbB2)sensechangesinECFPCO2.ActivationofthesereceptorsbyanincreaseinPCO2resultsingenerationofangiotensinII,whichactingfromthelumenviaAT-1Areceptors,stimulatesH+ secretion/HCO3− reabsorption.Alsointheproximaltubule,thenonreceptortyrosinekinase(Pyk2)sensesintracellular[H+].Whenitisactivatedbyanincreaseinintracellular[H+],H+ secretion/HCO3− reabsorptionisstimulated.Finally,thegatingofseveralionchannels(e.g.,therenaloutermedullaryK+ channel[ROMK])iseffectedbychangesineitherECForICFpH.Thesetoohavethepotentialtoserveascellularacid-basesensors.
+38.1
+
+Endocrine tissues of the pancreas Parathyroid glands
+
+Pituitary gland (in association with hypothalamic nuclei)
+
+Gonads (testes or ovaries) These endocrine glands synthesize and secrete bioactive hormones and, with the exception of gonads, which perform both endocrine and gametogenic functions, are dedicated to hormone production (
+
+Table 38.1 ).
+These include cells within the heart that produce atrial natriuretic peptide, liver cells that produce insulin-like growth factor type 1 (IGF-1), cells within the kidney that produce erythropoietin, and numerous cell types within the gastrointestinal tract that produce gastrointestinal hormones.
+The response-driven feedback loop is observed in endocrine glands that control blood glucose levels (pancreatic islet cells), blood Ca++ and Pi levels (parathyroid glands, kidneys), blood osmolarity and volume (hypothalamus/posterior pituitary gland), and blood Na+ , K+ , and H+ levels (zona glomerulosa of the adrenal cortex and atrial cells).
+In the response-driven configuration, secretion of a hormone is stimulated or inhibited by a change in the level of a specific extracellular parameter (e.g., an increase in blood glucose level stimulates insulin secretion).
+The change in the parameter (decreased blood glucose level) then inhibits further secretion of the hormone (i.e., insulin secretion drops as blood glucose level falls).
+Theseenzymesareexpressedinacell-specificmanner.Forexample,insulin-producingcells(betacells)ofthepancreaticisletsexpressbothPC1andPC2.Insulinisproducedaspreproinsulin,cleavedtoproinsulinintheendoplasmicreticulum,andpackagedinsecretoryvesiclesasproinsulin.Whileinthesecretoryvesicle,aportionofthecenterofthesinglechain(connectingpeptide)iscleavedsequentiallybyPC1andPC2.Thematuresecretoryvesiclecontainsandsecretesequimolaramountsofinsulinandconnectingpeptide.Sometimesprohormonescontainthesequenceofmultiplehormones.Forexample,theproteinproopiomelanocortin(POMC)containstheaminoacidsequencesofadrenocorticotropichormone(ACTH)andmelanocyte-stimulatinghormones(MSHs).PituitarycellsexpressonlyPC1andreleaseonlyACTHasabioactivepeptide.Incontrast,certainneuronalcelltypesandkeratinocytesexpressbothPC1andPC2andcanproduceMSHs.Therearealsoprohormones,calledpolyproteins, thatcontainmultiplecopiesofthesamebioactivepeptide.Forexample,thesequenceforthyrotropin-releasinghormoneisreiteratedsixtimeswithintheprepro–thyrotropin-releasinghormonesequence.RaremutationsinPC1havebeenidentifiedinhumansandareassociatedwithextremeobesityinchildhood,defectsinglucosehomeostasis,lowglucocorticoidlevels,lossofmenstrualcyclesandhypogonadism,andproblemsingastrointestinalfunction.
+For example, binding of insulin to its receptor activates three separate signaling pathways.
+Even in fairly simple pathways (e.g., glucagon activation of adenylate cyclase), divergent downstream events allow the regulation of multiple functions (e.g., post-translational activation of glycogen phosphorylase and increased phosphoenolpyruvate carboxykinase gene transcription).
+4.
+Antagonism by constitutive and regulated negative feedback reactions.
+The endocrine system is composed of the endocrine tissue of the pancreas, the parathyroid glands, the pituitary gland, the thyroid gland, the adrenal glands, and the gonads (testes or ovaries).
+3.
+Integrate the structure, synthesis, and secretion of insulin with circulating fuel levels, especially glucose.
+3.
+Utilize the different signaling pathways regulated by insulin to link insulin to itscellular effects at the molecular level.
+4.
+Integrate the structure, synthesis, and secretion of glucagon with the levels of circulating fuels, insulin, and catecholamines.
+5.
+Map out and integrate the actions of insulin on the utilization and storage of glucose, free fatty acids (FFAs), and amino acids (AAs) by hepatocytes, skeletal muscle, and adipocytes during the digestive phase.
+6.
+Link several pathologies related to metabolism, especially those caused by the absolute or relative absence of insulin and by obesity.
+Continual Energy Supply and Demand: The Challenge
+
+There are an estimated 40 trillion cells in the human body, not including the approximately 40 trillion nonhuman cells that comprise the human microbiome.
+All these cells must continually perform work to stay alive.
+This work includes maintenance of cellular composition and structural integrity, along with the integrated synthesis and breakdown (i.e., turnover) of macromolecules and organelles.
+Key features with respect to metabolism of these three cell types are listed in
+
+Table 39.1 3, Insulin and the counterregulatory hormones.
+Metabolism during the digestive phase is orchestrated almost entirely by insulin.
+During the fasting phase, insulin drops to low levels, and this alone allows for some of the metabolic adaptions associated with fasting.
+In addition, glucagon and catecholamines (epinephrine, norepinephrine) stimulate metabolic pathways that integrate the body’s response to an absence of ingested and absorbed fuels.
+These hormones are referred to as counterregulatory hormones based on their opposition to insulin.
+Insulin (discussed in detail later) regulates essentially every aspect of metabolism during the digestive phase.
+Glucose is the primary fuel used for energy (i.e., ATP production) during the digestive phase (
+
+Fig.
+39.3A ).
+Glucose is considered a universal fuel in that most cells can perform the following: 1.
+2.
+“trap” and “activate” imported glucose by converting glucose into glucose-6-phosphate (G6P) through the activity of one or more hexokinases.
+G6P cannot pass through GLUT transporters (“trapping”) and is now a substrate for several enzymatic pathways (“activation”).
+3.
+metabolize G6P to pyruvate via the glycolytic pathway, which yields a small amount of ATP without requiring mitochondria or O2.
+Cells without mitochondria ferment pyruvate to lactate and export lactate as waste.
+Most cells import pyruvate into mitochondria, convert it to acetyl CoA by pyruvate dehydrogenase, and then condense acetyl CoA with oxaloacetate to form citrate.
+Citrate is cycled through the tricarboxylic acid (TCA) cycle back to oxaloacetate.
+This metabolism of pyruvate through the TCA cycle releases CO2 as waste and generates guanosine triphosphate (GTP) along with flavin adenine dinucleotide hydride (FADH2) and nicotine adenine dinucleotide hydride (NADH).
+FADH2 and NADH are used by the electron transport system and oxidative phosphorylation to ultimately generate relatively large amounts of ATP through a process that is absolutely dependent on O2.
+Insulin stimulates glycolysis and entry of pyruvate (end product of glycolysis) into the TCA cycle and oxidative phosphorylation for ATP production in hepatocytes, skeletal myocytes, and adipocytes (see
+
+Table 39.1).
+Hepatocytes express the GLUT2 isoform of the glucose transporter, which is not regulated by insulin for its insertion into the cell membrane.
+Insulin induces translocation of GLUT4 to the cell membrane, where it can function as an active glucose transporter (G4-m in
+
+Fig.
+39.3A).
+After its phosphorylation to G6P by glucokinase, hepatocytes convert some of the imported glucose into the storage form, glycogen, during the digestive phase (see
+
+Fig.
+39.3A ).
+As discussed later for insulin signaling, an excessive accumulation of intrahepatic TG (i.e., fatty liver, hepatic steatosis) can result in insulin resistance.
+During the digestive phase, AAs are used in multiple anabolic pathways to regenerate degraded molecules, including other AAs, proteins, nucleotides and nucleic acids, glutathione, and complex lipids.
+FFAs represent the most efficient fuel type in terms of ATP molecules made per carbon of fuel.
+However, utilization of FFAs competes effectively with glucose utilization in the mitochondria.
+High FFA levels during the digestive phase would promote a greater magnitude and duration of the glucose surge, thereby contributing to hyperglycemia.
+Thus most of the FFAs in an average meal are prevented from entering the circulation by their reesterification into TG and packaging into chylomicrons within the intestinal enterocyte.
+In the presence of low glucose, insulin levels fall, and that removes the inhibition by insulin of the secretion of another pancreatic hormone, glucagon.
+Thus diminished blood glucose causes a rise in the circulating glucagon-to-insulin ratio.
+Hepatocytes are the primary target organ of glucagon, which directly drives glyco genolysis, gluconeogenesis, FFA oxidation, and ketogenesis by the hepatocyte (
+
+Fig.
+39.5B).
+from sympathetic innervation and epinephrine from the ) can reinforce the actions of glucagon.
+Adipocytes also express the glucagon receptor, as well as the β2-and β3-adrenergic receptors that respond to catecholamines in response to hypoglycemia, exertion, or certain stresses.
+Finally, it is important to understand that the pathways upregulated during the fasting phase are opposed by insulin-dependent pathways that are most active during the digestive phase (discussed later).
+Thus attenuation of insulin signaling also contributes to the ability of hepatocytes, skeletal myocytes, and adipocytes to display an integrated response to the metabolic challenges of the fasting phase.
+•Fig.
+39.5 TheisletsofLangerhans(endocrinepancreas)fromrat.A, Pancreashistologyshowingexocrineaciniwheredigestiveenzymesareproducedtobedeliveredtotheduodenumviathepancreaticduct,andanendocrineisletwhereinsulinandglucagonareproducedanddeliveredtothecirculationuponuptakebyarichcapillarybed.B, Stainingofendocrineisletforinsulinwithinbetacells;thesearethemostnumerouscelltypeandareprimarilylocatedcentrallywithintheislet.C, Stainingofendocrineisletforglucagonwithalphacells;thesearemuchlessnumerousthanbetacellsandareprimarilylocatedalongtheperipheryoftheislet.
+•Fig.
+39.6 ProinsulinisprocessedbyprohormoneconvertasesintoamatureinsulinmoleculewithtwopeptidestrandslinkedbyH-bondsandaCpeptide.Botharesecretedinequimolarratios.(FromWhiteBA,PorterfieldSP[eds].Endocrine and Reproductive Physiology.
+4thed.Philadelphia:Mosby/Elsevier;2013.)C peptide C peptide Insulin B B Converting enzymes Proinsulin “folded” S-S bonds formed Endoplasmic reticulum Golgi Secretory granule A A S S S S S S S S S S S S
+
+The islets of Langerhans constitute the endocrine pancreas (
+
+Fig.
+39.6 ).
+Approximately 1 million islets making up about 1% to 2% of the pancreatic mass are spread throughout the exocrine pancreas (see ).
+Beta cells make up about three-fourths of the cells of the islets and produce the hormone insulin (see
+
+Fig.
+39.5B ).
+Alpha cells account for about 10% of islet cells and secrete glucagon (see
+
+Fig.
+39.5C ).
+Blood flow to the islets is somewhat autonomous from blood flow to the surrounding exocrine pancreatic tissue.
+Consequently the first cells affected by circulating insulin are the alpha cells, in which insulin inhibits glucagon secretion.
+Insulin is the primary anabolic hormone that dominates regulation of metabolism during the digestive phase.
+Insulin is a protein hormone that belongs to the gene family that includes insulinlike growth factors I and II (IGF-I, IGF-II) and relaxin.
+The insulin gene encodes preproinsulin.
+Insulin is synthesized as preproinsulin, which is converted to proinsulin as the hormone enters the endoplasmic reticulum.
+Proinsulin is packaged in the
+
+CHAPTER 39 Hormonal Regulation of Energy Metabolism 705 4 (-) ATP of cell membrane • Fig.
+39.7 Glucose is the primary stimulus of insulin secretion and is enhanced by sulfonylurea drugs as well as GLP-1 analogues/DPP-4 inhibitors.
+See text for explanation of numbered steps in glucose-stimulated insulin secretion (GSIS).
+Golgi apparatus into membrane-bound secretory granules.
+Proinsulin contains the AA sequence of insulin plus the C (connecting) peptide.
+The proteases that cleave proinsulin (proprotein convertases) are packaged with proinsulin within secretory vesicles.
+Insulin is stored in secretory granules in zinc-bound crystals.
+On stimulation, the granule’s contents are released to the outside of the cell by exocytosis.
+Equimolar amounts of mature insulin and C peptide are released, along with small amounts of proinsulin.
+C peptide has no known biological activity but is useful in assessing endogenous insulin production.
+C peptide is more stable in blood than insulin (making it easier to assay) and helps distinguish endogenous insulin production from injected insulin, insofar as the latter has been purified from C peptide.
+Insulin has a short half-life of about 5 minutes and is cleared rapidly from the circulation.
+It is degraded by insulin-degrading enzyme (IDE; also called insulinase) in the liver, kidney, and other tissues.
+Because insulin is secreted into the hepatic portal vein, it is exposed to liver IDE before it enters the peripheral circulation.
+About half the insulin is degraded before leaving the liver.
+Thus peripheral tissues are exposed to significantly less serum insulin concentrations than the liver.
+Recombinant human insulin and insulin analogues with different characteristics of speed of onset and duration of action and peak activity are now available.
+Serum insulin levels normally begin to rise within 10 minutes after ingestion of food and reach a peak in 30 to 45 minutes.
+The higher serum insulin level rapidly lowers blood glucose to baseline values.
+Glucose is the primary stimulus of insulin secretion (“steps” in glucose-stimulated insulin secretion described in the discussion that follows refer to
+
+Fig.
+39.8 ).
+Entry of glucose into beta cells is facilitated by the GLUT2 transporter (step 1).
+Once glucose enters the beta cell, it is phosphorylated to G6P by the low-affinity hexokinase glucokinase (step 2).
+Glucokinase is referred to as the “glucose sensor” of the beta cell because the rate of glucose entry is correlated to the rate of glucose phosphorylation, which in turn is directly related to insulin secretion.
+Metabolism of G6P through glycolysis, the TCA cycle, and oxidative phosphorylation by beta cells increases the intracellular ATP : ADP ratio (step 3) and closes an ATP-sensitive K+ channel (step 4).
+This results in depolarization of the beta cell membrane (step 5), which opens voltage-gated Ca++ channels (step 6).
+Increased intracellular [Ca++] activates microtubule-mediated exocytosis of insulin/proinsulincontaining secretory granules (step 7).
+Ingested glucose has a greater effect on insulin secretion than injected glucose.
+This GLP1R/Gs/adenylyl cyclase/protein kinase A (PKA) signaling pathway amplifies the intracellular effects of Ca++ on insulin secretion.
+GLP-1 is rapidly degraded in the circulation by dipeptidyl peptidase 4 (DPP-4).
+706 SECTION8Berne & Levy Physiology •Fig.
+39.8 Secondaryregulatorsofinsulinsecretion.Seetextforexplanationofabbreviations.Specific amino acids (Eating a meal) AA transporter ATP ˜CA2+ °cAMP ˛ CELL ˜cAMP M3R (Gq)ACh Parasympathetic innervation (Anticipating & ingesting a meal) Norepinephrine, epinephrine Sympathetic innervation adrenal medulla (Exercise, Hypoglycemia) ?
+˛2AR (Gs) ˛2AR Agonists ˙2AR (Gi) ˙2AR Agonists Insulin
+
+Fig.
+39.10 ).
+Insulin secretion is primarily dampened by sympathetic autonomic regulation through α2-adrenergic receptors.
+Binding of norepinephrine or epinephrine to α2-adrenergic receptors decreases cyclic adenosine mono-phosphate (cAMP), possibly by closing Ca++ channels (see
+
+Fig.
+39.6 ).
+Adrenergic inhibition of insulin serves to protect against hypoglycemia, especially during exercise.
+Beta cells also express Gs-coupled β2-adrenergic receptors that normally play a minor role in promoting insulin secretion.
+Note, however, that β-adrenergic receptor agonists oppose the actions of insulin on overall metabolism and may antagonize the actions of administered insulin in diabetics.
+Conversely, β-blockers (i.e., β-adrenergic receptor antagonists) may increase the severity of hypoglycemic episodes in patients receiving exogenous insulin.
+TheATP-sensitiveK+ channelisanoctamericproteincomplexthatcontainsfourATP-bindingsubunitscalledSUR subunits.
+Thesesubunitsareboundbysulfonylurea drugs, whichalsoclosetheK+ channelandarewidelyusedasoralhypoglycemicstotreathyperglycemiainpatientswithpartiallyimpairedbetacellfunction.Hypoglycemiaisasignificantsideeffectofsulfonylureadrugsifusedinexcessorincorrectlyincombinationwithotherdrugs,owingtoinappropriatelyhighreleaseofinsulin.
+BothDPP-4–resistant analogues of GLP-1 andinhibitors of DPP-4 arecurrentlyapprovedfortreatmentofpatientswithtype2DMwithsomebetacellfunction.Importantlythesedrugsarepermissive totheactionsofglucoseonthebetacellandthusonlyweaklyincreaseinsulinsecretionintheabsenceofglucose.ThusGLP-1analoguesinducehypoglycemiamuchlessfrequentlythansulfonylureadrugs.
+The insulin receptor (InsR) is a member of the receptor tyrosine kinase (RTK) gene family (see ).
+Most of the actions of insulin on metabolism involve activation of the protein kinase Akt, which in turn has pleiotropic actions on cell metabolism.
+The InsR is expressed on the cell membrane as a homodimer, with each monomer containing a tyrosine kinase
+
+B InsRec IRS protein Metabolic actions Anabolic actions of insulin • Utilization of glucose for ATP & anabolic pathways • Storage of FFAs as TG • Protein synthesis from AAs • Macromolecular synthesis (e.g., RNA, DNA, lipids) • Organelle formation • Cell proliferation/renewal Mitogenic actions Merabolic actions PIP2PIP3 RAS/ RAF MAPK/ ERK PI3K Akt
+
+GLUT 4 Translocation Glucose import Glycolysis, Glycogenesis, PDH, DNL Glucogenolysis Gluconeogensis FFA ˜ oxidation Ketogenesis Lipolysis Proteolysis autophagy Protein synthesis Gycolysis, PPP, DNL Gluconeo-genesis, VLDL export Protein phoshatases mTORC1 SREBP-1C FOX01 Akt •Fig.
+39.9 A,Structureofdimerizedinsulinreceptorincellmembrane.B,SimplifieddiagramoftheAktkinaseandMAPKpathwaysdownstreamoftheInsR.C,Summarizedactionsofinsulin/InsR-activatedAktkinase.
+Insulingeneexpressionandisletcellbiogenesisaredependentonseveraltranscriptionfactorsspecifictothepancreas,liver,andkidney.Thesetranscriptionfactorsincludehepatocyte nuclear factor 4α (HNF-4α), HNF-1α, insulin promoter factor 1 (IPF-1), HNF-1β, and neurogenic differentiation 1/beta cell E-box trans-activator 2 (NeuroD1/β2).
+Aheterozygousnullmutationofoneofthesefactorsresultsinprogressivelyinadequateproductionofinsulinandmaturity-onset diabetes of the young (MODY) beforetheageof 25.MODYischaracterizedbynonketotichyperglycemia,oftenasymptomatic,thatbeginsinchildhoodoradolescence.Inadditiontothefivetranscriptionfactors,mutationsinglucokinase alsogiverisetoMODY.
+•Fig.
+39.10 Divergentproteolyticcleavagepatternsoftheproglucagonmolecule.GLUC,glucagon;GLP,glucagon-likepeptide;GRPP,glucagon-relatedpolypeptide.
+domain on the cytosolic side (see
+
+Fig.
+39.10A ).
+Binding of insulin to the receptor induces cross-phosphorylation of the subunits.
+These phosphotyrosine residues are then bound by the insulin receptor substrate (IRS) proteins (i.e., IRS proteins are “recruited” to the InsR).
+The IRS proteins themselves are phosphorylated by the InsR on specific tyrosines, which then recruits phosphoinositide-3-kinase (PI3K) to the IRS protein bound to the InsR (see
+
+Fig.
+39.10B ).
+PI3K converts phosphoinositol-4,5-bisphosphate (PIP2) to phosphoinositol-3,4,5-trisphosphate (PIP3).
+PIP3 is an informational lipid that recruits proteins to the membrane.
+In this pathway, PIP3 recruits Akt protein kinase to the cell membrane where it becomes activated.
+This pleiotropic Akt protein kinase signaling pathway orchestrates the numerous metabolic actions of insulin in hepatocytes, skeletal muscle, and adipocytes, including (see
+
+Fig.
+39.10C 1.
+activation of protein phosphatases, which in turn regulate the activity of multiple metabolic enzymes in all insulin target cells; 3.
+activation of the protein complex mechanistic target of rapamycin complex 1 (mTORC1), which promotes protein synthesis and may inhibit proteosomal-mediated protein degradation in insulin target cells; 4.
+activation of the transcription factor sterol response element binding protein 1 (SREBP1).
+SREBP1 is especially important for insulin effects on the liver, where it orchestrates glycolysis and de novo lipogenesis (DNL) for production of phospholipids, FAs, and TGs from excessive ingested glucose and fructose.
+InsR/Akt signaling stimulates SREBP1 directly as well as indirectly through activation of mTORC1, which also activates SREBP1.
+SREBP1 also induces the enzyme that catalyzes the first reaction in the oxidative arm of the pentose phosphate pathway (PPP).
+This reaction generates the coenzyme NADPH, which is required for DNL.
+5.
+inactivation of the transcription factor FOXO1.
+In the absence of insulin/Akt signaling, FOXO1 induces expression of genes encoding
+
+VLDL assembly and export.
+All these actions of Akt will be discussed in more detail later.
+The InsR also promotes proliferation/renewal of some target cells through the Ras/Raf/mitogen-activated protein kinase (MAPK) pathway (see
+
+Fig.
+39.10B ).
+The MAPK pathway also participates in some metabolic regulation.
+The insulin-glucagon ratio determines the net effect of metabolic pathways on blood glucose.
+Insulin inhibits glucagon secretion, so low blood glucose has an
+
+CHAPTER 39 Hormonal Regulation of Energy Metabolism 709 indirect effect on glucagon secretion through removal of ˜ Cell Insulin inhibition by insulin (
+
+Fig.
+39.12 ).
+Some recent evidence also indicates that low glucose has a direct effect on alpha (+) cells to increase glucagon secretion.
+Circulating catecholamines, which inhibit secretion of glucose insulin via α2-adrenergic receptors, stimulate secretion of glucagon via β2-adrenergic receptors (see
+
+Fig.
+39.12 (If low) Serum AAs promote secretion of glucagon.
+This means a glucose protein meal will increase postprandial levels of both insulin and glucagon (which protects against hypoglycemia), whereas a carbohydrate meal stimulates only insulin.
+Catecholamines: Epinephrine  (–) and Norepinephrine
+
+The other major counterregulatory factors are the catechol- amines epinephrine and norepinephrine.
+39.11 Integrated regulation of blood glucose by insulin and sensed by neurons in the CNS, which initiate an integrated the counterregulatory factors glucagon and catecholamines (norepinephrine, epinephrine).
+Fructose-1,6-bisP OA Acetyl CoA • Fig.
+39.12 Metabolic pathways in hepatocytes during digestive (“D” numbers) and fasting (“F” numbers) phases.
+Reactions/pathways: 1D, glucokinase; 1F; G6Pase; 2D, glycogen synthesis; 2F, glycogenolysis; 3D, phosphofructokinase 1; 3F, fructose-1,6-bisphosphatase; 4D, glucose-6-phosphate dehydrogenase; 5D, pyruvate kinase; 6D, pyruvate dehydrogenase; 6F, pyruvate carboxylase; 7F, phosphoenolpyruvate carboxykinase; 8D, ATP-citrate lyase; 9D, acetyl CoA carboxylase; 9F, malonyl CoA decarboxylase; 10D fatty acid synthase; 11D, glycerol phosphate/fatty acyl CoA transferase and other enzymes involved in esterification and formation of TG; 12D, inhibition by malonyl CoA (Mal CoA) of fatty acyl CoA transporter, carnitine/palmitoyl transporter 1 (CPT1) on outer mitochondrial membrane; 13F, movement of fatty acyl CoA into mitochondrion through CPT1 and  beta-oxidation to acetyl CoA.
+sympathetic response through the hypothalamus.
+Fasting Phases
+
+Some of the key metabolic steps regulated by insulin and glucagon (and catecholamines) in the liver are as follows (refer to
+
+Fig.
+39.13 for numbered reactions; D denotes digestive phase, F denotes fasting phase): 1.
+Trapping vs.
+releasing intracellular glucose.
+Although glucose enters hepatocytes through insulin-independent GLUT2 transporters, insulin increases hepatic retention and utilization of glucose by increasing expression of glucokinase (reaction 1D).
+Insulin increases glucokinase gene expression through increased expression and activation of the transcription factor sterol regulatory element–binding protein 1C (SREBP1C), which acts as a “master switch” in the fed state to coordinately increase levels of several enzymes involved in glucose utilization and TG synthesis.
+Hepatocytes also express the enzyme G6Pase (reaction 1F), which converts G6P back to glucose, which can then exit the hepatocyte via the GLUT2 transporter.
+Insulin prevents the futile cycle of glucose phosphorylation-dephosphorylation by repressing gene expression of the enzyme G6Pase.
+The transcription factor FOXO1 stimulates gene expression of G6Pase.
+Insulin-activated Akt kinase phosphorylates and inactivates FOXO1.
+During the fasting phase, FOXO1 is active and promotes G6Pase expression, whereas SREBP1C is inactive and does not stimulate glucokinase expression.
+The reciprocal regulation of SREBP1C and FOXO1 are thus regulated primarily by the presence or absence of insulin.
+2.
+Glycogen synthesis vs.
+breakdown.
+Insulin indirectly increases glycogen synthesis through increased expression of glucokinase because high levels of G6P allosterically increase glycogen synthase activity.
+Through stimulation of specific protein phosphatases, insulin promotes dephosphorylation and thereby activation of glycogen synthase (reaction 2D).
+Insulin also prevents the futile cycle of glycogen synthesis to glycogenolysis through inhibition of glycogen phosphorylase (reaction 2F).
+Glucagon-activated PKA phosphorylates phosphorylase kinase, which in turn phosphorylates and activates glycogen phosphorylase.
+3.
+Increasing glycolysis.
+A.
+Activating phosphofructokinase 1 (PFK1) and inhibiting fructose-2,6-bisphosphatase.
+Insulin increases the activity of PFK1, which phosphorylates •Fig.
+39.13 Insulinandcounterregulatoryhormoneregulationofphosphofructokinase1(PFK1;reaction3Din
+
+Fig.39.12) andfructose-1,6-bisphosphatase(F1,6BPase;reaction3Fin
+
+Fig.39.12) throughchangingtheactivityofthebifunctionalenzymephosphofructokinase2/fructose-2,6-bisphosphatase(PKFBP)andthusthelevelsoftheallostericregulatorymetabolitefructose-2,6-bisphosphate(F-2,6-bisP).Insulin/Akt-activated protein phosphatase F-2,6BPase F-1,6BPase F-1,6-bisPATP, citrate AMP PKFBP-P PFK1 (–) (–) (+) Glucagon & NE/E-activated protein kinase A (PKA) HepatocytecytoplasmPKFBP PFK2 F-2,6-bisP F6P •Fig.
+Insulin also inhibits the reverse reaction, as catalyzed by the gluconeogenic enzyme fructose-1,6-bisphosphatase.
+Insulin regulates these two enzymes through an indirect two-step mechanism that is diagramed in
+
+Fig.
+39.14 .
+This mechanism involves the bifunctional enzyme phosphofructokinase-2/ fructose bisphosphatase (PKFBP; see
+
+Fig.
+39.14 ).
+Insulin/Akt-activated protein phosphatases promote dephosphorylation of PKFBP, thereby activating the kinase function and lessening the phosphatase function.
+This phosphorylates F6P to fructose-2,6bisphosphate (F-2,6-bisP).
+F-2,6-bisP in turn allosterically activates PFK1, thereby driving glycolysis.
+F-2,6-bisP also competitively inhibits fructose-1,6bisphosphatase, thereby blocking the futile cycle of F6P to fructose-1,6-bisphosphate to F6P.
+B.
+Activatingpyruvatekinase(PK).PKcatalyzestheirreversibleconversionofphosphoenolpyruvate(PEP)topyruvate(seereaction5Din
+
+Fig.
+39.12 ).Again,insulin/AktkinaseactivationofaproteinphosphatasedephosphorylatesPK,whichactivatestheenzyme.InsulinalsoincreasesPK geneexpressionthroughSREBP1C.Finally,fructose-1,6-bisphosphate(productofreaction3D)allostericallyactivatesPK.
+4.
+Activating pyruvate dehydrogenase (PDH) complex.
+PDH converts pyruvate to acetyl CoA, which can then enter the TCA cycle upon condensation with oxaloacetate (OA) to form citrate.
+Insulin increases PDH activity through Akt kinase activation of PDH phosphatase, which in turn dephosphorylates and activates PDH (reaction 6D).
+5.
+Insulin increases ATP-citrate lyase gene expression through transcription factor SREBP1C.
+Once in the cytoplasm, acetyl CoA can enter fatty acid synthesis.
+The first step involves conversion of acetyl CoA to malonyl CoA by the enzyme acetyl-CoA carboxylase (reaction 9D).
+Insulin stimulates acetyl-CoA carboxylase gene expression through the transcription factor SREBP1C.
+Insulin also promotes dephosphorylation of acetyl-CoA carboxylase, which activates the enzyme.
+Malonyl CoA is converted to the 16-carbon fatty acid palmitoyl CoA by repetitive additions of acetyl groups (contributed by malonyl CoA) by the fatty acid synthase (FASN) complex (reaction 10D).
+FASN gene expression is enhanced by insulin through the transcription factor SREBP1C.
+Insulin also stimulates palmitoyl-CoA desaturase, which produces unsaturated fatty acids, and glycerol phosphate–fatty acyl transferases that esterify FFAs to G3P to form intrahepatic TG.
+Palmitate synthesis requires the coenzyme NADPH.
+A major source of NADPH is the pentose phosphate pathway (PPP; see
+
+Fig.
+39.12 ).
+The first reaction converts G6P to 6-phosphogluconolactone by the enzyme glucose-6-phosphate dehydrogenase (G6PD; reaction 4D).
+Insulin increases G6PD gene expression through the transcription factor SREBP1C.
+By activating steps that lead to generation of malonyl CoA, insulin indirectly inhibits oxidation of FFAs.
+Malonyl CoA inhibits the activity of CPT-I, which transports FFAs from the cytosol into the mitochondria (reaction 12D).
+As a result, FFAs that are synthesized by DNL cannot be transported into mitochondria, where they undergo β-oxidation (reaction 13F).
+Thus increased malonyl CoA prevents the futile cycle of FFA synthesis to FFA oxidation.
+Insulin acutely promotes degradation of the VLDL apoprotein apoB-100.
+Thus the lipid made in response to insulin during a meal is released as VLDL during the interdigestive and fasting phases and provides an important source of energy to skeletal and cardiac muscle.
+6.
+Activation vs.
+inhibition of the gluconeogenic enzymes pyruvate carboxylase (PC) and phosphoenolpyruvate carboxykinase (PEPCK).
+Pyruvate can also be converted to OA by PC (reaction 6F).
+However, this reaction is indirectly inhibited by insulin in several ways.
+First, insulin activates PDH as just discussed, thereby diverting pyruvate away from the PC reaction.
+Additionally, PC is allosterically activated by high levels of intramitochondrial acetyl CoA.
+Insulin keeps intramitochondrial levels of acetyl CoA low by activation of cytosolic DNL, which promotes removal of acetyl CoA via citrate from the mitochondria.
+Another key mechanism is to prevent β-oxidation of FFAs within the mitochondria, which generates high levels of acetyl CoA.
+By stimulating DNL, insulin also increases levels of cytosolic malonyl CoA, which inhibits transport of FFAs into the mitochondria (reaction 12D).
+Also, inhibitory actions of insulin on glucagon secretion and on lipolysis of TG within adipocytes prevents release of FFAs by adipose tissue and their import into hepatocytes.
+In contrast, during the fasting phase, low insulin coupled with high glucagon and/or catecholamines stimulate release of FFAs from adipocytes (see later), which increases the flow of FFAs into hepatocytes.
+Glucagon also phosphorylates and activates the enzyme malonyl decarboxylase, which converts malonyl CoA back to acetyl CoA (reaction 9F).
+Enhanced malonyl CoA decarboxylase, along with generally low DNL due to low insulin, reduces malonyl CoA levels and thus removes the inhibition on the CPT1 transporter.
+This allows FFAs to enter the mitochondria and undergo β-oxidation (reaction 13F), generating high levels of intramitochondrial acetyl CoA, activating PC (reaction 6F) and also allosterically inhibiting PDH (reaction 6D).).
+The enzymes involved in β-oxidation are activated by PKA signaling.
+Glucagon also activates the transcription factor PPARα, which further induces expression of enzymes involved in β-oxidation.
+Fibrate drugs activate PPARα, promoting oxidation of intrahepatic TG and ameliorating insulin resistance.
+Insulin also represses gene expression of the gluconeogenic enzyme PEPCK (reaction 7F), which converts pyruvate (by way of malate transferase out of the mitochondria) to phosphoenolpyruvate.
+PEPCK is primarily regulated at the level of transcription.
+Similar to its actions on G6Pase, FOXO1 stimulates transcription of PEPCK during the fasting phase, and insulin/Akt kinase signaling inactivates FOXO1 during the digestive phase.
+Glucagon and catecholamines also increase PEPCK gene expression through PKA-CREB signaling during the fasting phase.
+A primary way by which insulin promotes glucose tolerance is activation of glucose transporters in skeletal muscle.
+Insulin stimulates translocation of preexisting GLUT4 transporters to the cell membrane (reaction 1D).
+Insulin also promotes storage of glucose in muscle as glycogen (reaction 2D) and promotes oxidation of glucose through glycolysis (reaction 3D).
+During the fasting phase, low insulin results in a low number of GLUT4 transporters at the membrane (reaction 1F), so these cells consume less glucose (glucose sparing).
+Insulin also stimulates GLUT4-dependent uptake of glucose and subsequent glycolysis in adipose tissue (reactions 1D and 2D).
+Adipose tissue uses glycolysis for energy needs but also for generating G3P (reaction 3D), which is required for esterification of FFAs into TGs (reaction 4D).
+During the fasting phase, insulin is low, so GLUT4 movement to the cell membrane is blocked (reaction 1F).
+2.
+Adipocytes → FFAs and TG (see
+
+Fig.
+39.16B ).
+Insulin stimulates expression of lipoprotein lipase (LPL) •Fig.
+39.15 A, Glucose metabolism in an adipocyte during digestive (“D” reactions) and fasting (“F” reactions) phases.
+Reactions/pathways:1Dand1F(alsosee
+
+Fig.39.14 legend);2D,glycolysis,pyruvatedehydrogenase/TCAcycle/OxPhos;3D,glycerol-3-phosphatedehydrogenase;4D,esterificationofFFAstoG3Ptoformtriglyceride.B, Lipid metabolism in adipocyte during digestive (“D” reactions) and fasting (“F” reactions) phases.
+This action of insulin allows LPL to extract FFAs from chylomicrons within adipose tissue capillary beds (reaction 2D).
+Insulin also stimulates activation of imported FFAs by their conversion to fatty acyl CoAs (reaction 3D).
+Insulin stimulates glycolysis in adipocytes, which generates the G3P required for reesterification of FFAs into TGs (reaction 4D).
+Insulin directly inhibits hormone-sensitive lipase (HSL; reaction 5D), thereby promoting storage of FFAs as opposed to their release.
+During the fasting phase, glucagon and catecholamines phosphorylate and activate HSL (reaction 1F), thereby promoting release of FFAs and glycerol from stored TG (reaction 2F).
+In the absence of insulin these two products of lipolysis are exported into the blood.
+Fasting Phases
+
+Insulin promotes protein synthesis in muscle and adipose tissue by stimulating AA uptake and mRNA translation.
+Insulin also inhibits proteolysis.
+Although the liver uses AAs for ATP synthesis, insulin also promotes synthesis of proteins during the digestive phase and attenuates the activity of urea cycle enzymes in the liver.
+Glucagon and catecholamines activate proteosomal degradation of proteins and release of AAs during the fasting phase.
+Metabolic Roles of Lipoproteins: Digestive vs.
+Fasting Phases
+
+This section deals with lipoproteins in some detail.
+For more details, consult a biochemistry textbook.
+FOXO1 in turn is inhibited by the insulin signaling pathway.
+During the fasting phase, insulin levels are low, so FOXO1 activity is high, and VLDL assembly and secretion resumes.
+Once VLDL particles enter the circulation, they accept other apoproteins (e.g., ApoE, ApoC2) and become mature VLDL.
+Adipocytes display low LPL activity during the fasting phase, in part owing to low insulin levels.
+One of these factors is SREBP1C, which is activated by lipids as well as insulin and several growth factors and cytokines.
+Another important transcription factor in WAT is PPARγ.
+Activated PPARγ promotes expression of genes involved in TG storage.
+Thus an increase in food consumption leads to activation of SREBP1C and PPARγ, which increase the differentiation of preadipocytes into small adipocytes and upregulation of enzymes within these cells to allow storage of excess fat.
+This action of leptin, though opposing the lipogenic actions of insulin, contributes significantly to maintenance of insulin sensitivity (as defined by insulin-dependent glucose uptake) in peripheral tissues.
+Unlikesteroidandthyroidhormonereceptors,PPARsbindtoligandsinthemicromolarrange(i.e.,withloweraffinity).PPARsbindsaturatedandunsaturatedfattyacidsaswellasnaturalandsyntheticprostanoids.PPARγ ishighlyexpressedinadiposetissueandatalowerlevelinskeletalmuscleandliver.Itsnaturalligandsincludeseveralpolyunsaturatedfattyacids.PPARγ regulatesgenesthatpromotefatstorage.ItalsosynergizeswithSREBP1Ctopromotedifferentiationofadipocytesfrompreadipocytes.Tissue-specificknockoutofPPARγ inmiceandPPARγ-dominantnegativemutationsinhumansgiverisetolipodystrophy (i.e.,lackofwhiteadiposetissue),whichleadstodepositsofTGinmuscleandliver(calledsteatosis),insulinresistance,diabetes,andhypertension.
+referred to as an adipocytokine.
+Circulating levels of leptin have a direct relationship with adiposity and nutritional status.
+Leptin output is increased by insulin, which prepares the body for correct partitioning of incoming nutrients.
+Leptin is inhibited by fasting and weight loss and by lipolytic signals (e.g., increased cAMP and β3-agonists).
+Diet-induced obesity, advanced age, and T2DM are associated with leptin resistance.
+Thus mechanisms that turn off leptin signaling are potential therapeutic targets.
+The amount of energy stored by an individual is determined by caloric intake and calories expended as energy per day.
+In many individuals, input and output are in balance, so weight remains relatively constant.
+The preponderance of stored energy consists of fat, and individuals vary greatly in the amount and percentage
+
+Thethiazolidinediones areexogenousligandsforPPARγ.Althoughtheypromoteweightgain,moderatelevelsofthiazolidinedionessignificantlyimproveinsulinsensitivity.PPARγ alsostimulatessecretionofadiponectin, whichpromotesoxidationoflipidsinmuscleandfatandtherebyimprovesinsulinsensitivity.PPARα isabundantlyexpressedinliverandtoalesserextentinskeletalandcardiacmuscleandkidney.PPARα promotesuptakeandoxidationofFFAs.ThusPPARα isanantisteatoticmolecule.Thefibrates areexogenousligandsofPPARα andareusedtoreduceTGdepositsinmuscleandliver,therebyimprovinginsulinsensitivity.Athirdmember,PPARδ, similarlypromotesfattyacidoxidationinadiposeandmuscletissue.PPARδ promotesdevelopmentofslow-twitchoxidativemusclefibersandincreasesmusclestamina.PPARδ hasapositiveeffectonlipoproteinmetabolismbyincreasingproductionofApoAapoproteinsandthenumberofHDLparticles.
+The development of a “thrifty” metabolism would be advantageous to an individual born to a mother
+
+Diabetes mellitus isadiseaseinwhichinsulinlevelsorresponsivenessoftissuestoinsulin(orboth)isinsufficienttomaintainnormallevelsofplasmaglucose.Althoughthediagnosisofdiabetesisbasedprimarilyonplasmaglucose,diabetesalsopromotesimbalancesincirculatinglevelsoflipidsandlipoproteins(i.e.,dyslipidemia).Majorsymptomsofdiabetesmellitusincludehyperglycemia,polyuria,polydipsia,polyphagia,musclewasting,electrolytedepletion,andketoacidosis(inT1DM).Withnormalfasting(i.e.,nocaloricintakeforatleast8hours),plasmaglucoselevelsshouldbebelow110mg/dL.Apatientisconsideredtohaveimpairedglucosecontroliffastingplasmaglucoselevelsarebetween110and126mg/dL,andthediagnosisofdiabetesismadeiffastingplasmaglucoseexceeds126mg/dLon2successivedays.Anotherapproachtothediagnosisofdiabetesistheoralglucosetolerancetest.Afterovernightfastingthepatientisgivenabolusofglucose(usually75g)orally,andbloodglucoselevelsaremeasuredat2hours.A2-hourplasmaglucoseconcentrationgreaterthan200mg/dLon2consecutivedaysissufficienttomakethediagnosisofdiabetes.Thediagnosisofdiabetesisalsoindicatedifthepatienthassymptomsassociatedwithdiabetesandhasanonfastingplasmaglucoselevelgreaterthan200mg/dL.
+Diabetesmellitusiscurrentlyclassifiedastype 1 (T1DM) ortype 2 (T2DM).
+T2DMisbyfarthemorecommonformandaccountsfor90%ofdiagnosedcases.However,T2DMisusuallyaprogressivediseasethatremainsundiagnosedinasignificantpercentageofpatientsforseveralyears.T2DMisoftenassociatedwithvisceralobesityandlackofexercise—indeed,obesity-relatedT2DMisreachingepidemicproportionsworldwide.UsuallytherearemultiplecausesforthedevelopmentofT2DMinagivenindividualthatareassociatedwithdefectsintheabilityoftargetorganstorespondtoinsulin(i.e.,insulin resistance),alongwithsomedegreeofbeta cell deficiency.
+InsulinsensitivitycanbecompromisedattheleveloftheInsRoratthelevelofpostreceptorsignaling.T2DMappearstobetheconsequenceofinsulinresistance,followedbyreactivehyperinsulinemia,butultimatelybyrelative hypoinsulinemia (i.e.,inadequatereleaseofinsulintocompensatefortheend-organresistance)andbeta cell failure.
+Theunderlyingcausesofinsulinresistancedifferamongpatients.Threemajorunderlyingcausesofobesity-inducedinsulinresistanceare: 1.Decreased ability of insulin to increase GLUT4-mediated uptake of glucose, especially by skeletal muscle.
+Thisfunction,whichisspecificallyapartofglucometabolic regulation by insulin, maybeduetoexcessiveaccumulationofTGinmuscleinobeseindividuals.Excessivecaloricintakeinduceshyperinsulinemia.Initiallythisleadstoexcessiveglucoseuptakeintoskeletalmuscle.Justasintheliver,excessivecaloriesintheformofglucosepromotelipogenesisand,throughgenerationofmalonylCoA,repressionoffattyacylCoAoxidation.ByproductsoffattyacidandTGsynthesis(e.g.,diacylglycerol,ceramide)mayaccumulateandstimulatesignalingpathways(e.g.,proteinkinaseC–dependentpathways)thatantagonizesignalingfromtheInsRorIRSproteins,orboth.Thusinsulinresistanceintheskeletalmuscleofobeseindividualsmaybeduetolipotoxicity.
+2.
+Decreased ability of insulin to repress hepatic glucose production.
+Thelivermakesglucosebyglycogenolysisintheshorttermandbygluconeogenesisinthelongterm.Theabilityofinsulintorepresskeyhepaticenzymesinboththesepathwaysisattenuatedininsulin-resistantindividuals.Insulinresistanceinthelivermayalsobeduetolipotoxicityinobeseindividuals(e.g.,fatty liver orhepatic steatosis).Visceraladiposetissueislikelytoaffectinsulinsignalingattheliverinseveralways,inadditiontotheeffectsoflipotoxicity.Forexample,visceraladiposetissuereleasesthecytokinetumor necrosis factor (TNF)-α, whichhasbeenshowntoantagonizeinsulinsignalingpathways.Also,TGinvisceraladiposetissuehasahighrateofturnover(possiblybecauseofrichsympatheticinnervation),sotheliverisexposedtohighlevelsofFFAs,whichfurtherexacerbateshepaticlipotoxicity.
+3.
+Inability of insulin to repress hormone-sensitive lipase or increase LPL in adipose tissue (or both).
+HighHSLandlowLPLaremajorfactorsinthedyslipidemiaassociatedwithinsulinresistanceanddiabetes.AlthoughthefactorsthatresisttheactionsofinsulinonHSLandLPLarenotcompletelyunderstood,thereisevidenceforincreasedproductionofparacrinediabetogenicfactorsinadiposetissue,suchasTNF-α.ThedyslipidemiaischaracterizedashypertriglyceridemiawithlargeTG-richVLDLparticlesproducedbytheliver.BecauseoftheirhighTGcontent,largeVLDLsandIDLsaredigestedveryefficiently,therebygivingrisetosmall,denseLDLparticlesthatareveryatherogenic.Inaddition,HDLtakesonexcessTGinexchangeforcholesterolesters,whichappearstoshortenthecirculatinghalf-lifeofHDLandApoAproteins.ThustherearelowerlevelsofHDLparticles,whichnormallyplayaprotectiveroleagainstvasculardisease.T1DM ischaracterizedbydestructionofbetacells,almost alwaysbyanautoimmunemechanism.T1DMisalsotermedinsulin-dependent diabetes mellitus.
+CharacteristicsofT1DMare: 1.
+PeoplewithT1DMneedexogenousinsulintomaintainlifeandpreventketosis;virtuallynopancreaticinsulinisproduced.
+2.
+Thereispathologicaldamagetothepancreaticbetacells.Insulinitiswithpancreaticmononuclearcellinfiltrationisacharacteristicfeatureattheonsetofthedisorder.Cytokinesmaybeinvolvedintheearlydestructionofthepancreas.
+3.
+PeoplewithT1DMarepronetoketoacidosis.
+4.
+The condition of being overweight or obese is a risk factor for multiple pathologies, including insulin resistance, dyslipidemia, diabetes, cardiovascular disease, and hypertension.
+The endocrine pancreas produces the hormones insulin, glucagon, somatostatin, gastrin, and pancreatic polypeptide.
+5.
+Insulin is an anabolic hormone that is secreted in times of excess nutrient availability.
+It allows the body to use carbohydrates as energy sources and store nutrients.
+6.
+Major stimuli for insulin secretion include increased serum glucose and some AAs.
+Activation of cholinergic (muscarinic) receptors also increases insulin secretion, whereas activation of α2-adrenergic receptors inhibits insulin secretion.
+The gastrointestinal tract releases incretin hormones that stimulate pancreatic insulin secretion.
+GLP-1 is particularly potent in augmenting glucose-dependent stimulation of insulin secretion (GSIS).
+GLP-1 is degraded by dipeptidyl peptidase (DPP)-4.
+DPP-4– resistant GLP-1 analogues and inhibitors of DPP-4 are currently used to increase GSIS in patients with type 2 diabetes.
+7.
+Insulin binds to the insulin receptor (InsR), which is linked to multiple pathways that mediate the metabolic (Akt kinase) and growth effects (MAPK) of insulin.
+8.
+During the digestive phase, insulin acts on the liver to promote trapping of glucose as G6P.
+Insulin also increases glycogenesis, glycolysis, and de novo lipogenesis (DNL) in the liver.
+Insulin inhibits gluconeogenesis, glycogenolysis, and assembly of lipids into VLDL.
+9.
+Insulin increases GLUT4-mediated glucose uptake in muscle and adipose tissue.
+10.
+Insulin increases glycogenesis, glycolysis, and in the presence of caloric excess, lipogenesis in muscle.
+11.
+Insulin increases glycolysis and generation of G3P in adipocytes.
+Insulin induces expression of LPL and its transport to the luminal side of capillary endothelial cells.
+Insulin promotes uptake and activation of FFAs and esterification of fatty acyl CoAs to G3P to form
+
+TG, and it decreases hormone-sensitive lipase activity in adipocytes.
+12.
+Insulin increases AA uptake and protein synthesis in skeletal muscle but also essentially all insulin target cells.
+Insulin/Akt kinase signaling activates mTORC1 and S6K to promote synthesis of ribosomal proteins and proteins involved in mRNA translation, as well as other types of proteins.
+Insulin inhibits proteosomal degradation of protein.
+13.
+Glucagon is released in response to decreased serum glucose (and therefore decreased insulin) and increased serum AA levels and β-adrenergic signaling.
+15.
+Glucagon binds to the glucagon receptor, which is linked to PKA-dependent pathways.
+T1DM is characterized by destruction of pancreatic beta cells, and exogenous insulin is required for treatment.
+T2DM can be due to numerous factors but is usually characterized as insulin resistance coupled to some degree of beta cell deficiency.
+Patients with T2DM may require exogenous insulin at some point to maintain blood glucose levels.
+19.
+Obesity-associated T2DM is currently at epidemic proportions worldwide and is characterized by insulin resistance due to lipotoxicity, hyperinsulinemia, and inflammatory cytokines produced by adipose tissue.
+T2DM is often associated with obesity, insulin resistance, hypertension, and coronary artery disease.
+This constellation of risk factors is referred to as the metabolic syndrome.
+20.
+Discuss the actions of growth hormone (GH) and insulinlike growth factor I (IGF-I) inthe regulation of growth, and the role of growth hormone in the fasted state.
+7.
+Describe the role of prolactin in the initiation and maintenance of lactation.
+A major target of GH is the liver, where it stimulates production of insulinlike growth factor (IGF)-I.
+41.17 Hypothalamic-pituitary-liveraxis.ALS,acidlabilesubunit;GHBP,growthhormone–bindingprotein;GHRH,growthhormone–releasinghormone;IGFBP,insulinlikegrowthfactor–bindingprotein;IGF-I,insulinlikegrowthfactorI;SS,somatostatin.(FromPorterfieldSP,WhiteBA.Endocrine Physiology.
+It promotes lipolysis, increases protein synthesis, and antagonizes the ability of insulin to reduce blood glucose levels.
+Obesity also inhibits GH secretion, in part because of insulin resistance (relative hyperglycemia) and increased circulating free fatty acids.
+Conversely, exercise and starvation stimulate GH secretion.
+The lifetime pattern of GH secretion is shown in
+
+Fig.
+41.18 .
+GH secretion increases in the neonatal period as growth becomes GH and IGF-I dependent.
+These protein hormones resemble insulin in structure and function.
+Both hormones are structurally similar to proinsulin, with IGF-I exhibiting 42% structural homology with proinsulin.
+IGFs and insulin show receptor cross-reactivity; IGFs in high concentration mimic the metabolic actions of insulin.
+Both IGF-I and IGF-II act through type I IGF receptors, which are similar to insulin and epidermal growth factor (EGF) receptors and contain intrinsic tyrosine kinase activity.
+This receptor does not resemble the insulin receptor, does not have intrinsic tyrosine kinase activity, and probably functions to limit IGF-II signaling through the type I receptor.
+IGFs stimulate glucose and amino acid uptake and protein and DNA synthesis.
+Although GH is an effective stimulator of IGF production, this response requires insulin, which supports GH receptor expression and signaling in hepatocytes.
+When a balanced supply of nutrients is available, high serum glucose levels stimulate insulin secretion and high serum amino acid levels promote GH secretion (
+
+Fig.
+41.21, top ).
+If the diet is high in calories but low in amino acids, for example, high carbohydrate availability promotes insulin secretion but low serum amino acid levels inhibit GH and IGF production (see
+
+Fig.
+41.21, middle).
+These responses allow dietary carbohydrates and fats to be stored, but conditions are unfavorable for growth.
+In the fasted state, on the other hand, when nutrient availability wanes, serum GH levels rise and serum insulin levels fall in response to hypoglycemia (see
+
+Fig.
+41.21, bottom).
+In the absence of insulin, peripheral glucose utilization decreases, thereby conserving glucose for essential tissues such as the brain.
+In these circumstances the rise in 750 SECTION8Berne & Levy Physiology •Fig.
+41.20 BiologicaleffectsofGHandIGF-I.Anabolicgrowth-promotingeffectsthatoccurwhennutritionalstatusisfavorableareindicatedbygreenarrowheads.MetaboliceffectsofGHthatmobilizefatwhilesparingglucoseandproteinduringfastingaredenotedbyredarrowheads.IGFBP,insulinlikegrowthfactor–bindingprotein.Adipose tissue GH Liver Muscle ˜ Lean body mass ˛ Adiposity ˛ Glucose uptake ˜ Lipolysis ˜ RNA synthesis ˜ Protein synthesis ˜ Gluconeogenesis ˜ IGFBP ˜ IGFs ˛ Glucose uptake ˜ Amino acid uptake ˜ Protein synthesis IGF-I fed state fasted state Kidney Pancreas Intestine Islets Parathyroids Skin Connective tissue Bone, heart, lung ˜ Protein synthesis ˜ RNA synthesis ˜ DNA synthesis ˜ Cell size and number ˜ Amino acid uptake ˜ Protein synthesis ˜ RNA synthesis ˜ DNA synthesis ˜ Collagen ˜ Chondroitin sulfate ˜ Cell size and number ˜ Linear growth Chondrocytes ˜ Organ size ˜ Organ function ˜ Caloric mobilization (e.g., lipids) •Fig.
+41.21 DifferentialregulationofGH,insulin,andIGF-Isecretioncoordinatesavailabilityofnutrientswithgrowthandproteinanabolism,caloricstorage,orcaloricmobilization(primarilylipids).
+GH secretion is beneficial because it shifts metabolism to lipid as an energy source, thereby conserving carbohydrate and protein.
+GH can be ketogenic as a result of the increase in fatty acid oxidation when insulin is absent.
+GH antagonizes the action of insulin at the postreceptor level in skeletal muscle and adipose tissue (but not the liver).
+Hypophysectomy (removal of the pituitary gland) can improve diabetic management because GH, like cortisol, decreases insulin sensitivity.
+Because GH produces insulin insensitivity, it is considered a diabetogenic hormone.
+Therefore when secreted in excess (e.g., in acromegaly), GH can cause diabetes mellitus, and the insulin levels necessary to maintain normal metabolism increase.
+Excessive insulin secretion resulting from an excess of GH can cause damage to pancreatic beta cells.
+In the absence of GH, insulin secretion declines.
+Thus normal levels of GH are required for normal pancreatic function and insulin secretion.
+GH deficiency in adults is becoming recognized as a pathological syndrome.
+If GH deficiency occurs after the epiphyses close, growth is not impaired.
+GH deficiency is one of many possible causes of hypoglycemia.
+Recent studies have shown that extended deficiencies of GH lead to changes in body composition.
+Fat as a percentage of body weight increases, whereas lean body mass declines.
+GHisnecessaryforgrowthbeforeadulthood.GHdeficienciesresultinseveregrowthdeficits,andexcessesresultingigantism.ExcessGHinadulthoodafterepiphysealclosurecausesacromegaly, characterizedbyinsidiousenlargementofthehandsandfeet,coarseningoffacialfeatures,insulinresistance,anddiabetes.GeneticdisordersoftheGH–IGF-Iaxiscauseseveregrowthimpairment.IdentifiedmutationscausingisolatedGHdeficiencymostcommonlyoccurintheGHandGHRHreceptorgenes.ThesepatientscanbetreatedwithrecombinanthGHtorestorefunctionofthedownstreamaxis.InLaronsyndrome,amutationoftheGHreceptorcausesGHresistance.InthisinstancetheliverdoesnotproduceIGF-I;thisisduetoalackofresponsivenesstoGH.ThesepatientscanbetreatedwithIGF-I,butwithoutthedirectactionsofGH,theeffectivenessofthetreatmentislimited.OtherdownstreamgeneticmutationsthathavebeenreportedincludethoseinSTAT5B,IGF-I,andALS.
+During linear postnatal growth, T3 supports the actions of growth hormone, insulinlike growth factor (IGF)-I, and other growth factors.
+For example, although both α and β receptors are expressed by pancreatic islet beta cells, the predominant response to a sympathetic discharge is mediated by α2 receptors.
+Finally, the effects of catecholamines on metabolism are reinforced by the fact that they stimulate glucagon secretion (β2 receptors) and inhibit insulin secretion (α2 receptors).
+Efficient production of adenosine triphosphate (ATP) during normal exercise •Fig.
+43.5 Stimulithatenhancecatecholaminesecretion.
+cAMP,cyclicadenosinemonophosphate;DAG,diacylglycerol.
+4thed.Philadelphia:Mosby;2013.)Bronchiole (˜2) Dilation ° Exchange of O2 and CO2 ° Cardiac output ° Venous return GI and urinary tracts (˜2) ˝ Motility ˝ Energy usage ° Blood glucose ° Blood ketones ° Blood FFAs ° Blood lactate ° Blood glycerol Adipose (˜2, ˜3) ° Lipolysis ˝ Glucose uptake Liver (˜2) ° Glycogenolysis ° Gluconeogenesis ° Ketogenesis Hormonal reinforcement Skeletal muscle (˜2) ° Glycogenolysis ˝ Glucose uptake ˜ Cells (˙2) ˝ Insulin secretion ˙ Cells (˜2) ° Glucagon secretion ° Blood glucagon/insulin ratio ° Nutrient supply to muscle and adequate supply of oxygen and glucose to brain ˝ Blood flow to GI tract ° Blood flow to skeletal muscle Splanchnic arterioles (˙) Vasoconstriction Skeletal muscle arterioles (˜2) Vasodilation Veins and lymphatics (˙) Vasoconstriction Heart (˜1) (+)ˆve Inotropic (+)ˆve Chronotropic (+)ˆve Lusitropic •Fig.
+During the interdigestive period (low insulin-glucagon ratio), cortisol promotes glucose sparing by potentiating the effects of catecholamines on lipolysis, thereby making FFAs available as energy sources.
+During chronically elevated cortisol secondary to pathological overproduction, cortisol synergizes with insulin in the context of elevated levels of glucose (from increased appetite) and hyperinsulinemia (from elevated glucose and glucose intolerance) to promote lipogenesis and truncal (abdominal/ visceral) adiposity.
+Note that the elevated cortisol in this case usually occurs in the context of an elevated insulin/glucagon ratio.
+Elevated cortisol stimulates appetite, which increases the insulin/glucagon ratio.
+High levels of cortisol antagonize insulin’s effect on GLUT-4mediated glucose uptake into skeletal muscle and adipose tissue, so that glucose intolerance is frequently a symptom in patients with Cushing’s disease.
+This further contributes to hyperglycemia and hyperinsulinemia.
+Both cortisol and insulin promote the differentiation of preadipocytes into adipocytes, and lipogenesis.
+43.10 Metabolicactionsofcortisol(integratedwithcatecholaminesandglucagon)inresponsetostress(upper panel) andcontrastedtotheactionsofchronicallyelevatedcortisol(integratedwithinsulin)inanotherwisehealthyindividual(lower panel).
+Increasedcortisolsecretioncausesweightgainwithacharacteristiccentripetalfatdistributionanda“buffalohump.”
+
+Thefaceappearsrounded(fatdeposition),andthecheeksmaybereddened,inpartbecauseofthepolycythemia.Thelimbsarethinowingtoskeletalmusclewasting(fromincreasedproteolysis),andmuscleweaknessisevident(frommuscleproteolysisandhypokalemia).Proximalmuscleweaknessisapparent,sothepatientmayhavedifficultyclimbingstairsorrisingfromasittingposition.Theabdominalfataccumulationcoupledwithatrophyoftheabdominalmusclesandthinningoftheskinproducesalargeprotrudingabdomen.Purpleabdominalstriaeareseenasaresultofdamagetotheskinbytheprolongedproteolysis,increasedintraabdominalfat,andlossofabdominalmuscletone.Capillaryfragilityoccursbecauseofdamagetotheconnectivetissuesupportingthecapillaries.Patientsarelikelytoshowsignsofosteoporosisandpoorwoundhealing.Theyhavemetabolicdisturbancesthatincludeglucoseintolerance,hyperglycemia,andinsulinresistance(see
+
+Fig.43.10 ).Prolongedhypercortisolismcanleadtomanifestationsofdiabetesmellitus.Becauseofsuppressionoftheimmunesystemcausedbyglucocorticoids,patientsaremoresusceptibletoinfection.Themineralocorticoidactivitiesofglucocorticoidsandthepossibleincreaseinaldosteronesecretionproducesaltretentionandsubsequentwaterretentionthatresultinhypertension.Excessiveandrogensecretioninwomencanproducehirsutism,malepatternbaldness,andclitoralenlargement(adrenogenitalsyndrome).
+Common symptoms of Cushing’s syndrome include centripetal fat distribution, muscle wasting, proximal muscle weakness, thin skin with abdominal striae, capillary fragility, insulin resistance, and polycythemia.
+14.
+Glucocorticoid treatment and endocrine pancreas function: implications for glucose homeostasis, insulin resistance and diabetes.
+J Endocrinol.
+2014;223:R49-R62.
+Sundahl N, et al.
+Selective glucocorticoid receptor modulation: new directions with non-steroidal scaffolds.
+Pharmacol Ther.
+2015;152:28-41.
+Turcu AF, Auchus RJ.
+These studies also implicated estrogen in promoting insulin sensitivity, improving lipoprotein profiles (i.e., increasing HDL, decreasing triglycerides and LDL), and exerting negative feedback on gonadotropins at the pituitary and hypothalamus.
+Its antagonistic action to insulin is the major basis for the diabetogenicity of pregnancy.
+Both hPL and PRL act as fetal growth hormones and stimulate production of the fetal growth-promoting hormones insulinlike growth factor (IGF)-I and IGF-II.
+Peripheral responsiveness to insulin decreases and pancreatic insulin secretion increases.
+Beta cell hyperplasia occurs in pregnancy.
+Although this does not usually lead to a clinical condition, pregnancy aggravates existing diabetes mellitus, and diabetes can develop for the first time in pregnancy.
+Other hormones contributing to the diabetogenicity of pregnancy are estrogens and progestins, because both these hormones decrease insulin sensitivity.
+Human pregnancy lasts an average of 40 weeks from the beginning of the last menstrual period (gestational age).
+This corresponds to an average fetal age of 38 weeks.
+Par turition is the process whereby uterine contractions lead to childbirth.
+4thed.Philadelphia:Mosby;2013.)Decreased maternal glucose use Antiinsulin action hPL Placenta Glucose Amino acids Fetus Lipolysis Proteolysis Amino acidsFatty acids for maternal use
+
+Although a rise in maternal serum estrogen and a drop in progesterone levels occur late in gestation in some species, no change in the ratio of the two hormones is seen in human serum.
+However, “functional” progesterone withdrawal involving changes in uterine progesterone receptor and progesterone metabolism has been proposed.
+Oxytocin is secreted from the pars nervosa (posterior pituitary) (see ).
+Oxytocin, which stimulates powerful uterine contractions, plays a major role in progression and completion of parturition.
+Lactogenesis and maintenance of milk production (galactopoiesis) require stimulation by pituitary PRL in the presence of normal levels of other hormones, including insulin, cortisol, and thyroid hormone.
+Pregnancy and the hormones of pregnancy induce major changes in maternal physiology, including an increase in insulin resistance, an increase in the use of free fatty acids by the mother, and development of the mammary glands.

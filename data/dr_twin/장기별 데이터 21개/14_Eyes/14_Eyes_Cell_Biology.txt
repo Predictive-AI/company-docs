@@ -1,0 +1,920 @@
+But DNA sequence analysis of the populations of bacteria and archaea in samples from natural habitats—such as soil or ocean water, or even the human mouth—has opened our eyes to the fact that most species cannot be cultured by standard laboratory techniques.
+According to one estimate, at least 99% of prokaryotic species remain to be characterized.
+Detected only by their DNA, it has not yet been possible to grow the vast majority of them in laboratories.
+The Tree of life has Three Primary Branches: Bacteria, Archaea, and eukaryotes
+
+The classification of living things has traditionally depended on comparisons of their outward appearances: we can see that a fish has eyes, jaws, backbone, brain, and so on, just as we do, and that a worm does not; that a rosebush is cousin to an apple tree, but is less similar to a grass.
+As Darwin showed, we can readily interpret such close family resemblances in terms of evolution from common ancestors, and we can find the remains of many of these ancestors preserved in the fossil record.
+In this way, it has been possible to begin to draw a family tree of living organisms, showing the various lines of descent, as well as branch points in the history, where the ancestors of one group of species became different from those of another.
+When the disparities between organisms become very great, however, these methods begin to fail.
+How do we decide whether a fungus is closer kin to a plant or to an animal?
+When it comes to prokaryotes, the task becomes harder still: one microscopic rod or sphere looks much like another.
+Microbiologists have therefore sought to classify prokaryotes in terms of their biochemistry and nutritional requirements.
+But this approach also has its pitfalls.
+Amid the bewildering variety of biochemical behaviors, it is difficult to know which differences truly reflect differences of evolutionary history.
+Genome analysis has now given us a simpler, more direct, and much more powerful way to determine evolutionary relationships.
+The complete DNA sequence of an organism defines its nature with almost perfect precision and in exhaustive detail.
+Moreover, this specification is in a digital form—a string of let-ters—that can be entered straightforwardly into a computer and compared with the corresponding information for any other living thing.
+Because DNA is subject to random changes that accumulate over long periods of time (as we shall see shortly), the number of differences between the DNA sequences of two organisms can provide a direct, objective, quantitative indication of the evolutionary distance between them.
+This approach has shown that the organisms that were traditionally classed together as “bacteria” can be as widely divergent in their evolutionary origins as is any prokaryote from any eukaryote.
+Drosophila mutants with body parts strangely misplaced or mispatterned provided the key to the identification and characterization of the genes required to make a properly structured body, with gut, limbs, eyes, and all the other parts in their correct places.
+Thus, the signal receptor protein rhodopsin, which is made by the photoreceptor cells in the retina, detects light by means of a small molecule, retinal, embedded in the protein (Figure 3–53A).
+Retinal, which is derived from vitamin A, changes its shape when it absorbs a photon of light, and this change causes the protein to trigger a cascade of enzymatic reactions that eventually lead to an electrical signal being carried to the brain.
+Figure 3–53 Retinal and heme.
+(A) The structure of retinal, the light-sensitive molecule attached to rhodopsin in the eye.
+The structure shown isomerizes when it absorbs light.
+(B) The structure of a heme group.
+The carbon-containing heme ring is red and the iron atom at its center is orange.
+A heme group is tightly bound to each of the four polypeptide chains in hemoglobin, the oxygen-carrying protein whose structure is shown in Figure 3–19.
+Another example of a protein with a nonprotein portion is hemoglobin (see Figure 3–19).
+Each molecule of hemoglobin carries four heme groups, ring-shaped molecules each with a single central iron atom (Figure 3–53B).
+This remarkable phenomenon, called position effect variegation, was first recognized through a detailed genetic analysis of the mottled loss of red pigment in the fly eye (Figure 4–32).
+It shares features with the extensive spread of heterochromatin that inactivates one of the two X chromosomes in female mammals.
+The White gene in the fruit fly Drosophila controls eye pigment production and is named after the mutation that first identified it.
+wild-type flies with a normal White gene (White+) have normal pigment production, which gives them red eyes, but if the White gene is mutated and inactivated, the mutant flies (White–) make no pigment and have white eyes.
+In flies in which a normal White gene has been moved near a region of heterochromatin, the eyes are mottled, with both red and white patches.
+The white patches represent cell lineages in which the White gene has been silenced by the effects of the heterochromatin.
+In contrast, the red patches represent cell lineages in which the White gene is expressed.
+Heyer WD, Ehmsen KT & Liu J (2010) Regulation of homologous recombination in eukaryotes.
+Annu.
+Rev.
+Genet.
+44, 113–139.
+Holliday R (1990) The history of the DNA heteroduplex.
+BioEssays 12, 133–142.
+Hunter N (2006) Meiotic recombination.
+In Topics in Current Genetics, Molecular Genetics of Recombination, Aguilera A & Rothstein R (eds), pp.
+381–422.
+Springer-Verlag: Heidelberg.
+de Massy B (2013) Initiation of meiotic recombination: how and where?
+Conservation and specificities among eukaryotes.
+Annu.
+Rev.
+Genet.
+47, 563–599.
+Michel B, Gromponee G, Florès MJ & Bidnenko V (2004) Multiple pathways process stalled replication forks.
+Proc.
+Natl.
+Acad.
+Sci.
+USA 101, 12783–12788.
+Moynahan ME & Jasin M (2010) Mitotic homologous recombination maintains genomic stability and suppresses tumorigenesis.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+11, 196–207.
+Szostak JW, Orr-Weaver TK, Rothstein RJ et al.
+(1983) The double-strand break repair model for recombination.
+Cell 33, 25–35.
+West SC (2003) Molecular views of recombination proteins and their control.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+4(6), 435–445.
+Yeeles JY, Poli J, Marians KJ et al.
+(2013) Rescuing stalled or damaged replication forks.
+Cold Spring Harb.
+Perspect.
+Biol.
+5, a012815.
+Zickler D & Kleckner N (1999) Meiotic chromosomes: integrating structure and function.
+Annu.
+Rev.
+Genet.
+33, 603–754.
+Comfort NC (2001) From controlling elements to transposons:  Barbara McClintock and the Nobel Prize.
+Trends Biochem.
+Sci.
+26, 454–457.
+Grindley ND, Whiteson KL & Rice PA (2006) Mechanisms of site-specific recombination.
+Annu.
+Rev.
+Biochem.
+75, 567–605.
+Huang, CR, Burns KH & Boeke JD (2012) Active transposition in genomes.
+Annu.
+Rev.
+Genet.
+46, 651–675.
+Varmus H (1988) Retroviruses.
+Science 240, 1427–1435.
+Incontinentia pigmenti is a disease of the skin, hair, nails, teeth, and eyes.
+the long branches of this neuron from the retina enable it to receive electrical signals from many other neurons and convey them to neighboring neurons.
+An even more striking example is seen by artificially expressing, early in development, a single Drosophila transcription regulator (Eyeless) in groups of cells
+
+Figure 7–34 A small set of transcription regulators can convert one differentiated cell type into another.
+fy with Eyeless gene artifcially that would normally go on to form leg parts.
+Here, this abnormal gene expression change causes eye-like structures to develop in the legs (Figure 7–35).
+Specialized Cell types Can Be experimentally reprogrammed to Become pluripotent Stem Cells
+
+Manipulation of transcription regulators can also coax various differentiated cells to de-differentiate into pluripotent stem cells that are capable of giving rise to the different cell types in the body, much like the embryonic stem (ES) cells discussed in Chapter 22.
+When three specific transcription regulators are artificially expressed in cultured mouse fibroblasts, a number of cells become induced pluripotent stem cells (iPS cells)—cells that look and behave like the pluripotent ES cells that are derived from embryos (Figure 7–36).
+This approach has been adapted to produce iPS cells from a variety of specialized cell types, including cells taken from humans.
+Such human iPS cells can then be directed to generate a population of differentiated cells for use in the study or treatment of disease, as we discuss in Chapter 22.
+For example, only muscle cells express special types of actin and myosin that form the contractile
+
+Figure 7–35 Expression of the Drosophila Eyeless gene in precursor cells of the leg triggers the development of an eye on the leg.
+(A) Simplified diagrams showing the result when a fruit fly larva contains either the normally expressed Eyeless gene (left) or an Eyeless gene that is additionally expressed artificially in cells that normally give rise to leg tissue (right).
+(B) photograph of an abnormal leg that contains a misplaced eye (see also figure 21–2).
+the transcription regulator was named eyeless because its inactivation in otherwise normal flies causes the loss of eyes.
+(B, courtesy of walter Gehring.)
+
+Figure 7–36 A combination of transcription regulators can induce a differentiated cell to de-differentiate into a pluripotent cell.
+the artificial expression of a set of three genes, each of which encodes a transcription regulator, can reprogram a fibroblast into a pluripotent cell with embryonic stem (eS)-cell-like properties.
+like eS cells, such induced pluripotent stem (ipS) cells can proliferate indefinitely in culture and can be stimulated by appropriate extracellular signal molecules to differentiate into almost any cell type found in the body.
+transcription regulators such as Oct4, Sox2, and Klf4 are often called master transcription regulators because their expression is sufficient to trigger a change in cell identity.
+Figure 7–51 Photoreceptor cells in the retina of a female mouse showing patterns of X-chromosome inactivation.
+Using genetic engineering techniques (described in Chapter 8), the germ line of a mouse was modified so that one copy of the X chromosome (if active) makes a green fluorescent protein and the other a red fluorescent protein.
+Until then, a gene had been defined operationally as a region of the genome that segregates as a single unit during meiosis and gives rise to a definable phenotypic trait, such as a red or a white eye in Drosophila or a round or wrinkled seed in peas.
+(C) Purified rat retinal ganglion nerve cells.
+(D) Tobacco cells in liquid culture.
+(A, courtesy of Daniel Zicha; B, courtesy of Rosalind Zalin; C, from A.
+Meyer-Franke et al., Neuron 15:805–819, 1995.
+In one technique, a DNA molecule is pushed through a tiny channel, like a thread through the eye of a needle.
+As the DNA molecule moves through the pore, it generates electrical currents that depend on its sequence of nucleotides; the pattern of currents can then be used to deduce the nucleotide sequence.
+In the classical genetic approach, one begins by isolating mutants that have an interesting or unusual appearance: fruit flies with white eyes or curly wings, for example.
+One mutant discovered in this screen is called lakritz, which is missing 80% of the retinal ganglion cells that help to relay visual signals from the eye to the brain.
+As the cellular organization of the zebrafish retina is similar to that of all vertebrates, the study of such mutants should also provide insights into visual processing in humans.
+Because defects in genes that are required for fundamental cell processes— RNA synthesis and processing or cell-cycle control, for example—are usually lethal, the functions of these genes are often studied in individuals with
+
+Figure 8–44 Insertional mutant of the snapdragon, Antirrhinum.
+A mutation in a single gene coding for a regulatory protein causes leafy shoots (left) to develop in place of flowers, which occur in the normal plant (right).
+The mutation causes cells to adopt a character that would be appropriate to a different part of the normal plant, so instead of a flower, the cells produce a leafy shoot.
+(Courtesy of Enrico Coen and Rosemary Carpenter.)
+
+Figure 8–45 A behavioral phenotype detected in a genetic screen.
+(A) Wild-type C.
+elegans engage in social feeding.
+The worms migrate around until they encounter their neighbors and commence feeding on bacteria.
+(B) Mutant animals feed by themselves.
+(Courtesy of Cornelia Bargmann, Cell 94: cover, 1998.
+The idea is simple and can be conveyed by drawing an analogy with a candle, which can exist either in a burning state or in an unlit state.
+The burning state is maintained by positive feedback: the heat generated by burning keeps the flame alight.
+The unlit state is maintained by the absence of this feedback signal: so long as sufficient heat has never been applied, the candle will stay unlit.
+For the biological system, as for the candle, bistability has an important corollary: it means that the system has a memory, such that its present state depends on its history.
+If we start with the system in an Off state and gradually rack up the concentration of the activator protein, there will come a point where autostimulation becomes self-sustaining (the candle lights), and the system moves rapidly to an On state.
+If we now intervene to decrease the level of activator, there will come a point where the same thing happens in reverse, and the system moves rapidly back to an Off state.
+But the transition points for switching on and switching off are different, and so the current state of the system depends on the route by which it has been taken in the past—a phenomenon called hysteresis.
+A simple case of positive feedback can be seen in a regulatory system in which a transcription regulator activates (directly or indirectly) its own expression, as in Figure 8–80A.
+Positive feedback can also arise in a circuit with many intervening repressors or activators, so long as the net overall effect of the interactions is activation (Figure 8–80B and C).
+To illustrate how positive feedback can generate stable states, let us focus on a simple positive feedback loop containing two repressors, X and Y, each of which inhibits expression of the other (Figure 8–81A).
+Looking at CeLLs in the Light MiCrosCope
+
+A typical animal cell is 10–20 μm in diameter, which is about onefifth the size of the smallest object that we can normally see with the naked eye.
+The naked eye can see features in the first two panels, the light microscope allows us to see details corresponding to about the fourth or fifth panel, and the electron microscope takes us to about the seventh or eighth panel.
+Figure 9–2 shows the sizes of various cellular and subcellular structures and the ranges of size that different types of microscopes can visualize.
+sizes of cells and their components are drawn on a logarithmic scale, indicating the range of objects that can be readily resolved by the naked eye and in the light and electron microscopes.
+note that new superresolution microscopy techniques, discussed in detail later, allow an improvement in resolution by an order of magnitude compared with conventional light microscopy.
+interfere with one another and cause optical diffraction effects.
+If two trains of waves reaching the same point by different paths are precisely in phase, with crest matching crest and trough matching trough, they will reinforce each other so as to increase brightness.
+In contrast, if the trains of waves are out of phase, they will interfere with each other in such a way as to cancel each other partly or entirely (Figure 9–4).
+The interaction of light with an object changes the phase relationships of the light waves in a way that produces complex interference effects.
+a combination of objective lenses, tube lenses, and eyepiece lenses is arranged to focus an image of the illuminated specimen in the eye.
+The numerical aperture affects the lightgathering ability of the lens and is related both to the angle of the cone of light that can enter it and to the refractive index of the medium the lens is operating in; the wider the microscope opens its eye, so to speak, the more sharply it can see (Figure 9–6).
+The refractive index is the ratio of the speed of light in a vacuum to the speed of light in a particular transparent medium.
+For example, for water this is 1.33, meaning that light travels 1.33 times slower in water than in a vacuum.
+Under the best conditions, with violet light (wavelength = 0.4 μm) and a numerical aperture of 1.4, the basic light microscope can theoretically achieve a limit of resolution of about 0.2 μm, or 200 nm.
+Some microscope makers at the end of the nineteenth century achieved this resolution, but it is routinely matched in contemporary, factoryproduced microscopes.
+In a similar way, we can see the stars in the night sky, even though their diameters are far below the angular resolution of our unaided eyes: they all appear as similar, slightly blurred points of light, differing only in their color and brightness.
+photon noise Creates additional Limits to resolution When Light Levels are Low
+
+Any image, whether produced by an electron microscope or by an optical microscope, is made by particles—electrons or photons—striking a detector of some sort.
+But these particles are governed by quantum mechanics, so the numbers reaching the detector are predictable only in a statistical sense.
+Finite samples, collected by imaging for a limited period of time (that is, by taking a snapshot), will show random variation: successive snapshots of the same scene will not be exactly identical.
+Moreover, every detection method has some level of background signal or noise, adding to the statistical uncertainty.
+With bright illumination, corresponding to very large numbers of photons or electrons, the features of the imaged
+
+Figure 9–4 Interference between light waves.
+When two light waves combine in phase, the amplitude of the resultant wave is larger and the brightness is increased.
+two light waves that are out of phase cancel each other partly and produce a wave whose amplitude, and therefore brightness, is decreased.
+Figure 9–5 Images of an edge and of a point of light.
+(a) the interference effects, or fringes, seen at high magnification when light of a specific wavelength passes the edge of a solid object placed between the light source and the observer.
+(B) the image of a point source of light.
+Diffraction spreads this out into a complex, circular pattern, whose width depends on the numerical aperture of the optical system: the smaller the aperture, the bigger (more blurred) the diffracted image.
+two point sources can be just resolved when the center of the image of one lies on the first dark ring in the image of the other: this is used to define the limit of resolution.
+Figure 9–6 Numerical aperture.
+the path of light rays passing through a transparent specimen in a microscope illustrates the concept of numerical aperture and its relation to the limit of resolution.
+the objective lens collects a cone of light rays to create an image the condenser lens focuses a cone of light rays onto each point of the specimen RESOLUTION: the resolving power of the microscope depends on the width of the cone of illumination and therefore on both the condenser and the objective lens.
+It is calculated using the formula 0.61 ˛ where: ˜ = half the angular width of the cone of rays collected by the objective lens from a typical point in the central region of the specimen (since the maximum width is 180o, sin ˜ has a maximum value of 1) n = the refractive index of the medium (usually air or oil) separating the specimen from the objective and condenser lenses ˛ = the wavelength of light used (for white light a fgure of 0.53 µm is commonly assumed)
+
+NUMERICAL APERTURE: n sin ˜ in the aperture, the greater the resolution and the equation above is called the numerical aperture brighter the image (brightness is important in of the lens and is a function of its light-fuorescence microscopy).
+However, this advancollecting ability.
+For dry lenses this cannot be tage does necessitate very short working distances more than 1, but for oil-immersion lenses it can and a very small depth of feld.
+be as high as 1.4.
+The higher the numerical specimen are accurately determined based on the distribution of these particles at the detector.
+Electronic imaging systems have also circumvented two fundamental limitations of the human eye: the eye cannot see well in extremely dim light, and it cannot perceive small differences in light intensity against a bright background.
+To increase our ability to observe cells in these difficult conditions, we can attach a sensitive digital camera to a microscope.
+These cameras detect light by means of chargecoupled devices (CCDs), or high sensitivity complementary metaloxide semiconductor (CMOS) sensors, similar to those found in digital cameras.
+Such image sensors are 10 times more sensitive than the human eye and can detect 100 times more intensity levels.
+It is therefore possible to observe cells for long periods at very low light levels, thereby avoiding the damaging effects of prolonged bright light (and heat).
+Such lowlight cameras are especially important for viewing fluorescent molecules in living cells, as explained below.
+Because images produced by digital cameras are in electronic form, they can be processed in various ways to extract latent information.
+Such image processing makes it possible to compensate for several optical faults in microscopes.
+Moreover, by digital image processing, contrast can be greatly enhanced to overcome
+
+Figure 9–8 Four types of light microscopy.
+Four images are shown of the same fibroblast cell in culture.
+all images can be obtained with most modern microscopes by interchanging optical components.
+(a) Bright-field microscopy, in which light is transmitted straight through the specimen.
+(B) phase-contrast microscopy, in which phase alterations of light transmitted through the specimen are translated into brightness changes.
+(C) Differential-interference-contrast microscopy, which highlights edges where there is a steep change of refractive index.
+(D) Dark-field microscopy, in which the specimen is lit from the side and only the scattered light is seen.
+the eye’s limitations in detecting small differences in light intensity, and background irregularities in the optical system can be digitally subtracted.
+This procedure reveals small transparent objects that were previously impossible to distinguish from the background.
+intact tissues are Usually Fixed and sectioned Before Microscopy
+
+Because most tissue samples are too thick for their individual cells to be examined directly at high resolution, they are often cut into very thin transparent slices, or sections.
+To preserve the cells within the tissue they must be treated with a fixative.
+Common fixatives include glutaraldehyde, which forms covalent bonds with the free amino groups of proteins, crosslinking them so they are stabilized and locked into position.
+Because tissues are generally soft and fragile, even after fixation, they need to be either frozen or embedded in a supporting medium before being sectioned.
+The usual embedding media are waxes or resins.
+In liquid form, these media both permeate and surround the fixed tissue; they can then be hardened (by cooling or by polymerization) to form a solid block, which is readily sectioned with a microtome.
+This is a machine with a sharp blade, usually of steel or glass, which operates like a meatslicer (Figure 9–9).
+The sections (typically 0.5–10 μm thick) are then laid flat on the surface of a glass microscope slide.
+There is little in the contents of most cells (which are 70% water by weight) to impede the passage of light rays.
+Thus, most cells in their natural state, even if fixed and sectioned, are almost invisible in an ordinary light microscope.
+We have seen that cellular components can be made visible by techniques such as phasecontrast and differentialinterferencecontrast microscopy, but these methods tell us almost nothing about the underlying chemistry.
+There are three main approaches to working with thin tissue sections that reveal differences in types of molecules that are present.
+First, and traditionally, sections can be stained with organic dyes that have some specific affinity for particular subcellular components.
+The dye hematoxylin, for example, has an affinity for negatively charged molecules and therefore reveals the distribution of DNA, RNA, and acidic proteins in a cell (Figure 9–10).
+The chemical basis for the specificity of many dyes, however, is not known.
+movement of microtome arm ribbon of ribbon of sections on glass slide, stained and mounted under a glass cover slip
+
+Figure 9–9 Making tissue sections.
+this illustration shows how an embedded tissue is sectioned with a microtome in preparation for examination in the light microscope.
+Second, sectioned tissues can be used to visualize specific patterns of differential gene expression.
+9–4 Figure Q9–2 shows a diagram of the human eye.
+The refractive indices of the components in the light path are: cornea 1.38, aqueous humor 1.33, crystalline lens 1.41, and
+
+Which statements are true?
+Explain why or why not.
+9–1 Because the DNA double helix is only 2 nm wide— well below the limit of resolution of the light microscope— it is impossible to see chromosomes in living cells without special stains.
+9–2 A fluorescent molecule, having absorbed a single photon of light at one wavelength, always emits it at a longer wavelength.
+Discuss the following problems.
+9–3 The diagrams in Figure Q9–1 show the paths of light rays passing through a specimen with a dry lens and with an oilimmersion lens.
+Offer an explanation for why oilimmersion lenses should give better resolution.
+Air, glass, and oil have refractive indices of 1.00, 1.51, and 1.51, 9–5 Why do humans see so poorly under water?
+And why do goggles help?
+9–6 Explain the difference between resolution and magnification.
+9–7 Antibodies that bind to specific proteins are important tools for defining the locations of molecules in cells.
+binding protein retina 1.0 vitreous humor 1.38.
+Where does the main refraction—the main focusing—occur?
+What role do you suppose the lens 1.2 plays?
+1.1 iris of the human eye
+
+Figure Q9–4 Fluorescent reporter protein designed to detect tyrosine phosphorylation (problem 9–9).
+(a) Domain structure of reporter protein.
+Four domains are indicated: CFp, YFp, tyrosine kinase substrate peptide, and a phosphotyrosine-binding domain.
+(B) Fret assay.
+YFp/CFp is normalized to 1.0 at time zero.
+the reporter was incubated in the presence (or absence) of abl and atp for the indicated times.
+Arrow indicates time of addition of a tyrosine phosphatase.
+(From a.Y.
+ting, k.h.
+kain, r.L.
+klemke and r.Y.
+tsien, Proc.
+Natl Acad.
+Sci.
+USA 98:15003–15008, 2001.
+With permission from national academy of sciences.) separated.
+When the CFP and YFP domains are brought close together, however, fluorescence resonance energy transfer (FRET) allows excitation of CFP to stimulate emission by YFP.
+FRET shows up experimentally as an increase in the ratio of emission at 526 nm versus 476 nm (YFP/ CFP) when CFP is excited by 434 nm light.
+Incubation of the reporter protein with Abl protein tyrosine kinase in the presence of ATP gave an increase in YFP/CFP emission (Figure Q9–4B).
+In the absence of ATP or the Abl protein, no FRET occurred.
+FRET was also eliminated by addition of a tyrosine phosphatase (Figure Q9–4B).
+Describe as best you can how the reporter protein detects active Abl protein tyrosine kinase.
+Celis Je, Carter n, simons k et al.
+(eds) (2005) Cell Biology:  a Laboratory handbook, 3rd ed.
+san Diego: academic press.
+(Volume 3 of this four-volume set covers the practicalities of most of the current light and electron imaging methods that are used in cell biology.) pawley Bp (ed) (2006) handbook of Biological Confocal Microscopy, 3rd ed.
+new York: springer science.
+Wayne r (2014) Light and Video Microscopy.
+san Diego: academic press.
+Looking at Cells in the Light Microscope adams MC, salmon WC, gupton sL et al.
+(2003) a high-speed multispectral spinning-disk confocal microscope system for fluorescent speckle microscopy of living cells.
+Methods 29, 29–41.
+agard Da, hiraoka Y, shaw p & sedat JW (1989) Fluorescence microscopy in three dimensions.
+in Methods in Cell Biology, Vol.
+30: Fluorescence Microscopy of Living Cells in Culture, part B  (DL taylor, Y-L Wang eds).
+san Diego: academic press.
+Burnette Dt, sengupta p, Dai Y et al.
+(2011) Bleaching/blinking assisted localization microscopy for superresolution imaging using standard fluorescent molecules.
+Proc.
+Natl Acad.
+Sci.
+USA 108, 21081–21086.
+Chalfie M, tu Y, euskirchen g et al.
+(1994) green fluorescent protein as a marker for gene expression.
+Science 263, 802–805.
+giepmans Bn, adams sr, ellisman Mh & tsien rY (2006) the fluorescent toolbox for assessing protein location and function.
+Science 312, 217–224.
+harlow e & Lane D (1998) Using antibodies: a Laboratory Manual.
+Cold spring harbor, nY: Cold spring harbor Laboratory press.
+hell s (2009) Microscopy and its focal switch.
+Nat.
+Methods 6, 24–32.
+huang B, Babcock h & Zhuang X (2010) Breaking the diffraction barrier: super-resolution imaging of cells.
+Cell 143, 1047–1058.
+huang B, Bates M & Zhuang X (2009) super-resolution fluorescence microscopy.
+Annu.
+Rev.
+Biochem.
+78, 993–1016.
+Jaiswai Jk & simon sM (2004) potentials and pitfalls of fluorescent quantum dots for biological imaging.
+Trends Cell Biol.
+14, 497–504.
+klar ta, Jakobs s, Dyba M et al.
+(2000) Fluorescence microscopy with diffraction resolution barrier broken by stimulated emission.
+Proc.
+Natl Acad.
+Sci.
+USA 97, 8206–8210.
+Lippincott-schwartz J & patterson gh (2003) Development and use of fluorescent protein markers in living cells.
+Science 300, 87–91.
+Lippincott-schwartz J, altan-Bonnet n & patterson g (2003) photobleaching and photoactivation: following protein dynamics in living cells.
+Nat.
+Cell Biol.
+5(suppl), s7–s14.
+Mcevoy aL, greenfield D, Bates M & Liphardt J (2010) Q&a: single-molecule localization microscopy for biological imaging.
+BMC Biol.
+8, 106.
+Minsky M (1988) Memoir on inventing the confocal scanning microscope.
+Scanning 10, 128–138.
+Miyawaki a, sawano a & kogure t (2003) Lighting up cells: labelling proteins with fluorophores.
+Nat.
+Cell Biol.
+5(suppl), s1–s7.
+parton rM & read nD (1999) Calcium and ph imaging in living cells.
+in Light Microscopy in Biology.
+a practical approach, 2nd ed.
+(Lacey aJ ed.).
+oxford: oxford University press.
+patterson g, Davidson M, Manley s & Lippincott-schwartz J (2010) superresolution imaging using single-molecule localization.
+Annu.
+Rev.
+Phys.
+Chem.
+61, 345–367.
+rust MJ, Bates M & Zhuang X (2006) sub-diffraction-limit imaging by stochastic optical reconstruction microscopy (storM).
+Nat.
+Methods 3, 793–795.
+sako Y & Yanagida t (2003) single-molecule visualization in cell biology.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+4(suppl), ss1–ss5.
+schermelleh L, heintzmann r & Leonhardt h (2010) a guide to super-resolution fluorescence microscopy.
+J.
+Cell Biol.
+190, 165–175.
+shaner nC, steinbach pa & tsien rY (2005) a guide to choosing fluorescent proteins.
+Nat.
+Methods 2, 905–909.
+sluder g & Wolf De (2007) Digital Microscopy, 3rd ed: Methods in Cell Biology, Vol 81.
+san Diego: academic press.
+stephens DJ & allan VJ (2003) Light microscopy techniques for live cell imaging.
+Science 300, 82–86.
+tsien rY (2008) Constructing and exploiting the fluorescent protein paintbox.
+nobel prize Lecture.
+www.nobelprize.org
+
+White Jg, amos WB & Fordham M (1987) an evaluation of confocal versus conventional imaging of biological structures by fluorescence light microscopy.
+J.
+Cell Biol.
+105, 41–48.
+Zernike F (1955) how i discovered phase contrast.
+Science 121, 345–349.
+Looking at Cells and Molecules in the Electron Microscope allen tD & goldberg MW (1993) high-resolution seM in cell biology.
+Trends Cell Biol.
+3, 205–208.
+Baumeister W (2002) electron tomography: towards visualizing the molecular organization of the cytoplasm.
+Curr.
+Opin.
+Struct.
+Biol.
+12, 679–684.
+Böttcher B, Wynne sa & Crowther ra (1997) Determination of the fold of the core protein of hepatitis B virus by electron cryomicroscopy.
+Nature 386, 88–91.
+Dubochet J, adrian M, Chang J-J et al.
+(1988) Cryo-electron microscopy of vitrified specimens.
+Q.
+Rev.
+Biophys.
+21, 129–228.
+Frank J (2003) electron microscopy of functional ribosome complexes.
+Biopolymers 68, 223–233.
+Each bacteriorhodopsin molecule is folded into seven closely packed trans-membrane α helices and contains a single light-absorbing group, or chromophore (in this case, retinal), which gives the protein its purple color.
+Retinal is vitamin A in its aldehyde form and is identical to the chromophore found in rhodopsin of the photoreceptor cells of the vertebrate eye (discussed in Chapter 15).
+Retinal is covalently linked to a lysine side chain of the bacteriorhodopsin protein.
+When activated by a single photon of light, the excited chromophore changes its shape and causes a series of small conformational changes in the protein, resulting in the transfer of one H+ from the inside to the outside of the cell (Figure 10–31A).
+In bright light, each bacteriorhodopsin molecule can pump several hundred protons per second.
+the location of the retinal chromophore (purple) and the probable pathway taken by h+ during the light-activated pumping cycle are shown.
+the first and key step is the passing of an h+ from the chromophore to the side chain of aspartic acid 85 (red, located next to the chromophore) that occurs upon absorption of a photon by the chromophore.
+Subsequently, other h+ transfers—in the numerical order indicated and utilizing the hydrophilic amino acid side chains that line a path through the membrane—complete the pumping cycle and return the enzyme to its starting state.
+color code: glutamic acid (orange), aspartic acid (red), arginine (blue).
+(B) the high-resolution crystal structure of bacteriorhodopsin shows many lipid molecules (yellow with red head groups) that are tightly bound to specific places on the surface of the protein.
+(A, adapted from h.
+luecke et al., Science 286:255–261, 1999.
+With permission from AAAS; B, from h.
+luecke et al., J.
+Mol.
+Biol.
+291:899–911, 1999.
+With permission from Academic press.)
+
+Interactions with specific lipids are thought to help stabilize many membrane proteins, which work best and sometimes crystallize more readily if some of the lipids remain bound during detergent extraction, or if specific lipids are added back to the proteins in detergent solutions.
+The specificity of these lipid–protein interactions helps explain why eukaryotic membranes contain such a variety of lipids, with head groups that differ in size, shape, and charge.
+We can think of the membrane lipids as constituting a two-dimensional solvent for the proteins in the membrane, just as water constitutes a three-dimensional solvent for proteins in an aqueous solution: some membrane proteins can function only in the presence of specific lipid head groups, just as many enzymes in aqueous solution require a particular ion for activity.
+Bacteriorhodopsin is a member of a large superfamily of membrane proteins with similar structures but different functions.
+For example, rhodopsin in rod cells of the vertebrate retina and many cell-surface receptor proteins that bind extracellular signal molecules are also built from seven transmembrane α helices.
+These proteins function as signal transducers rather than as transporters: each responds to an extracellular signal by activating a GTP-binding protein (G protein) inside the cell and they are therefore called G-protein-coupled receptors (GPCRs), as we discuss in Chapter 15 (see Figure 15–6B).
+Although the structures of bacteriorhodopsins and GPCRs are strikingly similar, they show no sequence similarity and thus probably belong to two evolutionarily distant branches of an ancient protein family.
+A related class of membrane proteins, the channelrhodopsins that green algae use to detect light, form ion channels when they absorb a photon.
+Oesterhelt D (1998) the structure and mechanism of the family of retinal proteins from halophilic archaea.
+Curr.
+Opin.
+Struct.
+Biol.
+8, 489–500.
+popot J-l (2010) Amphipols, nanodiscs, and fluorinated surfactants: three nonconventional approaches to studying membrane proteins in aqueous solution.
+Annu.
+Rev.
+Biochem.
+79, 737–775.
+prinz WA & hinshaw Je (2009) Membrane-bending proteins.
+Crit.
+Rev.
+Biochem.
+Mol.
+Biol.
+44, 278–291.
+rao M & Mayor S (2014) Active organization of membrane constituents in living cells.
+Curr.
+Opin.
+Cell Biol.
+29, 126–132.
+reig n & van der goot Fg (2006) About lipids and toxins.
+FEBS Lett.
+580, 5572–5579.
+Sharon n & lis h (2004) history of lectins: from hemagglutinins to biological recognition molecules.
+Glycobiology 14, 53r–62r.
+Sheetz Mp (2001) cell control by membrane-cytoskeleton adhesion.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+2, 392–396.
+Shibata Y, hu J, Kozlov MM & rapoport tA (2009) Mechanisms shaping the membranes of cellular organelles.
+Annu.
+Rev.
+Cell Dev.
+Biol.
+25, 329–354.
+The arrows indicate the direction in which signals are conveyed.
+It contains a covalently bound retinal group that absorbs light and undergoes an isomerization reaction, which triggers a conformational change in the protein, opening an ion channel in the plasma membrane.
+In contrast to bacteriorhodopsin, which is a light-driven proton pump, channelrhodopsin is a light-driven cation channel.
+Some of these proteins are conveyed to peroxisomes via peroxisomal precursor vesicles that bud from the ER, but most are synthesized in the cytosol and directly imported.
+rhodopsin is the light-sensitive protein in rod photoreceptor cells in the mammalian retina (discussed in Chapter 15).
+(a) a hydropathy plot (see figure 10–20) identifies seven short hydrophobic regions in rhodopsin.
+The GPCR superfamily includes rhodopsin, the light-activated protein in the vertebrate eye, as well as the large number of olfactory receptors in the vertebrate nose.
+Other family members are found in unicellular organisms: the receptors in yeasts that recognize secreted mating factors are an example.
+It is likely that the GPCRs that mediate cell–cell signaling in multicellular organisms evolved from the sensory receptors in their unicellular eukaryotic ancestors.
+It is remarkable that almost half of all known drugs work through GPCRs or the signaling pathways GPCRs activate.
+Of the many hundreds of genes in the human genome that encode GPCRs, about 150 encode orphan receptors, for which the ligand is unknown.
+Many of them are likely targets for new drugs that remain to be discovered.
+When an extracellular signal molecule binds to a GPCR, the receptor undergoes a conformational change that enables it to activate a trimeric GTP-binding protein (G protein), which couples the receptor to enzymes or ion channels in the membrane.
+In some cases, the G protein is physically associated with the receptor before the receptor is activated, whereas in others it binds only after receptor activation.
+Meyer, L.
+Stryer, and  H.
+The pathway has been especially well studied in rod photoreceptors (rods) in the vertebrate retina.
+Rods are responsible for noncolor vision in dim light, whereas cone photoreceptors (cones) are responsible for color vision in bright light.
+A rod photoreceptor is a highly specialized cell with outer and inner segments, a cell body, and a synaptic region where the rod passes a chemical signal to a retinal nerve cell (Figure 15–38).
+This nerve cell relays the signal to another nerve cell in the retina, which in turn relays it to the brain.
+The phototransduction apparatus is in the outer segment of the rod, which contains a stack of discs, each formed by a closed sac of membrane that is densely packed with photosensitive rhodopsin molecules.
+Each rhodopsin molecule contains a covalently attached chromophore, 11-cis retinal, which isomerizes almost instantaneously to all-trans retinal when it absorbs a single photon.
+The isomerization alters the shape of the retinal, forcing a conformational change in the protein (opsin).
+The activated rhodopsin molecule then alters the conformation of the G protein transducin (Gt), causing the transducin α subunit to activate cyclic GMP phosphodiesterase.
+The phosphodiesterase then hydrolyzes cyclic GMP, so that cyclic GMP levels in the cytosol fall.
+Because the neurotransmitter inhibits many of the postsynaptic retinal neurons, illumination serves to free the neurons from inhibition and thus, in effect, excites them.
+The neural connections of the retina lie between the light source and the outer segment, and so the light must pass through the synapses and rod cell nucleus to reach the light sensors.
+to Na+, so that when they close, the normal influx of Ca2+ is inhibited, causing the Ca2+ concentration in the cytosol to fall.
+The decrease in Ca2+ concentration stimulates guanylyl cyclase to replenish the cyclic GMP, rapidly returning its level to where it was before the light was switched on.
+A specific Ca2+-sensitive protein mediates the activation of guanylyl cyclase in response to the fall in Ca2+ levels.
+In contrast to calmodulin, this protein is inactive when Ca2+ is bound to it and active when it is Ca2+-free.
+It therefore stimulates the cyclase when Ca2+ levels fall following a light response.
+Negative feedback mechanisms do more than just return the rod to its resting state after a transient light flash; they also help the rod to adapt, stepping down the response when the rod is exposed to light continuously.
+The GEF that mediates Ras activation by RTKs was discovered by genetic studies of eye development in Drosophila, where an RTK called Sevenless (Sev) is required for the formation of a photoreceptor cell called R7.
+Genetic screens for components of this signaling pathway led to the discovery of a Ras-GEF called Son-of-sevenless (Sos).
+Further genetic screens uncovered another protein, now called Grb2, which is an adaptor protein that links the Sev receptor to the Sos protein; the SH2 domain of the Grb2 adaptor binds to the activated receptor, while its two SH3 domains bind to Sos.
+Sos then promotes Ras activation.
+Biochemical and cell biological studies have shown that Grb2 and Sos also link activated RTKs to Ras in mammalian cells, revealing that this is a highly conserved mechanism in RTK signaling (Figure 15–47).
+Once activated, Ras activates various other signaling proteins to relay the signal downstream, as we discuss next.
+Both the tyrosine phosphorylations and the activation of Ras triggered by activated RTKs are usually short-lived (Figure 15–48).
+Tyrosine-specific protein phosphatases quickly reverse the phosphorylations, and Ras-GAPs induce activated 0.1 0.05
+
+Figure 15–47 How an RTK activates Ras.
+Grb2 recognizes a specific phosphorylated tyrosine on the activated receptor by means of an SH2 domain and recruits Sos by means of two SH3 domains.
+Sos stimulates the inactive Ras protein to replace its bound GDP by GTP, which activates Ras to relay the signal downstream.
+Figure 15–48 Transient activation of Ras revealed by single-molecule fluorescence resonance energy transfer (FReT).
+(A) Schematic drawing of the experimental strategy.
+Cells of a human cancer cell line are genetically engineered to express a Ras protein that is covalently linked to yellow fluorescent protein (YFP).
+GTP that is labeled with a red fluorescent dye is microinjected into some of the cells.
+It was originally identified because it causes severe developmental defects in the progeny of sheep grazing on such lilies; these include the presence of a single central eye (a condition called cyclopia), which is also seen in mice that are deficient in Hedgehog signaling.
+In the intact body, the SCN cells receive neural cues from the retina, entraining the SCN cells to the daily cycle of light and dark; they also send information about the time of day to another brain area, the pineal gland, which relays the time signal to the rest of the body by releasing the hormone melatonin in time with the clock.
+Although the SCN cells have a central role as timekeepers in mammals, almost all the other cells in the mammalian body have an internal circadian rhythm, which has the ability to reset in response to light.
+Similarly, in Drosophila, many different types of cells have a similar circadian clock, which continues to cycle when they have been dissected away from the rest of the fly and can be reset by externally imposed light and dark cycles.
+The working of circadian clocks, therefore, is a fundamental problem in cell biology.
+Although we do not yet understand all the details, studies in a wide variety of organisms have revealed the basic principles and molecular components.
+The key principle is that circadian clocks generally depend on negative feedback loops.
+However, because the term photoreceptor is also used for light-sensitive cells in the animal retina (see Figure 15–38), we shall use the term photoprotein instead.
+All photoproteins sense light by means of a covalently attached light-absorbing chromophore, which changes its shape in response to light and then induces a change in the protein’s conformation.
+The best-known plant photoproteins are the phytochromes, which are present in all plants and in some algae but are absent in animals.
+These are dimeric, cytoplasmic serine/threonine kinases, which respond differentially and reversibly to red and far-red light: whereas red light usually activates the kinase activity of the phytochrome, far-red light inactivates it.
+When activated by red light, the phytochrome is thought to phosphorylate itself and then to phosphorylate one or more other proteins in the cell.
+In some light responses, the activated phytochrome translocates into the nucleus, where it activates transcription regulators to alter gene transcription (Figure 15–73).
+In other cases, the activated phytochrome activates a latent transcription regulator in the cytoplasm, which then translocates into the nucleus to regulate gene transcription.
+In still other cases, the photoprotein triggers signaling pathways in the cytosol that alter the cell’s behavior without involving the nucleus.
+Plants sense blue light using photoproteins of two other sorts, phototropin and cryptochromes.
+The large-scale polarity information conveyed by cytoskeletal organization is often maintained over the lifetime of the cell.
+Polarized epithelial cells use organized arrays of microtubules, actin filaments, and intermediate filaments to maintain the critical differences between the apical surface and the basolateral surface.
+They also must maintain strong adhesive contacts with one another to enable this single layer of cells to serve as an effective physical barrier (Figure 16–4).
+As a striking example, mutations in a particular human β-tubulin gene give rise to a paralytic eye-movement disorder due to loss of ocular nerve function.
+Similarly, the rod and cone cells of the vertebrate retina possess a primary cilium equipped with an expanded tip called the outer segment, which is specialized for converting light into a neural signal (see Figure 15–38).
+Maintenance of the outer segment requires continuous IFT-mediated transport of large quantities of lipids and proteins into the cilium, at rates of up to 2000 molecules per minute.
+The links between cilia function and the senses of sight and smell are underscored by Bardet-Biedl syndrome, a set of disorders associated with defects in IFT, the cilium, or the basal body.
+Patients with Bardet-Biedl syndrome cannot smell and suffer from retinal degeneration.
+Other types of blistering diseases, including disorders of the mouth, esophageal lining, and the cornea of the eye, are caused by mutations in the different keratins whose expression is specific to those tissues.
+All of these maladies are typified by cell rupture as a consequence of mechanical trauma and a disorganization or clumping of the keratin filament cytoskeleton.
+Many of the specific mutations that cause these diseases alter the ends of the central rod domain, demonstrating the importance of this particular part of the protein for correct filament assembly.
+The central member of the Rb family, the Rb protein itself, was identified originally through studies of an inherited form of eye cancer in children, known as retinoblastoma (discussed in Chapter 20).
+The loss of both copies of the Rb gene leads to excessive proliferation of some cells in the developing retina, suggesting that the Rb protein is particularly important for restraining cell division in this tissue.
+The complete loss of Rb does not immediately cause increased proliferation of retinal or other types of cells, in part because Cdh1 and CKIs also help inhibit progression through G1 and in part because other cell types contain Rb-related proteins that provide backup support in the absence of Rb.
+It is also likely that other proteins, unrelated to Rb, help to regulate the activity of E2F.
+Additional layers of control promote an overwhelming increase in S-Cdk activity at the beginning of S phase.
+Danial NN & korsmeyer SJ (2004) Cell death: critical control points.
+Cell 116, 205–219.
+The matrix can become calcified to form the rock-hard structures of bone or teeth, or it can form the transparent substance of the cornea, or it can adopt the ropelike organization that gives tendons their enormous tensile strength.
+It forms the jelly in a jellyfish.
+Covering the body of a beetle or a lobster, it forms a rigid carapace.
+Moreover, the extracellular matrix is more than a passive scaffold to provide physical support.
+It has an active and complex role in regulating the behavior of the cells that touch it, inhabit it, or crawl through its meshes, influencing their survival, development, migration, proliferation, shape, and function.
+this scanning electron micrograph shows tissue from the cornea of a rat.
+the extracellular matrix surrounding the fibroblasts is here composed largely of collagen fibrils.
+the glycoproteins, hyaluronan, and proteoglycans, which normally form a hydrated gel filling the interstices of the fibrous network, have been removed by enzyme and acid treatment.
+(Courtesy of t.
+Nishida.) sizes (Figure 19–31).
+Mammals are thought to have almost 300 matrix proteins, including about 36 proteoglycans, about 40 collagens, and over 200 glycoproteins, which usually contain multiple subdomains and self-associate to form multimers.
+Add to this the large number of matrix-associated proteins and enzymes that can modify matrix behavior by cross-linking, degradation, or other mechanisms, and one begins to see that the matrix is an almost infinitely variable material.
+Each tissue contains its own unique blend of matrix components, resulting in an extracellular matrix that is specialized for the needs of that tissue.
+The proteoglycan molecules in connective tissue typically form a highly hydrated, gel-like “ground substance” in which collagens and glycoproteins are embedded.
+In mature bone and in the cornea, they are arranged in orderly plywoodlike layers, with the fibrils in each layer lying parallel to one another but nearly at right angles to the fibrils in the layers on either side.
+this organization is also found in mature bone and in the cornea.
+(Courtesy of Jerome Gross.) 5 µm (A) type IX collagen molecule fbril of type II collagen (B) (C) 100 nm Figure 19–42 Type IX collagen.
+(a) type IX collagen molecules binding  in a periodic pattern to the surface of a fibril containing type II collagen.
+Type IX molecules bind to type-II-collagen-containing fibrils in cartilage, the cornea, and the vitreous of the eye (Figure 19–42), whereas type XII molecules bind to type-I-collagen-containing fibrils in tendons and various other tissues.
+Fibril-associated collagens are thought to mediate the interactions of collagen fibrils with one another and with other matrix macromolecules to help determine the organization of the fibrils in the matrix.
+Cells help Organize the Collagen Fibrils they Secrete by Exerting tension on the Matrix
+
+Cells interact with the extracellular matrix mechanically as well as chemically, and studies in culture suggest that the mechanical interaction can have dramatic effects on the architecture of connective tissue.
+Thus, when fibroblasts are mixed with a meshwork of randomly oriented collagen fibrils that form a gel in a culture dish, the fibroblasts tug on the meshwork, drawing in collagen from their surroundings and thereby causing the gel to contract to a small fraction of its initial volume.
+By similar activities, a cluster of fibroblasts surrounds itself with a capsule of densely packed and circumferentially oriented collagen fibers.
+If two small pieces of embryonic tissue containing fibroblasts are placed far apart on a collagen gel, the intervening collagen becomes organized into a compact band of aligned fibers that connect the two explants (Figure 19–43).
+The fibroblasts subsequently migrate out from the explants along the aligned collagen fibers.
+Thus, the fibroblasts influence the alignment of the collagen fibers, and the collagen fibers in turn affect the distribution of the fibroblasts.
+Fibroblasts may have a similar role in organizing the extracellular matrix inside the body.
+First they synthesize the collagen fibrils and deposit them in the correct orientation.
+Arrays of microfibrils are elastic in their own right, and in some places they persist in the absence of elastin: they help to hold the lens in its place in the eye, for example.
+Microfibrils are composed of a number of distinct glycoproteins, including the large glycoprotein fibrillin, which binds to
+
+Figure 19–44 elastic fibers.
+Figure 19–51 The basal lamina in the cornea of a chick embryo.
+In this scanning electron micrograph, some of the epithelial cells have been removed to expose the upper surface of the matlike basal lamina.
+a network of collagen fibrils in the underlying connective tissue interacts with the lower face of the lamina.
+(Courtesy of robert trelstad.) typically contains the glycoproteins laminin, type IV collagen, and nidogen, along with the proteoglycan perlecan.
+Other common basal lamina components are fibronectin and type XVIII collagen (an atypical member of the collagen family, forming the core protein of a proteoglycan).
+The key insight that led to the discovery of the first tumor suppressor gene came from studies of a rare type of human cancer, retinoblastoma, which arises from cells in the retina of the eye that are converted to a cancerous state by an unusually small number of mutations.
+As often happens in biology, the discovery arose from examination of a special case, but it turned out to reveal a gene of widespread importance.
+Retinoblastoma occurs in childhood, and tumors develop from neural precursor cells in the immature retina.
+About one child in 20,000 is afflicted.
+One form of the disease is hereditary, and the other is not.
+In the hereditary form,
+
+Figure 20–19 Mutation of the epidermal growth factor (EGF) receptor can make it active even in the absence of EGF, and consequently oncogenic.
+Only one of the possible types of activating mutations is illustrated here.
+NORMAL, HEALTHY INDIVIDUAL HEREDITARY RETINOBLASTOMA NONHEREDITARY RETINOBLASTOMA occasional cell inactivates one of its two good Rb genes excessive cell proliferation leading to retinoblastoma excessive cell proliferation leading to retinoblastoma
+
+RESULT: MOST PEOPLE WITH INHERITED RESULT: ONLY ABOUT 1 IN 30,000 RESULT: NO TUMOR multiple tumors usually arise independently, affecting both eyes; in the nonhereditary form, only one eye is affected, and by only one tumor.
+A few individuals with retinoblastoma have a visibly abnormal karyotype, with a deletion of a specific band on chromosome 13 that, if inherited, predisposes an individual to the disease.
+Deletions of this same region are also encountered in tumor cells from some patients with the nonhereditary disease, which suggested that the cancer was caused by loss of a critical gene in that location.
+Using the location of this chromosomal deletion, it was possible to clone and sequence the Rb gene.
+It was then discovered that those who suffer from the hereditary form of the disease have a deletion or loss-of-function mutation present in one copy of the Rb gene in every somatic cell.
+These cells are predisposed to becoming cancerous, but do not do so if they retain one good copy of the gene.
+The retinal cells that are cancerous are defective in both copies of Rb because of a somatic event that has eliminated the function of the previously good copy.
+In patients with the nonhereditary form of the disease, by contrast, the noncancerous cells show no defect in either copy of Rb, while the cancerous cells have become defective in both copies.
+These nonhereditary retinoblastomas are very rare because they require two independent events that inactivate the same gene on two chromosomes in a single retinal cell lineage (Figure 20–20).
+(B) The polyposis colon is completely covered by hundreds of projecting polyps, each resembling a tiny cauliflower when viewed with the naked eye.
+(Courtesy of Andrew Wyllie and Mark Arends.) adenomatous polyposis coli (FAP).
+misexpression of Eyeless/Pax6 in misexpression of wild type wing precursors Eyeless/Pax6 in leg precursors
+
+Figure 21–2 Homologous proteins can function interchangeably.
+(a–c) the eyeless protein (also called pax6) controls eye development in Drosophila and, when misexpressed during development, can cause an eye to form in an abnormal site, such as a wing (B) or a leg (c).
+the scanning electron micrographs show a patch of eye tissue on the leg of a fly resulting from misexpression of Drosophila Eyeless (e) and of squid Pax6 (F).
+the homologous protein from a human or practically any animal possessing eyes, when similarly misexpressed in a transgenic fly, has the same effect.
+the entire eye of a normal Drosophila is shown for comparison in (a) and (D).
+(B–c, courtesy of Georg halder; D–F, from S.
+I.
+tomarev, et al.
+Proc.
+Natl Acad.
+Sci.
+USA 94:2421–2426, 1997.
+With permission from National academy of Sciences.)
+
+Animals live by eating other organisms.
+It will also give rise to the whole of the nervous system, central and peripheral, including not only neurons and glia but also the sensory cells of the nose, the ear, the eye, and other sense organs.
+(B, after t.
+Mohun et al., Cell 22:9–15, 1980.
+As a result, the differences between species are usually more striking to our human eye than the similarities.
+But at the level of the underlying molecular mechanisms and the macromolecules that mediate them, the reverse is true: the similarities among all animals are profound and extensive.
+A famous example is the transcription regulator Eyeless.
+When it is artificially expressed in a patch of cells in the leg precursors of Drosophila, a well-organized eye-like organ develops on the leg, with the various eye cell types correctly arranged (see Figure 7–35B); conversely, loss of the Eyeless gene results in flies that lack eyes.
+Moreover, loss of the Eyeless homolog Pax6 in vertebrates likewise leads to loss of eye structures.
+Eyeless, for example, is both necessary and sufficient to generate eye structures in Drosophila.
+To refine the anatomical pattern within such an organ, the cells interact locally, both by diffusible inductive signals and by short-range mechanisms.
+Often, the cells compete with one another by lateral inhibition.
+This process results in activation of the Notch signaling pathway in one cell and inhibition in its neighbors, generating two different cell types.
+Asymmetric cell divisions, in which daughter cells inherit different molecular determinants from the mother cell, provide an additional way to organize a fine-grained diversity of cell types.
+Evidence from recent evolutionary events indicates that anatomical changes are mostly driven by changes in regulatory DNA sequences that determine when and where developmental genes are expressed.
+How the striking diversity in body structures has evolved over longer times remains largely unknown, although it seems likely that similar principles apply.
+the arrows indicate the direction in which signals are conveyed.
+The vertebrate spinal cord, the brain, and the retina of the eye together constitute the central nervous system (CNS).
+The brain and eyes develop from the anterior neural tube and the spinal cord from the posterior.
+The axon projection from the eye to the brain provides an important example.
+The neurons in the retina that convey visual information back to the brain are called retinal ganglion cells (RGCs).
+There are more than a million of them in humans, each one reporting on a different part of the visual field.
+Their axons converge on the optic nerve head at the back of the eye and travel together along the developing optic nerve toward the brain.
+In connecting with tectal neurons, the RGC axons distribute themselves in a predictable pattern according to the arrangement of their cell bodies in the retina: RGCs that are neighbors in the retina connect with target cells that are neighbors in the tectum.
+The orderly projection creates a retinotopic map of visual space on the tectum (Figure 21–75).
+And in the somatosensory
+
+Figure 21–75 The neural map from  eye to brain in a young zebrafish.
+(a) Diagrammatic view, looking down on the top of the head.
+(B) Fluorescence micrograph.
+Fluorescent tracer dyes have been injected into each eye—red into the anterior part, green into the posterior part.
+the tracer molecules have been taken up by the neurons in the retina and carried along their axons, revealing the paths they take to the optic tectum in the brain and the map that they form there.
+(courtesy  of chi-Bin chien, from D.h.
+Sanes, t.a.
+reh and W.a.
+harris, Development of the Nervous System.
+San Diego, ca: academic press, 2000.) genitalia leg toesfoot intra-abdominalpharynx tongue teeth, gums, and jawlower lip lips upper lip facenoseeyethumbindexmiddleringlittlehandwristforearmelbowarmshoulderheadnecktrunkhip
+
+Figure 21–76 A map of the body surface in the human brain.
+The retinal axons grow back to the optic tectum, restoring normal vision.
+If, however, the eye is in addition rotated in its socket at the time of cutting of the nerve, so as to put originally ventral retinal cells in the position of dorsal retinal cells, vision is still restored, but with an awkward flaw: the animal behaves as though it sees the world upside down and left–right inverted (Figure 21–77).
+This is because the misplaced retinal cells make the connections appropriate to their original, not their actual, positions.
+It seems that the retinal ganglion cells (RGCs) have positional values—position-specific biochemical properties representing records of their original location in the retina, assigned perhaps by earlier morphogen gradients, and making RGCs on opposite sides of the retina intrinsically different.
+It is this intrinsic characteristic that guides the retinal axons to their appropriate target sites in the tectum.
+Those target sites themselves are distinguishable by the
+
+Figure 21–77 Neurons in different regions of the retina project axons  to different regions in the tectum.
+Neurons (rGcs) in the anterior retina project axons to the posterior tectum (as shown in Figure 21–75 for zebrafish).
+regeneration experiments show that retinal neurons have an intrinsic preference for the part of the tectum they normally connect to.
+If the eye is surgically rotated when the optic nerve is cut, the regenerating retinal axons connect to their original targets, creating an inverted map.
+(after e.
+Kandel et al., principles of Neural Science, 5th ed., New York: McGraw hill Medical, 2012.)
+
+Figure 21–78 Selectivity of retinal axons growing over tectal membranes.
+(a) Diagram of an experiment performed with cells from a chick embryo.
+the culture substratum is coated with alternating stripes of membrane prepared either from posterior tectum or from anterior tectum.
+axons from posterior retina grow on anterior tectal membrane but are repelled by posterior tectal membrane.
+axons from anterior retina show different (less selective) behavior.
+(B) photograph of results.
+the retinal axons, growing out from the left, are made visible by staining them with a fluorescent marker.
+the selective pattern of outgrowth shows that anterior tectum differs from posterior tectum, and anterior retina correspondingly differs from posterior retina.
+In the intact organism, this serves to orient a retinotopic map; the map is refined by subsequent competitive interactions among the anterior and posterior retinal axons, which push the anterior retinal cells off anterior tectal territory.
+(From J.
+Walter et al., Development 101:685–696, 1987.With permission from the company of Biologists.) retinal axons because the tectal cells also carry positional labels.
+Thus, the neural map depends on a correspondence between two systems of positional markers, one in the retina and the other in the tectum.
+How are these markers used to make the map?
+When posterior axons are allowed to grow out over a carpet of anterior or posterior tectal membranes in a culture dish, they show selectivity.
+Posterior axons strongly prefer the anterior tectal membranes, as in vivo, whereas anterior axons show no preference or prefer posterior tectal membranes (Figure 21–78).
+The key difference between anterior and posterior tectum is not an attractive factor on the anterior tectum but a repulsive factor on the posterior tectum, to which posterior retinal axons are sensitive but anterior retinal axons are not.
+If a posterior retinal growth cone touches posterior tectal membrane, it collapses its filopodia and withdraws.
+In this system, as in others that we have mentioned, the repulsive interactions are mediated by ephrin–Eph signaling—specifically, EphrinA–EphA signaling for the anteroposterior axis (Figure 21–79).
+An analogous mechanism based on EphB–EphrinB signaling orients the dorsoventral axis of the retinotopic map.
+These mechanisms serve to orient the map along both axes, but they are not enough by themselves to ensure accurate point-to-point detail.
+This is brought about through a long process of adjustment that fills in and refines the map through interactions among the RGC axon terminals as they compete for territory on the tectum.
+(a) Neurons in the posterior retina express epha.
+as their axons reach the tectum, they are repelled by high levels of ephrina protein in the posterior tectum and project preferentially to the anterior tectum.
+(B) In epha-mutant mice, posterior retinal axons feel no such repulsion and project more widely within the tectum.
+(after e.
+In the brain of most mammals, axons relaying visual inputs from the two eyes are brought together in a specific neuronal layer in the visual region of the cerebral cortex.
+Here, they form two overlapping maps of the external visual field, one as perceived through the right eye, the other as perceived through the left.
+Although there may be a tendency for rightand left-eye inputs to be segregated even before synaptic communication begins, a large proportion of the axons carrying information from the two eyes at early stages form synapses together on shared target neurons in the visual cortex.
+Figure 21–85 Ocular dominance columns in the visual cortex of a monkey’s brain, and their sensitivity to visual experience.
+(a) Normally, stripes of cortical cells driven by the right eye alternate with stripes, of equal width, driven by the left eye.
+the stripes, set up before birth, are revealed here by injecting a radioactive tracer molecule into one eye, allowing time for this tracer to be transported to the visual cortex, and detecting radioactivity there by autoradiography, in sections cut parallel to the cortical surface.
+(B) If one eye is kept covered after birth, during the sensitive period of development, and thus deprived of visual experience, its stripes shrink and those of the active eye expand.
+In this way, the deprived eye may lose the power of vision almost entirely.
+(From
+
+D.h.
+hubel, t.N.
+Wiesel and S.
+LeVay, Philos.
+Trans.
+R.
+Soc.
+Lond.
+B Biol.
+Sci.
+278:377–409, 1977.
+With permission from the royal Society.) however, occurring spontaneously and independently in each retina before birth, leads to a remarkable pattern of ocular dominance columns in the visual cortex: stripes of cells driven by inputs from the right eye alternating with stripes driven by inputs from the left eye (Figure 21–85).
+The basis for these phenomena became clear from ingenious experiments interfering artificially with visual experience and altering the coordination of electrical signaling in the two eyes.
+A pair of axons bringing information from neighboring sites in the left eye will frequently fire together, and therefore wire together, as will a pair of axons from neighboring sites in the right eye; but a right-eye axon and a left-eye axon will rarely fire together, and will instead compete.
+Indeed, if activity from both eyes is silenced using toxins that block axonal electrical activity or synaptic signaling, as described above, the inputs fail to segregate correctly.
+The segregation of inputs from the two eyes is only the first of a series of activity-dependent adjustments of visual connections, whose maintenance is extraordinarily sensitive to experience early in life.
+If, during a certain sensitive period (ending at about 5 years of age in humans), one eye is kept covered for a time so as to deprive it of visual stimulation, while the other eye is allowed normal stimulation, the deprived eye loses its synaptic connections to the cortex and becomes almost entirely, and irreversibly, blind.
+halder G, callaerts p & Gehring WJ (1995) Induction of ectopic eyes by targeted expression of the eyeless gene in Drosophila.
+Science 267, 1788–1792.
+Kornberg tB & roy S (2014) cytonemes as specialized signaling filopodia.
+Development 141, 729–36.
+Knoblich Ja (2010) asymmetric cell division: recent developments and their implications for tumour biology.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+11, 849–860.
+Lander aD (2013) how cells know where they are.
+Science 339, 923–27.
+Lewis eB (1978) a gene complex controlling segmentation in Drosophila.
+Nature 276, 565–570.
+Müller p, rogers KW, Jordan BM et al.
+(2012) Differential diffusivity of Nodal and Lefty underlies a reaction-diffusion patterning system.
+Science 336, 721–724.
+Nüsslein-Volhard c & Wieschaus e (1980) Mutations affecting segment number and polarity in Drosophila.
+Nature 287, 795–801.
+ringrose L & paro r (2007) polycomb/trithorax response elements and epigenetic memory of cell identity.
+Development 134, 223–232.
+Shulman JM & St Johnston D (1999) pattern formation in single cells.
+Trends Cell Biol.
+9, M60–64.
+von Dassow G, Meir e, Munro eM & Odell GM (2000) the segment polarity network is a robust developmental module.
+Nature 406, 188–192.
+Brown DD & cai L (2007) amphibian metamorphosis.
+Dev.
+Biol.
+306, 20–33.
+Giraldez aJ, Mishima Y, rihel J et al.
+hubel Dh & Wiesel tN (1965) Binocular interaction in striate cortex of kittens reared with artificial squint.
+J.
+Some tissues lack Stem Cells and are not Renewable
+
+The variety among tissues in the capacity for self-renewal is illustrated in a striking way by comparing the olfactory epithelium in the nose, the auditory epithelium of the inner ear, and the photoreceptive epithelium of the retina.
+In contrast, in mammals at least, the auditory epithelium and the retinal epithelium lack stem cells, and their sensory receptor cells—the sensory hair cells in the ear, the photoreceptors in the retina—are irreplaceable.
+If they are destroyed— whether by too much exposure to loud noise, by looking into the beam of a laser, or through degenerative processes in old age—the loss is permanent.
+Many tissues in the adult mammalian body are continually renewed by stem cells.
+Stem cells, by definition, are not terminally differentiated and have the ability to divide throughout the organism’s lifetime, yielding some progeny that differentiate and others that remain stem cells.
+The lining of the gut renews itself more rapidly than any other tissue in the mammalian body and provides a paradigm for the workings of stem-cell systems.
+At an opposite extreme, some tissues, such as the sensory epithelia of the ear and the eye, do not undergo any turnover and are not renewable: their cells, once lost, are lost forever.
+FibRoblaStS and theiR tRanSFoRmationS:  the ConneCtive-tiSSue Cell Family
+
+From epithelia, with their varied patterns of renewal and their enormous variety of protective, absorptive, secretory, sensory, and biosynthetic functions, we turn now to connective tissues.
+Connective tissues typically consist of cells dispersed in extracellular matrix that they themselves secrete, as discussed in Chapter 19.
+they form the dilator muscle of the eye’s iris and serve to expel saliva, sweat, and milk from the corresponding glands.
+(b, courtesy of Junzo desaki;  C, from t.
+We can watch the behavior of the cells in naturally transparent structures, such as the cornea of the eye or the fin of a tadpole, or in tissue culture, or in the embryo.
+The embryonic retina, which blood vessels invade according to a predictable timetable, provides a convenient example for experimental study.
+(b) blood capillaries sprouting in the retina of an embryonic mouse that had a red dye injected into the bloodstream, revealing the capillary lumen opening up behind the tip cell (Movie 22.2).
+(b, from h.
+Gerhardt et al., J.
+Cell Biol.
+161:1163–1177, 2003.
+Less benignly, a small sample of tumor tissue implanted in the cornea, which normally lacks blood vessels, causes blood vessels to grow quickly toward the implant from the vascular margin of the cornea; the growth rate of the tumor increases abruptly as soon as the vessels reach it.
+In all these cases, the invading endothelial cells respond to signals produced by the tissue that they invade.
+Scanning electron micrographs of casts of the system of blood vessels surrounding the margin of the cornea show the reaction to wounding.
+the casts are made by injecting a resin into the vessels and letting the resin set; this reveals the shape of the lumen, as opposed to the shape of the cells.
+Sixty hours after wounding, many new capillaries have begun to sprout toward the site of injury, which is just above the top of the picture.
+their oriented outgrowth reflects a chemotactic response of the endothelial cells to an angiogenic factor released at the wound.
+(Courtesy of peter C.
+It has an epidermis, a gut, 0.2 mm pharynx a brain, a pair of primitive eyes, a peripheral nervous system, musculature, and excretory and reproductive organs—most of the basic body parts familiar in other animals, although all relatively simple by vertebrate standards and built from about 20–25 distinct differentiated cell types.
+For more than a century, planarians such as Schmidtea have intrigued biologists because of their extraordinary capacity for regeneration: a small tissue fragment taken from almost any part of the body will reorganize itself and grow to form a complete new animal.
+This property goes with another: when the animal is starved, it gets smaller and smaller, by reducing its cell numbers while maintaining essentially normal body proportions.
+This behavior is called degrowth, and it can continue until the animal is as little as one-twentieth or even a smaller fraction of its full size.
+Supplied with food, it will grow back to full size again.
+Cycles of degrowth and growth can be repeated indefinitely, without impairing survival or fertility.
+Underlying this behavior is a process of continual cell turnover.
+Along with the differentiated cells, which do not divide, there is a population of small, apparently undifferentiated dividing cells called neoblasts.
+The neoblasts constitute about 20% of the cells in the body and are widely distributed within it; by cell division, they serve as stem cells for the production of new differentiated cells.
+Differentiated cells, meanwhile, are continually dying by apoptosis, allowing their corpses to be phagocytosed and digested by neighboring cells.
+Through this cell cannibalism, the constituents of the dying cells can be efficiently recycled.
+Cell birth continues in a dynamic balance with cell death and cell cannibalism, no matter whether the animal is fed or starved.
+In conditions of starvation, the balance is evidently tilted toward cell cannibalism, and in conditions of plenty, toward cell birth.
+A high dose of x-rays halts all cell division, puts a stop to cell turnover, and destroys the capacity for regeneration.
+The result is death after a delay of several weeks.
+The animal can be rescued, however, by injecting into it a single neoblast isolated from an unirradiated donor (Figure 22–36).
+In a certain proportion of cases, the injected cell divides to form a clone of progeny that eventually repopulate the entire body, creating a healthy regenerative individual with an apparently complete set of differentiated cell types as well as dividing neoblasts.
+Genetic markers prove that these are all derived from the single neoblast that was injected.
+It follows that at least some neoblasts are totipotent (or at least highly pluripotent) stem cells; that is, cells able to give rise to all (or at least almost all) of the cell types that make up the body of a flatworm, including more neoblasts like themselves.
+One might think that such powers of regeneration would be a prerogative of small, simple, primitive animals.
+And yet fish and amphibians can regenerate large parts of the brain, spinal cord, and eyes after they have been cut away.
+(a) Remarkably, under appropriate conditions, mouse eS cells in culture can proliferate, differentiate, and interact to form a three-dimensional, eye-like structure, which includes a multilayered retina similar in organization to the one that forms in vivo.
+(b) Fluorescent micrograph of an optic cup formed by eS cells in culture.
+the structure includes a developing retina, containing multiple layers of neural cells, which produce a protein (pink) that serves as a marker for retinal tissue.
+(b, from m.
+eiraku, n.
+takata, h.
+ishibashi et al., Nature 472:51–56, 2011.
+with permission from macmillan publishers ltd.)
+
+Cells of one Specialized type Can be Forced to transdifferentiate directly into another
+
+The route we have just described, from one mode of differentiation to another via conversion to an iPS cell, seems needlessly roundabout.
+Could we not convert cell type A into cell type B directly, without backtracking to the embryonic-like iPS state?
+Cells in some tissues such as neurons in the central nervous system and the retina did not get labeled.
+Borrelia burgdorferi causes Lyme disease, which is characterized by a bull’s-eye-shaped skin rash and fever; if the infection is left untreated, various complications can result, including arthritis and neurological abnormalities.
+The idea that parasites have their own parasites was noted by Jonathan Swift in 1733: “So, naturalists observe, a flea Has smaller fleas that on him prey; And these have smaller still to bite ‘em; And so proceed ad infinitum.” (A, from Acorn, White-Footed Mice and Tick Cycle Augment Risks of Lyme Disease in 2012.
+March 14, 2012.
+Reprinted with permission of Anita Sil; B, courtesy of
+
+M.
+The protective boundaries of some other human tissues (eyes, nasal passages, respiratory tract, mouth, digestive tract, urinary tract, and female genital tract) are less robust.
+Rappleye CA & Goldman WE (2006) Defining virulence genes in the dimorphic fungi.
+Annu.
+Rev.
+Microbiol.
+60, 281–303.
+Thomas CM & Nielsen KM (2005) Mechanisms of, and barriers to, horizontal gene transfer between bacteria.
+Nat.
+Rev.
+Microbiol.
+3, 711–721.
+Votteler J & Sundquist WI (2013) Virus budding and the ESCRT pathway.
+Cell Host Microbe 14, 232–241.
+Young JAT & Collier RJ (2007) Anthrax toxin: receptor binding, internalization, pore formation, and translocation.
+Annu.
+Rev.
+Biochem.
+76, 243–265.
+Forsberg KJ, Reyes A, Wang B et al.
+Lymphatic vessels carry antigens that enter through the skin or respiratory tract to local lymph nodes; antigens that enter through the gut end up in gut-associated peripheral lymphoid organs such as Peyer’s patches; and the spleen filters out antigens that enter the blood (see Figure 24–12).
+cone photoreceptor (cone) Photoreceptor cell in the vertebrate retina that is responsible for color vision in bright light.
+Similar to a light microscope but the illuminating light is passed through one set of filters before the specimen, to select those wavelengths that excite the dye, and through another set of filters before it reaches the eye, to select only those wavelengths emitted when the dye fluoresces.
+(Figure 9–12) fluorescence recovery after photobleaching (FRAP) Technique for monitoring the kinetic parameters of a protein by analyzing how fluorescent protein molecules move into an area of the cell bleached by a beam of laser light.
+(Figure 9–29) fluorescence resonance energy transfer (FRET) Technique for monitoring the closeness of two fluorescently labeled molecules (and thus their interaction) in cells.
+Also known as Förster resonance energy transfer.
+(Figure 9–26) focal adhesion kinase (FAK) Cytoplasmic tyrosine kinase present at cell–matrix junctions (focal adhesions) in association with the cytoplasmic tails of integrins.
+focal adhesion kinase (FAK) Cytoplasmic tyrosine kinase present at cell–matrix junctions (focal adhesions) in association with the cytoplasmic tails of integrins.
+imaginal disc   Group of cells that are set aside, apparently undifferentiated, in the Drosophila embryo and which will develop into an adult structure, e.g., eye, leg, wing.
+Overt differentiation occurs at metamorphosis.
+(Figure 17–9) retinoblastoma   A rare type of human cancer arising from cells in the retina of the eye that are converted to a cancerous state by an unusually small number of mutations.
+Studies of retinoblastoma led to the discovery of the first tumor suppressor gene.
+retinoblastoma protein (Rb protein) Tumor suppressor protein involved in the regulation of cell division.
+Mutated in the cancer retinoblastoma, as well as in many other tumors.
+Its normal activity is to regulate the eukaryotic cell cycle by binding to and inhibiting the E2F proteins, thus blocking progression to DNA replication and cell division.
+(Figure 17–61) retroviral-like retrotransposons A large family of transposons that move themselves in and out of chromosomes by a mechanism similar to that used by retroviruses, being first transcribed into an RNA copy that is converted to DNA by reverse transcriptase then inserted elsewhere in the genome.
+(Table 5–4, p.
+288) retrovirus   RNA-containing virus that replicates in a cell by first making an RNA–DNA intermediate and then a double-strand DNA molecule that becomes integrated into the cell’s DNA.
+(Figure 5–62) reverse genetics   Approach to discovering gene function that starts from the DNA (gene) and its protein product and then creates mutants to analyze the gene’s function.
+reverse transcriptase   Enzyme first discovered in retroviruses that makes a double-strand DNA copy from a single-strand RNA template molecule.
+RGD sequence   Tripeptide sequence of arginine-glycineaspartic acid that forms a binding site for integrins; present in fibronectin and some other extracellular proteins.
+(Figure 19–47C)
+
+Rheb   A monomeric Ras-related GTPase that in its active form (Rheb-GTP) activates mTOR, which promotes cell growth.
+Rho Member of the Rho family of monomeric GTPases that regulate the actin and microtubule cytoskeletons, cell-cycle progression, gene transcription, and membrane transport.
+854) rhodopsin   Seven-span membrane protein of the GPCR family that acts as a light sensor in rod photoreceptor cells in the vertebrate retina.
+Contains the light-sensitive prosthetic group retinol.
+(Figure 15–39) ribosomal RNA (rRNA) Any one of a number of specific RNA molecules that form part of the structure of a ribosome and participate in the synthesis of proteins.
+Often distinguished by their sedimentation coefficient (e.g., 28S rRNA, 5S rRNA).
+ribosome Particle composed of rRNAs and ribosomal proteins that catalyzes the synthesis of protein using information provided by mRNA.
+(Figure 6–64) ribozyme   An RNA molecule with catalytic activity.
+RNA (ribonucleic acid) Polymer formed from covalently linked ribonucleotide monomers.
+See also messenger RNA, ribosomal RNA, transfer RNA.
+(Figure 6–4)
+
+RNA editing   Type of RNA processing that alters the nucleotide sequence of an RNA transcript after it is synthesized by inserting, deleting, or altering individual nucleotides.
+RNA interference (RNAi) As originally described, mechanism by which an experimentally introduced double-stranded RNA induces sequence-specific destruction of complementary mRNAs.
+The term RNAi is often used to include the inhibition of gene expression by microRNAs (miRNAs) and piwi RNAs (piRNAs), which are encoded in the cell’s own genome.
+RNA polymerase Enzyme that catalyzes the synthesis of an RNA molecule on a DNA template from ribonucleoside triphosphate precursors.
+(Figure 6–9)
+
+RNA primer   Short stretch of RNA synthesized on a DNA template.
+It is required by DNA polymerases to start their DNA synthesis.
+RNA processing control Regulation by a cell of gene expression by controlling the processing of RNA transcripts, which includes their splicing.
+RNA splicing   Process in which intron sequences are excised from RNA transcripts.
+A major process in the nucleus of eukaryotic cells leading to formation of messenger RNAs (mRNAs).
+RNA transport and localization control Regulation by a cell of gene expression by selecting which completed mRNAs are exported from the nucleus to the cytosol and determining where in the cytosol they are localized.
+rod photoreceptor (rod) Photoreceptor cell in the vertebrate retina that is responsible for noncolor vision in dim light.
+rough endoplasmic reticulum (rough ER) Endoplasmic reticulum with ribosomes on its cytosolic surface.
+Involved in the synthesis of secreted and membrane-bound proteins.
+rRNA gene Gene that specifies a ribosomal RNA (rRNA).
+ryanodine receptor   A regulated Ca2+ channel in the ER membrane that opens in response to rising Ca2+ levels and thus amplifies the Ca2+ signal.
+SAM complex   Protein translocator that helps β-barrel proteins to fold properly in the outer mitochondrial membrane.
+Sar1 protein   Monomeric GTPase responsible for regulating COPII coat assembly at the endoplasmic reticulum membrane.
+sarcoma Cancer of connective tissue.
+scaffold protein   Protein that binds groups of intracellular signaling proteins into a signaling complex, often anchoring the complex at a specific location in the cell.
+(Figure 15–10) scanning electron microscope   Type of electron microscope that produces an image of the surface of an object.

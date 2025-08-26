@@ -1,0 +1,725 @@
+If the primary structures of the normal and the mutated proteins are known, this information may be used to diagnose or study the disease.
+A.
+Peptide bond
+
+In proteins, amino acids are joined covalently by peptide bonds, which are amide linkages between the α-carboxyl group of one amino acid and the αamino group of another.
+For example, valine and alanine can form the dipeptide valylalanine through the formation of a peptide bond (Fig.
+2.2).
+Peptide bonds are resistant to conditions that denature proteins, such as heating and high concentrations of urea (see p.
+20).
+Prolonged exposure to a strong acid or base at elevated temperatures is required to break these bonds nonenzymically (see p.
+14).
+1.
+Naming the peptide: By convention, the free amino end (N-terminal) of the peptide chain is written to the left and the free carboxyl end (C-terminal) to the right.
+Therefore, all amino acid sequences are read from the N-to the C-terminal end.
+For example, in Figure 2.2A, the order of the amino acids in the dipeptide is valine, alanine.
+Linkage of ≥50 amino acids through peptide bonds results in an unbranched chain called a polypeptide, or protein.
+Each component amino acid is called a residue because it is the portion of the amino acid remaining after the atoms of water are lost in the formation of the peptide bond.
+When a peptide is named, all amino acid residues have their suffixes (-ine, -an, -ic, or -ate) changed to -yl, with the exception of the C-terminal amino acid.
+For example, a tripeptide composed of an N-terminal valine, a glycine, and a C-terminal leucine is called valylglycylleucine.
+2.
+Peptide bond characteristics: The peptide bond has a partial double-bond character, that is, it is shorter than a single bond and is rigid and planar (Fig.
+2.2B).
+This prevents free rotation around the bond between the carbonyl carbon and the nitrogen of the peptide bond.
+However, the bonds between the α-carbons and the α-amino or α-carboxyl groups can be freely rotated (although they are limited by the size and character of the R groups).
+This allows the polypeptide chain to assume a variety of possible conformations.
+The peptide bond is almost always in the trans configuration (instead of the cis; see Fig.
+2.2B), in large part because of steric interference of the R groups (side chains) when in the cis position.
+3.
+Peptide bond polarity: Like all amide linkages, the −C = O and −NH groups of the peptide bond are uncharged, and neither accept nor release protons over the pH range of 2–12.
+Thus, the charged groups present in polypeptides consist solely of the N-terminal (α-amino) group, the C-terminal (α-carboxyl) group, and any ionized groups present in the side chains of the constituent amino acids.
+The −C = O and −NH groups of the peptide bond are polar, however, and are involved in hydrogen bonds (for example, in α-helices and β-sheets), as described on pp.
+16–17.
+B.
+Determining the amino acid composition of a polypeptide
+
+The first step in determining the primary structure of a polypeptide is to identify and quantitate its constituent amino acids.
+A purified sample of the polypeptide to be analyzed is first hydrolyzed by strong acid at 110°C for 24 hours.
+This treatment cleaves the peptide bonds and releases the individual amino acids, which can be separated by cation-exchange chromatography.
+In this technique, a mixture of amino acids is applied to a column that contains a resin to which a negatively charged group is tightly attached.
+[Note: If the attached group is positively charged, the column becomes an anion-exchange column.] The amino acids bind to the column with different affinities, depending on their charges, hydrophobicity, and other characteristics.
+Each amino acid is sequentially released from the chromatography column by eluting with solutions of increasing ionic strength and pH (Fig.
+2.3).
+The separated amino acids contained in the eluate from the column are quantitated by heating them with ninhydrin (a reagent that forms a purple compound with most amino acids, ammonia, and amines).
+The amount of each amino acid is determined spectrophotometrically by measuring the amount of light absorbed by the ninhydrin derivative.
+The analysis described above is performed using an amino acid analyzer, an automated machine whose components are depicted in Figure 2.3.
+C.
+Sequencing the peptide from its N-terminal end
+
+Sequencing is a stepwise process of identifying the specific amino acid at each position in the peptide chain, beginning at the N-terminal end.
+Phenylisothiocyanate, known as Edman reagent, is used to label the amino-terminal residue under mildly alkaline conditions (Fig.
+2.4).
+The resulting phenylthiohydantoin (PTH) derivative introduces an instability in the N-terminal peptide bond such that it can be hydrolyzed without cleaving the other peptide bonds.
+The identity of the amino acid derivative can then be determined.
+Edman reagent can be applied repeatedly to the shortened peptide obtained in each previous cycle.
+Automated sequencers are now used.
+D.
+Cleaving the polypeptide into smaller fragments
+
+Many polypeptides have a primary structure composed of >100 amino acids.
+Such molecules cannot be sequenced directly from end to end.
+However, these large molecules can be cleaved at specific sites and the resulting fragments sequenced.
+By using more than one cleaving agent (enzymes and/or chemicals) on separate samples of the purified polypeptide, overlapping fragments can be generated that permit the proper ordering of the sequenced fragments, thereby providing a complete amino acid sequence of the large polypeptide (Fig.
+2.5).
+Enzymes that hydrolyze peptide bonds are termed peptidases (proteases).
+[Note: Exopeptidases cut at the ends of proteins and are divided into aminopeptidases and carboxypeptidases.
+Carboxypeptidases are used in determining the C-terminal amino acid.
+Endopeptidases cleave within a protein.]
+
+E.
+Determining a protein’s primary structure by DNA sequencing
+
+The sequence of nucleotides in a protein-coding region of the DNA specifies the amino acid sequence of a polypeptide.
+Therefore, if the nucleotide sequence can be determined, knowledge of the genetic code (see p.
+447) allows the sequence of nucleotides to be translated into the corresponding amino acid sequence of that polypeptide.
+This indirect process, although routinely used to obtain the amino acid sequences of proteins, has the limitations of not being able to predict the positions of disulfide bonds in the folded chain and of not identifying any amino acids that are modified after their incorporation into the polypeptide (posttranslational modification; see p.
+459).
+Therefore, direct protein sequencing is an extremely important tool for determining the true character of the primary sequence of many polypeptides.
+III.
+The patient was tentatively diagnosed with Alzheimer disease (AD).
+Which one of the following best describes AD?
+A.
+It is associated with β-amyloid, an abnormal protein with an altered amino acid sequence.
+B.
+It results from accumulation of denatured proteins that have random conformations.
+C.
+It is associated with the accumulation of amyloid precursor protein.
+D.
+For example, fructose, glucose, mannose, and galactose are all isomers of each other, having the same chemical formula, C6H12O6.
+Carbohydrate isomers that differ in configuration around only one specific carbon atom (with the exception of the carbonyl carbon, see C.
+1.
+below) are defined as epimers of each other.
+For example, glucose and galactose are C-4 epimers because their structures differ only in the position of the –OH (hydroxyl) group at carbon 4.
+[Note: The carbons in sugars are numbered beginning at the end that contains the carbonyl carbon (that is, the aldehyde or keto group), as shown in Fig.
+7.4.] Glucose and mannose are C-2 epimers.
+However, because galactose and mannose differ in the position of –OH groups at two carbons (carbons 2 and 4), they are isomers rather than epimers (see Fig.
+7.4).
+B.
+Enantiomers
+
+A special type of isomerism is found in the pairs of structures that are mirror images of each other.
+These mirror images are called enantiomers, and the two members of the pair are designated as a D-and an L-sugar (Fig.
+7.5).
+The vast majority of the sugars in humans are D-isomers.
+In the D-isomeric form, the –OH group on the asymmetric carbon (a carbon linked to four different atoms or groups) farthest from the carbonyl carbon is on the right, whereas in the L-isomer, it is on the left.
+Most enzymes are specific for either the D or the L form, but enzymes known as isomerases are able to interconvert D-and L-isomers.
+comparison to a triose, glyceraldehyde.
+[Note: The asymmetric carbons are shown in green.]
+
+C.
+Monosaccharide cyclization
+
+Less than 1% of each of the monosaccharides with five or more carbons exists in the open-chain (acyclic) form in solution.
+Rather, they are predominantly found in a ring (cyclic) form, in which the aldehyde (or keto) group has reacted with a hydroxyl group on the same sugar, making the carbonyl carbon (carbon 1 for an aldose, carbon 2 for a ketose) asymmetric.
+This asymmetric carbon is referred to as the anomeric carbon.
+1.
+Anomers: Creation of an anomeric carbon (the former carbonyl carbon) generates a new pair of isomers, the α and β configurations of the sugar (for example, α-D-glucopyranose and β-D-glucopyranose), as shown in Figure 7.6, that are anomers of each other.
+[Note: In the α configuration, the –OH group on the anomeric carbon projects to the same side as the ring in a modified Fischer projection formula (see Fig.
+7.6A) and is trans to the CH2OH group in a Haworth projection formula (see Fig.
+7.6B).
+The α and β forms are not mirror images, and they are referred to as diastereomers.] Enzymes are able to distinguish between these two structures and use one or the other preferentially.
+For example, glycogen is synthesized from α-D-glucopyranose, whereas cellulose is synthesized from β-D-glucopyranose.
+The cyclic α and β anomers of a sugar in solution spontaneously (but slowly) form an equilibrium mixture, a process known as mutarotation (see Fig.
+7.6).
+[Note: For glucose, the α form makes up 36% of the mixture.] six-membered ring (5 C + 1 O) is termed a pyranose, whereas one with a five-membered ring (4 C + 1 O) is a furanose.
+Virtually all glucose in solution is in the pyranose form.] 2.
+Reducing sugars: If the hydroxyl group on the anomeric carbon of a cyclized sugar is not linked to another compound by a glycosidic bond (see E.
+below), the ring can open.
+The sugar can act as a reducing agent and is termed a reducing sugar.
+Such sugars can react with chromogenic agents (for example, the Benedict reagent) causing the reagent to be reduced and colored as the aldehyde group of the acyclic sugar is oxidized to a carboxyl group.
+All monosaccharides, but not all disaccharides, are reducing sugars.
+[Note: Fructose, a ketose, is a reducing sugar because it can be isomerized to an aldose.]
+
+A colorimetric test can detect a reducing sugar in urine.
+A positive result is indicative of an underlying pathology (because sugars are not normally present in urine) and can be followed up by more specific tests to identify the reducing sugar.
+D.
+Monosaccharide joining
+
+Monosaccharides can be joined to form disaccharides, oligosaccharides, and polysaccharides.
+Important disaccharides include lactose (galactose + glucose), sucrose (glucose + fructose), and maltose (glucose + glucose).
+Important polysaccharides include branched glycogen (from animal sources) and starch (plant sources) and unbranched cellulose (plant sources).
+Each is a polymer of glucose.
+E.
+Glycosidic bonds
+
+The bonds that link sugars are called glycosidic bonds.
+They are formed by enzymes known as glycosyltransferases that use nucleotide sugars (activated sugars) such as uridine diphosphate glucose as substrates.
+Glycosidic bonds between sugars are named according to the numbers of the connected carbons and with regard to the position of the anomeric hydroxyl group of the first sugar involved in the bond.
+If this anomeric hydroxyl is in the α configuration, then the linkage is an α-bond.
+If it is in the β configuration, then the linkage is a β-bond.
+Lactose, for example, is synthesized by forming a glycosidic bond between carbon 1 of β-galactose and carbon 4 of glucose.
+Therefore, the linkage is a β(1→4) glycosidic bond (see Fig.
+7.3).
+[Note: Because the anomeric end of the glucose residue is not involved in the glycosidic linkage, it (and, therefore, lactose) remains a reducing sugar.]
+
+F.
+Carbohydrate linkage to noncarbohydrates
+
+Carbohydrates can be attached by glycosidic bonds to noncarbohydrate structures, including purine and pyrimidine bases (found in nucleic acids), aromatic rings (such as those found in steroids and bilirubin), proteins (found in glycoproteins and proteoglycans), and lipids (found in glycolipids).
+If the group on the noncarbohydrate molecule to which the sugar is attached is an –NH2 group, then the bond is called an N-glycosidic link.
+If the group is an –OH, then the bond is an O-glycosidic link (Fig.
+7.7).
+[Note: All sugar-sugar glycosidic bonds are O-type linkages.]
+
+III.
+DIETARY CARBOHYDRATE DIGESTION
+
+The principal sites of dietary carbohydrate digestion are the mouth and intestinal lumen.
+This digestion is rapid and is catalyzed by enzymes known as glycoside hydrolases (glycosidases) that hydrolyze glycosidic bonds (Fig.
+7.8).
+Because little monosaccharide is present in diets of mixed animal and plant origin, the enzymes are primarily endoglycosidases that hydrolyze polysaccharides and oligosaccharides and disaccharidases that hydrolyze tri-and disaccharides into their reducing sugar components.
+Glycosidases are usually specific for the structure and configuration of the glycosyl residue to be removed as well as for the type of bond to be broken.
+It is a ketose and usually exists as a furanose ring in solution.
+C.
+It is produced from dietary starch by the action of α-amylase.
+D.
+It is utilized in biological systems only in the L-isomeric form.
+Correct answer = A.
+Because glucose and galactose differ only in configuration around carbon 4, they are C-4 epimers that are interconvertible by the action of an epimerase.
+Glucose is an aldose sugar that typically exists as a pyranose ring in solution.
+Fructose, however, is a ketose with a furanose ring.
+α-Amylase does not produce monosaccharides.
+The D-isomeric form of carbohydrates is the form typically found in biologic systems, in contrast to amino acids that typically are found in the L-isomeric form.
+.2.
+A young man entered his physician’s office complaining of bloating and diarrhea.
+Mannose conversion to fructose 6-phosphate
+
+Mannose, the C-2 epimer of glucose (see p.
+84), is an important component of glycoproteins (see p.
+166).
+Hexokinase phosphorylates mannose, producing mannose 6-phosphate, which, in turn, is reversibly isomerized to fructose 6-phosphate by phosphomannose isomerase.
+[Note: Most intracellular mannose is synthesized from fructose or is preexisting mannose produced by the degradation of glycoproteins and salvaged by hexokinase.
+Dietary carbohydrates contain little mannose.]
+
+F.
+Glucose conversion to fructose via sorbitol
+
+Most sugars are rapidly phosphorylated following their entry into cells.
+Therefore, they are trapped within the cells, because organic phosphates cannot freely cross membranes without specific transporters.
+An alternate mechanism for metabolizing a monosaccharide is to convert it to a polyol (sugar alcohol) by the reduction of an aldehyde group, thereby producing an additional hydroxyl group.
+1.
+Sorbitol synthesis: Aldose reductase reduces glucose, producing sorbitol (or, glucitol; Fig.
+12.4), but the Km is high.
+Like fructose (and mannose), the transport of galactose into cells is not insulin dependent.
+A.
+Phosphorylation
+
+Like fructose, galactose must be phosphorylated before it can be further metabolized.
+Most tissues have a specific enzyme for this purpose, galactokinase, which produces galactose 1-phosphate (Fig.
+12.5).
+As with other kinases, ATP is the phosphate donor.
+B.
+Uridine diphosphate–galactose formation
+
+Galactose 1-phosphate cannot enter the glycolytic pathway unless it is first converted to uridine diphosphate (UDP)-galactose (Fig.
+12.6).
+This occurs in an exchange reaction, in which UDP-glucose reacts with galactose 1phosphate, producing UDP-galactose and glucose 1-phosphate (see Fig.
+12.5).
+The reaction is catalyzed by galactose 1-phosphate uridylyltransferase (GALT).
+[Note: The glucose 1-phosphate product can be isomerized to glucose 6-phosphate, which can enter glycolysis or be dephosphorylated.]
+
+C.
+UDP-galactose conversion to UDP-glucose
+
+For UDP-galactose to enter the mainstream of glucose metabolism, it must first be isomerized to its C-4 epimer, UDP-glucose, by UDP-hexose 4epimerase.
+This “new” UDP-glucose (produced from the original UDPgalactose) can participate in biosynthetic reactions (for example, glycogenesis) as well as in the GALT reaction.
+[Note: See Fig.
+12.5 for a summary of the interconversions.]
+
+D.
+UDP-galactose in biosynthetic reactions
+
+UDP-galactose can serve as the donor of galactose units in a number of synthetic pathways, including synthesis of lactose (see IV.
+below), glycoproteins (see p.
+166), glycolipids (see p.
+210), and glycosaminoglycans (see p.
+158).
+[Note: If galactose is not provided by the diet (for example, when it cannot be released from lactose owing to a lack of β-galactosidase in people who are lactose intolerant), all tissue requirements for UDP-galactose can be met by the action of UDP-hexose 4-epimerase on UDP-glucose, which is efficiently produced from glucose 1-phosphate and uridine triphosphate (see Fig.
+12.5).]
+
+E.
+Disorders
+
+GALT is severely deficient in individuals with classic galactosemia (see Fig.
+12.5).
+In this disorder, galactose 1-phosphate and, therefore, galactose accumulate.
+Physiologic consequences are similar to those found in HFI (see p.
+138), but a broader spectrum of tissues is affected.
+The accumulated galactose is shunted into side pathways such as that of galactitol production.
+This reaction is catalyzed by aldose reductase, the same enzyme that reduces glucose to sorbitol (see p.
+139).
+GALT deficiency is part of the newborn screening panel.
+Treatment of galactosemia requires removal of galactose and lactose from the diet.
+[Note: Deficiencies in galactokinase and the epimerase result in less severe disorders of galactose metabolism, although cataracts are common (see Fig.
+12.5).]
+
+IV.
+LACTOSE SYNTHESIS
+
+Lactose is a disaccharide that consists of a molecule of β-galactose attached by a β(1→4) linkage to glucose.
+Therefore, lactose is galactosyl β(1→4)-glucose.
+Mannose, an important component of glycoproteins, is phosphorylated by hexokinase to mannose 6phosphate, which is reversibly isomerized to fructose 6-phosphate by phosphomannose isomerase.
+These fragments can be used to diagnose the specific mucopolysaccharidosis by identifying the structure present on the nonreducing end of the oligosaccharide, because that residue would have been the substrate for the missing enzyme.
+Diagnosis is confirmed by measuring the patient’s cellular level of the lysosomal hydrolases.
+OLIGOSACCHARIDE STRUCTURE
+
+The oligosaccharide (glycan) components of glycoproteins are generally branched heteropolymers composed primarily of D-hexoses, with the addition in some cases of neuraminic acid (a nonose) and of L-fucose, a 6-deoxyhexose.
+A.
+Carbohydrate–protein linkage
+
+The glycan may be attached to the protein through an N-or an O-glycosidic link (see p.
+86).
+In the former case, the sugar chain is attached to the amide group of an asparagine side chain and, in the latter case, to the hydroxyl group of either a serine or threonine side chain.
+[Note: In the case of collagen, there is an O-glycosidic linkage between galactose or glucose and the hydroxyl group of hydroxylysine (see p.
+47).]
+
+B.
+N-and O-Linked oligosaccharides
+
+A glycoprotein may contain only one type of glycosidic linkage (N or O linked) or may have both types within the same molecule.
+1.
+N-Linked: The N-linked glycans fall into two broad classes: complex oligosaccharides and high-mannose oligosaccharides.
+Both contain the same pentasaccharide core shown in Figure 14.14, but the complex oligosaccharides contain a diverse group of additional sugars, for example, GlcNAc, GalNAc, L-fucose, and NANA, whereas the high mannose oligosaccharides contain primarily mannose.
+VIII.
+GLYCOPROTEIN SYNTHESIS
+
+Proteins destined to function in the cytoplasm are synthesized on free cytosolic ribosomes.
+However, proteins, including glycoproteins, that are destined for cellular membranes, lysosomes, or to be exported from the cell, are synthesized on ribosomes attached to the RER.
+These proteins contain specific signal sequences that act as molecular addresses, targeting the proteins to their proper destinations.
+An N-terminal hydrophobic sequence initially directs these proteins to the RER, allowing the growing polypeptide to be extruded into the lumen (see p.
+459).
+The proteins are then transported via secretory vesicles to the Golgi, which acts as a sorting center (Fig.
+14.15).
+In the Golgi, those glycoproteins that are to be secreted from the cell (or are targeted for lysosomes) are packaged into vesicles that fuse with the cell (or lysosomal) membrane and release their contents.
+Those that are destined to become components of the cell membrane are integrated into the Golgi membrane, which buds off, forming vesicles that add their membrane-bound glycoproteins to the cell membrane.
+[Note: Therefore, the membrane glycoproteins are oriented with the carbohydrate portion on the outside of the cell (see Fig.
+14.15).]
+
+A.
+The precursors of the carbohydrate components of glycoproteins are nucleotide sugars, which include UDP-glucose, UDP-galactose, UDP-GlcNAc, and UDP-GalNAc.
+In addition, guanosine diphosphate (GDP)mannose, GDP-L-fucose (which is synthesized from GDP-mannose), and CMP-NANA may donate sugars to the growing chain.
+[Note: When the acidic NANA is present, the oligosaccharide has a negative charge at physiologic pH.] The oligosaccharides are covalently attached to the side chains of specific amino acids in the protein, where the three-dimensional structure of the protein determines whether or not a specific amino acid is glycosylated.
+B.
+O-Linked glycoprotein synthesis
+
+Synthesis of the O-linked glycoproteins is very similar to that of the GAG (see p.
+158).
+First, the protein to which sugars are to be attached is synthesized on the RER and extruded into its lumen.
+Glycosylation begins with the transfer of GalNAc (from UDP-GalNAc) to the hydroxyl group of a specific serine or threonine residues.
+The glycosyltransferases responsible for the stepwise synthesis (from individual sugars) of the oligosaccharides are bound to the membranes of the Golgi.
+They act in a specific order, without using a template as is required for DNA, ribonucleic acid (RNA), and protein synthesis (see Unit VII), but instead by recognizing the actual structure of the growing oligosaccharide as the appropriate substrate.
+C.
+N-Linked glycoprotein synthesis
+
+Synthesis of N-linked glycoproteins occurs in the lumen of the RER and requires the participation of the phosphorylated form of dolichol (dolichol pyrophosphate), a lipid of the RER membrane (Fig.
+14.16).
+The initial product is processed in the RER and Golgi.
+= terminal group (fucose or Nacetylneuraminic acid); mRNA = messenger RNA; Asn = asparagine.
+1.
+Dolichol-linked oligosaccharide synthesis: As with the O-linked glycoproteins, the protein is synthesized on the RER and enters its lumen.
+However, it does not become glycosylated with individual sugars.
+Instead, a lipid-linked oligosaccharide is first constructed.
+This consists of dolichol (an RER membrane lipid made from an intermediate of cholesterol synthesis; see p.
+221) attached through a pyrophosphate linkage to an oligosaccharide containing GlcNAc, mannose, and glucose.
+The sugars to be added sequentially to the dolichol by membrane-bound glycosyltransferases are first GlcNAc, followed by mannose and glucose (see Fig.
+14.16).
+The entire 14-sugar oligosaccharide is then transferred from dolichol to the amide nitrogen of an asparagine residue in the protein to be glycosylated by a protein–oligosaccharide transferase present in the RER.
+Finally, the oligosaccharide chains are completed in the Golgi by addition of a variety of sugars (for example, GlcNAc, GalNAc, and additional mannoses and then fucose or NANA as terminal groups) to produce a complex glycoprotein.
+Alternatively, they are not processed further, leaving branched, mannose-containing chains in a high-mannose glycoprotein (see Fig.
+14.16).
+The ultimate fate of N-linked glycoproteins is the same as that of the O-linked glycoproteins (for example, they can be released by the cell or become part of a cell membrane).
+In addition, N-linked glycoproteins can be targeted to the lysosomes.
+[Note: Nonenzymatic glycosylation of proteins is known as glycation (see p.
+33).] 3.
+Lysosomal enzymes: N-Linked glycoproteins being processed in the Golgi can be phosphorylated on carbon 6 of one or more mannosyl residues.
+UDP-GlcNAc provides the phosphate in a reaction catalyzed by a phosphotransferase.
+Receptors, located in the Golgi membrane, bind the mannose 6-phosphate residues of these proteins, which are then packaged into vesicles and sent to the lysosomes (Fig.
+14.17).
+I-Cell disease is a rare lysosomal storage disease in which the phosphotransferase is deficient.
+This causes the proteins to be secreted, rather than being targeted to lysosomes.
+Consequently, the acid hydrolases normally found in the lysosomal matrix are absent, resulting in an accumulation of the substrates for these missing enzymes.
+Mannose-rich oligosaccharide fragments appear in the urine.
+Diagnosis is by enzyme assay.
+X.
+CHAPTER SUMMARY
+
+Glycosaminoglycans (GAG) are long, negatively charged, unbranched, heteropolysaccharide chains generally composed of a repeating disaccharide unit [acidic sugar–amino sugar]n (Fig.
+14.18).
+The amino sugar is either D-glucosamine or D-galactosamine in which the amino group is usually acetylated, thus eliminating its positive charge.
+The amino sugar may also be sulfated on carbon 4 or 6 or on a nonacetylated nitrogen.
+The acidic sugar is either D-glucuronic acid or its C-5 epimer L-iduronic acid.
+GAG bind large amounts of water, thereby producing the gel-like matrix that forms the basis of the body’s ground substance.
+The viscous, lubricating properties of mucous secretions are also caused by the presence of GAG, which led to the original naming of these compounds as mucopolysaccharides.
+There are six major types of GAG, including chondroitin 4-and 6-sulfates, keratan sulfate, dermatan sulfate, heparin, heparan sulfate, and hyaluronic acid.
+All GAG, except hyaluronic acid, are found covalently attached to a core protein, forming proteoglycan monomers.
+Many proteoglycan monomers associate with a molecule of hyaluronic acid to form proteoglycan aggregates.
+GAG are synthesized in the Golgi.
+The polysaccharide chains are elongated by the sequential addition of alternating acidic and amino sugars, donated by their UDP derivatives.
+D-Glucuronate may be epimerized to L-iduronate.
+The last step in synthesis is sulfation of some of the amino sugars.
+The source of the sulfate is 3′-phosphoadenosyl-5′-phosphosulfate (PAPS).
+The completed proteoglycans are secreted into the extracellular matrix (ECM) or remain associated with the outer surface of cells.
+GAG are degraded by lysosomal acid hydrolases.
+They are first broken down to oligosaccharides, which are degraded sequentially from the nonreducing end of each chain.
+A deficiency of any one of the hydrolases results in a mucopolysaccharidosis.
+They contain varying amounts of mannose.
+A deficiency in the phosphotransferase that phosphorylates mannose residues at carbon 6 in N-linked glycoprotein enzymes destined for the lysosomes results in I-cell disease.
+Glycoproteins are degraded in lysosomes by acid hydrolases.
+A deficiency of any one of these enzymes results in a lysosomal glycoprotein storage disease (oligosaccharidosis), resulting in accumulation of partially degraded structures in the lysosome.
+Choose the ONE best answer.
+4.1.
+Mucopolysaccharidoses are hereditary lysosomal storage diseases.
+They are caused by:
+
+A.
+defects in the degradation of glycosaminoglycans.
+B.
+defects in the targeting of enzymes to lysosomes.
+C.
+an increased rate of synthesis of the carbohydrate component of proteoglycans.
+D.
+an insufficient rate of synthesis of proteolytic enzymes.
+E.
+the synthesis of abnormally small amounts of core proteins.
+F.
+the synthesis of heteropolysaccharides with an altered structure.
+Correct answer = A.
+The mucopolysaccharidoses are caused by deficiencies in any one of the lysosomal acid hydrolases responsible for the degradation of glycosaminoglycans (not proteins).
+An 8-month-old boy with coarse facial features, skeletal abnormalities, and delays in both growth and development is diagnosed with I-cell disease based on his presentation and on histologic and biochemical testing.
+I-Cell disease is characterized by:
+
+A.
+decreased production of cell surface O-linked glycoproteins.
+B.
+I-Cell disease is a lysosomal storage disease caused by deficiency of the phosphotransferase needed for synthesis of the mannose 6phosphate signal that targets acid hydrolases to the lysosomal matrix.
+This results in secretion of these enzymes from the cell and accumulation of materials within the lysosome because of impaired degradation.
+None of the other choices relates to I-cell disease or lysosomal function.
+Oligosaccharides in the urine are characteristic of the muco-and polysaccharidoses but not I-cell disease (a type II mucolipidosis).
+4.4.
+Diagnosis and treatment: A specific sphingolipidosis can be diagnosed by measuring enzyme activity in cultured fibroblasts or peripheral leukocytes or by analyzing DNA (see Chapter 34).
+Histologic examination of the affected tissue is also useful.
+If not diagnosed and treated, classic MSUD is lethal in the first weeks of life.
+Patients with intermediate forms have a higher level of enzyme activity (up to 30% of normal).
+The symptoms are milder and show an onset from infancy to adolescence.
+Patients with the rare thiamine-dependent variant of MSUD respond to large doses of this vitamin.
+2.
+Screening and diagnosis: As with PKU, prenatal diagnosis and newborn screening are available, and most affected individuals are compound heterozygotes.
+3.
+Treatment: MSUD is treated with a synthetic formula that is free of BCAA, supplemented with limited amounts of leucine, isoleucine, and valine to allow for normal growth and development without producing toxic levels.
+A patient is diagnosed with an insulinoma, a rare neuroendocrine tumor, the cells of which are derived primarily from pancreatic β cells.
+Of this number, ~8 million are as yet undiagnosed.
+[Note: Acetyl coenzyme A from β-oxidation is the substrate for ketogenesis and the allosteric activator of pyruvate carboxylase, a gluconeogenic enzyme.] Diabetic ketoacidosis (DKA), a type of metabolic acidosis caused by an imbalance between ketone body production and use, occurs in 25%–40% of those newly diagnosed with T1D and may recur if the patient becomes ill (most commonly with an infection) or does not comply with therapy.
+Weight reduction, exercise, and medical nutrition therapy (dietary modifications) often correct the hyperglycemia of newly diagnosed T2D.
+[Note: It is the decarboxylase of each of these α-keto acid dehydrogenase multienzyme complexes that requires TPP.] Thiamine deficiency is diagnosed by an increase in erythrocyte transketolase activity observed with addition of TPP.
+1.
+Beriberi: This severe thiamine-deficiency syndrome is found in areas where polished rice is the major component of the diet.
+For example, removal of the hydroxyl group from the 3′-carbon of the deoxyribose ring as in 2′,3′-dideoxyinosine ([ddI] also known as didanosine), or conversion of the deoxyribose to another sugar, such as arabinose, prevents further chain elongation.
+By blocking DNA replication, these compounds slow the division of rapidly growing cells and viruses.
+Cytosine arabinoside (cytarabine, or araC) has been used in anticancer chemotherapy, whereas adenine arabinoside (vidarabine, or araA) is an antiviral agent.
+Substitution on the sugar moiety, as seen in azidothymidine (AZT), also called zidovudine (ZDV), also terminates DNA chain elongation.
+[Note: These drugs are generally supplied as nucleosides, which are then converted to nucleotides by cellular kinases.]
+
+V.
+EUKARYOTIC DNA ORGANIZATION
+
+A typical (diploid) human somatic cell contains 46 chromosomes, whose total DNA is ~2 m long!
+It is difficult to imagine how such a large amount of genetic material can be effectively packaged into a volume the size of a cell nucleus so that it can be efficiently replicated and its genetic information expressed.
+To do so requires the interaction of DNA with a large number of proteins, each of which performs a specific function in the ordered packaging of these long molecules of DNA.
+Eukaryotic DNA is associated with tightly bound basic proteins, called histones.
+These serve to order the DNA into fundamental structural units, called nucleosomes, which resemble beads on a string.
+Nucleosomes are further arranged into increasingly more complex structures that organize and condense the long DNA molecules into chromosomes that can be segregated during cell division.
+[Note: The complex of DNA and protein found inside the nuclei of eukaryotic cells is called chromatin.]
+
+A.
+Histones and nucleosome formation
+
+There are five classes of histones, designated H1, H2A, H2B, H3, and H4.
+These small, evolutionally conserved proteins are positively charged at physiologic pH as a result of their high content of lysine and arginine.
+Because of their positive charge, they form ionic bonds with negatively charged DNA.
+Histones, along with ions such as Mg2+ , help neutralize the negatively charged DNA phosphate groups.
+1.
+A 4-year-old child who easily tires and has trouble walking is diagnosed with Duchenne muscular dystrophy, an X-linked recessive disorder.
+165.) N-glycosylated acid hydrolases are targeted to the matrix of lysosomes by the phosphorylation of mannose residues at carbon 6 (see p.
+169).
+3.
+Hydroxylation: Proline and lysine residues of the α chains of collagen are extensively hydroxylated by vitamin C–dependent hydroxylases in the RER (see p.
+47).
+4.
+Other covalent modifications: These may be required for the functional activity of a protein.
+For example, additional carboxyl groups can be added to glutamate residues by vitamin K–dependent carboxylation (see p.
+393).
+They contain a mannose 6-phosphate targeting signal.
+C.
+They always contain methionine as the N-terminal amino acid.
+D.
+They are produced from translation products that have an N-terminal hydrophobic signal sequence.
+E.
+They contain no sugars with O-glycosidic linkages because their synthesis does not involve the Golgi.
+Correct answer = D.
+Synthesis of secreted proteins is begun on free (cytosolic) ribosomes.
+As the N-terminal signal sequence of the peptide emerges from the ribosome, it is bound by the signal recognition particle, taken to the rough endoplasmic reticulum (RER), threaded into the lumen, and cleaved as translation continues.
+The proteins move through the RER and the Golgi and undergo processing such as N-glycosylation (RER) and O-glycosylation (Golgi).
+In the Golgi, they are packaged in secretory vesicles and released from the cell.
+The smooth endoplasmic reticulum is associated with synthesis of lipids, not proteins, and has no ribosomes attached.
+Phosphorylation at carbon 6 of terminal mannose residues in glycoproteins targets these proteins (acid hydrolases) to lysosomes.
+The N-terminal methionine is removed from most proteins during processing.
+2.9.
+Why is the genetic code described as both degenerate and unambiguous?
+A given amino acid can be coded for by more than one codon (degenerate code), but a given codon codes for just one particular amino acid (unambiguous code).
+Regulation of Gene Expression 33
+
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+OVERVIEW
+
+Gene expression refers to the multistep process that ultimately results in the production of a functional gene product, either ribonucleic acid (RNA) or protein.
+The first step in gene expression, the use of deoxyribonucleic acid (DNA) for the synthesis of RNA (transcription), is the primary site of regulation in both prokaryotes and eukaryotes.
+In eukaryotes, however, gene expression also involves extensive posttranscriptional and posttranslational processes as well as actions that influence access to particular regions of the DNA.
+Each of these steps can be regulated to provide additional control over the kinds and amounts of functional products that are produced.
+Not all genes are tightly regulated.
+For example, genes described as constitutive encode products required for basic cellular functions and so are expressed at essentially a constant level.
+They are also known as “housekeeping” genes.
+Regulated genes, however, are expressed only under certain conditions.
+They may be expressed in all cells or in only a subset of cells, for example, hepatocytes.
+The ability to regulate gene expression (that is, to determine if, how much, and when particular gene products will be made) gives the cell control over structure and function.
+It is the basis for cellular differentiation, morphogenesis, and adaptability of any organism.
+Control of gene expression is best understood in prokaryotes, but many themes are repeated in eukaryotes.
+Figure 33.1 shows some of the sites where gene expression can be controlled.
+II.
+REGULATORY SEQUENCES AND MOLECULES
+
+Regulation of transcription, the initial step in all gene expression, is controlled by regulatory sequences of DNA that are usually embedded in the noncoding regions of the genome.
+The interaction between these DNA sequences and regulatory molecules, such as transcription factors, can induce or repress the transcriptional machinery, influencing the kinds and amounts of products that are produced.
+The regulatory DNA sequences are called cis-acting because they influence expression of genes on the same chromosome as the regulatory sequence (see p.
+439).
+The regulatory molecules are called trans-acting because they can diffuse (transit) through the cell from their site of synthesis to their DNA-binding sites (Fig.
+33.2).
+For example, a protein transcription factor (a trans-acting molecule) that regulates a gene on chromosome 6 might itself have been produced from a gene on chromosome 11.
+The binding of proteins to DNA is through structural motifs such as the zinc finger (Fig.
+33.3), leucine zipper, or helix-turn-helix in the protein.
+III.
+REGULATION OF PROKARYOTIC GENE EXPRESSION
+
+In prokaryotes such as the bacterium Escherichia coli (E.
+coli), regulation of gene expression occurs primarily at the level of transcription and, in general, is mediated by the binding of trans-acting proteins to cis-acting regulatory elements on their single DNA molecule (chromosome).
+[Note: Regulating the first step in the expression of a gene is an efficient approach, insofar as energy is not wasted making unneeded gene products.] Transcriptional control in prokaryotes can involve the initiation or premature termination of transcription.
+A.
+Messenger RNA transcription from bacterial operons
+
+In bacteria, the structural genes that encode proteins involved in a particular metabolic pathway are often found sequentially grouped on the chromosome along with the cis-acting elements that regulate the transcription of these genes.
+The transcription product is a single polycistronic messenger RNA ([mRNA] see p.
+434).
+The genes are, thus, coordinately regulated (that is, turned on or off as a unit).
+This entire package is referred to as an operon.
+B.
+Operators in bacterial operons
+
+Bacterial operons contain an operator, a segment of DNA that regulates the activity of the structural genes of the operon by reversibly binding a protein known as the repressor.
+If the operator is not bound by the repressor, RNA polymerase (RNA pol) binds the promoter, passes over the operator, and reaches the protein-coding genes that it transcribes to mRNA.
+If the repressor is bound to the operator, the polymerase is blocked and does not produce mRNA.
+As long as the repressor is bound to the operator, no mRNA (and, therefore, no proteins) are made.
+However, when an inducer molecule is present, it binds to the repressor, causing the repressor to change shape so that it no longer binds the operator.
+When this happens, RNA pol can initiate transcription.
+One of the best-understood examples is the inducible lactose (lac) operon of E.
+coli that illustrates both positive and negative regulation (Fig.
+33.4).
+C.
+Lactose operon
+
+The lac operon contains the genes that code for three proteins involved in the catabolism of the disaccharide lactose: the lacZ gene codes for βgalactosidase, which hydrolyzes lactose to galactose and glucose; the lacY gene codes for a permease, which facilitates the movement of lactose into the cell; and the lacA gene codes for thiogalactoside transacetylase, which acetylates lactose.
+[Note: The physiologic function of this acetylation is unknown.] All of these proteins are maximally produced only when lactose is available to the cell and glucose is not.
+[Note: Bacteria use glucose, if available, as a fuel in preference to any other sugar.] The regulatory portion of the operon is upstream of the three structural genes and consists of the promoter region where RNA pol binds and two additional sites, the operator (O) and the catabolite activator protein (CAP) sites, where regulatory proteins bind.
+The lacZ, lacY, and lacA genes are maximally expressed only when the O site is empty and the CAP site is bound by a complex of cyclic adenosine monophosphate ([cAMP] see p.
+94) and the CAP, sometimes called the cAMP regulatory protein (CRP).
+A regulatory gene, the lacI gene, codes for the repressor protein (a trans-acting factor) that binds to the O site with high affinity.
+[Note: The lacI gene has its own promoter and is not part of the lac operon.] 1.
+When only glucose is available: In this case, the lac operon is repressed (turned off).
+Repression is mediated by the repressor protein binding via a helix-turn-helix motif (Fig.
+33.5) to the O site, which is downstream of the promoter (see Fig.
+33.4A).
+Binding of the repressor interferes with the binding of RNA pol to the promoter, thereby inhibiting transcription of the structural genes.
+This is an example of negative regulation.
+2.
+When only lactose is available: In this case, the lac operon is induced (maximally expressed, or turned on).
+A small amount of lactose is converted to an isomer, allolactose.
+This compound is an inducer that binds to the repressor protein, changing its conformation so that it can no longer bind to the O site.
+In the absence of glucose, adenylyl cyclase is active, and cAMP is made and binds to the CAP.
+The cAMP–CAP transacting complex binds to the CAP site, causing RNA pol to initiate transcription with high efficiency at the promoter site (see Fig.
+33.4B).
+This is an example of positive regulation.
+The transcript is a single polycistronic mRNA molecule that contains three sets of start and stop codons.
+Translation of the mRNA produces the three proteins that allow lactose to be used for energy production by the cell.
+[Note: In contrast to the inducible lacZ, lacY, and lacA genes, whose expression is regulated, the lacI gene is constitutive.
+Its gene product, the repressor protein, is always made and is active unless the inducer is present.] 3.
+When both glucose and lactose are available: In this case, the lac operon is uninduced, and transcription is negligible, even if lactose is present at a high concentration.
+Adenylyl cyclase is inhibited in the presence of glucose (a process known as catabolite repression) so no cAMP–CAP complex forms, and the CAP site remains empty.
+Therefore, the RNA pol is unable to effectively initiate transcription, even though the repressor is not bound to the O site.
+Consequently, the three structural genes of the operon are expressed only at a very low (basal) level (see Fig.
+33.4C).
+[Note: Induction causes a 50-fold enhancement over basal expression.]
+
+D.
+Tryptophan operon
+
+The tryptophan (trp) operon contains five structural genes that code for enzymes required for the synthesis of the amino acid tryptophan.
+As with the lac operon, the trp operon is subject to negative control.
+However, for the repressible trp operon, negative control includes Trp itself binding to a repressor protein and facilitating the binding of the repressor to the operator: Trp is a corepressor.
+Because repression by Trp is not always complete, the trp operon, unlike the lac operon, is also regulated by a process known as attenuation.
+With attenuation, transcription is initiated but is terminated well before completion (Fig.
+33.6).
+If Trp is plentiful, transcription initiation that escaped repression by Trp is attenuated (stopped) by the formation of an attenuator, a hairpin (stem-loop) structure in the mRNA similar to that seen in rho-independent termination (see p.
+437).
+[Note: Because transcription and translation are temporally linked in prokaryotes (see p.
+454), attenuation also results in the formation of a truncated, nonfunctional peptide product that is rapidly degraded.] If Trp becomes scarce, the operon is expressed.
+The 5′-end of the mRNA contains two adjacent codons for Trp.
+The lack of Trp causes ribosomes to stall at these codons, covering regions of the mRNA required for formation of the attenuation hairpin.
+This prevents attenuation and allows transcription to continue.
+Transcriptional attenuation can occur in prokaryotes because translation of an mRNA begins before its synthesis is complete.
+This does not occur in eukaryotes because the presence of a membrane-bound nucleus spatially and temporally separates transcription and translation.
+E.
+Coordination of transcription and translation
+
+Although transcriptional regulation of mRNA production is primary in bacteria, regulation of ribosomal RNA (rRNA) and protein synthesis plays important roles in adaptation to environmental stress.
+1.
+Stringent response: E.
+coli has seven operons that synthesize the rRNA needed for ribosome assembly, and each is regulated in response to changes in environmental conditions.
+Regulation in response to amino acid starvation is known as the stringent response.
+The binding of an uncharged transfer RNA (tRNA) to the A site of a ribosome (see p.
+452) triggers a series of events that leads to the production of the alarmone guanosine tetraphosphate (ppGpp).
+The synthesis of this unusual derivative of guanosine diphosphate (GDP) is catalyzed by stringent factor (RelA), an enzyme physically associated with ribosomes.
+Elevated levels of ppGpp result in inhibition of rRNA synthesis (Fig.
+33.7).
+[Note: In addition to rRNA synthesis, tRNA synthesis and some mRNA synthesis (for example, for ribosomal proteins) are also inhibited.
+However, synthesis of mRNA for enzymes required for amino acid biosynthesis is not inhibited.
+ppGpp binds RNA pol and alters promoter 2.
+Regulatory ribosomal proteins: Operons for ribosomal proteins (rproteins) can be inhibited by an excess of their own protein products.
+For each operon, one specific r-protein functions in the repression of selection through use of different sigma factors for the polymerase (see p.
+435).] translation of the polycistronic mRNA from that operon (Fig.
+33.8).
+The r-protein does so by binding to the Shine-Dalgarno (SD) sequence located on the mRNA just upstream of the first initiating AUG codon (see p.
+448) and acting as a physical impediment to the binding of the small ribosomal subunit to the SD sequence.
+Thus, one r-protein inhibits synthesis of all the r-proteins of the operon.
+This same r-protein also binds to rRNA and with a higher affinity than for mRNA.
+If the concentration of rRNA falls, the r-protein then is available to bind its own mRNA and inhibit its translation.
+This coordinated regulation keeps the synthesis of r-proteins in balance with the transcription of rRNA, so that each is present in appropriate amounts for the formation of ribosomes.
+IV.
+RFLP analysis can be used to diagnose genetic diseases early in the gestation of a fetus.
+The polymerase chain reaction (PCR), another method for amplifying a selected DNA sequence, does not rely on the biologic cloning method.
+PCR permits the synthesis of millions of copies of a specific nucleotide sequence in a few hours.
+It can amplify the sequence, even when the targeted sequence makes up less than one part in a million of the total initial sample.
+The method can be used to amplify DNA sequences from any source.
+Applications of the PCR technique include 1) efficient comparison of a normal gene with a mutant form of the gene, 2) forensic analysis of DNA samples, 3) detection of low-abundance nucleic acid sequences, and 4) prenatal diagnosis and carrier detection (for example, of cystic fibrosis).
+The products of gene expression (mRNA and proteins) can be measured by techniques such as northern blots, which are like Southern blots except that the sample contains a mixture of mRNA molecules that are separated by electrophoresis, then hybridized to a radiolabeled probe; microarrays are used to determine the differing patterns of gene expression in two different types of cells (for example, normal and cancer cells); enzyme-linked immunosorbent assays (ELISA); and western blots (immunoblots) are used to detect specific proteins.
+Proteomics is the study of all the proteins expressed by a genome.
+The goal of gene therapy is the insertion of a normal cloned gene to replace a defective gene in a somatic cell, whereas the goal of gene editing is the repair of a mutated gene.
+Insertion of a foreign gene (transgene) into the germline of an animal creates a transgenic animal that can produce therapeutic proteins or serve as gene knockin or knockout models for human diseases.
+Choose the ONE best answer.
+4.1.
+HindIII is a restriction endonuclease.
+Which of the following is most likely to be the recognition sequence for this enzyme?
+A.
+AAGAAG
+
+B.
+AAGAGA
+
+C.
+AAGCTT
+
+D.
+AAGGAA
+
+E.
+AAGTTC
+
+Correct answer = C.
+The vast majority of restriction endonucleases recognize palindromes in double-stranded DNA, and AAGCTT is the only palindrome among the choices.
+Because the sequence of only one DNA strand is given, the base sequence of the complementary strand must be determined.
+To be a palindrome, both strands must have the same sequence when read in the 5′→3′ direction.
+Thus, the complement of 5′-AAGCTT-3′ is also 5′-AAGCTT-3′.
+4.2.
+An Ashkenazi Jewish couple has their 6-month-old son evaluated for listlessness, poor head control, and a fixed gaze.
+Tay-Sachs disease, an autosomal-recessive disease of lipid degradation, is diagnosed.
+The couple also has a daughter.
+The family’s pedigree is shown to the right, along with Southern blots of a restriction fragment length polymorphism very closely linked to the gene for hexosaminidase A, which is defective in Tay-Sachs disease.
+Which of the statements below is most accurate with respect to the daughter?
+A.
+She has a 25% chance of having Tay-Sachs disease.
+B.
+She has a 50% chance of having Tay-Sachs disease.
+C.
+She has Tay-Sachs disease.
+D.
+She is a carrier for Tay-Sachs disease.
+E.
+She is homozygous normal.
+Correct answer = E.
+Because they have an affected son, both the biological father and mother must be carriers for this disease.
+The affected son must have inherited a mutant allele from each parent.
+Because he shows only the 3kilobase (kb) band on the Southern blot, the mutant allele for this disease must be linked to the 3-kb band.
+The normal allele must be linked to the 4-kb band, and because the daughter inherited only the 4-kb band, she must be homozygous normal for the hexosaminidase A gene.
+4.3.
+A physician would like to determine the global patterns of gene expression in two different types of tumor cells in order to develop the most appropriate form of chemotherapy for each patient.
+Which of the following techniques would be most appropriate for this purpose?
+A.
+Enzyme-linked immunosorbent assay
+
+B.
+Microarray
+
+C.
+Northern blot
+
+D.
+Southern blot
+
+E.
+Western blot
+
+Correct answer = B.
+Microarray analysis allows the determination of messenger RNA (mRNA) production (gene expression) from thousands of genes at once.
+A northern blot only measures mRNA production from one gene at a time.
+Western blots and enzyme-linked immunosorbent assay measure protein production (also gene expression) but only from one gene at a time.
+Southern blots are used to analyze DNA, not the products of DNA expression.
+4.4.
+A 2-week-old infant is diagnosed with a urea cycle defect.
+Enzymic analysis showed no activity for ornithine transcarbamoylase (OTC), an enzyme of the cycle.
+Molecular analysis revealed that the messenger RNA (mRNA) product of the gene for OTC was identical to that of a control.
+Which of the techniques listed below was most likely used to analyze mRNA?
+A.
+Dideoxy chain termination
+
+B.
+Northern blot
+
+C.
+Polymerase chain reaction
+
+D.
+Southern blot
+
+E.
+Western blot
+
+Correct answer = B.
+Northern blot allows analysis of the messenger RNA present (expressed) in a particular cell or tissue.
+Southern blot is used for DNA analysis, whereas western blot is used for protein analysis.
+Dideoxy chain termination is used to sequence DNA.
+Polymerase chain reaction is used to generate multiple, identical copies of a DNA sequence in vitro.
+4.5.
+For the patient above, which phase of the central dogma was most likely affected?
+Correct answer = Translation.
+The gene is present and is able to be expressed as evidenced by normal production of messenger RNA.
+The lack of enzymic activity means that some aspect of protein synthesis is affected.
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+Diagnosis: AK is diagnosed with alcoholism.
+Treatment (Immediate): Thiamine and glucose were given intravenously.
+Prognosis: Alcoholism (alcohol dependence) is the third most common cause of preventable death in the United States.
+Therefore, measurement of glucose or
+
+HbA1c in the blood is used to diagnose diabetes.
+requires the presence of mannose 6-phosphate residues on the protein.
+Q3.
+Why might steatorrhea be seen with CF?
+Mannose 6-phosphate is the signal that cotranslationally targets proteins to the matrix of the lysosome where they function as acid hydrolases.

@@ -1,0 +1,218 @@
+Reproductive life cycle events, including estrogen variations, also contribute to gender differences in risk and expression of illness.
+Thus, a specifier for postpartum onset of mania for the onset of an illness episode.
+In the case of sleep and energy, alterations are often nor- mative postpartum and thus may have lower diagnostic reliability in postpartum women.
+The manual is configured to include information on gender at multiple levels.
+If there are gender-specific symptoms, they have been added to the diagnostic criteria.
+A gender- related specifier, such as perinatal onset of a mood episode, provides additional informa- tion on gender and diagnosis.
+Finally, other issues that are pertinent to diagnosis and gen- der considerations can be found in the section ”Gender-Related Diagnostic Issues.”
+
+Use of Other Specified and Unspecified Disorders
+
+To enhance diagnostic specificity, DSM-5 replaces the previous NOS designation with two options for clinical use: other specified disorder and unspecified disorder.
+The other specified disorder category is provided to allow the clinician to communicate the specific reason that the presentation does not meet the criteria for any specific category within a diagnos- tic class.
+This is done by recording the name of the category, followed by the specific rea- son.
+Rates of psychosis also vary according to the underlying medical condition; conditions most commonly associated with psy- chosis include untreated endocrine and metabolic disorders, autoimmune disorders (e.g., systemic lupus erythematosus, N—methyl—D—aspartate (NMDA) receptor autoimmune en- cephalitis), or temporal lobe epilepsy.
+Psychosis due to epilepsy has been further differ— entiated into ictal, postictal, and interictal psychosis.
+The most common of these is postictal psychosis, observed in 2%—7.8% of epilepsy patients.
+These include neurological conditions (e.g., neoplasms, cerebrovascular disease, Huntington‘s disease, multiple sclerosis, epilepsy, auditory or visual nerve injury or impairment, deafness, migraine, central nervous system infections), endocrine conditions (e.g., hyper- and hypo- thyroidism, hyper- and hypoparathyroidism, hyper- and hypoadrenocorticism), metabolic conditions (e.g., hypoxia, hypercarbia, hypoglycemia), ﬂuid or electrolyte imbalances, hepatic or renal diseases, and autoimmune disorders with central nervous system involve- ment (e.g., systemic lupus erythematosus).
+The associated physical examination findings, laboratory findings, and patterns of prevalence or onset reﬂect the etiological medical condition.
+The postpar- tum period is unique with respect to the degree of neuroendocrine alterations and psychosocial adjustments, the potential impact of breast-feeding on treatment plan- ning, and the Iong-term implications of a history of postpartum mood disorder on sub- sequent family planning.
+With seasonal pattern: This specifier applies to the lifetime pattern of mood episodes.
+The essential feature is a regular seasonal pattern of at least one type of episode (i.e., mania.
+hypomania, or depression).
+The other types of episodes may not follow this pat- tern.
+Symptoms cease after menopause, although cyclical hormone replacement can trigger the re-expression of symptoms.
+Environmental.
+Environmental factors associated with the expression of premenstrual dysphoric disorder include stress, history of interpersonal trauma, seasonal changes, and sociocultural aspects of female sexual behavior in general, and female gender role in par- ticular.
+Genetic and physiological.
+Heritability of premenstrual dysphoric disorder is unknown.
+However, for premenstrual symptoms, estimates for heritability range between 30% and 80%, with the most stable component of premenstrual symptoms estimated to be about 50% heritable.
+Course modifiers.
+Women who use oral contraceptives may have fewer premenstrual complaints than do women who do not use oral contraceptives.
+Premenstrual dysphoric disorder is not a culture-bound syndrome and has been observed in individuals in the United States, Europe, India, and Asia.
+If such symptoms occur after initiation of exogenous hormone use, the symptoms may be due to the use of hormones rather than to the underlying condition of premen- strual dysphoric disorder.
+If the woman stops hormones and the symptoms disappear, this is consistent with substance/medication-induced depressive disorder.
+A major depressive episode is the most frequently reported previous disorder in individuals presenting with premenstrual dysphoric disorder.
+A wide range of medical (e.g., migraine, asthma, allergies, seizure disorders) or other mental disorders (e.g., depressive and bipolar disorders, anxiety disorders, bulimia nervosa, substance use disorders) may worsen in the premenstrual phase; however, the absence of a symptom-free period during the postmen- strual interval obviates a diagnosis of premenstrual dysphoric disorder.
+These conditions are better considered premenstrual exacerbation of a current mental or medical disorder.
+Al- though the diagnosis of premenstrual dysphoric disorder should not be assigned in situa— tions in which an individual only experiences a premenstrual exacerbation of another mental or physical disorder, it can be considered in addition to the diagnosis of another men- tal or physical disorder if the individual experiences symptoms and changes in level of func- tioning that are characteristic of premenstrual dysphoric disorder and markedly different from the symptoms experienced as part of the ongoing disorder.
+A.
+A prominent and persistent disturbance in mood that predominates in the clinical pic- ture and is characterized by depressed mood or markedly diminished interest or plea- sure in all, or almost all, activities.
+B.
+There is evidence from the history, physical examination, or laboratory findings of both (1) and (2): 1.
+The symptoms in Criterion A developed during or soon after substance intoxication or withdrawal or after exposure to a medication.
+2.
+The involved substance/medication is capable of producing the symptoms in Crite- rion A.
+C.
+The disturbance is not better explained by a depressive disorder that is not substance/ medication-induced.
+Such evidence of an independent depressive disorder could in- clude the following:
+
+The symptoms preceded the onset of the substance/medication use; the symptoms persist for a substantial period of time (e.g., about 1 month) after the cessation of acute withdrawal or severe intoxication; or there is other evidence suggesting the existence of an independent non-substance/medication-induced depressive disorder (e.g., a his- tory of recurrent non-substance/medication-related episodes).
+D.
+The disturbance does not occur exclusively during the course of a delirium.
+E.
+The disturbance causes clinically significant distress or impairment in social, occupa- tional, or other important areas of functioning.
+Note: This diagnosis should be made instead of a diagnosis of substance intoxication or substance withdrawal only when the symptoms in Criterion A predominate in the clinical picture and when they are sufficiently severe to warrant clinical attention.
+Coding note: The |CD-9-CM and |CD-10-CM codes for the [specific substance/medica- tion]-induced depressive disorders are indicated in the table below.
+Note that the |CD-10-
+
+CM code depends on whether or not there is a comorbid substance use disorder present for the same class of substance.
+If a mild substance use disorder is comorbid with the substance- induced depressive disorder, the 4th position character is “1 and the clinician should record “mild [substance] use disordef’ before the substance-induced depressive disorder (e.g., “mild cocaine use disorder with cocaine-induced depressive disorder”).
+It a moderate or se- vere substance use disorder is comorbid with the substance-induced depressive disorder, the 4th position character is “,"2 and the clinician should record “moderate [substance] use disorder” or “severe [substance] use disorder," depending on the severity of the comorbid substance use disorder.
+If there is no comorbid substance use disorder (e.g., after a one- time heavy use of the substance), then the 4th position character is “9," and the clinician should record only the substance-induced depressive disorder.
+Substances implicated in medication-induced depressive disorder, with varying degrees of evidence, include antiviral agents (efavirenz), cardio- vascular agents (clonidine, guanethidine, methyldopa, reserpine), retinoic acid deriva- tives (isotretinoin), antidepressants, anticonvulsants, anti-migraine agents (triptans), antipsychotics, hormonal agents (corticosteroids, oral contraceptives, gonadotropin- releasing hormone agonists, tamoxifen), smoking cessation agents (varenicline), and im- munological agents (interferon).
+However, other potential substances continue to emerge as new compounds are synthesized.
+A history of such substance use may help increase di- agnostic certainty.
+Temperamental.
+There are also risks factors pertaining to a specific type of medication (e.g., increased immune activation prior to treatment for hepatitis C associated with inter- lents) of corticosteroids or high plasma concentrations of efavirenz; and high estrogen/ progesterone content in oral contraceptives.
+Course modifiers.
+In a representative US.
+adult population, compared with individuals with major depressive disorder who did not have a substance use disorder, individuals with substance-induced depressive disorder were more likely to be male, to be black, to have at most a high school diploma, to lack insurance, and to have lower family income.
+They were also more likely to report higher family history of substance use disorders and antisocial behavior, higher 12-month history of stressful life events, and a greater number of DSM-IV major depressive disorder criteria.
+Among the neuroendocrine conditions most closely associated with depression are Cushing’s dis- ease and hypothyroidism.
+There are numerous other conditions thought to be associated with depression, such as multiple sclerosis.
+However, the literature’s support for a causal association is greater with some conditions, such as Parkinson’s disease and Huntington’s disease, than with others, for which the differential diagnosis may be adjustment disorder, with depressed mood.
+The postpar- tum period is unique with respect to the degree of neuroendocrine alterations and psychosocial adjustments, the potential impact of breast—feeding on treatment planning, and the Iong-term implications of a history of postpartum mood disorder on subsequent family planning.
+With seasonal pattern: This specifier applies to recurrent major depressive disorder.
+A.
+Examples include endocrine disease (e.g., hyperthyroidism, pheochromocytoma, hypoglycemia, hyperadrenocortisolism), cardiovascular disorders (e.g., congestive heart failure, pulmonary embolism, arrhythmia such as atrial fibrillation), respiratory illness (e.g., chronic obstructive pulmonary disease, asthma, pneumonia), metabolic distur— bances (e.g., vitamin B12 deficiency, porphyria), and neurological illness (e.g., neoplasms, vestibular dysfunction, encephalitis, seizure disorders).
+Certain medications are known to increase anxiety (e.g., corticoste- roids, estrogens, metoclopramide), and when this is the case, the medication may be the most likely etiology, although it may be difficult to distinguish whether the anxiety is at- tributable to the medications or to the medical illness itself.
+The first differential diagnostic consideration is an underly- ing medical condition, including neurological or endocrine conditions, occult malignan- cies, and other diseases that affect multiple body systems.
+The presence of a medical condition does not rule out the possibility of coexisting illness anxiety disorder.
+Endocrine.
+Serum thyroxine (T4) levels are usually in the low-normal range; triiodothy- ronine (T3) levels are decreased, while reverse T3 levels are elevated.
+Females have low se- rum estrogen levels, whereas males have low levels of serum testosterone.
+Electrocardiography.
+Individ- uals with this disorder may take thyroid hormone in an attempt to avoid weight gain.
+Other laboratory measures show evidence, although not consistently, of increased arousal and a generalized activation of the hypothalamic-pituitary-adrenal axis (e.g., in- creased cortisol levels, heart rate variability, reactivity to stress, metabolic rate).
+In general, findings are consistent with the hypothesis that increased physiological and cognitive arousal plays a significant role in insomnia disorder.
+Others include maxillary-mandibular retrognathia or micro— gnathia, positive family history of sleep apnea, genetic syndromes that reduce upper airway patency (e.g., Down’s syndrome, Treacher Collin’s syndrome), adenotonsillar hy- pertrophy (especially in young children), menopause (in females), and various endocrine syndromes (e.g., acromegaly).
+Compared with premenopausal females, males are at in- creased risk for obstructive sleep apnea hypopnea, possibly reﬂecting the inﬂuences of sex hormones on ventilatory control and body fat distribution, as well as because of gender differences in airway structure.
+Medications for mental disorders and medical conditions that tend to induce somnolence may worsen the course of apnea symptoms if these med- ications are not managed carefully.
+Obstructive sleep apnea hypopnea has a strong genetic basis, as evidenced by the sig- nificant familial aggregation of the apnea hypopnea index.
+The prevalence of obstructive sleep apnea hypbpnea is approximately twice as high among the first—degree relatives of probands with obstructive sleep apnea hypopnea as compared with members of control families.
+One-third of the variance in the apnea hypopnea index is explained by shared fa- milial factors.
+Although genetic markers with diagnostic or prognostic value are not yet available for use, eliciting a family history of obstructive sleep apnea hypopnea should in- crease the clinical suspicion for the disorder.
+There is a potential for sleepiness and fatigue to be reported differently across cultures.
+In some groups, snoring may be considered a sign of health and thus may not trigger con- cerns.
+Individuals of Asian ancestry may be at increased risk for obstructive sleep apnea hypopnea despite relatively low BMI, possibly reﬂecting the influence of craniofacial risk factors that narrow the nasopharynx.
+snoring.
+In men also complaining of decreased sexual desire, serum bioavailable or free testosterone is frequently assessed to determine if the difficulty is secondary to endocrinological factors.
+Erectile disorder may be comorbid with dyslipidemia, car- diovascular disease, hypogonadism, multiple sclerosis, diabetes mellitus, and other diseases that interfere with the vascular, neurological, or endocrine function necessary for normal erectile function.
+Although measurable physiological changes occur during female orgasm, including changes in hormones, pelvic ﬂoor musculature, and brain activation, there is significant variability in these indicators of orgasm across women.
+In clinical situations, the diagnosis of female orgasmic disorder is based on a woman’s self—report.
+For example, the increased incidence of postmenopausal pain during intercourse may sometimes be attributable to vaginal dryness or vulvovaginal atrophy associated with declining estrogen levels.
+The relationship, however, between vulvovaginal atrophy/ dry- ness, estrogen, and pain is not well understood.
+Somatic symptom and related disorders.
+Some women with genito-pelvic pain/pene- tration disorder may also be diagnosable with somatic symptom disorder.
+Endocrine disorders such as hyperprolactinemia signifi- cantly affect sexual desire in men.
+Age is a significant risk factor for low desire in men.
+There also may be a crit- there is little effect of testosterone on men’s desire.
+In this chapter, sex and sexual refer to the biological indicators of male and female (understood in the context of reproductive capacity), such as in sex chromosomes, gonads, sex hormones, and nonambiguous internal and external genitalia.
+Disorders of sex development denote conditions of inborn somatic deviations of the reproductive tract from the norm and / or discrepancies among the biological indica- tors of male and female.
+Cross-sex hormone treatment denotes the use of feminizing hor- the use of masculinizing hormones in an individual assigned female at birth.
+The need to introduce the term gender arose with the realization that for individuals with conﬂicting or ambiguous biological indicators of sex (i.e., ”intersex"), the lived role in society and/ or the identification as male or female could not be uniformly associated with or predicted from the biological indicators and, later, that some individuals develop an identity as female or male at variance with their uniform set of classical biological indica- tors.
+Thus, gender is used to denote the public (and usually legally recognized) lived role as boy or girl, man or woman, but, in contrast to certain social constructionist theories, biolog- ical factors are seen as contributing, in interaction with social and psychological factors, to gender development.
+Gender assignment refers to the initial assignment as male or female.
+This occurs usually at birth and, thereby, yields the "natal gender.” Gender—atypicul refers to somatic features or behaviors that are not typical (in a statistical sense) of individuals with the same assigned gender in a given society and historical era; for behavior, gender-noncon- forming is an alternative descriptive term.
+Gender reassignment denotes an official (and usu- ally legal) change of gender.
+Gender identity is a category of social identity and refers to an individual’s identification as male, female, or, occasionally, some category other than male or female.
+Gender dysphoria as a general descriptive term refers to an individual’s affective/ cognitive discontent with the assigned gender but is more specifically defined when used as a diagnostic category.
+Trunsgender refers to the broad spectrum of individuals who tran- siently or persistently identify with a gender different from their natal gender.
+Transsexual denotes an individual who seeks, or has undergone, a social transition from male to female or female to male, which in many, but not all, cases also involves a somatic transition by cross-sex hormone treatment and genital surgery (sex reassignment surgery).
+Gender dysphoria refers to the distress that may accompany the incongruence between one’s experienced or expressed gender and one’s assigned gender.
+Although not all indi- viduals will experience distress as a result of such incongruence, many are distressed if the desired physical interventions by means of hormones and / or surgery are not available.
+The current term is more descriptive than the previous DSM-IV term gender identity disor- der and focuses on dysphoria as the clinical problem, not identity per se.
+Gender Dysphoria in Children 302.6 (F64.2)
+
+A.
+A marked incongruence between one’s experienced/expressed gender and assigned gender, of at least 6 months’ duration, as manifested by at least six of the following (one of which must be Criterion A1): 1.
+A strong desire to be of the other gender or an insistence that one is the other gen- der (or some alternative gender different from one's assigned gender).
+2.
+In boys (assigned gender).
+Specify if:
+
+Posttransition: The individual has transitioned to full-time living in the desired gender (with or without legalization of gender change) and has undergone (or is preparing to have) at least one cross-sex medical procedure or treatment regimen—namely, regu- lar cross-sex hormone treatment or gender reassignment surgery confirming the desired gender (e.g., penectomy, vaginoplasty in a natal male; mastectomy or phalloplasty in a natal female).
+The posttransition specifier may be used in the context of continuing treatment procedures that serve to support the new gender assignment.
+Individuals with gender dysphoria have a marked incongruence between the gender they have been assigned to (usually at birth, referred to as natal gender) and their experienced/ expressed gender.
+This discrepancy is the core component of the diagnosis.
+There must also be evidence of distress about this incongruence.
+Experienced gender may include al- ternative gender identities beyond binary stereotypes.
+Consequently, the distress is not limited to a desire to simply be of the other gender, but may include a desire to be of an al- ternative gender, provided that it differs from the individual’s assigned gender.
+Gender dysphoria manifests itself differently in different age groups.
+Prepubertal natal girls with gender dysphoria may express the wish to be a boy, assert they are a boy, or as- sert they will grow up to be a man.
+They prefer boys’ clothing and hairstyles, are often perceived by strangers as boys, and may ask to be called by a boy’s name.
+In- creasingly, adolescents request, or may obtain without medical prescription and supervi- sion, hormonal suppressors (“blockers") of gonadal steroids (e.g., gonadotropin—releasing hormone [GnRH] analog, spironolactone).
+Clinically referred adolescents often want hor- mone treatment and many also wish for gender reassignment surgery.
+Adolescents living in an accepting environment may openly express the desire to be and be treated as the experi- enced gender and dress partly or completely as the experienced gender, have a hairstyle typ- ical of the experienced gender, preferentially seek friendships with peers of the other gender, and/ or adopt a new first name consistent with the experienced gender.
+Older adolescents, when sexually active, usually do not show or allow partners to touch their sexual organs.
+Some adults may seek hormone ment surgery.
+Others are satisfied with either hormone treatment or surgery alone.
+Adolescents and adults with gender dysphoria before gender reassignment are at in- creased risk for suicidal ideation, suicide attempts, and suicides.
+After gender reassign- ment, adjustment may vary, and suicide risk may persist.
+For natal adult males, prevalence ranges from 0.005% to 0.014%, and for natal females, from 0.002% to 0.003%.
+Since not all adults seeking hormone treatment and surgical reas- signment attend specialty clinics, these rates are likely modest underestimates.
+Sex differ- ences in rate of referrals to specialty clinics vary by age group.
+In children, sex ratios of natal boys to girls range from 2:1 to 45:1.
+In adolescents, the sex ratio is close to parity; in adults, the sex ratio favors natal males, with ratios ranging from 1:1 to 61:1.
+Among adult natal males with gender dyspho- ria, the early-onset group seeks out clinical care for hormone treatment and reassignment surgery at an earlier age than does the late-onset group.
+The late-onset group may have more ﬂuctuations in the degree of gender dysphoria and be more ambivalent about and less likely satisfied after gender reassignment surgery.
+As in natal males with gender dysphoria, there may have been a period in which the gender dysphoria desisted and these individuals self—identified as les- bian; however, with recurrence of gender dysphoria, clinical consultation is sought, often with the desire for hormone treatment and reassignment surgery.
+Parents of natal adoles- cent females with the late-onset form also report surprise, as no signs of childhood gender dysphoria were evident.
+Expressions of anatomic dysphoria are much more common and salient in adolescents and adults than in children.
+Moreover, as infertility is quite common for this group, physicians are more willing to perform cross-sex hormone treatments and genital surgery before adulthood.
+As to endocrine findings, no endogenous systemic abnormalities in sex-hormone levels have been found in 46,XY individuals, whereas there appear to be in- creased androgen levels (in the range found in hirsute women but far below normal male levels) in 46,XX individuals.
+Overall, current evidence is insufficient to label gender dys- phoria without a disorder of sex development as a form of intersexuality limited to the cen— tral nervous system.
+In gender dysphoria associated with a disorder of sex development, the likelihood of later gender dysphoria is increased if prenatal production and utilization (via receptor sensitivity) of androgens are grossly atypical relative to what is usually seen in individuals with the same assigned gender.
+A number of neurobiological markers (e.g., lower heart rate and skin conductance reactivity; reduced basal cortisol reactivity; abnormalities in the pre- frontal cortex and amygdala) have been associated with oppositional defiant disorder.
+However, the vast majority of studies have not separated children with oppositional de- fiant disorder from those with conduct disorder.
+Males with chronic alcohol use dis- order may exhibit decreased testicular size and feminizing effects associated with reduced testosterone levels.
+Repeated heavy drinking in females is associated with menstrual irregu- larities and, during pregnancy, spontaneous abortion and fetal alcohol syndrome.
+Individu- als with preexisting histories of epilepsy or severe head trauma are more likely to develop alcohol-related seizures.
+Alcohol withdrawal may be associated with nausea, vomiting, gas- tritis, hematemesis, dry mouth, puffy blotchy complexion, and mild peripheral edema.
+Functional Consequences of Alcohol Use Disorder
+
+The diagnostic features of alcohol use disorder highlight major areas of life functioning likely to be impaired.
+These include driving and operating machinery, school and work, interpersonal relationships and communication, and health.
+Alcohol-related disorders contribute to absenteeism from work, job-related accidents, and low employee productiv- ity.
+Rates are elevated in homeless individuals, perhaps reﬂecting a downward spiral in social and occupational functioning, although most individuals with alcohol use disorder continue to live with their families and function within their jobs.
+Alcohol use disorder is associated with a significant increase in the risk of accidents, vi— olence, and suicide.
+It is estimated that one in five intensive care unit admissions in some urban hospitals is related to alcohol and that 40% of individuals in the United States ex- perience an alcohol-related adverse event at some time in their lives, with alcohol account- ing for up to 55% of fatal driving events.
+Severe alcohol use disorder, especially in individuals with antisocial personality disorder, is associated with the commission of criminal acts, including homicide.
+Severe problematic alcohol use also contributes to dis- inhibition and feelings of sadness and irritability, which contribute to suicide attempts and completed suicides.
+alcohol use disorder has been overlooked can add to the risks and costs of hospitalization and to time spent in the hospital.
+Nonpathological use of alcohol.
+The key element of alcohol use disorder is the use of heavy doses of alcohol with resulting repeated and significant distress or impaired func- tioning.
+While most drinkers sometimes consume enough alcohol to feel intoxicated, only a minority (less than 20%) ever develop alcohol use disorder.
+Therefore, drinking, even daily, in low doses and occasional intoxication do not by themselves make this diagnosis.
+Sedative, hypnotic, or anxiolytic use disorder.
+The signs and symptoms of alcohol use disorder are similar to those seen in sedative, hypnotic, or anxiolytic use disorder.
+The two must be distinguished, however, because the course may be different, especially in rela- tion to medical problems.
+Conduct disorder in childhood and adult antisocial personality disorder.
+Alcohol use disorder, along with other substance use disorders, is seen in the majority of individuals with antisocial personality and preexisting conduct disorder.
+The importance of recognizing an alcohol-induced disorder is similar to the relevance of identifying the possible role of some endocrine conditions and medication reactions be- fore diagnosing an independent mental disorder.
+There is evidence for long-term neurotoxic effects of MDMA/ecstasy use, including im- pairments in memory, psychological function, and neuroendocrine function; serotonin system dysfunction; and sleep disturbance; as well as adverse effects on brain microvas— culature, white matter maturation, and damage to axons.
+These conditions include structural lesions (e.g., primary or secondary brain tumors, subdural hematoma, slowly progressive or normal-pressure hydrocephalus), hypoxia related to hy- poperfusion from heart failure, endocrine conditions (e.g., hypothyroidism, hypercalce- mia, hypoglycemia), nutritional conditions (e.g., deficiencies of thiamine or niacin), other infectious conditions (e.g., neurosyphilis, cryptococcosis), immune disorders (e.g., tempo- ral arteritis, systemic lupus erythematosus), hepatic or renal failure, metabolic conditions (e.g., Kufs’ disease, adrenoleukodystrophy, metachromatic leukodystrophy, other storage diseases of adulthood and childhood), and other neurological conditions (e.g., epilepsy, multiple sclerosis).
+A variety of neurological and other medical conditions may cause personality changes, including central nervous system neoplasms, head trauma, cerebrovascular disease,
+
+Huntington’s disease, epilepsy, infectious conditions with central nervous system in- volvement (e.g., HIV), endocrine conditions (e.g., hypothyroidism, hypo- and hyperadre- nocorticism), and autoimmune conditions with central nervous system involvement (e.g., systemic lupus erythematosus).
+A posttransition specifier has been added to identify
+
+Highlights of Changes From DSM-IV to DSM-S 815 individuals who have undergone at least one medical procedure or treatment to support the new gender assignment (e.g., cross-sex hormone treatment).
+Although the concept of post- transition is modeled on the concept of full or partial remission, the term remission has impli- cations in terms of symptom reduction that do not apply directly to gender dysphoria.
+gender reassignment A change of gender that can be either medical (hormones, sur- gery) or legal (government recognition), or both.
+In case of medical interventions, often referred to as sex reassignment.
+geometric hallucination See HALLUCINATION.
+grandiosity Believing that one is superior to others and deserves special treatment; self- centeredness; feelings of entitlement; condescension toward others.
+Grandiosity is a facet of the broad personality trait domain ANTAGONISM.
+grimace (grimacing) Odd and inappropriate facial expressions unrelated to situation (as seen in individuals with CATATONIA).
+hallucination A perception-like experience with the clarity and impact of a true percep- tion but without the external stimulation of the relevant sensory organ.
+Hallucinations should be distinguished from ILLUSIONS, in which an actual external stimulus is misperceived or misinterpreted.
+The person may or may not have insight into the non— veridical nature of the hallucination.
+One hallucinating person may recognize the false sensory experience, whereas another may be convinced that the experience is grounded in reality.
+The term hallucination is not ordinarily applied to the false perceptions that occur during dreaming, while falling asleep (hypnagogic), or upon awakening (hypno— pompic).
+Transient hallucinatory experiences may occur without a mental disorder.
+sex Biological indication of male and female (understood in the context of reproductive capacity), such as sex chromosomes, gonads, sex hormones, and nonambiguous inter- nal and external genitalia.
+sign An objective manifestation of a pathological condition.
+Signs are observed by the examiner rather than reported by the affected individual.
+Compare with SYMPTOM.

@@ -1,0 +1,651 @@
+But some, particularly certain tissue-resident macrophage populations (for example, the microglia of the central nervous system), originate from the yolk sack or fetal liver during embryonic development.
+They seed tissues before birth and are maintained throughout life as independent, self-renewing populations.
+these antigens must first be degraded by proteases (second panel) and the peptide epitope delivered to a self molecule, called an mHC molecule (third panel).
+Such sites include the liver and the lamina propria of the gut, as well as the base of the epithelial lining of the gut, reproductive epithelia, and, in mice but not in humans, the epidermis.
+The end result is that all pathogens and free molecules bound by antibody are eventually delivered to phagocytes for ingestion, degradation, and removal from the body (see Fig.
+1.28, bottom panels).
+Peptide fragments of viral proteins are transported into the endoplasmic reticulum (er), where they are bound by mHC class I molecules, which then deliver the peptides to the cell surface.
+Fig.
+During this time, the adaptive immune response may also begin if antigens derived from the pathogen are delivered to local lymphoid tissues
+
+Anatomic barriers and initial chemical defenses.
+Fig.
+These are illustrated here for an infectious and also delivers the infectious agent, carried in lymph and inside microorganism entering through a wound in the skin.
+For example, the acid pH of the stomach and the digestive enzymes, bile salts, fatty acids, and lysolipids present in the upper gastrointestinal tract create a substantial chemical barrier to infection (see Fig.
+2.5).
+One important group of antimicrobial proteins comprises enzymes that attack chemical features specific to bacterial cell walls.
+It was discovered in the 1890s by Jules Bordet as a heat-labile substance in normal plasma whose activity could ‘complement’ the bactericidal activity of immune sera.
+The complement system is composed of more than 30 different plasma proteins, which are produced mainly by the liver.
+2.19, and which is synthesized in the liver.
+MBL is an oligomeric protein built up from a monomer that contains an amino-terminal collagen-like domain and a carboxy-terminal C-type lectin domain (see Section 2-4).
+Proteins of this type are called collectins.
+MBL monomers assemble into trimers through the formation of a triple helix by their collagen-like domains.
+Trimers then assemble into oligomers by disulfide bonding between the cysteine-rich collagen domains.
+L- and H-ficolin are synthesized by the liver and circulate in the blood; M-ficolin is synthesized and secreted by lung and blood cells.
+C-type lectin domain, affinity for carbohydrates such as fucose and N-acetylglucosamine (GlcNAc), synthesized in the liver
+
+B.
+Fibrinogen-like domain, affinity for oligosaccharides containing acetylated sugars, synthesized in the liver
+
+C.
+C-type lectin domain, affinity for oligosaccharides containing acetylated sugars, synthesized in the liver
+
+D.
+Fibrinogen-like domain, affinity for carbohydrates such as fucose and N-acetylglucosamine (GlcNAc), synthetized in the liver and lungs 2.4 Fill-in-the-Blanks: For each of the following sentences, fill in the blanks with the best word selected from the list below.
+Not all words will be used; each word should be used only once.
+Like MBLs, ficolins form oligomers with ________ and ________.
+Such interaction allows the oligomer to cleave the complement components ________ and ________.
+Once these are cleaved, they form ________, a C3 convertase, which cleaves ________ and permits the formation of the membrane-attack complex.
+Studies suggest that the embryonic progenitors arise from either the fetal liver, the yolk sac, or an embryonic region near the dorsal aorta called the aorta–gonad–mesonephros (AGM), although the relative contribution of these origins is still debated.
+vessels in the liver; and throughout the spleen, where they remove senescent blood cells.
+Macrophages in different tissues were historically given different names, for example, microglial cells in neural tissue and Kupffer cells in the liver.
+The first is to deliver additional effector molecules and cells from the blood into sites of infection, and so increase the destruction of invading microorganisms.
+TLR-11 is expressed by macrophages and dendritic cells, and also by liver, kidney, and bladder epithelial cells.
+TLR-12 is also expressed in macrophages and dendritic cells, and is more broadly expressed in hematopoietic cells than TLR-11, but is not expressed by the epithelial tissues where TLR-11 is expressed.
+The delivery of TLR-3, TLR-7, and TLR-9 from the endoplasmic reticulum to the endosome relies on their interaction with a specific protein, UNC93B1, which is composed of 12 transmembrane domains.
+Mice lacking this protein have defects in signaling by these endosomal TLRs.
+Gain-of-function mutations in human NOD2 are associated with the inflammatory disorders early-onset sarcoidosis and Blau syndrome, which are characterized by spontaneous inflammation in tissues such as the liver, or in the joints, eyes, and skin.
+This is achieved both by stimulating the production and recruitment of fresh phagocytes and by inducing another phase of the innate immune response—the acute-phase response—in which the liver produces proteins that act as opsonizing molecules, helping to augment the actions of complement.
+IL-1β, IL-6, and TNF-α have a crucial role in inducing the acute-phase response in the liver and inducing fever, which favors effective host defense in various ways.
+There are more than 50 known chemokines, and this striking multiplicity may reflect their importance in delivering cells to their correct locations, which seems to be their main function in the case of lymphocytes.
+The presence of infection in the bloodstream, or sepsis, is accompanied by a massive release of soluble TNF-α from macrophages in the liver, spleen, and other sites throughout the body.
+Disseminated intravascular coagulation frequently leads to the failure of vital organs such as the kidneys, liver, heart, and lungs, which are quickly compromised by the failure of normal blood perfusion; consequently, septic shock has a very high mortality rate.
+One of these is the elevation of body temperature, which is caused
+
+Local infection with Systemic infection with Gram-negative bacteria Gram-negative bacteria (sepsis)
+
+Macrophages activated to secrete Macrophages activated in the liver and TNF-˜ in the tissue spleen secrete TNF-˜ into the bloodstream
+
+Increased release of plasma proteins into Systemic edema causing decreased blood tissue.
+When there is a systemic infection, or sepsis, with bacteria that elicit TNF-α production, TNF-α is released into the blood by macrophages in the liver and spleen and acts in a similar way on all small blood vessels in the body (bottom right panel).
+One of the most important of these occurs in the liver and is the initiation of a response known as the acute-phase response (Fig.
+3.34).
+These are produced by the liver and a variety of epithelia.
+They are, for example, found along with macrophages in the alveolar fluid of the lung, where they are secreted by
+
+Liver Activation of complement Opsonization Bone marrow endothelium Phagocytosis Hypothalamus Decreased viral and bacterial replication Increased antigen processing Increased speciÿc immune response Fat, muscle Dendritic cells Acute-phase proteins (C-reactive protein, mannose-binding lectin) Neutrophil mobilization Increased body temperature Protein and energy mobilization to allow increased body temperature TNF-˜stimulates migration to lymph nodes and maturation Initiation of adaptive immune response IL-1˜/IL-6/TNF-°
+
+Fig.
+Acute-phase proteins are produced by liver cells in response to cytokines released by macrophages in the presence of bacteria (top panel).
+They migrate from the bone marrow and populate lymphoid tissues and peripheral organs, notably the dermis, liver, small intestine, and lung.
+ILCs function in innate immunity as effector cells that amplify the signals delivered by innate recognition.
+In the mouse, conventional NK cells express the integrin α2 (CD49b), while ILC1 cells, for example in the liver, lack CD49b but express the surface protein Ly49a.
+Both NK and ILC1 cells require the transcription factor Id2 for their development, but NK cells require the cytokine IL-15 and the transcription factors Nfil3 and eomesodermin, while liver ILC1 cells require the cytokine IL-7 and the transcription factor Tbet.
+Seki, S., Habu, Y., Kawamura, T., Takeda, K., Dobashi, H., Ohkawa, T., and Hiraide, H.: The liver as a crucial organ in the first line of host defense: the roles of Kupffer cells, natural killer (NK) cells and NK1.1 Ag+ T cells in T helper 1 immune responses.
+Immunol.
+Rev.
+2000, 174:35–46.
+These foreign peptides are delivered to the cell surface by specialized host-cell glycoproteins—the MHC molecules.
+For example, cells of the immune system express abundant MHC class I on their surface, whereas liver cells (hepatocytes) express relatively low levels (see Fig.
+4.30).
+Third, the Fc portion can deliver antibodies to places they would not reach without active transport.
+The first clue was that RAG-dependent recombination shares many features with the transposition mechanism of DNA transposons—mobile genetic elements that encode their own transposase, an enzymatic activity that allows them to excise from one site in the genome and reinsert themselves elsewhere.
+The mammalian RAG complex can act as a transposase in vitro, and even the structure of the RAG genes, which lie close together in the chromosome and lack the usual introns of mammalian genes, is reminiscent of a transposon.
+Buck, D., Malivert, L., deChasseval, R., Barraud, A., Fondaneche, M.-C., Xanal, O., Plebani, A., Stephan, J.-L., Hufnagel, M., le Diest, F., et al.: Cernunnos, a novel nonhomologous end-joining factor, is mutated in human immunodeficiency with microcephaly.
+Cell 2006, 124:287–299.
+Jung, D., Giallourakis, C., Mostoslavsky, R., and Alt, F.W.: Mechanism and control of V(D)J recombination at the immunoglobulin heavy chain locus.
+Annu.
+Rev.
+Immunol.
+2006, 24:541–570.
+Kim, M.S., Lapkouski, M., Yang, W., and Gellert, M.: Crystal structure of the V(D)J recombinase RAG1-RAG2.
+Nature 2015, 518:507–511.
+Li, Z.Y., Otevrel, T., Gao, Y.J., Cheng, H.L., Seed, B., Stamato, T.D., Taccioli, G.E., and Alt, F.W.: The XRCC4 gene encodes a novel protein involved in DNA double-strand break repair and V(D)J recombination.
+Cell 1995, 83:1079–1089.
+Mizuta, R., Varghese, A.J., Alt, F.W., Jeggo, P.A., and Jackson, S.P.: Defective DNA-dependent protein kinase activity is linked to V(D)J recombination and DNA-repair defects associated with the murine scid mutation.
+Cell 1995, 80:813–823.
+Hendrickson, B.A., Conner, D.A., Ladd, D.J., Kendall, D., Casanova, J.E., Corthesy, B., Max, E.E., Neutra, M.R., Seidman, C.E., and Seidman, J.G.: Altered hepatic transport of IgA in mice lacking the J chain.
+J.
+Exp.
+Med.
+1995, 182:1905–1911.
+Autophagosomes surround components in the cytosol and deliver them to lysosomes in a process known as autophagy.
+6.4 Autophagy pathways can deliver cytosolic antigens for presentation by MHC class II molecules.
+In the process of autophagy, portions of the cytoplasm are taken into autophagosomes, specialized vesicles that are fused with endocytic vesicles and eventually with lysosomes, where the contents are catabolized.
+Some of the resulting peptides of this process can be bound to MHC class II molecules and presented on the cell surface.
+Beyond the presentation of exogenous proteins, MHC class II molecules can also be loaded with peptides derived from cytosolic proteins by a ubiquitous pathway of autophagy, in which cytoplasmic proteins are delivered into the endocytic system for degradation in lysosomes (Fig.
+6.4).
+One of the 19S caps binds and delivers proteins into the proteasome, while the other keeps them from exiting prematurely.
+Proteins in the cytosol are tagged for degradation via the ubiquitin–proteasome system (UPS).
+This begins with the attachment of a chain of several ubiquitin molecules to the target protein, a process called ubiquitination.
+First, a lysine residue on the targeted protein is chemically linked to the glycine at the carboxy terminus of one ubiquitin molecule.
+Ubiquitin chains are then formed by linking the lysine at residue 48 (K48) of the first ubiquitin to the carboxy-terminal glycine of a second ubiquitin, and so on until at least 4 ubiquitin molecules are bound.
+This K48-linked type of ubiquitin chain is recognized by the 19S cap of the proteasome, which then unfolds the tagged protein so that it can be introduced into the proteasome’s catalytic core.
+There the protein chain is degraded with a general lack of sequence specificity into short peptides, which are subsequently released into the cytosol.
+This raises the question, How are these peptides able to bind to MHC class I molecules and be delivered to the cell surface?
+This induction results in increased delivery of cytosolic peptides into the endoplasmic reticulum.
+Microsomal vesicles from non-mutant cells can mimic the endoplasmic reticulum in assays in vitro, by internalizing peptides that then bind to MHC class I molecules present in the microsome lumen.
+In contrast, vesicles from TAP1or TAP2-deficient cells do not take up peptides.
+Peptide transport into normal microsomes requires ATP hydrolysis, confirming that the TAP1:TAP2 complex is an ATP-dependent peptide transporter.
+The TAP complex has limited specificity for the peptides it will transport, transporting peptides of between 8 and 16 amino acids in length and preferring peptides that have hydrophobic or basic residues at the carboxy terminus—the precise features of peptides that bind MHC class I molecules (see Section 4-15).
+The TAP complex has a bias against proline in the first three amino-terminal residues, but lacks in any true peptide-sequence specificity.
+The discovery of TAP explained how viral peptides from proteins synthesized in the cytosol gain access to the lumen of the endoplasmic reticulum and are bound by MHC class I molecules.
+Peptides produced in the cytosol are protected from complete degradation by cellular chaperones such as the TCP-1 ring complex (TRiC), but many of these peptides are longer than can be bound by MHC class I molecules.
+TAP delivers peptides to the ER
+
+Fig.
+6.8 MHC class I molecules do not leave the endoplasmic reticulum unless they bind peptides.
+Newly synthesized MHC class I α chains assemble in the endoplasmic reticulum (ER) with the membrane-bound protein calnexin.
+When this complex binds β2-microglobulin (β2m), the MHC class I α:β2m dimer dissociates from calnexin, and the partly folded MHC class I molecule then binds to the TAP-associated protein tapasin.
+Two MHC:tapasin complexes may bind with the TAP dimer at the same time.
+The chaperone molecules ERp57, which forms a heterodimer with tapasin, and calreticulin also bind to form the MHC class I peptide-loading complex.
+The MHC class I molecule is retained within the ER until released by the binding of a peptide, which completes the folding of the MHC molecule.
+Even in the absence
+
+A peptide binds the MHC class I molecule and completes its folding.
+TAP itself is the final component of the PLC, and it delivers peptides to the partially folded MHC class I molecule.
+The PLC maintains the MHC class I molecule in a state that is receptive to peptide binding and mediates the exchange of low-affinity peptides bound to the MHC molecule for peptides of higher affinity, a process called peptide editing.
+The ERp57:tapasin heterodimer functions in editing peptides binding to MHC class I.
+Cells lacking calreticulin or tapasin show defects in the assembly of MHC class I molecules, and those molecules that reach the cell surface are bound to suboptimal, low-affinity peptides.
+The binding of a peptide to the partly folded MHC class I molecule releases it from the PLC, and the peptide:MHC complex leaves the endoplasmic reticulum and is transported to the cell surface.
+ERAD comprises several general cellular pathways that involve the recognition and delivery of misfolded proteins to a retrotranslocation complex that unfolds and translocates the proteins across the membrane of the endoplasmic reticulum and into the cytosol.
+The proteins are ubiquitinated during this process and so are targeted to the ubiquitin– proteasome system (UPS) for eventual degradation.
+We shall not delve deeply into the details of ERAD here, since these pathways are not unique to MHC
+
+Fig.
+6.9 The MHC class I peptide-loading complex includes the chaperones calreticulin, ERp57, and tapasin.
+This model shows a side (a) and top view (b) of the peptide-loading complex (PLC) oriented as it extends from the luminal surface of the endoplasmic reticulum.
+Like all membrane proteins, MHC class II molecules are first delivered into the endoplasmic reticulum membrane, and are then transported onward as part of membrane-enclosed vesicles that bud off the endoplasmic reticulum and are directed to intracellular vesicles containing internalized antigens.
+Complexes of peptides and MHC class II molecules are formed there and are then delivered to the cell surface, where they can be recognized by CD4 T cells.
+Proteins that enter cells through endocytosis are delivered to endosomes, which become
+
+Vesicles containing peptides fuse with vesicles containing MHC class II molecules Acidifcation of vesicles activates proteases to degrade antigen into peptide fragments Antigen is taken up from the extracellular space into intracellular vesicles extracellular space cytosol In early endosomes of neutral pH, endosomal proteases are inactive
+
+Fig.
+6.10 Peptides that bind to MHC class II molecules are generated in acidified endocytic vesicles.
+The most likely way in which cytosolic proteins are processed for MHC class II presentation is by the natural process of protein turnover known as autophagy, in which damaged organelles and cytosolic proteins are delivered to lysosomes for degradation.
+Here their peptides could encounter MHC class II molecules present in the lysosome membranes, and the resulting peptide:MHC class II complex could be transported to the cell surface via endolysosomal tubules (see Fig.
+6.4).
+Autophagy is constitutive, but it is increased by cellular stresses such as starvation, when the cell catabolizes intracellular proteins to obtain energy.
+In microautophagy, cytosol is continuously internalized into the vesicular system by lysosomal invaginations, whereas in macroautophagy, which is induced by starvation, a double-membraned autophagosome engulfs cytosol and fuses with lysosomes.
+A third autophagic pathway uses the heat-shock cognate protein 70 (Hsc70) and the lysosome-associated membrane protein-2 (LAMP-2) to transport cytosolic proteins to lysosomes.
+In this regard, Ii has a second function, which is to target delivery of the MHC class II molecules to a low-pH endosomal compartment where peptide loading can occur.
+The complex of MHC class II α:β heterodimers with Ii trimers is retained for 2–4 hours in this compartment (see Fig.
+6.11).
+During this time, the Ii molecule undergoes an initial cleavage by acid proteases to remove the trimerization domain, generating a truncated 22-kDa fragment of Ii called LIP22.
+This is further cleaved by cysteine proteases into a 10-kDa fragment called LIP10, which remains bound to the MHC class II molecule and retains it within the proteolytic compartment.
+A subsequent cleavage of LIP10 releases the MHC class II molecule from the membrane-associated Ii, leaving the CLIP fragment bound to the MHC molecule.
+This cleavage is carried out by cathepsin S in most MHC class II-positive cells but by cathepsin L in thymic epithelial cells.
+Being associated with CLIP, the MHC class II molecules cannot yet bind other peptides.
+However, since CLIP does not carry the Ii-encoded signals that retain the complex in the endocytic compartment, the MHC–CLIP complex is now free to escape to the cell surface.
+To allow another peptide to bind to the MHC class II molecule, CLIP must either dissociate or be displaced.
+Newly synthesized MHC class II molecules are brought toward the cell surface in vesicles, most of which at some point fuse with incoming endosomes.
+However, some MHC class II:Ii complexes may first be transported to the cell surface and reinternalized into endosomes.
+Thus, it seems likely that specialized mechanisms of delivering peptides have coevolved with the MHC molecules themselves.
+The process of autophagy can deliver cytosolic proteins to the vesicular system for presentation by MHC class II molecules.
+The CD4 T cells that recognize peptide:MHC class II complexes have a variety of specialized effector activities.
+The genetic linkage of the MHC class I genes (whose products deliver cytosolic peptides to the cell surface) with the TAP, tapasin, and proteasome (PSMB or LMP) genes (whose products deliver cytosolic peptides into the endoplasmic reticulum) suggests that the entire MHC has been selected during evolution for antigen processing and presentation.
+When cells are treated with the interferons IFN-α, -β, or -γ, there is a marked increase in the transcription of MHC class I α-chain and β2-microglobulin genes and of the proteasome, tapasin, and TAP genes.
+Individuals defective for this gene have an iron-storage disease, hereditary hemochromatosis, in which an abnormally high level of iron is retained in the liver and other organs.
+Mice lacking β2-microglobulin have defective expression of all class I molecules and thus also show a similar iron overload.
+CD1 proteins can thus bind lipids delivered into and processed within the endocytic pathway, such as by the internalization of mycobacteria or the ingestion of mycobacterial lipoarabinomannans mediated by mannose receptors.
+MAIT cells are very abundant in humans and can comprise up to 10% of the lymphocytes in the peripheral blood and tissues such as the liver.
+Fc˜RIII (CD16) Fc˜RIV Fc°RI ˜˛˜˝˙NKG2C, D, E (CD94) DAP12or Receptors other than antigen receptors also associate with ITAM-containing chains that deliver activating signals NK cells Macrophages Neutrophils NK cells Mast cells Basophils 7-10 Phosphorylated ITAMs recruit and activate the tyrosine kinase ZAP-70.
+The precise spacing of the two YXXL/I motifs in an ITAM suggests that the ITAM is a binding site for a signaling protein with two SH2 domains.
+In the case of the T-cell receptor, this protein is the tyrosine kinase ZAP-70 (ζ-chainassociated protein), which carries the activation signal onward.
+ZAP-70 has two tandem SH2 domains that can be simultaneously engaged by the two phosphorylated tyrosines in an ITAM (see Fig.
+7.9).
+The affinity of the phosphorylated YXXL sequence for a single SH2 domain is low; binding of both SH2 domains to the ITAM is significantly stronger and confers specificity on ZAP-70 binding.
+Thus, when Lck has sufficiently phosphorylated an ITAM in the T-cell receptor, ZAP-70 binds to it.
+Once bound, ZAP-70 is phosphorylated by Lck at three tyrosine residues, two in the linker region between the tandem SH2 domains and the kinase domain, and a third residue in the catalytic domain.
+Together these phosphorylations activate ZAP-70 by disrupting the autoinhibited form of inactive ZAP-70, allowing the ZAP-70 kinase domain to adopt the active conformation (Fig.
+7.13).
+ZAP-70 can also be activated by autophosphorylation.
+7.14 Other receptors that pair with ITAM-containing chains can deliver activating signals.
+cells other than B and T cells have receptors that pair with accessory chains containing iTams, which are phosphorylated when the receptor is cross-linked.
+These receptors deliver activating signals.
+The fcγ receptor iii (fcγRiii, or cd16) is found on nK cells, macrophages, and neutrophils.
+These earlier waves originate from stem cells found in the fetal liver and in even more primitive hematopoietic tissues in the developing embryo.
+Despite its name, TSLP may promote B-cell development in the embryonic liver and, in the perinatal period at least, in the mouse bone marrow.
+A definitive B-cell stage, the pro-B cell, is specified by induction of the B-lineage-specific transcription factor E2A.
+sIgM associates with Igα and Igβ to form a functional B-cell receptor complex, and the fate of an immature B cell in the bone marrow depends on signals delivered from this receptor complex when it interacts with ligands in the environment.
+These B cells are deleted even when, in transgenic animals, the expression of the H-2Kb molecule is restricted to the liver by the use of a liver-specific gene promoter.
+Unlike follicular and marginal zone B cells that develop from bone marrow stem cells, the majority of B-1 B cells are generated from progenitor cells found in the fetal liver (Fig.
+8.13).
+In addition to developing in the liver, B-1 cells can develop in unusual sites in the fetus, such as the omentum.
+B-1 cells predominate in the young animal, although they probably can be produced throughout life.
+As fetal thymocytes do not express the enzyme TdT, there are no N-nucleotides contributing additional diversity at the junctions between V, D, and J gene segments of the T-cell receptors in these two fetally derived
+
+V 2–7D1 D2 J2 C V˜4J˜1 C˜1 Stem cells in adult Starting during late fetal development ° ° ° ° ° V 2–7D1 D2 J2 C° ° ° ° ° V˜7J˜ C˜ ˜:° cells home to lymph nodes and spleen and are programmed to secrete IFN-˜ ˜:° cells home to intestinal epithelium and are programmed to secrete IFN-˜ 107 106 105 104 103 15 16 17 18 19 1 2 V1 D2 J2 C V6 J1 C1 C1 Numbers of thymocytes skin epidermis uterus skin, dermis lung spleen, lymph nodes liver intestinal epithelium Days of gestation Birth Weeks of age V1 D2 J2 C V 5 J1 V 2–7D1 D2 J2 C V˜4J˜1 C˜1 Stem cells predominant in fetus and newborn, rare in adult Starting day 17 of development Stem cells in fetus Days 14–18 of development Stem cells in fetus Days 16–19 of development V˜5 V˜6 V˜4 and V˜1 V˜1,2,4 and V˜7 ° ° ° ° ˜ ˜ ˜ ˜ ˜:° thymocytes ° ° ° °˜ ˜ ° ° ° ° ° V°6D 1D 2J 2 C V˜1J˜ C˜ ° ° ° ° ˜:° T cells become established in skin epidermis and are programmed to secrete keratinocyte growth factor, and infammatory cytokines and chemokines ˜:° T cells become established in mucosal epithelia, including reproductive tract, lung, and skin dermis, and are programmed to secrete IL-17 ˜:° cells home to lymph nodes, spleen, lung, and skin dermis and are programmed to secrete IL-17 ˜:° cells home to lymph nodes, spleen, lung, and liver and are programmed to secrete IL-4 and IFN-˜
+
+Fig.
+The second population in this wave expresses Vγ1, and homes to lymph nodes, spleen, and liver.
+Some of these cells are paired with Vγ6 chains and are programmed to secrete IL-4 and IFN-γ, and represent γ:δ NKT cells.
+Finally, the last wave of γ:δ T-cell development begins late during fetal development, and persists into adulthood.
+dETCs and the Vγ6-positive Tγ:δ-17 cells develop exclusively from the early wave of hematopoietic stem cells derived from the fetal liver (see Fig.
+8.22).
+Consequently, these two γ:δ T-cell subsets arise only for a brief period of time in the fetal thymus, and then never again.
+A second phase of γ:δ T-cell development is initiated in the fetal thymus just before birth.
+This phase persists at a low level in the adult thymus throughout life, and produces several subsets of cells, each with distinct effector functions and tissue homing properties.
+Like the dETCs and fetal Tγ:δ-17 cells, these later-developing γ:δ T cells can be generally classified by their usage of distinct Vγ–Vδ regions in their T-cell receptors (see Fig.
+8.22), although the receptor sequences within each population are more diverse due to the presence of N-region nucleotides added by TdT.
+One population of these later-developing γ:δ T cells is programmed to secrete IL-17 when activated; these represent a second subset of Tγ:δ-17 cells that express a different Vγ region than do the fetal Tγ:δ-17 cells.
+Specifically, these later-developing Tγ:δ-17 cells express T-cell receptors using the Vγ4 region.
+Vγ1-positive T cells are composed of two major groups—an IFN-γplus IL-4-producing subset that homes to the liver as well as several lymphoid organs, and an IFN-γ-producing subset that homes to all lymphoid organs.
+The former population of cells, which can be identified by their expression of a unique TCRδ chain (Vδ6) that is paired to Vγ1, is remarkably similar to the α:β T-cell receptor-expressing subset of iNKT cells, and the cells are therefore often referred to as γ:δ NKT cells.
+These subsets predominantly develop from fetal liver, rather than bone marrow, stem cells.
+Later, more than 90% of thymocytes express α:β T-cell receptors.
+This failure is due to the absence of an interaction between the transgenic T-cell receptor with MHC molecules on the thymic cortex, and thus no signal for positive selection is delivered, leading to apoptotic death by neglect.
+Fig.
+8.27 The MHC molecules that induce positive selection determine co-receptor specificity.
+In mice transgenic for T-cell receptors restricted by an MHC class I molecule (top panel), the mature T cells that develop all have the CD8 (red) phenotype.
+In mice transgenic for receptors restricted by an MHC class II molecule (bottom panel), all mature T cells have the CD4 (blue) phenotype.
+In both cases, normal numbers of immature, double-positive thymocytes (half blue, half red) are found.
+The specificity of the T-cell receptor determines the outcome of the developmental pathway, ensuring that the only T cells that mature are those equipped with a co-receptor that is able to bind the same self MHC molecule as the T-cell receptor.
+variable (see Section 5-8).
+But among this variability, certain amino acids are conserved and common to many V segments.
+Analysis of numerous crystal structures has revealed that when the T-cell receptor binds a peptide:MHC complex, specific amino acids of the Vβ region interact with a particular part of the MHC protein.
+For example, in many human and mouse Vβ regions, the CDR2 has a tyrosine at position 48, and this interacts with a region in the middle of the α1 helix of MHC class I and class II proteins.
+Two other amino acids commonly found in other Vβ regions (tyrosine at 46 and glutamic acid at 54) interact with the same region of MHC.
+T cells expressing Vβ genes with mutations at any of these positions showed reduced positive selection, demonstrating that the interaction of such V regions with MHC molecules contributes to T-cell development.
+8-21 Positive selection coordinates the expression of CD4 or CD8 with the specificity of the T-cell receptor and the potential effector functions of the T cell.
+At the time of positive selection, the thymocyte expresses both CD4 and CD8 co-receptor molecules.
+By the end of thymic selection, mature α:β T cells ready for export to the periphery have stopped expressing one of these co-receptors.
+The majority of these cells belong to the conventional CD4 or CD8 T-cell lineages.
+Less abundant subsets, such as iNKT cells and a subset of regulatory T cells expressing CD4 and high levels of CD25, also develop in the thymus from CD4+CD8+ cells.
+Moreover, almost all mature T cells that express CD4 have receptors that recognize peptides bound to self MHC class II molecules and are programmed to become cytokine-secreting helper T cells.
+In contrast, most of the cells that express CD8 have receptors that recognize peptides bound to self MHC class I molecules and are programmed to become cytotoxic effector cells.
+Co-receptor-associated Lck signals are most effectively delivered when CD4 rather than CD8 is engaged as a co-receptor, and these Lck signals play a large part in the decision to become a mature CD4 cell.
+T-cell receptor signaling regulates this choice of the CD4 versus the CD8 lineage by controlling the expression of two transcription factors, ThPOK and Runx3 (see Fig.
+8.18).
+The role of ThPOK was identified through a naturally occurring loss-of-function mutation in mice that lacked CD4 T-cell development.
+In mice lacking ThPOK, MHC class II-restricted thymocytes are redirected toward the CD8 lineage.
+ThPOK is not expressed in pre-selection double-positive thymocytes, but strong T-cell receptor signaling at this stage of development induces its expression.
+ThPOK, in turn, reinforces its own expression and represses expression of Runx3; together, the expression of ThPOK and absence of Runx3 lead to CD4 commitment and the ability to express cytokine genes typical of CD4 cells.
+If T-cell signaling is of insufficient strength or duration, however, ThPOK is not induced, and Runx3 is allowed to be expressed.
+This leads to silencing of CD4 expression, maintenance of CD8 expression, and the expression of genes typical of CD8 T cells, namely, genes that encode proteins involved in target-cell killing.
+While the majority of double-positive thymocytes that undergo positive selection develop into either CD4 or CD8 single-positive T cells, the thymus also generates less numerous populations of other T-cell subsets with specialized functions; these will be discussed further in Section 8-26.
+8-22 Thymic cortical epithelial cells mediate positive selection of developing thymocytes.
+Thymus transplantation studies indicate that stromal cells are important for positive selection.
+These cells form a web of cell processes that make close contacts with the double-positive T cells undergoing positive selection (see Fig.
+8.17), and T-cell receptors can be seen clustering with MHC molecules at the sites of contact.
+Direct evidence that thymic cortical epithelial cells mediate positive selection comes from an ingenious manipulation of mice whose MHC class II genes have been eliminated by targeted gene disruption (Fig.
+8.28).
+Fig.
+8.28 Thymic cortical epithelial cells mediate positive selection.
+When studied in vitro, these anergic T cells prove refractory to signals delivered through the T-cell receptor.
+Mammalian B-cell development takes place in fetal liver and, after birth, in the bone marrow; T cells also originate from stem cells in the fetal liver or the bone marrow, but undergo most of their development in the thymus.
+Much of the somatic recombination machinery, including the RAG proteins that are an essential part of the V(D)J recombinase, is common to both B and T cells.
+Finally, cytokines that control differentiation into different types of effector cells are delivered to the activated naive T cell.
+Microbe-derived signals are delivered to cells of the innate immune system by receptors such as the Toll-like receptors (TLRs), which recognize microbe-associated molecular patterns, or MAMPs, that signify the presence of nonself (see Chapters 2 and 3).
+The architecture of these tissues is similar throughout the body and is structured to provide a crossroads for the interaction of rare clonal precursors of recirculating T and B cells with their cognate antigens—whether delivered by dendritic cells in the case of T cells, or as free antigens in the case of B cells.
+In lymph nodes (upper panel), antigen (denoted by red dots) is delivered in lymph either free or as cargo of dendritic cells that have taken up the antigen in the tissues drained by the lymph node.
+The antigen is conducted via afferent lymphatics to the subcapsular sinus, from which it is delivered to T-cell zones, where T cells can recognize it on the surface of dendritic cells; or, in the case of B cells, it is detected as a free antigen at the border of the T-cell zone and B-cell follicles.
+In the spleen (middle panel), antigen is delivered via arterioles that branch from the central arteriole to the marginal sinus, which is the boundary between the white pulp and red pulp, with which the marginal sinus communicates.
+Circulating T and B cells are initially delivered to the marginal sinus, which is a highly organized region of cells that is specialized for the capture of blood-borne antigens or intact microbes, such as viruses and bacteria.
+It is rich in macrophages and contains a unique population of B cells, the marginal zone B cells, which do not recirculate.
+As the lymphatic vessels form, hematopoietic cells called lymphoid tissue inducer (LTi) cells arise in the fetal liver and are carried in the bloodstream to sites of prospective lymph nodes and Peyer’s patches.
+uptake of antigens exogenous antigens taken into the endocytic pathway to be delivered into the endocytic system, either by receptor-mediated phagocytosis into the cytosol for eventual delivery to MhC class I molecules for or by macropinocytosis, is considered to be the major route for presentation to Cd8 T cells, a process called cross-presentation delivering peptides to MhC class II molecules for presentation to (fourth panel).
+major route for delivering peptides to MhC class I molecules for
+
+Uptake of extracellular virus particles or virus-infected cells into the endocytic pathway by macropinocytosis or phagocytosis can also result in the presentation of viral peptides on MHC class I molecules.
+There are two main co-stimulatory molecules: the structurally related transmembrane glycoproteins B7.1 (CD80) and B7.2 (CD86), which deliver co-stimulatory signals by interacting with receptors on naive T cells (see Section 7-21).
+Activated dendritic cells also express very high levels of adhesion molecules, including DC-SIGN, and they secrete the chemokine CCL19, which specifically attracts naive T cells.
+Together, these properties enable the dendritic cell to stimulate strong responses in naive T cells (see Fig.
+9.17, bottom panel).
+The Kupffer cells of the liver sinusoids and the macrophages of the splenic red pulp, in particular, remove large numbers of dying cells from the blood daily.
+Kupffer cells express little MHC class II and no TLR-4, the receptor that signals the presence of bacterial LPS.
+Contact with pathogens delivers signals to dendritic cells via TLRs and other receptors that accelerate antigen processing and the production of for-eign-peptide:self MHC complexes.
+effective activation of naive T cells requires a second signal (arrow 2), the co-stimulatory signal, to be delivered by the same antigen-presenting cell (apC).
+In this example, Cd28 on the T cell encountering B7 molecules on the antigen-presenting cell delivers signal 2, whose net effect is the increased survival and proliferation of the T cell that has received signal 1.
+ICos and various members of the TnF receptor family may also provide co-stimulatory signals.
+For Cd4 T cells in particular, different pathways of differentiation produce subsets of effector T cells that carry out different effector responses, depending on the nature of a third signal (arrow 3) delivered by the antigen-presenting cell.
+Cytokines are commonly, but not exclusively, involved in directing this differentiation.
+9-15 Antigen-presenting cells deliver multiple signals for the clonal expansion and differentiation of naive T cells.
+When discussing the activation of naive T cells, it is useful to consider at least three different types of signals (Fig.
+9.22).
+The first signal is generated from the interaction of a specific peptide:MHC complex with the T-cell receptor.
+CTLA-4 binds B7 more avidly than does CD28 and delivers inhibitory signals to activated T cells activated T cell antigen-presenting cell MHC class II CD4 + TCRCTLA-4 B7.1
+
+Fig.
+9.25 CTLA-4 is an inhibitory receptor for B7 molecules.
+naive T cells express Cd28, which delivers a co-stimulatory signal on binding B7 molecules (see Fig.
+9.22), thereby driving the survival and expansion of the T cells.
+activated T cells express increased levels of CTLa-4 (Cd152), which has a higher affinity than Cd28 for B7 molecules and thus binds most or all of the B7 molecules.
+CTLa-4 thereby serves to regulate the proliferative phase of the T-cell response.
+than CD28, but its effect is to inhibit, rather than activate, the T cell (Fig.
+9.25).
+Several TNF-family molecules also deliver co-stimulatory signals.
+These all seem to function by activating NFκB through a TRAF-dependent pathway (see Section 7-23).
+The binding of CD70 on dendritic cells to its constitutively expressed CD27 receptor on naive T cells delivers a potent co-stimulatory signal to T cells early in the activation process.
+The receptor CD40 on dendritic cells binds to CD40 ligand expressed on T cells, initiating two-way signaling that transmits activating signals to the T cell and also induces the dendritic cell to express increased B7, thus stimulating further T-cell proliferation.
+CD40 ligand binds CD40 on the dendritic cell, delivering an additional signal that increases the expression of B7 and 4-1BBL by the dendritic cell, which in turn provides additional co-stimulation to the naive CD8 T cell.
+The IL-2 produced by activated CD4 T cells also acts to promote effector CD8 T-cell differentiation.
+9-20 CD4 T cells differentiate into several subsets of functionally different effector cells.
+signaling through the T-cell receptor increases the strength of the adhesive interactions, prolonging the contact between the two cells and stimulating the T cell to deliver its effector molecules.
+The T cell then disengages (bottom panel).
+Thus, the T-cell receptor controls the delivery of effector signals in three ways: it induces tight binding of effector cells to their target cells to create a narrow space in which effector molecules can be concentrated; it focuses delivery of effector molecules at the site of contact by inducing a reorientation of the secretory apparatus of the effector cell; and it triggers the synthesis and/or release of the effector molecules.
+They release perforin (which helps deliver granzymes into the target cell) and granzymes (which are pro-proteases that are activated intracellularly to trigger apoptosis in the target cell), and often also produce the cytokine IFn-γ.
+They also carry the membrane-bound effector molecule Fas ligand (Cd178).
+CD40 ligand is particularly important for CD4 T-cell effector function; its expression is induced on TH1, TH2, TH17, and TFH cells, and it delivers activating signals to B cells and innate immune cells through CD40.
+The cytoplasmic tail of CD40 lacks a death domain; instead, it is linked downstream to proteins called TRAFs (TNF-receptor-associated factors).
+CD40 is involved in the activation of B cells and macrophages; the ligation of CD40 on B cells promotes growth and isotype switching, whereas CD40 ligation on macrophages induces them to secrete higher amounts of pro-inflammatory cytokines (for example, TNF-α) and become receptive to much lower concentrations of IFN-γ.
+Membrane-associated effector molecules can deliver signals only to an interacting cell bearing the appropriate receptor, whereas soluble cytokines can act on cytokine receptors expressed locally on the target cell, or on other cells at a distance.
+The actions of cytokines and membrane-associated effector molecules through their specific receptors, together with the effects of the cytotoxins released by CD8 cells, account for most of the effector functions of T cells.
+T-cell-mediated cytotoxicity.
+All viruses, and some bacteria, multiply in the cytoplasm of infected cells; indeed, a virus is a highly sophisticated parasite that has no biosynthetic or metabolic apparatus of its own and, in consequence, can replicate only inside cells.
+The rapidity of this response reflects the release of preformed effector molecules that are delivered to the target cell.
+Perforin acts by forming pores in, or perforating, the target-cell plasma membrane, which both causes direct damage to the target cell and forms a conduit through which other contents of cytotoxic granules are delivered into the cytosol of the target cell.
+Granzymes, of which there are 5 in humans and 10 in the mouse, activate apoptosis once delivered to the target-cell cytosol via pores formed by perforin.
+Granulysin, which is expressed in humans but not in mice, has antimicrobial activity and at high concentrations is also able to induce apoptosis in target cells.
+Cytotoxic granules also contain the proteoglycan serglycin, which acts as a scaffold, forming a complex with perforin and the granzymes.
+Both perforin and granzymes are required for effective target-cell killing.
+In cytotoxic cells that lack granzymes, the presence of perforin alone can kill target cells, but large numbers of cytotoxic cells are needed because the killing is very inefficient.
+In contrast, cytotoxic T cells from mice lacking perforin are unable to kill other cells, due to the lack of a mechanism to deliver granzymes into the target cell.
+Granzymes trigger apoptosis in the target cell both by directly activating caspases and by damaging mitochondria, which also activates caspases.
+The two most abundant granzymes are granzymes A and B.
+Granzyme A triggers cell death by caspase-independent mitochondrial damage, through mechanisms that are not completely understood.
+Granzyme B, like the caspases, cleaves proteins after aspartic acid residues and activates caspase 3, thereby activating a caspase proteolytic cascade, which eventually activates the caspase-activated deoxyribonuclease (CAD) by cleaving an inhibitory protein (ICAD) that binds to and inactivates CAD.
+This nuclease is believed to be the enzyme that degrades DNA in target cells (Fig.
+9.45).
+perforin and granzymes, in a complex with the proteoglycan serglycin, are delivered to the membrane of the target cell (top panel).
+By an unknown mechanism, perforin directs the entry of the granule contents into the cytosol of the target cell without apparent pore formation, and the introduced granzymes then act on specific intracellular targets such as the proteins BId and pro-caspase 3 (second panel).
+either directly or indirectly, the granzymes cause the cleavage of BId into truncated BId (tBId) and the cleavage of pro-caspase 3 into an active caspase (third panel).
+tBId acts on mitochondria to release cytochrome c into the cytosol.
+This promotes apoptosis by inducing the formation of the apoptosome that activates procaspase 9, which in turn further amplifies caspase 3 activation.
+activated caspase 3 targets ICad to release caspase-activated dnase (Cad), which fragments the dna (bottom panel).
+or indirectly by activated caspase 3, causing disruption of the mitochondrial outer membrane and the release from the mitochondrial intermembrane space of pro-apoptotic molecules such as cytochrome c.
+As discussed above (Section 9-30), cytochrome c is central to amplification of the intrinsic apoptotic cascade, as it initiates assembly of the apoptosome with Apaf-1, which in turn activates the initiator caspase 9.
+Thus, granzyme B acts directly to activate the effector caspase 3, and indirectly to activate the initiator caspase 9.
+Cells undergoing programmed cell death are rapidly ingested by phagocytic cells, which recognize a change in the cell membrane: phosphatidylserine, which is normally found only in the inner leaflet of the membrane, replaces phosphatidylcholine as the predominant phospholipid in the outer leaflet.
+The ingested cell is broken down and completely digested by the phagocyte without the induction of co-stimulatory proteins.
+9.45 Perforin, granzymes, and serglycin are released from cytotoxic granules and deliver granzymes into the cytosol of target cells to induce apoptosis.
+Release of cytochrome cinto cytosol activates apoptosis, and CAD induces DNA fragmentation Truncated BID (tBID) disrupts mitochondrial outer membrane, and activated caspase 3 cleaves ICAD, releasing caspase-activated DNase (CAD) Granzyme B is delivered into the cytosol of the infected cell via pores formed by perforin, and targets BID and pro-caspase 3 pro-caspase 3BID BAX BAD Engagement of TCR by peptide:MHC complex causes directed release of perforin and granzymes complexed with serglycin cytotoxic T cell virus-infected cell perforin cytotoxic granulegranzymeserglycin MHC TCR caspase 3 tBID cytochrome cCAD cleaved ICAD DNA
+
+Fig.
+9.46 Effector molecules are released from T-cell granules in a highly polar fashion.
+The granules of cytotoxic T cells can be labeled with fluorescent dyes, allowing the granules to be seen under the microscope and their movements to be followed by time-lapse photography.
+here we show a series of pictures taken during the interaction of a cytotoxic T cell with a target cell, which is eventually killed.
+In the top panel, at time 0, the T cell (upper right) has just made contact with a target cell (diagonally below).
+at this time, the granules of the T cell, labeled with a red fluorescent dye, are distant from the point of contact.
+In the second panel, after 1 minute has elapsed, the granules have begun to move toward the target cell, a move that has essentially been completed in the third panel, after 4 minutes.
+after 40 minutes, in the last panel, the granule contents have been released into the space between the T cell and the target, which has begun to undergo apoptosis (note the fragmented nucleus).
+The T cell will now disengage from the target cell, whereupon it can go on to recognize and kill other targets.
+photographs courtesy of G.
+Griffiths.
+9-33 Cytotoxic T cells also act by releasing cytokines.
+CD8 cytotoxic T cells perform their killing function by releasing three types of preformed cytotoxic proteins: granzymes, which use multiple mechanisms to induce apoptosis in any type of target cell; perforin, which acts in the delivery of granzymes into the target cell; and granulysin, which has antimicrobial activity and is pro-apoptotic.
+arteries deliver lymphotoxin to the non-hematopoietic stromal LTi cell to induce lymph-node development.
+C.
+Wigle, J.T., and Oliver, G.: Prox1 function is required for the development of the murine lymphatic system.
+Cell 1999, 98:769–778.
+Steptoe, R.J., Li, W., Fu, F., O’Connell, P.J., and Thomson, A.W.: Trafficking of APC from liver allografts of Flt3L-treated donors: augmentation of potent allostimulatory cells in recipient lymphoid tissue is associated with a switch from tolerance to rejection.
+Transpl.
+Immunol.
+1999, 7:51–57.
+9-15 Antigen-presenting cells deliver multiple signals for the clonal expansion and differentiation of naive T cells.
+Bour-Jordan, H., and Bluestone, J.A.: CD28 function: a balance of costimulatory and regulatory signals.
+J.
+Clin.
+Immunol.
+2002, 22:1–7.
+Chen, L., and Flies, D.B.: Molecular mechanisms of T cell co-stimulation and co-inhibition.
+Nat.
+Rev.
+Immunol.
+2013, 13:227–242.
+Gonzalo, J.A., Delaney, T., Corcoran, J., Goodearl, A., Gutierrez-Ramos, J.C., and Coyle, A.J.: Cutting edge: the related molecules CD28 and inducible costimulator deliver both unique and complementary signals required for optimal T-cell activation.
+J.
+Immunol.
+2001, 166:1–5.
+Greenwald, R.J., Freeman, G.J., and Sharpe, A.H.: The B7 family revisited.
+Annu.
+Rev.
+Immunol.
+2005, 23:515–548.
+Trambas, C.M., and Griffiths, G.M.: Delivering the kiss of death.
+Nat.
+Immunol.
+2003, 4:399–403.
+9-26 The effector functions of T cells are determined by the array of effector molecules that they produce.
+& 9-27 Cytokines can act locally or at a distance.
+Basler, C.F., and Garcia-Sastre, A.: Viruses and the type I interferon antiviral system: induction and evasion.
+Int.
+Rev.
+Immunol.
+2002, 21:305–337.
+Boulay, J.L., O’Shea, J.J., and Paul, W.E.: Molecular phylogeny within type I cytokines and their cognate receptors.
+Pipkin, M.E., and Lieberman, J.: Delivering the kiss of death: progress on understanding how perforin works.
+Curr.
+Opin.
+Immunol.
+2007, 19:301–308.
+The first signal (indicated as 1) required for B-cell activation is delivered through its antigen receptor (BCR) and activates several pathways as described in Chapter 7.
+Signaling by the BCR is enhanced by the co-receptors CD21 and CD19, which interact with C3b on opsonized microbial surfaces.
+For thymus-dependent antigens (first panel), a second signal (indicated as 2) is delivered by a helper T cell (TFH) that recognizes degraded fragments of the antigen as peptides bound to MHC class II molecules on the B-cell surface.
+CD40L on the TFH cell binds to CD40 on the B cell, activating the non-canonical NFκB signaling pathway via NFκB-inducing kinase (NIK).
+This induces expression of pro-survival genes such as Bcl-2 (see Section 7-17).
+For thymus-independent antigens (second panel), a second signal can be delivered through Toll-like receptors that recognize antigen-associated TLR ligands, such as bacterial lipopolysaccharide (LPS) or bacterial DNA, as described in Chapter 3.
+In addition, the BCR can deliver the antigen to intracellular sites for antigen processing, so that antigenic peptides bound to MHC class II molecules can be returned to the B-cell surface.
+TFH cells can also produce cytokines that binding to the B-cell receptor delivers the first signal for B-cell will regulate isotype switching (see Section 10-12).
+After receiving activation (not shown), the TFH cell delivers additional signals these signals, activated B cells begin to proliferate (second panel), when it recognizes a peptide:MHC class II complex on the B-cell enter the germinal center, and eventually become plasma cells or surface (first panel).
+Besides expression of CD40 ligand, the TFH cell memory B cells (third panel).
+secretes several important cytokines.
+When the activated T cell recognizes its peptide on this B cell (bottom panel), the T cell will deliver various accessory signals to the B cell that promote antibody production against the coat protein.
+This process is known as linked recognition.
+Fig.
+This level is sufficient to sustain cell–cell interactions and allow for the delivery of CD40L and cytokine signals to B cells.
+10-4 T cells express surface molecules and cytokines that activate B cells, which in turn promote TFH-cell development.
+When TFH cells encounter an activating peptide presented by B cells, the TFH cells respond by expressing receptors and cytokines that in turn activate B cells.
+As mentioned above, the induced expression of CD40L on TFH cells activates CD40 on B cells to increase B-cell survival, and also induces B-cell expression of co-stimulatory molecules, especially those of the B7 family.
+Activated T cells also express CD30 ligand (CD30L), which binds to CD30 expressed on B cells and promotes B-cell activation.
+The ability of TFH cells to successfully deliver these signals to B cells depends on intimate contact between these cells.
+The regulated migration of activated B cells and TFH cells to the same location in the peripheral lymphoid organ increases the chance that linked recognition will occur and deliver appropriate help for B-cell differentiation.
+In vivo these signals are delivered by antigen and by TFH cells, respectively.
+The details of selection in the germinal center have become more clear recently from in vivo two-photon microscopic studies (see Appendix I, A-10) that show that positive selection of a B cell depends on the B cell’s ability to take up antigen, and to receive signals delivered by TFH cells.
+It is thought that somatic hypermutation occurs in the centroblasts in the dark zone; when a centroblast reduces its rate of proliferation and becomes a centrocyte, it increases the number of B-cell receptors on its surface and moves to the light zone, where there are abundant FDCs.
+TFH cells in the germinal center recognize these peptides and, as before, are activated to deliver signals to the B cell that promote survival.
+In the germinal center, TFH cells and B cells interact to deliver signals that are important for both cells (see Section 10-4).
+In this way, the G-quadruplex functions in a manner similar to the synthetic guide RNAs that deliver the Cas9 endonuclease to specific genomic regions, as described in Appendix I, Section A-35).
+Following the generation of double-stranded breaks in switch regions, general cellular mechanisms for repairing these breaks lead to the nonhomologous recombination between switch regions that results in class switching (see Fig.
+10.21, fourth and fifth panels).
+The ends to be joined are brought together by the alignment of repetitive sequences common to the different switch regions, and rejoining of the DNA ends then leads to excision of all DNA between the two switch regions and the formation of a chimeric region at the junction.
+Loss of AID completely blocks class switching, but deficiency of UNG in both mice and humans severely impairs class switching, suggesting sequential actions of AID and UNG in generating DNA breaks.
+Joining of DNA ends is probably mediated by classic nonhomologous end joining (as in V(D) J recombination) as well as by a poorly understood alternative end-joining pathway.
+Class switching is sometimes impaired in the disease ataxia telangiectasia, which is caused by mutations in the DNA-PKcs-family kinase ATM, a known DNA repair protein.
+At high antigen concentration, the signal delivered by the B-cell-activating moiety of TI-1 antigens is sufficient to induce B-cell proliferation and antibody secretion in the absence of specific antigen binding to surface immunoglobulin.
+Thus, all B cells respond (top panels).
+Most classes of antibodies are distributed by diffusion from their site of synthesis, but specialized transport mechanisms are required to deliver antibodies across the epithelial surfaces lining the mucosa of organs such as the lungs and intestine.
+The particular heavy-chain isotype of the antibody can either limit antibody diffusion or engage specific transporters that deliver the antibody across epithelia.
+Interestingly, FcRn is also found in adults in the gut and liver and on endothelial cells.
+The erythrocytes transport the bound complexes of antigen, antibody, and complement to the liver and spleen.
+Immune complexes bind to CR1 on erythrocytes, which transport them to the liver and spleen, where they are removed by macrophages expressing receptors for both Fc and bound complement components.
+Small antigen:antibody complexes form in the circulation
+
+FcRIn the spleen and liver, phagocytic cells remove the immune complexes from the erythrocyte surface Complement receptor CR1 on erythrocytes binds the immune complexes via bound C3b CR1 to the elimination of the pathogen by the various mechanisms described in Chapter 2.
+The stimulation
+
+Macrophage membranes fuse, creating a membrane-enclosed vesicle, the phagosome Lysosomes fuse with these vesicles, delivering enzymes that degrade the bacterium When C3b binds to CR1 and antibody binds to Fc receptor, bacteria are phagocytosed Bacterium is coated with complement and IgG antibody FcreceptorsC3bbacteriummacrophagelysosomeCR1
+
+Fig.
+A local eventual production of antibody and effector T cells, which clear the innate immune response helps to contain the infection, and delivers infection (fourth panel).
+Macrophages require two main signals for classical activation, and effector TH1 cells can deliver both.
+One signal is the cytokine IFN-γ; the other, CD40L, sensitizes the macrophage to respond to IFN-γ (see Fig.
+11.10).
+As discussed in Chapter 9, distinguishing features of effector T cells are their capacity for antigen-induced activation of effector functions without the requirement for co-stimulation, and also their efficient delivery of effector molecules through polarized secretion or expression of cytokines and cell-surface molecules—often through formation of an immunological synapse with an antigen-bearing cell (see Section 9-25).
+CD40 ligand also seems to be delivered to the same contact site.
+Licensing involves the induction of co-stimulatory molecules such as B7, CD40, and 4-1BBL on the dendritic cell, which can then deliver signals that fully activate naive CD8 T cells (see Fig.
+9.29).
+This experiment suggests that memory T cells arise from effector T cells that maintain or reexpress IL-7Rα, perhaps because they compete more effectively for the survival signals delivered by IL-7.
+The homeostatic mechanisms governing the survival of memory T cells also differ from those for naive T cells.
+Memory T cells divide more frequently than naive T cells, and their expansion is controlled by a shift in the balance between proliferation and cell death.
+As illustrated in Fig.
+11.29, naive T cells require contact with self peptide:self MHC complexes in addition to cytokine stimulation for their long-term survival in the periphery (see Fig.
+9.4).
+As with naive cells, the survival of memory T cells requires signaling by the receptors for the cytokines IL-7 and IL-15.
+IL-7 is required for the survival of both CD4 and CD8 memory T cells.
+In addition, IL-15 is critical for the long-term survival and proliferation of CD8 memory T cells under normal conditions.
+Lee, Y.K., Turner, H., Maynard, C.L., Oliver, J.R., Chen, D., Elson, C.O., and Weaver, C.T.: Late developmental plasticity in the T helper 17 lineage.
+*Does not include deaths from liver cancer or cirrhosis resulting from chronic infection.
+PC2 (4.4%)
+
+Fig.
+12.4Composition of the commensal microbiota at (Actinobacteria), Bacteroides fragilis (Bacteroidetes), and Escherichia different mucosal surfaces in healthy humans.
+Panel a: coli (Proteobacteria).
+Panel b: principal component analysis of the the different sizes of the pie charts for different sites reflect the microbiomes isolated from the indicated human tissues, plotting number of distinct bacterial species typically present at those the first and second principal components.
+The primary component sites.
+This favors the local transport of antigens that have been taken up from the intestine by the M cells and their delivery to dendritic cells for antigen presentation.
+The thoracic duct empties into the bloodstream, delivering the activated T cells back to the wall of the small intestine.
+It is estimated that 5–10% of the mucosal dendritic cell population emigrates to the mesenteric lymph nodes every day in the resting intestine, allowing constant delivery of antigens from the intestinal surface to T cells.
+Retinol stored in the liver and delivered into the small intestine via the bile provides an additional source for the local generation of retinoic acid for conditioning dendritic cells in the wall of the small intestine.
+Unlike many other tissue-resident macrophages, such as those in the brain or liver, which develop from embryonic precursors (see Section 3-1), those in the intestine require constant replenishment by blood monocytes.
+Macrophages are important for maintaining a healthy intestine.
+They are positioned immediately under the epithelium and are highly phagocytic, and thus ideally suited to ingest and degrade any microbes that penetrate across the epithelial barrier.
+Antigen from the lumen can be delivered to lamina propria dendritic cells by uptake of antibody-coated antigens by epithelial cells expressing the neonatal Fc receptor (FcRn).
+Dimeric IgA that has not bound pIgR is taken up into venules in the lamina propria, which drain intestinal blood to the liver via the portal vein.
+In the liver these small veins (sinusoids) are lined by an endothelium that allows the antibodies access to underlying hepatocytes, which have pIgR on their surface.
+IgA is taken up into the hepatocytes and transported by transcytosis into an adjacent bile duct.
+In this way, secretory IgA can be delivered directly into the upper small intestine via the common bile duct.
+A similar suppression of subsequent immune responses is observed after the administration of proteins into the respiratory tract, giving rise to the concept of mucosal tolerance, as the usual response to such antigens is delivered via a mucosal surface.
+coli heat-labile toxin, and non-toxic derivatives induce dendritic cell migration into the follicle-associated epithelium of Peyer’s patches.
+Mucosal Immunol.
+2008, 1:59–67.
+Czerkinsky, C., and Holmgren, J.: Mucosal delivery routes for optimal immunization: targeting immunity to the right tissues.
+Curr.
+Top.
+Microbiol.
+Immunol.
+2012, 354:1–18.
+Jaensson-Gyllenback, E., Kotarsky, K., Zapata, F., Persson, E.K., Gundersen, T.E., Blomhoff, R., and Agace, W.W.: Bile retinoids imprint intestinal CD103+ dendritic cells with the ability to generate gut-tropic T cells.
+Mucosal Immunol.
+2011, 4:438–447.
+Matteoli, G.: Gut CD103+ dendritic cells express indoleamine 2,3-dioxygenase which influences T regulatory/T effector cell balance and oral tolerance induction.
+Gut 2010, 59:595–604.
+Schlitzer, A., McGovern, N., Teo, P., Zelante, T., Atarashi, K., Low, D., Ho, A.W., See, P., Shin, A., Wasan, P.S., et al.: IRF4 transcription factor-dependent CD11b+ dendritic cells in human and mouse control mucosal IL-17 cytokine responses.
+McDole, J.R., Wheeler, L.W., McDonald, K.G., Wang, B., Konjufca, V., Knoop, K.A., Newberry, R.D., and Miller, M.J.: Goblet cells deliver luminal antigen to CD103+ dendritic cells in the small intestine.
+Nature 2012, 483:345–349.
+Yoshida, M., Claypool, S.M., Wagner, J.S., Mizoguchi, E., Mizoguchi, A., Roopenian, D.C., Lencer, W.I., and Blumberg, R.S.: Human neonatal Fc receptor mediates transport of IgG into luminal secretions for delivery of antigens to mucosal dendritic cells.
+Once formed, there are multiple steps in the exocytosis of cytolytic granules from cytotoxic cells and their delivery to target cells.
+A range of bacterial virulence factors that aid in subverting the host immune response are delivered via this mechanism, including bacterial factors that block signaling cascades central to the inflammatory response: NFκB and MAP kinases.
+Among the most remarkable of these are the Yersinia outer proteins (Yops) produced by Yersinia pestis, the causative agent of bubonic plague.
+Secretion of several of these factors (for example, YopH, YopE, YopO, and YopT) into phagocytes disrupts the actin cytoskeleton, which is essential for phagocytosis.
+In this way, Listeria is delivered directly to phagocytic cells, thereby avoiding attack by antibodies.
+Following uptake, Salmonella species use a type III secretion system (see Fig.
+13.19) to secrete effectors such as SifA into the host cytosol and membranes in order to alter the composition of the Salmonellacontaining vacuole so as to avoid destruction.
+Remarkably, Salmonella can also inject factors that delay the apoptotic death of host macrophages, prolonging the phagocytes’ lifespans until their bacterial cargo can be delivered to new cellular hosts.
+Other actions of intracellular bacteria counter reactive oxygen species or microbicidal peptides delivered into the phagolysosome by the ingesting phagocyte.
+Fig.
+The route of transmission of these organisms by their intermediate host is unusual, in that the normal barriers to infection are bypassed when the infectious agent is directly delivered to blood by a bite or the taking of a blood meal.
+Initial infection is by the sporozoite form of the organism, which is transmitted by the bite of an infected mosquito and targets hepatocytes in the liver.
+Thus, as the immune system focuses it efforts on the eradication of the parasite in the liver, the parasite morphs and escapes to its second cellular host, red blood cells.
+Hepatitis C virus (HCV) is an RNA virus that can cause both acute and chronic infections of the liver.
+It is the most common cause of bloodborne chronic infection in the United States, and the leading viral cause of liver cirrhosis.
+The viruses hepatitis B (HBV, a DNA virus) and hepatitis C (HCV, an RNA virus) infect the liver and cause acute and chronic hepatitis, liver cirrhosis, and in some cases hepatocellular carcinoma.
+Although HCV mainly infects the liver during the early stage of a primary infection, the virus subverts the adaptive immune response by interfering with dendriticcell activation and maturation.
+Transmission by the exchange of contaminated needles used for intravenous drug delivery or by the therapeutic use of infected blood or blood products also occurs, although the latter route of transmission has largely been eliminated in countries where blood products are routinely screened for HIV.
+Various strategies are being tried in an attempt to develop vaccines against HIV, varying among delivery of recombinant HIV proteins, plasmid DNA vaccination with HIV genes (see Section 1630), delivery of HIV genes in viral vectors, or combinations thereof.
+An alternative approach is the use of other viruses, such as vaccinia or adenovirus, to deliver and express HIV genes that elicit Band Tcell responses against HIV antigens.
+Because these viral vectors have already demonstrated safety in other human vaccination studies, they have been obvious choices for initial trials.
+Recently, there has been encouraging, albeit limited, success with this type of approach in combination with boosts using recombinant gp120.
+Delivery of HIV gag, pol, and env genes via a canarypox viral vector followed by boosts with HIV gp120 was shown to reduce the risk of infection in a modest but significant number of highrisk vaccine recipients.
+This represents the first demonstration of any degree of efficacy in a large HIV vaccine trial to date.
+Further, a study that used a cytomegalovirus (CMV) vector to deliver SIV genes to rhesus monkeys showed that potent CTL responses were induced.
+This unprecedented result suggests that the viral vector used for delivery of HIV genes—in this case a vector that produces HIV antigens for prolonged periods after vaccination—might play an important role in the type and amplitude of the antiviral CD8 Tcell response elicited, and protection might be achieved by an effective Tcell response alone.
+Additional studies will be needed to determine whether combination vaccines that elicit the appropriate non neutralizing antibodies and robust CD8 Tcell responses might achieve protection even in the absence of neutralizing antibodies.
+In addition to the biological obstacles to developing effective HIV vaccines, there are difficult ethical issues.
+It would be unethical to conduct a vaccine trial without trying at the same time to minimize the exposure of a vaccinated population to the virus itself.
+Sol-Foulon, N., Moris, A., Nobile, C., Boccaccio, C., Engering, A., Abastado, J.P., Heard, J.M., van Kooyk, Y., and Schwartz, O.: HIV-1 Nef-induced upregulation of DC-SIGN in dendritic cells promotes lymphocyte clustering and viral spread.
+Acute urticaria is a response to foreign allergens that are delivered to the skin via the systemic blood circulation.
+The modified proteins are recognized by the immunoproteasome, and following cleavage, they are translocated into the endoplasmic reticulum and delivered to the cell surface bound to MHC class I molecules.
+CD8 T cells recognizing the peptides cause damage either by killing the eliciting cell or by secreting cytokines such as IFN-γ.
+Fig.
+Wan, H., Winton, H.L., Soeller, C., Tovey, E.R., Gruenert, D.C., Thompson, P.J., Stewart, G.A., Taylor, G.W., Garrod, D.R., Cannell, M.B., et al.: Der p 1 facilitates transepithelial allergen delivery by disruption of tight junctions.
+J.
+Clin.
+Invest.
+1999, 104:123–133.
+14-3 Genetic factors contribute to the development of IgE-mediated allergic disease.
+Cookson, W.: The immunogenetics of asthma and eczema: a new focus on the epithelium.
+Nat.
+Rev.
+Immunol.
+2004, 4:978–988.
+Gonzalez-Espinosa, C., Odom, S., Olivera, A., Hobson, J.P., Martinez, M.E., Oliveira-Dos-Santos, A., Barra, L., Spiegel, S., Penninger, J.M., and Rivera, J.: Preferential signaling and induction of allergy-promoting lymphokines upon weak stimulation of the high affinity IgE receptor on mast cells.
+J.
+Exp.
+Med.
+2003, 197:1453–1465.
+Islam, S.A., and Luster, A.D.: T cell homing to epithelial barriers in allergic disease.
+Nat.
+Med.
+2012, 18:705-715.
+Kitamura, Y., Oboki, K., and Ito, A.: Development of mast cells.
+Proc.
+Jpn Acad, Ser.
+B 2007, 83:164–174.
+B cells signal through their receptor (left panel) but also take up the DNA (center panel) and deliver it to an endosomal compartment (right panel).
+Here the DNA has access to TLR‑9, which recognizes DNA that is enriched in unmethylated CpG DNA sequences.
+The Fc receptor‑bound ssRNA and dsRNA are delivered to endosomes, where they activate TLR‑7 and TLR‑9, respectively, to induce IFN‑α production (upper panel).
+IFN‑α increases BAFF production by monocytes and dendritic cells, and BAFF interacts with receptors on B cells.
+Self proteins are routinely digested by proteasomes within the cell’s cytosol, and peptides derived from them are delivered to the endoplasmic reticulum, where they can bind to MHC class I molecules and be delivered to the cell surface.
+For reasons that are incompletely understood, some transplanted organs, particularly the liver, are less susceptible to this type of injury, and can be transplanted despite ABO incompatibilities.
+In addition, the presence of donor-specific MHC alloantibodies and a positive cross-match are no longer considered an absolute contraindication for transplantation, as treatment with intravenous immunoglobulin has been successful in a proportion of patients in whom antibodies against the donor tissue were already present.
+A similar problem prevents routine use of animal organs—xenografts—in transplantation.
+If xenografts could be used, it would circumvent a limitation in organ replacement therapy: the shortage of donor organs.
+In transplanted livers, chronic rejection is associated with loss of bile ducts, the so-called ‘vanishing bile duct syndrome,’ whereas in transplanted lungs, the major cause of late organ failure is accumulation of scar tissue in the bron-chioles, termed bronchiolitis obliterans.
+One of the major complications of allogeneic HSC transplantation is graftversus-host disease (GVHD), in which mature donor T cells present in preparations of HSCs recognize the tissues of the recipient as foreign, causing a severe inflammatory disease in multiple tissues, but particularly involving the skin, intestines, and liver and characterized by rashes, diarrhea, and liver dysfunction (Fig.
+15.54).
+Effector CD4 and CD8 T cells move into the circulation and preferentially enter and attack tissues of the graft recipient, particularly epithelial cells of the skin, intestines, and liver that have been damaged by the conditioning regimen of chemotherapy and irradiation prior to transplantation.
+Fig.
+Two other antibodies, daclizumab and basiliximab, approved for treating kidney transplant rejection, are directed against CD25 (a subunit of the IL-2 receptor) and reduce T-cell activation, presumably by blocking the growth-promoting signals delivered by IL-2.
+Paul Ehrlich, who received the 1908 Nobel Prize for his work in immunology, was perhaps the first to propose that the immune system could be used to treat established tumors, suggesting that the molecules we call antibodies might be used to deliver toxins to cancer cells.
+If the antibody is coupled to a radioisotope (right panels), binding of the antibody to a tumor cell will deliver a dose of radiation sufficient to kill the tumor cell.
+Since HER-2 is overexpressed only in cancer cells, T-DM1 selectively delivers the toxin specifically to tumor cells.
+Fig.
+Similarly, the majority of liver cancers are associated with chronic hepatitis caused by several viruses.
+The vaccine against hepatitis B can reduce primary liver cancer due to this virus, although it will not protect against cancers caused by infections by other viruses such as hepatitis C.
+CTLA-4 imposes a critical checkpoint for potentially autoreactive T cells by binding to B7 molecules on dendritic cells and delivering a negative signal that must be overcome by other signals before T cells can become activated.
+Blocking CTLA-4 with antibodies may therefore lower the threshold for T-cell activation.
+Top panel: and p36 (p52–/p36–), or uis3 (uis3–)], the sporozoites circulate in the wild-type Plasmodium sporozoites transmitted through the bite of bloodstream and mimic an early infection but cannot establish a an infected mosquito enter the bloodstream and are carried to the productive infection in the liver.
+The mice do, however, produce an liver, where they infect hepatocytes.
+Each sporozoite multiplies in the immune response against the sporozoites and are protected against liver, killing the infected cell and releasing thousands of merozoites, a subsequent infection by wild-type sporozoites.
+coli heat-labile toxin and pertussis toxin, have adjuvant properties that are retained even when the parent molecule has been engineered to eliminate its toxic properties.
+One of the candidate peptides, from liver stage antigen-1, has been shown to be recognized by cytotoxic T cells when bound to HLA-B53 and may be a useful peptide for use in vaccination.
+Peptide-based vaccines, although promising, have several drawbacks.
+First, a particular peptide may not bind to all the MHC molecules present in the population.
+Because humans are highly polymorphic in the MHC, a large panel of protective peptides would be needed for coverage of most individuals.
+Third, exogenous proteins and peptides delivered by a synthetic vaccine are efficiently processed for presentation by MHC class II molecules, but require ‘cross-presentation’ in specific types of dendritic cells to be loaded onto MHC class I molecules (see Section 6-5).
+Directing peptide-based vaccines to such cells may enhance vaccine efficacy.
+Recent peptide-based vaccines have already shown promise in human clinical trials.
+Patients with established vulvar intraepithelial neoplasia, an early form of vulvar cancer caused by human papilloma virus (HPV), were treated with a vaccine consisting of long peptides covering the entire length of two oncoproteins of HPV-16—E6 and E7—and delivered in an oil-in-water emulsion as adjuvant.
+By using very long peptides, around 100 amino acids in length, multiple candidate peptide epitopes can be delivered that may also be presented by different MHC alleles.
+These peptides seem to be too long for direct exchange with peptides on cell surfaces and require processing by dendritic cells in order to be loaded onto MHC class I molecules.
+Infection by the helminth Schistosoma mansoni is associated with a powerful TH2-type response, characterized by high levels of IgE, circulating and tissue eosinophilia, and a harmful fibrotic response to schistosome ova in the liver, leading to hepatic fibrosis.
+Among viruses, hepatitis B and hepatitis C infections are commonly followed by a persistent viral burden and hepatic injury, resulting in eventual death from hepatitis or from hepatocellular carcinoma.
+Rh-negative mothers make these antibodies when they are exposed at delivery to Rh-positive fetal red blood cells bearing the paternally inherited Rh antigen.
+During subsequent pregnancies, these antibodies are transported across the placenta to the fetus.
+However, IgG anti-Rh antibodies coat the fetal red blood cells, which are then destroyed by phagocytic cells in the liver, causing a hemolytic anemia in the fetus and newborn infant.
+An Rh– mother of an Rh+ fetus can become immunized to fetal red blood cells that enter the maternal circulation at the time of delivery.
+Jules Bordet (1870–1961) discovered complement as a heat-labile component in normal serum that would enhance the antimicrobial potency of specific antibodies.
+Ogden C.
+12.10 bottom center micrograph from McDole, J.R., et al.: Goblet cells deliver luminal antigen to CD103+ DCs in the small intestine.
+Nature 2012, 483: 345–9.
+With permission from Macmillan Publishers Ltd.
+Fig.
+It includes the production of acute-phase proteins, many of which are produced in the liver.
+acute rejection The rejection of a tissue or organ graft from a genetically unrelated donor that occurs within 10–13 days of transplantation unless prevented by immunosuppressant treatment.
+CD27 A TNF receptor-family protein constitutively expressed on naive T cells that binds CD70 on dendritic cells and delivers a potent co-stimulatory signal to T cells early in the activation process.
+CD70 The ligand for CD27 that is expressed on activated dendritic cells and delivers a potent co-stimulatory signal to T cells early in the activation process.
+CD81 See B-cell co-receptor.
+co-stimulatory molecules Cell-surface proteins on antigen-presenting cells that deliver co-stimulatory signals to naive T cells.
+Examples are the B7 molecules on dendritic cells, which are ligands for CD28 on naive T cells.
+early-onset sarcoidosis Disease associated with activating NOD2 mutations characterized by inﬂammation in tissues such as liver.
+hepatobiliary route Route whereby mucosally produced dimeric IgA enters the portal veins in the lamina propria, is transported to the liver, and reaches the bile duct by transcytosis.
+This pathway is not of great significance in humans.
+heptamer The conserved seven-nucleotide DNA sequence in the recombination signal sequences (RSSs) ﬂanking gene segments in the immunoglobulin and T-cell receptor loci.
+hereditary hemochromatosis A disease caused by defects in the HFE gene characterized by abnormally high retention of iron in the liver and other organs.
+Kupffer cells Phagocytes lining the hepatic sinusoids; they remove debris and dying cells from the blood, but are not known to elicit immune responses.
+kynurenine metabolites Various compounds derived from tryptophan through the actions of the enzymes indolamine-2,3-dioxygenase (IDO) or tryptophan-2,3-dioxygenase (TDO) expressed in various immune cells or the liver.
+λ chain One of the two classes or isotypes of immunoglobulin light chains.
+λ5 See surrogate light chain.
+lymphoid tissue inducer (LTi) cells   Cells of the blood lineage, which arise in the fetal liver and are carried in the blood to sites where they will form lymph nodes and other peripheral lymphoid organs.
+macroautophagy The engulfment by a cell of large quantities of its own cytoplasm, which is then delivered to the lysosomes for degradation.
+The Kupffer cells in the liver are particularly rich in scavenger receptors.
+Includes SR-A I, SR-A II, and MARCO.
+scid   Mutation in mice that causes severe combined immunodeficiency.
+It was eventually found to be due to mutation of the DNA repair protein DNA-PK.
+SCID See severe combined immunodeficiency.
+spleen An organ in the upper left side of the peritoneal cavity containing a red pulp, involved in removing senescent blood cells, and a white pulp of lymphoid cells that respond to antigens delivered to the spleen by the blood.
+A cytokine thought to be involved in promoting B-cell development in the embryonic liver.
+A cytokine thought to be involved in promoting B-cell development in the embryonic liver.
+tumor necrosis factor-α See TNF family.

@@ -1,0 +1,86 @@
+Two important categories of inflammatory mediators are the secreted proteins called cytokines and chemokines, which act in a manner similar to hormones to convey important signals to other immune cells.
+Some cytokines are even stable enough to act in an endocrine manner, affecting distant cells, although this
+
+Fig.
+3.25 Cytokine receptors belong to families of receptor proteins, each with a distinctive structure.
+Many cytokines signal through receptors of the hematopoietin receptor superfamily, named after its first member, the erythropoietin receptor.
+The hematopoietin receptor superfamily includes homodimeric and heterodimeric receptors, which are subdivided into families on the basis of protein sequence and structure.
+Examples of these are given in the first three rows.
+Heterodimeric class I cytokine receptors have an α chain that often defines the ligand specificity of the receptor; they may share with other receptors a common β or γ chain that confers the intracellular signaling function.
+Heterodimeric class II cytokine receptors have no common chain and include receptors for interferons or interferon-like cytokines.
+All the cytokine receptors signal through the JAK-STAT pathway.
+The IL-1 receptor family have extracellular immunoglobulin domains and signal as dimers through TIR domains in their cytoplasmic tails and through MyD88.
+Other superfamilies of cytokine receptors are the tumor necrosis factor receptor (TNFR) family and the chemokine receptor family, the latter belonging to the very large family of G-protein-coupled receptors.
+The ligands of the TNFR family act as trimers and may be associated with the cell membrane rather than being secreted.
+The hematopoietin superfamily of cytokines is quite large and includes non-immune-system growth and differentiation factors such as erythropoietin (which stimulates red blood cell development) and growth hormone, as well as interleukins with roles in innate and adaptive immunity.
+Tumor necrosis factor (TNF) receptors I and II, CD40, Fas (Apo1, CD95), CD30, CD27, nerve growth factor receptor CCR1–10, CXCR1–5, XCR1, CX3CR1 Homodimeric receptors Receptors for erythropoietin and growth hormone Heterodimeric receptors (no common chain) IL-1 family receptors Receptors for IL-13, IFN-˜, IFN-°, IFN-˛, IL-10 Heterodimeric receptors with a common chain Receptors for IL-3, IL-5, GM-CSF share a common chain, CD131 or °c (common °chain) °c Receptors for IL-2, IL-4, IL-7, IL-9, and IL-15 share a common chain, CD132 or ˛c (common ˛chain).
+IL-2 receptor also has a third chain, a high-affnity subunit IL-2R˜(CD25) ˛c TNF receptor family Chemokine receptor family
+
+These cytokines and their receptors can also be further divided into subfamilies characterized by functional similarities and genetic linkage.
+For instance, IL-3, IL-4, IL-5, IL-13, and GM-CSF are related structurally, their genes are closely linked in the genome, and they are often produced together by the same kinds of cells.
+In addition, they bind to closely related receptors, which belong to the family of class I cytokine receptors.
+The IL-3, IL-5, and GM-CSF receptors form a subgroup that shares a common β chain.
+Another subgroup of class I cytokine receptors is defined by the use of the common γ chain (γc) of the IL-2 receptor.
+This chain is shared by receptors for the cytokines IL-2, IL-4, IL-7, IL-9, IL-15, and IL-21, and is encoded by a gene located on the X chromosome.
+The suppressor of cytokine signaling (SOCS) proteins are a class of inhibitors that terminate the signaling of many cytokine and hormone receptors.
+SOCS proteins contain an SH2 domain that can recruit them to the phosphorylated JAK kinase or receptor, and they can inhibit JAK kinases directly, compete for the receptor, and direct the ubiquitination and subsequent degradation of JAKs and STATs.
+SOCS proteins are induced by STAT activation, and thus inhibit receptor signaling after the cytokine has had its effect.
+Their importance can be seen in SOCS1-deficient mice, which develop a multiorgan inflammatory infiltrate caused by increased signaling from interferon receptors, γc-containing receptors, and TLRs.
+Another class of inhibitory proteins consists of the protein inhibitors of activated STAT (PIAS) proteins, which also seem to be involved in promoting the degradation of receptors and pathway components.
+This behavior is quite distinct from that of other peptide-binding receptors, such as those for peptide hormones, which usually bind only a single type of peptide.
+The crystal structures of peptide:MHC complexes have helped to show how a single binding site can bind a peptide with high affinity while retaining the ability to bind a wide variety of different peptides.
+An important feature of the binding of peptides to MHC molecules is that the peptide is bound as an integral part of the MHC molecule’s structure, and MHC molecules are unstable when peptides are not bound.
+This dependence on bound peptide applies to both MHC class I and MHC class II molecules.
+Other antigens recognized by murine γ:δT cells are the protein phycoerythrin (PE) from algae, the inner mitochondrial membrane lipid cardiolipin, glycoprotein I of herpes simplex virus, and a peptide derived from the hormone insulin.
+DiGeorge syndrome is a complex combination of cardiac, facial, endocrine, and immune defects associated with deletions of chromosome 22q11.
+The nude mutation in mice is due to a defect in the gene for Foxn1, a transcription factor required for terminal epithelial cell differentiation; the name nude was given to this mutation because it also causes hairlessness.
+The β and γ chains show similarities in amino acid sequence to cell-surface receptors for growth hormone and prolactin, each of which also regulates cell growth and differentiation.
+Fig.
+The signature transcription factor, or master regulator, of TH17 cell differentiation is RORγt, a nuclear hormone receptor that is central to stabilizing the development of TH17 cells.
+Links between the endocrine and immune systems may provide part of the answer.
+Adipocytes (fat cells) produce the hormone leptin, levels of which are related directly to the amount of fat present in the body; leptin levels therefore fall during starvation when fat is consumed.
+Both mice and humans with genetic leptin deficiency have reduced Tcell responses, and in mice the thymus atrophies.
+In both starved mice and those with inherited leptin deficiency, these abnormalities can be reversed by the administration of leptin.
+Puel, A., Döffinger, R., Natividad, A., Chrabieh, M., Barcenas-Morales, G., Picard, C., Cobat,A., Ouachée-Chardin, M.,Toulon,A., Bustamante, J., et al.: Autoantibodies against IL-17A, IL-17F, and IL-22 in patients with chronic mucocutaneous candidiasis and autoimmune polyendocrine syndrome type I.
+
+The AIRE gene is defective in patients with a rare inherited form of autoimmunity—APECED (autoimmune polyendocrinopathy–candidiasis– ectodermal dystrophy), also known as autoimmune polyglandular syndrome type 1 (APS-1)—that leads to destruction of multiple endocrine tissues, including insulin-producing pancreatic islets, and to fungal infections, particularly candidiasis.
+Mice engineered to lack the AIRE gene fail to express many peripheral genes in the thymus and develop a similar syndrome.
+Thus, Graves’ disease is characterized by the production of antibodies against the thyroid-stimulating hormone (TSH) receptor, Hashimoto’s thyroiditis by antibodies against thyroid peroxidase, and type 1 diabetes by anti-insulin antibodies.
+In pregnant women, IgG by antibodies against the thyroid‑stimulating hormone receptor antibodies cross the placenta and accumulate in the fetus before (TSHR).
+15.21 Feedback regulation of thyroid hormone production is disrupted in Graves’ disease.
+Graves’ disease is caused by autoantibodies specific for the receptor for thyroid‑stimulating hormone (TSH).
+Normally, thyroid hormones are produced in response to TSH and limit their own production by inhibiting the production of TSH by the pituitary (left panels).
+In Graves’ disease, the autoantibodies are agonists for the TSH receptor and therefore stimulate the production of thyroid hormones (right panels).
+The thyroid hormones inhibit TSH production in the normal way but do not affect production of the autoantibody; the excessive thyroid hormone production induced in this way causes hyperthyroidism.
+15-15 Autoantibodies against receptors cause disease by stimulating or blocking receptor function.
+In Graves’ disease, autoantibodies against the thyroid-stimulating hormone (TSH) receptor on thyroid cells stimulate excessive production of thyroid hormone.
+The production of thyroid hormone is normally controlled by feedback regulation; high levels of thyroid hormone inhibit the release of TSH by the pituitary.
+In Graves’ disease, feedback inhibition fails because the autoantibody continues to stimulate the TSH receptor in the absence of TSH, and the patient produces chronically elevated levels of thyroid hormone (‘hyperthyroidism’; Fig.
+15.21).
+˜ cell˛ cell˝ cellThe islets of Langerhans contain several cell types secreting distinct hormones.
+In each case the effector functions target autoantigens that are restricted to particular organs—insulin-producing β cells of the pancreas (type 1 diabetes), the myelin sheathing on axons in the central nervous system (multiple sclerosis), and the thyroid-stimulating hormone receptor (Graves’ disease)—or, in the case of Crohn’s disease, components of the intestinal microbiota.
+Some diseases show a significant bias in the sex ratio; this is taken to imply that sex hormones are involved in pathogenesis.
+Consistent with this, the difference in the sex ratio in these diseases is greatest between menarche and menopause, when levels of such hormones are highest.
+Patients afflicted with APECED suffer destruction of multiple endocrine tissues and exhibit impaired antifungal immunity.
+Another example is _________________, where autoantibodies against the __________________ receptor stimulate excessive production of thyroid hormone.
+More recently, these standard therapeutics have been joined by so-called biological therapeutics, or biologics, which are artificially produced versions of natural products, such as hormones, cytokines, and monoclonal antibodies, or derivatives of these such as engineered fusion proteins.
+These biologics possess extraordinary specificity, and though some have been used for decades, such as the hormone insulin in patients with type 1 diabetes, recent advances in cell biology and engineering have allowed for the introduction of a broad array of new biologics that allow for very precise manipulation of the immune system.
+Corticosteroids are derivatives of the glucocorticoid family of steroid hormones that play a crucial role in maintaining the body’s homeostasis; one of the most widely used is prednisone, a synthetic version of the hormone cortisol.
+The therapeutic effects of corticosteroid drugs are due to their presence at much higher concentrations than the natural concentration of glucocorticoid hormones, causing exaggerated responses with both toxic and beneficial effects.
+The hormone vitamin D3, essential for bone and mineral homeostasis, also exerts immunomodulatory effects.
+It decreases IL-12 production by dendritic cells and leads to a decrease in IL-2 and IFN-γ production by CD4 T cells, and
+
+Fig.
+Radioimmunoassays are commonly used to measure the levels of hormones in blood and tissue fluids, while ELISA assays are frequently used in viral diagnostics, for example, in detecting cases of infection with the human immunodeficiency virus (HIV), which is the cause of AIDS.
+The α cells do not make this enzyme and are labeled with antibodies against the hormone glucagon coupled with an orange fluorescent dye.
+endocrine Describes the action of a biologically active molecule such as a hormone or cytokine that is secreted by one tissue into the blood and acts on a distant tissue.
+Cf.
+autocrine, paracrine.
+endogenous pyrogens Cytokines that can induce a rise in body temperature.
+Graves’ disease An autoimmune disease in which antibodies against the thyroid-stimulating hormone receptor cause overproduction of thyroid hormone and thus hyperthyroidism.
+Griscelli syndrome An inherited immunodeficiency disease that affects the pathway for secretion of lysosomes.
+It is caused by mutations in a small GTPase Rab27a, which controls the movement of vesicles within cells.
+21-hydroxylase An enzyme of non-immune function but encoded in the MHC locus required for normal cortisol synthesis by the adrenal gland.
+3-hydroxy-3-methylglutaryl-co-enzyme A (HMG-CoA) reductase Rate-limiting enzyme in the production of cholesterol and a target of cholesterol-lowering drugs such as the statins.
+hygiene hypothesis A hypothesis first proposed in 1989 that reduced exposure to ubiquitous environmental microorganisms was a cause of the increased frequency of patients with allergies observed over the course of the midto late-20th century.
+hyper IgE syndrome (HIES) Also called Job’s syndrome.

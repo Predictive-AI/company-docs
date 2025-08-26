@@ -1,0 +1,1692 @@
+By isolating certain cellular functions within distinct compartments, potentially injurious degradative enzymes or reactive metabolites can be concentrated or stored at high concentrations in specific organelles without risking damage to other cellular constituents.
+Moreover, compartmentalization allows for the creation of unique intracellular environments (e.g., low pH or high calcium) that are optimal for certain enzymes or metabolic  pathways.
+Intermediate filaments also form the major structural proteins of epidermis and hair.
+Some collagen types (e.g., types I, II, III, and V collagens) form linear fibrils stabilized by interchain hydrogen bonding; such fibrillar collagens form a major proportion of the connective tissue in structures such as bone, tendon, cartilage, blood vessels, and skin, as well as in healing wounds and scars.
+The tensile strength of the fibrillar collagens derives from lateral crosslinking of the triple helices by covalent bonds, an unusual
+
+A Fibrillar collagen and elastin B Proteoglycan C bFGF regulation by association with the extracellular matrix
+
+Fig.
+1.15 ECM components.
+(A) Fibrillar collagen, and elastic tissue structures.
+Because of rodlike fibril stacking and extensive lateral crosslinking, collagen fibers have marked tensile strength but little elasticity.
+Elastin also is crosslinked but differs in having large hydrophobic segments that form a dense globular configuration at rest.
+As stretch is exerted, the hydrophobic domains are pulled open, but the crosslinks keep the molecules intact; release of the tension allows the hydrophobic domains of the proteins to refold.
+(B) Proteoglycan structure.
+The highly negatively charged sulfated sugars on the proteoglycan “bristles” attract sodium and water to generate a viscous compressible matrix.
+(C) Regulation of basic FGF (bFGF, FGF-2) activity by ECM and cellular proteoglycans.
+Heparan sulfate binds bFGF secreted in the ECM.
+Syndecan is a cell surface proteoglycan with a transmembrane core protein and extracellular glycosaminoglycan side chains that bind bFGF, and a cytoplasmic tail that interacts with the intracellular actin cytoskeleton.
+Syndecan side chains bind bFGF released from damaged ECM, thus facilitating bFGF interaction with cell surface receptors.
+post-translational modification that requires hydroxylation of lysine residues in collagen by the enzyme lysyl oxidase.
+Elasticity is especially important in cardiac valves and large blood vessels, which must accommodate recurrent pulsatile flow, as well as in the uterus, skin, and ligaments.
+Morphologically, elastic fibers consist of a central core of elastin with an associated meshlike network composed of fibrillin.
+1.17 Cell-cyclelandmarks.Thefigureshowsthecell-cyclephases(G0,G1,G2,S,andM),thelocationoftheG1restrictionpoint,andtheG1/SandG2/Mcell-cyclecheckpoints.G1restrictionpointreferstothephaseinG1atwhichthecellgetscommittedtothecellcyclewithoutfurtherneedofthegrowthfactorthatinitiatedcelldivision.Cellsfromlabiletissuessuchastheepidermisandthegastrointestinaltractmaycyclecontinuously;stablecellssuchashepatocytesarequiescentbutcanenterthecellcycle;permanentcellssuchasneuronsandcardiacmyocyteshavelostthecapacitytoproliferate.(Modified from Pollard TD, Earnshaw WC: Cellbiology,Philadelphia, 2002, Saunders.)
+
+The cell cycle is regulated by numerous activators and inhibitors.
+Cell-cycle progression is driven by proteins called cyclins—named for the cyclic nature of their production and degradation—and cyclin-associated enzymes called cyclin-dependent kinases (CDKs) (
+
+Fig.
+1.18 ).
+CDKs acquire the ability to phosphorylate protein substrates (i.e., kinase activity) by forming complexes with the relevant cyclins.
+Transiently increased synthesis of a particular cyclin leads to increased kinase activity of the appropriate CDK binding partner; as the CDK completes its round of phosphorylation, the associated cyclin is degraded and the CDK activity abates.
+Thus, as cyclin levels rise and fall, the activity of associated CDKs likewise waxes and wanes.
+The dynamic relationship between stem cells and terminally differentiated parenchyma is nicely exemplified by the continuously dividing epithelium of the skin.
+Thus, stem cells at the basal layer of the epithelium progressively differentiate as they migrate to the upper layers of the epithelium before dying and being shed.
+Under conditions of homeostasis, stem cells are characterized by two important properties:
+
+Self-renewal, which permits stem cells to maintain their numbers.
+Self-renewal may follow asymmetric or symmetric division.
+Asymmetric division refers to cell replication in which one daughter cell enters a differentiation pathway and gives rise to mature cells, whereas the other remains undifferentiated and retains its self-renewal capacity.
+By contrast, in symmetric division, both daughter cells retain self renewal capacity.
+Thus, although adult stem cells can maintain tissues with high (e.g., skin and gastrointestinal tract) or low (e.g., endothelium) cell turnover, the adult stem cells in any given tissue can usually only produce cells that are normal constituents of that tissue.
+(A) Skin stem cells are located in the bulge area of the hair follicle, in sebaceous glands, and in the lower layer of the epidermis.
+[A scholarly review on the conceptual framework and experimental underpinnings of our understanding regarding stem cell renewal, using cutaneous stem cells as a paradigm.]
+
+Li M, Liu GH, Izpisua-Belmonte JC: Navigating the epigenetic landscape of pluripotent stem cells, Nat Rev Mol Cell Biol 13:524, 2012.
+[A good discussion of the epigenetic regulation of stem cell proliferation and subsequent differentiation.]
+
+Martello G, Smith A: The nature of embryonic stem cells, Annu Rev Cell Dev Biol 30:647, 2014.
+[A good, comprehensive overview of cell plasticity and stemness.] http://ebooksmedicine.net studentconsult.com
+
+Cell Injury, Cell Death, and Adaptations
+
+Other Pathways of Cell Death
+
+The field of pathology is devoted to understanding the causes of disease and the changes in cells, tissues, and organs that are associated with disease and give rise to the presenting signs and symptoms in patients.
+There are two important terms that students will encounter throughout their study of pathology and medicine:
+
+Etiology refers to the underlying causes and modifying factors that are responsible for the initiation and progression of disease.
+Stimulation by growth factors also is involved in the hyperplasia that is associated with certain viral infections; for example, papillomaviruses cause skin warts and mucosal lesions that are composed of masses of hyperplastic epithelium.
+Here the growth factors may be encoded by viral genes or by the genes of the infected host cells.
+Melanin is an endogenous, brown-black pigment that is synthesized by melanocytes located in the epidermis and acts as a screen against harmful UV radiation.
+Although melanocytes are the only source of melanin, adjacent basal keratinocytes in the skin can accumulate the pigment (e.g., in freckles), as can dermal macrophages.
+Hemosiderin is a hemoglobin-derived granular pigment that is golden yellow to brown and accumulates in tissues when there is a local or systemic excess of iron.
+Iron is normally stored within cells in association with the protein apoferritin, forming ferritin micelles.
+Hemosiderin pigment represents large aggregates of these
+
+Fig.
+Abnormalities in telomere maintenance have been implicated in many diseases, such as aplastic anemia and other cytopenias (thought to be caused by a failure of hematopoietic stem cells), premature greying of hair, skin pigment and nail abnormalities, pulmonary and liver fibrosis, and others.
+For clinicians the presence of red streaks near a skin wound is a telltale sign of an infection in the wound.
+Table 3.4 Endothelial and Leukocyte Adhesion Molecules
+
+Ig CD31 Endothelial cells, leukocytes CD31 (homotypic interaction)
+
+CLA, Cutaneous lymphocyte antigen-1; GlyCAM-1, glycan-bearing cell adhesion molecule-1; HEV, high endothelial venule; ICAM, intercellular adhesion molecule; Ig, immunoglobulin; IL-1, interleukin-1; MAdCAM-1, mucosal adhesion cell adhesion molecule-1; PSGL-1, P-selectin glycoprotein ligand-1; TNF, tumor necrosis factor; VCAM, vascular cell adhesion molecule.
+In the absence of effective TH17 responses, individuals are susceptible to fungal and bacterial infections, and the skin abscesses that develop are “cold abscesses,” lacking the classic features of acute inflammation, such as warmth and redness.
+Termination of the Acute Inflammatory Response
+
+Such a powerful system of host defense, with its inherent capacity to cause tissue injury, needs tight controls to minimize damage.
+In part, inflammation declines after the offending agents are removed simply because the mediators of inflammation are produced in rapid bursts, only as long as the stimulus persists, have short half-lives, and are degraded after their release.
+PGE2 makes the skin hypersensitive to painful stimuli, and causes fever during infections (described later).
+Bradykinin increases vascular permeability and causes contraction of smooth muscle, dilation of blood vessels, and pain when injected into the skin.
+These effects are similar to those of histamine.
+The action of bradykinin is short-lived, because it is quickly inactivated by an enzyme called kininase.
+Bradykinin has been implicated as a mediator in some forms of allergic reaction, such as anaphylaxis.
+Low-power view of a cross section of a skin blister showing the epidermis separated from the dermis by a focal collection of serous effusion.
+or into body cavities lined by the peritoneum, pleura, or pericardium.
+(Effusions consisting of transudates also occur in noninflammatory conditions, such as reduced blood outflow in heart failure, or reduced plasma protein levels in some kidney and liver diseases.) The skin blister resulting from a burn or viral infection represents accumulation of serous fluid within or immediately beneath the damaged epidermis of the skin (Fig.
+It is most commonly encountered in (1) the mucosa of the mouth, stomach, intestines, or genitourinary tract, and (2) the skin and subcutaneous tissue of the lower extremities in older persons who have circulatory disturbances that predispose to extensive ischemic necrosis.
+• Classical macrophage activation may be induced by microbial products such as endotoxin, which engage TLRs and other sensors, and by T cell–derived signals,
+
+Activated macrophages in inflammation Macrophages in skin, intestinal tract
+
+Resident tissue macrophages Yolk (Kupffer cells, alveolar macrophages, sac microglia, etc.)
+
+Progenitor in yolk sac, fetal liver
+
+Fig.
+Other manifestations of the acute-phase response include increased heart rate and blood pressure; decreased sweating, mainly because of redirection of blood flow from cutaneous to deep vascular beds, to minimize heat loss through the skin; rigors (shivering), chills (search for warmth), anorexia, somnolence, and malaise, probably because of the actions of cytokines on brain cells.
+Regeneration occurs by proliferation of cells that survive the injury and retain the capacity to proliferate, for example, in the rapidly dividing epithelia of the skin and intestines, and in some parenchymal organs, notably the liver.
+In other cases, tissue stem cells may contribute to the restoration of damaged tissues.
+However, whereas lower animals such as salamanders and fish can regenerate entire limbs or appendages, mammals have a limited capacity to regenerate damaged tissues and organs, and only some components of most tissues are able to fully restore themselves.
+• Connective tissue deposition (scar formation).
+If the injured tissues are incapable of complete restitution, or if the supporting structures of the tissue are severely damaged, repair occurs by the laying down of connective (fibrous) tissue, a process that may result in formation of a scar.
+Although the fibrous scar is not normal, it provides enough structural stability that the injured tissue is usually able to function.
+We first discuss the general mechanisms of cellular proliferation and regeneration, and then the salient features of regeneration and healing by scar formation, and conclude with a description of cutaneous wound healing and fibrosis (scarring) in parenchymal organs as illustrations of the repair process.
+The regeneration of injured cells and tissues involves cell proliferation, which is driven by growth factors and is critically dependent on the integrity of the extracellular matrix, and by the development of mature cells from stem cells.
+Before describing examples of repair by regeneration, we discuss the control of cell proliferation in this process.
+The general principles of cell proliferation were summarized in Chapter 1.
+Cell Proliferation: Signals and Control Mechanisms
+
+Several cell types proliferate during tissue repair.
+These types of tissues include hematopoietic cells in the bone marrow and many surface epithelia, such as the basal layers of the squamous epithelia of the skin, oral cavity, vagina, and cervix; the cuboidal epithelia of the ducts draining exocrine organs (e.g., salivary glands, pancreas, biliary tract); the columnar epithelium of the gastrointestinal tract, uterus, and fallopian tubes; and the transitional epithelium of the urinary tract.
+These tissues can readily regenerate after injury as long as the pool of stem cells is preserved.
+Other tissues (called stable tissues) are made up of cells that are normally in the G0 stage of the cell cycle and hence not proliferating, but they are capable of dividing in response to injury or loss of tissue mass.
+• In epithelia of the intestinal tract and skin, injured cells are rapidly replaced by proliferation of residual cells and differentiation of cells derived from tissue stem cells, providing the underlying basement membrane is intact.
+The residual epithelial cells produce the growth factors involved in these processes.
+The newly generated cells migrate to fill the defect created by the injury, and tissue integrity is restored (
+
+Fig.
+The term scar is most often used in connection to wound healing in the skin, but also may be used to describe the replacement of parenchymal cells in any tissue by collagen, as in the heart after myocardial infarction.
+Repair by connective tissue deposition consists of a series of sequential steps that follow tissue injury (
+
+Fig.
+3.24 Steps in repair by scar formation: healing of a large wound in the skin.
+This is an example of healing by second intention.
+(A) Hemostatic plug and inflammation.
+(B) Proliferation of epithelial cells; formation of granulation tissue by vessel growth and proliferating fibroblasts.
+(C) Remodeling to produce the fibrous scar.
+inflammation resolves; how this inflammatory flame is extinguished in most situations of injury is still not well  defined.
+Cell proliferation.
+This term derives from its pink, soft, granular gross appearance, such as that seen beneath the scab of a skin wound.
+Remodeling.
+The connective tissue that has been deposited by fibroblasts is reorganized to produce the stable fibrous scar.
+Healing of skin wounds can be classified into healing by first intention (primary union), referring to epithelial regeneration with minimal scarring, as in well-apposed surgical incisions, and healing by second intention (secondary union), referring to larger wounds that heal by a combination of regeneration and scarring.
+Because the fundamental processes involved in both types of wound healing represent a continuum from regeneration to scarring, we do not make this distinction in our discussion of the key events in tissue repair.
+In well-sutured skin wounds, strength may recover to 70% to 80% of normal skin by 3 months.
+Wound contraction is initially caused by myofibroblasts and later by cross-linking of collagen fibers.
+With time, the connective tissue is degraded and the scar shrinks.
+The degradation of collagens and other ECM components is accomplished by a family of matrix metalloproteinases (MMPs), so called because they are dependent on metal ions (e.g., zinc) for their enzymatic activity.
+MMPs are produced by a variety of cell types (fibroblasts, macrophages, neutrophils, synovial cells, and some epithelial cells), and their synthesis and secretion are regulated by growth factors, cytokines, and other agents.
+They include interstitial collagenases, which cleave fibrillar collagen (MMP-1, -2, and -3); gelatinases (MMP-2 and 9), which degrade amorphous collagen and fibronectin; and stromelysins (MMP-3, -10, and -11), which degrade a variety of ECM constituents, including proteoglycans, laminin, fibronectin, and amorphous collagen.
+Neutrophil elastase, cathepsin G, plasmin, and other serine proteinases can also degrade ECM but are less important in wound remodeling than the MMPs.
+In addition, activated collagenases can be rapidly inhibited by specific tissue inhibitors of metalloproteinases (TIMPs), produced by most mesenchymal cells.
+Thus, a balance of MMPs and TIMPs regulates the size and nature of the scar.
+Granulation tissue is characterized by proliferation of fibroblasts and new thin-walled, delicate capillaries in a loose extracellular matrix, often with admixed inflammatory cells, mainly macrophages (
+
+Fig.3.26A ).This tissue progressively invades the site of injury; the amount of granulation tissue that is formed depends on the size of the tissue deficit created by the wound and the intensity of inflammation.
+scar or fibrosis in tissues is composed of largely inactive, spindle-shaped fibroblasts, dense collagen, fragments of elastic tissue, and other ECM components (
+
+Fig.
+3.26B ).
+Pathologists often use special stains to identify different protein constituents of scars and fibrotic tissues.The trichrome stain detects collagen fibers, and the elastin stain identifies delicate fibers of elastin, which is the major component of pliable elastic tissue.
+The ischemia results in atrophy and then necrosis of the skin and underlying tissues.
+These lesions can be quite painful.
+Fig.
+3.27C ) are areas of skin ulceration and necrosis of underlying tissues caused by prolonged compression of tissues against a bone, for example, in bedridden, immobile elderly individuals with numerous morbidities.
+The lesions are caused by mechanical pressure and local ischemia.
+Fig.
+3.27D ) affect the lower extremities, particularly the feet.
+3.27E ) and extensive granulation tissue in the underlying dermis (
+
+Fig.
+3.27F
+
+In some cases failure of healing may lead to dehiscence (wound rupture).
+Although not common, this occurs most frequently after abdominal surgery and is a result of increased abdominal pressure, such as may occur with vomiting, coughing, or ileus.
+Excessive formation of the components of the repair process can give rise to hypertrophic scars and keloids.
+The accumulation of excessive amounts of collagen may result in a raised scar known as a hypertrophic scar.
+These often grow rapidly and contain abundant myofibroblasts, but they tend to regress over several months (
+
+Fig.
+3.28A ).
+Hypertrophic scars generally develop after thermal or traumatic injury that involves the deep layers of the dermis.
+If the scar tissue grows beyond the boundaries of the http://ebooksmedicine.net
+
+Fig.
+3.27 Chronic wounds illustrating defects in wound healing.
+(A–D) External appearance of skin ulcers.
+repair and regeneration: mechanisms, signaling, and translation, Sci Transl Med 6:265, 2014.) (A) Venous leg ulcer; (B) arterial ulcer, with more extensive tissue necrosis; (C) diabetic ulcer; and (D) pressure sore.
+Exuberant granulation is another deviation in wound healing characterized by the formation of excessive amounts of granulation tissue, which protrudes above the level of the surrounding skin and blocks reepithelialization (this process has been called, with more literary fervor, proud flesh).
+Excessive granulation must be removed by cautery or surgical excision to permit restoration of epithelial continuity.
+Rarely, incisional scars or traumatic injuries may be followed by exuberant proliferation of fibroblasts and other connective tissue elements that may, in fact, recur after excision.
+Called desmoids, or aggressive fibromatoses, these neoplasms lie at the gray zone of benign and malignant low-grade tumors.
+Wound contraction is an important part of the normal healing process.
+An exaggeration of this process gives rise to contracture and results in deformities of the wound and the surrounding tissues.
+Contractures are particularly prone to develop on the palms, the soles, and the anterior aspect of the thorax.
+Contractures are commonly seen after serious burns and can compromise the movement of joints.
+The term fibrosis is used to denote the excessive deposition of collagen and other ECM components in a tissue.
+The terms scar and fibrosis may be used interchangeably, but fibrosis most often refers to the abnormal deposition of collagen that occurs in internal organs in chronic diseases.
+The basic mechanisms of fibrosis are the same as those of scar formation in the skin during tissue repair.
+Note the thick connective tissue deposition in the dermis.
+(A–B from Eming SA, Margin P, Tomic-Canic M: Wound repair and regeneration: mechanisms,  signaling, and translation, Sci Transl Med 6:265, 2014, p.
+The main phases of cutaneous wound healing are inflammation, formation of granulation tissue, and ECM remodeling.
+Cutaneous wounds can heal by primary union (first intention) or secondary union (secondary intention); secondary healing involves more extensive scarring and wound contraction.
+Tissue injury, loss of epithelial integrity
+
+Fig.
+3.29 Mechanisms of fibrosis.
+Persistent tissue injury leads to chronic inflammation and loss of tissue architecture.
+Excessive production of ECM can cause keloids in the skin.
+Persistent stimulation of collagen synthesis in chronic inflammatory diseases leads to tissue fibrosis, often with extensive loss of the tissue and functional impairment.
+Anasarca is severe, generalized edema marked by profound swelling of subcutaneous tissues and accumulation of fluid in body cavities.
+Table 4.1 lists the major causes of edema.
+Infiltration and obstruction of superficial lymphatics by breast cancer may cause edema of the overlying skin; the characteristic finely pitted appearance of the skin of the affected breast is called peau d’orange (orange peel).
+MORPHOLOGYEdemaiseasilyrecognizedongrossinspection;microscopicexaminationshowsclearingandseparationoftheextracellularmatrix(ECM)elements.Althoughanytissuecanbeinvolved,edemamostcommonlyisencounteredinsubcutaneoustissues,lungs,andbrain.
+Subcutaneous edema canbediffusebutusuallyaccumulatespreferentiallyinpartsofthebodypositionedthegreatestdistancebelowtheheart,wherehydrostaticpressuresarehighest.Thus,edematypicallyismostpronouncedinthelegswithstandingandthesacrumwithrecumbency,arelationshiptermeddependent edema.
+Fingerpressureoveredematoussubcutaneoustissuedisplacestheinterstitialfluid,leavingafinger-shapeddepression;thisappearanceiscalledpitting edema.
+Subcutaneous edema is important to recognize primarily because it signals potential underlying cardiac or renal disease; however, when significant, it also can impair wound healing and the clearance of infections.
+Petechiae are minute (1 to 2 mm in diameter) hemorrhages into skin, mucous membranes, or serosal surfaces (
+
+Fig.
+Ecchymoses are larger (1 to 2 cm) subcutaneous hematomas (colloquially called bruises).
+Extravasated red cells are phagocytosed and degraded by macrophages; the characteristic color changes of a bruise result from the enzymatic conversion of hemoglobin (red-blue color) to bilirubin (blue-green color) and eventually hemosiderin (golden-brown).
+The site of hemorrhage also is important; bleeding that would be trivial in the subcutaneous tissues can cause death if located in the brain (
+
+Fig.
+4.4B ).
+Superficial venous thrombi usually arise in the saphenous system, particularly in the setting of varicosities; these rarely embolize but they can be painful and can cause local congestion and swelling from impaired venous outflow, predisposing the overlying skin to the development of infections and varicose ulcers.
+Myocardial infarction can predispose to cardiac mural thrombi by causing dyskinetic myocardial contraction and endocardial injury (
+
+Fig.
+Histologic analysis shows squamous cells shed from fetal skin, lanugo hair, fat from vernix caseosa, and mucin derived from the fetal respiratory or gastrointestinal tracts in the maternal pulmonary microcirculation (
+
+Fig.
+4.16B ).
+The net effect is tachycardia, peripheral vasoconstriction, and renal fluid conservation; cutaneous vasoconstriction causes the characteristic “shocky” skin coolness and pallor (notably, septic shock can initially cause cutaneous vasodilation, so the patient may present with warm, flushed skin).
+Thus, blood is shunted away from the skin to the vital organs such as the heart and the brain.
+If the underlying causes are not corrected, shock passes imperceptibly to the progressive phase, which as noted is characterized by widespread tissue hypoxia.
+In the setting of persistent oxygen deficit, intracellular aerobic respiration is replaced by anaerobic glycolysis with excessive production of lactic acid.
+In hypovolemic and cardiogenic shock, patients exhibit hypotension, a weak rapid pulse, tachypnea, and cool, clammy, cyanotic skin.
+As already noted, in septic shock, the skin may be warm and flushed owing to peripheral vasodilation.
+DCs within the epidermis are called Langerhans cells.
+• The cutaneous and mucosal lymphoid systems are located under the epithelia of the skin and the gastrointestinal and respiratory tracts, respectively.
+Bacterial skin infections are strongly associated with atopic dermatitis.
+Within minutes of the exposure in a sensitized host, itching, urticaria (hives), and skin erythema appear, followed in short order by profound respiratory difficulty caused by pulmonary bronchoconstriction and accentuated by hypersecretion of mucus.
+Laryngeal edema may exacerbate matters by causing upper airway obstruction.
+In addition, the musculature of the entire gastrointestinal tract may be affected, with resultant vomiting, abdominal cramps, and diarrhea.
+Local reactions generally occur when the antigen is confined to a particular site, such as the skin (following contact), the gastrointestinal tract (following ingestion), or the lung (following inhalation).
+Atopic dermatitis, food allergies, hay fever, and certain forms of asthma are examples of localized allergic reactions.
+However, ingestion or inhalation of allergens also can trigger systemic reactions.
+Immediate(typeI)sensitivityisalsocalledanallergic reaction, orallergy.
+Less
+
+Table 5.5 Examples of Immune Complex–Mediated Diseases
+
+SystemiclupuserythematosusNuclearantigens(circulatingor“planted”inkidney)Nephritis,skinlesions,arthritis,others
+
+ReactivearthritisBacterialantigens(e.g.,Yersinia)Acutearthritis
+
+SerumsicknessVariousproteins(e.g.,foreignserumprotein)(horseArthritis,vasculitis,nephritisanti-thymocyteglobulin) frequently, the complexes may be formed at sites where antigen has been “planted” previously (called in situ immune complexes).
+The reaction is produced experimentally by injecting an antigen into the skin of a previously immunized animal with preformed antibody.
+In this reaction, an antigen administered into the skin of a previously immunized individual results in a detectable cutaneous reaction within 24 to 48 hours (hence the term delayed, in contrast to immediate hypersensitivity).
+Inflammation mediated by TH1 and TH17 cytokines, myelin destruction by activated macrophages
+
+T cell–mediated inflammation, destruction of islet cells by CTLs
+
+Inflammation mediated by TH1 (and TH17?) cytokines
+
+Chronic arthritis with inflammation, destruction of articular cartilage
+
+Insulitis (chronic inflammation in islets), destruction of β cells; diabetes
+
+Chronic intestinal inflammation, obstruction
+
+Epidermal necrosis, dermal inflammation, causing skin rash and blisters
+
+Examples of human T cell–mediated diseases are listed.
+In many cases, the specificity of the T cells and the mechanisms of tissue injury are inferred based on the similarity with experimental animal models of the diseases.
+Activated TH17 cells secrete cytokines that recruit neutrophils and monocytes.
+The classic example of DTH is the tuberculin reaction (known in clinical medicine as the PPD skin test), which is produced by the intracutaneous injection of purified protein derivative (PPD, also called tuberculin), a protein-containing antigen of the Mycobacterium tuberculosis bacillus.
+Drug reactions often manifest as skin rashes.
+5.17 Delayed hypersensitivity reaction in the skin.
+Recently, there has been great interest in the idea that the development of autoimmunity is influenced by the normal gut and skin microbiome (the diverse collection of commensal microbes that live with us in a symbiotic relationship).
+Injury to the skin, joints, kidney, and serosal membranes is prominent, but virtually every organ in the body may be affected.
+The presentation of SLE is so variable that a complex set of criteria for this disorder have been proposed, to help clinicians and for the design and assessment of clinical trials (
+
+Table 5.10 ).
+However, the disease is very heterogeneous, and any patient may present with any number of these features.
+SLE is a fairly common disease, with a prevalence that may be as high as 400 per 100,000 in certain populations.
+Apart from their value in the diagnosis
+
+Table 5.10 Revised Criteria for
+
+Classification of Systemic Lupus Erythematosus*
+
+AcutecutaneouslupusMalarrash(fixederythema,flatorraised,overthemalareminences),photosensitivity
+
+ChroniccutaneousDiscoidrash:erythematousraisedpatcheswithadherentkeratoticscalingandfollicularplugginglupus
+
+OralornasalulcersOralornasopharyngealulceration,usuallypainless
+
+JointdiseaseNonerosivesynovitisinvolvingtwoormoreperipheraljoints,characterizedbytenderness,swelling,oreffusion
+
+SerositisPleuritis(pleuriticpainorruborevidenceofpleuraleffusion),pericarditis
+
+RenaldisorderPersistentproteinuria>0.5g/24hours,orredcellcasts
+
+NeurologicdisorderSeizures,psychosis,myelitis,orneuropathy,intheabsenceofoffendingdrugsorotherknowncauses
+
+LeukopeniaorLeukopenia—<4.0× 109cells/L(4000cells/mm3)totalontwoormoreoccasions,or lymphopeniaLymphopenia—<1.5× 109cells/L(1500cells/mm3)ontwoormoreoccasions *Thisclassificationwasinitiallyproposedin1997bytheAmericanCollegeofRheumatologyforthepurposeofidentifyingpatientsinclinicalstudies.Ithasbeenupdatedin2012bytheSystemicLupusInternationalCollaboratingClinics.ApatientisclassifiedashavingSLEiffouroftheclinicalandimmunologiccriteriaarepresentatanytime(notnecessarilyconcurrently),includingatleastoneclinicalandoneimmunologiccriterion.Somedetailshavebeenomittedfromthetable.ModifiedfromPetriM,OrbaiAM,AlarcónGS,etal:DerivationandvalidationoftheSystemicLupusInternationalCollaboratingClinicsclassificationcriteriaforsystemiclupuserythematosus.Arthritis Rheum 64:2677,2012.
+MORPHOLOGYThemorphologicchangesinSLEareextremelyvariable.Thefrequencyofindividualorganinvolvementisshownin
+
+Table5.12 .Themostcharacteristiclesionsresultfromimmunecomplexdepositioninbloodvessels,kidneys,connectivetissue,andskin.
+Skin.
+Characteristicerythemaaffectsthefacealongthebridgeofthenoseandcheeks(thebutterfly rash)inapproximately50%ofpatients,butasimilarrashalsomaybeseenontheextremitiesandtrunk.Urticaria,bullae,maculopapularlesions,andulcerationsalsooccur.Exposuretosunlightincitesoraccentuatestheerythema.Histologicallytheinvolvedareasshowvacuolardegenerationofthebasallayeroftheepidermis(
+
+Fig.5.25A ).Inthedermis,thereisvariableedemaandperivascularinflammation.Vasculitiswithfibrinoidnecrosismaybeprominent.Immunofluorescencemicroscopyshowsdepositsofimmunoglobulinandcomplementalongthedermoepidermaljunction(
+
+Fig.5.25B );thesealsomaybepresentinuninvolvedskin.ThisfindingisnotdiagnosticofSLEandissometimesseeninsclerodermaanddermatomyositis.
+Joints.
+Jointinvolvementistypicallyanonerosivesynovitiswithlittledeformity,whichcontrastswithrheumatoidarthritis.
+5.25 Systemiclupuserythematosusinvolvingtheskin.(A)AnH&E-stainedsectionshowsliquefactivedegenerationofthebasallayeroftheepidermisandedemaatthedermoepidermaljunction.(B)AnimmunofluorescencemicrographstainedforIgGrevealsdepositsofIgalongthedermoepidermaljunction.(A,Courtesy of Dr.
+Jag Bhawan, Boston University School of Medicine, Boston, Massachusetts.
+B,Courtesy of Dr.
+Richard Sontheimer, Department of Dermatology, University of Texas Southwestern Medical School, Dallas, Texas.) tissuethatmayleadtopartialortotalobliterationoftheserosalcavity.Pleuralandpericardialeffusionsmaybepresent.
+Splenomegaly,capsularthickening,andfollicularhyperplasiaarecommonfeatures.Centralpenicilliaryarteriesmayshowconcentricintimalandsmoothmusclecellhyperplasia,producingso-calledonion-skin lesions.
+Even without therapy, in some patients the disease runs an indolent course for years with relatively mild manifestations, such as skin changes and mild hematuria.
+As mentioned earlier, involvement of skin along with multisystem disease is fairly common in SLE.
+The following sections describe two syndromes in which the cutaneous involvement is the exclusive or most prominent feature.
+Chronic discoid lupus erythematosus is a disease in which the skin manifestations may mimic SLE, but systemic manifestations are rare.
+It is characterized by the presence of skin plaques, most often on the face and scalp, showing varying degrees of edema, erythema, scaliness, follicular plugging, and skin atrophy surrounded by an elevated erythematous border.
+Conversely, some patients with SLE may have prominent discoid lesions in the skin.
+Approximately 35% of patients have a positive test for generic ANAs, but antibodies to double-stranded DNA are rarely present.
+Immunofluorescence studies of skin biopsy specimens show deposition of immunoglobulin and C3 at the dermoepidermal junction similar to that in SLE.
+The term subacute cutaneous lupus erythematosus refers to a group intermediate between SLE and lupus erythematosus localized only to skin.
+The skin rash in this disease tends to be widespread and superficial.
+Most patients have mild systemic symptoms similar to those in SLE.
+Diseasemanifestationsincludenephritis,skinlesions,andarthritis(causedbythedepositionofimmunecomplexes),hematologicabnormalities(causedbyantibodiesagainstredcells,whitecellsandplatelets)andneurologicabnormalities(causedbyobscuremechanisms).
+Rheumatoid arthritis is an autoimmune disease that affects primarily the joints but also may involve extraarticular tissues such as the skin, blood vessels, lungs, and heart.
+Because the principal manifestations of the disease are in the joints, it is discussed in Chapter 21.
+High titers of antibodies to SS-A are associated with early disease onset, longer disease duration, and extraglandular manifestations, such as cutaneous vasculitis and nephritis.
+These autoantibodies also are present in a smaller percentage of patients with SLE and hence are not diagnostic of Sjögren syndrome.
+Cutaneous involvement is the usual presenting manifestation and eventually appears in approximately 95% of cases, but it is the visceral involvement—of the gastrointestinal tract, lungs, kidneys, heart, and skeletal muscles—that is responsible for most of the morbidity and mortality.
+Disease limited to the skin is also called localized scleroderma.
+Systemic sclerosis is classified into two groups on the basis of its course:
+
+Diffuse systemic sclerosis, characterized by initial widespread skin involvement, with rapid progression and early visceral involvement
+
+Limited systemic sclerosis, with relatively mild skin involvement, often confined to the fingers and face.
+Involvement of the viscera occurs late, so the disease generally follows a fairly benign course.
+This presentation also is called CREST syndrome because of its frequent features of calcinosis, Raynaud phenomenon, esophageal dysmotility, sclerodactyly, and telangiectasia.
+It is proposed that CD4+ T cells responding to an as yet unidentified antigen accumulate in the skin and release cytokines that activate inflammatory cells and fibroblasts.
+Although inflammatory infiltrates in the affected skin typically are sparse, they include activated CD4+ TH2 cells.
+Several cytokines, including IL-13 produced by TH2 cells and TGF-β produced by macrophages and other cell types, stimulate synthesis of collagen and extracellular matrix proteins (e.g., fibronectin) in fibroblasts.
+5.28 Amodelforthepathogenesisofsystemicsclerosis.Unknownexternalstimulicausevascularabnormalitiesandimmuneactivationingeneticallysusceptibleindividuals,andbothcontributetotheexcessivefibrosis.Endothelial injury Pulmonary arterial hypertension Synthesis of extracellular matrix proteins: fibrosis involving skin and parenchymal organs Ischemia, repair Proliferative and obliterative vasculopathy Tand B-cell activation Production of pro-fibrotic cytokines (e.g., TGF-˜, IL-13, PDGF) Autoantibodies T B activated macrophages, actions of fibrogenic cytokines produced by infiltrating leukocytes, hyperresponsiveness of fibroblasts to these cytokines, and scarring following ischemic damage caused by the vascular lesions.
+Studies with cultured fibroblasts from patients have suggested an intrinsic abnormality that causes the cells to produce excessive amounts of collagen.
+MORPHOLOGYInsystemicsclerosis,themostprominentchangesoccurintheskin,alimentarytract,musculoskeletalsystem,andkidney,butlesionsalsoareoftenpresentinthebloodvessels,heart,lungs,andperipheralnerves.
+Skin.
+Mostpatientshavediffusefibrosisoftheskinandassociatedatrophy,whichusuallybeginsinthefingersanddistalregionsoftheupperextremitiesandextendsproximallytoinvolvetheupperarms,shoulders,neck,andface.EdemaandperivascularinfiltratescontainingCD4+Tcellsareseen,togetherwithswellinganddegenerationofcollagenfibers,whichbecomeeosinophilic.Capillariesandsmallarteries(150–500µmindiameter)mayshowthickeningofthebasallamina,endothelialdamage,andpartialocclusion.Withdiseaseprogression,thereisincreasingfibrosisofthedermis,whichbecomestightlyboundtothesubcutaneousstructures.Fibrosisoftenisaccompaniedbythinningoftheepidermis,lossofretepegs,atrophyofthedermalappendages,andhyalinethickeningofthewallsofdermalarteriolesandcapillaries(
+
+Fig.5.29B ).Subcutaneouscalcificationsmaydevelop,especiallyinpatientswithCRESTsyndrome.Inadvancedstagesthefingerstakeonatapered,clawlikeappearanceandhavelimitedjointmobility,andthefacebecomesadrawnmask.Lossofbloodsupplymayleadtocutaneousulcerationsandatrophicchanges(
+
+Fig.5.29C )orevenautoamputationoftheterminalphalanges.
+Alimentary Tract.
+Thealimentarytractisaffectedinapproximately90%ofpatients.Progressiveatrophyandfibrousreplacementofthemuscularismaydevelopatanylevelofthegutbutaremostsevereintheesophagus.Thelowertwothirdsoftheesophagusoftendevelopsarubber-hose–likeinflexibility.
+Theassociateddysfunctionoftheloweresophagealsphinctergivesrisetogastroesophagealrefluxanditscomplications,includingBarrettmetaplasia(Chapter15)andstrictures.Themucosaisthinnedandmayulcerate,andthereisexcessivecollagenizationofthelaminapropriaandsubmucosa.Lossofvilliandmicrovilliinthesmallbowelistheanatomicbasisforamalabsorptionsyndromethatsometimesisencountered.
+5.29 Systemicsclerosis.(A)Normalskin.(B)Skinbiopsyfromapatientwithsystemicsclerosis.Notetheextensivedepositionofdensecollageninthedermis,thevirtualabsenceofappendages(e.g.,hairfollicles),andfociofinflammation(arrow).
+(C)Theextensivesubcutaneousfibrosishasvirtuallyimmobilizedthefingers,creatingaclawlikeflexiondeformity.Lossofbloodsupplyhasledtocutaneousulcerations.(C,Courtesy of Dr.
+Although systemic sclerosis shares features with SLE, rheumatoid arthritis (Chapter 21), and polymyositis (Chapter 22), it is distinguished by the striking cutaneous changes, notably skin thickening.
+Raynaud phenomenon, caused by episodic vasoconstriction of the arteries and arterioles of the extremities, is seen in virtually all patients and precedes other symptoms in 70% of cases.
+Progressive collagen deposition in the skin leads to increasing stiffness, especially of the hands, with eventually complete immobilization of the joints.
+Patients with this syndrome have relatively limited skin disease, often confined to fingers, forearms and face, and subcutaneous calcifications.
+http://ebooksmedicine.net
+
+Systemicsclerosis(commonlycalledscleroderma)ischaracterizedbyprogressivefibrosisinvolvingtheskin,gastrointestinaltract,andothertissues.
+FibrosismaybetheresultofactivationoffibroblastsbycytokinesproducedbyTcells,butwhattriggersTcellresponsesisunknown.
+IgG4-related disease has now been described in virtually every organ system, including the biliary tree, salivary glands, periorbital tissues, kidneys, lungs, lymph nodes, meninges, aorta, breast, prostate, thyroid, pericardium, and skin.
+Many conditions long viewed as disorders of single organs are now part of the IgG4-RD spectrum.
+To try to minimize GVHD, HSC transplants target organs: liver, skin, and gut.
+5.35 Acute graft-versus-host disease (GVHD) involving the skin.
+Patients develop skin lesions resembling those of systemic sclerosis (discussed earlier) and manifestations mimicking other autoimmune disorders.
+Defects in TH1 responses are associated with atypical mycobacterial infections, and defective TH17 responses are the cause of chronic mucocutaneous candidiasis as well as bacterial infections of the skin (a disorder called Job syndrome).
+Affected patients have episodes of edema affecting skin and mucosal surfaces such as the larynx and the gastrointestinal tract.
+Acquired deficiencies of other complement regulatory proteins are the cause of paroxysmal nocturnal hemoglobinuria (Chapter 12), while some cases of hemolytic uremic syndrome (Chapter 14) stem from inherited defects in complement regulatory proteins.
+Seroconversion has been documented after accidental needle-stick injury or exposure of nonintact skin to infected blood in laboratory accidents.
+Herpes simplex virus infection is manifested by mucocutaneous ulcerations involving the mouth, esophagus, external genitalia, and perianal region.
+Nevertheless, HIV-infected individuals remain more susceptible to tumors that occur in the general population, such as lung and skin cancers and certain forms of lymphoma.
+Kaposi Sarcoma.
+In HIV-infected individuals, the tumor is usually widespread, affecting the skin, mucous membranes, gastrointestinal tract, lymph nodes, and lungs.
+These tumors also tend to be more aggressive than sporadic KS.
+Heroin abusers who inject the drug subcutaneously also have a high occurrence rate of generalized AA amyloidosis.
+The chronic skin infections, which cause the “skin-popping” associated with injection of narcotics, seem to be responsible for the amyloidosis.
+Nodular deposits of amyloid are most often encountered in the lung, larynx, skin, urinary bladder, tongue, and the region about the eye.
+MORPHOLOGYTherearenoconsistentordistinctivepatternsoforganortissuedistributionofamyloiddepositsinanyofthecategoriescited,butafewgeneralizationscanbemade.InAAamyloidosissecondarytochronicinflammatorydisorders,kidneys,liver,spleen,lymphnodes,adrenalglands,thyroidglands,andmanyothertissuesaretypicallyaffected.AlthoughALamyloidosisassociatedwithplasmacellproliferationscannotreliablybedistinguishedfromtheAAformbyitsorgandistribution,itmoreofteninvolvestheheart,gastrointestinaltract,respiratorytract,peripheralnerves,skin,andtongue.Thelocalizationofamyloiddepositsinthehereditarysyndromesisvaried.InfamilialMediterraneanfever,theamyloidosisisoftheAAtypeandaccordinglymaybewidespread,involvingthekidneys,bloodvessels,spleen,respiratorytract,and(rarely)liver.
+[A discussion of the genetic associations with autoimmune diseases and the implications for understanding pathways of autoimmunity.]
+
+Weaver CT, Elson CO, Fouser LA, et al: The TH17 pathway and inflammatory diseases of the intestines, lungs, and skin, Annu Rev Pathol 8:477, 2013.
+Thus, malignant neoplasms arising in the renal tubular epithelium (mesoderm), the skin (ectoderm), and lining epithelium of the gut (endoderm) are all considered carcinomas.
+6.3 Well-differentiatedsquamouscellcarcinomaoftheskin.Thetumorcellsarestrikinglysimilartonormalsquamousepithelialcells,withintercellularbridgesandnestsofkeratin(arrow).
+(Courtesy of Dr.Trace Worrell,Department of Pathology, University of Texas Southwestern Medical School, Dallas,Texas.)
+
+In well-differentiated cancers, these features may be quite subtle (
+
+Fig.
+6.3 ).
+Overall, approximately 30% of patients with newly diagnosed solid tumors (excluding skin cancers other than melanomas) present with
+
+Fig.
+For example, basal cell carcinomas of the skin and most primary tumors of the central nervous system are highly locally invasive but rarely metastasize.
+It is evident then that the properties of local invasion and metastasis are sometimes separable.
+Moreover,
+
+Table 6.2 Occupational Cancers
+
+Human Cancers for Agents or Groups Which Reasonable of Agents Evidence Is Available Typical Use or Occurrence
+
+ArsenicandarsenicLungcarcinoma,skincarcinomaBy-productofmetalsmelting;componentofalloys,electricalandsemiconductordevices,compounds medicationsandherbicides,fungicides,andanimaldips
+
+BenzeneAcutemyeloidleukemiaPrincipalcomponentoflightoil;despiteknownrisk,manyapplicationsexistinprintingandlithography,paint,rubber,drycleaning,adhesivesandcoatings,anddetergents;formerlywidelyusedassolventandfumigant
+
+BerylliumandberylliumLungcarcinomaMissilefuelandspacevehicles;hardenerforlightweightmetalalloys,particularlyincompounds
+
+ChromiumcompoundsLungcarcinomaComponentofmetalalloys,paints,pigments,andpreservatives
+
+NickelcompoundsLungandoropharyngealNickelplating;componentofferrousalloys,ceramics,andbatteries;by-productofcarcinomastainless-steelarcwelding
+
+ModifiedfromStellmanJM,StellmanSD:Cancerandtheworkplace,CA Cancer J Clin 46:70–92,1996,withpermissionfromLippincottWilliams&Wilkins.
+http://ebooksmedicine.net alcohol and tobacco smoking synergistically increase the risk for developing cancers of the upper airways and upper digestive tract.
+Reproductive history.
+Xeroderma pigmentosum is an autosomal recessive disorder caused by a defect in DNA repair that is associated with a greatly increased risk for cancers arising in sun-exposed skin.
+Ultraviolet (UV) rays in sunlight cause cross-linking of pyrimidine residues, preventing normal DNA replication.
+Such DNA damage is repaired by the nucleotide excision repair system.
+Several proteins are involved in nucleotide excision repair, and the inherited loss of any one of these can give rise to xeroderma pigmentosum.
+A group of autosomal recessive disorders comprising Bloom syndrome, ataxia-telangiectasia, and Fanconi anemia is characterized by hypersensitivity to DNA-damaging agents, such as ionizing radiation (in Bloom syndrome and ataxia-telangiectasia), or to DNA cross-linking agents, such as nitrogen mustard (in Fanconi anemia).
+Their phenotype is complex and includes, in addition to predisposition to cancer, features such as neural symptoms (in ataxiatelangiectasia), anemia (in Fanconi anemia), and developmental defects (in Bloom syndrome).
+Patientswithxerodermapigmentosumhaveadefectinthenucleotideexcisionrepairpathway.TheyareatincreasedriskforthedevelopmentofskincancersinsitesexposedtosunlightbecauseofaninabilitytorepairpyrimidinedimersinducedbyUVlight.
+More than 200 years ago, the London surgeon Sir Percival Pott correctly attributed scrotal skin cancer in chimney sweeps to chronic exposure to soot.
+On the basis of this observation, the Danish Chimney Sweeps Guild ruled that its members must bathe daily.
+No public health measure since that time has achieved so much in the control of a form of cancer.
+Subsequently, hundreds of chemicals have been shown to be carcinogenic in animals.
+Natural UV radiation derived from the sun can cause skin cancers (melanomas, squamous cell carcinomas, and basal cell carcinomas).
+At greatest risk are fair-skinned people who live in locales such as Australia and New Zealand that receive a great deal of sunlight.
+Nonmelanoma skin cancers are associated with total cumulative exposure to UV radiation, whereas melanomas are associated with intense intermittent exposure—as occurs with sunbathing.
+UV light has several biologic effects on cells.
+Of particular relevance to carcinogenesis is the ability to damage DNA by forming pyrimidine dimers.
+This type of DNA damage is repaired by the nucleotide excision repair pathway.
+With extensive exposure to UV light, the repair systems may be overwhelmed, and skin cancer results.
+As expected, there is a greatly increased predisposition to skin cancers in this disorder.
+UVraysinsunlightinducetheformationofpyrimidinedimerswithinDNA,leadingtomutationsthatcangiverisetosquamouscellcarcinomasandmelanomasoftheskin.
+Many DNA and RNA viruses have proved to be oncogenic in animals as disparate as frogs and primates.
+Despite intense scrutiny, however, only a few viruses have been linked with human cancer.
+The following discussion focuses on human oncogenic viruses.
+Also discussed is the role of the bacterium Helicobacter pylori in gastric cancer.
+Radiation-induced changes in the skin or mucosa can be similar to those of cancer.
+Sections taken from a healing fracture can mimic an osteosarcoma.
+The laboratory evaluation of a lesion can be only as good as the specimen submitted for examination.
+The specimen must be adequate, representative, and properly preserved.
+For example, manifestations of neurofibromatosis 1 range from brownish spots on the skin to multiple tumors and skeletal deformities.
+Tissues rich in collagen, such as skin, ligaments, and joints, frequently are affected in most variants of EDS.
+Skin fragility.
+The skin is extraordinarily stretchable, extremely fragile, and vulnerable to trauma.
+Minor injuries produce gaping defects, and surgical repair or any surgical intervention is accomplished only with great difficulty because of the lack of normal tensile strength.
+Structural failure of organ or tissues.
+Clinicalfeaturesmayincludefragile,hyperextensibleskinvulnerabletotrauma,hypermobilejoints,andrupturesinvolvingcolon,cornea,orlargearteries.Woundhealingispoor.
+Familial hypercholesterolemia is a “receptor disease” caused by loss-of-function mutations in the gene encoding the LDL receptor, which is involved in the transport and metabolism of cholesterol.
+As a consequence of receptor abnormalities there is a loss of feedback control that normally holds cholesterol synthesis in check.
+The resulting elevated levels of cholesterol induce premature atherosclerosis and greatly increase the risk of myocardial infarction.
+Familial hypercholesterolemia is among the most common of mendelian disorders; the frequency of the heterozygous condition is 1 in 500 in the general population.
+This accounts for the appearance of skin xanthomas and premature atherosclerosis.
+Familial hypercholesterolemia is an autosomal dominant disease.
+Homozygotes are much more severely affected, developing cutaneous xanthomas in childhood and often dying of myocardial infarction before the age of 20 years.
+Analysis of the cloned LDL receptor gene has shown that more than 900 different mutations can give rise to familial hypercholesterolemia.
+These can be divided into five categories.
+Class I mutations are uncommon, and they are associated with complete loss of receptor synthesis.
+With class II mutations, the most prevalent type, the receptor protein is synthesized, but its transport from the endoplasmic reticulum to the Golgi apparatus is impaired because of defects in protein folding.
+Class III mutations produce receptors that are transported to the cell surface but fail to bind LDL normally.
+Class IV mutations give rise to receptors that fail to internalize within clathrin pits after binding to LDL, whereas class V mutations encode receptors that can bind LDL and are internalized but are trapped in endosomes because dissociation of receptor and bound LDL does not occur.
+Seizures, other neurologic abnormalities, decreased pigmentation of hair and skin, and eczema often accompany the mental retardation in untreated children.
+7.7 ), a precursor of melanin, is responsible for the light color of hair and skin.
+At the molecular level, approximately 500 mutant alleles of the PAH gene have been identified, only some of which cause a severe deficiency of the enzyme.
+Infants with mutations resulting in a severe lack of PAH activity present with the classic features of PKU, whereas those with some residual activity present with milder disease or may be asymptomatic, a condition referred to as benign hyperphenylalaninemia.
+Because the numerous disease-causing alleles of the PAH gene, complicate molecular diagnosis, measurement of serum phenylalanine levels is used to differentiate benign hyperphenylalaninemia from PKU; the levels in the latter disorder typically are ≥5 times higher than normal.
+After a biochemical diagnosis is established, the specific mutation causing PKU can be determined.
+With this information, carrier testing of at-risk family members can be performed.
+Currently, enzyme replacement therapy is being tried as a method for reducing circulating phenylalanine levels in patients with classic PKU.
+The replacement enzyme, known as phenylalanine ammonia lyase (or PAL), converts excess phenylalanine to ammonia and other nontoxic metabolites.
+Although 98% of cases of hyperphenylalaninemia are attributable to mutations in PAH, approximately 2% arise from abnormalities in synthesis or recycling of the cofactor tetrahydrobiopterin (
+
+Fig.
+7.7 ).
+ClinicalfeaturesofuntreatedPKUmayincludeseverementalretardation,seizures,anddecreasedpigmentationofskin,whichcanbeavoidedbyrestrictingtheintakeofphenylalanineinthediet.
+Electron microscopy shows whorled onionskin-like configurations within lysosomes composed of layers of membranes (
+
+Fig.
+7.9B ).
+Several normal phenotypic characteristics are governed by multigenic inheritance, such as hair color, eye color, skin color, height, and intelligence.
+These characteristics (also known as quantitative trait loci [QTLs]) show a continuous variation within, as well as across, all population groups.
+Environmental influences, however, significantly modify the phenotypic expression of complex traits.
+For example, type 2 diabetes mellitus has many of the features of a complex multigenic disorder.
+It is well recognized clinically that affected persons often first exhibit clinical manifestations of this disease after weight gain.
+Thus, obesity, as well as other environmental influences, unmasks the diabetic genetic trait.
+Assigning a disease to this mode of inheritance must be done with caution.
+Such attribution depends on many factors but first on familial clustering and the exclusion of mendelian and chromosomal modes of transmission.
+The correlation with maternal age suggests http://ebooksmedicine.net
+
+Mental retardation Prominent occiput Mental retardation Micrognathia Low set ears Epicanthic folds and flat facial profile Congenital heart defects Intestinal stenosis Gap between first and second toe Umbilical hernia Hypotonia Abundant neck skin Simian crease Predisposition to leukemia TRISOMY 21: DOWN SYNDROME Incidence: 1 in 700 births Karyotypes: Trisomy 21 type: 47,XX, +21 Translocation type: 46,XX,der(14;21)(q10;q10),+21 Mosaic type: 46,XX/47,XX, +21 TRISOMY 13: PATAU SYNDROME Incidence: 1 in 15,000 births Karyotypes: Trisomy 13 type: 47,XX, +13 Translocation type: 46,XX,+13,der(13;14)(q10;q10) Mosaic type: 46,XX/47,XX, +13 TRISOMY 18: EDWARDS SYNDROME Incidence: 1 in 8000 births Karyotypes: Trisomy 18 type: 47,XX, +18 Mosaic type: 46,XX/47,XX, +18 Short neck Overlapping fingers Congenital heart defects Renal malformations Limited hip abduction Microphthalmia Polydactyly Cardiac defects Umbilical hernia Rocker-bottom feet Microcephaly and mental retardation Cleft lip and palate Renal defects Rocker-bottom feet
+
+Fig.
+7.15 Clinicalfeaturesandkaryotypesofthethreemostcommonautosomaltrisomies.
+http://ebooksmedicine.net that in most cases the meiotic nondisjunction of chromosome 21 occurs in the ovum.
+Indeed, in 95% of cases the extra chromosome is of maternal origin.
+The reason for the increased susceptibility of the ovum to nondisjunction with aging is not fully understood.
+No effect of paternal age has been found in those cases in which the extra chromosome is derived from the father.
+In about 4% of all patients with trisomy 21, the extra chromosomal material is present as a translocation of the long arm of chromosome 21 to chromosome 22 or 14.
+Such cases frequently (but not always) are familial, and the translocated chromosome is inherited from one of the parents, who typically is a carrier of a Robertsonian translocation.
+Approximately 1% of patients with trisomy 21 are mosaics, usually having a mixture of 46-and 47-chromosome cells.
+In children, most hemangiomas are located in the skin, particularly on the face and scalp, where they produce flat to elevated, irregular, red-blue masses; the flat, larger lesions are referred to as port-wine stains.
+Hemangiomas may enlarge as the child ages, but in many instances they spontaneously regress (
+
+Fig.
+7.31 ).
+The vast majority of superficial hemangiomas have no more than a cosmetic significance; rarely, they may be the manifestation of a hereditary disorder associated with disease within internal organs, such as the von Hippel-Lindau syndrome (Chapter 10).
+They may occur on the skin but, more importantly, they also are encountered in the deeper regions of the neck, axilla, mediastinum, and retroperitoneum.
+Although histologically benign, they tend to increase in size after birth and may encroach on mediastinal structures or nerve trunks in axilla.
+Teratomas may occur as benign, well-differentiated cystic lesions (mature teratomas), as lesions of indeterminate potential (immature teratomas), or as unequivocally
+
+Fig.
+As noted in
+
+Table 7.10 , the primary tumor would be classified as stage 1 or 2 but for the presence of metastases, which are limited to liver, skin, and bone marrow, without bone involvement.
+Infants with 4S tumors have an excellent prognosis with minimal therapy, and it is not uncommon for the primary or metastatic tumors to undergo spontaneous regression.
+Amplification of MYCN does not karyotypically manifest at the resident 2p23p24 site, but rather as extrachromosomal double minute chromosomes or homogeneously staining regions on http://ebooksmedicine.net
+
+Stage4Anyprimarytumorwithdisseminationtodistantlymphnodes,bone,bonemarrow,liver,skin,and/orother0.9 organs(exceptasdefinedforstage4S)0.8
+
+Stage4SLocalizedprimarytumor(asdefinedforstage1,2A,or 2B)withdisseminationlimitedtoskin,liver,and/orbonemarrow(<10%ofnucleatedcellsareconstitutedbyneoplasticcells;>10%involvementofbonemarrowis
+
+S, Special.AdaptedfromBrodeurGM,PritchardJ,BertholdF,etal:Revisionsofthe internationalneuroblastomadiagnosis,staging,andresponsetotreatment,J Clin Oncol 11:1466,1993.
+0.7 0.6 0.5 0.4 0.3 0.2 0.1
+
+Fig.
+7.34 ).
+In neonates, disseminated neuroblastomas may manifest with multiple cutaneous metastases associated with deep blue discoloration to the skin (earning the rather unfortunate moniker of “blueberry muffin baby”).
+Xenobiotics are exogenous chemicals in the environment that may be absorbed by the body through inhalation, ingestion, or skin contact (
+
+Fig.
+Pollutants contained in air, water, and soil are absorbed through the lungs, gastrointestinal (GI) tract, and skin.
+Acute poisoning byCOgenerallyisaconsequenceofaccidentalexposureorsuicideattempt.Inlight-skinnedpeople,itismarkedbyacharacteristicgeneralized cherry-red color of the skin and mucous membranes, acolorimpartedbycarboxyhemoglobin.Ifdeathoccursrapidly,morphologicchangesmaynotbepresent;withlongersurvival,thebrainmaybeslightlyedematousandexhibitpunctatehemorrhagesandhypoxia-inducedneuronalchanges.Thesechangesarenotspecific;theysimplyimplysystemichypoxia(Chapter23).InvictimswhosurviveCOpoisoning,completerecoveryispossible;however,impairmentsofmemory,vision,hearing,andspeechsometimesremain.
+As modern homes are increasingly “buttoned up” to exclude the environment, the potential for pollution of the indoor air increases.
+The most common pollutant is tobacco smoke (discussed later), but additional offenders are CO, nitrogen dioxide (already mentioned as outdoor pollutants), and asbestos (discussed in Chapter 13).
+A few comments about some other agents are presented here.
+Exogenouschemicals,knownasxenobiotics,enterthebodythroughinhalation,ingestion,andskincontact,andcaneitherbeeliminatedoraccumulateinfat,bone,brain,andothertissues.
+Xenobioticscanbeconvertedintonontoxicproductsortoxiccompoundsthroughatwo-phasereactionprocessthatinvolvesthecytochromeP-450system.
+http://ebooksmedicine.net
+
+Themostcommonairpollutantsareozone(whichincombinationwithoxidesandparticulatematterformssmog),sulfurdioxide,acidaerosols,andparticleslessthan10µmindiameter.
+COisanairpollutantandanimportantcauseofdeathfromaccidentsandsuicide;itbindshemoglobinwithhighaffinity,leadingtosystemicasphyxiationresultinginCNSdepression.
+Lead, mercury, arsenic, and cadmium, the heavy metals most commonly associated with harmful effects in human populations, are considered here.
+Arsenic salts interfere with several aspects of cellular metabolism, leading to toxicities that are most prominent in the GI tract, nervous system, skin, and heart.
+Arsenic was poison of choice of skilled practitioners in the Borgia http://ebooksmedicine.net and Medici families in Renaissance Italy.
+Today, arsenic exposure is an important health problem in many areas of the world.
+Arsenic is found naturally in soil and water and is used in wood preservatives, herbicides, and other agricultural products.
+It may be released into the environment by the mining and smelting industries.
+Arsenic is present in Chinese and Indian herbal medicine, and arsenic trioxide is a frontline treatment for acute promyelocytic leukemia (Chapter 6).
+Large concentrations of inorganic arsenic are present in ground water in countries such as Bangladesh, Chile, and China.
+Between 35 and 77 million people in Bangladesh drink water contaminated with arsenic, constituting one of the greatest environmental cancer risks yet uncovered.
+Chronic exposure to arsenic causes hyper-pigmentation and hyperkeratosis of the skin, which may be followed by the development of basal and squamous cell carcinomas (but not melanomas).
+Arsenic-induced skin tumors differ from those induced by sunlight by appearing on palms and soles, and by occurring as multiple lesions.
+The mechanisms of arsenic carcinogenesis in the skin and the lung are uncertain.
+Arsenicisnaturallyfoundinsoilandwaterandisacomponentofsomewoodpreservativesandherbicides.ExcessarsenicinterfereswithmitochondrialoxidativephosphorylationandcausestoxiceffectsintheGItract,CNS,andcardiovascularsystem;long-termexposurecausespolyneuropathy,skinlesionsandcarcinomas.
+Important organochlorines used http://ebooksmedicine.net
+
+Table 8.2 Human Diseases Associated With Occupational Exposures
+
+CardiovascularsystemHeartdiseaseCO,lead,solvents,cobalt,cadmium
+
+UrinarysystemToxicityMercury,lead,glycolethers,solventsBladdercancerNaphthylamines,4-aminobiphenyl,benzidine,rubberproducts
+
+HematopoieticsystemLeukemiaBenzene,radon,uranium
+
+SkinFolliculitisandacneiformdermatosisPolychlorinatedbiphenyls,dioxins,herbicidesCancerUltravioletradiation
+
+CNS, Centralnervoussystem;CO, carbonmonoxide;DDT, dichlorodiphenyltrichloroethane;GI,gastrointestinal.DatafromLeighJP,MarkowitzSB,FahsM,etal:OccupationalinjuryandillnessintheUnitedStates:estimatesofcosts,morbidity,andmortality,Arch Intern Med 157:1557,1997;MitchellFL:Hazardouswaste.InRomWN,editor:Environmental and occupational medicine, ed2,Boston,1992,Little,Brown,pp1275;andLeviPE:Classesoftoxicchemicals.InHodgsonE,LeviPE,editors:A textbook of modern toxicology, Stamford,CT,1997,Appleton&Lange,pp229.
+as pesticides are DDT (dichlorodiphenyltrichloroethane) and its metabolites, and agents such as lindane, aldrin, and dieldrin.
+Nonpesticide organochlorines include polychlorinated biphenyls (PCBs) and dioxin (TCDD [2,3,7,8-tetrachlorodibenzo-p-dioxin]).
+DDT was banned in the United States in 1973, but more than half of the population have detectable serum levels of p,p′DDE, a long-lasting DDT metabolite, including those born after the ban on DDT went into effect.
+Dioxins and PCBs can cause skin disorders such as folliculitis and acneiform dermatosis known as chloracne, which consists of acne, cyst formation, hyperpigmentation, and hyperkeratosis, generally around the face and behind the ears.
+The primary manifestations of the disease (yusho in Japan, yu-cheng in China) were chloracne and hyperpigmentation of the skin and nails.
+Bisphenol A (BPA) is used in the synthesis of polycarbonate food and water containers and of epoxy resins that line almost all food bottles and cans; as a result, exposure to BPA is virtually ubiquitous in humans.
+8.11 Adversereactiontominocycline,along-actingtetracyclinederiva-tive.(A)Diffuseblue-graypigmentationoftheforearm,secondarytomino-cyclineadministration.(B)Depositionofdrugmetabolite/iron/melaninpigmentparticlesinthedermis.(A and B, Courtesy of Dr.
+Petechial hemorrhages may appear in the skin and internal viscera, and bleeding from gastric ulcerations may be exaggerated.
+Both forms can be snorted, smoked after mixing with tobacco, ingested, or injected subcutaneously or intravenously.
+Cocaine produces a sense of intense euphoria and mental alertness, making it one of the most addictive of all drugs.
+Experimental animals will press a lever more than 1000 times and will forgo food and drink to obtain the drug.
+In cocaine users, although physical dependence seems not to occur, the psychologic dependence is profound.
+Heroin, along with any contaminating substances, usually is self-administered intravenously or subcutaneously.
+Effects are varied and include euphoria, hallucinations, somnolence, and sedation.
+Heroin has a wide range of adverse physical effects that can be categorized etiologically according to (1) the pharmacologic action of the agent, (2) reactions to the cutting agents or contaminants, (3) hypersensitivity reactions to the drug or its adulterants, and (4) diseases contracted through the sharing of needles.
+Some of the most important adverse effects of heroin are the following:
+
+Sudden death.
+Sudden death, usually related to overdose, is an ever-present risk, because drug purity generally is unknown and may range from 2% to 90%.
+The sites most commonly affected are the skin and subcutaneous tissue, heart valves, liver, and lungs.
+Skin lesions.
+Cutaneous lesions probably are the most frequent telltale sign of heroin addiction.
+Acute changes include abscesses, cellulitis, and ulcerations resulting from subcutaneous injections.
+The two forms most frequently encountered are amyloidosis (generally secondary to skin infections) and focal glomerulosclerosis; both induce heavy proteinuria and the nephrotic syndrome.
+Tragically, more widespread availability of prescription opiates, such as hydrocodone and oxycodone, has fueled an epidemic of opioid abuse that surpasses that associated with heroin.
+8.13
+
+MORPHOLOGYAnabrasion isawoundproducedbyscrapingorrubbingtheskinsurface,whichdamagesthesuperficiallayer.Typicalskinabrasionsremoveonlytheepidermallayer.Acontusion, orbruise,isawoundusuallyproducedbyablunttraumaandischaracterizedbydamagetoavesselandextravasationofbloodintotissues.Alaceration isatearordisruptivestretchingoftissuecausedbytheapplicationofforcebyabluntobject.Incontrastwithanincision,mostlacerationshaveintactbridgingbloodvesselsandjagged,irregularedges.Anincised wound isoneinflictedbyasharpinstrument.Thebridgingbloodvesselsaresevered.Apuncture wound istypicallycausedbyalong,narrowinstrumentandistermedpenetrating whentheinstrumentpiercesthetissueandperforating whenittraversesatissuetoalsocreateanexitwound.Gunshotwoundsarespecialformsofpuncturewoundsthatdemonstratedistinctivefeaturesimportanttotheforensicpathologist.Forexample,awoundfromabulletfiredatcloserangeleavespowderburns,whereasonefiredfrommorethan4or5feetawaydoesnot.
+http://ebooksmedicine.net
+
+Fig.
+8.13 (A)Lacerationofthescalp:Thebridgingstrandsoffibroustissuesareevident.(B)Contusionresultingfromblunttrauma.Theskinisintact,buthemorrhageofsubcutaneousvesselshasproducedextensivediscoloration.(A and B, From the teaching collection of the Department of Pathology, University of Texas Southwestern Medical School, Dallas,Texas.)
+
+Oneofthemostcommoncausesofmechanicalinjuryisvehicular accident.
+These improvements have been achieved through better understanding of the systemic effects of massive burns and the discovery of better ways to prevent wound infection and to facilitate the healing of skin surfaces.
+The clinical severity of burns depends on the following important variables:
+
+Percentage of body surface involved
+
+Whether internal injuries from the inhalation of hot and toxic fumes are present
+
+Promptness and efficacy of therapy, especially fluid and electrolyte management and prevention or control of wound infections
+
+A full-thickness burn produces total destruction of the epidermis and dermis, including the dermal appendages that harbor cells needed for epithelial regeneration.
+Both thirdand fourth-degree burns are in this category.
+In partial-thickness burns, at least the deeper portions of the dermal appendages are spared.
+Partial-thickness burns include first-degree burns (epithelial involvement only) and second-degree burns (involving both the epidermis and the superficial dermis).
+MORPHOLOGYOngrossinspection,full-thickness burns arewhiteorcharred,dry,andanesthetic(asaresultofthedestructionofnerveendings),whereaspartial-thickness burns, dependingonthedepth,arepinkormottled,blistered,andpainful.Histologicexaminationofdevitalizedtissueshowscoagulativenecrosisadjacenttovitaltissue,whichquicklyaccumulatesinflammatorycellsandmarkedexudation.
+http://ebooksmedicine.net
+
+Voltage in the household and the workplace (120 or 220 V) is high enough that with low resistance at the site of contact (as when the skin is wet), sufficient current can pass through the body to cause serious injury, including ventricular fibrillation.
+If current flow continues long enough, it generates enough heat to produce burns at the site of entry and exit as well as in internal organs.
+Melissa Upton,Department of Pathology,University of Washington,Seattle,Washington.) http://ebooksmedicine.net
+
+BRAIN • Adult – resistant SKIN • Atrophy, cancerGONADS MARROW • Granulocytopenia • Anemia • Lymphopenia
+
+Fig.
+With high
+
+Embryonic – destruction of neurons and glial cells (weeks to months)
+
+Erythema, edema (early)
+
+Dyspigmentation (weeks to months) (months to years)
+
+Interstitial fibrosis (months to years)
+
+Fibrosis of wall (late)
+
+Atrophy and fibrosis of gonads (late)
+
+Table 8.7 Estimated Threshold Doses for Acute Radiation Effects on Specific Organs 0.15 0.50
+
+Reversibleskineffects(e.g.,Skin1.0–2.0erythema)
+
+PermanentsterilityOvaries2.5–6.0
+
+TemporaryhairlossSkin3.0–5.0 3.5 5.0 http://ebooksmedicine.net dose levels and large exposure fields, severe lymphopenia may appear within hours of irradiation, along with shrinkage of the lymph nodes and spleen.
+With a loss of fat, measured skinfold thickness (which includes skin and subcutaneous tissue) is reduced.
+8.17 Childhoodmalnutrition.(A)Marasmus.Notethelossofmusclemassandsubcutaneousfat;theheadappearstobetoolargefortheemaciatedbody.(B)Kwashiorkor.Theinfantshowsgeneralizededema,seenasascitesandpuffinessoftheface,hands,andlegs.(A, From Clinic Barak, Reisebericht Kenya.)
+
+Marasmus develops when the diet is severely lacking in calories (
+
+Fig.
+8.17A ).
+In addition to muscle proteins, subcutaneous fat is also mobilized and used as fuel.
+With such losses of muscle and subcutaneous fat, the extremities are emaciated; by comparison, the head appears too large for the body.
+In further contrast with marasmus, there is relative sparing of subcutaneous fat and muscle mass.
+The modest loss of these compartments may also be masked by edema.
+Children with kwashiorkor have characteristic skin lesions with alternating zones of hyperpigmentation, desquamation, and hypopigmentation, giving a “flaky paint” appearance.
+Hair changes include loss of color or alternating bands of pale and darker color, straightening, fine texture, and loss of firm attachment to the scalp.
+Other common findings, related to decreased thyroid hormone release, include cold intolerance, bradycardia, constipation, and changes in the skin and hair.
+In addition, dehydration and electrolyte abnormalities are frequent findings.
+Body hair may be increased but usually is fine and pale (lanugo).
+Retinoids are used clinically to treat skin disorders such as severe acne and certain forms of psoriasis, and also to treat acute promyelocytic leukemia.
+As discussed in Chapter 6, all-trans-retinoic acid induces the differentiation and subsequent apoptosis of acute promyelocytic leukemia cells through its ability to bind to a PML-RARα fusion protein that characterizes this form of cancer.
+Deficiency States.
+Vitamin A deficiency occurs worldwide as a consequence of either poor nutrition or fat malabsorption.
+Hyperplasia and hyperkeratinization of the epidermis with plugging of the ducts of the adnexal glands may produce follicular or papular dermatosis.
+The major source of vitamin D for humans is its endogenous synthesis in the skin by photochemical conversion of a precursor, 7-dehydrocholesterol, powered by the energy of solar or artificial UV light.
+Irradiation of this compound forms cholecalciferol, known as vitamin D3; in the following discussion, for the sake of simplicity, the term vitamin D is used to refer to this compound.
+Under usual conditions of sun exposure, approximately 90% of the vitamin D needed is endogenously derived from 7-dehydrocholesterol present in the skin.
+However, blacks may have a lower level of vitamin D production in the skin because of melanin pigmentation (perhaps a small price to pay for protection against UV-induced cancers).
+The small remainder comes from dietary sources, such as deep-sea fish, plants, and grains.
+In plant sources, vitamin D is present in a precursor form, ergosterol, which is converted to vitamin D in the body.
+The metabolism of vitamin D can be outlined as follows (
+
+Fig.
+8.20): 1.
+Absorption of vitamin D along with other fats in the gut or synthesis from precursors in the skin 2.
+8.20
+
+The active form of vitamin D: • Stimulates intestinal absorption of calcium through upregulation of calcium transport, in enterocytes http://ebooksmedicine.net 1,25 (OH)2D Ca Ca P P
+
+Ultraviolet irradiation of 7-dehydrocholesterol in skin
+
+Vitamin D in bloodSmall intestine absorption of dietary sources
+
+Normal serum levels of Ca A (normocalcemia) and P
+
+Ca and P absorption Serum Ca and P Serum Ca x P product Poor bone mineralization 1,25 (OH)2D PTHPTH Mobilization of Ca and P ˜-1-hydroxylase Ca CaP P P P 2 7 3 6a 6b 4 5
+
+Fig.
+Kwashiorkorischaracterizedbyhypoalbuminemia,generalizededema,fattyliver,skinchanges,anddefectsinimmunity.Itiscausedbydietslowinproteinbutnormalincalories.
+Central, or visceral, obesity, in which fat accumulates in the trunk and in the abdominal cavity (in the mesentery and around viscera), is associated with a much higher risk for several diseases than is a condition of excess accumulation of fat in a diffuse distribution in subcutaneous tissue.
+The etiology of obesity is complex and incompletely understood.
+Involved are genetic, environmental, and psychologic factors.
+However, simply put, obesity is a disorder of energy balance.
+For example, herpes zoster virus, the cause of chickenpox, can enter dorsal root ganglia and establish latency at the site, with periodic reactivation at later times to cause shingles, a painful skin condition.
+Some viruses are involved in transformation of a host cell into a benign or malignant tumor (e.g., human papillomavirus [HPV]-induced benign warts and cervical carcinoma).
+9.1 Examplesofviralinclusions.(A)Cytomegalovirusinfectioninthelung.Infectedcellsshowdistinctnuclear(long arrow) andill-definedcytoplasmic(short arrows) inclusions.(B)Varicella-zostervirusinfectionintheskin.Herpessimplexvirusandvaricella-zostervirusbothcausecharacteristiccytopathologicchanges,includingfusionofepithelialcells,whichproducesmultinucleatecellswithmoldingofnucleitooneanother(long arrow), andeosinophilichaloednuclearinclusions(short arrow).
+Superficial infections involve the skin, hair, and nails.
+Infection of the skin is called tinea; thus, tinea pedis is “athlete’s foot” and tinea capitis is scalp ringworm.
+Certain fungi invade the subcutaneous tissue, causing abscesses or granulomas.
+Ectoparasites are insects (e.g., lice, bedbugs, fleas) or arachnids (e.g., mites, ticks, spiders) that cause disease by biting or by attaching to and living on or in the skin.
+Infestation of the skin by arthropods is characterized by itching and excoriations, such as pediculosis caused by lice attached to hairs, or scabies caused by mites burrowing into the stratum corneum.
+The microbiome is the diverse microbial population of bacteria, fungi, and viruses found in or on the human body (e.g., in the intestinal tract, skin, upper airway, and vagina).
+While most of these organisms do not harm the healthy host, a few cause diseases such as skin and soft-tissue infections (Staphylococcus aureus and Streptococcus pyogenes), acne (Propionibacterium acnes), and tooth decay (Streptococcus mitus).
+The microbiome has important roles in normal health and development.
+The diversity of bacteria is greatest in the oral cavity and the stool, intermediate on the skin, and least in the vagina.
+The bacterial microbiomes at various body sites are partially similar in different individuals.
+Dysbiosis refers to changes in composition of the microbiome that are associated with disease.
+Smallpox readily spreads from person to person, mainly through respiratory secretions and by direct contact with virus in skin lesions.
+Microbes can enter the host through breaches in the skin, by inhalation or ingestion, or by sexual transmission.
+The first defenses against infection are intact skin and mucosal surfaces, which provide physical barriers and produce anti-microbial substances.
+By contrast, most skin infections in healthy individuals are caused by less virulent organisms that breach the skin through damaged sites (
+
+Table 9.6
+
+The dense, keratinized outer layer of skin is a natural barrier to infection; furthermore, the low pH of the skin (less than 5.5) combined with the presence of fatty acids inhibit growth of microorganisms other than the normal bacteria and fungi.
+Included among these normal flora are potential opportunists, such as S.
+aureus and Candida albicans.
+Cutaneous infections are typically acquired by entry of microbes through breaks in the skin, including wounds
+
+Table 9.6 Routes of Microbial Infection or surgical incisions (Staphylococci), burns (Pseudomonas aeruginosa), and diabetic and pressure-related foot sores (multibacterial infections).
+Some pathogens penetrate the skin via an insect or animal bite.
+Bites by fleas, ticks, mosquitoes, mites, and lice break the skin and transmit arboviruses (causes of yellow fever and encephalitis), bacteria (plague, Lyme disease, Rocky Mountain spotted fever), protozoa (malaria, leishmaniasis), and helminths (filariasis).
+Only a few microorganisms are able to cross the skin barrier directly.
+For example, Schistosoma larvae released from freshwater snails penetrate swimmers’ skin by releasing enzymes that dissolve the extracellular matrix, traversing unbroken skin.
+Similarly, certain fungi (dermatophytes) can infect intact stratum corneum of the skin, hair, and nails.
+Most intestinal parasites enter the body by being ingested as cysts, eggs, or meat-borne larvae, but a few enter by penetrating the skin and finding their way to the intestine.
+Women have many more urinary tract infections than men because the distance between the urinary bladder and skin (i.e., the length of the urethra) is 5 cm in women, in contrast with 20 cm in men.
+The consequences of bloodborne spread of pathogens vary widely depending on the virulence of the organism,
+
+Portal of entry Infection (skin, respiratory, gastrointestinal,
+
+M.
+For example, varicella-zoster and measles viruses enter through the airways but cause rashes in the skin; polio-virus enters through the intestine but kills motor neurons to cause paralysis.
+Schistosoma mansoni parasites penetrate the skin but eventually localize in blood vessels of the portal system and mesentery, damaging the liver and intestine.
+Schistosoma hematobium also penetrates the skin, but localizes to the urinary bladder and causes cystitis.
+Skin.
+Skin flora, such as S.
+aureus and dermatophytes (fungi), are shed in the desquamated skin.
+Some sexually transmitted pathogens are transmitted from genital skin lesions, such as HSV and Treponema pallidum (causing syphilis).
+Oral secretions.
+Viruses that replicate in the salivary glands and are spread in saliva include mumps virus, CMV, and rabies virus.
+Hostdefensesagainstinfectioninclude:
+
+Skin:toughkeratinizedbarrier,lowpH,fattyacids,normalmicrobiota
+
+Respiratorysystem:alveolarmacrophagesandmucociliaryclearancebybronchialepithelium,IgA
+
+Gastrointestinalsystem:acidicgastricpH,viscousmucus,pancreaticenzymesandbile,defensins,IgA,andnormalflora
+
+Urogenitaltract:repeatedflushingandacidicenvironmentcreatedbycommensalvaginalflora
+
+Infectious agents establish infection and damage tissues by any of three mechanisms:
+
+They can contact or enter host cells and directly cause death of infected cells.
+aureus that cleave proteins known to hold keratinocytes together, causing the epidermis to detach from the deeper skin.
+A-B toxins: Toxins that alter intracellular signaling or regulatory pathways.
+9.10 Mononuclearandgranulomatousinflammation.(A)Acuteviralhepatitischaracterizedbyapredominantlylymphocyticinfiltrate.(B)Secondarysyphilisinthedermiswithperivascularlymphoplasmacyticinfiltrateandendothelialproliferation.(C)Granulomatousinflammationinresponsetotuberculosis.Notethezoneofcaseation(asterisk), whichnormallyformsthecenterofthegranuloma,withasurroundingrimofactivatedepithelioidmacrophages,someofwhichhavefusedtoformgiantcells(arrows); thisinturnissurroundedbyazoneofactivatedTlymphocytes.Thishigh-magnificationviewhighlightsthehistologicfeatures;thegranulomatousresponsetypicallytakestheformofathree-dimensionalspherewiththeoffendingorganisminthecentralarea.
+http://ebooksmedicine.net
+
+MORPHOLOGYSomevirusesreplicatewithincellsandmakeviralaggregatesthatarevisibleasinclusionbodies(e.g.,herpesvirusesoradenovirus)orinducecellstofuseandformmultinucleatedcellscalledpolykaryons (e.g.,measlesvirusorherpesviruses)(see
+
+Fig.9.1 ).Focalcelldamageintheskinmaycauseepithelialcellstobecomedetached,formingblisters.Somevirusescancauseepithelialcellstoproliferate(e.g.,venerealwartscausedbyHPVortheumbilicatedpapulesofmolluscumcontagiosumcausedbypoxviruses).Finally,virusescancontributetothedevelopmentofmalignantneoplasms(Chapter6).
+Clostridium perfringens and other organisms that secrete powerful toxins can cause such rapid and severe necrosis that tissue damage is the dominant feature.
+Inherited defects in IL-17 immunity (such as mutations in STAT3, a transcription factor needed for Th17 cell generation) are associated with chronic mucocutaneous candidiasis.
+Burns destroy skin, removing this barrier to microbes, allowing infection with pathogens such as P.
+aeruginosa.
+[A very useful review of the many methods available for laboratory detection of fungal infections.]
+
+Belkaid Y, Segre JA: Dialogue between skin microbiota and immunity, Science 346:954, 2014.
+[An excellent review of interactions between the microbiome of the skin and the immune system.]
+
+Bennett E, Dolan R, Blaser MJ: Mandell, Douglas, and Bennett’s principles and practice of infectious diseases, ed 8, Philadelphia, 2014, Elsevier Saunders.
+10.5 Hypertensivevasculardisease.(A)Hyalinearteriolosclerosis.Thearteriolarwallisthickenedwiththedepositionofamorphousproteinaceousmaterial(hyalinized),andthelumenismarkedlynarrowed.(B)Hyperplasticarteriolosclerosis(“onion-skinning”)(arrow) causingluminalobliteration(periodicacid–Schiffstain).(B, Courtesy of Helmut Rennke, MD, Brigham and Women’s Hospital, Boston, Massachusetts.) •Hyperplastic arteriolosclerosis ismoretypicalofseverehypertension.Vesselsexhibit“onionskin,”concentric,laminatedthickeningofarteriolarwallsandluminalnarrowing(see
+
+Fig.10.5B ).ThelaminationsconsistofSMCsandthickened,reduplicatedbasementmembrane.Inmalignanthypertension,thesechangesareaccompaniedbyfibrinoiddepositsandvesselwallnecrosis(necrotizing arteriolitis), whichareparticularlyprominentinthekidney.
+The clinical manifestations can be mild and self-limiting, or severe and even fatal; skin lesions are most common.
+It is always important to consider drug hypersensitivity as a cause of vasculitis, since discontinuation of the offending agent usually leads to resolution.
+Kawasaki disease typically manifests with conjunctival and oral erythema and blistering, edema of the hands and feet, erythema of the palms and soles, a desquamative rash, and cervical lymph node enlargement (hence its other name, mucocutaneous lymph node syndrome).
+The skin, mucous membranes, lungs, brain, heart, gastrointestinal tract, kidneys, and muscle all can be involved; necrotizing glomerulonephritis (seen in 90% of patients) and pulmonary capillaritis are particularly common.
+Depending on the vascular bed involved, major features include hemoptysis, hematuria, proteinuria, abdominal pain or bleeding, muscle pain or weakness, and palpable cutaneous purpura.
+C, Courtesy of Sidney Murphree, MD, Department of Pathology, University of Texas Southwestern Medical School, Dallas,Texas.)
+
+MORPHOLOGYMicroscopicpolyangiitisischaracterizedbysegmentalfibrinoidnecrosisofthemediawithfocaltransmuralnecrotizinglesions;granulomatousinflammationisabsent.Theselesionsresemblethoseofpolyarteritisnodosabutsparemedium-andlarge-sizedarteries,sothatmacroscopicinfarctsareuncommon.Insomeareas(typicallypostcapillaryvenules),onlyinfiltratingneutrophilsundergoingfragmentationareseen,givingrisetothetermleukocytoclastic vasculitis (
+
+Fig.10.26A ).Althoughimmunoglobulinsandcomplementcomponentscanbedemonstratedinearlyskinlesions,mostlesionsare“pauci-immune”(i.e.,showlittleornoantibody).
+Conversely, when widespread the disease may affect the eyes, skin, and other organs, most notably the heart; clinically, widespread GPA resembles PAN with the additional feature of respiratory involvement.
+Cutaneous involvement (with palpable purpura), gastrointestinal bleeding, and renal disease (primarily as focal and segmental glomerulosclerosis) are the major associations.
+Cytotoxicity produced by the myocardial eosinophilic infiltrates often leads to cardiomyopathy.
+The course usually is benign, but in chronic cases, atrophy of the skin, subcutaneous tissues, and muscles may occur.
+Ulceration and ischemic gangrene are rare.
+The most disabling sequelae include persistent edema in the extremity and secondary ischemic skin changes, including stasis dermatitis and ulcerations.
+Clinically, the inflamed lymphatics appear as red, painful subcutaneous streaks, usually associated with tender enlargement of draining lymph nodes (acute lymphadenitis).
+Chronic edema in turn may lead to deposition of ECM and fibrosis, producing brawny induration or a peau d’orange appearance of the overlying skin (as may occur in the skin overlying a breast carcinoma).
+Eventually, inadequate tissue perfusion may lead to skin ulceration.
+Ectasia is a generic term for any local dilation of a structure, while telangiectasia is used to describe a permanent dilation of preexisting small vessels (capillaries, venules, and arterioles, usually in the skin or mucous membranes) that forms a discrete red lesion.
+These lesions tend to grow during childhood, thicken the skin surface, and do not fade with time.
+Such lesions occurring in the distribution of the trigeminal nerve are associated with the Sturge-Weber syndrome (also called encephalotrigeminal angiomatosis).
+These lesions manifest as radial, often pulsatile arrays of dilated subcutaneous arteries or arterioles (the “legs” of the spider) about a central core (the spider’s “body”) that blanch with pressure.
+They are widely distributed over the skin and oral mucous membranes, as well as in the respiratory, gastrointestinal, and urinary tracts.
+Several histologic and clinical variants have been described:
+
+Capillary hemangiomas are the most common type; these occur in the skin, subcutaneous tissues, and mucous membranes of the oral cavities and lips, as well as in the liver, spleen, and kidneys (
+
+Fig.
+10.28A).
+Histologically, they are composed of thin-walled capillaries with scant stroma (
+
+Fig.
+10.28B
+
+Juvenile hemangiomas (so-called “strawberry hemangiomas”) of the newborn skin are extremely common (1 in 200 births) and can be multiple.
+Pyogenic granulomas are capillary hemangiomas that manifest as rapidly growing red pedunculated lesions on the skin, gingival, or oral mucosa.
+Microscopically they resemble exuberant granulation tissue.
+They bleed http://ebooksmedicine.net
+
+Fig.
+Simple (capillary) lymphangiomas are slightly elevated or sometimes pedunculated lesions up to 1 to 2 cm in diameter that occur predominantly in the head, neck, and axillary subcutaneous tissues.
+The lesions can involve the skin, bone, brain, and other organs.
+Skin lesions take the form of red papules and nodules, or rounded subcutaneous masses.
+Classic KS manifests as multiple red-purple skin plaques or nodules, usually on the distal lower extremities; these progressively increase in size and number and spread proximally.
+Although persistent, the tumors typically are asymptomatic and remain localized to the skin and subcutaneous tissue.
+It pursues an aggressive course and often involves lymph nodes, mucosa, and viscera; cutaneous lesions may be absent.
+Lesions often regress with attenuation of immunosuppression, but at the risk for organ rejection.
+AIDS-associated (epidemic) KS is an AIDS-defining illness; worldwide it represents the most common HIV-related malignancy (Chapter 5).
+Although the incidence of KS has fallen more than 80% with the advent of antiretroviral therapy, it still occurs in HIV-infected individuals with a 1000-fold higher incidence than in the general population, and afflicts 2% to 3% of the HIV-infected
+
+U.S.
+population.
+10.29 Bacillaryangiomatosis.(A)Characteristiccutaneouslesion.(B)Histologicfeaturesarethoseofacuteinflammationandcapillaryproliferation.Inset, Modifiedsilver(Warthin-Starry)staindemonstratesclustersoftangledbacilli(black).
+(A, Courtesy of Richard Johnson, MD, Beth Israel Deaconess Medical Center, Boston, Massachusetts.
+B and inset, courtesy of Scott Granter, MD, Brigham and Women’s Hospital, Boston, Massachusetts.) http://ebooksmedicine.net inflammatorycells,sometimescontaininghemosiderin.These in its course.
+Most patients eventually die of opportu lesionscanbedifficulttodistinguishfromgranulationtissue.
+It is transmitted both through sexual contact and potentially via oral secretions and cutaneous exposures (of note, the prevalence of endemic African KS is inversely related to the wearing of shoes).
+MORPHOLOGYInclassicKaposisarcoma(andsometimesinothervariants),the cutaneouslesionsprogressthroughthreestages:patch,plaque, andnodule.
+•Eventuallynodular, moreovertlyneoplastic,lesionsappear.Thesearecomposedofplump,proliferatingspindlecells,mostlylocatedinthedermisorsubcutaneoustissues(
+
+Fig.
+10.30B ),oftenwithinterspersedslitlikespaces.ThespindlecellsexpressbothECandSMCmarkers.Hemorrhageandhemosiderindepositionaremorepronounced,andmitoticfiguresarecommon.Thenodularstageoftenisaccompaniedbynodalandvisceralinvolvement,particularlyintheAfricanandAIDS-associatedvariants.
+The course of disease varies widely according to the clinical setting.
+10.30 Kaposisarcoma.(A)Characteristiccoalescentcutaneousred-purplemaculesandplaques.(B)Histologicviewofthenodularstage,demonstratingsheetsofplump,proliferatingspindlecellsandslitlikevascularspaces.(Courtesy of Christopher D.M.
+Older adults are more commonly affected, without gender predilection; lesions can occur at any site, but most often involve the skin, soft tissue, breast, and liver.
+Clinically, angiosarcomas are aggressive tumors that invade locally and metastasize.
+MORPHOLOGYIntheskin,angiosarcomasbeginassmall,sharplydemarcated,asymptomaticrednodules.Moreadvancedlesionsarelarge,fleshyred-tantogray-whitemasses(
+
+Fig.10.31A )withmarginsthatblendimperceptiblywithsurroundingstructures.Necrosisandhemorrhagearecommon.
+[An excellent overview of the inflammatory pathways that influence the outcomes of percutaneous vessel interventions.]
+
+Jaffe R, Strauss B: Late and very late thrombosis of drug-eluting stents: evolving concepts and perspectives, J Am Coll Cardiol 50:119, 2007.
+Subcutaneous Tissues.
+Edemaofdependentportionsofthebody,especiallythefeetandlowerlegs,isahallmarkofright-sidedCHF.Inchronicallybedriddenpatients,theedemamaybeprimarilypresacral.
+With right-to-left shunt, a dusky blueness of the skin (cyanosis) results because the pulmonary circulation is bypassed and poorly oxygenated blood collected from the venous system enters the systemic arterial circulation.
+Rheumatic fever is an acute, immunologically mediated, multisystem inflammatory disease that occurs after group A β-hemolytic streptococcal infections (usually pharyngitis, but also occasionally infections at other sites, such as skin).
+The diagnosis of acute rheumatic fever is made based on serologic evidence of previous streptococcal infection in conjunction with two or more of the Jones criteria: (1) carditis; (2) migratory polyarthritis of large joints; (3) subcutaneous nodules; (4) erythematous annular rash (erythema marginatum) in the skin; and (5) Sydenham chorea, a neurologic disorder characterized by involuntary purposeless, rapid movements (also called St.
+Vitus dance).
+Minor criteria such as fever, arthralgias, EKG changes, or elevated acute phase reactants also can help support the diagnosis.
+aureus (common to skin) can attack healthy as well as deformed valves and is responsible for 10% to 20% of cases overall; it also is the major offender in infections occurring in intravenous drug abusers.
+Additional bacterial agents include enterococci and the so-called “HACEK group” (Haemophilus, Actinobacillus, Cardiobacterium, Eikenella, and Kingella), all commensal in the oral cavity.
+More rarely, gram-negative bacilli and fungi are involved.
+Vascular congestion, thrombosis, and infarction canaffectanyorgan,includingthebones,liver,kidney,retina,brain,lung,andskin.Thebonemarrowisparticularlypronetoischemiabecauseofitssluggishbloodflowandhighrateofmetabolism.Priapism,anotherfrequentproblem,canleadtopenilefibrosisanderectiledysfunction.Aswiththeotherhemolyticanemias,hemosiderosis andpigment gallstones arecommon.
+Clinical Features.
+From its onset, the disease runs an unremitting course punctuated by sudden crises.
+Homozygous sickle cell disease usually is asymptomatic until 6 months of age when the shift from HbF to HbS is complete.
+The anemia is moderate to severe; most patients have hematocrits of 18% to 30% (normal range, 38%–48%).
+The http://ebooksmedicine.net
+
+Oxygenation Additional cycles of deoxygenation Ca2+ K+, H2O Irreversibly sickled cell Cell with dehydration and membrane damage Extensive membrane damage Deoxygenation, prolonged transit times Reversibly
+
+Fig.
+12.4 Pathophysiologyofsicklecelldisease.
+chronic hemolysis is associated with hyperbilirubinemia and compensatory reticulocytosis.
+Much more serious are vasoocclusive crises, which are characteristically associated with pain and often lead to tissue damage and significant morbidity and mortality.
+Iron is lost at a rate of 1 to 2 mg/day through the shedding of mucosal and skin epithelial cells, and this loss must be balanced by the absorption of dietary iron, which is tightly regulated (described later).
+The normal daily Western diet contains 10 to 20 mg of iron.
+Most is found in heme within meat and poultry, with the remainder present as inorganic iron in vegetables.
+About 20% of heme and 1% to 2% of nonheme iron are absorbable; hence, the average Western diet contains sufficient iron to balance fixed daily losses.
+Such “leukemoid reactions” must be distinguished
+
+Table 12.6 Causes of Leukocytosis
+
+Acutebacterialinfections(especiallythosecausedbypyogenicorganisms);sterileinflammationcausedby,e.g.,tissuenecrosis(myocardialinfarction,burns)
+
+Allergicdisorderssuchasasthma,hayfever,allergicskindiseases(e.g.,pemphigus,dermatitisherpetiformis);parasiticinfestations;drugreactions;certainmalignancies(e.g.,Hodgkinlymphomaandsomenon-Hodgkinlymphomas);collagen-vasculardisordersandsomevasculitides;atheroembolicdisease(transient)
+
+Rare,oftenindicativeofamyeloproliferativeneoplasm(e.g.,chronicmyeloidleukemia)
+
+Chronicinfections(e.g.,tuberculosis),bacterialendocarditis,rickettsiosis,andmalaria;collagenvasculardiseases(e.g.,systemiclupuserythematosus);andinflammatoryboweldiseases(e.g.,ulcerativecolitis)
+
+Accompaniesmonocytosisinmanydisordersassociatedwithchronicimmunologicstimulation(e.g.,tuberculosis,brucellosis);viralinfections(e.g.,hepatitisA,cytomegalovirus,Epstein-Barrvirus);Bordetella pertussis infection from true white cell malignancies.
+http://ebooksmedicine.net
+
+Affectednodesaretenderandmaybecomefluctuantifabscessformationisextensive.Theoverlyingskinisfrequentlyredandmaydevelopdrainingsinuses.Withcontroloftheinfectionthelymphnodesmayreverttoanormal“resting”appearanceor,ifdamaged,undergoscarring.
+An inflammatory nodule, vesicle, or eschar is sometimes visible at the site of the skin injury.
+These tumors of neoplastic CD4+ T cells home to the skin; as a result, they often are referred to as cutaneous T cell lymphoma.
+Mycosis fungoides usually manifests as a nonspecific erythrodermic rash that progresses with time to a plaque phase and then to a tumor phase.
+Histologically, neoplastic T cells, often with a cerebriform appearance produced by marked infolding of the nuclear membranes, infiltrate the epidermis and upper dermis.
+Adult T cell leukemia/lymphoma commonly is associated with skin lesions, lymphadenopathy, hepatosplenomegaly, hypercalcemia, and variable lymphocytosis.
+In addition to CD4, the leukemic cells express high levels of CD25, the IL-2 receptor α chain.
+In most cases the tumor is very aggressive and responds poorly to treatment.
+The median survival time is about 8 months.
+Most patients present within weeks or a few months of the onset of symptoms with complaints related to anemia, neutropenia, and thrombocytopenia, most notably fatigue, fever, and spontaneous mucosal and cutaneous bleeding.
+Cutaneous petechiae and ecchymoses, serosal hemorrhages into the linings of the body cavities and viscera, and mucosal hemorrhages into the gingivae and urinary tract are common.
+Procoagulants and fibrinolytic factors released by leukemic cells, especially in AML with the t(15;17), exacerbate the bleeding tendency.
+Signs and symptoms related to the involvement of soft tissues are usually less striking in AML than in ALL, but tumors with monocytic differentiation often infiltrate the skin (leukemia cutis) and the gingiva.
+As described in Chapter 5, Langerhans cells are immature dendritic cells found in the epidermis; similar cells are found in many other organs, and they function to capture antigens and display them to T cells.
+Langerhans cell proliferations take on different clinical forms, but all are believed to be variations of the same basic disorder.
+It typically manifests with multifocal cutaneous lesions that grossly resemble seborrheic skin eruptions and are composed of Langerhans cells.
+It is characterized by expanding accumulations of Langerhans cells, usually within the medullary cavities of bones or less commonly in the skin, lungs, or stomach.
+Bleeding that results purely from vascular fragility is characterized by the “spontaneous” appearance of petechiae and ecchymoses in the skin and mucous membranes (probably resulting from minor trauma).
+In most instances laboratory tests of coagulation are normal.
+Bleeding also can be triggered by systemic conditions that inflame or damage endothelial cells.
+12.30 Pathophysiologyofdisseminatedintravascularcoagulation.Massive tissue destruction Activation of plasmin Microangiopathic hemolytic anemia Proteolysis of clotting factors Fibrin split products Inhibition of thrombin, platelet aggregation, and fibrin polymerization Endothelial injury Platelet aggregation Consumption of clotting factors and platelets Sepsis Fibrinolysis Bleeding Ischemic tissue damage Vascular occlusion Widespread microvascular thrombosis
+
+Table 12.12 Major Disorders Associated With Disseminated Intravascular Coagulation
+
+Carcinomasofpancreas,prostate,lung,andstomachAcutepromyelocyticleukemia
+
+Acuteintravascularhemolysis,snakebite,gianthemangioma,shock,heatstroke,vasculitis,aorticaneurysm,liverdisease
+
+Release of tissue factor
+
+MORPHOLOGYInDIC,microthrombi aremostoftenfoundinthearteriolesandcapillariesofthekidneys,adrenals,brain,andheart,butnoorganisspared.Theglomerulicontainsmallfibrinthrombi.Thesemaybeassociatedwithonlyasubtle,reactiveswellingoftheendothelialcellsorvaryingdegreesoffocalglomerulitis.Themicrovascularocclusionsgiverisetosmallinfarctsintherenalcortex.Inseverecasestheischemiacandestroytheentirecortexandcausebilateralrenalcorticalnecrosis.InvolvementoftheadrenalglandscanproducetheWaterhouse-Friderichsen syndrome (Chapter20).Microinfarctsalsoarecommonlyencounteredinthebrainandareoftensurroundedbymicroscopicorgrossfociofhemorrhage.Thesecangiverisetobizarreneurologicsigns.Similarchangesareseenintheheartandoftenintheanteriorpituitary.DICmaycontributetothedevelopmentofSheehan postpartum pituitary necrosis (Chapter19).ThebleedingtendencyassociatedwithDICismanifestednotonlybylarger-than-expectedhemorrhagesnearfociofinfarctionbutalsobydiffusepetechiaeandecchymosesontheskin,serosalliningsofthebodycavities,epicardium,endocardium,lungs,andmucosalliningoftheurinarytract.
+As might be imagined, depending on the balance between clotting and bleeding tendencies, the range of possible clinical manifestations is enormous.
+In general, acute DIC (e.g., that associated with obstetric complications) is dominated by bleeding, whereas chronic DIC (e.g., as occurs in those with cancer) tends to manifest with signs and symptoms related to thrombosis.
+The abnormal clotting usually is confined to the microcirculation, but large vessels are involved on occasion.
+Most often, the onset of DIC is announced by prolonged and copious postpartum bleeding or the presence of petechiae and ecchymoses on the skin.
+Most bleeding occurs from small, superficial blood vessels and produces petechiae or large ecchymoses in the skin, the mucous membranes of the gastrointestinal and urinary tracts, and other sites.
+• Mediastinal (interstitial) emphysema is caused by entry of air into the interstitium of the lung, from where it may track to the mediastinum and sometimes the subcutaneous tissue.
+It may occur spontaneously if a sudden increase in intraalveolar pressure (as with vomiting or violent coughing) produces alveolar rupture, which allows air to dissect into the interstitium.
+Sometimes it develops in children with whooping cough.
+It may also occur in patients on respirators who have partial bronchiolar obstruction or in individuals with a perforating injury (e.g., a fractured rib).
+When the interstitial air gets into the subcutaneous tissue, the patient may literally blow up like a balloon, with marked swelling of the head and neck and crackling crepitation over the chest (subcutaneous emphysema).
+In most instances the air is resorbed spontaneously after the site of entry seals.
+Emphysemaisachronicobstructiveairwaydiseasecharacterizedbyenlargementofairspacesdistaltoterminalbronchioles.
+Subtypesincludecentriacinar(mostcommon:smoking-related),panacinar(seeninα1-anti-trypsindeficiency),distalacinar,andirregular.
+Smokingandinhaledpollutantscauseongoingaccumulationofinflammatorycells,whicharethesourceofproteasessuchaselastasesthatirreversiblydamagealveolarwalls.
+A skin test with the offending antigen results in an immediate wheal-and-flare reaction.
+Patients with nonatopic forms of asthma do not have evidence of allergen sensitization, and skin test results usually are negative.
+A positive family history of asthma is less common.
+http://ebooksmedicine.net
+
+Primary ciliary dyskinesia (also called the immotile cilia syndrome).
+This is a rare autosomal recessive disorder that is frequently associated with bronchiectasis and with sterility in males.
+Eye and skin involvement each occurs in about 25% of cases, and either may occasionally be the presenting feature of the disease.
+Sarcoidosis occurs throughout the world, affecting both genders and all races and age groups.
+These immunologic “clues” include the following:
+
+Intraalveolar and interstitial accumulation of CD4+ TH1 cells, with peripheral T cell cytopenia
+
+Oligoclonal expansion of CD4+ TH1 T cells within the lung as determined by analysis of T cell receptor rearrangements
+
+Increases in TH1 cytokines such as IL-2 and IFN-γ, resulting in T cell proliferation and macrophage activation, respectively
+
+Increases in several cytokines in the local environment (IL-8, TNF, macrophage inflammatory protein-1α) that favor recruitment of additional T cells and monocytes and contribute to the formation of granulomas
+
+Anergy to common skin test antigens such as Candida or purified protein derivative (PPD)
+
+Familial and racial clustering of cases, suggesting the involvement of genetic factors
+
+After lung transplantation, sarcoidosis recurs in the new lungs in at least one-third of patients, but without any effect on survival.
+Skin lesions areencounteredinapproximately25%ofpatients.Erythema nodosum, thehallmarkofacutesarcoidosis,consistsofraised,red,tendernodulesontheanterioraspectsofthelegs.Sarcoidalgranulomasareuncommonintheselesions.Bycontrast,discretepainlesssubcutaneousnodulescanalsooccurinsarcoidosis,andtheseusuallyrevealabundantnoncaseatinggranulomas.
+In others, peripheral lymphadenopathy, cutaneous lesions, eye involvement, splenomegaly, or hepatomegaly may be presenting manifestations.
+Clinicalmanifestationsincludelymphnodeenlargement,eyeinvolvement(siccasyndrome[dryeyes],iritis,oriridocyclitis),skinlesions(erythemanodosum,painlesssubcutaneousnodules),andvisceralinvolvement(liver,skin,bonemarrow).Lunginvolvementoccursin90%ofcases,withformationofgranulomasandinterstitialfibrosis.
+About 2 to 4 weeks after the infection has begun, intracutaneous injection of 0.1 mL of sterile purified protein derivative (PPD) induces a visible and palpable induration (at least 5 mm in diameter) that peaks in 48 to 72 hours.
+Sometimes, more PPD is required to elicit the reaction, and unfortunately, in some responders, the standard dose may produce a large, necrotizing lesion.
+A positive tuberculin skin test result signifies cell-mediated hypersensitivity to tubercular antigens, but does not differentiate between infection and disease.
+A well-recognized limitation of this test is that false-negative reactions (or skin test anergy) may be produced by certain viral infections, sarcoidosis, malnutrition, Hodgkin lymphoma, immunosuppression, and (notably) overwhelming active tuberculous disease.
+The development of resistance to the organism is accompanied by conversion to a positive result on tuberculin skin testing.
+Cells and bacteria are not drawn to scale.
+IFN-γ, Interferon γ; iNOS, inducible nitric oxide synthase; MHC, major histocompatibility complex; MTb, Mycobacterium tuberculosis; TNF, tumor necrosis factor.
+Initialexposuretomycobacteriaresultsindevelopmentofacellularimmuneresponsethatconfersresistanceandleadstohypersensitivity(asdeterminedbyapositiveresultonthetuberculinskintest).
+Cutaneous infections with disseminated Blastomyces organisms frequently induce striking epithelial hyperplasia, which may be mistaken for squamous cell carcinoma.
+http://ebooksmedicine.net
+
+Fig.
+Candidiasis can involve the mucous membranes, skin, and deep organs (invasive candidiasis).
+Skin infection can manifest in many different forms, including infection of the nail (onychomycosis), nail folds (paronychia), hair follicles (folliculitis), moist, intertriginous skin such as armpits or webs of the fingers and toes (intertrigo), and penile skin (balanitis).
+Diaper rash is a cutaneous candidal infection seen in the perineum of infants, in the region of contact with wet diapers.
+Chronic mucocutaneous candidiasis is a chronic refractory disease afflicting the mucous membranes, skin, hair, and nails; it is associated with a variety of underlying T cell defects.
+In most cases, the initial infection is localized to the pharynx or skin.
+In contrast with IgA nephropathy, which is confined to the kidney, Henoch-Schönlein purpura is a systemic syndrome also involving the skin (purpuric rash), gastrointestinal tract (abdominal pain), and joints (arthritis).
+In other cases, the nature of the inflammatory infiltrate and the presence of positive skin tests to drugs suggest a T cell–mediated (type IV) hypersensitivity reaction.
+Themicroscopicchangesreflectthepathogeneticeventsdiscussedearlier.Damagetothesmallvesselsismanifestedasfibrinoid necrosis ofthearterioles(
+
+Fig.14.19A ).Thevesselwallsshowahomogeneous,granulareosinophilicappearancemaskingunderlyingdetail.Intheinterlobulararteriesandlargerarterioles,proliferationofintimalcellsafteracuteinjuryproducesanonion-skin appearance(see
+
+Fig.14.19B ).Thisnameisderivedfromtheconcentricarrangementofcellswhoseoriginisbelievedtobeintimalsmoothmuscle,althoughthisissuehasnotbeenfinallysettled.Thislesion,calledhyperplastic arteriolosclerosis, causesmarkednarrowingofarteriolesandsmallarteries,tothepointoftotalobliteration.Necrosisalsomayinvolveglomeruli,withmicrothrombiwithintheglomeruliaswellasnecroticarterioles.Similarlesionsareseeninindividualswithacutethromboticmicroangiopathies(discussedlater),andinpatientswithsclerodermainrenalcrisis.
+14.19 Malignanthypertension.(A)Fibrinoidnecrosisofafferentarteriole(periodicacid–Schiffstain).(B)Hyperplasticarteriolosclerosis(onion-skinlesion).(Courtesy of Dr.
+H.
+The esophagus may also be involved in desquamative skin diseases such as bullous pemphigoid and epidermolysis bullosa and, rarely, Crohn disease.
+For example, the carcinoid syndrome is caused by vasoactive substances secreted by the tumor that cause cutaneous flushing, sweating, bronchospasm, colicky abdominal pain, diarrhea, and right-sided cardiac valvular fibrosis.
+A variety of endocrine and skin disturbances may also occur.
+A characteristic pruritic, blistering skin lesion, dermatitis herpetiformis, is also present in as many as 10% of patients, and the incidence of lymphocytic gastritis and lymphocytic colitis is increased as well.
+The larvae of Strongyloides live in fecally contaminated ground soil and can penetrate unbroken skin.
+Infection is initiated by larval penetration through the skin.
+15.29C ).Granulomasalsomaybefoundinmesentericlymphnodes.Cutaneousgranulomasformnodulesthatarereferredto(misleadingly)asmetastatic Crohn disease.The absence of granulomas does not preclude a diagnosis of Crohn disease.
+http://ebooksmedicine.net
+
+Fig.
+Fistulas develop between loops of bowel and may also involve the urinary bladder, vagina, and abdominal or perianal skin.
+Perforations and peritoneal abscesses can also occur.
+Extraintestinal manifestations of Crohn disease include uveitis, migratory polyarthritis, sacroiliitis, ankylosing spondylitis, erythema nodosum, and clubbing of the fingertips, any of which may develop before intestinal disease is recognized.
+Pericholangitis and primary sclerosing cholangitis may occur in Crohn disease but are more common in ulcerative colitis.
+SomeextraintestinalmanifestationsofulcerativecolitisoverlapwiththoseofCrohndisease,includingmigratorypolyarthritis,sacroiliitis,ankylosingspondylitis,uveitis,skinlesions,pericholangitis,andprimarysclerosingcholangitis.
+Peutz-Jeghers syndrome is a rare autosomal dominant disorder defined by the presence of multiple gastrointestinal hamartomatous polyps and mucocutaneous hyperpigmentation that carries an increased risk for http://ebooksmedicine.net
+
+TuberoussclerosisInfancytoTSC1,TSC2 Hamartomatouspolyps(rectal)Facialangiofibroma,corticaladulthood tubers,renalangiomyolipoma development of several malignancies, including cancers of the colon, pancreas, breast, lung, ovaries, uterus, and testes, as well as other unusual neoplasms.
+Germ line loss-of-function mutations in the LKB1/STK11 gene are present in approximately half of the patients with the familial form of Peutz-Jeghers syndrome, as well as a subset of patients with the sporadic form.
+LKB1/STK11 encodes a tumor suppressive protein kinase that regulates cellular metabolism, yet another example of links between alterned metabolism, abnormal cell growth, and cancer risk.
+small bowel, hepatobiliary tract, and skin.
+Manifestations of acute liver failure include the following: • Jaundice and icterus (yellow discoloration of the skin and sclera, respectively) due to retention of bilirubin, and cholestasis due to systemic retention of not only bilirubin but also other solutes eliminated in bile.
+http://ebooksmedicine.net
+
+Fig.
+However, there are some significant additional features:
+
+Chronic severe jaundice can lead to pruritus (itching), the intensity of which may be so profound that patients scratch their skin raw and risk repeated bouts of potentially life-threatening infection.
+Hyperestrogenemia due to impaired estrogen metabolism in male patients with chronic liver failure can give rise to palmar erythema (a reflection of local vasodilatation) and spider angiomas of the skin.
+Spread among children usually occurs through minor breaks in the skin or mucous membranes following physical contact with infected individuals.
+In low-prevalence areas, unprotected sex and intravenous drug abuse (sharing of needles and syringes) are the chief modes of spread.
+Occasionally, in cases of HBV and HCV, immune complex disease develops that results in vasculitis (subcutaneous or visceral, Chapter 10) and glomerulonephritis (Chapter 14).
+Cryoglobulinemia is found in about 35% of individuals with chronic hepatitis C.
+The Carrier State.
+Fully developed cases exhibit (1) micronodular cirrhosis; (2) diabetes mellitus (up to 80% of patients); and (3) abnormal skin pigmentation (up to 80% of patients).
+Because there is no regulated iron excretion from the body, the total body content of iron is tightly regulated by intestinal absorption.
+MORPHOLOGYThemorphologicchangesinseverehemochromatosisarecharacterizedprincipallyby(1)tissue deposition of hemosiderin inthefollowingorgans(indecreasingorderofseverity):liver,pancreas,myocardium,pituitarygland,adrenalgland,thyroidandparathyroidglands,joints,andskin;(2)cirrhosis;and(3)pancreatic fibrosis.Intheliver,ironbecomesevidentfirstasgolden-yellowhemosideringranulesinthecytoplasmofperiportalhepatocytes,whichcanbehistochemicallystainedwithPrussianblue(
+
+Fig.16.20 ).Withincreasingironload,thereisprogressivedepositionintherestofthelobule,thebileductepithelium,andKupffercells.Atthisstage,thelivertypicallyisslightlyenlargedandchocolatebrown.Fibrousseptadevelopslowly,linkingportaltractstoeachotherandleadingultimatelytocirrhosis inanintenselypigmented(verydarkbrowntoblack)liver.
+Thepancreas alsobecomespigmented,acquiresdiffuseinterstitialfibrosis,andmayshowparenchymalatrophy.Hemosiderinisfoundintheacinarandtheisletcellsandsometimesintheinterstitialfibrousstroma.Theheart oftenisenlarged,withhemosideringranuleswithinthemyocardialfibers.Thepigmentationmayinduceastrikingbrowncolorationofthemyocardium.Adelicateinterstitialfibrosismayappear.Althoughskin pigmentation ispartiallyattributabletohemosiderindepositionindermalmacrophagesandfibroblasts,mostofthecolorationresultsfromincreasedepidermalmelaninproduction.Thecombinationofthesepigmentsrenderstheskinslate-gray.Withhemosiderindepositioninthejointsynoviallinings,anacutesynovitismaydevelop.Thereisalsoexcessivedepositionofcalciumpyrophosphate,whichdamagesthearticularcartilageandsometimesproducesdisablingpolyarthritis,referredtoaspseudogout.
+Withtheonsetofcirrhosis,thetestesmaybecomeatrophic.
+The principal manifestations include hepatomegaly, abdominal pain, skin pigmentation (particularly in sun-exposed areas), deranged glucose homeostasis or frank diabetes mellitus due to destruction of pancreatic islets, cardiac dysfunction (arrhythmias, cardiomyopathy), and atypical arthritis.
+In some patients, the presenting complaint is hypogonadism (e.g., amenorrhea in the female, impotence and loss of libido in the male).
+Patients may have jaundice, pruritus, skin xanthomas (focal accumulation of cholesterol), or symptoms related to intestinal malabsorption, including nutritional deficiencies of the fat-soluble vitamins A, D, or K.
+A characteristic laboratory finding is elevated serum alkaline phosphatase and γ-glutamyl transpeptidase (GGT), enzymes that are present on the apical membranes of hepatocytes and cholangiocytes.
+With time, even with treatment, secondary features may emerge, including skin hyperpigmentation, xanthelasmas, steatorrhea, and vitamin D malabsorption–related osteomalacia and/or osteoporosis.
+MORPHOLOGYMorphologicchangesdifferbetweenlargeducts(intrahepaticandextrahepatic)andsmallerintrahepaticducts.Large duct inflammation resemblesthatseeninulcerativecolitis,takingtheformofneutrophilsinfiltratingintotheepitheliumsuperimposedonachronicinflammatorybackground.Inflamedareasdevelopstricturesasscarringnarrowsthelumen.Thesmaller ducts, however,oftenhavelittleinflammationandshowastrikingcircumferential,“onion skin” fibrosis aroundanatrophicductlumen(
+
+Fig.16.29 ),whicheventuallyisobliterated,leavinga“tombstone”scar.Becausethelikelihoodofsamplingsmall-ductlesionsonarandomneedlebiopsyissmall,diagnosisdependsonradiologicimagingoftheextrahepaticandlargeintrahepaticducts.Asthediseaseprogresses,theliverbecomesmarkedlycholestatic,culminatingincirrhosis.Biliaryintraepithelialneoplasiaoftenappearinthesettingofchronicinflammationandcholangiocarcinomadevelopsinupto7%ofpatients,usuallywithafataloutcome.
+Patients may come to attention only because of persistent elevation of serum alkaline phosphatase, particularly in those with ulcerative colitis who are being routinely screened.
+Alternatively, progressive fatigue, pruritus, and jaundice may develop.
+Acute bouts of ascending cholangitis may also signal the presence or progression of PSC.
+16.29 Primarysclerosingcholangitis.Abileductundergoingdegenera-tionisentrappedinadense,“onion-skin”concentricscar.
+Inmoresevereforms,suchasacute necrotizing pancreatitis,thedamagealsoinvolvesacinarandductalcells,theislets ofLangerhans,andbloodvessels.Macroscopically,thepancreas exhibits red-blackhemorrhagic areasinterspersedwith foci of yellow-white,chalkyfat necrosis(
+
+Fig.17.2B ).Fatnecrosisalso canoccurinextrapancreaticfat,includingtheomentumandbowel mesentery,andevenoutsidetheabdominalcavity(e.g.,insubcutaneousfat).Inmostcases,theperitoneumcontainsaserous, slightlyturbid,brown-tingedfluidwithglobulesoffat(derivedfrom enzymaticallydigestedadiposetissue).Inthemostsevereform, hemorrhagic pancreatitis, extensive parenchymal necrosis isaccompaniedbydiffusehemorrhagewithinthesubstanceof thegland.
+Abdominal pain is the cardinal manifestation of acute pancreatitis.Its severity varies from mild and uncomfortable to severe and incapacitating.
+Histologic examination reveals dysplastic cells throughout the epidermis with no invasion of the underlying stroma (
+
+Fig.
+18.1 ).
+It gives rise to invasive squamous cell carcinoma in approximately 10% of patients.
+SCROTUM,TESTIS,ANDEPIDIDYMIS
+
+Several inflammatory processes may affect the skin of the scrotum, including local fungal infections and systemic dermatoses, such as psoriasis (Chapter 24).
+Neoplasms of the scrotal sac are unusual.
+Squamous cell carcinoma, the most common of these, is of historical interest in that it represents the first human malignancy associated with environmental exposures, dating from Sir Percival Pott’s observation of a high incidence of the disease in chimney sweeps.
+The subsequent edict by the Chimney Sweeps Guild that its members must bathe daily remains one of the most successful public health measures for cancer prevention.
+Several disorders unrelated to the testes and epididymis may present as scrotal enlargement.
+Hydrocele, the most common cause of scrotal swelling, is caused by an accumulation of serous fluid within the tunica vaginalis.
+Biopsy of a testicular neoplasm is associated with a risk for tumor spillage, which would necessitate excision of the scrotal skin in addition to orchiectomy.
+Consequently, the standard management of a solid testicular mass is radical orchiectomy, based on the presumption of malignancy.
+Some tumors, especially nonseminomatous germ cell neoplasms, may have metastasized widely by the time of diagnosis in the absence of a palpable testicular lesion.
+Seminomas and nonseminomatous tumors differ in their behavior and clinical course.
+The usual source of infection is contact with a cutaneous or mucosal lesion in a sexual partner in the early (primary or secondary) stages of syphilis.
+The organism is transmitted from such lesions during sexual activity through minute breaks in the skin or mucous membranes of the uninfected partner.
+The manifestations of secondary syphilis, discussed in greater detail later, include generalized lymphadenopathy and mucocutaneous lesions.
+The mucocutaneous lesions of both primary and secondary syphilis are teeming with spirochetes and are highly infectious.
+Spirochetes are much more difficult to demonstrate during the later http://ebooksmedicine.net
+
+Neurosyphilis: Meningovascular Tabes dorsalis General paresis
+
+Aortitis: Aneurysms Aortic regurgitation Gummas: Hepar lobatum Skin, bone, others
+
+Infantile:
+
+Childhood: Hutchinson teeth Eighth nerve deafness
+
+Fig.
+18.19 Proteanmanifestationsofsyphilis.
+stages of disease, and patients are accordingly much less likely to be infectious than are those in the primary or secondary stages of disease.
+T.
+characteristiclesions.Thechancre ofprimarysyphilisistypically induratedandhasbeenreferredtoasahardchancre, to distinguishitfromthesoftchancreofchancroidcausedbyHaemophilus ducreyi (discussedlater).Theprimarychancreinmalesusuallyisontheglans,corona,orperianalregion.Infemales,multiplechancresmaybepresent,usuallyonthelabiaorvaginaaswellastheperianalregion.Thechancrebeginsasasmall,painless,firmpapule2to4weeksaftersexualexposure,whichgraduallyenlargestoproduceapainlessulcerwithwell-defined,induratedmarginsanda“clean,”moistbase(
+
+Fig.18.20 ).Regionallymphnodesoftenareslightlyenlargedandfirm.Microscopicexaminationoftheulcerrevealsthetypicallymphocyticandplasmacyticinflammatoryinfiltrateandendarteritis.Spirochetesarereadilydemonstrableinhistologicsectionsofearlylesionswiththeuseofstandardsilverstains(e.g.,Warthin-Starrystains)orimmunohistochemicalstainsspecificforspirochetes.Withinapproximately2monthsofresolutionofthechancre,thelesionsofsecondarysyphilisappear.Themanifestationsofsecondarysyphilisarevariedbuttypicallyincludeacombinationofgeneralizedlymphnodeenlargementandavarietyofmucocutaneous lesions.
+Skinlesionsusuallyaresymmetricallydistributed;maybemaculopapular,scaly,orpustular;andcharacteristicallyinvolvethepalms of the hands and soles of the feet.
+Inmoistskinareas,suchastheanogenitalregion,innerthighs,andaxillae,broad-based,elevatedlesionstermedcondylomata lata mayappear(nottobeconfusedwithcondylomaacuminatacausedbyHPV)(Chapters18and23).Superficialmucosallesionsresemblingcondylomatalatacanoccuranywherebutareparticularlycommonintheoralcavityandpharynxandontheexternalgenitalia.Histologicexaminationofmucocutaneouslesionsduringthesecondaryphaseofthediseaserevealsthecharacteristicproliferativeendarteritisand,withspecialstainsorimmunohistochemistry,spirochetes,whichareoftenabundant.Lymphadenopathyismostcommonintheneckandinguinalareas.Histologicexaminationofenlargednodesdemonstrateshyperplasiaofgerminalcentersaccompaniedbyincreasednumbersofplasmacellsor,lesscommonly,granulomasorneutrophils.Lesscommonmanifestationsofsecondarysyphilisincludehepatitis,renaldisease,eyedisease(iritis),andgastrointestinalabnormalities.
+Fig.
+18.20 (A)Syphiliticchancreofthescrotum.Suchlesionstypicallyarepainlessdespitethepresenceofulceration,andtheyhealspontaneously.(B)Histologicfeaturesofthechancreincludeadiffuseplasmacellinfiltratebeneathsquamousepitheliumofskin.
+Onmicroscopicexamination,thegummacontainsacentralzoneofcoagulativenecrosissurroundedbydensefibroustissuecontainingamixedinflammatoryinfiltratecomposedoflymphocytes,plasmacells,activatedmacrophages(epithelioidcells),andoccasionalgiantcells,featuresthatsuggestadelayedhypersensitivityreaction.Gummasoccurmostcommonlyinbone,skin,andthemucousmembranesoftheupperairwayandmouth,butanyorganmaybeaffected.Spirochetesareonlyrarelydemonstrable.Oncecommon,gummashavebecomeexceedinglyrarethankstoeffectiveantibioticssuchaspenicillin.TheyarereportednowmostlyinpatientswithAIDS.
+Infantile syphilis referstocongenitalsyphilisininfantsthatmanifestsatbirthorwithinthefirstfewmonthsoflife.Affected infantspresentwithchronicrhinitis(snuffles)andmucocutaneouslesionssimilartothoseseeninsecondarysyphilisinadults.Visceralandskeletalchangesresemblingthoseseeninstillborninfantsalsomaybepresent.
+Secondarysyphilis:Generalizedlymphadenopathyandmucocutaneouslesionsthatmaybemaculopapularortaketheformofflatraisedlesionscalledcondylomata lata.
+Manifestations include, most commonly, tenosynovitis, arthritis, and pustular or hemorrhagic skin lesions.
+This condition typically manifests as a combination of urethritis, conjunctivitis, arthritis, and generalized mucocutaneous lesions.
+http://ebooksmedicine.net •NGUandcervicitisarethemostcommonformsofSTD.MostcasesarecausedbyC.
+trachomatis, andtherestbyT.
+vaginalis,
+
+M.
+trachomatis infectioncancausereactivearthritisalongwithconjunctivitisandgeneralizedmucocutaneouslesions.
+LGV is a chronic, ulcerative disease caused by certain strains of C.
+In untreated cases, the inflamed and enlarged nodes (buboes) may erode the overlying skin to produce chronic, draining ulcers.
+A definitive diagnosis requires the identification of H.
+ducreyi on special culture media that are not widely available from commercial sources; even when such media are used, sensitivity is less than 80%.
+Therefore, the diagnosis often is based on clinical grounds alone.
+http://ebooksmedicine.net
+
+Granuloma inguinale is a chronic inflammatory disease caused by Calymmatobacterium granulomatis, a minute, encapsulated coccobacillus related to the Klebsiella genus.
+This disease is uncommon in the United States and Western Europe, but it is endemic in the rural parts of certain tropical and subtropical regions.
+When it occurs in urban settings, transmission of C.
+granulomatis typically is associated with a history of multiple sexual partners.
+HSV is transmitted when the virus comes into contact with a mucosal surface or broken skin of a susceptible host.
+Such transmission requires direct contact with an infected individual, because the virus is readily inactivated at room temperature, particularly if dried.
+MORPHOLOGYTheinitiallesionsofgenitalHSVinfectionarepainful, erythematous vesicles onthemucosaorskinofthelowergenitaliaandadjacentextragenitalsites.Theanorectalareaisaparticularlycommonsiteofprimaryinfectionamongmenwhohavesexwithmen.Histologicchangesincludethepresenceofintraepithelial vesicles accompaniedbynecroticcellulardebris,neutrophils,andcellsharboringcharacteristicintranuclearviralinclusions.TheclassicCowdry type A inclusion appearsasalightpurple,homogeneousintranuclearstructuresurroundedbyaclearhalo.Infectedcellscommonlyfusetoformmultinucleatesyncytia.TheinclusionsstainwithantibodiestoHSV,permittingarapid,specificdiagnosisofHSVinfectioninhistologicsectionsorsmears.
+As discussed earlier, both HSV-1 and HSV-2 can cause genital or oral infection, and both produce indistinguishable primary or recurrent mucocutaneous lesions.
+The manifestations of neonatal herpes vary from involvement of superficial sites (skin, eyes and mouth) to involvement of the CNS, with or without disseminated infection of other organs such as the liver and lungs.
+Approximately 60% of affected infants die of the disease, with significant morbidity occurring in about one-half of the survivors.
+PCR-based testing is far more sensitive and the preferred method for diagnosis of encephalitis.
+•HSV-2and,lesscommonly,HSV-1cancausegenitalinfections.Initial(primary)infectionmaybeasymptomaticorcause painful,erythematous,intraepithelialvesiclesonthemucosaandskinofexternalgenitalia,alongwithpainfulregionallymphnodeenlargement.Recurrentlesionsingeneralarelesspainfulandlessextensivethanprimarylesions.
+[An exhaustive review of STDs.] http://ebooksmedicine.net studentconsult.com
+
+Carcinoma of the Vulva
+
+Squamous Intraepithelial Lesion (SIL, Cervical
+
+Invasive Carcinoma of the Cervix
+
+Hydatidiform Mole: Complete and Partial
+
+Preeclampsia/Eclampsia (Toxemia of
+
+The vulva is the external female genitalia and includes the hair-bearing skin (labia majora) and mucosa (labia minora).
+Disorders of the vulva most frequently are inflammatory, rendering them more uncomfortable than serious.
+Malignant tumors of the vulva, although life-threatening, are rare.
+One of the most common causes of vulvitis is reactive inflammation in response to an exogenous stimulus, which may be an irritant (contact irritant dermatitis) or an allergen (contact allergic dermatitis).
+Scratching-induced trauma secondary to associated intense “itching” (pruritus) often exacerbates the primary condition.
+Contact irritant eczematous dermatitis manifests as well-defined erythematous weeping and crusting papules and plaques and may be a reaction to urine, soaps, detergents, antiseptics, deodorants, or alcohol.
+http://ebooksmedicine.net
+
+Lichen sclerosus is characterized by thinning of the epidermis, disappearance of rete pegs, a zone of acellular, homogenized, dermal fibrosis, and a bandlike mononuclear inflammatory cell infiltrate (
+
+Fig.
+19.1 ).
+Leukocytic infiltration of the dermis is sometimes pronounced.
+These nonspecific changes are a consequence of chronic irritation, often caused by pruritus related to an underlying inflammatory dermatosis.
+Fig.19.1Nonneoplasticvulvarepithelialdisorders.(A)Lichensclerosus.Thereismarkedthinningoftheepidermis,fibrosisofthesuperficialdermis,andchronicinflammatorycellsinthedeeperdermis.(B)Lichensimplexchronicusdisplayingthickenedepidermisandhyperkeratosis.
+Paget disease is an intraepidermal proliferation of epithelial cells that can occur in the skin of the vulva or nipple of the breast (described later).
+On histologic examination, large cells with abundant pale, finely granular cytoplasm and occasional cytoplasmic vacuoles infiltrate the epidermis, singly and in groups (
+
+Fig.
+19.3 ).
+The presence of mucin, as detected by periodic acid–Schiff (PAS) staining, is useful in distinguishing Paget disease from vulvar melanoma, which lacks mucin.
+http://ebooksmedicine.net
+
+Fig.19.3Pagetdiseaseofthevulva.Largetumorcellswithpale-pinkcyto-plasmareseeninfiltratingtheepidermis.Chronicinflammatorycellsarepresentintheunderlyingdermis.
+However, when there is an associated tumor involving skin appendages, the Paget cells may invade locally and ultimately metastasize.
+After metastasis occurs, the prognosis is poor.
+HPV-relatedvulvarsquamouscellcarcinomasusuallyarepoorlydifferentiatedlesionsandsometimesaremultifocal.Theyoftenevolvefromvulvarintraepithelialneoplasia.
+Non–HPV-relatedvulvarsquamouscellcarcinomasoccurinolderwomenandusuallyarewelldifferentiatedandunifocal.Theyareoftenprecededby“differentiated”vulvarintraepithelialneoplasiaassociatedwithlichensclerosus.
+VulvarPagetdiseaseischaracterizedbyared,scalyplaquecausedbyproliferationofepithelialcellswithintheepidermis;usually,thereisnounderlyingcarcinoma,unlikePagetdiseaseofthenipple.
+In adult females, the vagina is seldom a site of primary disease.
+Usually these tumors contain cysts lined by epidermis replete with adnexal appendages—hence the common designation dermoid cysts.
+Most are discovered in young women as ovarian masses or are found incidentally on abdominal radiographs or scans because they contain foci of calcification produced by toothlike structures contained within the tumor.
+About 90% are unilateral, with the right side more commonly affected.
+Rarely do these cystic masses exceed 10 cm in diameter.
+The only infectious agent to cause breast disease with any frequency is Staphylococcus aureus, which typically gains entry via fissures in nipple skin during the first weeks of breastfeeding.
+The invading organisms may lead to the formation of “lactational abscesses,” collections of neutrophils and associated bacteria in fibroadipose tissue.
+If untreated, tissue necrosis may lead to the appearance of fistula tracks opening onto the skin.
+Most cases are treated adequately with antibiotics and continued expression of milk.
+Rarely, surgical incision and drainage is required.
+hyperplasia,increasednumbersofbothspindledmyoepithelialcellsandepithelioidluminalcellsexpandductalandlobularspaces(
+
+Fig.19.25B
+
+Proliferativediseasewithatypiaincludesatypicallobularhyperplasia(ALH)andatypicalductalhyperplasia(ADH).ALHcloselyresembleslobularcarcinomainsitu(LCIS)andADHcloselyresemblesductalcarcinomainsitu(DCIS)(bothdescribedlater),butaremorelimitedinextent.ThecellsinADHareuniforminappearanceandformsharplymarginatedspacesorrigidbridges(
+
+Fig.19.25C
+
+Breast carcinoma is the most common malignancy of women globally (excluding nonmelanoma skin cancer) and causes the majority of cancer deaths in women.
+PagetdiseaseofthenippleiscausedbytheextensionofDCISupthelactiferousductsandintothecontiguousskinofthenipple,producingaunilateralcrustingexudateoverthenippleandareolarskin.UnlikePagetdiseaseofthevulva(describedearlier),Pagetdiseaseofthenipplestemsfrominsituextensionofanunderlyingcarcinoma.TheprognosisofthecarcinomaoforiginisaffectedbythepresenceofPagetdiseaseandisdeterminedbyotherfactors(discussedunderClinicalFeatures).
+This is because rapidly growing cancer cells are based on the tumor size, whereas T4 tumors have ulcer-more sensitive to agents that damage DNA or otherwise ation of the skin, involvement of the deep muscles of interfere with cell division.
+Stage III is the group of locally advanced cancers defined by large size, involvement of skin or chest wall, or by four or more positive nodes.
+If elevated levels of growth hormone and IGF1 persist or develop after closure of the epiphyses, affected individuals develop acromegaly, in which growth is most conspicuous in soft tissues, skin, viscera, and the bones of the face, hands, and feet.
+Enlargement of the jaw results in its protrusion (prognathism), broadening of the lower face, and separation of the teeth.
+The hands and feet are enlarged, and the fingers are broad and sausage-like.
+In most instances gigantism is accompanied by evidence of acromegaly.
+These changes may develop slowly over decades before being recognized, hence the adenoma may be quite large before it is detected.
+Patients with Cushing syndrome often have hyperpigmented skin because of increased production of melanocyte stimulating hormone (MSH), which is derived from the same precursor as ACTH so its synthesis accompanies that of ACTH.
+Other pituitary adenomas are associated with hormonal disorders not considered part of hyperpituitarism, or are nonfunctional and do not produce hormonal disturbances.
+The anterior pituitary also is a rich source of MSH, synthesized from the same precursor molecule that produces ACTH; therefore, one of the manifestations of hypopituitarism is pallor of skin from loss of stimulatory effects of MSH on melanocytes.
+The three most common causes of thyrotoxicosis are associated with hyperfunction of the gland:
+
+Diffuse hyperplasia of the thyroid associated with Graves disease, a form of autoimmune thyroid disease (accounts for 85% of cases)
+
+Hyperfunctional (“toxic”) adenoma of the thyroid
+
+The clinical manifestations of thyrotoxicosis are protean and are mainly attributable to the hypermetabolic state induced by thyroid hormone and overactivity of the sympathetic nervous system:
+
+Constitutional symptoms: The skin of thyrotoxic individuals tends to be soft, warm, and flushed because of increased blood flow and peripheral vasodilation to increase heat loss; heat intolerance and excessive sweating are common.
+Increased sympathetic activity and hypermetabolism result in weight loss despite increased appetite.
+Gastrointestinal: Stimulation of the gut results in rapid transit time (hypermotility), which can cause fat malabsorption and steatorrhea.
+The skin is cool and pale because of decreased blood flow.
+Histologically, there is an accumulation of matrix substances, such as glycosaminoglycans and hyaluronic acid, in skin, subcutaneous tissue, and viscera.
+This results in nonpitting edema, broadening and coarsening of facial features, enlargement of the tongue, and deepening of the voice.
+Changesinextrathyroidaltissuesincludegeneralizedlymphoidhyperplasia.Inindividualswithophthalmopathy,thetissuesoftheorbitareedematousbecauseofthepresenceofhydrophilicglycosaminoglycans.Inaddition,thereisinfiltrationbylymphocytes,mostlyTcells.Orbitalmusclesinitiallyareedematousbutmayundergofibrosislateinthecourseofthedisease.Thedermopathy,ifpresent,ischaracterizedbythickeningofthedermis,asaresultofdepositionofglycosaminoglycansandlymphocyteinfiltration.
+The infiltrative dermopathy most commonly involves the skin overlying the shins, where it manifests as scaly thickening and induration of the skin (pretibial myxedema).
+The skin lesions may be slightly pigmented papules or nodules and often have an orange peel texture.
+Laboratory findings in Graves disease include elevated serum free T4 and T3 and depressed serum TSH.
+The metastatic calcification of blood vessels (secondary to hyperphosphatemia) occasionally may result in significant ischemic damage to skin and other organs—a process referred to as calciphylaxis.
+It is not only the absolute amount but also the distribution of body fat that has an effect on insulin sensitivity: central obesity (abdominal fat) is more likely to be associated with insulin resistance than is peripheral (gluteal/ subcutaneous) obesity.
+Diabeticmicroangiopathy.Oneofthemostconsistentmorphologicfeaturesofdiabetesisdiffusethickeningofbasementmembranes.Thethickeningismostevidentinthecapillariesoftheskin,skeletalmuscle,retina,renalglomeruli,andrenalmedulla.However,italsomaybeseeninnonvascularstructuressuchasrenaltubules,theBowmancapsule,peripheralnerves,andplacenta.Bybothlightandelectronmicroscopy,thebasallaminaseparatingparenchymalorendothelialcellsfromthesurroundingtissueismarkedlythickenedbyconcentriclayersofhyalinematerialcomposedpredominantlyoftypeIVcollagen(
+
+Fig.20.28 ).Ofnote,despitetheincreaseinthethicknessofbasementmembranes,diabeticcapillariesareleaky,leadingtoextravasationofplasmaproteins.Themicroangiopathyunderliesthedevelopmentofdiabeticnephropathy,retinopathy,andsomeformsofneuropathy.Anindistinguishablemicroangiopathycanbefoundinagednondiabeticpatients,butrarelytotheextentseeninindividualswithlong-standingdiabetes.
+• Diabetic patients are plagued by an increased susceptibility to infections of the skin, tuberculosis, pneumonia, and pyelonephritis.
+Thus, the skin is thin, fragile, and easily bruised; cutaneous striae are particularly common in the abdominal area (
+
+Fig.
+20.38 ).
+Extraadrenal Cushing syndrome caused by pituitary or ectopic ACTH secretion usually is associated with increased skin pigmentation secondary to melanocyte-stimulating activity in the ACTH precursor molecule.
+It is characterized by mucocutaneous candidiasis and abnormalities of skin, dental enamel, and nails (ectodermal dystrophy) occurring in association with a combination of organ-specific autoimmune disorders that result in destruction of target organs.
+Because these two TH17-derived cytokines are crucial for defense against fungal infections, affected patients develop chronic mucocutaneous candidiasis.
+In patients with primary adrenal disease, increased levels of ACTH precursor hormone stimulate melanocytes, with resultant hyperpigmentation of the skin and mucosal surfaces.
+The face, axillae, nipples, areolae, and perineum are particularly common sites of hyperpigmentation.
+Patientstypicallypresentwithfatigue,weakness,andgastrointestinaldisturbances.PrimaryadrenocorticalinsufficiencyalsoischaracterizedbyhighACTHlevelswithassociatedskinpigmentation.
+OI principally affects bone and other tissues rich in type I collagen (joints, eyes, ears, skin, and teeth).
+It usually results from autosomal dominant mutations in the genes that encode the α1 and α2 chains of type I collagen.
+These defects cause misfolding of the mutated collagen polypeptides, and they interfere with the proper assembly of wild-type collagen chains (a dominant negative loss of function).
+The following qualifiers describe fracture types and affect treatment:
+
+Simple: the overlying skin is intact
+
+Compound: the bone communicates with the skin surface
+
+Comminuted: the bone is fragmented
+
+Displaced: the ends of the bone at the fracture site are not aligned
+
+Stress: a slowly developing fracture that follows a period of increased physical activity in which the bone is subjected to repetitive loads
+
+Greenstick: extending only partially through the bone, common in infants when bones are soft
+
+Pathologic: involving bone weakened by an underlying disease process, such as a tumor
+
+Fracture repair involves regulated expression of a multitude of genes and can be separated into overlapping stages with particular molecular, biochemical, histologic, and biomechanical features.
+Ruptureoftheperiosteumleadstoasofttissueabscess,whichcanchanneltotheskin,creatingadrainingsinus.Sometimesthesequestrumcrumbles,releasingfragmentsthatpassthroughthesinustract.
+Entities previously classified as primitive neuroectodermal tumor (PNET) and Askin tumor have been unified into the single category of Ewing sarcoma.
+The characteristic periosteal reaction produces layers of reactive bone deposited in an onion-skin fashion.
+The vast majority (85%) of Ewing sarcomas contain a balanced (11;22) (q24;q12) translocation generating in-frame fusion of the EWSR1 gene on chromosome 22 to the FLI1 gene on chromosome 11.
+Variant translocations fuse EWSR1 to other members of the ETS transcription factor family.
+How EWS fusion proteins contribute to transformation remains unsettled; effects on transcription, RNA splicing, and the cell cycle machinery have all been proposed.
+Mazabraud syndrome: fibrous dysplasia and soft tissue myxoma
+
+McCune-Albright syndrome: polyostotic fibrous dysplasia, café-au-lait skin pigmentations, and endocrine abnormalities, especially precocious puberty
+
+All of the aforementioned variants result from a somatic gain-of-function mutation in GNAS1, the gene that is also mutated in pituitary adenomas (Chapter 20).
+The mutations produce a constitutively active Gs-protein that promotes cellular proliferation by increasing cellular levels of cAMP.
+The phenotype depends on the stage of embryo-genesis when the mutation is acquired and on the fate of the cell harboring the mutation.
+Extraarticular lesions may occur in the skin, heart, blood vessels, and lungs.
+The prevalence in the United States is approximately 1%, and it is three times more common in women than in men.
+The peak incidence is in the third through fifth decades of life.
+Susceptibility genes (HLA, other) Failure of tolerance, unregulated lymphocyte activation Environmental factors (e.g., infection, smoking) Enzymatic modification (e.g., citrullination) of self protein
+
+T and B cell responses to self antigens (including antigens in joint tissues)
+
+RAtypicallymanifestsassymmetricarthritisprincipallyaffectingthesmalljointsofthehandsandfeet.Grossly,thesynoviumbecomesedematous,thickened,andhyperplastic,transformingitssmoothcontourtoonecoveredbydelicateandbulbousvilli(
+
+Fig.21.37A–B ).Thecharacteristichistologicfeaturesinclude(1)synovialcellhyperplasiaandproliferation;(2)denseinflammatoryinfiltratesofCD4+ helperTcells,Bcells,plasmacells,dendriticcells,andmacrophages(
+
+Fig.21.37C );(3)increasedvascularityresultingfromangiogenesis;(4)neutrophilsandaggregatesoforganizingfibrinonthesynovialandjointsurfaces;(5)osteoclasticactivityinunderlyingbone,allowingthesynoviumtopenetrateintothebone,causingperiarticularerosionsandsubchondralcysts.Together,theaforementionedchangesproduceapannus:amassofedematoussynovium,inflammatorycells,granulationtissue,andfibroblaststhatgrowsoverthearticularcartilageandcausesitserosion.Inadvanceduntreatedcasesthepannuscanbridgethebonestoformafibrousankylosis,whichmaylaterossifyasabonyankylosis(
+
+Fig.21.35
+
+RheumatoidnodulesareaninfrequentmanifestationofRAandtypicallyoccurinsubcutaneoustissueincludingtheforearm,elbows,occiput,andlumbosacralarea.Microscopically,theyresemble necrotizinggranulomas(Fig.21.38 ).Rarely,RAcaninvolvethelungs(rheumatoidnodules,interstitiallungdisease).
+Joints can become infected from hematogenous dissemination, direct inoculation through the skin, or from contiguous spread from a soft tissue abscess or osteomyelitis.
+Infectious arthritis is potentially serious, because it can cause rapid, permanent joint destruction.
+The initial infection of the skin, or early localized stage, is followed by an http://ebooksmedicine.net
+
+Fig.21.40Lymediseaseprogressesthroughthreeclinicallyrecognizablephases:earlylocalized,earlydisseminated,andlatepersistent.Althoughinitialmanifestationsresultdirectlyfromspirocheteinfection,latersignsandsymptomsarelikelyimmune-mediated.(Figure modified from Dr.
+Charles Chiu, University of California San Francisco, San Francisco, California.
+Used with permission.) early disseminated stage involving skin, cranial nerves, heart, and meninges.
+Infected synovium exhibits a chronic synovitis marked by synoviocyte hyperplasia, fibrin deposition, mononuclear cell infiltrates (especially CD4+ T cells), and onionskin thickening of arterial walls.
+The morphology in severe cases can closely resemble that of RA.
+Articular crystal deposits are associated with a variety of joint disorders.
+MORPHOLOGYNodularfasciitisarisesinthedeepdermis,subcutis,fascia,ormuscle.Grosslythelesionislessthan5cm,circumscribed,orslightlyinfiltrative.Itishighlycellularcontainingplump,immatureappearingfibroblastsandmyofibroblastsarrangedinapatternreminiscentofculturedfibroblasts(
+
+Fig.21.46 ).Agradientofmaturation(zonation) fromcellular,loose,andmyxoidtoorganizedandfibrousistypical.Thecellsvaryinsizeandshape(spindletostellate)andhaveconspicuousnucleoli;mitoticfiguresareabundant.Lymphocytesandextravasatedredbloodcellsarecommonbutneutrophilsareunusual.
+Superficial fibromatosis is an infiltrative proliferation that can cause local deformity but has an innocuous clinical course.
+All forms of superficial fibromatosis affect males more frequently than females.
+They are characterized by nodular or poorly defined broad fascicles of fibroblasts in long, sweeping fascicles, surrounded by abundant dense collagen.
+Several clinical subtypes have been identified:
+
+Palmar (Dupuytren contracture).
+Irregular or nodular thickening of the palmar fascia either unilaterally or bilaterally.
+Plantar.
+Common in young patients, unilateral and without contractures.
+Leiomyomas also may arise from the erector pili muscles (pilar leiomyomas) in the skin and rarely in the deep somatic soft tissues or gastrointestinal tract.
+A germline loss-of-function mutation in the fumarate hydratase (FH) gene located on chromosome 1q42.3 leads to multiple cutaneous leiomyomas, uterine leiomyomas, and renal cell carcinoma.
+FH is an enzyme of the Krebs cycle, and this association constitutes another intriguing example of the link between metabolic abnormalities and neoplasia.
+Soft tissue leiomyomas are usually 1 to 2 cm in size and are composed of fascicles of densely eosinophilic spindle cells that tend to intersect each other at right angles.
+The tumor cells have blunt-ended, elongated nuclei and show minimal atypia and few mitotic figures.
+Solitary lesions are cured with surgery.
+http://ebooksmedicine.net
+
+Soft tissue leiomyosarcoma accounts for 10% to 20% of soft tissue sarcomas.
+They occur in adults and affect women more frequently than men.
+Most develop in the deep soft tissues of the extremities and retroperitoneum or arise from the great vessels.
+Leiomyosarcomas have complex genotypes that stem from acquired defects that lead to profound genomic instability.
+The disease is typically associated with skin manifestations, as implied by the name, and may also have systemic manifestations such as interstitial lung disease.
+Three important subtypes are recognized:
+
+Localized cutaneous neurofibromas arise as superficial nodular or polypoid tumors.
+Diffuse neurofibromas are infiltrative proliferations that can take the form of large, disfiguring subcutaneous masses.
+These also are often associated with NF1.
+MORPHOLOGYUnlikeschwannomas,neurofibromasarenotencapsulated.Theymayappearcircumscribed,asinlocalized cutaneous neurofibromas, ormayexhibitadiffuselyinfiltrativegrowthpattern.Alsoincontrasttoschwannomas,theneoplasticSchwanncellsinneurofibromaareadmixedwithothercelltypes,includingmastcells,fibroblastlikecells,andperineurial-likecells.Thebackgroundstromaoftencontainsloosewavycollagenbundlesbutalsocanbemyxoidorcancontaindensecollagen(
+
+Fig.22.7D ).Plexiform neurofibromas involvemultiplefasciclesofindividualaffectednerves(
+
+Fig.22.7C ).Diffuse neurofibromas showanextensiveinfiltrativepatternofgrowthwithinthedermisandsubcutisoftheskin.
+In addition, patients with NF1 exhibit learning disabilities, seizures, skeletal abnormalities, vascular abnormalities with arterial stenoses, pigmented nodules of the iris (Lisch nodules), and pigmented skin lesions (axillary freckling and café-au-lait spots) in various degrees.
+Neurofibromasmaymanifestasasporadicsubcutaneousnodule,asalarge,poorlydefinedsofttissuelesion,orasagrowthwithinanerve.NeurofibromasareassociatedwithNF1.
+The clinical problems derive from the abnormal spinal cord segment and often are compounded by infections extending from the thin or ulcerated overlying skin.
+Consequences include impaired joint position sense and ataxia; loss of pain sensation, leading to skin and joint damage (Charcot joints); other sensory disturbances, particularly characteristic “lightning pains”; and the absence of deep tendon reflexes.
+Reactivation in adults manifests as a painful, vesicular skin eruption in the distribution of one or a few dermatomes (shingles).
+This usually is a self-limited process, but there may be a persistent pain syndrome in the affected region (postherpetic neuralgia).
+http://ebooksmedicine.net
+
+VZV also may cause a granulomatous arteritis that can lead to tissue infarcts.
+In immunosuppressed patients, acute herpes zoster encephalitis can occur.
+The most common primary sites are lung, breast, skin (melanoma), kidney, and gastrointestinal tract, which together account for about 80% of cases.
+Metastases form sharply demarcated masses, often at the grey-white matter junction, and elicit local edema (
+
+Fig.
+23.34 ).
+Cutaneous lesions include angiofibromas, leathery thickenings in localized patches (shagreen patches), hypopigmented areas (ash leaf patches), and subungual fibromas.
+Tuberous sclerosis results from disruption of either TSC1, which encodes hamartin, or TSC2, which encodes tuberin.
+The two TSC proteins form a dimeric complex that negatively regulates mTOR, a kinase that “senses” the cell’s nutrient status and regulates cellular metabolism.
+Loss of either protein upregulates mTOR activity, which disrupts normal feedback mechanisms that restrict uptake of nutrients and leads to increased cell growth.
+[A concise summary of the most recent classification of brain tumors, including the concept of “layer” diagnoses that incorporate histologic findings as well as multiple types of molecular information in order to predict course and guide therapy.] http://ebooksmedicine.net studentconsult.com
+
+Skin diseases are common and diverse, ranging from irritating acne to life-threatening melanoma.
+Many are intrinsic to the skin, but some are manifestations of diseases involving many tissues, such as systemic lupus erythematosus or genetic syndromes such as neurofibromatosis.
+In this sense, the skin is a uniquely accessible “window” through which numerous disorders can be recognized.
+Skin is not a mere protective mantle but rather a complex organ, actually the largest in the body.
+Given this, it is not surprising that the skin is an active participant in immune responses.
+Squamous cells (keratinocytes) help maintain skin homeostasis by providing a physical barrier to environmental insults and by secreting a plethora of cytokines that influence both the squamous and dermal microenvironments.
+The dermis contains resident populations of CD4+ helper and CD8+ cytotoxic T lymphocytes, some of which home to the skin by virtue of specialized receptors such as cutaneous lymphocyte antigen, as well as memory T cells, regulatory T cells (Tregs) and occasional B cells.
+The epidermis contains intraepithelial lymphocytes, including γ/δ T cells, while the dermis contains perivascular mast cells and scattered macrophages, all components of the innate immune system.
+Responses involving these immune cells and locally released cytokines account for the morphologic patterns and clinical expressions of inflammatory and infectious skin disorders.
+This chapter focuses on common and pathogenically illustrative skin diseases.
+In considering these diseases, it is important to appreciate that the practice of
+
+The contributions of Dr.
+George Murphy to this chapter in previous editions are gratefully acknowledged.
+Diseases of the skin can be confusing for the student, in part because dermatologists and dermatopathologists communicate using a large, “skin-specific” lexicon that students must become familiar with in order to understand skin diseases.
+The most important of these terms and definitions are listed in
+
+Table 24.1
+
+Thousands of inflammatory dermatoses exist, challenging the diagnostic acumen of even experienced clinicians.
+In general, acute lesions, defined as days to several weeks in duration, are characterized by inflammation, edema, and sometimes epidermal, vascular, or subcutaneous injury.
+In most cases, urticaria stems from an immediate (type 1) hypersensitivity reaction (Chapter 5), in which antigens trigger mast cell degranulation by binding to http://ebooksmedicine.net
+
+Table 24.1 Nomenclature of Skin Lesions
+
+ExcoriationTraumaticlesionbreakingtheepidermisandcausingarawlineararea(i.e.,deepscratch);oftenself-inflicted
+
+LichenificationThickened,roughskin(similartoalichenonarock);usuallytheresultofrepeatedrubbing
+
+Macule,patchCircumscribed,flatlesiondistinguishedfromsurroundingskinbycolor.Maculesare5mmindiameterorless,whilepatchesaregreaterthan5mminsize.
+Papule,noduleElevateddome-shapedorflat-toppedlesion.Papulesare5mmindiameterorless,whilenodulesaregreaterthan5mminsize.
+PlaqueElevatedflat-toppedlesion,usuallygreaterthan5mmindiameter(maybeformedbycoalescenceofpapules)
+
+PustuleDiscrete,pus-filled,raisedlesion
+
+ScaleDry,horny,platelikeexcrescence;usuallytheresultofimperfectcornification
+
+Vesicle,bulla,blisterFluid-filledraisedlesion5mmorlessindiameter(vesicle)orgreaterthan5mmindiameter(bulla).Blister isthecommontermforbothlesions.
+WhealItchy,transient,elevatedlesionwithvariableblanchinganderythemaformedastheresultofdermaledema
+
+DyskeratosisAbnormal,prematurekeratinizationwithincellsbelowthestratumgranulosum
+
+HyperkeratosisThickeningofthestratumcorneum,oftenassociatedwithaqualitativeabnormalityofthekeratin
+
+ParakeratosisRetentionofnucleiinthestratumcorneumofasquamousepithelium.Onmucousmembranes,parakeratosisisnormal.
+immunoglobulin E (IgE) antibodies attached to the mast cell surface through their Fc receptor.
+Atopic dermatitis—formerly attributed to allergen exposure, now thought to often stem from defects in keratinocyte barrier function, defined as skin with increased permeability to substances to which it is exposed, such as potential antigens
+
+Drug-related eczematous dermatitis—hypersensitivity reaction to a drug
+
+Photoeczematous dermatitis—appears as an abnormal reaction to UV or visible light
+
+Primary irritant dermatitis—results from exposure to substances that chemically, physically, or mechanically damage the skin
+
+While atopic dermatitis reflects a genetic predisposition and can persist for years or decades, other forms of eczematous dermatitis resolve completely when the offending stimulus is removed or exposure is limited, stressing the importance of investigating the underlying cause.
+Only the most common form, contact dermatitis, is considered here.
+This sensitization event leads to acquisition of immunologic memory; on reexposure to the antigen, the activated memory CD4+ T lymphocytes migrate to the affected skin sites during the course of normal circulation.
+There they release cytokines that recruit additional inflammatory cells and also mediate epidermal damage, as in any delayed-type hypersensitivity reaction (Chapter 5).
+MORPHOLOGYAsthenameimplies,skininvolvementincontactdermatitisislimitedtositesofdirectcontactwiththetriggeringagent(
+
+Fig.24.1A ),whereasinotherformsofeczema,lesionsmaybewidelydistributed.Spongiosis, orepidermaledema,characterizesallformsofacuteeczematousdermatitis—hencethesynonymspongiotic dermatitis.
+Edemafluidseepsintotheepidermis,whereitsplaysapartkeratinocytes(
+
+Fig.24.1B ).Inter-cellularbridgesarestretchedandbecomemoreprominentandareeasiertovisualize.Thischangeisaccompaniedbyasuperficialperivascularlymphocyticinfiltrate,edemaofdermalpapillae,andmastcelldegranulation.Eosinophilsmaybepresentandareespeciallyprominentinspongioticeruptionsprovokedbydrugs,butingeneralthehistologicfeaturesaresimilarregardlessofcause,emphasizingtheneedforcarefulclinicalcorrelation.
+Lesions of acute eczematous dermatitis are pruritic, edematous, oozing plaques, often containing vesicles and bullae.
+With persistent antigen exposure, lesions may become scaly (hyperkeratotic) as the epidermis thickens (acanthosis).
+Some changes are produced or exacerbated by scratching of the lesion (see “ ”, discussed later).
+Erythema multiforme is characterized by epithelial injury mediated by skin-homing CD8+ cytotoxic T lymphocytes.
+The cytotoxic T cell attack is focused on the basal cells of cutaneous and mucosal epithelia, presumably due to recognition of still unknown antigens.
+MORPHOLOGYAffectedindividualspresentwithawidearrayoflesions,whichmayincludemacules,papules,vesicles,andbullae(hencethetermmultiforme).Well-developedlesionshaveacharacteristic“targetoid”appearance(
+
+Fig.24.2A ).Earlylesionsshowasuperficialperivascularlymphocyticinfiltrateassociatedwithdermaledemaandmarginationoflymphocytesalongthedermoepidermaljunctioninintimateassociationwithapoptotickeratinocytes(see
+
+Fig.24.2B ).Withtime,discrete,confluentzonesofbasalepidermalnecrosisappear,withconcomitantblisterformation.Inararerandmoresevereformofthisdisease,toxic epidermal necrolysis, thenecrosisextendsthroughthefullthicknessoftheepidermis.
+http://ebooksmedicine.net
+
+Fig.
+These forms can be life-threatening, as they may cause sloughing of large portions of the epidermis, resulting in fluid loss and infections complications similar to those seen in burn-injured patients.
+Chronic inflammatory dermatoses are persistent skin conditions that exhibit their most characteristic features over many months to years, although they may begin with an acute stage.
+The skin surface in some chronic inflammatory dermatoses is roughened as a result of excessive or abnormal scale formation and shedding (desquamation).
+Psoriasis is a common chronic inflammatory dermatosis, affecting 1% to 2% of individuals residing in the United States.
+Sensitized populations of T cells home to the dermis, including CD4+ TH17 and TH1 cells and CD8+ T cells, and accumulate in the epidermis.
+These cells secrete cytokines and growth factors that induce keratinocyte hyperproliferation, resulting in the characteristic lesions.
+Psoriatic lesions can be induced in susceptible individuals by local trauma (Koebner phenomenon), which may induce a local inflammatory response that promotes lesion development.
+Genome-wide association studies (GWAS) have linked an increased risk for psoriasis to polymorphisms in HLA loci and genes affecting antigen presentation, TNF signaling, and skin barrier function.
+Several loci also are associated with the development of psoriatic arthritis, a more severe complication of this disease.
+MORPHOLOGYThetypicallesionisawell-demarcated, pink to salmon– colored plaque covered by loosely adherent silver-white scale (
+
+Fig.24.3A ).Thereismarkedepidermalthickening(acanthosis), withregulardownwardelongationofthereteridges(see
+
+Fig.24.3B ).Thepatternofthisdownwardgrowthhasbeenlikenedto“testtubesinarack.”Increasedepidermalcellturnoverandlackofmaturationresultsinloss of the stratum granulosum and extensive parakeratotic scale.
+Neutrophilsformsmallaggregateswithinboththespongioticsuperficialepidermisandtheparakeratoticstratumcorneum.Similarchangescanbeseeninsuperficialfungalinfections,whichneedtobeexcludedwithappropriatespecialstains.
+Psoriasis most frequently affects the skin of the elbows, knees, scalp, lumbosacral areas, intergluteal cleft, glans penis, and vulva.
+Nail changes on the fingers and toes occur in 30% of cases.
+In most cases psoriasis is limited in distribution, but it can be widespread and severe.
+The clinical subtypes are defined by pattern of involvement and severity.
+Treatment is aimed at preventing the release or actions of inflammatory mediators.
+Mild disease is treated topically with ointments containing corticosteroids or other immunomodulatory agents, whereas more severe disease is treated with phototherapy (which has immunosuppressive effects) or systemic therapy with immunosuppressive agents such as methotrexate or TNF antagonists.
+http://ebooksmedicine.net
+
+Fig.
+24.3 Chronicpsoriasis.(A)Erythematouspsoriaticplaquescoveredbysilvery-whitescale.(B)Microscopicexaminationshowsmarkedepidermalhyperplasia,downwardextensionofreteridges(psoriasiformhyperplasia),andprominentparakeratoticscalewithinfiltratingneutrophils.
+“Pruritic, purple, polygonal, planar papules, and plaques” are the tongue-twisting Ps that describe this disorder of skin and squamous mucosa.
+MORPHOLOGYCutaneouslesionsoflichenplanusconsistofpruritic, violaceous, flat-topped papules thatmaycoalescefocallytoformplaques(
+
+Fig.24.4A ).ThesepapulesarehighlightedbywhitedotsorlinestermedWickham striae.
+Hyperpigmentationmayresultfrommelaninlossintothedermisfromdamagedkeratinocytes.Microscopically,lichenplanusisaprototypicalinterface dermatitis, socalledbecausetheinflammationanddamageareconcentratedattheinterfaceofthesquamousepitheliumandpapillarydermis.Thereisadense,continuousinfiltrateoflymphocytesalongthedermoepidermaljunction(see
+
+Fig.24.4B ).Thelymphocytesareintimatelyassociatedwithbasalkeratinocytes,whichoftenatrophyorbecomenecrotic.Perhapsasaresponsetodamage,thebasalcellstakeontheappearanceofthemorematurecellsofthestratumspinosum(squamatization).Thispatternofinflammationcausesthedermoepidermalinterfacetoassumeanangulated,zigzagcontour(sawtoothing).
+Anucleate,necroticbasalcellsareseenintheinflamedpapillarydermisandarereferredtoascolloidbodiesorCivatte bodies.
+The cutaneous lesions are multiple and are usually symmetrically distributed, particularly on the extremities, and often occur around the wrists and elbows and on the vulva and glans penis.
+The cutaneous lesions of lichen planus usually resolve spontaneously within 1 to 2 years, but the oral lesions may persist and be of sufficient severity to interfere with food intake.
+Lichen simplex chronicus manifests as roughening of the skin, which takes on an appearance reminiscent of lichen on a tree.
+It is a response to local repetitive trauma, usually from rubbing or scratching.
+Nodular forms exist that are referred to as prurigo nodularis.
+Alsoseenareelongationofthereteridges,fibrosisofthepapillarydermis,andadermalchronicinflammatoryinfiltrate(
+
+Fig.24.5 ).Ofinterest,theselesionsaresimilarinappearancetonormalvolar(palmsandsoles)skin,inwhichskinthickeningservesasanadaptationtorepetitivemechanicalstress.
+The lesions often are raised, erythematous, and scaly and can be mistaken for keratinocytic neoplasms.
+Lichen simplex chronicus can be superimposed on and mask another (often pruritic) dermatosis.
+It is therefore important to rule out an underlying cause while recognizing that the lesion may be entirely trauma-related.
+Fig.
+Clinicalcorrelationisessentialtodiagnosespecificskindiseases,sincemanyhaveoverlapping,nonspecifichistologicfeatures.
+Numerous bacterial infections occur in skin.
+MORPHOLOGYImpetigoischaracterizedbyanaccumulationofneutrophilsbeneaththestratumcorneumthatoftenproducesasubcornealpustule.Nonspecificreactiveepidermalalternationandsuperficialdermalinflammationaccompanythesefindings.BacterialcocciinthesuperficialepidermiscanbedemonstratedbyGramstain.
+Impetigo, one of the most common bacterial infections of the skin, is seen primarily in children.
+The causative organism is usually Staphylococcus aureus or, less commonly, Streptococcus pyogenes, and is typically acquired through direct contact with a source.
+Fungal infections can be superficial (stratum corneum, hair, and nails), deep (dermis or subcutis), or systemic, the last type arising through hematogenous spread, often in an immunocompromised patient.
+MORPHOLOGYThehistologicappearancevariesdependingontheorganism,hostresponse,anddegreeofsuperinfection.Superficialinfectionsareoftenassociatedwithaneutrophilicinfiltrateintheepidermis.Deepfungalinfectionsproducegreatertissuedamageandoftenelicitagranulomatousresponse.Aspergillus canbeangioinvasive.Periodicacid–Schiff(PAS)andGomorimethenaminesilverstainsarehelpfulinidentifyingthefungalorganisms.
+While some members of the HPV family are associated with preneoplastic and invasive cancers of the anogenital region (Chapters 6 and 18), cutaneous warts are mainly caused by low-risk HPV subtypes that lack transforming potential.
+Like high-risk HPV, low-risk viruses express viral E6 and E7 oncoproteins that lead to dysregulated epidermal cell growth and increased survival.
+Why low-risk viruses cause warts instead of cancer is likely due to structural variation in E6 and E7 proteins that affect their interactions with host proteins.
+Blistering in these diseases tends to occur at specific levels within the skin, a morphologic distinction that is critical for diagnosis (
+
+Fig.
+24.8
+
+Pemphigus is an uncommon autoimmune blistering disorder resulting from loss of normal intercellular attachments within the epidermis and the squamous mucosal epithelium.
+There are three major variants:
+
+Pemphigus vulgaris (the most common type)
+
+The last entity is associated with internal malignancy and is not discussed here.
+http://ebooksmedicine.net
+
+Fig.
+24.7 Verrucavulgaris.(A)Multiplewarts,withcharacteristicrough,pebblelikesurfaces.(B)Microscopically,commonwartscontainzonesofpapillaryepidermalproliferationthatoftenradiatesymmetricallylikethepointsofacrown(top).
+Pallororhalosaroundnuclei,prominentkeratohyalingranules,andrelatedcytopathicchangesareseenathighermagnification (bottom).
+The pathogenic antibodies are IgG autoantibodies that bind to intercellular desmosomal proteins (desmoglein types 1 and 3) found in the skin and mucous membranes.
+The antibodies disrupt the intercellular adhesive function of desmosomes and may activate intercellular proteases as well.
+The distribution of desmoglein proteins within the epidermis determines the location of the lesions.
+By direct immunofluorescence study, lesional sites show a characteristic fishnet-like pattern of intercellular IgG deposits (
+
+Fig.
+24.9 ).
+MORPHOLOGYPemphigus vulgaris involvesbothmucosaandskin,especiallyonthescalp,face,axillae,groin,trunk,andpointsofpressure.Thelesionsaresuperficialflaccidvesiclesandbullaethatruptureeasily,leavingdeepandoftenextensiveerosionscoveredwithaserumcrust(
+
+Fig.24.10A ).Pemphigus foliaceus, arare,milderformofpemphigus,resultsinbullaethataremainlyconfinedtotheskin,withonlyinfrequentinvolvementofmucousmembranes.Theblistersinthisdisorderaresuperficial,suchthatmorelimitedzonesoferythemaandcrustingofrupturedblistersareseen(
+
+Fig.24.11A
+
+Thecommonhistologicdenominatorinallformsofpemphigusisacantholysis, lysisoftheintercellularadhesivejunctionsbetweenneighboringsquamousepithelialcellsthatresultsintheroundingupofdetachedcells.Inpemphigusvulgaris,acantholysisselectivelyinvolvesthelayerofcellsimmediatelyabovethebasalcelllayer,givingrisetoasuprabasal acantholytic blister (
+
+Fig.
+24.10B ).Inpemphigusfoliaceus,acantholysisselectivelyinvolvesthesuperficialepidermisatthelevelofthestratumgranulosum(
+
+Fig.24.11B ).Variablesuperficialdermalinfiltratescomposedoflymphocytes,macrophages,andeosinophilsaccompanyallformsofpemphigus.
+Pemphigus vulgaris is a rare disorder that occurs most commonly in older adults and more often in women than in men.
+Fig.24.12B ).Theoverlyingepidermischaracteristicallylacksacantholysis.Earlylesionsshowvariablenumbersofeosinophilsatthedermal-epidermaljunction,occasionalneutrophils,superficialdermaledema,andassociatedbasalcelllayervacuolization.Thevacuolatedbasalcelllayereventuallygivesrisetoafluid-filledblister(
+
+Fig.24.12C ).Theblisterroofconsistsoffull-thicknessepidermiswithintactintercellularjunctions,akeydistinctionfromtheblistersseeninpemphigus.
+Fig.
+24.9 Directimmunofluorescencefindingsinpemphigus.(A)Pemphigusvulgaris.Notetheuniformdepositionofimmunoglobulin(green) alongkeratinocytecellmembranesinacharacteristic“fishnet”pattern.(B)Pemphigusfoliaceus.Immunoglobulindepositsareconfinedtosuperficiallayersoftheepidermis.
+By direct immunofluorescence, the skin shows discontinuous, granular deposits of IgA selectively localized in the tips of dermal papillae (
+
+Fig.
+24.13A ).
+The resultant injury and inflammation produce a subepidermal blister.
+Fig.
+24.12 Bullouspemphigoid.(A)DepositionofIgGantibody(detectedbydirectimmunofluorescence)inthesubepidermalbasementmembrane(epidermisisontheleftsideofthefluorescentband).(B)Grossappearanceofcharacteristictense,fluid-filledblisters.(C)Subepidermalvesiclewithaneosinophil-richinflammatoryinfiltrate.(C, Courtesy of Dr.
+Victor G.
+Prieto, Houston,Texas.) http://ebooksmedicine.net
+
+MORPHOLOGYThelesionsofdermatitisherpetiformisarebilateral,symmetric,andgroupedandpreferentiallyinvolvetheextensorsurfaces,elbows,knees,upperback,andbuttocks(
+
+Fig.24.13B ).Initially,neutrophilsaccumulateselectivelyatthetips of dermal papillae, formingsmallmicroabscesses(
+
+Fig.24.13C ).Thebasalcellsoverlyingthesemicroabscessesshowvacuolizationandfocaldermoepidermalseparationthatultimatelycoalescetoformatruesubepidermal blister.
+Blisteringdisordersareclassifiedbasedontheleveloftheepidermisthatisaffected.
+Thesedisordersoftenarecausedbyautoantibodiesspecificforepithelialorbasementmembraneproteinsthatleadtounmooringofkeratinocytes(acantholysis).
+Benign epithelial neoplasms are common and probably arise from stem cells residing in the epidermis and hair follicles.
+These tumors grow to a limited size and generally do not undergo malignant transformation.
+These common pigmented epidermal tumors occur most frequently in middle-age or older individuals.
+They arise spontaneously and are particularly numerous on the trunk, although the extremities, head, and neck also may be sites of involvement.
+Fig.
+Microscopically,seborrheickeratosesarecomposedofmonotonoussheetsofsmallcellsthatresemblethebasalcellsofthenormalepidermis(see
+
+Fig.24.14 ).Variablemelaninpigmentationispresentwithinthesebasaloidcells,accountingforthebrowncolorationseengrossly.Hyperkeratosisoccursatthesurface,andthepresenceofsmallkeratin-filledcysts(horncysts)anddowngrowthofkeratinintothemaintumormass(pseudo–horncysts)arecharacteristicfeatures.
+Actinic keratosis is a premalignant lesion caused by UV-induced DNA damage that is associated with mutations in TP53 and other genes that also are frequently mutated in squamous cell carcinoma of the skin.
+Because such lesions usually are the result of chronic exposure to
+
+Fig.
+24.14 Seborrheickeratosis.Acharacteristicroughened,brown,waxylesionthatappearstobe“stuckon”theskin(inset).
+Microscopicexaminationshowsanorderlyproliferationofuniform,basaloidkeratinocytesthattendtoformkeratinmicrocysts(horncysts).
+sunlight and are associated with hyperkeratosis, they are called actinic (sun-related) keratoses.
+24.15A ).Microscopically,lowerportionsoftheepidermisshowcytologic atypia, oftenassociatedwithhyperplasiaofbasalcells(see
+
+Fig.24.15B )orwithatrophyanddiffusethinningoftheepidermalsurface.Thedermiscontainsthickened,blue-grayelasticfibers(solarelastosis),theresultofchronicsundamage.Thestratumcorneumisthickenedandshowsabnormalretentionofnuclei(parakeratosis).Uncommonly,full-thicknessepidermalatypiaisseen;suchlesionsareconsideredsquamouscellcarcinomainsitu(
+
+Fig.24.15C
+
+Actinic keratoses are very common in fair-skinned individuals and increase in incidence with age and sun exposure.
+As would be expected, there is a predilection for sun-exposed areas (face, arms, dorsum of the hands).
+Despite the low risk for malignant progression, actinic keratoses are often treated, either to prevent progression or for cosmetic reasons.
+Local eradication with cryotherapy (superficial freezing) or topical agents is effective and safe.
+Seborrheic keratosis: Round,flatplaquesmadeupofproliferatingmonotonousepidermalbasalcells,whichsometimescontainmelanin.Hyperkeratosisandkeratin-filledcystsarecharacteristic.
+Actinic keratosis: Presentonsun-exposedskin,theselesionsshowcytologicatypiainlowerpartsoftheepidermisandinfrequentlyprogresstocarcinomainsitu.
+Althoughbothoftheselesionsareassociatedwithoncogenicmutations,malignanttransformationisexceedinglyrareinseborrheickeratosesandoccursinonlyasmallsubsetofactinickeratoses.
+Squamous cell carcinoma is a common tumor that typically arises on sun-exposed sites in older adults.
+These tumors have a higher incidence in men than in women.
+Cutaneous squamous cell carcinoma is mainly caused by UV light exposure, which leads to widespread DNA damage and extremely high mutational loads (Chapter 6).
+As one might imagine, patients with the rare disorder xeroderma pigmentosum, which disrupts repair of UV-induced DNA damage, are at an exceptionally high risk.
+TP53 mutations are common, as are activating mutations in RAS and loss-of-function mutations in Notch receptors, which transmit signals that regulate the orderly differentiation of normal squamous epithelia.
+Fig.
+Immunosuppression, particularly in organ transplant recipients, is associated with an increased incidence of cutaneous squamous cell carcinomas that are likely to be associated with HPV infection.
+Other predisposing factors include industrial carcinogens (tars and oils), chronic non-healing ulcers, old burn scars, ingestion of arsenicals, and ionizing radiation.
+MORPHOLOGYSquamouscellcarcinomasinsituappearassharplydefined,red,scalingplaques;someappeartoariseinassociationwithprioractinickeratoses.Microscopically,squamouscellcarcinomainsituischaracterizedbyhighlyatypicalcellsatalllevelsoftheepidermis,withnuclearcrowdinganddisorganization.Moreadvanced,invasivesquamouscellcarcinomasarenodular,oftenscalylesionsthatmayundergoulceration(
+
+Fig.24.16A ).Suchtumorsshowvariabledegreesofdifferentiation,rangingfromtumorswithcellsarrangedinorderlylobulesthatexhibitextensivekeratinizationtoneoplasmsconsistingofhighlyanaplasticcellswithfociofnecrosisandonlyabortive,single-cellkeratinization(dyskeratosis)(
+
+Fig.24.16B
+
+Invasive squamous cell carcinomas of the skin often are discovered while small and resectable.
+Tumors arising from actinic keratoses may be locally aggressive but generally metastasize only after long periods of time, while those arising in burn scars, ulcers, and non–sun-exposed skin often behave more aggressively.
+Squamous cell carcinomas arising at internal sites (oropharynx, lung, esophagus, anus) are generally invasive and aggressive, possibly because (unlike in the skin) early lesions go unrecognized.
+Fig.
+Basalcellcarcinomasmanifestaspearly papules,oftenwith prominent,dilatedsubepidermalbloodvessels(telangiectasia)
+
+Fig.24.17A ).Sometumorscontainmelaninpigmentandcanhaveanappearancesimilartomelanocyticneviormelanomas.Microscopically,thetumorcellsresemblethenormalepidermalbasalcelllayerorfolliculargerminativeelements.Becausetheyarisefromeithertheepidermisorthefollicularepithelium,theyarenotencounteredonmucosalsurfaces.Twocommonpatternsareseen:multifocal superficial growths, originatingfromtheepidermis,andnodular lesions growingdownwardintothedermisascordsandislandsofvariablybasophiliccellswithhyperchromaticnuclei,embeddedinafibroticormucinousstromalmatrix(
+
+Fig.24.17B ).Peripheraltumorcellnucleialignintheoutermostlayer(apatterntermedpalisading),whichoftenseparatesfromthestroma,creatingacharacteristiccleft(
+
+Fig.24.17C
+
+It is estimated that more than 1 million basal cell carcinomas are treated in the United States annually.
+Risk factors for cutaneous squamous cell carcinoma includefair skin, UV light exposure, exposure to carcinogenic chemicals, chronic skin inflammation and scarring, and HPV infection(in the setting of immunosuppression).
+Cutaneous squamous cell carcinoma has the potential for metastasis but usually is recognized and excised before it does so.
+Basal cell carcinoma, the most common malignancy worldwide, is a locally aggressive tumor associated with mutations in theHedgehog pathway.
+Metastasis is very rare.
+Strictly speaking, the term nevus denotes any congenital lesion of the skin.
+Indeed, the growth and migration of nevus cells from the dermoepidermal junction into the underlying dermis is accompanied by morphologic changes that are taken as evidence of cellular senescence (
+
+Fig.
+24.18 ).
+Superficial nevus cells are larger and tend to produce melanin pigment and grow in nests; deeper nevus cells are smaller, produce little or no pigment, and grow in cords or single cells.
+The deepest nevus cells have fusiform contours and grow in fascicles.
+This sequence of morphologic changes is of diagnostic importance, since they are absent from  melanomas.
+Common melanocytic nevi are tan-to-brown, uniformly pigmented, small papules (5 mm or less across) with well-defined, rounded borders (
+
+Fig.
+24.19A ).
+Eventually, most junctional nevi grow into the underlying dermis as nests or cords of cells (compound nevi), and in older lesions the epidermal nests may be lost entirely, creating intradermal nevi (
+
+Fig.
+(A) Normal skin shows only scattered melanocytes.
+(B) Junctional nevus.
+(C) Compound nevus.
+(D) Intradermal nevus.
+(E) Intradermal nevus with extensive cellular senescence.
+Fig.
+24.19 Melanocyticnevus.(A)Melanocyticneviarerelativelysmall,symmetric,anduniformlypigmented.(B)Anevuscomposedofmelanocytesthatlosepigmentationandbecomesmallerandmoredispersedastheyextendintothedermis—allsignsthatspeaktothebenignnatureoftheproliferation.
+have an increased risk of developing melanoma.
+Microscopically,dysplasticneviaremostlycompoundnevithatexhibitbotharchitecturalandcytologicevidenceofabnormalgrowth.Nevuscellnestswithintheepidermismaybeenlargedandexhibitabnormalfusionorcoalescencewithadjacentnests(bridging).Aspartofthisprocess,singlenevuscellsbegintoreplacethenormalbasalcelllayeralongthedermoepidermaljunction,producingso-called“lentiginous hyperplasia”(
+
+Fig.24.20B ).Cytologicatypiaconsistingofirregular,oftenangulated,nuclearcontoursandhyperchromasiaisfrequentlyobserved(
+
+Fig.24.20B-C ).Associatedalterationsalsooccurinthesuperficialdermis.Theseconsistofasparselymphocyticinfiltrate,releaseofmelaninpigmentthatisphagocytosedbydermalmacrophages(melaninincontinence),andlinearfibrosissurroundingepidermalnestsofmelanocytes.Thesedermalchangesareelementsofthehostresponsetotheselesions.
+Unlike ordinary nevi, dysplastic nevi have a tendency to occur on body surfaces not exposed to the sun as well as on sun-exposed sites.
+Familial dysplastic nevus syndrome is strongly associated with melanoma, as the lifetime risk for the development of melanoma in affected individuals is close to 100%.
+Today, as a result of increased public awareness of the earliest signs of skin melanomas, most melanomas are cured surgically.
+Nonetheless, the incidence of these lesions has increased dramatically over the past several decades, at least in part as a result of increasing sun exposure and/or higher detection rates resulting from vigorous surveillance.
+As with other cutaneous malignancies, melanoma is mainly caused by UV light–induced DNA damage that leads to the stepwise acquisition of driver mutations.
+The incidence is highest in sun-exposed skin and in geographic locales such as Australia, where sun exposure is high and much of the population is fair-skinned.
+This then progresses to the phase of melanoma in situ, which is marked by radial growth within the epidermis, often for a prolonged period (
+
+Fig.
+24.21D ).
+During this stage, melanoma cells do not have the capacity to invade and metastasize.
+With time, a vertical growth phase supervenes, in which the tumor grows downward into the deeper dermal layers as an expansile mass lacking cellular maturation (
+
+Fig.
+24.21E ).
+This event often is heralded by the development of a nodule in a previously flat lesion and correlates with the emergence of metastatic  potential.
+(A) Normal skin shows only scattered melanocytes.
+(B) Lentiginous melanocytic hyperplasia.
+(C) Lentiginous compound nevus with abnormal architecture and cytologic features (dysplastic nevus).
+(D) Early or radial growth phase melanoma (large dark cells in epidermis) arising in a nevus.
+(E) Melanoma in vertical growth phase with metastatic potential.
+Note that no melanocytic nevus precursor is identified in most cases of melanoma.
+They are believed to arise de novo, perhaps all using the same pathway.
+Telomerase Loss of Loss of activation p16 p53, PTEN
+
+Melanoma, Melanoma, (e.g., nevus) atypia
+
+Fig.
+24.22 Molecularevolutionofcutaneousmelanoma.Themostimportantdrivermutationsandtheoverallmutationalburden(pointmutationsandgenomiccopy-numbervariations)atvarioushistologicphasesofmelanocyticlesionprogressionareindicated.Notethatasthetumormetastasizestointernalsites,UVlight–inducedDNAdamageleadingtopointsubstitutionsceases,andcopynumberchangesrelatedtoaneuploidyincrease.
+CDNK2A and its encoded tumor suppressor p16, the tumor shifts to the invasive vertical phase of growth.
+Throughout this cutaneous phase of tumor evolution, exposure to UV light adds to the mutational burden and increases the chances of tumor progression.
+Finally, with additional mutations in genes such as tumor suppressors TP53 and PTEN, the tumor acquires the capacity for metastasis.
+MORPHOLOGYUnlikebenignnevi,melanomasoftenexhibitstriking variations in pigmentation, includingshadesofblack,brown,red,darkblue,andgray(
+
+Fig.24.23A ).Theborders are irregular andoften“notched.”Microscopically,malignantcellsgrowaspoorlyformednestsorasindividualcellsatalllevelsoftheepidermis(pagetoidspread)andinexpansiledermalnodules;theseconstitutetheradialandverticalgrowthphases,respectively(
+
+Fig.24.23B-C ).Ofnote,superficialspreadingmelanomasareoftenassociatedwithabrisklymphocyticinfiltrate(
+
+Fig.24.23B ),afeaturethatmayreflectahostresponsetotumor-specificantigens.Increasing thickness strongly correlates with worse biologic behavior of melanomas (termed Breslow thickness).
+Byrecordingandusingtheseandothervariablesinaggregate,accurateprognosticationispossible.
+Although most of these lesions arise in the skin, they also may occur in the oral and anogenital mucosal surfaces, the esophagus, the meninges, and the eye.
+The following discussion applies to cutaneous melanomas.
+Melanoma of the skin usually is asymptomatic, although pruritus may be an early manifestation.
+The most important clinical sign is a change in the color or size of a pigmented lesion.
+The main clinical warning signs are as follows: 1.
+Rapid enlargement of a preexisting nevus 2.
+3.
+Development of a new pigmented lesion during adult life 4.
+Irregularity of the borders of a pigmented lesion 5.
+Variegation of color within a pigmented lesion
+
+These principles are expressed in the so-called “ABCs” of melanoma: asymmetry, border, color, diameter, and evolution (change of an existing nevus).
+It is vitally important to recognize melanomas and intervene as rapidly as possible.
+The vast majority of superficial lesions are curable surgically, while metastatic melanoma has a very poor prognosis.
+The probability of metastasis is predicted by measuring the depth of invasion in millimeters of the vertical growth phase nodule from the top of the granular cell layer of the overlying epidermis (Breslow thickness).
+24.23 Melanoma.(A)Lesionstendtobelargerthannevi,withirregularcontoursandvariablepigmentation.Macularareasindicatesuperficial(radial)growth,whileelevatedareasindicatedermalinvasion(verticalgrowth).(B)Radialgrowthphase,withspreadofnestedandsinglemelanomacellswithintheepidermis.(C)Verticalgrowthphase,withnodularaggregatesofinfiltratingtumorcellswithinthedermis.(D)Melanomacellswithhyperchromaticirregularnucleiofvaryingsizethathaveprominentnucleoli.Anatypicalmitoticfigureispresentinthecenterofthefield).Theinset showsasentinellymphnodecontainingatinyclusterofmetastaticmelanoma(arrow), detectedbystainingforthemelanocyticmarkerHMB-45.
+Agents that selectively inhibit mutant BRAF and KIT have produced dramatic responses in patients with metastatic tumors with BRAF and KIT mutations, respectively, an encouraging development in a previously hopeless disease.
+Such molecular classification schemes are critical for progress in targeted therapy.]
+
+Cancer Genome Atlas Network: Genomic classification of cutaneous melanoma, Cell 161:1681, 2015.
+[A genomic study of cutaneous melanoma that highlights the different molecular subtypes and common pathogenic pathways.]
+
+Elder DE: Dysplastic nevi: an update, Histopathology 56:112, 2010.
+[A discussion of the pathogenesis, clinical features, and targeted treatment options for psoriasis.]
+
+Ratushny V, Gober MD, Hick R, et al: From keratinocyte to cancer: the pathogenesis and modeling of cutaneous squamous cell carcinoma, J Clin Invest 122:464, 2012.
+[Models of human epidermal carcinogenesis indicate that multiple mutations in specific pathways are required for malignant transformation.]
+
+Ujiie H, Shibaki A, Nishie W, et al: What’s new in bullous pemphigoid, J Dermatol 37:194, 2010.

@@ -1,0 +1,257 @@
+The peripheral lymphoid organs comprise the lymph nodes, the spleen, and the mucosal lymphoid tissues of the gut, the nasal and respiratory tract, the urogenital tract, and other mucosa.
+Panel a is a transmission electron micrograph showing the plasma membrane of a cultured CHo cell (the Chinese hamster ovary cell line) infected with influenza virus.
+many virus particles can be seen budding from the cell surface.
+Epithelia comprise the skin and the linings of the body’s tubular structures— the respiratory, urogenital, and gastrointestinal tracts.
+Epithelia in these locations are specialized for their particular functions and possess unique innate defense strategies against the microbes they typically encounter (Fig.
+2.5 and Fig.
+2.6).
+Epithelial cells are held together by tight junctions, which effectively form a seal against the external environment.
+The internal epithelia are known as mucosal epithelia because they secrete a viscous fluid called mucus, which contains many glycoproteins called mucins.
+Mucus has a number of protective functions.
+β-Defensins (and some α-defensins) are made by epithelia outside the gut, primarily in the respiratory and urogenital tracts, skin, and tongue.
+Because most microorganisms enter the body through the mucosa of the gut and respiratory system, skin, or urogenital tract, macrophages in the submucosal tissues are the first cells to encounter most pathogens, but they are soon reinforced by the recruitment of large numbers of neutrophils to sites of infection.
+Another MHC gene with a nonimmune function encodes the enzyme 21-hydroxylase, which, when deficient, causes congenital adrenal hyperplasia and, in severe cases, salt-wasting syndrome.
+Rare cases of a defect in the human FOXN1 gene (which is on chromosome 17) have been associated with T-cell immunodeficiency, absence of a thymus, congenital alopecia, and nail dystrophy.
+In mice, the thymus continues to develop for 3–4 weeks after birth, whereas in humans it is fully developed at birth.
+The rate of T-cell production by the thymus is greatest before puberty.
+After puberty, the thymus begins to shrink, and the production of new T cells in adults is reduced, although it does continue throughout life.
+In both mice and humans, removal of the thymus after puberty is not accompanied by any notable loss of T-cell function or numbers.
+As fetal thymocytes do not express the enzyme TdT, there are no N-nucleotides contributing additional diversity at the junctions between V, D, and J gene segments of the T-cell receptors in these two fetally derived
+
+V 2–7D1 D2 J2 C V˜4J˜1 C˜1 Stem cells in adult Starting during late fetal development ° ° ° ° ° V 2–7D1 D2 J2 C° ° ° ° ° V˜7J˜ C˜ ˜:° cells home to lymph nodes and spleen and are programmed to secrete IFN-˜ ˜:° cells home to intestinal epithelium and are programmed to secrete IFN-˜ 107 106 105 104 103 15 16 17 18 19 1 2 V1 D2 J2 C V6 J1 C1 C1 Numbers of thymocytes skin epidermis uterus skin, dermis lung spleen, lymph nodes liver intestinal epithelium Days of gestation Birth Weeks of age V1 D2 J2 C V 5 J1 V 2–7D1 D2 J2 C V˜4J˜1 C˜1 Stem cells predominant in fetus and newborn, rare in adult Starting day 17 of development Stem cells in fetus Days 14–18 of development Stem cells in fetus Days 16–19 of development V˜5 V˜6 V˜4 and V˜1 V˜1,2,4 and V˜7 ° ° ° ° ˜ ˜ ˜ ˜ ˜:° thymocytes ° ° ° °˜ ˜ ° ° ° ° ° V°6D 1D 2J 2 C V˜1J˜ C˜ ° ° ° ° ˜:° T cells become established in skin epidermis and are programmed to secrete keratinocyte growth factor, and infammatory cytokines and chemokines ˜:° T cells become established in mucosal epithelia, including reproductive tract, lung, and skin dermis, and are programmed to secrete IL-17 ˜:° cells home to lymph nodes, spleen, lung, and skin dermis and are programmed to secrete IL-17 ˜:° cells home to lymph nodes, spleen, lung, and liver and are programmed to secrete IL-4 and IFN-˜
+
+Fig.
+Philpott, K.I., Viney, J.L., Kay, G., Rastan, S., Gardiner, E.M., Chae, S., Hayday, A.C., and Owen, M.J.: Lymphoid development in mice congenitally lacking T cell receptor αβ-expressing cells.
+Science 1992, 256:1448–1453.
+von Boehmer, H., Aifantis, I., Azogui, O., Feinberg, J., Saint-Ruf, C., Zober, C., Garcia, C., and Buer, J.: Crucial function of the pre-T-cell receptor (TCR) in TCRβ selection, TCRβ allelic exclusion and α:β versus γ:δ lineage commitment.
+Immunol.
+Rev.
+1998, 165:111–119.
+Cytokines produced by TH17 cells, including IL-17 and IL-22, are also important in activating barrier epithelial cells in the gastrointestinal, respiratory, and urogenital tracts and the skin, to produce antimicrobial peptides that resist microbial invasion.
+Pathogens most commonly enter the body across the epithelial barriers of the mucosa lining the respiratory, digestive, and urogenital tracts, or through damaged skin.
+The first contact with a new host occurs through an epithelial surface, such as the skin or the mucosal surfaces of the respiratory, gastrointestinal, or urogenital tracts.
+The mucosal immune system comprises the internal body surfaces that are lined by a mucus-secreting epithelium—the gastrointestinal tract, the upper and lower respiratory tract, the urogenital tract, and the middle ear.
+respiratory tract gastrointestinal tract urogenital tract conjunctiva esophagus stomach intestine sinus middle ear trachea lungs oral cavity lachrymal gland salivary gland Mucosal tissues of the human body mammary gland kidney uterus bladder vagina Fig.
+The tissues of the mucosal immune system are the lymphoid organs and cells associated with the intestine, respiratory tract, and urogenital tract, as well as the oral cavity, pharynx, middle ear, and the glands associated with these tissues, such as the salivary glands and lachrymal glands.
+Worldwide deaths annually from mucosal infections Acute respiratory infections (4 million) Diarrheal diseases (2.2 million) Tuberculosis (1.5 million) HIV/AIDS (2 million) Measles (400,000) Hepatitis B (103,000*) Whooping cough (294,000) Roundworm and hookworm (6000) 0 4 million3 million2 million1 million
+
+Because of their physiological functions in gas exchange (the lungs), food absorption (the gut), sensory activities (eyes, nose, mouth, and throat), and reproduction (uterus and vagina), the mucosal surfaces are thin and permeable barriers to the interior of the body.
+The importance of these tissues to life means that effective defense mechanisms are essential to protect them from invasion.
+Similar issues are faced at other mucosal surfaces, such as the respiratory tract and female genital
+
+Fig.
+The human immunodeficiency virus (HIV) that causes AIDS enters through the mucosa of the urogenital tract or is secreted into breast milk and passed from mother to child in this way.
+Here, protective immunity against pathogens is essential, but many of the antigens entering these tissues are also harmless, being derived from commensal organisms, pollen, other innocuous environmental material, and, in the lower urogenital tract, seminal fluid.
+Nevertheless, some lymphocytes that have been primed in the GALT, for example, can also recirculate as effector cells to other mucosal tissues such as the respiratory tract, urogenital tract, and lactating breast.
+A further example has been shown in experimental animals, in which nasal immunization has a special ability to prime immune responses in the urogenital tract against HIV.
+The mechanisms behind this are unknown.
+Some common pathogens of the respiratory mucosa (such as Haemophilus influenzae) and the genital mucosa (such as Neisseria gonorrhoeae) produce proteolytic enzymes that can cleave IgA1, whereas IgA2 is resistant to cleavage.
+Naz, R.K.: Female genital tract immunity: distinct immunological challenges for vaccine development.
+J .Reprod.
+Immunol.
+2012, 93:1–8.
+Immunodeficiencies occur when one or more components of the immune system are defective; immunodeficiencies are classified as primary (inherited, or congenital) or secondary (acquired).
+Autosomal recessive deficiencies in other components of the preBCR also block early Bcell development and cause severe Bcell deficiency and congenital agammaglobulinemia similar to that of XLA.
+These disorders are much rarer than XLA, and include mutations in the genes that encode the μ heavy chain (IGHM), which is the second most common cause of agammaglobulinemia; λ5 (IGLL1); and Igα (CD79A) and Igβ (CD79B) (see Fig.
+13.2).
+Inherited deficiencies of neutrophil production (neutropenias) are classified either as severe congenital neutropenia (SCN) or cyclic neutropenia.
+In severe congenital neutropenia, which can be inherited as a dominant or recessive trait, the neutrophil count is persistently less than 0.5 ×109 per liter of blood (normal numbers are 3 ×109 to 5.5 × 109 per liter).
+Defects in neutrophil development caused by congenital neutropenias result in profound defects in antibacterial defense.
+Congenital asplenia (a rare inherited absence of the spleen), surgical removal of the spleen, and destruction of spleen function by certain diseases are associated with a lifelong predisposition to overwhelming infection by S.
+Of the eight types of herpesvirus that infect humans, at least one of the five most common types—herpes simplex virus (HSV)1 and 2 (both of which can cause labial and genital herpes), Epstein–Barr virus (EBV, which causes infectious mononucleosis), varicellazoster (which causes chickenpox and shingles), and cytomegalovirus (CMV)—infects nine out of ten people, and typically establishes lifelong latency.
+Here we highlight major mechanisms by which these viruses succeed (Fig.
+13.23).
+Central to the longterm survival of the DNA viruses is evasion of CTLs and NK cells.
+The presentation of viral peptides by MHC class I molecules at a cell surface signals CD8 T cells to kill the infected cell.
+In the genital and gastrointestinal mucosae, which are the dominant sites of primary infection by sexual transmission, HIV virions establish infection initially in a small number of mucosal immune cells that express CCR5—effector memory CD4 T cells, dendritic cells, and macrophages.
+Because CCR5 dominates on CD4expressing immune cells resident at the major sites of viral transmission—sites that are constantly exposed to commensal microbes and thus harbor large numbers of activated immune cells (mucosal tissues of the female and male genital tracts or rectum for sexual transmission; upper gastrointestinal tract for mothertochild transmission)—CCR5tropic R5 strains of virus are typically required for transmission, and dominate early in infection.
+Before HIV can contact CD4expressing immune cells in the genital and intestinal mucosae, it must traverse the epithelium of these tissues.
+Here, the CCR5tropic variants of the virus also have an advantage.
+Some of these agents can also reduce the transmission of other sexually transmitted diseases (for example, genital herpes) that increase the risk of HIV transmission.
+Finally, there is increasing interest in the prophylactic use of antiretroviral drugs (referred to as preexposure prophylaxis, or PrEP), which are administered either topically or orally to individuals at high risk for contracting HIV.
+Bolze, A., Mahlaoui, N., Byun, M., Turner, B., Trede, N., Ellis, S.R., Abhyankar, A., Itan, Y., Patin, E., Brebner, S., et al.: Ribosomal protein SA haploinsufficiency in humans with isolated congenital asplenia.
+Science 2013, 340:976–978.
+Cunningham-Rundles, C., and Ponda, P.P.: Molecular defects in Tand B-cell primary immunodeficiency diseases.
+Nat.
+Rev.
+Immunol.
+2005, 5:880–892.
+Koss, M., Bolze, A., Brendolan, A., Saggese, M., Capellini, T.D., Bojilova, E., Boisson, B., Prall, O.W.J., Elliott, D.A., Solloway, M., et al.: Congenital asplenia in mice and humans with mutations in a Pbx/Nkx2-5/p15 module.
+Dev.
+Cell 2012, 22:913–926.
+Marodi, L., and Notarangelo, L.D.: Immunological and genetic bases of new primary immunodeficiencies.
+Nat.
+Rev.
+Immunol.
+2007, 7:851–861.
+13-3 Defects in T-cell development can result in severe combined immunodeficiencies.
+Buckley, R.H., Schiff, R.I., Schiff, S.E., Markert, M.L., Williams, L.W., Harville, T.O., Roberts, J.L., and Puck, J.M.: Human severe combined immunodeficiency: genetic, phenotypic, and functional diversity in one hundred eight infants.
+J.
+Pediatr.
+1997, 130:378–387.
+Klein, C., and Welte, K.: Genetic insights into congenital neutropenia.
+Clin.
+Rev.
+Allergy Immunol.
+2010, 38:68–74.
+Netea, M.G., Wijmenga, C., and O’Neill, L.A.J.: Genetic variation in Toll-like receptors and disease susceptibility.
+Nat.
+Immunol.
+2012, 13:535–542.
+Spritz, R.A.: Genetic defects in Chediak–Higashi syndrome and the beige mouse.
+J.
+Clin.
+Immunol.
+1998, 18:97–105.
+Suhir, H., and Etzioni, A.: The role of Toll-like receptor signaling in human immunodeficiencies.
+Clin.
+Rev.
+Allergy Immunol.
+2010, 38:11–19.
+13-16 Mutations in the molecular regulators of inflammation can cause disease.’
+
+Delpech, M., and Grateau, G.: Genetically determined recurrent fevers.
+Curr.
+Opin.
+Immunol.
+2001, 13:539–542.
+Dinarello, C.A.: Immunological and inflammatory functions of the interleukin-1 family.
+Annu.
+Rev.
+Immunol.
+2009, 27:519–550.
+Drenth, J.P., and van der Meer, J.W.: Hereditary periodic fever.
+N.
+Engl.
+J.
+Med.
+2001, 345:1748–1757.
+Kastner, D.L., and O’Shea, J.J.: A fever gene comes in from the cold.
+Nat.
+Genet.
+2001, 29:241–242.
+In healthy humans, these cells represent less than 6% of the leukocytes in the circulation; most eosinophils are found in tissues, especially in the connective tissue immediately underneath respiratory, gut, and urogenital epithelium, implying a likely role for these cells in defense against invading organisms at these sites.
+They possess numerous cell-surface receptors, including receptors for cytokines (such as IL-5), Fcγ and Fcα receptors, and the complement receptors CR1 and CR3, through which they can be activated and stimulated to degranulate.
+For example, parasites coated with IgG, C3b, or IgA can cause eosinophil degranulation.
+In allergic tissue reactions, the large concentrations of IL-5, IL-3, and GM-CSF that are typically present are likely to contribute to degranulation.
+When activated, eosinophils express two kinds of effector function.
+First, they can release highly toxic granule proteins and free radicals, which can kill microorganisms and parasites but also can cause significant damage to host tissues in allergic reactions (Fig.
+14.10).
+Second, they can synthesize chemical mediators, including prostaglandins, leukotrienes, and cytokines.
+Sprecher, E., Tesfaye-Kedjela, A., Ratajczak, P., Bergman, R., and Richard, G.: Deleterious mutations in SPINK5 in a patient with congenital ichthyosiform erythroderma: molecular testing as a helpful diagnostic tool for Netherton syndrome.
+Clin.
+Exp.
+Dermatol.
+2004, 29:513–517.
+Although the thymus expresses many genes, and thus self proteins, common to all cells, it is not obvious how antigens that are specific to specialized tissues, such as retina or ovary (first panel), gain access to the thymus to promote the negative selection of immature autoreactive thymocytes.
+It is now known that a gene called AIRE promotes the expression of many tissue‑specific proteins in thymic medullary cells.
+Autoimmune congenital heart block is caused by fibrosis of the developing cardiac conducting tissue, which expresses abundant Ro antigen.
+Ro protein is a constituent of an intracellular small cytoplasmic ribonucleoprotein.
+Pemphigus vulgaris usually starts with lesions in the oral and genital mucosa; only later does the skin become involved.
+Shown is a section of a human prostate cancer that has been stained with a peroxidase-conjugated antibody against HLA class I molecules.
+The second category of tumor rejection antigens is the cancer-testis antigens.
+These are proteins encoded by genes that are normally expressed only in male germ cells in the testis.
+Tumor cells show widespread abnormalities of gene expression, including the activation of genes encoding cancer-testis antigens, such as the melanoma-associated antigens (MAGE) (see Fig.
+16.17).
+When expressed by tumor cells, peptides derived from these ‘germ-cell’ proteins can now be presented to T cells by MHC class I molecules.
+Perhaps the cancer-testis antigen best characterized immunologically is NY-ESO-1 (New York esophageal squamous cell carcinoma-1), which is highly immunogenic and is expressed by a variety of human tumors, including melanomas.
+Cancer-testis antigens such as the melanoma MAGE antigens discussed above probably represent early developmental antigens reexpressed in the process of tumorigenesis.
+One such vaccine, sipuleucel-T (Provenge), was recently approved for treatment of metastatic prostate cancer.
+In this therapy, a patient’s monocytes are extracted from peripheral blood and cultured with a fusion protein containing the antigen prostatic acid phosphatase (PAP), which is expressed by most prostate cancers, and the cytokine granulocyte–macrophage colony-stimulating factor (GM-CSF), which induces monocytes to undergo maturation to monocyte-derived dendritic cells.
+Patients with metastatic melanoma who were treated with ipilimumab showed an increase in the number and activity of T cells recognizing NY-ESO-1, a cancer-testis antigen expressed by melanoma.
+One vaccine using dendritic cells that present tumor antigens has been approved for treating prostate cancer.
+A good example is herpes simplex virus type 2, which is transmitted venereally, becomes latent in nerve tissue, and causes genital herpes, which is frequently recurrent.
+The invisibility of this virus seems to be caused by a viral protein, ICP-47, that binds to the TAP complex (see Section 6-3) and inhibits peptide transport into the endoplasmic reticulum in infected cells.
+A similar example in this category of chronic infection is genital warts, caused by certain papilloma viruses that evoke very little immune response, particularly a cell-mediated response.
+Kantoff, P.W., Higano, C.S., Shore, N.D., Berger, E.R., Small, E.J., Penson, D.F., Redfern, C.H., Ferrari, A.C., Dreicer, R., Sims, R.B., et al.: Sipuleucel-T immunotherapy for castration-resistant prostate cancer.
+N.
+Engl.
+J.
+Med.
+2010, 363:411–422.
+Kenter, G.G., Welters, M.J., Valentijn, A.R., Lowik, M.J., Berends-van der Meer, D.M., Vloon, A.P., Essahsah, F., Fathers, L.M., Offringa, R., Drijfhout, J.W., et al.: Vaccination against HPV-16 oncoproteins for vulvar intraepithelial neoplasia.
+N.Engl.
+J.
+Med.
+2009, 361:1838–1847.
+References.
+Mao, C., Koutsky, L.A., Ault, K.A., Wheeler, C.M., Brown, D.R., Wiley, D.J., Alvarez, F.B., Bautista, O.M., Jansen, K.U., and Barr, E.: Efficacy of human papillomavirus-16 vaccine to prevent cervical intraepithelial neoplasia: a randomized controlled trial.
+Obstet.
+Gynecol.
+2006, 107:18–27.
+To produce transgenic mice, a cloned gene is introduced into the mouse genome by microinjection into the male pronucleus of a fertilized egg, which is then implanted into the uterus of a pseudopregnant female mouse.
+In some of the eggs, the injected DNA becomes integrated randomly into the genome, giving rise to a mouse that has an extra genetic element of known structure, the transgene (Fig.
+A.43).
+This technique allows one to study the impact of a newly discovered gene on development, to identify the regulatory regions of a gene required for its normal tissue-specific expression, to determine the effects of its overexpression or its expression in inappropriate tissues, and to find out the impact of mutations on gene function.
+These ES cells are then injected into a blastocyst, which is reimplanted into the uterus.
+The cells carrying the disrupted gene become incorporated into the developing embryo and contribute to all tissues of the resulting chimeric offspring, including those of the germline.
+The mutated gene can therefore be transmitted to some of the offspring of the original chimera, and further breeding to homozygosity of the mutant gene produces mice that completely lack the expression of that particular gene product (Fig.
+A.45).
+The effects of the absence of the gene’s function can then be
+
+Fig.
+A.44 The deletion of specific genes can be accomplished by homologous recombination.
+When pieces of DNA are introduced into cells, they can integrate into cellular DNA in two different ways.
+If they randomly insert into sites of DNA breaks, the whole piece is usually integrated, often in several copies.
+However, extrachromosomal DNA can also undergo homologous recombination with the cellular copy of the gene, in which case only the central, homologous region is incorporated into cellular DNA.
+Inserting a selectable marker gene such as resistance to neomycin (neor) into the coding region of a gene does not prevent homologous recombination, and it achieves two goals.
+First, any cell that has integrated the injected DNA is protected from the neomycin-like antibiotic G418.
+Second, when the gene recombines with homologous cellular DNA, the neor gene disrupts the coding sequence of the modified cellular gene.
+Homologous recombinants can be discriminated from random insertions if the gene encoding herpes simplex virus thymidine kinase (HSV-tk) is placed at one or both ends of the DNA construct, which is often known as a ‘targeting construct’ because it targets the cellular gene.
+In random DNA integrations, HSV-tk is retained.
+HSV-tk renders the cell sensitive to the antiviral agent ganciclovir.
+However, as HSV-tk is not homologous to the target DNA, it is lost from homologous recombinants.
+Thus, cells that have undergone homologous recombination are uniquely resistant to both G418 and ganciclovir, and survive in a mixture of the two antibiotics.
+The presence of the disrupted gene has to be confirmed by Southern blotting or by PCR using primers in the neor gene and in cellular DNA lying outside the region used in the targeting construct.
+By using two different resistance genes, one can disrupt the two cellular copies of a gene, making a deletion mutant (not shown).
+Fig.
+A.45 Gene knockout in embryonic stem cells enables mutant mice to be produced.
+Specific genes can be inactivated by homologous recombination in cultures of embryonic stem cells (ES cells).
+Homologous recombination is performed as described in Fig.
+A.44.
+In this example, the gene encoding β2-microglobulin in ES cells is disrupted by homologous recombination with a targeting construct.
+Only a single copy of the gene needs to be disrupted.
+ES cells in which homologous recombination has taken place are injected into mouse blastocysts.
+If the mutant ES cells give rise to germ cells in the resulting chimeric mice (striped in the figure), the mutant gene can be transferred to their offspring.
+By breeding the mutant gene to homozygosity, offspring can be tested to determine if a mutant phenotype is generated.
+In this case, the homozygous mutant mice lack MHC class I molecules on their cells, because MHC class I molecules have to pair with β2-microglobulin for surface expression.
+The β2-microglobulin-deficient mice can then be bred with mice transgenic for subtler mutants of the deleted gene, allowing the effect of such mutants to be tested in vivo.
+studied.
+In addition, the parts of the gene that are essential for its function can be identified by determining whether function can be restored by introducing different mutated copies of the gene back into the genome by transgenesis.
+14.5 top photograph from Sprecher, E., et al.: Deleterious mutations in SPINK5 in a patient with congenital ichthyosiform erythroderma: molecular testing as a helpful diagnostic tool for Netherton syndrome.
+Clin.
+Exp.
+Dermatol.
+2004, 29:513–517.
+Fig.
+14.14 photographs from Finotto, S., et al: Development of spontaneous airway changes consistent with human asthma in mice lacking T-bet.
+Science 2002, 295:336–338.
+Reprinted with permission from AAAS.
+Fig.
+In mammals they are produced by the epithelia of the respiratory and urogenital tracts, skin, and tongue.
+β sandwich A secondary protein structure composed of two β sheets that fold such that one lies over the other, as in an immunoglobulin fold.
+cancer-testis antigens Proteins expressed by cancer cells that are normally expressed only in male germ cells in the testis.
+capping A process occurring in the nucleus in which the modified purine 7-methylguanosine is added to the 5ʹ phosphate of the first nucleotide of the RNA transcript.
+capsular polysaccharides See capsulated bacteria.
+This is in contrast to severe congenital neutropenia (SCN), in which the inherited defect results in persistently low neutrophil numbers.
+imiquimod Drug (aldara) approved for treatment of basal cell carcinoma, genital warts, and actinic keratoses known to activate TLR-7, although not approved as an adjuvant for vaccines.
+Kostmann’s disease A form of severe congenital neutropenia, an inherited condition in which the neutrophil count is low.
+In Kostmann’s disease, this is due to a deficiency of the mitochondrial protein HAX1, which leads to apoptosis of developing myeloid cells and persistent neutropenia.
+KSR See kinase suppressor of Ras.
+melanoma-associated antigens (MAGE) Heterogeneous group of proteins of diverse or unknown functions characterized by restricted expression limited to tumors (i.e., melanoma) or testis germ cells.
+membrane associated ring finger (C3HC4) 1, MARCH-1 An E3 ligase expressed in B cells, dendritic cells, and macrophages that induces the constitutive degradation of MHC class II molecules, regulating their steady-state expression.
+membrane attack Effector pathway of complement based on formation of the membrane-attack complex (MAC).
+mucosal immune system The immune system that protects internal mucosal surfaces (such as the linings of the gut, respiratory tract, and urogenital tracts), which are the site of entry for virtually all pathogens and other antigens.
+NY-ESO-1 A particular highly immunogenic cancer-testis antigen expressed by many types of human tumors including melanoma.
+occupational allergies An allergic reaction induced to an allergen to which someone is habitually exposed in their work.
+oligoadenylate synthetase Enzyme produced in response to stimulation of cells by interferon.
+It synthesizes unusual nucleotide polymers, which in turn activate a ribonuclease that degrades viral RNA.
+Omenn syndrome A severe immunodeficiency disease characterized by defects in either of the RAG genes.
+Affected individuals make small amounts of functional RAG protein, allowing a small amount of V(D)J recombination.
+prostatic acid phosphatase (PAP) Enzyme expressed by prostate cancer cells used as tumor rejection antigen in the vaccine Sipuleucel-T (Provenge).
+proteasome A large intracellular multisubunit protease that degrades proteins, producing peptides.
+protein inhibitors of activated STAT (PIAS) A small family of proteins that inhibit STAT family transcription factors.
+protein-interaction domains, protein-interaction modules Protein domains, usually with no enzymatic activity themselves, that have binding specificity for particular sites (such as phosphorylated tyrosines, proline-rich regions, or membrane phospholipids) on other proteins or cellular structures.
+severe congenital neutropenia (SCN) An inherited condition in which the neutrophil count is persistently extremely low.
+sipuleucel-T (Provenge) Cell-based immunotherapy used to treat prostate cancer that combined prostatic acid phosphatase as a tumor rejection antigen presented by dendritic cells derived from a patient's monocytes.
+sirolimus See rapamycin.

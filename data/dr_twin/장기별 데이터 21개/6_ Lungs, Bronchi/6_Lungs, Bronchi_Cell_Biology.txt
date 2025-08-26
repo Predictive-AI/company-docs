@@ -1,0 +1,1033 @@
+The elastic fibers that result enable skin and other tissues, such as arteries and lungs, to stretch and recoil without tearing.
+Intrinsically disordered regions of proteins are frequent in nature, and they have important functions in the interior of cells.
+As we have already seen, proteins often have loops of polypeptide chain that protrude from the core region of a protein domain to bind other molecules.
+Some of these loops remain largely unstructured until they bind to a target molecule, adopting a specific folded conformation only when this other molecule is bound.
+Many proteins were also known to have intrinsically disordered tails at one or the other end of a structured domain (see, for example, the histones in Figure 4–24).
+By binding reversibly to oxygen gas through its iron atom, heme enables hemoglobin to pick up oxygen in the lungs and release it in the tissues.
+Sometimes these small molecules are attached covalently and permanently to their protein, thereby becoming an integral part of the protein molecule itself.
+We shall see in Chapter 10 that proteins are often anchored to cell membranes through covalently attached lipid molecules.
+And membrane proteins exposed on the surface of the cell, as well as proteins secreted outside the cell, are often modified by the covalent addition of sugars and oligosaccharides.
+Multienzyme Complexes Help to Increase the Rate of Cell Metabolism
+
+The efficiency of enzymes in accelerating chemical reactions is crucial to the maintenance of life.
+Cells, in effect, must race against the unavoidable processes of decay, which—if left unattended—cause macromolecules to run downhill toward greater and greater disorder.
+If the rates of desirable reactions were not greater than the rates of competing side reactions, a cell would soon die.
+We can get some idea of the rate at which cell metabolism proceeds by measuring the rate of ATP utilization.
+A typical mammalian cell “turns over” (i.e., hydrolyzes and restores by phosphorylation) its entire ATP pool once every 1 or 2 minutes.
+For each cell, this turnover represents the utilization of roughly 107 molecules of ATP per second (or, for the human body, about 1 gram of ATP every minute).
+The rates of reactions in cells are rapid because enzyme catalysis is so effective.
+Some enzymes have become so efficient that there is no possibility of further useful improvement.
+The factor that limits the reaction rate is no longer the enzyme’s intrinsic speed of action; rather, it is the frequency with which the enzyme collides with its substrate.
+Such a reaction is said to be diffusion-limited (see Panel 3–2, pp.
+142–143).
+The amount of product produced by an enzyme will depend on the concentration of both the enzyme and its substrate.
+If a sequence of reactions is to occur extremely rapidly, each metabolic intermediate and enzyme involved must be present in high concentration.
+However, given the enormous number of different reactions performed by a cell, there are limits to the concentrations that can be achieved.
+In fact, most metabolites are present in micromolar (10–6 M) concentrations, and most enzyme concentrations are much lower.
+How is it possible, therefore, to maintain very fast metabolic rates?
+The answer lies in the spatial organization of cell components.
+The cell can increase reaction rates without raising substrate concentrations by bringing the various enzymes involved in a reaction sequence together to form a large protein assembly known as a multienzyme complex (Figure 3–54).
+Because this assembly is organized in a way that allows the product of enzyme A to be passed directly to enzyme B, and so on, diffusion rates need not be limiting, even when the concentrations of the substrates in the cell as a whole are very low.
+3–17 How do you suppose that a molecule of hemoglobin is able to bind oxygen efficiently in the lungs, and yet release it efficiently in the tissues?
+3–18 Synthesis of the purine nucleotides AMP and GMP proceeds by a branched pathway starting with ribose 5-phosphate (R5P), as shown schematically in Figure Q3–4.
+Using the principles of feedback inhibition, propose a regulatory strategy for this pathway that ensures an adequate supply of both AMP and GMP and minimizes the buildup of the intermediates (A–I) when supplies of AMP and GMP are adequate.
+0 0.25 0.5 0.75
+
+Figure Q3–4 Schematic diagram of the metabolic pathway for synthesis of AMP and GMP from R5P (Problem 3–18).
+Berg JM, Tymoczko JL & Stryer L (2011) Biochemistry, 7th ed.
+New York: WH Freeman.
+Branden C & Tooze J (1999) Introduction to Protein Structure, 2nd ed.
+New York: Garland Science.
+Dickerson RE (2005) Present at the Flood: How Structural Molecular Biology Came About.
+Sunderland, MA: Sinauer.
+Kuriyan J, Konforti B & Wemmer D (2013) The Molecules of Life: Physical and Chemical Principles.
+New York: Garland Science.
+Perutz M (1992) Protein Structure: New Approaches to Disease and Therapy.
+New York: WH Freeman.
+Petsko GA & Ringe D (2004) Protein Structure and Function.
+London: New Science Press.
+Williamson M (2011) How Proteins Work.
+New York: Garland Science.
+The Shape and Structure of Proteins
+
+Anfinsen CB (1973) Principles that govern the folding of protein chains.
+Science 181, 223–230.
+Caspar DLD & Klug A (1962) Physical principles in the construction of regular viruses.
+Cold Spring Harb.
+Symp.
+Quant.
+Biol.
+27, 1–24.
+They also develop lung scarring and liver cirrhosis and show abnormalities in various epidermal structures including skin, hair follicles, and nails.
+The above observations demonstrate that controlling cell proliferation by telomere shortening poses a risk to an organism, because not all of the cells that begin losing the ends of their chromosomes will stop dividing.
+Some apparently become genetically unstable, but continue to divide, giving rise to variant cells that can lead to cancer.
+This state can be achieved by slamming the specimen onto a polished copper block cooled by liquid helium, by plunging it into or spraying it with a jet of a coolant such as liquid propane, or by cooling it at high pressure.
+Some rapidly frozen specimens can be examined directly in the electron microscope using a special cooled specimen holder.
+In other cases, the frozen block can be fractured to reveal interior cell surfaces, or the surrounding ice can be sublimed away to expose external surfaces.
+However, we often want to examine thin sections.
+A compromise is therefore to rapidfreeze the tissue, replace the water with organic solvents, embed the tissue in plastic resin, and finally cut sections and stain.
+Although technically still difficult, this approach stabilizes and preserves the tissue in a condition very close to its original living state (Figure 9–44).
+Image clarity in an electron micrograph depends upon having a range of contrasting electron densities within the specimen.
+Electron density in turn depends on the atomic number of the atoms that are present: the higher the atomic number, the more electrons are scattered and the darker that part of the image.
+Biological tissues are composed mainly of atoms of very low atomic number (primarily carbon, oxygen, nitrogen, and hydrogen).
+To make them visible, tissues are usually impregnated (before or after sectioning) with the salts of heavy metals such as uranium, lead, and osmium.
+The degree of impregnation, or “staining,” with these salts will vary for different cell constituents.
+Lipids, for example, tend to stain darkly after osmium fixation, revealing the location of cell membranes.
+We have seen how antibodies can be used in conjunction with fluorescence microscopy to localize specific macromolecules.
+An analogous method—immunogold copper grid covered with carbon and/or plastic flm
+
+Figure 9–43 The metal grid that supports the thin sections of a specimen in a transmission electron microscope.
+Figure 9–44 Thin section of a cell.
+this thin section is of a yeast cell that has been very rapidly frozen and the vitreous ice replaced by organic solvents and then by plastic resin.
+the nucleus, mitochondria, cell wall, golgi stacks, and ribosomes can all be readily seen in a state that is presumed to be as lifelike as possible.
+(Courtesy of andrew staehelin.) 0.5 µm electron microscopy—can be used in the electron microscope.
+(Courtesy of richard Jacobs and James hudspeth.) being plunged into a coolant.
+A special sample holder keeps this hydrated specimen at –160°C in the vacuum of the microscope, where it can be viewed directly without fixation, staining, or drying.
+Unlike negative staining, in which what we see is the envelope of stain exclusion around the particle, hydrated cryoelectron microscopy produces an image from the macromolecular structure itself.
+However, the contrast in this image is very low, and to extract the maximum amount of structural information, special imageprocessing techniques must be used, as we describe next.
+A Na+-independent Cl––HCO3 exchanger in the membrane of red blood cells (called band 3 protein—see Figure 10–38) facilitates the quick discharge of CO2 (as HCO3–) as the cells pass through capillaries in the lung.
+CFTR regulates ion concentrations in the extracellular fluid, especially in the lung.
+One in 27 Caucasians carries a gene encoding a mutant form of this protein; in 1 in 2900, both copies of the gene are mutated, causing the disease.
+In contrast to other ABC transporters, ATP binding and hydrolysis in the CFTR protein do not drive the transport process.
+Instead, they control the opening and closing of a continuous channel, which provides a passive conduit for Cl– to move down its electrochemical gradient.
+Thus, some ABC proteins can function as transporters and others as gated channels.
+Transporters bind specific solutes and transfer them across the lipid bilayer by undergoing conformational changes that alternately expose the solute-binding site on one side of the membrane and then on the other.
+Some transporters move a single solute “downhill,” whereas others can act as pumps to move a solute “uphill” against its electrochemical gradient, using energy provided by ATP hydrolysis, by a downhill flow of another solute (such as Na+ or H+), or by light to drive the requisite series of conformational changes in an orderly manner.
+Transporters belong to a small number of protein families.
+Each family evolved from a common ancestral protein, and its members all operate by a similar mechanism.
+The family of P-type transport ATPases, which includes Ca2+ and Na+-K+ pumps, is an important example; each of these ATPases sequentially phosphorylates and dephosphorylates itself during the pumping cycle.
+The superfamily of ABC transporters is the largest family of membrane transport proteins and is especially important clinically.
+A hydrophobic amino acid sequence, strategically placed after the N-terminal signal sequence, acts as a stop-transfer sequence, preventing protease intermembrane reduced protein to TRANSLOCATION ACROSScleavage space protein be imported SH SH SH SHSHSH S S S SH S S S S S SH RECOGNITION AND OXIDATION BY Mia40 REOXIDATION BY RESPIRATORY CHAIN OUTER MEMBRANE REDUCTION OF Mia40, OXIDATION OF IMPORTED PROTEINMia40 TOM complex
+
+Figure 12–25 Protein import from the cytosol into the inner mitochondrial membrane and intermembrane space.
+(a) The n-terminal signal sequence (red) initiates import into the matrix space (see figure 12–22).
+a hydrophobic sequence (blue) that follows the matrix-targeting signal sequence binds to the Tim23 translocator (orange) in the inner membrane and stops translocation.
+The remainder of the protein is then pulled into the intermembrane space through the Tom translocator in the outer membrane, and the hydrophobic sequence is released into the inner membrane anchoring the protein there.
+hutagalung and p.J.
+novick, Physiol.
+rev.
+91:119–149, 2011.
+with permission from The american physiological society.) proteins.
+In this way, SNARE proteins are concentrated and activated in the correct location on the membrane, where tethering proteins capture incoming vesicles.
+Rab proteins thus speed up the process by which appropriate SNARE proteins in two membranes find each other.
+For vesicle transport to operate normally, transport vesicles must incorporate the appropriate SNARE and Rab proteins.
+Not surprisingly, therefore, many transport vesicles will form only if they incorporate the appropriate complement of SNARE and Rab proteins in their membrane.
+How this crucial control process operates during vesicle budding remains a mystery.
+Interacting snares need to be pried apart before They can function again
+
+Most SNARE proteins in cells have already participated in multiple rounds of vesicle transport and are sometimes present in a membrane as stable complexes with partner SNAREs.
+The complexes have to disassemble before the SNAREs can mediate new rounds of transport.
+A crucial protein called NSF cycles between membranes and the cytosol and catalyzes the disassembly process.
+NSF is a hexameric ATPase of the family of AAA-ATPases (see Figure 6–85) that uses the energy of ATP hydrolysis to unravel the intimate interactions between the helical domains of paired SNARE proteins (Figure 13–20).
+The requirement for NSF-mediated reactivation of SNAREs by SNARE complex disassembly helps prevent membranes from fusing indiscriminately: if the t-SNAREs in a target membrane were always active, any membrane containing an appropriate v-SNARE might fuse whenever the two membranes made contact.
+It is not known how the activity of NSF is controlled so that the SNARE machinery is activated at the right time and place.
+It is also not known how v-SNAREs are selectively retrieved and returned to their compartment of origin so that they can be reused in newly formed transport vesicles.
+Membrane fusion is important in other processes beside vesicle transport.
+The mucus coat of lung and intestinal cells, for example, protects against many pathogens.
+In the inner mitochondrial membrane, the boundary membrane region is thought to contain the machinery for protein import, new membrane insertion, and assembly of the respiratory-chain complexes.
+The membranes of the cristae, which are continuous with the boundary membrane, contain the ATP synthase enzyme that produces most of the cell’s ATP; they also contain the large protein complexes of the respiratory chain—the name given to the mitochondrion’s electron-transport chain.
+At the cristae junctions, where the membranes of the cristae join the boundary membrane, special protein complexes provide a diffusion barrier that segregates the membrane proteins in the two regions of the inner membrane; these complexes are also thought to anchor the cristae to the outer membrane, thus maintaining the highly folded topology of the inner membrane.
+Cristae membranes have one of the highest protein densities of all biological membranes, with a lipid content of 25% and a protein content of 75% by weight.
+The folding of the inner membrane into cristae greatly increases the membrane area available for oxidative phosphorylation.
+Before describing in detail the remarkable machinery of the respiratory chain, we diverge briefly to touch on some of these important roles.
+Figure 14–10 A summary of the energy-converting metabolism in mitochondria.
+pyruvate and fatty acids enter the mitochondrion (top of the figure) and are broken down to acetyl Coa.
+the acetyl Coa is metabolized by the citric acid cycle, which reduces NaD+ to NaDh, which then passes its high-energy electrons to the first complex in the electron-transport chain.
+In the process of oxidative phosphorylation, these electrons pass along the electron-transport chain in the inner membrane cristae to oxygen (O2).
+this electron transport generates a proton gradient, which drives the production of atp by the atp synthase (see Figure 14–3).
+Electrons from the oxidation of succinate, a reaction intermediate in the citric acid cycle (see panel 2–9, pp.
+106–107), take a separate path to enter this electron-transport chain (not shown, see p.
+772).
+the membranes that comprise the mitochondrial inner membrane—the inner boundary membrane and the crista membrane—contain different mixtures of proteins and they are therefore shaded differently in this diagram.
+Mitochondria are critical for buffering the redox potential in the cytosol.
+Cells need a constant supply of the electron acceptor NAD+ for the central reaction in glycolysis that converts glyceraldehyde 3-phosphate to 1,3-bisphosphoglycerate (see Figure 2–48).
+This NAD+ is converted to NADH in the process, and the NAD+ needs to be regenerated by transferring the high-energy NADH electrons somewhere.
+The NADH electrons will eventually be used to help drive oxidative phosphorylation inside the mitochondrion.
+But the inner mitochondrial membrane is impermeable to NADH.
+The electrons are therefore passed from the NADH to smaller molecules in the cytosol that can move through the inner mitochondrial membrane.
+Once in the matrix, these smaller molecules transfer their electrons to NAD+ to form mitochondrial NADH, after which they are returned to the cytosol for recharging—creating a so-called shuttle system for the NADH electrons.
+In addition to ATP, biosynthesis in the cytosol requires both a constant supply of reducing power in the form of NADPH and small carbon-rich molecules to serve as building blocks (discussed in Chapter 2).
+Descriptions of biosynthesis often state that the needed carbon skeletons come directly from the breakdown of sugars, whereas the NADPH is produced in the cytosol by a side pathway for the breakdown of sugars (the pentose phosphate pathway, an alternative to glycolysis).
+But under conditions where nutrients abound and plenty of ATP is available, mitochondria help to generate both the reducing power and the carbon-rich building blocks (the “carbon skeletons” in Panel 2–1, pp.
+90–91) needed for cell growth.
+For this purpose, excess citrate produced in the mitochondrial matrix by the citric acid cycle (see Panel 2–9, pp.
+106–107) is transported down its electrochemical gradient to the cytosol, where it is metabolized to produce essential components of the cell.
+Thus, for example, as part of a cell’s response to growth signals, large amounts of acetyl CoA are produced in the cytosol from citrate exported from mitochondria, accelerating the production of the fatty acids and sterols that build new membranes (described in Chapter 10).
+Cancer cells are frequently mutated in ways that enhance this pathway, as part of their program of abnormal growth (see Figure 20–26).
+The urea cycle is a central metabolic pathway in mammals that converts the ammonia (NH4+) produced by the breakdown of nitrogen-containing compounds (such as amino acids) to the urea excreted in urine.
+Iron–sulfur clusters, which are essential not only for electron transfer in the respiratory chain (see p.
+We now return to the central function of the mitochondrion in respiratory ATP generation.
+a Chemiosmotic process Couples Oxidation Energy to atp production
+
+Although the citric acid cycle that takes place in the mitochondrial matrix is considered to be part of aerobic metabolism, it does not itself use oxygen.
+Only the final step of oxidative metabolism consumes molecular oxygen (O2) directly (see Figure 14–10).
+Nearly all the energy available from metabolizing carbohydrates, fats, and other foodstuffs in earlier stages is saved in the form of energy-rich compounds that feed electrons into the respiratory chain in the inner mitochondrial membrane.
+These electrons, most of which are carried by NADH, finally combine with O2 at the end of the respiratory chain to form water.
+The energy released during the complex series of electron transfers from NADH to O2 is harnessed in the inner membrane to generate an electrochemical gradient that drives the conversion of ADP + Pi to ATP.
+For this reason, the term oxidative phosphorylation is used to describe this final series of reactions (Figure 14–12).
+The total amount of energy released by biological oxidation in the respiratory chain is equivalent to that released by the explosive combustion of hydrogen when it combines with oxygen in a single step to form water.
+But the combustion of hydrogen in a single-step chemical reaction, which has a strongly negative ∆G, releases this large amount of energy unproductively as heat.
+In the respiratory chain, the same energetically favorable reaction H2 + ½ O2 →H2O is divided into small steps (Figure 14–13).
+(B) In biological oxidation reactions, about half of the released energy is stored in a form useful to the cell by means of the electron-transport chain (the respiratory chain) in the crista membrane of the mitochondrion.
+Only the rest of the energy is released as heat.
+In the cell, the protons and electrons shown here as being derived from h2 are removed from hydrogen atoms that are covalently linked to NaDh molecules.
+produce two protons, pass through a series of electron carriers in the inner mitochondrial membrane.
+At each of three distinct steps along the way (marked by the three electron-transport complexes of the respiratory chain, see below), much of the energy is utilized for pumping protons across the membrane.
+At the end of the electron-transport chain, the electrons and protons recombine with molecular oxygen into water.
+Water is a very low-energy molecule and is thus very stable; it can serve as an electron donor only when a large amount of energy from an external source is spent on splitting it into protons, electrons, and molecular oxygen.
+This is exactly what happens in oxygenic photosynthesis, where the external energy source is the sun, as we shall see later in the section on chloroplasts (p.
+782).
+the Energy Derived from Oxidation Is Stored as an Electrochemical Gradient
+
+In mitochondria, the process of electron transport begins when two electrons and a proton are removed from NADH (to regenerate NAD+).
+These electrons are passed to the first of about 20 different electron carriers in the respiratory chain.
+The electrons start at a large negative redox potential (see Panel 14–1, p.
+765)— that is, at a high energy level—which gradually drops as they pass along the chain.
+The proteins involved are grouped into three large respiratory enzyme complexes, each composed of protein subunits that sit in the inner mitochondrial membrane.
+Each complex in the chain has a higher affinity for electrons than its predecessor, and electrons pass sequentially from one complex to the next until they are finally transferred to molecular oxygen, which has the highest electron affinity of all.
+The net result is the pumping of H+ out of the matrix across the inner membrane, driven by the energetically favorable flow of electrons.
+This transmembrane movement of H+ has two major consequences: 1.
+It generates a pH gradient across the inner mitochondrial membrane, with a high pH in the matrix (close to 8) and a lower pH in the intermembrane space.
+Since ions and small molecules equilibrate freely across the outer mitochondrial membrane, the pH in the intermembrane space is the same as in the cytosol (generally around pH 7.4).
+2.
+It generates a voltage gradient across the inner mitochondrial membrane, creating a membrane potential with the matrix side negative and the crista space side positive.
+The pH gradient (∆pH) reinforces the effect of the membrane potential (∆V ), because the latter acts to attract any positive ion into the matrix and to push any negative ion out.
+Together, ∆pH and ∆V make up the electrochemical gradient, which is measured in units of millivolts (mV).
+This gradient exerts a protonmotive force, which tends to drive H+ back into the matrix (Figure 14–14).
+force due to proton-motive force due to INTERMEMBRANE membrane potential + + + + + + + + + pH 7.2 inner mitochondrial membrane pH 7.9
+
+Figure 14–14 The electrochemical proton gradient across the inner mitochondrial membrane.
+this gradient is composed of a large force due to the membrane potential (∆V) and a smaller force due to the h+ concentration gradient—that is, the ph gradient (∆ph).
+Both forces combine to generate the proton-motive force, which pulls h+ back into the mitochondrial matrix.
+the exact relationship between these forces is expressed by the Nernst equation (see panel 11–1, p.
+616).
+The electrochemical gradient across the inner membrane of a respiring mitochondrion is typically about 180 mV (inside negative), and it consists of a membrane potential of about 150 mV and a pH gradient of about 0.5 to 0.6 pH units (each ∆pH of 1 pH unit is equivalent to a membrane potential of about 60 mV).
+The electrochemical gradient drives not only ATP synthesis but also the transport of selected molecules across the inner mitochondrial membrane, including the import of selected proteins from the cytoplasm (discussed in Chapter 12).
+The mitochondrion performs most cellular oxidations and produces the bulk of the animal cell’s ATP.
+A mitochondrion has two separate membranes: the outer membrane and the inner membrane.
+The inner membrane surrounds the innermost space (the matrix) of the mitochondrion and forms the cristae, which project into the matrix.
+The matrix and the inner membrane cristae are the major working parts of the mitochondrion.
+The membranes that form cristae account for a major part of the membrane surface area in most cells, and they contain the mitochondrion’s electron-transport chain (the respiratory chain).
+The mitochondrial matrix contains a large variety of enzymes, including those that convert pyruvate and fatty acids to acetyl CoA and those that oxidize this acetyl CoA to CO2 through the citric acid cycle.
+These oxidation reactions produce large amounts of NADH, whose high-energy electrons are passed to the respiratory chain.
+The respiratory chain then uses the energy derived from transporting electrons from NADH to molecular oxygen to pump H+ out of the matrix.
+This produces a large electrochemical proton gradient across the inner mitochondrial membrane, composed of contributions from both a membrane potential and a pH difference.
+This electrochemical gradient exerts a force to drive H+ back into the matrix.
+This proton-motive force is harnessed both to produce ATP and for the selective transport of metabolites across the inner mitochondrial membrane.
+Having considered in general terms how a mitochondrion uses electron transport to generate a proton-motive force, we now turn to the molecular mechanisms that underlie this membrane-based energy-conversion process.
+In describing the respiratory chain of mitochondria, we accomplish the larger purpose of explaining how an electron-transport process can pump protons across a membrane.
+As stated at the beginning of this chapter, mitochondria, chloroplasts, archaea, and bacteria use very similar chemiosmotic mechanisms.
+In fact, these mechanisms underlie the function of all living organisms—including anaerobes that derive all their energy from electron transfers between two inorganic molecules, as we shall see later.
+We start with some of the basic principles on which all of these processes depend.
+the redox potential Is a Measure of Electron affinities
+
+In chemical reactions, any electrons removed from one molecule are always passed to another, so that whenever one molecule is oxidized, another is reduced.
+As with any other chemical reaction, the tendency of such redox reactions to proceed spontaneously depends on the free-energy change (∆G) for the electron transfer, which in turn depends on the relative affinities of the two molecules for electrons.
+Because electron transfers provide most of the energy for life, it is worth taking the time to understand them.
+As discussed in Chapter 2, acids donate protons and bases accept them (see Panel 2–2, p.
+93).
+Acids and bases exist in conjugate acid–base pairs, in which the acid is readily converted into the base by the loss of a proton.
+For example, acetic acid (CH3COOH) is converted into its conjugate base, the acetate ion (CH3COO–), in the reaction:
+
+In an exactly analogous way, pairs of compounds such as NADH and NAD+ are called redox pairs, since NADH is converted to NAD+ by the loss of electrons in the reaction:
+
+NADH is a strong electron donor: because two of its electrons are engaged in a covalent bond which releases energy when broken, the free-energy change for passing these electrons to many other molecules is favorable.
+Energy is required to form this bond from NAD+, two electrons, and a proton (the same amount of energy that was released when the bond was broken).
+Therefore NAD+, the redox partner of NADH, is of necessity a weak electron acceptor.
+We can measure the tendency to transfer electrons from any redox pair experimentally.
+All that is required is the formation of an electrical circuit linking a 1:1 (equimolar) mixture of the redox pair to a second redox pair that has been arbitrarily selected as a reference standard, so that we can measure the voltage difference between them (Panel 14–1).
+This voltage difference is defined as the redox potential; electrons move spontaneously from a redox pair like NADH/NAD+ with a lower redox potential (a lower affinity for electrons) to a redox pair like O2/H2O with a higher redox potential (a higher affinity for electrons).
+Thus, NADH is a good molecule for donating electrons to the respiratory chain, while O2 is well suited to act as the “sink” for electrons at the end of the chain.
+As explained in Panel 14–1, the difference in redox potential, ∆Eʹ0, is a direct measure of the standard free-energy change (∆G°) for the transfer of an electron from one molecule to another.
+Electron transfers release Large amounts of Energy
+
+As just discussed, those pairs of compounds that have the most negative redox potentials have the weakest affinity for electrons and therefore are useful as carriers with a strong tendency to donate electrons.
+Conversely, those pairs that have the most positive redox potentials have the greatest affinity for electrons and therefore are useful as carriers with a strong tendency to accept electrons.
+A 1:1 mixture of NADH and NAD+ has a redox potential of –320 mV, indicating that NADH has a strong tendency to donate electrons; a 1:1 mixture of H2O and ½O2 has a redox potential of +820 mV, indicating that O2 has a strong tendency to accept electrons.
+The difference in redox potential is 1140 mV, which means that the transfer of each electron from NADH to O2 under these standard conditions is enormously favorable, since ∆G° = –109 kJ/mole, and twice this amount of energy is gained for the two electrons transferred per NADH molecule (see Panel 14–1).
+If we compare this free-energy change with that for the formation of the phosphoanhydride bonds in ATP, where ∆G° = 30.6 kJ/mole (see Figure 2–50), we see that, under standard conditions, the oxidation of one NADH molecule releases more than enough energy to synthesize seven molecules of ATP from ADP and Pi.
+(In the cell, the number of ATP molecules generated will be lower because the standard conditions are far from the physiological ones; in addition, small amounts of energy are inevitably dissipated as heat along the way.)
+
+The electron-transport properties of the membrane protein complexes in the respiratory chain depend upon electron-carrying cofactors, most of which are transition metals such as Fe, Cu, Ni, and Mn, bound to proteins in the complexes.
+These metals have special properties that allow them to promote both enzyme catalysis and electron-transfer reactions.
+Most relevant here is the fact that their ions exist in several different oxidation states with closely spaced redox potentials, which enables them to accept or give up electrons readily; this property is
+
+HOW REDOX POTENTIALS ARE MEASURED voltmeter salt bridge Areduced and Aoxidized in equimolar amounts 1 M H+ and 1 atmosphere H2 gas examples of redox reactions standard redox potential E0 ° c c e – One beaker (left) contains substance A with an equimolar mixture of the reduced (Areduced) and oxidized (Aoxidized) members of its redox pair.
+The other beaker contains the hydrogen reference standard (2H+ + 2e – H2), whose redox potential is arbitrarily assigned as zero by international agreement.
+(A salt bridge formed from a concentrated KCl solution allows K+ and Cl– to move between the beakers, as required to neutralize the charges when electrons fow between the beakers.) The metal wire (dark blue) provides a resistance-free path for electrons, and a voltmeter then measures the redox potential of substance A.
+If electrons fow from Areduced to H+, as indicated here, the redox pair formed by substance A is said to have a negative redox potential.
+If they instead fow from H2 to Aoxidized, the redox pair is said to have a positive redox potential.
+THE STANDARD REDOX POTENTIAL, E˜0 The standard redox potential for a redox pair, defned as E0 , is measured for a standard state where all of the reactants are at a concentration of 1 M, including H+ .
+Since biological reactions occur at pH 7, biologists instead defne the standard state as Areduced = Aoxidized and H+ = 10–7 M.
+This standard redox potential is designated by the symbol E0 , in place of E0.
+° PANEL 14–1: Redox Potentials 765
+
+CALCULATION OF ˜Go FROM REDOX POTENTIALS E0 ° E0 ° To determine the energy change for an electron transfer, the ˜G o of the reaction (kJ/mole) is calculated as follows: ˜G o = –n(0.096) ˜E0 , where n is the number of electrons transferred across a redox potential change of ˜E0 millivolts (mV), and ˜E0 = (acceptor) – (donor) EXAMPLE: ° ° °
+
+EFFECT OF CONCENTRATION CHANGES As explained in Chapter 2 (see p.
+60), the actual free-energy change for a reaction, ˜G, depends on the concentration of the reactants and generally will be different from the standard free-energy change, ˜Go.
+The standard redox potentials are for a 1:1 mixture of the redox pair.
+For example, the standard redox potential of –320 mV is for a 1:1 mixture of NADH and NAD+.
+But when there is an excess of NADH over NAD+, electron transfer from NADH to an electron acceptor becomes more favorable.
+This is refected by a more negative redox potential and a more negative ˜G for electron transfer.
+˜E0 = +30 – (–320) = +350 mV The same calculation reveals that the transfer of one electron from ubiquinone to oxygen has an even more favorable ˜Go of –76 kJ/mole.
+The ˜Go value for the transfer of one electron from NADH to oxygen is the sum of these two values, –110 kJ/mole.
+˜Go = –n(0.096) = –1(0.096)(350) = –34 kJ/mole ° °˜E0 ° ° For the transfer of one electron from NADH to ubiquinone:
+
+Figure 14–15 The structure of the heme group attached covalently to cytochrome c.
+the porphyrin ring of the heme is shown in red.
+there are six different cytochromes in the respiratory chain.
+Because the hemes in different cytochromes have slightly different structures and are kept in different local environments by their respective proteins, each has a different affinity for an electron, and a slightly different spectroscopic signature.
+exploited by the membrane protein complexes in the respiratory chain to move electrons both within and between complexes.
+Unlike the colorless atoms H, C, N, and O that constitute the bulk of biological molecules, transition metal ions are often brightly colored, which makes the proteins that contain them easy to study by spectroscopic methods using visible light.
+One family of such colored proteins, the cytochromes, contains a bound heme group, in which an iron atom is tightly held by four nitrogen atoms at the corners of a square in a porphyrin ring (Figure 14–15).
+The simplest of the electron-transfer cofactors in the respiratory chain—and the only one that is not always bound to a protein—is a quinone (called ubiquinone, or coenzyme Q).
+As we would expect, the electron-transfer cofactors have increasing affinities for electrons (higher redox potentials) as the electrons move along the respiratory chain.
+The redox potentials have been fine-tuned during evolution by the protein environment of each cofactor, which alters the cofactor’s normal affinity for electrons.
+Because iron–sulfur clusters have a relatively low affinity for electrons, they predominate in the first half of the respiratory chain; in contrast, the heme cytochromes predominate further down the chain, where a higher electron affinity is required.
+NaDh transfers Its Electrons to Oxygen through three Large Enzyme Complexes Embedded in the Inner Membrane
+
+Membrane proteins are difficult to purify because they are insoluble in aqueous solutions, and they are easily disrupted by the detergents that are required to solubilize them.
+But by using mild nonionic detergents, such as octylglucoside or dodecyl maltoside (see Figure 10–28), they can be solubilized and purified in their native form, and even crystallized for structure determination.
+Each of the three different detergent-solubilized respiratory-chain complexes can be re-inserted
+
+Figure 14–16 The structure of an iron–sulfur cluster.
+these dark brown clusters consist either of four iron and four sulfur atoms, as shown here, or of two irons and two sulfurs linked to cysteines in the polypeptide chain via covalent sulfur bridges, or to histidines.
+although they contain several iron atoms, each iron–sulfur cluster can carry only one electron at a time.
+Nine different iron– sulfur clusters participate in electron transport in the respiratory chain.
+into artificial lipid bilayer vesicles and shown to pump protons across the membrane as electrons pass through them.
+In the mitochondrion, the three complexes are linked in series, serving as electron-transport-driven H+ pumps that pump protons out of the matrix to acidify the crista space (Figure 14–18): 1.
+The NADH dehydrogenase complex (often referred to as Complex I) is the largest of these respiratory enzyme complexes.
+It accepts electrons from NADH and passes them through a flavin mononucleotide and eight iron–sulfur clusters to the lipid-soluble electron carrier ubiquinone.
+The reduced ubiquinol then transfers its electrons to cytochrome c reductase.
+2.
+The cytochrome c reductase (also called the cytochrome b-c1 complex) is a large membrane protein assembly that functions as a dimer.
+Each monomer contains three cytochrome hemes and an iron–sulfur cluster.
+The complex accepts electrons from ubiquinol and passes them on to the small, soluble protein cytochrome c, which is located in the crista space and carries electrons one at a time to cytochrome c oxidase.
+3.
+The cytochrome c oxidase complex contains two cytochrome hemes and three copper atoms.
+The complex accepts electrons one at a time from cytochrome c and passes them to molecular oxygen.
+In total, four electrons and four protons are needed to convert one molecule of oxygen to water.
+We have previously discussed how the redox potential reflects electron affinities.
+Figure 14–19 presents an outline of the redox potentials measured along the respiratory chain.
+These potentials change in three large steps, one across each proton-translocating respiratory complex.
+The change in redox potential between any two electron carriers is directly proportional to the free energy released when an electron transfers between them.
+Each complex acts as an energy-conversion device by harnessing some of this free-energy change to pump H+ across the inner membrane, thereby creating an electrochemical proton gradient as electrons pass along the chain.
+Figure 14–17 Quinone electron carriers.
+Ubiquinone in the lipid bilayer picks up one h+ (red) from the aqueous environment for each electron (blue) it accepts, in two steps, from respiratory-chain complexes.
+the first step involves the acquisition of a proton and an electron and converts the ubiquinone into an unstable ubisemiquinone radical.
+Figure 14–18 The path of electrons through the three respiratory-chain proton pumps.
+(Movie 14.3) the approximate size and shape of each complex is shown.
+During the electron-transfer reactions, protons are pumped across the membrane by each of the respiratory enzyme complexes, as indicated (red arrows).
+For historical reasons, the three proton pumps in the respiratory chain are sometimes denoted as Complex I, Complex III, and Complex IV, according to the order in which electrons pass through them from NaDh.
+Electrons from the oxidation of succinate by succinate dehydrogenase (designated as Complex II) are fed into the electron-transport chain in the form of reduced ubiquinone.
+although embedded in the crista membrane, succinate dehydrogenase does not pump protons and thus does not contribute to the proton-motive force; it is therefore not considered to be an integral part of the respiratory chain.
+along the mitochondrial electron _400 transport chain.
+the redox potential _300 (designated Eʹ0) increases as electrons flow down the respiratory chain to oxygen.
+the _200 standard free-energy change in kilojoules, _100 ∆G°, for the transfer of each of the two can be obtained from the left-hand ordinate [∆G° = –n(0.096) ∆Eʹ0, where n is the number of electrons transferred across a redox potential change of ∆Eʹ0 mV].
+Electrons flow through a respiratory through the multiple electron carriers in 500 each complex (blue arrows).
+as indicated, part of the favorable free-energy change 600 is harnessed by each enzyme complex to 700 pump h+ across the inner mitochondrial membrane (red arrows).
+the NaDh 800 dehydrogenase pumps up to four h+ per electron, the cytochrome c reductase complex pumps two, whereas the direction of electron fow
+
+X-ray crystallography has elucidated the structure of each of the three respiratory-chain complexes in great detail, and we next examine each of them in turn to see how they work.
+the NaDh Dehydrogenase Complex Contains Separate Modules for Electron transport and proton pumping
+
+The NADH dehydrogenase complex is a massive assembly of membrane and nonmembrane proteins that receives electrons from NADH and passes them to ubiquinone.
+Note that NaDh is not the only source of electrons for the respiratory chain.
+the flavin FaDh2, which is generated by fatty acid oxidation (see Figure 2–56) and by succinate dehydrogenase in the citric acid cycle (see Figure 2–57), also contributes.
+Its two electrons are passed directly to ubiquinone, bypassing NaDh dehydrogenase.
+Figure 14–20 The structure of NADH dehydrogenase.
+(a) the model of the mitochondrial complex shown here is based on the x-ray structure of the smaller bacterial complex, which works in the same way.
+pDB code: 3M9S.) the respiratory chain, ubiquinol tranfers electrons from NADH dehydrogenase to cytochrome c reductase.
+Because the protons in this QH2 molecule are taken up from the matrix and released on the opposite side of the crista membrane, two protons are transferred from the matrix into the crista space per pair of electrons transferred (Figure 14–21).
+This vectorial transfer of protons supplements the electrochemical proton gradient that is created by the NADH dehydrogenase proton pumping just discussed.
+Cytochrome c reductase is a large assembly of membrane protein subunits.
+Three subunits form a catalytic core that passes electrons from ubiquinol to cytochrome c, with a structure that has been highly conserved from bacterial ancestors (Figure 14–22).
+It pumps protons by a vectorial transfer of protons that involves a binding site for a second molecule of ubiquinone; the elaborate
+
+Figure 14–21 How a directional release and uptake of protons by a quinone pumps protons across a membrane.
+two protons are picked up on the matrix side of the inner mitochondrial membrane when the reaction Q + 2e – + 2h+ → Qh2 is catalyzed by the NaDh dehydrogenase complex.
+this molecule of ubiquinol (Qh2) diffuses rapidly in the plane of the membrane, becoming bound to the crista side of cytochrome c reductase.
+When its oxidation by cytochrome c reductase generates two protons and two electrons (see Figure 14–17), the two protons are released into the crista space.
+the flow of electrons is not shown in this diagram.
+770 Chapter 14:  Energy Conversion: Mitochondria and Chloroplasts electrons out to
+
+Figure 14–22 The structure of cytochrome c reductase.
+Cytochrome c reductase (also known as the cytochrome b-c1 complex) is a dimer of two identical 240,000-dalton halves, each composed of 11 different protein molecules in mammals.
+A structure graphic of the entire dimer, showing in color the three proteins that form the functional core of the enzyme complex: cytochrome b(green) and cytochrome c1(blue) are colored in one half, and the Rieske protein (purple) containing an Fe2S2 iron–sulfur cluster (red and yellow) is colored in the other.
+These three protein subunits interact across the two halves.
+Transfer of electrons through cytochrome c reductase to the small, soluble carrier protein cytochrome c.
+the respiratory Chain Forms a Supercomplex in the Crista Membrane
+
+By using cryoelectron microscopy to examine proteins that have been very gently isolated, it can be shown that the three protein complexes that form the respiratory chain assemble into an even larger supercomplex in the crista membrane.
+iron–sulfur cytochrome c Figure 14–26 The respiratory-chain mitochondria.
+the three proton-pumping CRISTA complexes of the mitochondrial respiratory chain of mammalian mitochondria assemble into large supercomplexes in the crista membrane.
+Supercomplexes can be isolated by mild detergent treatment of mitochondria, and their structure has been deciphered by single-particle cryoelectron microscopy.
+The reduced ubiquinol then passes its two electrons to the respiratory chain via cytochrome c reductase (see Figure 14–18).
+Succinate dehydrogenase is not a proton pump, and it does not contribute directly to the electrochemical potential utilized for ATP production in mitochondria.
+Thus, it is not considered to be an integral part of the respiratory chain.
+The respiratory chain embedded in the inner mitochondrial membrane contains three respiratory enzyme complexes, through which electrons pass on their way from NADH to O2.
+In these complexes, electrons are transferred along a series of protein-bound electron carriers, including hemes and iron–sulfur clusters.
+The energy released as the electrons move to lower and lower energy levels is used to pump protons by different mechanisms in the three respiratory enzyme complexes, each coupling lateral electron transport to vectorial proton transport across the membrane.
+As we have just discussed, the three proton pumps of the respiratory chain each contribute to the formation of an electrochemical proton gradient across the inner mitochondrial membrane.
+This gradient drives ATP synthesis by ATP synthase, a large membrane-bound protein complex that performs the extraordinary feat of converting the energy contained in this electrochemical gradient into biologically useful, chemical-bond energy in the form of ATP (see Figure 14–10).
+Protons flow down their electrochemical gradient through the membrane part of this proton turbine, thereby driving the synthesis of ATP from ADP and Pi in the extramembranous part of the complex.
+As discussed in Chapter 2, the formation of ATP from ADP and inorganic phosphate is highly unfavorable energetically.
+As we shall see, ATP synthase can produce ATP only because of allosteric shape changes in this protein complex that directly couple ATP synthesis to the energetically favorable flow of protons across its membrane.
+the Large Negative Value of ∆G for atp hydrolysis Makes atp Useful to the Cell
+
+An average person turns over roughly 50 kg of ATP per day.
+In athletes running a marathon, this figure can go up to several hundred kilograms.
+The ATP produced in mitochondria is derived from the energy available in the intermediates NADH, FADH2, and GTP.
+These three energy-rich compounds are produced both by the oxidation of glucose (Table 14–1A), and by the oxidation of fats (Table 14–1B; see also Figure 2–56).
+Glycolysis alone can produce only two molecules of ATP for every molecule of glucose that is metabolized, and this is the total energy yield for the fermentation processes that occur in the absence of O2 (discussed in Chapter 2).
+In oxidative
+
+Figure 14–28 A general model for H+ pumping coupled to electron transport.
+this mechanism for h+ pumping by a transmembrane protein is thought to be used by NaDh dehydrogenase and cytochrome c oxidase, and by many other proton pumps.
+the protein is driven through a cycle of three conformations.
+In one of these conformations, the protein has a high affinity for h+, causing it to pick up an h+ on the inside of the membrane.
+In another conformation, the protein has a low affinity for h+, causing it to release an h+ on the outside of the membrane.
+as indicated, the transitions from one conformation to another occur only in one direction, because they are being driven by being allosterically coupled to the energetically favorable process of electron transport (discussed in Chapter 11).
+phosphorylation, each pair of electrons donated by the NADH produced in mitochondria can provide energy for the formation of about 2.5 molecules of ATP.
+Oxidative phosphorylation also produces 1.5 ATP molecules per electron pair from the FADH2 produced by succinate dehydrogenase in the mitochondrial matrix, and from the NADH molecules produced by glycolysis in the cytosol.
+From the product yields of glycolysis and the citric acid cycle, we can calculate that the complete oxidation of one molecule of glucose—starting with glycolysis and ending with oxidative phosphorylation—gives a net yield of about 30 molecules of ATP.
+(a, courtesy of thomas Meier and Denys pogoryelov; B, pDB code: 2WIE.)
+
+Electron tomography suggests that the proton pumps of the respiratory chain are located in the membrane regions at either side of the dimer rows.
+Protons pumped into the crista space by these respiratory-chain complexes are thought to diffuse very rapidly along the membrane surface, with the ATP synthase rows creating a proton “sink” at the cristae tips (Figure 14–33).
+In vitro studies suggest that the ATP synthase needs a proton gradient of about 2 pH units to produce ATP at the rate required by the cell, irrespective of the membrane potential.
+The H+ gradient across the inner mitochondrial membrane is only 0.5 to 0.6 pH units.
+The cristae thus seem to work as proton traps that enable the ATP synthase to make efficient use of the protons pumped out of the mitochondrial matrix.
+As we shall see in the next section, this elaborate arrangement of membrane protein complexes is absent in chloroplasts, where the H+ gradient is much higher.
+Special transport proteins Exchange atp and aDp through the Inner Membrane
+
+Like all biological membranes, the inner mitochondrial membrane contains numerous specific transport proteins that allow particular substances to pass through.
+One of the most abundant of these is the ADP/ATP carrier protein (Figure 14–34).
+This carrier shuttles the ATP produced in the matrix through the inner membrane to the intermembrane space, from where it diffuses through the outer mitochondrial membrane to the cytosol.
+In exchange, ADP passes from the cytosol into the matrix for recycling into ATP.
+ATP4– has one more negative charge than ADP3–, and the exchange of ATP and ADP is driven by the electrochemical gradient across the inner membrane, so that the more negatively charged ATP is pushed out of the matrix, and the less negatively charged ADP is pulled in.
+The ADP/ATP carrier is but one member of a mitochondrial carrier family: the inner
+
+CYTOSOL pH 7.4 inner membraneMATRIX pH 7.9 ATP synthase
+
+Figure 14–32 Dimers of mitochondrial ATP synthase in cristae membranes.
+a three-dimensional map of a small mitochondrion obtained by electron microscope tomography shows that atp synthases form long paired rows along cristae ridges.
+the outer membrane is gray, the inner membrane and cristae membranes have been colored light blue.
+Each head of an atp synthase is indicated by a yellow sphere.
+(B) a three-dimensional map of a mitochondrial atp synthase  dimer in the crista membrane obtained by subtomogram averaging, with fitted x-ray structures (Movie 14.7).
+(a, from
+
+K.
+Davies et al., Proc.
+Natl Acad.
+Sci.
+USA 108:14121–14126, 2011.
+With permission from the National academy of Sciences;  B, from K.
+Davies et al., Proc.
+Natl Acad.
+Sci.
+USA 109:13602–13607, 2012.
+With permission from the National academy of Sciences.)
+
+Figure 14–33 ATP synthase dimers at cristae ridges and ATP production.
+at the crista ridges, the atp synthases (yellow) form a sink for protons (red).
+the proton pumps of the electron-transport chain (green) are located in the membrane regions on either side of the crista.
+as illustrated, protons tend to diffuse along the membrane from their source to the proton sink created by the atp synthase.
+this allows efficient atp production despite the small h+ gradient between the cytosol and matrix.
+Red arrows show the direction of the proton flow.
+Figure 14–34 The ADP/ATP carrier protein.
+(a) the aDp/atp carrier protein is a small membrane protein that carries the atp produced on the matrix side of the inner membrane to the intermembrane space, and the aDp that is needed for atp synthesis into the matrix.
+(B) In the aDp/atp carrier, six transmembrane α helices define a cavity that binds either aDp or atp.
+In this x-ray structure, the substrate is replaced by a tightly bound inhibitor instead (colored).
+When aDp binds from outside the inner membrane, it triggers a conformational change and is released into the matrix.
+In exchange, a molecule of atp quickly binds to the matrix side of the carrier and is transported to the intermembrane space.
+From there the atp diffuses through the outer mitochondrial membrane to the cytoplasm, where it powers the energy-requiring processes in the cell.
+(B, pDB code: 1OKC.) mitochondrial membrane contains about 20 related carrier proteins exchanging various other metabolites, including the phosphate that is required along with ADP for ATP synthesis.
+In some specialized fat cells, mitochondrial respiration is uncoupled from ATP synthesis by the uncoupling protein, another member of the mitochondrial carrier family.
+In these cells, known as brown fat cells, most of the energy of oxidation is dissipated as heat rather than being converted into ATP.
+In the inner membranes of the large mitochondria in these cells, the uncoupling protein allows protons to move down their electrochemical gradient without passing through ATP synthase.
+This process is switched on when heat generation is required, causing the cells to oxidize their fat stores at a rapid rate and produce heat rather than ATP.
+Tissues containing brown fat serve as “heating pads,” helping to revive hibernating animals and to protect newborn human babies from the cold.
+Bacteria use enormously diverse energy sources.
+Some, like animal cells, are aerobic; they synthesize ATP from sugars they oxidize to CO2 and H2O by glycolysis, the citric acid cycle, and a respiratory chain in their plasma membrane that is similar to the one in the inner mitochondrial membrane.
+Others are strict anaerobes, deriving their energy either from glycolysis alone (by fermentation, see Figure 2–47) or from an electron-transport chain that employs a molecule other than oxygen as the final electron acceptor.
+The alternative electron acceptor can be a nitrogen compound (nitrate or nitrite), a sulfur compound (sulfate or sulfite), or a carbon compound (fumarate or carbonate), for example.
+A series of electron carriers in the plasma membrane that are comparable to those in mitochondrial respiratory chains transfers the electrons to these acceptors.
+The respiratory chain pumps Na+ out of the cell, the transport systems and flagellar motor are driven by an inward flux of Na+, and a Na+-driven ATP synthase synthesizes ATP.
+The existence of such bacteria demonstrates a critical point: the principle of chemiosmosis is more fundamental than the proton-motive force on which it is normally based.
+As we discuss next, an ATP synthase coupled to chemiosmotic processes is also a central feature of plants, where it plays critical roles in both mitochondria and chloroplasts.
+Figure 14–36 The importance of H+-driven transport in bacteria.
+(a) In an aerobic bacterium, a respiratory chain fed by the oxidation of substrates produces an electrochemical proton gradient across the plasma membrane.
+this gradient is then harnessed to make atp, as well as to transport nutrients (proline, succinate, lactose, and lysine) into the cell and to pump Na+ out of the cell.
+(B) When the same bacterium grows under anaerobic conditions, it derives its atp from glycolysis.
+as indicated, the atp synthase in the plasma membrane then hydrolyzes some of this atp to establish an electrochemical proton gradient that drives the same transport processes that depend on respiratory chain proton-pumping in (a).
+Figure 14–35 The rotation of the bacterial flagellum driven by H+ flow.
+the flagellum is attached to a series of protein rings (pink), which are embedded in the outer and inner membranes and rotate with the flagellum.
+the rotation is driven by a flow of protons through an outer ring of proteins (the stator) by mechanisms that may resemble those used by the atp synthase.
+however, the flow of protons in the flagellar motor is always toward the cytosol, both during clockwise and counterclockwise rotation, whereas in atp synthase this flow reverses with the direction of rotation (Movie 14.8).
+The large amount of free energy released when H+ flows back into the matrix from the cristae provides the basis for ATP production on the matrix side of mitochondrial cristae membranes by a remarkable protein machine—the ATP synthase.
+The ATP synthase functions like a miniature turbine, and it is a reversible device that can couple proton flow to either ATP synthesis or ATP hydrolysis.
+The transmembrane electrochemical gradient that drives ATP production in mitochondria also drives the active transport of selected metabolites across the inner mitochondrial membrane, including an efficient ADP/ATP exchange between the mitochondrion and the cytosol that keeps the cell’s ATP pool highly charged.
+The resulting high cellular concentration of ATP makes the free-energy change for ATP hydrolysis extremely favorable, allowing this hydrolysis reaction to drive a very large number of energy-requiring processes throughout the cell.
+The universal presence of ATP synthase in bacteria, mitochondria, and chloroplasts testifies to the central importance of chemiosmotic mechanisms in cells.
+All animals and most microorganisms rely on the continual uptake of large amounts of organic compounds from their environment.
+These compounds provide both the carbon-rich building blocks for biosynthesis and the metabolic energy for life.
+This electron then moves along an electron-transport chain and through a sec-ond reaction center in much the same way that an electron moves along the respiratory chain in mitochondria.
+(B, courtesy of Olivier Grandjean.) b6-f complex, which both functionally and structurally resembles cytochrome CH2 c reductase in the respiratory chain; and the chloroplast ATP synthase, which closely resembles the mitochondrial ATP synthase and works in the same way.
+The photosystems in the thylakoid membrane are multiprotein assemblies of a complexity comparable to that of the protein complexes in the mitochondrial electron-transport chain.
+They contain large numbers of specifically bound chlorophyll molecules, in addition to cofactors that will be familiar from our discus-CH2 sion of mitochondria (heme, iron–sulfur clusters, and quinones).
+Chlorophyll, the green pigment of photosynthetic organisms, has a long hydrophobic tail that makes it behave like a lipid, plus a porphyrin ring that has a central Mg atom and an extensive system of delocalized electrons in conjugated double bonds (Figure 14–43).
+When a chlorophyll molecule absorbs a quantum of sunlight (a photon), the energy of the photon causes one of these electrons to move from a low-energy molecular orbital to another orbital of higher energy.
+The excited electron in a chlorophyll molecule tends to return quickly to its ground state, which can occur in one of three ways: 1.
+By converting the extra energy into heat (molecular motion) or to some combination of heat and light of a longer wavelength (fluorescence); this is what usually happens when light is absorbed by an isolated chlorophyll molecule in solution.
+2.
+By transferring the energy—but not the electron—directly to a neighboring chlorophyll molecule by a process called resonance energy transfer.
+3.
+the arrangement of the mitochondrial atp synthase in rows of dimers along the cristae ridges (see Figure 14–32) next to the respiratory-chain proton pumps may help the flow of protons along the membrane surface toward the atp synthase, as the availability of protons is limiting for atp production.
+In the chloroplast, the atp synthase is distributed randomly in thylakoid membranes.
+ATP-driven proton pump working in reverse to make ATP
+
+Eventually, some bacteria would have developed H+-pumping electron-transport systems that were so efficient that they could harvest more redox energy than they needed to maintain their internal pH.
+Such cells would probably have generated large electrochemical proton gradients, which they could then use to produce ATP.
+Protons could leak back into the cell through the ATP-driven H+ pumps, essentially running them in reverse so that they synthesized ATP (stage 3 in Figure 14–55).
+Because such cells would require much less of the dwindling supply of fermentable nutrients, they would have proliferated at the expense of their neighbors.
+A good example is the overall similarity in structure and function between the cytochrome c reductase that pumps H+ in the central segment of the mitochondrial respiratory chain and the analogous cytochrome b-f complex in the electron-transport chains of both bacteria and chloroplasts, revealing their common evolutionary origin (Figure 14–58).
+H2S photosynthesis H2O photosynthesis green sulfur bacteria purple sulfur bacteria green flamentous bacteria ˜-proteobacteria (e.g., Bordetella) MITOCHONDRIACHLOROPLASTS EUKARYOTES PROKARYOTES OXIDIZING ATMOSPHERE REDUCING ATMOSPHERE cyanobacteria (e.g., Synechococcus) ancestral fermenting bacteria O2 respiration purple nonsulfur bacteria °-proteobacteria (e.g., Agrobacterium) ˛-proteobacteria (e.g., E.
+coli)
+
+Figure 14–57 Evolutionary scheme showing the postulated origins of mitochondria and chloroplasts and their bacterial ancestors.
+Blue indicates ribosomal rNas; green, ribosomal proteins; and brown, components of the respiratory chain and other proteins.
+(adapted from
+
+M.W.
+Gray, G.
+Burger and B.F.
+Lang, Science 283:1476–1481, 1999.) discussed in detail in Chapter 18, during apoptosis the mitochondrion releases proteins (most notably cytochrome c) from the crista space through its outer mitochondrial membrane, as part of an elaborate signaling pathway that is triggered to cause cells to undergo programmed cell death.
+the Fission and Fusion of Mitochondria are topologically Complex processes
+
+In mammalian cells, mitochondrial DNA makes up less than 1% of the total cellular DNA.
+In other cells, however, such as the leaves of higher plants or the very large egg cells of amphibians, a much larger fraction of the cellular DNA may be present in mitochondria or chloroplasts (Table 14–2), and a large fraction of the total RNA and protein synthesis takes place in the organelles.
+Mitochondria and chloroplasts are large enough to be visible by light microscopy in living cells.
+For example, mitochondria can be visualized by expressing in cells a genetically engineered fusion of a mitochondrial protein linked to green
+
+Figure 14–61 Biogenesis of the respiratory-chain proteins in human mitochondria.
+Most of the protein components of the mitochondrial respiratory chain are encoded by nuclear DNa, with only a small number encoded by mitochondrial DNa (mtDNa).
+transcription of mtDNa produces 13 mrNas, all of which encode subunits of the oxidative phosphorylation system, and the 24 rNas (22 transfer rNas and 2 ribosomal rNas) needed for translation of these mrNas on the mitochondrial ribosomes (brown).
+These code for hydrophobic components of the respiratory-chain complexes and of ATP synthase.
+In contrast, roughly 1000 mitochondrial proteins are encoded in the nucleus, produced on cytosolic ribosomes, and imported by the protein import machinery in the outer and inner membrane (discussed in Chapter 12).
+It has been suggested that the cytosolic production of hydrophobic membrane proteins and their import into the organelle may present a problem to the cell, and that this is the reason why their genes have remained in the mitochondrion.
+However, some of the most hydrophobic mitochondrial proteins, such as the c subunit of the ATP synthase rotor ring, are imported from the cytosol in some species (though they are mitochondrially encoded in others).
+And the parasites Plasmodium falciparum and Leishmania tarentolae, which spend most of their life cycles inside cells of their host organisms, have retained only two or three mitochondrially encoded proteins.
+The size range of mitochondrial DNAs is similar to that of viral DNAs.
+The mitochondrial DNA in Plasmodium falciparum (the human malaria parasite) has less than 6000 nucleotide pairs, whereas the mitochondrial DNAs of some land plants contain more than 300,000 nucleotide pairs (Figure 14–66).
+The mitochondrial respiratory chain is the main source of ROS in animal cells, and animals in which mitochondrial superoxide dismutase—the main ROS scavenger—has been knocked out, die prematurely.
+The less complex DNA replication and repair systems in mitochondria mean that accidents are corrected less efficiently.
+Above some threshold, serious deficiencies in respiratory-chain function will develop, producing cells that are senescent.
+In many organs of the human body, senescent cells with high levels of mitochondrial DNA damage are intermingled with normal cells, resulting in a mosaic of cells with and without respiratory-chain deficiency.
+The main role of mitochondrial fusion in cellular physiology is most likely to ensure an even distribution of mitochondrial DNA throughout the mitochondrial reticulum, and to prevent the accumulation of damaged DNA in one part of the network.
+When the fusion machinery is defective, DNA is lost from a subset of the mitochondria in the cell.
+Loss of mitochondrial DNA leads to a loss of respiratory-chain function, and it can cause disease.
+All of the considerations just discussed have suggested to some scientists that changes in our mitochondria are major contributors to human aging.
+However, there are many other processes that tend to go wrong as cells and tissues age, as one might expect given the incredible complexity of human cell biology.
+14–1 The three respiratory enzyme complexes in the mitochondrial inner membrane tend to associate with each other in ways that facilitate the correct transfer of electrons between appropriate complexes.
+14–2 The number of c subunits in the rotor ring of ATP synthase defines how many protons need to pass through the turbine to make each molecule of ATP.
+14–7 If isolated mitochondria are incubated with a source of electrons such as succinate, but without oxygen, electrons enter the respiratory chain, reducing each of the electron carriers almost completely.
+When oxygen is then introduced, the carriers become oxidized at different rates (Figure Q14–1).
+How does this result allow you to order
+
+Figure Q14–1 rapid spectrophotometric analysis of the rates of oxidation of electron carriers in the respiratory chain (problem 14–7).
+Cytochromes a and a3 cannot be distinguished and thus are listed as cytochrome (a + a3).
+the electron carriers in the respiratory chain?
+What is their (A) direction of rotation order?
+14–8 Normally, the flow of electrons to O2 is tightly linked to the production of ATP via the electrochemical gradient.
+If ATP synthase is inhibited, for example, electrons do not flow down the electron-transport chain and respiration ceases.
+Since the 1940s, several substances— such as 2,4-dinitrophenol—have been known to uncouple electron flow from ATP synthesis.
+Dinitrophenol was once prescribed as a diet drug to aid in weight loss.
+How would an uncoupler of oxidative phosphorylation pro mote weight loss?
+Why do you suppose dinitrophenol is (B) no longer prescribed?
+Baradaran r, Berrisford JM, Minhas GS & Sazanov La (2013) Crystal structure of the entire respiratory complex I.
+Nature 494, 443–448.
+Beinert h, holm rh & Münck E (1997) Iron-sulfur clusters: nature’s modular, multipurpose structures.
+Science 277, 653–659.
+Berry Ea, Guergova-Kuras M, huang LS & Crofts ar (2000) Structure and function of cytochrome bc complexes.
+Annu.
+Rev.
+Biochem.
+69, 1005–1075.
+Brandt U (2006) Energy converting NaDh:quinone oxidoreductase (complex I).
+Annu.
+Rev.
+Biochem.
+75, 69–92.
+Chance B & Williams Gr (1955) a method for the localization of sites for oxidative phosphorylation.
+Nature 176, 250–254.
+Cooley JW (2013) protein conformational changes involved in the cytochrome bc1 complex catalytic cycle Biochim.
+Biophys.
+Acta.
+1827, 1340–45.
+Gottschalk G (1997) Bacterial Metabolism, 2nd ed.
+New york: Springer.
+Gray hB & Winkler Jr (1996) Electron transfer in proteins.
+Annu.
+Rev.
+Biochem.
+65, 537–561.
+hirst J (2013) Mitochondrial complex I.
+Ann.
+Rev.
+Biochem.
+82, 551–75.
+hosler Jp, Ferguson-Miller S & Mills Da (2006) Energy transduction: proton transfer through the respiratory complexes.
+Annu.
+Rev.
+Biochem.
+75, 165–187.
+hunte C, Zickermann V & Brandt U (2010) Functional modules and structural basis of conformational coupling in mitochondrial complex I.
+Science 329, 448–451.
+Keilin D (1966) the history of Cell respiration and Cytochromes.
+Cambridge, UK: Cambridge University press.
+rouault ta, tracey a & tong Wh (2008) Iron–sulfur cluster biogenesis and human disease.
+Trends Genet.
+24, 398–407.
+trumpower BL (2002) a concerted, alternating sites mechanism of ubiquinol oxidation by the dimeric cytochrome bc1 complex.
+Biochim.
+Biophys.
+Acta.
+1555, 166–173.
+tsukihara t, aoyama h, yamashita E et al.
+(1996) the whole structure of the 13-subunit oxidized cytochrome c oxidase at 2.8 Å.
+Science 272, 1136–1144.
+On specialized epithelial cells that line organs such as the intestine and the lung, cytoskeletal-based cell-surface protrusions including microvilli and cilia are able to maintain a constant location, length, and diameter over the entire lifetime of the cell.
+For the actin bundles at the cores of microvilli on intestinal epithelial cells, this is only a few days.
+Taxol in particular has been widely used to treat cancers of the breast and lung, and it is frequently successful in treatment of tumors that are resistant to other chemotherapeutic agents.
+Because formation of a microtubule requires the interaction of many tubulin heterodimers, the concentration of tubulin subunits required for spontaneous nucleation of microtubules is very high.
+Microtubule nucleation therefore requires help from other factors.
+While αand β-tubulins are the regular building blocks of microtubules, another type of tubulin, called γ-tubulin, is present in much smaller amounts than αand β-tubulin and is involved in the nucleation of microtubule growth in organisms ranging from yeasts to humans.
+Microtubules are generally nucleated from a specific intracellular location known as a microtubule-organizing center (MTOC) where γ-tubulin is most enriched.
+Nucleation in many cases depends on the γ-tubulin ring complex (γ-TuRC).
+Within this complex, two accessory proteins bind directly to the γ-tubulin, along with several other proteins that help create a spiral ring of γ-tubulin molecules, which serves as a template that creates a microtubule with 13 protofilaments (Figure 16–46).
+Figure 16–45 Direct observation of the dynamic instability of microtubules in a living cell.
+Microtubules in a newt lung epithelial cell were observed after the cell was injected with a small amount of rhodamine-labeled tubulin.
+Notice the dynamic instability of microtubules at the edge of the cell.
+Four individual microtubules are highlighted for clarity; each of these shows alternating shrinkage and growth (Movie 16.7).
+(Courtesy of Wendy C.
+Salmon and Clare  Waterman-Storer.) schematic of ˛-tubulin seven copies of
+
+Figure 16–46 Microtubule nucleation by the γ-tubulin ring complex.
+(A) Two copies of γ-tubulin associate with a pair of accessory proteins to form the γ-tubulin small complex (γ-TuSC).
+This image was generated by high-resolution electron microscopy of individual purified complexes.
+(B) Seven copies of the γ-TuSC associate to form a spiral structure in which the last γ-tubulin lies beneath the first, resulting in 13 exposed γ-tubulin subunits in a circular orientation that matches the orientation of the 13 protofilaments in a microtubule.
+(C) In many cell types, the γ-TuSC spiral associates with additional accessory proteins to form the γ-tubulin ring complex (γ-TuRC), which is likely to nucleate the minus end of a microtubule as shown here.
+Note the longitudinal discontinuity between two protofilaments, which results from the spiral orientation of the γ-tubulin subunits.
+Microtubules often have one such “seam” breaking the otherwise uniform helical packing of the protofilaments.
+(A and B, from
+
+J.M.
+Kollman et al., Nature 466:879–883, 2010.
+In the human body, huge numbers of cilia (109/cm2 or more) line our respiratory tract, sweeping layers of mucus, trapped particles of dust, and bacteria up to the mouth where they are swallowed and ultimately eliminated.
+This syndrome is characterized by inversion of the normal asymmetry of internal organs (sinus inversus) due to disruption of fluid flow in the developing embryo, male sterility due to immotile sperm, and a high susceptibility to lung infections due to paralyzed cilia being unable to clear the respiratory tract of debris and bacteria.
+Bacteria also swim using cell-surface structures called flagella, but these do not contain microtubules or dynein and do not wave or beat.
+Instead, bacterial flagella are long, rigid helical filaments, made up of repeating subunits of the protein flagellin.
+The flagella rotate like propellers, driven by a special rotary motor embedded in the bacterial cell wall.
+The use of the same name to denote these two very different types of swimming apparatus is an unfortunate historical accident.
+Many cells possess a shorter, nonmotile counterpart of cilia and flagella called the primary cilium.
+Primary cilia can be viewed as specialized cellular compartments or organelles that perform a wide range of cellular functions, but share
+
+Figure 16–64 Ciliary dynein.
+When studied by video microscopy in newt lung cells, the movements are seen to switch between two states—a poleward state, when the chromosomes are pulled toward the pole, and an away-from-the-pole, or neutral, state, when the poleward forces are turned off and the polar ejection force pushes the chromosomes away
+
+Figure 17–35 Microtubule flux in the metaphase spindle.
+(a) To observe microtubule flux, a very small amount of fluorescent tubulin is injected into living cells so that individual microtubules form with a very small proportion of fluorescent tubulin.
+(B) Fluorescence micrograph of a mitotic spindle in a living newt lung epithelial cell.
+The chromosomes are colored brown, and the tubulin speckles are red.
+(C) The movement of individual speckles can be followed by time-lapse video microscopy.
+Images of the thin vertical boxed region (arrow) in (B), taken at sequential times, show that individual speckles move toward the poles at a rate of about 0.75 μm/min, indicating that the microtubules are moving poleward.
+(d) microtubule length in the metaphase spindle does not change significantly because new tubulin subunits are added at the microtubule plus end at the same rate as tubulin subunits are removed from the minus end.
+(B and C, from T.J.
+mitchison and E.d.
+salmon, Nat.
+Cell Biol.
+3:E17–21, 2001.
+With permission from macmillan publishers Ltd.) interpolar plus-end-directed or astral kinesin-4,10 microtubule motor proteins from the pole.
+The switch between the two states may depend on the degree of tension in the kinetochore.
+17–12 A living cell from the lung epithelium of a newt is shown at different stages in M phase in Figure Q17–2.
+Order these light micrographs into the correct sequence and identify the stage in M phase that each represents.
+Figure Q17–2 Light micrographs of a single cell at different stages of  m phase (problem 17–12).
+(Courtesy of Conly L.
+Rieder.) 17–13 Down syndrome (trisomy 21) and Edwards syndrome (trisomy 18) are the most common autosomal trisomies seen in human infants.
+Does this fact mean that these chromosomes are the most difficult to segregate properly during meiosis?
+17–14 The human genome consists of 23 pairs of chromosomes (22 pairs of autosomes and one pair of sex chromosomes).
+During meiosis, the maternal and paternal sets of homologs pair, and then are separated into gametes, so that each contains 23 chromosomes.
+If you assume that the chromosomes in the paired homologs are randomly assorted to daughter cells, how many potential combinations of paternal and maternal homologs can be generated during meiosis?
+(For the purposes of this calculation, assume that no recombination occurs.)
+
+Overview of the Cell Cycle morgan dO (2007) The Cell Cycle: principles of Control.
+London: new science press.
+murray aW & Hunt T (1993) The Cell Cycle: an Introduction.
+new York: WH Freeman and Co.
+The Cell-Cycle Control System
+
+Evans T, Rosenthal ET, Youngblom J et al.
+(1983) Cyclin: a protein specified by maternal mRna in sea urchin eggs that is destroyed at each cleavage division.
+Cell 33, 389–396.
+Hartwell LH, Culotti J, pringle JR et al (1974) genetic control of the cell division cycle in yeast.
+Science 183, 46–51.
+Holt LJ, Tuch BB, Villen J et al.
+(2009) global analysis of Cdk1 substrate phosphorylation sites provides insights into evolution.
+Science 325, 1682–1686.
+nurse p, Thuriaux p & nasmyth k (1976) genetic control of the cell division cycle in the fission yeast Schizosaccharomyces pombe.
+Mol.
+Gen.
+Genet.
+146, 167–178.
+pavletich np (1999) mechanisms of cyclin-dependent kinase regulation: structures of Cdks, their cyclin activators, and CIp and Ink4 inhibitors.
+J.
+Mol.
+Biol.
+287, 821–828.
+primorac I & musacchio a (2013) panta rhei: The apC/C at steady state.
+J.
+Cell Biol.
+201, 177–189.
+Wittenberg C & Reed sI (2005) Cell cycle-dependent transcription in yeast: promoters, transcription factors, and transcriptomes.
+Oncogene 24, 2746–2755.
+arias EE & Walter JC (2007) strength in numbers: preventing rereplication via multiple mechanisms in eukaryotic cells.
+Genes Dev.
+21, 497–518.
+Bell sp & kaguni Jm (2013) Helicase loading at chromosomal origins of replication.
+Cold Spring Harb.
+Perspect.
+Biol.
+5, a010124.
+groth a, Rocha W, Verreault a et al.
+(2007) Chromatin challenges during dna replication and repair.
+Cell 128, 721–733.
+masai H, matsumoto s, You Z et al.
+(2010) Eukaryotic chromosome dna replication: where, when, and how?
+Annu.
+Rev.
+Biochem.
+79, 89–130.
+siddiqui k, On kF & diffley JF (2013) Regulating dna replication in eukarya.
+Cold Spring Harb.
+Perspect.
+Biol.
+5, a012930.
+Tanaka s & araki H (2013) Helicase activation and establishment of replication forks at chromosomal origins of replication.
+Cold Spring Harb.
+Perspect.
+Biol.
+5, a010371.
+alushin g & nogales E (2011) Visualizing kinetochore architecture.
+Curr.
+Opin.
+Struct.
+Biol.
+21, 661–669.
+Cuylen s & Haering CH (2011) deciphering condensin action during chromosome segregation.
+Trends Cell Biol.
+21, 552–559.
+gonczy p (2012) Towards a molecular architecture of centriole assembly.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+13, 425–435.
+Hirano T (2012) Condensins: universal organizers of chromosomes with diverse functions.
+Genes Dev.
+26, 1659–1678.
+Joglekar ap, Bloom ks & salmon Ed (2010) mechanisms of force generation by end-on kinetochore-microtubule attachments.
+Curr.
+Opin.
+Cell Biol.
+22, 57–67.
+Lampson ma & Cheeseman Im (2011) sensing centromere tension: aurora B and the regulation of kinetochore function.
+Trends Cell Biol.
+21, 133–140.
+magidson V, O’Connell CB, Loncarek J et al.
+(2011) The spatial arrangement of chromosomes during prometaphase facilitates spindle assembly.
+Cell 146, 555–567.
+musacchio a & salmon Ed (2007) The spindle-assembly checkpoint in space and time.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+8, 379–393.
+nasmyth k & Haering CH (2009) Cohesin: its roles and mechanisms.
+Annu.
+Rev.
+Genet.
+43, 525–558.
+Most human cancers arise in epithelial tissues such as those in the lung, intestinal tract, breast, and prostate.
+Such cancer cells display many abnormalities in their behavior, including a decreased ability to adhere to the extracellular matrix and to one another at specialized cell–cell junctions.
+In the next chapter, we discuss the remarkable structures and functions of the extracellular matrix and cell junctions.
+Animal cells can activate an intracellular death program and kill themselves in a controlled way when they are irreversibly damaged, no longer needed, or are a threat to the organism.
+In most cases, these deaths occur by apoptosis: the cells shrink, condense, and frequently fragment, and neighboring cells or macrophages rapidly phagocytose the cells or fragments before there is any leakage of cytoplasmic contents.
+Apoptosis is mediated by proteolytic enzymes called caspases, which cleave specific intracellular proteins to help kill the cell.
+Caspases are present in all nucleated animal cells as inactive precursors.
+Initiator caspases are activated when brought into proximity in activation complexes: once activated, they cleave and thereby activate downstream executioner caspases, which then cleave various target proteins in the cell, producing an amplifying, irreversible proteolytic cascade.
+Cells use at least two distinct pathways to activate initiator caspases and trigger a caspase cascade leading to apoptosis: the extrinsic pathway is activated by extracellular ligands binding to cell-surface death receptors; the intrinsic pathway is activated by intracellular signals generated when cells are stressed.
+Each pathway uses its own initiator caspases, which are activated in distinct activation complexes: in the extrinsic pathway, the death receptors recruit caspase-8 via adaptor proteins to form the DISC; in the intrinsic pathway, cytochrome c released from the intermembrane space of mitochondria activates Apaf1, which assembles into an apoptosome and recruits and activates caspase-9.
+Intracellular Bcl2 family proteins and IAP proteins tightly regulate the apoptotic program to ensure that cells kill themselves only when it benefits the animal.
+Both anti-apoptotic and pro-apoptotic Bcl2 family proteins regulate the intrinsic pathway by controlling the release of mitochondrial intermembrane proteins, while IAP proteins inhibit activated caspases and promote their degradation.
+Figure 18–13 How the chemical ABT737 inhibits anti-apoptotic Bcl2 family proteins.
+As shown in Figure 18–10B, an apoptotic signal results in activation of Bh3-only proteins, which interact with a long hydrophobic groove in anti-apoptotic Bcl2 family proteins, thereby preventing them from blocking apoptosis.
+Using the crystal structure of the groove, the drug shown in (A), called ABt-737, was designed and synthesized to bind tightly in the groove, as shown for the anti-apoptotic Bcl2 family protein, BclXL, in (B).
+By inhibiting the activity of these proteins, the drug promotes apoptosis in any cell that depends on them for survival.
+(pDB code: 2YXJ.) how many forms of programmed cell death exist?
+What are the underlying mechanisms and benefits of each?
+thousands of caspase substrates have been identified.
+Which ones are the critical proteins that must be cleaved to trigger the major cell remodeling events underlying apoptosis?
+how did the intrinsic pathway of apoptosis evolve, and what is the advantage of having mitochondria play such a central role in regulating apoptosis?
+how are “don’t eat me” signals eliminated or inactivated during apoptosis to allow the cells to be phagocytosed?
+Which statements are true?
+Explain why or why not.
+18–1 In normal adult tissues, cell death usually balances cell division.
+18–2 Mammalian cells that do not have cytochrome c should be resistant to apoptosis induced by DNA damage.
+Discuss the following problems.
+In a study of 35 primary lung and colon tumors, half the tumors were found to have amplified and overexpressed a gene for a secreted protein that binds to Fas ligand.
+How do you suppose that overexpression of this protein might contribute to the survival of these tumor cells?
+Explain your reasoning.
+18–4 Development of the nematode Caenorhabditis elegans generates exactly 959 somatic cells; it also produces an additional 131 cells that are later eliminated by apoptosis.
+Classical genetic experiments in C.
+elegans isolated mutants that led to the identification of the first genes involved in apoptosis.
+Of the many mutations affecting apoptosis in the nematode, none have ever been found in the gene for cytochrome c.
+Why do you suppose that such a central effector molecule in apoptosis was not found in the many genetic screens for “death” genes that have been carried out in C.
+elegans?
+18–5 Imagine that you could microinject cytochrome c into the cytosol of wild-type mammalian cells and of cells that were doubly defective for Bax and Bak.
+Would you expect one, both, or neither type of cell to undergo apoptosis?
+Explain your reasoning.
+With permission from academic press.)
+
+Many vertebrate tissues, such as skin, blood vessels, and lungs, need to be both strong and elastic in order to function.
+A network of elastic fibers in the extracellular matrix of these tissues gives them the resilience to recoil after transient stretch (Figure 19–44).
+Elastic fibers are at least five times more extensible than a rubber band of the same cross-sectional area.
+By contrast, mice that were homozygous for a defined mutation in the gene for laminin γ-1, which eliminated just the binding site for nidogen, died at birth with severe defects in lung and kidney formation.
+The mutant portion of the laminin γ-1 chain is thought to have no other function than to bind nidogen, and does not affect laminin structure or its ability to assemble into the basal lamina.
+How would you explain these genetic observations, which are summarized in Table Q19–1?
+What would you predict would be the phenotype of a mouse that was homozygous for knockouts of both nidogen genes?
+Gambhir.) respiratorycancers of system epithelia: carcinomas breast blood: myelomas, leukemias, and lymphomas bones, connective tissue, new cases muscles, and vasculature
+
+KEY: deaths/year endocrine system, thyroid
+
+Even when a cancer has metastasized, we can usually trace its origins to a single primary tumor, arising in a specific organ.
+The primary tumor is thought to derive by cell division from a single cell that initially experienced some heritable change.
+Subsequently, additional changes accumulate in some of the descendants of this cell, allowing them to outgrow, out-divide, and often outlive their neighbors.
+In the world as a whole, the five most common cancers are those of the lung, stomach, breast, colon/rectum, and uterine cervix (included in the figure under the heading of reproductive tract), and the total number of new cancer cases recorded per year is just over 6 million.
+The incidence of lung cancer, for example, does not begin to rise steeply until after decades of heavy smoking (Figure 20–7).
+In the early chronic phase, the leukemic cells are distinguished mainly by the chromosomal translocation (the Philadelphia chromosome) mentioned previously, although there may well be other, less visible
+
+Figure 20–7 Smoking and the onset of lung cancer.
+A major increase in cigarette smoking (red line) has caused a dramatic rise in lung cancer deaths (green line), with a lag time of about 35 years.
+Because global cigarette smoking peaked in 1990, global lung cancer deaths are expected to decline after a similar lag.
+(Data from R.N.
+Proctor, Nat.
+Rev.
+Cancer 1:82–86, 2001).
+genetic or epigenetic changes.
+Figure 20–14Cross-section of a colon adenocarcinoma that has metastasized to the lung.
+This tissue slice shows well-differentiated colorectal cancer cells forming cohesive glands in the lung.
+The Rb gene is also missing in several common types of sporadic cancer, including carcinomas of lung, breast, and bladder.
+At later stages in the disease, some tumor cells become invasive in a small fraction of the polyps, first breaking through the epithelial basal lamina, then spreading through the layer of muscle that surrounds the gut, and finally metastasizing to lymph nodes via lymphatic vessels and to liver, lung, and other organs via blood vessels.
+A Few Key Genetic Lesions Are Common to a Large Fraction of Colorectal Cancers
+
+What are the mutations that accumulate with time to produce this chain of events?
+Of those genes so far discovered to be involved in colorectal cancer, three stand out as most frequently mutated: the proto-oncogene K-Ras (a member of the Ras gene family), in about 40% of cases; p53, in about 60% of cases; and the tumor suppressor gene Apc (discussed below), in more than 80% of cases.
+Note the dramatic rise in lung cancer for both sexes, following the pattern of tobacco smoking, and the fall in deaths from stomach cancer, thought to be related to a fall in rates of infection with
+
+Helicobacter pylori.
+Recent reductions in deaths per 100,000 populationdeaths per 100,000 population0 20 40 60 80 0 20 40 60 80stomach breast lung and bronchus uterus ovary pancreas stomach prostate lung and bronchus leukemia liver pancreas treatment.
+Age-adjusted data like these are needed to compensate for the inevitable increase in cancer as people live longer, on average.
+(Adapted from Cancer Facts and Figures, 2012.
+Data from U.S.
+Mortality Volumes 1930 to 1959, U.S.
+Mortality Data 1960 to 2008, National Center for health Statistics, Centers for Disease Control and
+
+Prevention.
+These include molecules that target the EGF receptor and are currently approved for the treatment of some lung cancers, as well as drugs that specifically target the B-Raf oncoprotein in melanomas.
+Protein kinases have been relatively easy to inhibit with small molecules like imatinib, and many kinase inhibitors are being produced by pharmaceutical companies in the hope that they can be effective as drugs for some forms of cancer.
+Many cancers lack an oncogenic mutation in a protein kinase.
+But most tumors contain inappropriately activated signaling pathways, for which a target somewhere in the pathway can hopefully be found (Movie 20.7).
+As an example, Figure 20–44 displays some of the anticancer drugs and drug targets that are currently being tested for a pathway frequently activated in cancers.
+lung cancer mortality, cumulative risk (%)
+
+Figure Q20–1 Cumulative risk of lung cancer mortality for nonsmokers, smokers, and former smokers (Problem 20–6).
+Cumulative risk is the running total of deaths, as a percentage, for each group.
+Thus, for continuing smokers, 1% died of lung cancer risk of 5%); and 11% more cumulative risk of 16%).
+20–6 Mortality due to lung cancer was followed in groups of males in the United Kingdom for 50 years.
+Figure Q20–1 shows the cumulative risk of dying from lung cancer as a function of age and smoking habits for four groups of males: those who never smoked, those who stopped at age 30, those who stopped at age 50, and those who continued to smoke.
+These data show clearly that individuals can substantially reduce their cumulative risk of dying from lung cancer by stopping smoking.
+What do you suppose is the biological basis for this observation?
+Some cells of the blastula remain external, constituting the ectoderm, which will give rise to the epidermis and the nervous system; other cells invaginate, forming the endoderm, which will give rise to the gut tube and its appendages, such as lung, pancreas, and liver.
+the salivary glands, liver, pancreas, trachea, and lungs, for example, all develop from the wall of the digestive tract and grow to become systems of branching tubes that open into the gut or pharynx.
+Planar cell polarity is also important in the respiratory tract, where every ciliated cell must orient the beating of its cilia so as to sweep mucus upward, away from the lungs.
+Screens for mutants with misoriented wing hairs in Drosophila have identified a set of genes that is critical for planar cell polarity.
+Some of these genes code for
+
+Figure 21–50 Convergent extension and its cellular basis.
+(a) Schematic diagram of cell behaviors that underlie convergent extension.
+the cells form lamellipodia, with which they attempt to crawl over one another.
+alignment of the lamellipodial movements along a common axis leads to convergent extension.
+the process depends on the Wnt–Frizzled/ planar-cell-polarity signaling pathway and is cooperative, presumably because cells that are already aligned exert forces that tend to align their neighbors in the same way.
+(B–G) the pattern of convergent extension of dorsal mesoderm during zebrafish gastrulation at 8.8 (B, e), 9.3 (c, F), and 11.3 (D, G) hours after fertilization.
+The lung is an example.
+It originates from epithelial buds that grow out from the floor of the foregut and invade neighboring mesenchyme to form the bronchial tree, a system of tubes that branch repeatedly as they extend.
+Endothelial cells that form the lining of blood vessels invade the same mesenchyme, thereby creating a system of closely apposed airways and blood vessels, as required for gas exchange in the lung (Figure 21–52).
+This whole process of branching morphogenesis depends on signals that pass in both directions between the growing epithelial buds and the mesenchyme.
+Genetic studies in mice indicate that FGF proteins and their receptor tyrosine kinases play a central part in these signaling processes.
+FGF signaling has various roles in development, but it is especially important in the many interactions that occur between a developing epithelium and mesenchyme.
+Figure 21–52 The airways of the lung,
+
+In the case of lung development, FGF10 is expressed in clusters of mesen-shown in a cast of the adult human bronchial tree.
+Warwick mary bud of lung epithelium is formed but fails to grow out into the mesenchyme and p.L.
+Williams, Gray’s anatomy, 35th ed.
+to create a branching bronchial tree.
+Conversely, a microscopic bead soaked in edinburgh: Longman, 1973.) two new centers of
+
+FGF10 made by cluster of mesenchyme cells cells at tip of
+
+FGF10 and placed near embryonic lung epithelium in culture will induce a bud to form and grow out from the epithelium toward the bead.
+Evidently, the epithelium invades the mesenchyme only by invitation, in response to FGF10.
+But what makes the growing epithelial tubes of the lung branch repeatedly as they invade the mesenchyme?
+This depends on a Sonic hedgehog signal that is sent in the opposite direction, from the epithelial cells at the tips of the buds back to the mesenchyme, as shown in Figure 21–53.
+In mice lacking Sonic hedgehog, the lung epithelium grows and differentiates, but it forms a sac instead of a branching tree of tubules.
+FGF signaling acts in a remarkably similar way in the formation of the air-exchange system of insects, which consists of a pattern of fine, air-filled channels called tracheae and tracheoles.
+New York: cold Spring harbor Laboratory press, 1993.]
+
+Figure 21–53 Branching morphogenesis of the lung.
+how FGF10 and Sonic hedgehog are thought to induce the growth and branching of the buds of the bronchial tree.
+Many other signal molecules, such as BMp4, are also expressed in this system, and the suggested branching mechanism is only one of several possibilities.
+FoldingVesicle generates the neural tube, budding underlies the formation of lungs and
+
+The creation of systems of tubes such as blood vessels and airways is a complex trachea, cord hollowing occurs during process, and it can involve various additional forms of cell behavior, as sketched the formation of mammalian salivary in Figure 21–55.
+Elaborate branched tubular structures, such as the airways of the lung, are generated through bidirectional signaling between an epithelial bud and the mesenchyme that it invades, in a process called branching morphogenesis.
+Epithelial tubes and vesicles can originate in various ways, most simply by the rolling up and pinching off of a segment of epithelium, as in the formation of the neural tube.
+One of the most fundamental aspects of animal development is one we know surprisingly little about—how the size of an animal or an organ is determined.
+Why, for example, do we grow to be so much larger than a mouse?
+Even within a species, size can vary greatly; a Great Dane, for instance, can weigh over 40 times more than a Chihuahua (Figure 21–57).
+Three variables define the size of an organ or organism: the number of cells, the size of the cells, and the quantity of extracellular material per cell.
+Size differences can arise from changes in any of these factors (Figure 21–58).
+If we compare a mouse with a human, for example, we find that the difference lies chiefly in the number of cells, there being roughly 3000 times more cells in a human, corresponding to a body that is roughly 3000 times more massive.
+Wild and cultivated species of food plants, on the other hand, often differ in body size chiefly because of differences of cell size.
+The challenge, therefore, is to understand how cell numbers, cell size, and extracellular matrix production are regulated.
+First of all, we need to identify the signals that drive or inhibit growth.
+Then we need to discover how the signals themselves are regulated.
+In many cases, the size of an organ or of the body as a whole seems to be controlled homeostatically, so that the correct size is reached and maintained even in the face of drastic disturbances.
+This suggests that the developing structure somehow senses its own size and uses this information to regulate the signals for its own growth or shrinkage.
+In most cases, the nature of this feedback control remains a profound mystery.
+In other cases, the duration of growth and the final size seem to be dictated by intracellular programs that take no cognizance of the size the structure has attained.
+These intracellular programs, too, present many mysteries, as we saw in our discussion of developmental timing.
+Very often, it seems, the sizes and proportions of body parts must depend on combinations of size-measuring feedback controls and intracellular programs, as well as on environmental influences such as nutrition.
+The variation in control strategies is nicely illustrated by some classic transplantation experiments.
+If several fetal thymus glands are transplanted into a developing mouse, each grows to its characteristic adult size.
+In contrast, if multiple fetal spleens are transplanted, each ends up smaller than normal, but collectively they grow to the size of one adult spleen.
+Thus, thymus growth is regulated by local mechanisms intrinsic to the individual organ, whereas spleen growth is controlled by a feedback mechanism that senses the quantity of spleen tissue in the body as a whole.
+In neither case is the mechanism known.
+Figure 21–57 Members of the same species can have dramatically different sizes.
+the chihuahua weighs  2–5 kilograms, whereas a Great Dane weighs 45–90 kilograms.
+(courtesy of Deanne Fitzmaurice.)
+
+Figure 21–58 Determinants of organ size.
+the proliferation, Death, and Size of cells Determine  Organism Size
+
+The nematode worm C.
+elegans illustrates the different ways in which size differences can arise.
+This creature follows an astonishingly precise and predictable developmental program.
+Each individual of a given sex is generated by almost exactly the same sequences of cell divisions and cell deaths, and consequently has precisely the same number of somatic cells—959 in the adult hermaphrodite (the sex of the majority of these animals)—although the number of germ cells is more variable from worm to worm.
+The stereotyped development makes it possible to trace somatic cell lineages in exhaustive detail.
+More than 1000 cell divisions generate 1090 somatic cells during hermaphrodite development, but 131 of these cells undergo apoptotic cell death.
+Thus, precise regulation of both cell division and cell death determines the final numbers of somatic cells in the worm.
+In fact, genetic screens in C.
+elegans identified the first genes responsible for apoptosis and its regulation—thereby revolutionizing our molecular understanding of this form of programmed cell death (discussed in Chapter 18).
+The final number of somatic cells in the adult worm is already present at sexual maturity (around three days after fertilization), after which no more somatic cells are generated.
+Yet the worm continues to grow, doubling in size between sexual maturity and death 2–3 weeks later.
+This doubling results from somatic cell growth: although the cells no longer divide, they continue to go through rounds of DNA synthesis; this endoreplication of the genome makes the cells polyploid.
+As in all organisms, the size of a cell is proportional to its ploidy—that is, the number of genome copies that it contains: a doubling of ploidy roughly doubles cell volume.
+By artificial manipulation of somatic cell ploidy, and thereby somatic cell size, the size of the worm as a whole can be increased or decreased.
+Thus the worm’s final size is set by a combination of programmed cell divisions and cell deaths, along with regulation of the sizes of individual cells through changes in ploidy.
+In plants, as in animals, cell size increases as ploidy increases (Figure 21–59).
+This effect has been exploited in the agricultural breeding of plants for large size: most of the major fruits and vegetables that we consume are polyploid.
+The size of an animal or organ depends on both cell number and cell size—that is, on total cell mass.
+If food is dangled in front of it, for example, it will lunge perversely backward.
+Some infectious diseases, however, occur primarily or exclusively in industrialized communities: Legionnaire’s disease, for example, a bacterial infection of the lungs, commonly spreads through air-conditioning systems.
+Others may persistently infect a single individual for years without causing overt disease; examples include the bacterium Mycobacterium tuberculosis (which can cause the life-threatening lung infection tuberculosis) and the intestinal worm Ascaris.
+The A subunit of edema toxin is an adenylyl cyclase that catalyzes the production of cyclic AMP (see Figure 15–25), leading to an ion imbalance that can cause an accumulation of extracellular fluid (edema) in the skin or lung.
+6(4):e1000824, 2010.) in the environment in the host
+
+Histoplasma capsulatum, for example, grows as a mold at low temperature in the soil, but it switches to a yeast form when inhaled into the lung, where it can cause the disease histoplasmosis (Figure 23–8).
+Protozoan parasites are single-celled eukaryotes with more elaborate life cycles than fungi, and they frequently require more than one host.
+(B) After it is inhaled into the lung of a mammal, the increase in temperature causes a switch to a yeast form consisting of small clumps of round cells.
+(C) A stained histologic section of a mouse lung infected with
+
+H.
+The protective boundaries of some other human tissues (eyes, nasal passages, respiratory tract, mouth, digestive tract, urinary tract, and female genital tract) are less robust.
+In the lungs and small intestine, for example, the barrier is just a single monolayer of epithelial cells.
+Whereas many epithelial barriers such as the skin and the lining of the mouth and large intestine are densely populated by normal flora, others, including the lining of the lower lung and the bladder, are normally kept nearly sterile.
+A layer of protective mucus covers the respiratory epithelium, and the coordinated beating of cilia sweeps the mucus and trapped bacteria up and out of the lung.
+Bordetella pertussis, the bacterium that causes whooping cough, for example, colonizes the respiratory epithelium and circumvents the normal mechanism that
+
+Figure 23–15 Pathogenic E.
+coli outer membrane inner membrane intimin intimin actin flaments pedestal phosphorylated Tir host proteins that promote actin polymerization clears the respiratory tract by expressing adhesins that bind ciliated epithelial cells.
+pertussis colonization of the respiratory tract causes severe coughing, which helps spread the infection.
+Once in the lung, the bacteria are engulfed by macrophages by an unusual process called coiling phagocytosis (Figure 23–26A).
+L.
+pneumophila uses a type IV secretion system to inject effector proteins into the phagocyte that modulate the activity of proteins that regulate vesicular traffic, including SNARE proteins and Rab and Arf family small GTPases (discussed in Chapter 13).
+The effector proteins thereby prevent the phagosome from fusing with endosomes and promote its fusion with vesicles derived from the endoplasmic reticulum, converting the phagosome into a compartment that resembles the rough endoplasmic reticulum (Figure 23–26B).
+Viruses can also alter membrane traffic in the host cell.
+Enveloped viruses make use of host cell membranes to acquire their own envelope membrane.
+These bacteria include the human pathogens Listeria monocytogenes, Shigella flexneri, Rickettsia rickettsii (which causes Rocky Mountain spotted fever), and Burkholderia pseudomallei (which causes melioidosis, a disease characterized by severe respiratory symptoms).
+Baculovirus, an insect virus, also uses this mechanism for intracellular movement.
+Pathogens often colonize the host by adhering to or invading the epithelial surfaces that line the respiratory, gastrointestinal, and urinary tracts, as well as the other body surfaces in direct contact with the environment.
+epithelial Surfaces Serve as Barriers to Infection
+
+In vertebrates, the first encounters with infectious organisms are typically at the epithelial surfaces that form the skin and line the respiratory, digestive, urinary, and reproductive tracts.
+The epithelial cells that line internal organs such as the respiratory and digestive tracts also secrete slimy mucus, which sticks to the epithelial surface and makes it difficult for pathogens to adhere.
+The beating of cilia on the surface of the epithelial cells lining the respiratory tract and the peristaltic action of the intestine also discourage the adherence of pathogens.
+A transient increase in oxygen consumption by the phagocytic cells, called the respiratory burst, accompanies the production of these toxic compounds.
+Whereas macrophages generally survive this killing frenzy and live to kill again, neutrophils do not.
+They secrete defensins and other damaging agents and release the toxic products of the respiratory burst.
+They are also concentrated in lymphoid organs, such as the thymus, lymph nodes, and spleen (Figure 24–12), and many are also found in other organs, including skin, lung, and gut.
+Only some of the peripheral lymphoid organs (blue) and lymphatic vessels (green) are shown; many lymphocytes, for example, are found in the skin and respiratory tract.
+Others, however, mature and migrate via the blood to the peripheral (secondary) lymphoid organs—mainly the lymph nodes, spleen, and epithelium-associated lymphoid tissues in the gastrointestinal tract, respiratory tract, and skin.
+Pathogens generally enter the body through an epithelial surface, usually through the skin, gut, or respiratory tract.
+Lymphatic vessels carry antigens that enter through the skin or respiratory tract to local lymph nodes; antigens that enter through the gut end up in gut-associated peripheral lymphoid organs such as Peyer’s patches; and the spleen filters out antigens that enter the blood (see Figure 24–12).
+IgA is the principal antibody class in secretions, including saliva, tears, milk, and respiratory and intestinal secretions.
+(Figure 14–26) cytochrome c oxidase complex   Third of the three electron-driven proton pumps in the respiratory chain.
+It accepts electrons from cytochrome c and generates water using molecular oxygen as an electron acceptor.
+(Figure 14–18) cytochrome c reductase   Second of the three electron-driven proton pumps in the respiratory chain.
+Accepts electrons from ubiquinone and passes them to cytochrome c.
+(Figure 14–18) cytokine   Extracellular signal protein or peptide that acts as a local mediator in cell–cell communication.
+edema factor One of the two A subunits of anthrax toxin; an adenylyl cyclase that catalyzes production of cAMP, leading to ion imbalance and consequent edema in the skin or lung.
+effector Bcl2 family proteins   Pro-apoptotic proteins of the intrinsic pathway of apoptosis that in response to an apoptotic stimulus become activated and aggregate to form oligomers in the mitochondrial outer membrane, inducing the release of cytochrome c and other intermembrane proteins.
+Bax and Bak are the main effector Bcl2 family proteins in mammalian cells.
+effector cell   Cell that carries out the final response or function in a particular process.
+elastic fiber   Extensible fiber formed by the protein elastin in many animal connective tissues, such as in skin, blood vessels, and lungs, which gives them their stretchability and resilience.
+elastin   Extracellular protein that forms extensible fibers (elastic fibers) in connective tissues.
+electrochemical gradient Combined influence of a difference in the concentration of an ion on two sides of a membrane and the electrical charge difference across the membrane (membrane potential).
+Ions or charged molecules can move passively only down their electrochemical gradient.
+electron microscope   Microscope that uses a beam of electrons to create the image.
+electron microscope (EM) tomography   Technique for viewing three-dimensional specimens in the electron microscope in which multiple views are taken from different directions by tilting the specimen holder.
+The views are combined computationally to give a three-dimensional image.
+electron-transport chain   Series of reactions in which electron carrier molecules pass electrons “down the chain” from higher to successively lower energy levels.
+The energy released during such electron movement can be used to power various processes.
+Electron-transport chains present in the inner mitochondrial membrane (called the respiratory chain) and in the thylakoid membrane of chloroplasts generate a proton gradient across the membrane that is used to drive ATP synthesis.
+See especially Figures 14–18 and 14–52.
+electrostatic attraction A noncovalent, ionic bond between two molecules carrying groups of opposite charge.
+(Panel 2–3, pp.
+(Figure 24–48)
+
+IgA Immunoglobulin A; the principal class of antibody in secretions, including saliva, tears, milk, and respiratory and intestinal secretions.
+(Figure 2–36)
+
+NADH dehydrogenase complex   First of the three electron-driven proton pumps in the mitochondrial respiratory chain, also known as Complex I.
+It accepts electrons from NADH and passes them to a quinone.
+(Figure 14–18)
+
+NADP+/NADPH (nicotinamide adenine dinucleotide phosphate/reduced nicotinamide adenine dinucleotide phosphate) Electron carrier system closely related to NAD+/ NADH, but used almost exclusively in reductive biosynthetic, rather than catabolic, pathways.
+quinone (Q) Small, lipid-soluble, mobile electron carrier molecule found in the respiratory and photosynthetic electron-transport chains.
+(Figure 14–17)
+
+Rab cascade   An ordered recruitment of sequentially acting Rab proteins into Rab domains on membranes, which changes the identity of an organelle and reassigns membrane dynamics.
+Rab effectors Molecules that bind activated, membrane-bound Rab proteins and act as downstream mediators of vesicle transport, membrane tethering, and fusion.
+respiratory chain (electron-transport chain) Electron-transport chain present in the inner mitochondrial membrane that generates an electrochemical gradient across the membrane that is used to drive ATP synthesis.

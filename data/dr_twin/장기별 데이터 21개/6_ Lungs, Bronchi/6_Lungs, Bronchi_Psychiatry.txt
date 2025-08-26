@@ -1,0 +1,421 @@
+When the prin- cipal diagnosis or reason for visit is a mental disorder due to another medical condition (e.g., major neurocognitive disorder due to Alzheimer’s disease, psychotic disorder due to malignant lung neoplasm), ICD coding rules require that the etiological medical condition be listed first.
+In that case, the principal diagnosis or reason for visit would be the mental disorder due to the medical condition, the second listed diagnosis.
+In most cases, the dis- order listed as the principal diagnosis or the reason for visit is followed by the qualifying
+
+The specifier ”provisional" can be used when there is a strong presumption that the full criteria will ultimately be met for a disorder but not enough information is available to make a firm diagnosis.
+The clinician can indicate the diagnostic uncertainty by recording "(provisional)” following the diagnosis.
+Weight gain, diabetes, metabolic syndrome, and cardiovascular and pulmonary disease are more common in schizophrenia than in the general population.
+Poor engagement in health maintenance behaviors (e.g., cancer screening, exercise) in— creases the risk of chronic disease, but other disorder factors, including medications, life- style, cigarette smoking, and diet, may also play a role.
+A shared vulnerability for psychosis and medical disorders may explain some of the medical comorbidity of schizo- phrenia.
+A.
+An uninterrupted period of illness during which there is a major mood episode (major depressive or manic) concurrent with Criterion A of schizophrenia.
+Note: The major depressive episode must include Criterion A1: Depressed mood.
+B.
+Delusions or hallucinations for 2 or more weeks in the absence of a major mood epi- sode (depressive or manic) during the lifetime duration of the illness.
+C.
+Symptoms that meet criteria for a major mood episode are present for the majority of the total duration of the active and residual portions of the illness.
+D.
+The disturbance is not attributable to the effects of a substance (e.g., a drug of abuse, a medication) or another medical condition.
+Specify whether: 295.70 (F25.0) Bipolar type: This subtype applies if a manic episode is part of the pre- sentation.
+Major depressive episodes may also occur.
+295.70 (F25.1) Depressive type: This subtype applies if only major depressive epi- sodes are part of the presentation.
+Specify if:
+
+With catatonia (refer to the criteria for catatonia associated with another mental disorder, pp.
+119—120, for definition).
+Coding note: Use additional code 293.89 (F06.1) catatonia associated with schizoaffective disorder to indicate the presence of the comorbid catatonia.
+Coding note: Include the name of the other medical condition in the name of the mental disorder (e.g., 293.81 [F06.2] psychotic disorder due to malignant lung neoplasm, with de— lusions).
+The other medical condition should be coded and listed separately immediately before the psychotic disorder due to the medical condition (e.g., 162.9 [C3490] malignant lung neoplasm; 293.81 [F06.2] psychotic disorder due to malignant lung neoplasm, with delusions).
+Specify current severity:
+
+Severity is rated by a quantitative assessment of the primary symptoms of psychosis, including delusions, hallucinations, abnormal psychomotor behavior, and negative symptoms.
+Each of these symptoms may be rated for its current severity (most severe in the last 7 days) on a 5-point scale ranging from 0 (not present) to 4 (present and severe).
+(See Clinician-Rated Dimensions of Psychosis Symptom Severity in the chap-
+
+Note: Diagnosis of psychotic disorder due to another medical condition can be made without using this severity specifier.
+In addition to the symptom domain areas identified in the diagnostic criteria, the assess- ment of cognition, depression, and mania symptom domains is vital for making critically important distinctions between the various schizophrenia spectrum and other psychotic disorders.
+The essential features of psychotic disorder due to another medical condition are promi- nent delusions or hallucinations that are judged to be attributable to the physiological ef— fects of another medical condition and are not better explained by another mental disorder (e.g., the symptoms are not a psychologically mediated response to a severe medical con- dition, in which case a diagnosis of brief psychotic disorder, with marked stressor, would be appropriate).
+Children with separation anxiety disorder display particularly enhanced sensitivity to respiratory stimulation using COz-enriched air.
+There are cultural variations in the degree to which it is considered desirable to tolerate separation, so that demands and opportunities for separation between parents and chil- dren are avoided in some cultures.
+For example, there is wide variation across countries and cultures with respect to the age at which it is expected that offspring should leave the parental home.
+It is important to differentiate separation anxiety disorder from the high value some cultures place on strong interdependence among family members.
+Girls manifest greater reluctance to attend or avoidance of school than boys.
+Second, specific phobia (like all anxiety disorders) tends to co-occur with medical concerns in older individuals, including coronary heart disease and chronic obstructive pulmonary disease.
+Third, older individuals may be more likely to attribute the symptoms of anxiety to medical conditions.
+Fourth, older individuals may be more likely to manifest anxiety in an atypical manner (e.g., involving symptoms of both anxiety and depression) and thus be more likely to warrant a diagnosis of unspecified anxiety disorder.
+The disturbance is not attributable to the physiological effects of a substance (e.g., a drug of abuse, a medication) or another medical condition (e.g., hyperthyroidism, car- diopulmonary disorders).
+D.
+Respiratory disturbance, such as asthma, is associated with panic disorder, in terms of past history, comorbidity, and family history.
+Also, for a proportion of individuals with panic disorder, panic attacks are related to hypersensitive medullary carbon dioxide detectors, resulting in hypocapnia and other respiratory irregularities.
+However, none of these laboratory findings are consid— ered diagnostic of panic disorder.
+Panic attacks and a diagnosis of panic disorder in the past 12 months are related to a higher rate of suicide attempts and.
+suicidal ideation in the past 12 months even when comorbid— ity and a history of childhood abuse and other suicide risk factors are taken into account.
+Functional Consequences of Panic Disorder
+
+Panic disorder is associated with high levels of social, occupational, and physical disabil- ity; considerable economic costs; and the highest number of medical visits among the anx- iety disorders, although the effects are strongest with the presence of agoraphobia.
+Individuals with panic disorder may be frequently absent from work or school for doctor and emergency room visits, which can lead to unemployment or dropping out of school.
+In older adults, impairment may be seen in caregiving duties or volunteer activities.
+Full- symptom panic attacks typically are associated with greater morbidity (e.g., greater health care utilization, more disability, poorer quality of life) than limited-symptom attacks.
+Other specified anxiety disorder or unspecified anxiety disorder.
+Examples of medical conditions that can cause panic attacks include hyperthy- roidism, hyperparathyroidism, pheochromocytoma, vestibular dysfunctions, seizure dis- orders, and cardiopulmonary conditions (e.g., arrhythmias, supraventricular tachycardia, asthma, chronic obstructive pulmonary disease [COPD]).
+Panic attacks can occur in the context of any anxiety disorder as well as other mental disorders (e.g., depressive disor- ders, posttraumatic stress disorder, substance use disorders) and some medical condi- tions (e.g., cardiac, respiratory, vestibular, gastrointestinal).
+When the presence of a panic attack is identified, it should be noted as a specifier (e.g., “posttraumatic stress disorder with panic attacks”).
+For panic disorder, the presence of panic attack is contained within the criteria for the disorder and panic attack is not used as a specifier.
+Panic attacks can occur in the context of any mental disorder (e.g., anxiety disorders, depressive disorders, bipolar disorders, eating disorders, obsessive-compulsive and related disorders, personality disorders, psychotic disorders, substance use disorders) and some medical conditions (e.g., cardiac, respiratory, vestibu- lar, gastrointestinal), with the majority never meeting criteria for panic disorder.
+Recur- rent unexpected panic attacks are required for a diagnosis of panic disorder.
+One type of unexpected panic attack is a nocturnal panic attack (i.e., waking from sleep in a state of panic), which differs from panicking after fully waking from sleep.
+Panic attacks are related to a higher rate of suicide attempts and suicidal ideation even when comorbid- ity and other suicide risk factors are taken into account.
+In the general population, 12-month prevalence estimates for panic attacks in the United
+
+States is 11.2% in adults.
+Physiological recordings of naturally occurring panic attacks in individuals with panic disorder indicate abrupt surges of arousal, usually of heart rate, that reach a peak within minutes and subside within minutes, and for a proportion of these individuals the panic attack may be preceded by cardiorespiratory instabilities.
+Functional Consequences of Panic Attacks
+
+In the context of\co-occurring mental disorders, including anxiety disorders, depressive disorders, bipolar disorder, substance use disorders, psychotic disorders, and personality disorders, panic attacks are associated with increased symptom severity, higher rates of comorbidity and suicidality, and poorer treatment response.
+Also, full-symptom panic at- tacks typically are associated with greater morbidity (e.g., greater health care utilization, more disability, poorer quality of life) than limited—symptom attacks.
+Other paroxysmal episodes (e.g., “anger attacks”).
+Medical conditions that can cause or be misdiagnosed as panic attacks include hyperthyroidism, hyperparathyroidism, pheo- chromocytoma, vestibular dysfunctions, seizure disorders, and cardiopulmonary con- ditions (e.g., arrhythmias, supraventricular tachycardia, asthma, chronic obstructive pulmonary disease).
+Examples include endocrine disease (e.g., hyperthyroidism, pheochromocytoma, hypoglycemia, hyperadrenocortisolism), cardiovascular disorders (e.g., congestive heart failure, pulmonary embolism, arrhythmia such as atrial fibrillation), respiratory illness (e.g., chronic obstructive pulmonary disease, asthma, pneumonia), metabolic distur— bances (e.g., vitamin B12 deficiency, porphyria), and neurological illness (e.g., neoplasms, vestibular dysfunction, encephalitis, seizure disorders).
+Prominent among these comorbidities are breathing—related sleep disorders, disorders of the heart and lungs (e.g., congestive heart failure, chronic obstructive pulmonary disease), neurodegenerative disorders (e.g.,
+
+Alzheimer’s disease), and disorders of the musculoskeletal system (e.g., osteoarthritis).
+sleep (e.g., prolonged apneas or electrocardiographic arrhythmias during REM sleep; con- fusional arousals in patients with dementing illness; seizures in persons with complex partial seizures).
+Insomnia is a common comorbidity of many medical conditions, including diabetes, cor- onary heart disease, chronic obstructive pulmonary disease, arthritis, fibromyalgia, and other chronic pain conditions.
+Polysomnography provides quantitative data on frequency of sleep-related respiratory disturbances and associated changes in oxygen saturation and sleep continuity.
+Polysom— labored breathing, partial obstructive hypoventilation with cyclical desaturations, hyper- capnia and paradoxical movements.
+Apnea hypopnea index levels as low as 2 are used to define thresholds of abnormality in children.
+This pattern should alert the clinician to the possibility of coexisting lung disease or hypoventilation.
+Imaging procedures may reveal narrowing of the upper airway.
+Evidence of pulmonary hypertension and right heart failure (e.g., cor pulmo- nale, ankle edema, hepatic congestion) are rare in obstructive sleep apnea hypopnea and pulmonary comorbidities.
+Specify whether: 327.21 (647.31) Idiopathic central sleep apnea: Characterized by repeated epi- sodes of apneas and hypopneas during sleep caused by variability in respiratory effort but without evidence of airway obstruction.
+786.04 (R063) Cheyne-Stokes breathing: A pattern of periodic crescendo- a frequency of at least five events per hour, accompanied by frequent arousal.
+780.57 (647.37) Central sleep apnea comorbid with opioid use: The pathogenesis of this subtype is attributed to the effects of opioids on the respiratory rhythm genera- tors in the medulla as well as the differential effects on hypoxic versus hypercapnic re- spiratory drive.
+Coding note (for 780.57 [647.37] code only): When an opioid use disorder is present, first code the opioid use disorder: 305.50 (F1 1.10) mild opioid use disorder or 304.00 (F1 1.20) moderate or severe opioid use disorder; then code 780.57 (647.37) central sleep apnea comorbid with opioid use.
+When an opioid use disorder is not present (e.g., after a one- time heavy use of the substance), code only 780.57 (647.37) central sleep apnea comor- bid with opioid use.
+Note: See the section “Diagnostic Features” in text.
+Specify current severity:
+
+Severity of central sleep apnea is graded according to the frequency of the breathing disturbances as well as the extent of associated oxygen desaturation and sleep frag- mentation that occur as a consequence of repetitive respiratory disturbances.
+Idiopathic central sleep apnea and Cheyne-Stokes breathing are characterized by increased gain of the ventilatory control system, also referred to as high loop gain, which leads to in- stability in ventilation and PaCOz levels.
+This instability is termed periodic breathing and can be recognized by hyperventilation alternating with hypoventilation.
+Individuals with these disorders typically have pC02 levels while awake that are slightly hypocapneic or normocapneic.
+Central sleep apnea may also manifest during initiation of treatment of ob- structive sleep apnea hypopnea or may occur in association with obstructive sleep apnea hypopnea syndrome (termed complex sleep apnea).
+The occurrence of central sleep apnea in association with obstructive sleep apnea is also considered to be due to high loop gain.
+In contrast, the pathogenesis of central sleep apnea comorbid with opioid use has been at- tributed to the effects of opioids on the respiratory rhythm generators in the medulla as well as to its differential effects on hypoxic versus hypercapneic respiratory drive.
+These individuals may have elevated pC02 levels while awake.
+Individuals receiving chronic methadone maintenance therapy have been noted to have increased somnolence and de- pression, although the role of breathing disorders associated with opioid medication in caus- ing these problems has not been studied.
+An increase in the central apnea index (i.e., number of central apneas per hour of sleep) re- ﬂects an increase in severity of central sleep apnea.
+Central sleep apnea disorders are characterized by repeated episodes of apneas and hy- popneas during sleep caused by variability in respiratory effort.
+These are disorders of ventilatory control in which respiratory events occur in a periodic or intermittent pattern.
+Idiopathic central sleep apnea is characterized by sleepiness, insomnia, and awakenings due to dyspnea in association with five or more central apneas per hour of sleep.
+Alterations in neuromuscular control of breathing can occur in association with med- ications or substances used in individuals with mental health conditions, which can cause or exacerbate impairments of respiratory rhythm and ventilation.
+Individuals taking these medications have a sleep-related breathing disorder that could contribute to sleep distur- bances and symptoms such as sleepiness, confusion, and depression.
+Specifically, chronic use of long—acting opioid medications is often associated with impairment of respiratory con- trol leading to central sleep apnea.
+Individuals with central sleep apnea hypopneas can manifest with sleepiness or insomnia.
+There can be complaints of sleep fragmentation, including awakening with dyspnea.
+Some individuals are asymptomatic.
+Obstructive sleep apnea hypopnea can coexist with
+
+Cheyne—Stokes breathing, and thus snoring and abruptly terminating apneas may be ob- served during sleep.
+The prevalence of idiopathic central sleep apnea is unknown but thought to be rare.
+The underlying ventilatory instability in the setting of heart fail- ure has been attributed to increased ventilatory chemosensitivity and hyperventilation due to pulmonary vascular congestion and circulatory delay.
+Central sleep apnea is seen in individuals taking long-acting opioids.
+Physical findings seen in individuals with a Cheyne-Stokes breathing pattern relate to its risk factors.
+Findings consistent with heart failure, such as jugular venous distension, S3 heart sound, lung crackles, and lower extremity edema, may be present.
+Polysomnogra- phy is used to characterize the breathing characteristics of each breathing-related sleep disorder subtype.
+Central sleep apneas are recorded when periods of breathing cessation for longer than 10 seconds occur.
+Cheyne-Stokes breathing is characterized by a pattern of and hypopneas occurring at a frequency of at least five events per hour that are accompa- nied by frequent arousals.
+The cycle length of Cheyne-Stokes breathing (or time from end of one central apnea to the end of the next apnea) is about 60 seconds.
+Functional Consequences of Central Sleep Apnea
+
+Idiopathic central sleep apnea has been reported to cause symptoms of disrupted sleep, in- cluding insomnia and sleepiness.
+These conditions may co-occur, but central sleep apnea is considered to predominate when the ratio of central to obstructive respiratory events ex- ceeds 50%.
+327.26 (647.36) Comorbid sleep-related hypoventilation: This subtype occurs as a consequence of a medical condition, such as a pulmonary disorder (e.g., interstitial lung disease, chronic obstructive pulmonary disease) or a neuromuscular or chest wall disorder (e.g., muscular dystrophies, postpolio syndrome, cervical spinal cord injury, kyphoscoliosis), or medications (e.g., benzodiazepines.
+opiates).
+It also occurs with obesity (obesity hypoventilation disorder).
+where it reflects a combination of increased work of breathing due to reduced chest wall compliance and ventilation-perfusion mis- match and variably reduced ventilatory drive.
+Such individuals usually are character- ized by body mass index of greater than 30 and hypercapnia during wakefulness (with a p002 of greater than 45), without other evidence of hypoventilation.
+Consequences of ventilatory insufficiency, including pulmonary hyperten- sion, cor pulmonale (right heart failure), polycythemia, and neurocognitive dysfunction, can be present.
+Comor- bid sleep-related hypoventilation (i.e., hypoventilation comorbid with other conditions, such as chronic obstructive pulmonary disease [COPD], neuromuscular disorders, or obe- sity) is more common.
+Idiopathic sleep-related hypoventilation is thought to be a slowly progressive disorder of respiratory impairment.
+Complications such as pulmonary hypertension, cor pulmonale, cardiac dysrhythmias, polycythemia, neurocognitive dysfunction, and worsening respiratory failure can develop with increas- ing severity of blood gas abnormalities.
+More commonly, sleep-related hypoventilation is co- morbid with another medical condition, such as a pulmonary disorder, a neuromuscular or chest wall disorder, or hypothyroidism, or with use of medications (e.g., benzodiaze- pines, opiates).
+In these conditions, the hypoventilation may be a consequence of in- creased work of breathing and / or impairment of respiratory muscle function (i.e., ”can’t breathe") or reduced respiratory drive (i.e., ”won’t breathe").
+Neuromuscular disorders inﬂuence breathing through impairment of respiratory mo- tor innervation or respiratory muscle function.
+Prolonged and sustained decreases in oxygen saturation (oxygen saturation of less than 90% for more than 5 minutes with a nadir of at least 85%, or oxygen saturation of less than 90% for at least 30% of sleep time) in the absence of evidence of upper airway obstruction are often used as an indication of sleep-related hypoventilation; however, this finding is not specific, as there are other potential causes of hypoxemia, such as that due to lung disease.
+The consequences of sleep-related hypoventilation are related to the effects of chronic ex- posure to hypercapnia and hypoxemia.
+These blood gas derangements cause vasocon- striction of the pulmonary vasculature leading to pulmonary hypertension, which, if severe, can result in right-sided heart failure (cor pulmonale).
+Hypercapnia can depress ventilatory drive, leading to progressive respiratory failure.
+Other medical conditions affecting ventilation.
+In adults, the idiopathic variety of sleep- related hypoventilation is very uncommon and is determined by excluding the presence of lung diseases, skeletal malformations, neuromuscular disorders, and other medical and neurological disorders or medications that affect ventilation.
+Sleep—related hypoventila- tion must be distinguished from other causes of sleep-related hypoxemia, such as that due to lung disease.
+Other breathing-related sleep disorders.
+Sleep-related hypoventilation can be distin- features and findings on polysomnography.
+Sleep-related hypoventilation typically shows more sustained periods of oxygen desaturation rather that the periodic episodes seen in obstructive sleep apnea hypopnea and central sleep apnea.
+Obstructive sleep apnea hy- popnea and central sleep apnea also show a pattern of discrete episodes of repeated air- ﬂow decreases that can be absent in sleep-related hypoventilation.
+Sleep-related hypoventilation often occurs in association with a pulmonary disorder (e.g., in- terstitial lung disease, COPD), with a neuromuscular or chest wall disorder (e.g., muscular dystrophies, post—polio syndrome, cervical spinal cord injury, obesity, kyphoscoliosis), or, most relevant to the mental health provider, with medication use (e.g., benzodiazepines, opi- ates).
+Heart, respiratory, and eye move- ment rates may quicken or increase in variability before awakening.
+N ightmares following traumatic events may also arise during non-REM (NREM), particularly stage 2, sleep.
+The typ- ical sleep of individuals with nightmares is mildly impaired (e.g., reduced efficiency, less slow- wave sleep, more awakenings), with more frequent periodic leg movements in sleep and rel- ative sympathetic nervous system activation after REM sleep deprivation.
+Functional Consequences of Nightmare Disorder pational impairment.
+However, if awakenings are frequent or result in sleep avoidance, individuals may experience excessive daytime sleepiness, poor concentration, depression, anxiety, or irritability.
+Frequent childhood nightmares (e.g., several per week), may cause significant distress to parents and child.
+Sleep terror disorder.
+Consistent with their respiratory depressant effects, opioids exacerbate sleep apnea.
+Sedative, hypnotic, or anxiolytic substances.
+Sedatives, hypnotics, and anxiolytics (e.g., barbiturates, benzodiazepines receptor agonists, meprobamate, glutethimide, methypry-
+
+Ion) have similar effects as opioids on sleep.
+During acute intoxication, sedative-hypnotic drugs produce the expected increase in sleepiness and decrease in wakefulness.
+Chronic use (particularly of barbiturates and the older nonbarbiturate, nonbenzodiazepine drugs) may cause tolerance with subsequent return of insomnia.
+Daytime sleepiness may occur.
+Sedative-hypnotic drugs can increase the frequency and severity of obstructive sleep ap- nea events.
+Parasomnias are associated with use of benzodiazepine receptor agonists, es- pecially when these medications are taken at higher doses and when they are combined with other sedative drugs.
+Abrupt discontinuation of chronic sedative, hypnotic, or anx- iolytic use can lead to withdrawal but more commonly rebound insomnia, a condition of an exacerbation of insomnia upon drug discontinuation for 1-2 days reported to occur even with short-term use.
+Sedative, hypnotic, or anxiolytic drugs with short durations of action are most likely to produce complaints of rebound insomnia, whereas those with longer durations of action are more often associated with daytime sleepiness.
+Any sedative, hypnotic, or anxiolytic drug can potentially cause daytime sedation, withdrawal, or re- bound insomnia.
+Amphetamines and related substances and other stimulants.
+Sleep disorders induced by amphetamine and related substances and other stimulants are characterized by insomnia during intoxication and excessive sleepiness during withdrawal.
+During acute intoxication, stimulants reduce the total amount of sleep, increase sleep latency and sleep continuity distur- bances, and decrease REM sleep.
+Slow-wave sleep tends to be reduced.
+During withdrawal from chronic stimulant use, there is both prolonged nocturnal sleep duration and excessive daytime sleepiness.
+Multiple sleep latency tests may show increased daytime sleepiness dur- ing the withdrawal phase.
+Drugs like 3,4-methylenedioxymethamphetamine (MDMA; “ec- stasy”) and related substances lead to restless and disturbed sleep within 48 hours of intake; frequent use of these compounds is associated with persisting symptoms of anxiety, depres- sion, and sleep disturbances, even during longer-term abstinence.
+Tobacco.
+Chronic tobacco consumption is associated primarily with symptoms of insom- nia, decreased slow-wave sleep with a reduction of sleep efficiency, and increased daytime sleepiness.
+Withdrawal from tobacco can lead to impaired sleep.
+Individuals who smoke heavily may experience regular nocturnal awakenings caused by tobacco craving.
+Other or unknown substances/medications.
+Other substances/ medications may pro- duce sleep disturbances, particularly medications that affect the central or autonomic nervous systems (e.g., adrenergic agonists and antagonists, dopamine agonists and antag- onists, cholinergic agonists and antagonists, serotonergic agonists and antagonists, anti- histamines, corticosteroids).
+Insomnia in children can be identified by either a parent or the child.
+For example, tol- erance to respiratory depression and tolerance to sedating and motor coordination may develop at different rates, depending on the substance.
+With acute, extremely high doses of caffeine, grand mal seizures and respiratory failure may result in death.
+Excessive caffeine use is as- sociated with depressive disorders, bipolar disorders, eating disorders, psychotic disor- ders, sleep disorders, and substance-related disorders, whereas individuals with anxiety disorders are more likely to avoid caffeine.
+Diagnostic Criteria 292.0 (F15.93)
+
+A.
+Prolonged daily use of caffeine.
+B.
+Abrupt cessation of or reduction in caffeine use, followed within 24 hours by three (or more) of the following signs or symptoms:
+
+Headache.
+Marked fatigue or drowsiness.
+Dysphoric mood.
+depressed mood, or irritability.
+Difficulty concentrating.
+Cannabis smoke contains high levels of carcinogenic compounds that place chronic users at risk for respiratory illnesses similar to those experienced by tobacco smokers.
+Chronic cannabis use may contribute to the onset or exacerbation of many other mental disorders.
+In particular, concern has been raised about cannabis use as a causal factor in schizophrenia and other psychotic disorders.
+Cannabis use can contribute to the onset of an acute psy- chotic episode, can exacerbate some symptoms, and can adversely affect treatment of a major psychotic illness.
+Nonproblematic use of cannabis.
+The distinction between nonproblematic use of can- nabis and cannabis use disorder can be difficult to make because social, behavioral, or psy- chological problems may be difficult to attribute to the substance, especially in the context of use of other substances.
+Also, denial of heavy cannabis use and the attribution that can- nabis is related to or causing substantial problems are common among individuals who are referred to treatment by others (i.e., school, family, employer, criminal justice system).
+Other mental disorders.
+Cannabis-induced disorder may be characterized by symp- toms (e.g., anxiety) that resemble primary mental disorders (e.g., generalized anxiety dis- order vs.
+cannabis-induced anxiety disorder, with generalized anxiety, with onset during intoxication).
+Chronic intake of cannabis can produce a lack of motivation that resembles persistent depressive disorder (dysthymia).
+Acute adverse reactions to cannabis should be differentiated from the symptoms of panic disorder, major depressive disorder, delusional disorder, bipolar disorder, or schizophrenia, paranoid type.
+Physical examination will usually show an increased pulse and conjunctival injection.
+Urine toxicological testing can be helpful in making a diagnosis.
+Cannabis has been commonly thought of as a ”gateway” drug because individuals who frequently use cannabis have a much greater lifetime probability than nonusers of using what are commonly considered more dangerous substances, like opioids or cocaine.
+Can- nabis use and cannabis use disorder are highly comorbid with other substance use disor- ders.
+Co-occurring mental conditions are common in cannabis use disorder.
+Cannabis use has been associated with poorer life satisfaction; increased mental health treatment and hospitalization; and higher rates of depression, anxiety disorders, suicide attempts, and conduct disorder.
+The most significant health effects of cannabis involve the respiratory system, and chronic cannabis smokers exhibit high rates of respiratory symptoms of bronchitis, sputum production, shortness of breath, and wheezing.
+A.
+Recent use of cannabis.
+B.
+Clinically significant problematic behavioral or psychological changes (e.g., impaired motor coordination, euphoria, anxiety, sensation of slowed time, impaired judgment, social withdrawal) that developed during, or shortly after.
+cannabis use.
+C.
+Two (or more) of the following signs or symptoms developing within 2 hours of canna- bis use: 1.
+Conjunctival injection.
+2.
+Increased appetite.
+3.
+Dry mouth.
+4.
+Tachycardia.
+D.
+The signs or symptoms are not attributable to another medical condition and are not better explained by another mental disorder, including intoxication with another substance.
+Other consequences include intracranial hemorrhage, rhabdomyolysis, respiratory problems, and (occasionally) cardiac arrest.
+Other substance use disorders.
+Distinguishing the effects of phencyclidine from those of other substances is important, since it may be a common additive to other substances (e.g., cannabis, cocaine).
+Schizophrenia and other mental disorders.
+Some of the effects of phencyclidine and related substance use may resemble symptoms of other psychiatric disorders, such as psy- chosis (schizophrenia), low mood (major depressive disorder), violent aggressive be- haviors (conduct disorder, antisocial personality disorder).
+Discerning whether these behaviors occurred before the intake of the drug is important in the differentiation of acute drug effects from preexisting mental disorder.
+Phencyclidine-induced psychotic disorder should be considered when there is impaired reality testing in individuals experiencing disturbances in perception resulting from ingestion of phencyclidine.
+A.
+A problematic pattern of hallucinogen (other than phencyclidine) use leading to clini- cally significant impairment or distress, as manifested by at least two of the following.
+occurring within a 12-month period: 1.
+The hallucinogen is often taken in larger amounts or over a longer period than was intended.
+2.
+There is a persistent desire or unsuccessful efforts to cut down or control halluci- nogen use.
+3.
+A great deal of time is spent in activities necessary to obtain the hallucinogen, use the hallucinogen, or recover from its effects.
+4.
+Craving, or a strong desire or urge to use the hallucinogen.
+5.
+Recurrent hallucinogen use resulting in a failure to fulfill major role obligations at work, school, or home (e.g., repeated absences from work or poor work perfor- mance related to hallucinogen use; hallucinogen-related absences.
+suspensions, or expulsions from school; neglect of children or household).
+6.
+Continued hallucinogen use despite having persistent or recurrent social or inter- personal problems caused or exacerbated by the effects of the hallucinogen (e.g., arguments with a spouse about consequences of intoxication; physical tights).
+7.
+Important social, occupational, or recreational activities are given up or reduced be- cause of hallucinogen use.
+8.
+Volatile hydrocarbon use impairs neurobehavioral function and causes various neurological, gastrointestinal, cardiovascular, and pulmonary problems.
+Deaths may occur from respiratory depression, arrhythmias, asphyxiation, aspiration of vomitus, or accident and injury.
+Inhalant exposure (unintentional) from industrial or other accidents.
+This designation is used when findings suggest repeated or continuous inhalant exposure but the involved individual and other informants deny any history of purposeful inhalant use.
+Inhalant use (intentional), without meeting criteria for inhalant use disorder.
+Individuals with inhalant use disorder may present with symptoms of hepatic or renal damage, rhabdomyolysis, methemoglobinemia, or symp- toms of other gastrointestinal, cardiovascular, or pulmonary diseases.
+A history of little or no inhalant use helps to exclude inhalant use disorder as the source of such medical problems.
+Individuals with inhalant use disorder receiving clinical care often have numerous other substance use disorders.
+Inhalant use disorder commonly co-occurs with adolescent con- duct disorder and adult antisocial personality disorder.
+Adult inhalant use and inhalant use disorder also are strongly associated with suicidal ideation and suicide attempts.
+A.
+Recent intended or unintended short-term, high-dose exposure to inhalant sub- stances, including volatile hydrocarbons such as toluene or gasoline.
+B.
+Clinically significant problematic behavioral or psychological changes (e.g., belliger- ence, assaultiveness, apathy, impaired judgment) that developed during, or shortly af- ter, exposure to inhalants.
+C.
+Two (or more) of the following signs or symptoms developing during, or shortly after, inhalant use or exposure:
+
+Dizziness.
+Nystagmus.
+Incoordination.
+Slurred speech.
+Unsteady gait.
+Lethargy.
+Depressed reflexes.
+Psychomotor retardation.
+9.
+Tremor.
+10.
+However, tolerance to brain stem depressant effects develops much more slowly, and as the individual takes more substance to achieve euphoria or other desired effects, there may be a sudden onset of respiratory depression and hypotension, which may result in death.
+Intense or repeated sedative, hypnotic, or anxiolytic intoxication may be associated with severe depression that, although temporary, can lead to suicide attempt and completed suicide.
+Physical examination is likely to reveal evidence of a mild decrease in most aspects of autonomic nervous system functioning, including a slower pulse, a slightly decreased respiratory rate, and a slight drop in blood pressure (most likely to occur with postural changes).
+At high doses, sedative, hypnotic, or anxiolytic substances can be le- thal, particularly when mixed with alcohol, although the lethal dosage varies considerably among the specific substances.
+Overdoses may be associated with a deterioration in vital signs that signals an impending medical emergency (e.g., respiratory arrest from barbiturates).
+There may be consequences of trauma (e.g., internal bleeding or a subdural hematoma) from accidents that occur while intoxicated.
+Intravenous use of these substances can result in med- ical complications related to the use of contaminated needles (e.g., hepatitis and HIV).
+This withdrawal syndrome is characterized by two or more symptoms (similar to alcohol withdrawal) that include autonomic hyperactivity (e.g., increases in heart rate, respiratory rate, blood pressure, or body temperature, along with sweating); a tremor of the hands; insomnia; nausea, sometimes accompanied by vomiting; anxiety; and psychomotor agitation.
+A grand mal seizure may occur in perhaps as many as 20%—30% of individuals undergoing untreated withdrawal from these substances.
+Individuals who smoke the drugs are at increased risk for respiratory prob- lems (e.g., coughing, bronchitis, and pneumonitis).
+Other sexually transmitted diseases, hepatitis, and tuberculosis and other lung infections are also seen.
+Weight loss and mal- nutrition are common.
+Chest pain may be a common symptom during stimulant intoxication.
+Myocardial in- farction, palpitations and arrhythmias, sudden death from respiratory or cardiac arrest, and stroke have been associated with stimulant use among young and otherwise healthy individuals.
+Seizures can occur with stimulant use.
+Pneumothorax can result from per- forming Valsalva-like maneuvers done to better absorb inhaled smoke.
+Traumatic injuries due to violent behavior are common among individuals trafficking drugs.
+Cardiopulmonary problems are often present in individuals seeking treatment for cocaine-related problems, with chest pain being the most common.
+Medical problems occur in response to adulterants used as ”cutting” agents.
+Cocaine users who ingest cocaine cut with levamisole, an antimicrobial and veterinary medication, may experience agranulocytosis and febrile neutropenia.
+A.
+Recent use of an amphetamine-type substance.
+cocaine, or other stimulant.
+B.
+Clinically significant problematic behavioral or psychological changes (e.g., euphoria anxiety, tension, or anger; stereotyped behaviors; impaired judgment) that developed during, or shortly after, use of a stimulant.
+C.
+Two (or more) of the following signs or symptoms, developing during.
+or shortly after, stimulant use:
+
+Tachycardia or bradycardia.
+Pupillary dilation.
+Muscular weakness, respiratory depression, chest pain, or cardiac arrhythmias.
+Confusion.
+These be- havioral and psychological changes are accompanied by two or more of the following signs and symptoms that develop during or shortly after stimulant use: tachycardia or bra- nausea or vomiting; evidence of weight loss; psychomotor agitation or retardation; mus- cular weakness, respiratory depression, chest pain, or cardiac arrhythmias; and confu- sion, seizures, dyskinesias, dystonias, or coma (Criterion C).
+Intoxication, either acute or chronic, is often associated with impaired social or occupational functioning.
+Serious medical conditions, such as lung and other cancers, cardiac and pulmonary disease, perinatal problems, cough, shortness of breath, and accelerated skin aging, often occur.
+Cigarettes are the most commonly used tobacco product, representing over 90% of to- bacco/nicotine use.
+In the United States, 57% of adults have never been smokers, 22% are former smokers, and 21% are current smokers.
+Approximately 20% of current US.
+smok- ers are nondaily smokers.
+The prevalence of smokeless tobacco use is less than 5%, and the prevalence of tobacco use in pipes and cigars is less than 1%.
+DSM-IV nicotine dependence criteria can be used to estimate the prevalence of tobacco use disorder, but since they are a subset of tobacco use disorder criteria, the prevalence of tobacco use disorder will be somewhat greater.
+The most common medical diseases from smoking are cardiovascular illnesses, chronic obstructive pulmonary disease, and cancers.
+Smoking also increases perinatal problems, such as low birth weight and miscarriage.
+The most common psychiatric comorbidities are alcohol/substance, depressive, bipolar, anxiety, personality, and attention-deficit/hyper- activity disorders.
+In individuals with current tobacco use disorder, the prevalence of cur- rent alcohol, drug, anxiety, depressive, bipolar, and personality disorders ranges from 22% to 32%.
+Nicotine-dependent smokers are 2.7—8.1 times more likely to have these dis- orders than nondependent smokers, never-smokers, or ex-smokers.
+.
+Tobacco Withdrawal
+
+Diagnostic Criteria 292.0 (F17.203)
+
+A.
+Daily use of tobacco for at least several weeks.
+B.
+Abrupt cessation of tobacco use, or reduction in the amount of tobacco used, followed within 24 hours by four (or more) of the following signs or symptoms:
+
+Irritability, frustration, or anger.
+Anxiety.
+Difficulty concentrating.
+Increased appetite.
+Restlessness.
+Depressed mood.
+Insomnia.
+C.
+The signs or symptoms in Criterion B cause clinically significant distress or impairment in social, occupational, or other important areas of functioning.
+D.
+The signs or symptoms are not attributed to another medical condition and are not bet- ter explained by another mental disorder, including intoxication or withdrawal from an- other substance.
+Coding note: The ICD-9-CM code is 292.0.
+The lCD-10-CM code for tobacco withdrawal is F17.203.
+Note that the |CD-10-CM code indicates the comorbid presence of a moderate or severe tobacco use disorder, reflecting the fact that tobacco withdrawal can only occur in the presence of a moderate or severe tobacco use disorder.
+It is not permissible to code a comorbid mild tobacco use disorder with tobacco withdrawal.
+Withdrawal symptoms impair the ability to stop tobacco use.
+The symptoms after absti- nence from tobacco are in large part due to nicotine deprivation.
+Symptoms are much among those who use nicotine medications.
+This difference in symptom intensity is likely due to the more rapid onset and higher levels of nicotine with cigarette smoking.
+Tobacco withdrawal is common among daily tobacco users who stop or reduce but can also occur among nondaily users.
+Such substances include anabolic ste- tihistamines; nitrous oxide; amyl-, butyl-, or isobutyl-nitrites; betel nut, which is chewed in many cultures to produce mild euphoria and a ﬂoating sensation; kava (from a South
+
+Pacific pepper plant), which produces sedation, incoordination, weight loss, mild hepati- tis, and lung abnormalities; or cathinones (including khfit plant agents and synthetic chem- ical derivatives) that produce stimulant effects.
+Unknown substance-related disorders are associated with unidentified substances, such as intoxications in which the individual can- not identify the ingested drug, or substance use disorders involving either new, black mar- ket drugs not yet identified or familiar drugs illegally sold under false names.
+Other (or unknown) substance use disorder is a mental disorder in which repeated use of an other or unknown substance typically continues, despite the individual’s knowing that the substance is causing serious problems for the individual.
+Those problems are re- ﬂected in the diagnostic criteria.
+When the substance is known, it should be reﬂected in the name of the disorder upon coding (e.g., nitrous oxide use disorder).
+Generally, substances used by pulmonary inhalation and intravenous injection have the most rapid onset of action, while those ingested by mouth and requiring metabolism to an active product are much slower.
+Tachypnea (rate >50°/o above baseline) is common, and respiratory distress—resulting from metabolic acidosis, hyper- metabolism, chest wall restriction, aspiration pneumonia, or pulmonary emboli—can oc- cur and lead to sudden respiratory arrest.
+For example, an individual’s pre- senting complaint may focus on a specific neurological symptom, yet during an initial evaluation clinicians still systematically review functioning in all relevant systems (e.g., car- diovascular, respiratory, gastrointestinal), lest an important area of diminished functioning and corresponding opportunity for effective intervention be missed.
+Clinical use of the Section III personality trait model proceeds similarly.
+An initial in- quiry reviews all five broad domains of personality.
+This systematic review is facilitated by the use of formal psychometric instruments designed to measure specific facets and do- mains of personality.
+For example, the personality trait model is operationalized in the
+
+Personality Inventory for DSM-S (PID-S), which can be completed in its self—report form by patients and in its informant-report form by those who know the patient well (e.g., a spouse).
+A detailed clinical assessment would involve collection of both patient- and in- formant—report data on all 25 facets of the personality trait model.
+However, if this is not possible, due to time or other constraints, assessment focused at the five-domain level is an acceptable clinical option when only a general (vs.
+detailed) portrait of a patient’s person- ality is needed (see Criterion B of PD—TS).
+However, if personality-based problems are the focus of treatment, then it will be important to assess individuals’ trait facets as well as do- mains.
+Because personality traits are continuously distributed in the population, an approach to making the judgment that a specific trait is elevated (and therefore is present for diag- nostic purposes) could involve comparing individuals’ personality trait levels with pop— ulation norms and / or clinical judgment.
+If a trait is elevated—that is, formal psychometric testing and/ or interview data support the clinical judgment of elevation—then it is con- sidered as contributing to meeting Criterion B of Section III personality disorders.
+Clinical Utility of the Multidimensional Personality
+
+Disorder and trait constructs each add value to the other in predicting important anteced- ent (e.g., family history, history of child abuse), concurrent (e.g., functional impairment, medication use), and predictive (e.g., hospitalization, suicide attempts) variables.
+Functional Consequences of Suicidal Behavior Disorder
+
+Medical conditions (e.g., lacerations or skeletal trauma, cardiopulmonary instability, in- halation of vomit and suffocation, hepatic failure consequent to use of paracetamol) can occur as a consequence of suicidal behavior.
+Suicidal behavior is seen in the context of a variety of mental disorders, most commonly bipo— lar disorder, major depressive disorder, schizophrenia, schizoaffective disorder, anxiety dis- orders (in particular, panic disorders associated with catastrophic content and PTSD ﬂashbacks), substance use disorders (especially alcohol use disorders), borderline personality disorder, antisocial personality disorder, eating disorders, and adjustment disorders.
+It is rarely manifested by individuals with no discernible pathology, unless it is undertaken be- cause of a painful medical condition with the intention of drawing attention to martyrdom for political or religious reasons, or in partners in a suicide pact, both of which are excluded from this diagnosis, or when thiId-party informants wish to conceal the nature of the behavior.
+A.
+hypopnea Episodes of overly shallow breathing or an abnormally low respiratory rate.
+ideas of reference The feeling that causal incidents and external events have a particu- lar and unusual meaning that is specific to the person.
+An idea of reference is to be dis- tinguished from a DELUSION OF REFERENCE, in which there is a belief that is held with delusional conviction.
+Khyfil attacks in- clude catastrophic cognitions centered on the concern that khyril (a windlike substance) may rise in the body—along with blood—and cause a range of serious effects (e.g., com- pressing the lungs to cause shortness of breath and asphyxia; entering the cranium to cause tinnitus, dizziness, blurry vision, and a fatal syncope).
+Khyzil attacks may occur with- out warning, but are frequently brought about by triggers such as worrisome thoughts, standing up (i.e., orthostasis), specific odors with negative associations, and agoraphobic- type cues like going to crowded spaces or riding in a car.
+Khyfil attacks usually meet panic attack criteria and may shape the experience of other anxiety and trauma- and stressor- related disorders.
+Khyfil attacks may be associated with considerable disability.
+Related conditions in other cultural contexts: Laos (pen lom), Tibet (srog rlung gz' nud),
+
+Sri Lanka (vate), and Korea (hwu byung).
+Related conditions in DSM-S: Panic attack, panic disorder, generalized anxiety disor- der, agoraphobia, posttraumatic stress disorder, illness anxiety disorder.
+Kufungisisu ("thinking too much” in Shona) is an idiom of distress and a cultural explana- tion among the Shona of Zimbabwe.
+Kathleen lung, M.D.
+Karimi Mailutha, M.D., M.P.H.
+Valentina Nikulina, Ph.D.
+Tal Reis, Ph.D.
+Moira Rynn, M.D.
+Jasmine Sawhney, M.D.
+Sarajbit Singh, M.D.
+Katherine Stratigos, M.D.

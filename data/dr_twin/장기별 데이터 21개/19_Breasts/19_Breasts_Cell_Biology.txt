@@ -1,0 +1,297 @@
+Finally, mutations in the Brca1 and Brca2 genes compromise a type of DNA repair known as homologous recombination and are a cause of hereditary breast and ovarian cancer.
+Without DNA Repair, Spontaneous DNA Damage Would Rapidly Change DNA Sequences
+
+Although DNA is a highly stable material—as required for the storage of genetic information—it is a complex organic molecule that is susceptible, even under normal cell conditions, to spontaneous changes that would lead to mutations if left unrepaired (Figure 5–37 and see Table 5–3).
+For example, the DNA of each
+
+Figure 5–37 A summary of spontaneous alterations that require DNA repair.
+The sites on each nucleotide modified by spontaneous oxidative damage (red arrows), hydrolytic attack (blue arrows), and methylation (green arrows) are shown, with the width of each arrow indicating the relative frequency of each event (see  Table 5–3).
+(After T.
+Lindahl, Nature 362:709–715, 1993.
+With permission from Macmillan Publishers Ltd.) human cell loses about 18,000 purine bases (adenine and guanine) every day because their N-glycosyl linkages to deoxyribose hydrolyze, a spontaneous reaction called depurination.
+Similarly, a spontaneous deamination of cytosine to uracil in DNA occurs at a rate of about 100 bases per cell per day (Figure 5–38).
+DNA bases are also occasionally damaged by an encounter with reactive metabolites produced in the cell, including reactive forms of oxygen and the high-energy methyl donor S-adenosylmethionine, or by exposure to chemicals in the environment.
+Likewise, ultraviolet radiation from the sun can produce a covalent linkage between two adjacent pyrimidine bases in DNA to form, for example, thymine dimers (Figure 5–39).
+If left uncorrected when the DNA is replicated, most of these changes would be expected to lead either to the deletion of one or more base pairs or to a base-pair substitution in the daughter DNA chain (Figure 5–40).
+The mutations would then be propagated throughout subsequent cell generations.
+Such a high rate of random changes in the DNA sequence would have disastrous consequences.
+The DNA Double Helix Is Readily Repaired
+
+The double-helical structure of DNA is ideally suited for repair because it carries two separate copies of all the genetic information—one in each of its two strands.
+Thus, when one strand is damaged, the complementary strand retains an intact copy of the same information, and this copy is generally used to restore the correct nucleotide sequences to the damaged strand.
+An indication of the importance of a double-strand helix to the safe storage of genetic information is that all cells use it; only a few small viruses use single-strand DNA or RNA as their genetic material.
+The types of repair processes described in this section cannot operate on such nucleic acids, and once damaged, the chance of a permanent nucleotide change occurring in these single-strand genomes of viruses is thus very high.
+It seems that only organisms with tiny genomes (and therefore tiny targets for DNA damage) can afford to encode their genetic information in any molecule other than a DNA double helix.
+Figure 5–38 Depurination and deamination.
+These reactions are two of the most frequent spontaneous chemical reactions that create serious DNA damage in cells.
+Depurination can release guanine (shown here), as well as adenine, from DNA.
+The major type of deamination reaction converts cytosine to an altered DNA base, uracil (shown here), but deamination occurs on other bases as well.
+These reactions normally take place in double-helical DNA; for convenience, only one strand is shown.
+Figure 5–39 The most common type of thymine dimer.
+This type of damage occurs in the DNA of cells exposed to ultraviolet irradiation (as in sunlight).
+A similar dimer will form between any two neighboring pyrimidine bases (C or T residues) in DNA.
+Cells have multiple pathways to repair their DNA using different enzymes that act upon different kinds of lesions.
+Figure 5–41 shows two of the most common pathways.
+In both, the damage is excised, the original DNA sequence is restored by a DNA polymerase that uses the undamaged strand as its template, and a remaining break in the double helix is sealed by DNA ligase (see Figure 5–12).
+The two pathways differ in the way in which they remove the damage from DNA.
+The first pathway, called base excision repair, involves a battery of enzymes called DNA glycosylases, each of which can recognize a specific type of altered base in DNA and catalyze its hydrolytic removal.
+There are at least six types of these enzymes, including those that remove deaminated Cs, deaminated As, different types of alkylated or oxidized bases, bases with opened rings, and bases in which a carbon–carbon double bond has been accidentally converted to a carbon–carbon single bond.
+How is an altered base detected within the context of the double helix?
+A key step is an enzyme-mediated “flipping-out” of the altered nucleotide from the helix, which allows the DNA glycosylase to probe all faces of the base for damage (Figure 5–42).
+It is thought that these enzymes travel along DNA using base-flipping to evaluate the status of each base.
+Once an enzyme finds the damaged base that it recognizes, it removes that base from its sugar.
+With permission from National Academy of Sciences.) mutations in their genes lead to a greatly increased frequency of breast cancer.
+Because these mutations cause inefficient repair by homologous recombination, accumulation of DNA damage can, in a small proportion of cells, give rise to a cancer.
+Cells lining the ducts of exocrine glands (as found, for example, in the pancreas and liver, and in mammary, sweat, and salivary glands) secrete large volumes of body fluids.
+In response to the hormone prolactin, for example, which stimulates breast cells to produce milk, activated STAT5 stimulates the transcription of genes that encode milk proteins.
+in wing development, while in mice, the Int1 gene was found because it promoted the development of breast tumors when activated by the integration of a virus next to it.
+Both of these genes encode Wnt proteins.
+Wnts are unusual as secreted proteins in that they have a fatty acid chain covalently attached to their N-terminus, which increases their binding to cell surfaces.
+There are 19 Wnts in humans, each having distinct, but often overlapping, functions.
+Wnts can activate at least two types of intracellular signaling pathways.
+Our primary focus here is the Wnt/β-catenin pathway (also known as the canonical Wnt pathway), which is centered on the latent transcription regulator β-catenin.
+A second pathway, called the planar polarity pathway, coordinates the polarization of cells in the plane of a developing epithelium and depends on Rho family GTPases.
+Both of these pathways begin with the binding of Wnts to Frizzled family cell-surface receptors, which are seven-pass transmembrane proteins that resemble GPCRs in structure but do not generally work through the activation of G proteins.
+Instead, when activated by Wnt binding, Frizzled proteins recruit the scaffold protein Dishevelled, which helps relay the signal to other signaling molecules.
+The Wnt/β-catenin pathway acts by regulating the proteolysis of the multi-functional protein β-catenin (or Armadillo in flies).
+A portion of the cell’s β-catenin is located at cell–cell junctions and thereby contributes to the control of cell– cell adhesion (discussed in Chapter 19), while the remaining β-catenin is rapidly degraded in the cytoplasm.
+Degradation depends on a large protein degradation complex, which binds β-catenin and keeps it out of the nucleus while promoting its degradation.
+The complex contains at least four other proteins: a protein kinase called casein kinase 1 (CK1) phosphorylates the β-catenin on a serine, priming it for further phosphorylation by another protein kinase called glycogen synthase kinase 3 (GSK3); this final phosphorylation marks the protein for ubiquitylation and rapid degradation in proteasomes.
+Two scaffold proteins called axin and Adenomatous polyposis coli (APC) hold the protein complex together (Figure 15–60A).
+Taxol in particular has been widely used to treat cancers of the breast and lung, and it is frequently successful in treatment of tumors that are resistant to other chemotherapeutic agents.
+Because formation of a microtubule requires the interaction of many tubulin heterodimers, the concentration of tubulin subunits required for spontaneous nucleation of microtubules is very high.
+Microtubule nucleation therefore requires help from other factors.
+While αand β-tubulins are the regular building blocks of microtubules, another type of tubulin, called γ-tubulin, is present in much smaller amounts than αand β-tubulin and is involved in the nucleation of microtubule growth in organisms ranging from yeasts to humans.
+Microtubules are generally nucleated from a specific intracellular location known as a microtubule-organizing center (MTOC) where γ-tubulin is most enriched.
+Nucleation in many cases depends on the γ-tubulin ring complex (γ-TuRC).
+Within this complex, two accessory proteins bind directly to the γ-tubulin, along with several other proteins that help create a spiral ring of γ-tubulin molecules, which serves as a template that creates a microtubule with 13 protofilaments (Figure 16–46).
+Figure 16–45 Direct observation of the dynamic instability of microtubules in a living cell.
+Cilia are organized in a similar fashion, but they beat with a whiplike motion that resembles the breaststroke in swimming.
+Ciliary beating can either propel single cells through a fluid (as in the swimming of the protozoan Paramecium) or can move fluid over the surface of a group of cells in a tissue.
+Most human cancers arise in epithelial tissues such as those in the lung, intestinal tract, breast, and prostate.
+Such cancer cells display many abnormalities in their behavior, including a decreased ability to adhere to the extracellular matrix and to one another at specialized cell–cell junctions.
+In the next chapter, we discuss the remarkable structures and functions of the extracellular matrix and cell junctions.
+Animal cells can activate an intracellular death program and kill themselves in a controlled way when they are irreversibly damaged, no longer needed, or are a threat to the organism.
+In most cases, these deaths occur by apoptosis: the cells shrink, condense, and frequently fragment, and neighboring cells or macrophages rapidly phagocytose the cells or fragments before there is any leakage of cytoplasmic contents.
+Apoptosis is mediated by proteolytic enzymes called caspases, which cleave specific intracellular proteins to help kill the cell.
+Caspases are present in all nucleated animal cells as inactive precursors.
+Initiator caspases are activated when brought into proximity in activation complexes: once activated, they cleave and thereby activate downstream executioner caspases, which then cleave various target proteins in the cell, producing an amplifying, irreversible proteolytic cascade.
+Cells use at least two distinct pathways to activate initiator caspases and trigger a caspase cascade leading to apoptosis: the extrinsic pathway is activated by extracellular ligands binding to cell-surface death receptors; the intrinsic pathway is activated by intracellular signals generated when cells are stressed.
+Each pathway uses its own initiator caspases, which are activated in distinct activation complexes: in the extrinsic pathway, the death receptors recruit caspase-8 via adaptor proteins to form the DISC; in the intrinsic pathway, cytochrome c released from the intermembrane space of mitochondria activates Apaf1, which assembles into an apoptosome and recruits and activates caspase-9.
+Intracellular Bcl2 family proteins and IAP proteins tightly regulate the apoptotic program to ensure that cells kill themselves only when it benefits the animal.
+Both anti-apoptotic and pro-apoptotic Bcl2 family proteins regulate the intrinsic pathway by controlling the release of mitochondrial intermembrane proteins, while IAP proteins inhibit activated caspases and promote their degradation.
+Figure 18–13 How the chemical ABT737 inhibits anti-apoptotic Bcl2 family proteins.
+As shown in Figure 18–10B, an apoptotic signal results in activation of Bh3-only proteins, which interact with a long hydrophobic groove in anti-apoptotic Bcl2 family proteins, thereby preventing them from blocking apoptosis.
+Using the crystal structure of the groove, the drug shown in (A), called ABt-737, was designed and synthesized to bind tightly in the groove, as shown for the anti-apoptotic Bcl2 family protein, BclXL, in (B).
+By inhibiting the activity of these proteins, the drug promotes apoptosis in any cell that depends on them for survival.
+(pDB code: 2YXJ.) how many forms of programmed cell death exist?
+What are the underlying mechanisms and benefits of each?
+thousands of caspase substrates have been identified.
+Which ones are the critical proteins that must be cleaved to trigger the major cell remodeling events underlying apoptosis?
+how did the intrinsic pathway of apoptosis evolve, and what is the advantage of having mitochondria play such a central role in regulating apoptosis?
+how are “don’t eat me” signals eliminated or inactivated during apoptosis to allow the cells to be phagocytosed?
+Which statements are true?
+Explain why or why not.
+18–1 In normal adult tissues, cell death usually balances cell division.
+18–2 Mammalian cells that do not have cytochrome c should be resistant to apoptosis induced by DNA damage.
+Discuss the following problems.
+Experiments with malignant breast cancer cells in culture show that blocking expression of Twist can convert the cells back toward a nonmalignant character.
+Conversely, by forcing Twist expression, one can make normal epithelial cells undergo an epithelial–mesenchymal transition and behave like malignant cells.
+Mutations that disrupt the production or function of E-cadherin are often found in cancer cells and are thought to help make them malignant.
+Catenins Link Classical Cadherins to the actin Cytoskeleton
+
+The extracellular domains of cadherins mediate homophilic binding at adherens junctions.
+The intracellular domains of typical cadherins, including all classical and some nonclassical ones, interact with filaments of the cytoskeleton: actin at adherens junctions and intermediate filaments at desmosomes (see Table 19–1).
+Gambhir.) respiratorycancers of system epithelia: carcinomas breast blood: myelomas, leukemias, and lymphomas bones, connective tissue, new cases muscles, and vasculature
+
+KEY: deaths/year endocrine system, thyroid
+
+Even when a cancer has metastasized, we can usually trace its origins to a single primary tumor, arising in a specific organ.
+The primary tumor is thought to derive by cell division from a single cell that initially experienced some heritable change.
+Subsequently, additional changes accumulate in some of the descendants of this cell, allowing them to outgrow, out-divide, and often outlive their neighbors.
+In the world as a whole, the five most common cancers are those of the lung, stomach, breast, colon/rectum, and uterine cervix (included in the figure under the heading of reproductive tract), and the total number of new cancer cases recorded per year is just over 6 million.
+Figure 20–4 The growth of a typical human tumor, such as a tumor of the breast.
+The diameter of the tumor is plotted on a logarithmic scale.
+The doubling time of a typical breast tumor, for example, is about 100 days.
+however, particularly virulent tumors may grow much more rapidly.
+diameter of tumor (mm) how this particular translocation promotes the development of CML by creating a novel hybrid gene encoding a protein that promotes cell proliferation.
+Many other lines of evidence, from a variety of cancers, point to the same con clusion: most cancers originate from a single aberrant cell.
+0.1
+
+If a single abnormal cell is to give rise to a tumor, it must pass on its abnormality to its progeny: the aberration has to be heritable.
+Thus, the development of a clone of cancer cells depends on genetic changes.
+The tumor cells contain somatic mutations: they have one or more shared detectable abnormalities in their DNA sequence that distinguish them from the normal cells surrounding the tumor, as in the example of CML just described.
+(The mutations are called somatic because they occur in the soma, or body cells, not in the germ line).
+Cancers are also driven by epigenetic changes—persistent, heritable changes in gene expression that result from modifications of chromatin structure without alteration of the cell’s DNA sequence.
+epithelial cells growing on accidental production basal lamina of mutant cell cell with cell with
+
+Figure 20–10 Chromosomes from a breast tumor displaying abnormalities in structure and number.
+Chromosomes were prepared from a breast tumor cell in metaphase, spread on a glass slide, and stained with (A) a general DNA stain or (B) a combination of fluorescently labeled DNA molecules that color each normal human chromosome differently (see Figure 4–10).
+The staining (displayed in false color) shows multiple translocations, including a doubly translocated chromosome (white arrow) that is made up of two pieces of chromosome 8 (green-brown) and a piece of chromosome 17 (purple).
+The karyotype also contains 48 chromosomes, instead of the normal 46.
+(Courtesy of Joanne Davidson and Paul Edwards.)
+
+Cancer Cells Display an Altered Control of Growth
+
+Mutability and large cell population numbers create the opportunities for mutations to occur, but the driving force for development of a cancer has to come from some sort of selective advantage possessed by the mutant cells.
+Most obviously, a mutation or epigenetic change can confer such an advantage by increasing the rate at which a clone of cells proliferates or by enabling it to continue proliferating when normal cells would stop.
+Cancer cells that can be grown in culture, or cultured cells artificially engineered to contain the types of mutations encountered in cancers, typically show a transformed phenotype.
+They are abnormal in their shape, their motility, their responses to growth factors in the culture medium, and, most characteristically, in the way they react to contact with the substratum and with one another.
+Normal cells will not divide unless they are attached to the substratum; transformed cells will often divide even if held in suspension.
+Normal cells become inhibited from moving and dividing when the culture reaches confluence (where the cells are touching one another); transformed cells continue moving and dividing even after confluence, and so pile up in layer upon layer in the culture dish (Figure 20–11).
+In addition, transformed cells no longer require all of the positive signals from their surroundings that normal cells require.
+Their behavior in culture gives a hint of the ways in which cancer cells may misbehave in their natural environment, embedded in a tissue.
+But cancer cells in the body show other peculiarities that mark them out from normal cells, beyond those just described.
+Given sufficient oxygen, normal adult tissue cells will generally fully oxidize almost all the carbon in the glucose they take up to CO2, which is lost from the body as a waste product.
+A growing tumor needs nutrients in abundance to provide the building blocks to make new macromolecules.
+Correspondingly, most tumors have a metabolism more similar to that of a growing embryo than to that of normal adult tissue.
+The Rb gene is also missing in several common types of sporadic cancer, including carcinomas of lung, breast, and bladder.
+In some breast cancers, for example, genome sequencing reveals an astonishing scene of genetic chaos (Figure 20–24), with hundreds of chromosome breaks and translocations, resulting in many deletions, duplications, and amplifications of parts of the genome.
+In such cells, the normal machinery for avoidance or repair of DNA double-strand breaks is evidently somehow defective, destabilizing the genome by giving rise to broken chromosomes whose fragments then rejoin in random combinations.
+From the pattern of changes, one can infer that this disruptive process has occurred repeatedly during the evolution of the tumor, with a progressive increase of genetic disorder.
+Breast cancers showing the most extreme chromosome disorder are usually hard to treat and have a gloomy prognosis.
+One survey of more than 3000 individual cancer specimens showed that on average 24 separate blocks of genetic material were duplicated in each tumor, amounting to 17% of the normal genome, and 18 blocks were deleted, amounting to 16% of the normal genome.
+Many of these changes were found repeatedly, suggesting that they contain cancer-critical genes whose loss (tumor suppressor genes) or gain (oncogenes) confers a selective advantage.
+Whole-genome analysis also helps to explain some cancers that seem, at first sight, to be exceptions to the general rules.
+Many Mutations in Tumor Cells are Merely Passengers
+
+Cancer cells generally contain many mutations in addition to gross chromosome abnormalities: point mutations can be scattered over the genome as a whole at a rate of about one per million nucleotide pairs, in addition to the abnormalities
+
+Figure 20–24 The chromosomal rearrangements in breast cancer cells.
+The results of an extensive DNA sequencing analysis performed on two different primary tumors are displayed as “Circos plots.” In each plot, the reference DNA sequences of the 22 autosomes and single sex chromosome (X) of a normal human female (3.2 billion nucleotide pairs) are aligned end-to-end to form a circle.
+Colored lines within the circle are then used to indicate the shown in blue, reveal the amplified DNA sequences (see the highly amplified regions indicated).
+(Adapted from P.J.
+Stephens et
+
+BREAST CANCER 1 BREAST CANCER 2 al., Nature 462:1005–1010, 2009.) attributed to chromosome breakage and rejoining.
+Systematic surveys of the pro-tein-coding genes in common solid tumors—such as those of the breast, colon, brain, or pancreas—have revealed that an average of 33 to 66 genes have undergone somatic mutation affecting the sequence of their protein product.
+Mutations in noncoding regions of the genome are much more numerous, as one would expect from the much larger fraction of the genome that noncoding DNA represents.
+But they are considerably more difficult to interpret.
+The high frequency of mutations testifies to the genetic instability of many cancer cells, but it leaves us with a difficult problem.
+How can we discover which of the mutations are drivers of cancer—that is, causal factors in the development of the disease—and which are merely passengers—mutations that happen to have occurred in the same cell as the driver mutations, thanks to genetic instability, but are irrelevant to the development of the disease?
+A simple criterion is based on frequency of occurrence.
+Driver mutations affecting a gene that plays a part in the disease will be seen repeatedly, in many different patients.
+In contrast, passenger mutations, occurring at more-or-less random locations in the genome and conferring no selective advantage on the cancer cell, are unlikely to be found in the same genes in different patients.
+Figure 20–25 shows the results of an analysis of this sort for a large sample of colorectal cancers.
+The different sites in the genome are laid out on a two-dimensional array, with chromosome serial number along one axis and position within each chromosome along the other.
+The frequency with which mutations are encountered is shown by height above this plane, creating a mutation “landscape” with mountains (sites where mutations are found in a large proportion of the tumors in the sample), hills (where mutations are found less frequently but still more often than would be expected for a random scattering over the genome), and hillocks (sites of occasional mutations, occurring at a frequency no higher than would be expected for mutations scattered at random in each individual tumor).
+The mountains and the hills are strong candidates to be the sites of driver mutations—in other words, sites of cancer-critical genes; the hillocks are likely to correspond to passengers.
+Indeed, many of the mountains and hills turn out to be sites of known oncogenes or tumor suppressor genes, whereas the hillocks mostly correspond to genes that have no known or probable role in causation of cancer.
+Of course, some hillocks may correspond to genes that are mutated in only a few rare patients but are nevertheless cancer-critical for them.
+About One Percent of the Genes in the human Genome Are Cancer-Critical
+
+From studies such as the one just described, it is estimated that the number of driver mutations for an individual case of cancer (the sum of meaningful epigenetic and genetic changes in both coding sequences and regulatory regions) is typically on the order of 10, explaining why cancer progression generally involves an increase in genetic and/or epigenetic instability that enhances the rate of such changes.
+Figure 20–25 The mutation landscape in colorectal cancer.
+In this two-dimensional representation of the human genome, the green surface depicts the 22 human autosomes plus the X sex chromosome as being laid out side-by-side in numerical order from left to right, with the DNA sequence of each chromosome running from back to front.
+The mountains represent the locations of genes mutated with high frequency in different, independent tumors.
+As indicated, these are suspected driver mutations in the adenomatous polyposis coli (APC), K-Ras, p53, phosphoinositide 3-kinase (PIK3CA), and ubiquitin ligase (FBXW7) proteins.
+(Adapted from L.D.
+Wood et al., Science 318:1108–1113, 2007.)
+
+By compiling the data for different types of cancer, each with its own range of identified driver mutations, we can develop a comprehensive catalog of genes that are strongly suspected to be cancer-critical.
+Current estimates put the total number of such genes at about 300, about 1% of the genes in the human genome.
+These cancer-critical genes are amazingly diverse.
+Their products include secreted signal proteins, transmembrane receptors, GTP-binding proteins, protein kinases, transcription regulators, chromatin modifiers, DNA repair enzymes, cell–cell adhesion molecules, cell-cycle controllers, apoptosis regulators, scaffold proteins, metabolic enzymes, components of the RNA splicing machinery, and more besides.
+One carries an inserted copy of an oncogene created by fusing the proto-oncogene Myc with the mouse mammary tumor virus regulatory DNA (which then drives Myc overexpression in the mammary gland).
+The other line carries an inserted copy of the Ras oncogene under 50 control of the same regulatory element.
+Both strains of mice develop tumors much more frequently than normal, most often in the mammary or salivary glands.
+Mice that carry both oncogenes together are obtained by crossing the two strains.
+These hybrids develop tumors at a far higher rate still, much greater than the sum of the rates for the two oncogenes separately.
+0 Nevertheless, the tumors arise only after a delay and only from a small percentage of tumor-free mice proportion of the cells in the tissues where the two genes are expressed.
+Further accidental changes, in addition to the two oncogenes, are apparently required for the development of cancer.
+(After E.
+Sinn et al., Cell 49:465–475, 1987.
+With permission from Elsevier.)
+
+Transgenic mouse studies confirm, for example, that a single oncogene is generally not enough to turn a normal cell into a cancer cell.
+Thus, in mice engineered to express a Myc or Ras oncogenic transgene, some of the tissues that express the oncogene may show enhanced cell proliferation, and, over time, occasional cells will undergo further changes to give rise to cancers.
+Most cells expressing the oncogene, however, do not give rise to cancers.
+Nevertheless, from the point of view of the whole animal, the inherited oncogene is a serious menace because it creates a high risk that a cancer will arise somewhere in the body.
+One such investigation compared the genomes of 100 individual cells from different regions of a primary tumor of the breast.
+In this case, three main branches of the tree were seen; that is, the cancer consisted of three major mammary appearance of most epithelial recent common ancestor development number of cells subclones.
+A family tree of cancer cells sampled from different regions of a single breast tumor, showing how the cells have evolved and diversified from a common ancestor, the cancer founder cell.
+The genome of each of the indicated 100 cells from a human breast tumor was sequenced to produce an evolutionary tree.
+About half of these cells were normal cells from the stroma (blue cells).
+The red cells have greatly amplified their K-Ras gene.
+In some carcinomas of the stomach and of the breast, E-cadherin has been identified as a tumor suppressor gene, and a loss of E-cadherin may promote cancer development by facilitating local invasiveness.
+Chambers et al., Breast Cancer Res.
+2:400–407, 2000.
+For example, in several types of cancer, including breast cancers and leukemias, one can fractionate the tumor cells using monoclonal antibodies that recognize a particular cell-surface marker that is present on the normal stem cells in the tissue of origin of the cancer.
+The purified cancer cells expressing this marker are found to have a greatly enhanced ability to found new tumors.
+And the new tumors consist of mixtures of cells that express the marker and cells that do not, all generated from the same founder cell that expressed the marker.
+Experiments with breast cancer cells have revealed that, instead of following a rigid program from stem cell to transit amplifying cell to terminally differentiated cell, these cancer cells can randomly switch to and fro—with a certain low transition probability—between different states of differentiation that express different molecular markers.
+In one state, they behave like stem cells, dividing slowly but capable of founding new tumors; in other states, they behave like transit amplifying cells, dividing rapidly but unable to found new tumors in a standard transplant assay.
+But a single cell in any of these states—given time in culture, or a congenial environment in the body—will give rise to a mixed population that includes all the other states as well.
+The cancer stem-cell phenomenon, whatever its basis, implies that even when the tumor cells are genetically similar, they are phenotypically diverse.
+A treatment that wipes out those in one state is likely to allow survival of others that remain a danger.
+Radiotherapy or a cytotoxic drug, for example, may selectively kill off the rapidly dividing cells, reducing the tumor volume to almost nothing, and yet spare a few slowly dividing cells that go on to resurrect the disease.
+This greatly adds to the difficulty of cancer therapy, and it is part of the reason why treatments that seem at first to succeed often end in relapse and disappointment.
+Colorectal Cancers Evolve Slowly Via a Succession of Visible Changes
+
+At the beginning of this chapter, we saw that most cancers develop gradually from a single aberrant cell, progressing from benign to malignant tumors by the accumulation of a number of independent genetic and epigenetic changes.
+We have discussed what some of these changes are in molecular terms and seen how they contribute to cancerous behavior.
+We now examine one of the common human cancers more closely, using it to illustrate and enlarge upon some of the general principles and molecular mechanisms we have introduced.
+We take colorectal cancer as our example.
+Examples include a range
+
+SOUTH AMERICA NORTH AMERICA HAWAII JAPAN CHINA AFRICA prostate, colon, breast prostate, colon, breast stomach naso-pharyngeal Burkitt’s lymphoma Burkitt’s lymphoma (A) EASTERN EUROPE Hodgkin’s disease
+
+Figure 20–37 Cancer incidence is related to environmental influences.
+This map of the world shows the rates of cancer increasing (red arrows) or decreasing (blue arrows) when specific populations move from one location to another.
+Such observations suggest the importance of environmental factors, including diet, in dictating cancer risk.
+(B) Some estimated effects of environment and lifestyle on cancer in the United States (US).
+Recent reductions in deaths per 100,000 populationdeaths per 100,000 population0 20 40 60 80 0 20 40 60 80stomach breast lung and bronchus uterus ovary pancreas stomach prostate lung and bronchus leukemia liver pancreas treatment.
+Age-adjusted data like these are needed to compensate for the inevitable increase in cancer as people live longer, on average.
+(Adapted from Cancer Facts and Figures, 2012.
+Data from U.S.
+Mortality Volumes 1930 to 1959, U.S.
+Mortality Data 1960 to 2008, National Center for health Statistics, Centers for Disease Control and
+
+Prevention.
+Like Rb, the Brca1 and Brca2 genes were discovered as mutations that predispose humans to cancer—in this case, chiefly cancers of the breast and ovaries (though unlike Rb, they seem to be involved in only a small proportion of such cancers).
+Individuals who inherit one mutant copy of Brca1 or Brca2 develop tumors that have inactivated the second copy of the same gene, presumably because this change makes the cells genetically unstable and speeds tumor progression.
+While Brca1 and Brca2 are needed for the repair of DNA double-strand breaks, single-strand breaks are repaired by other machinery, involving an enzyme called PARP (polyADP-ribose polymerase).
+This understanding of the basic mechanisms of DNA repair led to a striking discovery: drugs that block PARP activity kill Brca-deficient cells with extraordinary selectivity.
+At the same time, PARP inhibition has very little effect on normal cells; in fact, mice that have been engineered to lack PARP1—the major PARP family member involved in DNA repair—remain healthy under laboratory conditions.
+This result suggests that, while the repair pathway requiring PARP provides a first line of defense against persistent breaks in a DNA strand, these breaks can be repaired efficiently by a genetic recombination pathway in normal cells.
+In contrast, tumor cells that have acquired their genetic instability by the loss of Brca1 or Brca2 have lost this second line of defense, and they are therefore uniquely sensitive to PARP inhibitors (Figure 20–41).
+PARP inhibitors are still under clinical trial, but they have produced some striking results, causing tumors to regress in many Brca-deficient patients and delaying progression of their disease, with relatively few disagreeable side effects.
+About 25% of breast cancers, for example, express unusually high levels of the Her2 protein, a receptor tyrosine kinase related to the EGF receptor that plays a part in the normal development of mammary epithelium.
+A monoclonal antibody called trastuzumab (trade name Herceptin®) that binds to Her2 and inhibits its function slows the growth of breast tumors in humans that overexpress Her2, and it is now an approved therapy for these cancers (see Figure 20–44).
+Patients who have only one functional copy of the Brca1 gene, which is required for homologous recombination, are at much higher risk for cancer of the breast and ovary.
+Cancers that arise in these tissues in these patients can be treated successfully with olaparib.
+Explain how it is that treatment with olaparib kills the cancer cells in these patients, but does not harm their normal cells.
+20–11 The Tasmanian devil, a carnivorous Australian marsupial, is threatened with extinction by the spread of a fatal disease in which a malignant oral–facial tumor interferes with the animal’s ability to feed.
+You have been called in to analyze the source of this unusual cancer.
+Chambers AF, Naumov GN, Vantyghem S & Tuck AB (2000) Molecular biology of breast cancer metastasis.
+Clinical implications of experimental studies on metastatic inefficiency.
+Breast Cancer Res.
+2, 400–407.
+Chi P, Allis CD & Wang GG (2010) Covalent histone modifications— miswritten, misinterpreted and mis-erased in human cancers.
+Nat.
+Rev.
+Cancer 10, 457–469.
+(2009) Complex landscapes of somatic rearrangement in human breast cancer genomes.
+Nature 462, 1005–1010.
+Thiery JP (2002) Epithelial-mesenchymal transitions in tumour progression.
+Nat.
+Rev.
+Cancer 2, 442–454.
+Vander heiden MG, Cantley LC & Thompson CB (2009) Understanding the Warburg effect: the metabolic requirements of cell proliferation.
+Science 324, 1029–1033.
+the ectoderm will form the epidermis (the outer, epithelial layer of the skin) and epidermal appendages such as hair, sweat glands, and mammary glands.
+myoepithelial cells (e, from a secretory alveolus of a lactating rat mammary gland) also have no striations, but unlike all other muscle cells they lie in epithelia and are derived from the ectoderm.
+the scanning electron micrograph shows pericytes wrapping their processes around a small blood vessel (a post-capillary venule) in the mammary gland of a cat.
+pericytes are also present around capillaries, but are much more sparsely distributed there.
+(From t.
+Fujiwara and y.
+uehara, Am.
+J.
+Anat.
+170:39–54, 1984.
+Thus, a nucleus taken from a differentiated cell in the mammary gland of an adult sheep and transplanted into an enucleated sheep’s egg was able to support development of an apparently normal sheep—the famous Dolly.
+Again, the success rate is low: many transplantations have to be done to obtain one such individual.
+Reprogramming of a transplanted nucleus involves drastic epigenetic Changes
+
+In a typical fully differentiated cell, there seem to be mechanisms maintaining the pattern of gene expression that cytoplasmic factors cannot easily override.
+An obvious possibility is that the stability of the pattern of gene expression in an adult cell may depend, in part at least, on self-perpetuating modifications of chromatin, as discussed in Chapter 4.

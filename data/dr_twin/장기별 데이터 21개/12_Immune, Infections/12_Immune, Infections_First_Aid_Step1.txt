@@ -1,0 +1,1797 @@
+Mucus-secreting goblet cells of the small intestine and antibody-secreting plasma cells are rich in RER.
+Proteins within organelles (eg, ER, Golgi bodies, lysosomes) are formed in RER.
+Can cause bronchiectasis, recurrent sinusitis, chronic ear infections, conductive hearing loss, and situs inversus (eg, dextrocardia on CXR C ).
+Potential applications include removing virulence factors from pathogens, replacing disease-causing alleles of genes with healthy variants, and specifically targeting tumor cells.
+Southern blot 1.
+DNA sample is enzymatically cleaved into smaller pieces, which are separated on a gel by electrophoresis, and then transferred to a filter.
+2.
+Filter is exposed to radiolabeled DNA probe that recognizes and anneals to its complementary strand.
+3.
+Resulting double-stranded, labeled piece of
+
+DNA is visualized when filter is exposed to film.
+Northern blot Similar to Southern blot, except that an RNA sample is electrophoresed.
+Useful for studying
+
+DRoP: mRNA levels, which are reflective of gene
+
+Southern = DNAexpression.
+Northern = RNAWestern blot Sample protein is separated via gel electrophoresis Western = Protein and transferred to a membrane.
+Labeled antibody is used to bind to relevant protein.
+Southwestern blot Identifies DNA-binding proteins (eg, c-Jun, c-Fos [leucine zipper motif]) using labeled double-stranded DNA probes.
+Flow cytometry Laboratory technique to assess size, granularity, and protein expression (immunophenotype) of individual cells in a sample.
+Fluorescent label Antibody Anti-CD3 Ab Laser makes label fuoresce Laser Detector 104 103 Anti-CD8 Ab Fluorescence is detected; labeled cells are counted Cell surface or intracellular proteins.
+Antibodies are then tagged with a unique fluorescent dye.
+Sample is analyzed one cell at a time by focusing a laser on the cell and measuring light scatter and intensity of fluorescence.
+Data are plotted either as histogram (one measure) or scatter plot (any two measures, as shown).
+In illustration:
+
+Cells in left lower quadrant ⊝ for both CD8 and CD3.
+CD8-expressing cells also express CD3.
+Cells in left upper quadrant ⊕ for CD3 and 100 ⊝ for CD8.
+100 101 102 103 104
+
+CD8 CD8 and CD3.
+and ⊝ for CD3.
+In this example, right lower quadrant is empty because all
+
+Microarrays Thousands of nucleic acid sequences are arranged in grids on glass or silicon.
+DNA or RNA probes are hybridized to the chip, and a scanner detects the relative amounts of complementary binding.
+Used to profile gene expression levels of thousands of genes simultaneously to study certain diseases and treatments.
+Able to detect single nucleotide polymorphisms (SNPs) and copy number variations (CNVs) for a variety of applications including genotyping, clinical genetic testing, forensic analysis, cancer mutations, and genetic linkage analysis.
+Karyotyping Colchicine is added to cultured cells to halt chromosomes in metaphase.
+Chromosomes are stained, ordered, and numbered according to morphology, size, arm-length ratio, and banding pattern (arrows in A point to extensive abnormalities in a cancer cell).
+COMPlICATIONS Recurrent pulmonary infections (eg, S aureus [infancy and early childhood], P aeruginosa [adulthood], allergic bronchopulmonary aspergillosis [ABPA]), chronic bronchitis and bronchiectasis  reticulonodular pattern on CXR, opacification of sinuses.
+DEFICIENCY Delayed wound healing, suppressed immunity, male hypogonadism,  adult hair (axillary, facial, pubic), dysgeusia, anosmia.
+Associated with acrodermatitis enteropathica ( A , defect in intestinal zinc absorption).
+May predispose to alcoholic cirrhosis.
+Infection (most common cause) can also precipitate hemolysis; inflammatory response produces free radicals that diffuse into RBCs, causing oxidative damage.
+X-linked recessive disorder; most common human enzyme deficiency; more prevalent among African Americans.
+ malarial resistance.
+Heinz bodies—denatured globin chains precipitate within RBCs due to oxidative stress.
+Bite cells—result from the phagocytic removal of Heinz bodies by splenic macrophages.
+Think, “Bite into some Heinz ketchup.”
+
+Disorders of fructose metabolism
+
+Essential fructosuria Involves a defect in fructokinase.
+Autosomal recessive.
+A benign, asymptomatic condition (fructokinase deficiency is kinder), since fructose is not trapped in cells.
+Hexokinase becomes 1° pathway for converting fructose to fructose-6-phosphate.
+Secondary: loss of intestinal brush border due to gastroenteritis (eg, rotavirus), autoimmune disease.
+“I hate to disappoint you, but my rubber lips are immune to your charms.” —Batman & Robin “The fully engaged heart is the antibody for the infection of violence.”
+
+Learning the components of the immune system and their roles in host defense at the cellular level is essential for both the understanding of disease pathophysiology and clinical practice.
+Know the immune mechanisms of responses to vaccines.
+Cell surface markers are high yield for understanding immune cell interactions and for laboratory diagnosis.
+Know the roles and functions of major cytokines and chemokines.
+Functions are nonspecific filtration by macrophages, circulation of B and T cells, and immune response activation.
+Lymph node cluster Cervical, supraclavicular Head and neck Upper respiratory tract infection Infectious mononucleosis Kawasaki disease Mediastinal Trachea and esophagus Pulmonary TB Sarcoidosis (bilateral) 1° lung cancer Granulomatous disease Axillary Upper limb, breast, skin above umbilicus Mastitis Metastasis (especially breast cancer) Hilar Lungs Celiac Liver, stomach, spleen, pancreas, upper duodenum Superior mesenteric Lower duodenum, jejunum, ileum, colon to splenic fexure Inferior mesenteric Colon from splenic fexure to upper rectum Para-aortic Testes, ovaries, kidneys, uterus Metastasis Internal iliac External iliac Cervix, superior bladder, and body of uterus Lower rectum to anal canal (above pectinate line), bladder, vagina (middle third), cervix, prostate Superfcial inguinal Palpable lymph node Non-palpable lymph node Popliteal Right lymphatic duct drains right side of body above diaphragm into junction of the right Dorsolateral foot, posterior calf Lateral foot/leg cellulitis Anal canal (below pectinate line), skin below umbilicus (except popliteal area), scrotum, vulva Sexually transmitted infections Medial foot/leg cellulitis (superfcial inguinal) Mesenteric lymphadenitis Typhoid fever Ulcerative colitis Celiac disease Area of body drained Associated pathology
+
+Thoracic duct drains below the diaphragm and left thorax and upper limb into junction of left subclavian and internal jugular veins (rupture of thoracic duct can cause chylothorax)
+
+Spleen Located in LUQ of abdomen, anterolateral to left kidney, protected by 9th-11th ribs.
+The marginal zone, in between the red pulp and white pulp, contains macrophages and specialized B cells, and is where antigen-presenting cells (APCs) capture blood-borne antigens for recognition by lymphocytes.
+Splenic macrophages remove encapsulated bacteria.
+Splenic dysfunction (eg, postsplenectomy  state, sickle cell disease autosplenectomy):  IgM  complement activation  C3b opsonization  susceptibility to encapsulated organisms.
+Thymus epithelium is derived from Third pharyngeal pouch (endoderm), whereas thymic lymphocytes are of mesodermal origin.
+Cortex is dense with immature T cells; Medulla is pale with Mature T cells and Hassall corpuscles A containing epithelial reticular cells.
+Innate vs adaptive immunity HLA subtypes associated with diseases
+
+Functions of natural Lymphocyte member of innate immune system.
+killer cells Use perforin and granzymes to induce apoptosis of virally infected cells and tumor cells.
+Activity enhanced by IL-2, IL-12, IFN-α, and IFN-β.
+Induced to kill when exposed to a nonspecific activation signal on target cell and/or to an absence of MHC I on target cell surface.
+Also kills via antibody-dependent cell-mediated cytotoxicity (CD16 binds Fc region of bound IgG, activating the NK cell).
+Major functions of B and T cells
+
+B cells Humoral immunity.
+Recognize and present antigen—undergo somatic hypermutation to optimize antigen specificity.
+Produce antibody—differentiate into plasma cells to secrete specific immunoglobulins.
+Maintain immunologic memory—memory B cells persist and accelerate future response to antigen.
+T cells Cell-mediated immunity.
+Differentiation of T cells
+
+Cytotoxic T cell Helper T cell IL-6 TGF-˜, IL-1, IL-6 IFN-° IFN-°, IL-4 TGF-˜, IL-2 IFN-°, IL-12 IL-4, IL-10 IL-2, IL-4
+
+IFN-°, IL-2 Activate macrophages and cytotoxic T cells
+
+IL-4, IL-5, IL-6 Activate eosinophils, IL-10, IL-13 ˙ IgE
+
+IL-17, IL-21, IL-22 Induce neutrophilic infammation
+
+TGF-˜, IL-10, IL-35 Prevent autoimmunity (maintain tolerance) CD4
+
+Tand B-cell activation APCs: B cells, dendritic cells, Langerhans cells, macrophages.
+Two signals are required for T-cell activation, B-cell activation, and class switching.
+Th-cell activation as above.
+R B-cell receptor–mediated endocytosis.
+Exogenous antigen is presented on MHC II and recognized by TCR on Th cell.
+CD40 receptor on B cell binds CD40 ligand (CD40L) on Th cell.
+Th cells secrete cytokines that determine Ig class switching of B cells.
+B cells are activated, undergo class switching and affinity maturation, and begin producing antibodies.
+Antibody structure and function Fab (containing the variable/hypervariable regions) consisting of light (L) and heavy (H) chains recognizes antigens.
+Fc region of IgM and IgG fixes complement.
+Heavy chain contributes to Fc and Fab regions.
+Light chain contributes only to Fab region.
+VHJHJLDVLHinge Complement binding Macrophage binding Fc region C = Constant V = Variable SS = Disulfde bond Fab regionHypervariable regionsCLCLCH1CH1CH2CH3CH2CH3SS SS SS SS Light chain Heavy chain Epitope Fab: Fragment, antigen binding Complement binding • Determines idiotype: unique antigen-binding pocket; only 1 antigenic specificity expressed per B cell Fc (5C’s): • Confers (determines) isotype (IgM, IgD, etc)
+
+Generation of antibody diversity (antigen independent) 1.
+Random recombination of VJ (light-chain) or V(D)J (heavy-chain) genes 2.
+Random addition of nucleotides to DNA during recombination by terminal deoxynucleotidyl transferase (TdT) 3.
+Random combination of heavy chains with light chains
+
+Generation of antibody specificity (antigen dependent) 4.
+5.
+ComplementactivationMembrane attack complex (MAC) Antibody activates complement, enhancing opsonization and lysis C3b OpsonizationNeutralizationAntibody prevents bacterial adherence Antibody promotes phagocytosis
+
+IgG Main antibody in 2° response to an antigen.
+Most abundant isotype in serum.
+Fixes complement, opsonizes bacteria, neutralizes bacterial toxins and viruses.
+Only isotype that crosses the placenta (provides infants with passive immunity that starts to wane after birth).
+“IgGGreets the Growing fetus.”
+
+Prevents attachment of bacteria and viruses to mucous membranes; does not fix complement.
+Monomer (in circulation) or dimer (with J chain when secreted).
+Crosses epithelial cells by transcytosis.
+Produced in GI tract (eg, by Peyer patches) and protects against gut infections (eg, Giardia).
+Most produced antibody overall, but has lower serum concentrations.
+IgM Produced in the 1° (immediate) response to an antigen.
+Fixes complement.
+Antigen receptor on the surface of B cells.
+Monomer on B cell, pentamer with J chain when secreted.
+Pentamer enables avid binding to antigen while humoral response evolves.
+Contributes to immunity to parasites by activating eosinophils.
+Opsonins—C3b and IgG are the two 1° Opsonin (Greek) = to prepare for eating.
+opsonins in bacterial defense; enhance phagocytosis.
+C3b also helps clear immune complexes.
+Inhibitors—decay-accelerating factor (DAF, aka CD55) and C1 esterase inhibitor help prevent complement activation on self cells (eg, RBCs).
+Spontaneous and microbial surfaces Amplifes generation of C3b called C2a but is now referred to as C2b.
+Plays an important role in the immune response  rapid release of reactive oxygen species (ROS).
+NADPH plays a role in both the creation and neutralization of ROS.
+Myeloperoxidase contains a blue-green, heme-containing pigment that gives sputum its color.
+Phagocytes of patients with CGD can utilize H2O2 generated by invading organisms and convert it to ROS.
+Patients are at  risk for infection by catalase ⊕ species (eg, S aureus, Aspergillus) capable of neutralizing their own H2O2, leaving phagocytes without ROS for fighting infections.
+Pyocyanin of P aeruginosa generates ROS to kill competing pathogens.
+Oxidative burst also leads to K+ influx, which releases lysosomal enzymes.
+Lactoferrin is a protein found in secretory fluids and neutrophils that inhibits microbial growth via iron chelation.
+Interferons IFN-α, IFN-β, IFN-γ mechanISm A part of innate host defense, interferons interfere with both RNA and DNA viruses.
+Cells infected with a virus synthesize these glycoproteins, which act on local cells, priming them for viral defense by downregulating protein synthesis to resist potential viral replication and by upregulating MHC expression to facilitate recognition of infected cells.
+Also play a major role in activating antitumor immunity.
+adVerSe eFFectS Flu-like symptoms, depression, neutropenia, myopathy, interferon-induced autoimmunity.
+T cells TCR (binds antigen-MHC complex) CD3 (associated with TCR for signal transduction) CD28 (binds B7 on APC)
+
+Helper T cells CD4, CD40L, CXCR4/CCR5 (co-receptors for HIV)
+
+Anergy State during which a cell cannot become activated by exposure to its antigen.
+T and B cells become anergic when exposed to their antigen without costimulatory signal (signal 2).
+Another mechanism of self-tolerance.
+Vaccination Induces an active immune response (humoral and/or cellular) to specific pathogens.
+Hypersensitivity types Four types (ABCD): Anaphylactic and Atopic (type I), AntiBody-mediated (type II), Immune Complex (type III), Delayed (cell-mediated, type IV).
+Types I, II, and III are all antibody-mediated.
+Antibodies bind to cell-surface antigens  cellular destruction, inflammation, and cellular dysfunction.
+Cellular destruction—cell is opsonized (coated) by antibodies, leading to either:
+
+Phagocytosis and/or activation of complement system.
+NK cell killing (antibody-dependent cellular cytotoxicity).
+Inflammation—binding of antibodies to cell surfaces  activation of complement system and Fc receptor-mediated inflammation.
+Cellular dysfunction—antibodies bind to cell surface receptors  abnormal blockade or activation of downstream process.
+Direct Coombs test—detects antibodies attached directly to the RBC surface.
+Indirect Coombs test—detects presence of unbound antibodies in the serum
+
+Examples:
+
+Hemolytic disease of the newborn
+
+Examples:
+
+Hyperacute transplant rejection Examples:
+
+Immune complex—antigen-antibody (mostly IgG) complexes activate complement, which attracts neutrophils; neutrophils release lysosomal enzymes.
+Can be associated with vasculitis and systemic manifestations.
+Serum sickness—the prototypic immune complex disease.
+Antibodies to foreign proteins are produced and 1–2 weeks later, antibody-antigen complexes form and deposit in tissues  complement activation • inflammation and tissue damage.
+Arthus reaction—a local subacute immune complex-mediated hypersensitivity reaction.
+Intradermal injection of antigen into a presensitized (has circulating IgG) individual leads to immune complex formation in the skin (eg, enhanced local reaction to a booster vaccination).
+Characterized by edema, necrosis, and activation of complement.
+In type III reaction, imagine an immune complex as 3 things stuck together: antigenantibody-complement.
+Examples:
+
+Poststreptococcal glomerulonephritis Fever, urticaria, arthralgia, proteinuria, lymphadenopathy occur 1–2 weeks after antigen exposure.
+Serum sickness-like reactions are associated with some drugs (may act as haptens, eg, penicillin) and infections (eg, hepatitis B).
+Two mechanisms, each involving T cells: 1.
+Direct cell cytotoxicity: CD8+ cytotoxic T cells kill targeted cells.
+2.
+Inflammatory reaction: effector CD4+ T cells recognize antigen and release inflammation-inducing cytokines (shown in illustration).
+Response does not involve antibodies (vs types I, II, and III).
+Examples: contact dermatitis (eg, poison ivy, nickel allergy) and graft-versus-host disease.
+Tests: PPD for TB infection; patch test for contact dermatitis; Candida skin test for T cell immune function.
+Allergic/ Type I hypersensitivity Within minutes Allergies: urticaria, anaphylactic reaction against plasma to 2-3 hr (due to pruritus reaction proteins in transfused release of preformed Anaphylaxis: blood inflammatory wheezing, IgA-deficient individuals mediators in hypotension, should receive blood degranulating mast respiratory arrest,
+
+Donor plasma proteins, Host mast cell
+
+Acute Type II hypersensitivity During transfusion Fever, hypotension, hemolytic reaction or within 24 hr tachypnea, transfusion Typically causes (due to preformed tachycardia, reaction intravascular hemolysis antibodies) flank pain,
+
+Donor RBC with A and/ Host anti-A, anti-B IgG, incompatibility) (intravascular), jaundice (extravascular)
+
+Febrile Cytokines created by Within 1-6 hr (due Fever, headaches, nonhemolytic donor WBCs accumulate to preformed chills, flushing transfusion during storage of blood cytokines) More common in reaction products children Donor WBC releases
+
+Reactions prevented by leukoreduction of blood products
+
+Respiratory distress, noncardiogenic pulmonary edema
+
+Generally self limited and clinically silent Mild fever, hyperbilirubinemia Donor RBC with Host IgG foreign antigens
+
+Antinuclear (ANA) Nonspecific screening antibody, often associated with SLE
+
+Anticardiolipin, lupus anticoagulant SLE, antiphospholipid syndrome
+
+Anti-dsDNA, anti-Smith SLE
+
+Antisynthetase (eg, anti-Jo-1), anti-SRP, anti-Polymyositis, dermatomyositis helicase (anti-Mi-2)
+
+IgA anti-endomysial, IgA anti-tissue Celiac disease transglutaminase, IgA and IgG deamidated gliadin peptide
+
+Anti-glutamic acid decarboxylase, islet cell Type 1 diabetes mellitus cytoplasmic antibodies
+
+Antiparietal cell, anti-intrinsic factor Pernicious anemia
+
+Ataxia-telangiectasia A Defects in ATM gene  failure to detect DNA damage  failure to halt progression of cell cycle mutations accumulate; autosomal recessive Triad: cerebellar defects (Ataxia), spider Angiomas (telangiectasia A ), IgA deficiency  sensitivity to radiation (limit x-ray exposure) AFP  IgA, IgG, and IgE Lymphopenia, cerebellar atrophy  risk of lymphoma and leukemia Hyper-IgM syndrome Most commonly due to defective CD40L on Th cells  class switching defect; X-linked recessive Severe pyogenic infections early in life; opportunistic infection with Pneumocystis, Cryptosporidium, CMV Normal or  IgM  IgG, IgA, IgE Failure to make germinal centers
+
+Defect in lysosomal trafficking PLAIN: Progressive Giant granules (
+
+B , arrows) in regulator gene (LYST) neurodegeneration, granulocytes and platelets.
+Microtubule dysfunction in Lymphohistiocytosis, Pancytopenia phagosome-lysosome fusion; Albinism (partial), recurrent Mild coagulation defects autosomal recessive pyogenic Infections,
+
+Bacteria Sepsis Encapsulated (Please SHINE my SKiS): Pseudomonas aeruginosa, Streptococcus pneumoniae, Haemophilus Influenzae type b, Neisseria meningitidis, Escherichia coli, Salmonella, Klebsiella pneumoniae, Group B Streptococcus
+
+Some Bacteria Encapsulated Produce No species with early Serious granules: complement Staphylococcus, deficiencies Burkholderia cepacia, Neisseria with late Pseudomonas complement (C5– aeruginosa, Nocardia, C9) deficiencies Serratia
+
+Viruses CMV, EBV, JC Enteroviral N/A N/A virus, VZV, chronic encephalitis, infection with poliovirus respiratory/GI viruses (live vaccine
+
+Fungi/parasites Candida (local), PCP, GI giardiasis (no IgA) Candida (systemic), N/A Cryptococcus Aspergillus, Mucor
+
+Note: B-cell deficiencies tend to produce recurrent bacterial infections, whereas T-cell deficiencies produce more fungal and viral infections.
+Hyperacute A Within minutes Pre-existing recipient antibodies react to donor antigen (type II hypersensitivity reaction), activate complement Widespread thrombosis of graft vessels (arrows within glomerulus A ) ischemia/necrosis Graft must be removed Acute B Weeks to months Cellular: CD8+ T cells and/ or CD4+ T cells activated against donor MHCs (type IV hypersensitivity reaction) Humoral: similar to hyperacute, except antibodies develop after transplant Vasculitis of graft vessels with dense interstitial lymphocytic infiltrate B Prevent/reverse with immunosuppressants Chronic C Months to years CD4+ T cells respond to recipient APCs presenting donor peptides, including allogeneic MHC Both cellular and humoral components (type II and IV hypersensitivity reactions) Recipient T cells react and secrete cytokines proliferation of vascular smooth muscle, parenchymal atrophy, interstitial fibrosis Dominated by arteriosclerosis C Organ-specific examples: Chronic allograft nephropathy Bronchiolitis obliterans Accelerated atherosclerosis (heart) Vanishing bile duct syndrome Graft-versus-host disease Varies Grafted immunocompetent T cells proliferate in the Maculopapular rash, jaundice, diarrhea, hepatosplenomegaly reject host cells with “foreign”
+
+For immunocompromised patients, irradiate blood products prior to transfusion to prevent GVHD
+
+Immunosuppressants Agents that block lymphocyte activation and proliferation.
+Reduce acute transplant rejection by suppressing cellular immunity (used as prophylaxis).
+Frequently combined to achieve greater efficacy with  toxicity.
+Chronic suppression  risk of infection and malignancy.
+Cyclosporine Calcineurin inhibitor; Psoriasis, rheumatoid Nephrotoxicity, binds cyclophilin arthritis hypertension,
+
+Blocks T-cell activation hyperlipidemia, by preventing IL-2 neurotoxicity, gingival transcription hyperplasia, hirsutism
+
+Tacrolimus (FK506) Calcineurin inhibitor; Similar to cyclosporine, binds FK506 binding  risk of diabetes protein (FKBP) and neurotoxicity; Blocks T-cell activation no gingival by preventing IL-2 hyperplasia or transcription hirsutism
+
+Both calcineurin inhibitors are highly nephrotoxic, especially in higher doses or in patients with decreased renal function
+
+Sirolimus (Rapamycin) mTOR inhibitor; binds “PanSirtopenia” Kidney “sir-vives.” FKBP (pancytopenia), Synergistic with
+
+Blocks T-cell insulin resistance, cyclosporine
+
+Basiliximab Monoclonal antibody; Edema, hypertension, blocks IL-2R tremor
+
+Azathioprine Antimetabolite Rheumatoid arthritis, Pancytopenia 6-MP degraded by precursor of Crohn disease, xanthine oxidase; 6-mercaptopurine glomerulonephritis, toxicity  by
+
+Mycophenolate Reversibly inhibits Lupus nephritis GI upset, Associated with
+
+Mofetil IMP dehydrogenase, pancytopenia, invasive CMV preventing purine hypertension, infection synthesis of B and T hyperglycemia cells Less nephrotoxic and  transcription of
+
+Many autoimmune and inflammatory disorders, adrenal insufficiency, asthma, CLL, non-Hodgkin lymphoma Cushing syndrome, osteoporosis, hyperglycemia, diabetes, amenorrhea, adrenocortical atrophy, peptic ulcers, psychosis, cataracts, avascular necrosis (femoral head) Demargination of WBCs causes artificial leukocytosis
+
+Adrenal insufficiency may develop if drug is stopped abruptly after chronic use “Support bacteria.
+They’re the only culture some people have.” “What lies behind us and what lies ahead of us are tiny matters  compared to what lies within us.” —Henry S.
+Flagellum Proteins Motility Pilus/fimbria Glycoprotein Mediate adherence of bacteria to cell surface; sex pilus forms during conjugation
+
+Spore Keratin-like coat; dipicolinic acid; Gram ⊕ only peptidoglycan, DNA Survival: resist dehydration, heat, chemicals
+
+Capsule Discrete layer usually made of polysaccharides Protects against phagocytosis (and rarely proteins) Slime (S) layer Loose network of polysaccharides Mediates adherence to surfaces, especially foreign surfaces (eg, indwelling catheters) Outer membrane Outer leaflet: contains endotoxin (LPS/LOS) Gram ⊝ only Embedded proteins: porins and other outer Endotoxin: lipid A induces TNF and IL-1; membrane proteins (OMPs) antigenic O polysaccharide component Inner leaflet: phospholipids Most OMPs are antigenic Porins: transport across outer membrane
+
+Periplasm Space between cytoplasmic membrane Accumulates components exiting gram and outer membrane in gram ⊝ bacterial ⊝ cells, including hydrolytic enzymes (peptidoglycan in middle) (eg, β-lactamases)
+
+Cell wall Peptidoglycan is a sugar backbone with peptide Net-like structure gives rigid support, protects side chains cross-linked by transpeptidase against osmotic pressure damage Cytoplasmic Phospholipid bilayer sac with embedded Site of oxidative and transport enzymes; PBPs membrane proteins (eg, penicillin-binding proteins involved in cell wall synthesis [PBPs]) and other enzymes Lipoteichoic acids induce TNF-α and IL-1 Lipoteichoic acids (gram positive) only extend from membrane to exterior
+
+Gram stain First-line lab test in bacterial identification.
+Bacteria with thick peptidoglycan layer retain crystal violet dye (gram ⊕); bacteria with thin peptidoglycan layer turn red or pink (gram ⊝) with counterstain.
+Anaerobes are normal flora in GI tract, typically pathogenic elsewhere.
+AminO2glycosides are ineffective against anaerobes because these antibiotics require O2 to enter into bacterial cell.
+Examples are Pseudomonas aeruginosa, Streptococcus pneumoniae A , Haemophilus influenzae type b, Neisseria meningitidis, Escherichia coli, Salmonella, Klebsiella pneumoniae, and group B Strep.
+Their capsules serve as an antiphagocytic virulence factor.
+Capsular polysaccharide + protein conjugate serves as an antigen in vaccines.
+Please SHiNE my SKiS.
+Asplenics (No Spleen Here) have  opsonizing ability and thus  risk for severe infections; need vaccines to protect against:
+
+Some vaccines containing polysaccharide capsule antigens are conjugated to a carrier protein, enhancing immunogenicity by promoting T-cell activation and subsequent class switching.
+A polysaccharide antigen alone cannot be presented to T cells.
+Pneumococcal vaccines: PCV13 (pneumococcal conjugate vaccine), PPSV23 (pneumococcal polysaccharide vaccine with no conjugated protein).
+H influenzae type b (conjugate vaccine).
+Meningococcal vaccine (conjugate vaccine).
+Catalase-positive Catalase degrades H2O2 into H2O and bubbles of O2 A before it can be converted to microbicidal organisms products by the enzyme myeloperoxidase.
+People with chronic granulomatous disease (NADPH oxidase deficiency) have recurrent infections with certain catalase ⊕ organisms.
+Examples: Nocardia, Staphylococci, Serratia, Candida, Listeria, E coli, Burkholderia cepacia, Pseudomonas, Aspergillus, Helicobacter pylori, Bordetella pertussis.
+Bacterial virulence factors These promote evasion of host immune response.
+pieces of environmental naked bacterial chromosomal DNA (from bacterial cell lysis).
+The transfer and expression of newly transferred genes is called transformation.
+A feature of many bacteria, especially S pneumoniae, Hinfluenzae type b, and Neisseria (SHiN).
+Adding deoxyribonuclease degrades naked DNA, preventing transformation.
+into bacterial DNA of part of the chromosome bacterial chromosomal DNA, termed high- frequency recombination (Hfr) cell.
+Transfer of leading part of plasmid and a few flanking F+ cell F– cell Hfr cellF– cell Hfr cell F– cell Hfr cell Recombinant chromosomal genes.
+High-frequency recombination may integrate some of those bacterial genes.
+Recipient cell remains F– but now may have new bacterial genes.
+Generalized A packaging “error.” Lytic phage infects Cleavage of Bacterial DNA packaged bacterium, leading to cleavage of bacterial phage DNA.
+Parts of bacterial chromosomal DNA may become packaged in phage capsid.
+Phage infects another bacterium, transferring these genes.
+Release of new phage Infects other Genes transferred from lysed cell bacteria to new bacteria
+
+Specialized An “excision” event.
+Lysogenic phage infects bacterium; viral DNA incorporates into bacterial chromosome.
+When phage DNA is excised, flanking bacterial genes may be excised with it.
+DNA is packaged into phage capsid and can infect another bacterium.
+Genes for the following 5 bacterial toxins are encoded in a lysogenic phage (ABCD’S): Group A strep erythrogenic toxin, Botulinum toxin, Cholera toxin, Diphtheria toxin, Shiga toxin.
+Release of new phage Infects other Genes di˜erent from from lysed cell bacteria donor and recipient (specialized segment of DNA), which can copy and excise itself and then insert into the same DNA molecule or an unrelated DNA (eg,
+
+Integration of genes Transposon plasmid or chromosome).
+Critical in creating plasmids with multiple drug resistance and DNA transfer across species lines (eg, Tn1546 with vanA from Enterococcus to S aureus).
+Bacteria with exotoxins (continued)
+
+Clostridium Alpha toxin Phospholipase (lecithinase) Degradation of phospholipids  myonecrosis perfringens that degrades tissue and (“gas gangrene”) and hemolysis (“double zone” cell membranes of hemolysis on blood agar)
+
+Streptococcus Streptolysin O Protein that degrades cell Lyses RBCs; contributes to β-hemolysis; pyogenes membrane host antibodies against toxin (ASO) used to diagnose rheumatic fever (do not confuse with immune complexes of poststreptococcal glomerulonephritis)
+
+Cross-links β region of TCR to MHC class II on APCs outside of the antigen binding site  overwhelming release of IL-1, IL-2, IFN-γ, and TNF-α • shock Toxic shock syndrome: fever, rash, shock; other toxins cause scalded skin syndrome (exfoliative toxin) and food poisoning (heat-stable enterotoxin)
+
+Toxic shock–like syndrome: fever, rash, shock; scarlet fever
+
+Endotoxin LPS found in outer membrane of gram ⊝ bacteria (both cocci and rods).
+Composed of O antigen + core polysaccharide + lipid A (the toxic component).
+Released upon cell lysis or by living cells by blebs detaching from outer surface membrane (vs exotoxin, which is actively secreted).
+Three main effects: macrophage activation (TLR4/CD14), complement activation, and tissue factor activation.
+ENDOTOXINS: Edema Nitric oxide DIC/Death Outer membrane TNF-α O-antigen + core polysaccharide + lipid A eXtremely heat stable IL-1 and IL-6 Neutrophil chemotaxis Shock
+
+IL-1, IL-6 Fever Fever and hypotension HypotensionNitric oxide TNF-α hemolysis, hemolysis,
+
+Important tests are in bold.
+Important pathogens are in bold italics.
+Note: Enterococcus is either ˜or °-hemolytic.
+Causes:
+
+Inflammatory disease—skin infections, organ abscesses, pneumonia (often after influenza virus infection), endocarditis, septic arthritis, and osteomyelitis.
+MRSA (methicillin-resistant S aureus)— important cause of serious nosocomial and community-acquired infections; resistance due to altered penicillin-binding protein.
+mecA gene from staphylococcal chromosomal cassette involved in penicillin resistance.
+TSST-1 is a superantigen that binds to MHC II and T-cell receptor, resulting in polyclonal T-cell activation and cytokine release.
+Staphylococcal toxic shock syndrome (TSS)— fever, vomiting, rash, desquamation, shock, end-organ failure.
+TSS results in  AST, • ALT,  bilirubin.
+Compare with Streptococcus pyogenes TSS (a toxic shock–like syndrome associated with painful skin infection).
+ASO titer or anti-DNase B antibodies indicate recent S pyogenes infection.
+“Ph”yogenes pharyngitis can result in rheumatic “phever” and glomerulonephritis.
+Strains causing impetigo can induce glomerulonephritis.
+Scarlet fever—blanching, sandpaper-like body rash, strawberry tongue, and circumoral pallor in the setting of group A streptococcal pharyngitis (erythrogenic toxin ⊕).
+Bacillus anthracis Gram ⊕, spore-forming rod that produces anthrax toxin (an exotoxin consisting of protective antigen, lethal factor, and edema factor).
+Has a polypeptide capsule (poly d-glutamate).
+Diagnosed by PCR or antigen detection of one or both toxins in stool.
+Forms “rocket tails” (red in A ) via actin polymerization that allow intracellular movement and cell-to-cell spread across cell membranes, thereby avoiding antibody.
+Characteristic tumbling motility in broth.
+Can cause amnionitis, septicemia, and spontaneous abortion in pregnant women; granulomatosis infantiseptica; meningitis in immunocompromised patients, neonates, and older adults; mild, self-limited gastroenteritis in healthy individuals.
+Treatment: ampicillin.
+Nocardia vs Both are gram ⊕ and form long, branching filaments resembling fungi.
+Actinomyces
+
+Found in soil Normal oral, reproductive, and GI flora
+
+Causes pulmonary infections in Causes oral/facial abscesses that drain through immunocompromised (can mimic TB but sinus tracts; often associated with dental caries/ with ⊝ PPD); cutaneous infections after extraction and other maxillofacial trauma; trauma in immunocompetent; can spread to forms yellow “sulfur granules”; can also cause CNS PID with IUDs
+
+Treat with sulfonamides (TMP-SMX) Treat with penicillin
+
+Treatment is a SNAP: Sulfonamides—Nocardia; Actinomyces—Penicillin
+
+Gram ⊕ acid fast rods (pink rods, arrows in A ).
+Mycobacterium tuberculosis (TB, often resistant to multiple drugs).
+M avium–intracellulare (causes disseminated, non-TB disease in AIDS; often resistant to multiple drugs).
+Prophylaxis with azithromycin when CD4+ count < 50 cells/ mm .
+M marinum (hand infection in aquarium handlers).
+TB symptoms include fever, night sweats, weight loss, cough (nonproductive or productive), hemoptysis.
+PPD ⊕ if current infection or past exposure.
+PPD ⊝ if no infection and in sarcoidosis or
+
+HIV infection (especially with low CD4+ cell count).
+Caseating granulomas with central necrosis and Langhans giant cell (single example in A ) are characteristic of 2° tuberculosis.
+Leprosy Also called Hansen disease.
+Leprosy has 2 forms (many cases fall temporarily between two extremes):
+
+Lepromatous—presents diffusely over the skin, with Leonine (Lion-like) facies B , and is communicable (high bacterial load); characterized by low cell-mediated immunity with a largely Th2 response.
+Lepromatous form can be Lethal.
+Tuberculoid—limited to a few hypoesthetic, hairless skin plaques; characterized by high cell- mediated immunity with a largely Th1-type response and low bacterial load.
+Treatment: dapsone and rifampin for tuberculoid form; clofazimine is added for lepromatous form.
+Important tests are in bold.
+Important pathogens are in bold italics.
+aPleomorphic rod/coccobacillus
+
+Neisseria Gram ⊝ diplococci.
+Metabolize glucose Acid production: MeninGococci—Maltose and and produce IgA proteases.
+Contain Glucose; Gonococci—Glucose.
+lipooligosaccharides (LOS) with strong endotoxin activity.
+N gonorrhoeae is often intracellular (within neutrophils)
+
+A .
+No vaccine due to antigenic variation of pilus Vaccine (type B vaccine available for at-risk proteins individuals)
+
+Causes gonorrhea, septic arthritis, neonatal Causes meningococcemia with petechial conjunctivitis (2–5 days after birth), pelvic hemorrhages and gangrene of toes
+
+B , inflammatory disease (PID), and Fitz-Hugh– meningitis, Waterhouse-Friderichsen Curtis syndrome syndrome (adrenal insufficiency, fever, DIC,
+
+Diagnosed with NAT Diagnosed via culture-based tests or PCR
+
+Condoms   sexual transmission, erythromycin Rifampin, ciprofloxacin, or ceftriaxone eye ointment prevents neonatal blindness prophylaxis in close contacts
+
+Treatment: ceftriaxone (+ azithromycin Treatment: ceftriaxone or penicillin G or doxycycline, for possible chlamydial coinfection)
+
+Small gram ⊝ (coccobacillary) rod.
+Aerosol transmission.
+Nontypeable (unencapsulated) strains are the most common cause of mucosal infections (otitis media, conjunctivitis, bronchitis) as well as invasive infections since the vaccine for capsular type b was introduced.
+Produces IgA protease.
+Culture on chocolate agar, which contains factors V (NAD+) and X (hematin) for growth; can also be grown with S aureus, which provides factor V via RBC hemolysis.
+A , can be “cherry red” in children; “thumb sign” on lateral neck x-ray
+
+B ), Meningitis, Otitis media, and Pneumonia.
+Vaccine contains type b capsular polysaccharide (polyribosylribitol phosphate) conjugated to diphtheria toxoid or other protein.
+Given between 2 and 18 months of age.
+Does not cause the flu (influenza virus does).
+Treatment: amoxicillin +/− clavulanate for mucosal infections; ceftriaxone for meningitis; rifampin prophylaxis for close contacts.
+Acinetobacter Gram ⊝, strictly aerobic, oxidase ⊝ coccobacillus.
+Commensal opportunist but increasingly baumannii associated with resistant hospital-acquired infections, especially in ICU.
+Can cause ventilator-associated pneumonia and septicemia in immunocompromised patients.
+Gram ⊝ rod.
+Gram stains poorly—use silver stain.
+Grow on charcoal yeast extract medium with iron and cysteine.
+Detected by presence of antigen in urine.
+Labs may show hyponatremia.
+Aerosol transmission from environmental water source habitat (eg, air conditioning systems, hot water tanks).
+No person-to-person transmission.
+Treatment: macrolide or quinolone.
+Gram ⊝, aerobic coccobacillus.
+Virulence factors include pertussis toxin (disables Gi), adenylate cyclase toxin ( cAMP), and tracheal cytotoxin.
+Three clinical stages:
+
+Catarrhal—low-grade fevers, Coryza.
+Paroxysmal—paroxysms of intense cough followed by inspiratory “whooP” (“whooping cough”), posttussive vomiting.
+Convalescent—gradual recovery of chronic cough.
+Prevented by Tdap, DTaP vaccines.
+May be mistaken as viral infection due to lymphocytic infiltrate resulting from immune response.
+Treatment: macrolides; if allergic use TMP-SMX.
+Gram ⊝, aerobic coccobacillus.
+Transmitted via ingestion of contaminated animal products (eg, unpasteurized milk).
+Survives in macrophages in the reticuloendothelial system.
+Can form noncaseating granulomas.
+Typically presents with undulant fever, night sweats, and arthralgia.
+Treatment: doxycycline + rifampin or streptomycin.
+Think of a French legionnaire (soldier) with his silver helmet, sitting around a campfire (charcoal) with his iron dagger—he is no sissy (cysteine).
+Legionnaires’ disease—severe pneumonia (often unilateral and lobar A ), fever, GI and CNS symptoms.
+PSEUDOMONAS is associated with: Pneumonia, Sepsis, Ecthyma gangrenosum, UTIs, Diabetes, Osteomyelitis, Mucoid polysaccharide capsule, Otitis externa (swimmer’s ear), Nosocomial infections (eg, catheters, equipment), Addicts (drug abusers), Skin infections (eg, hot tub folliculitis, wound infection in burn victims).
+Mucoid polysaccharide capsule may contribute to chronic pneumonia in cystic fibrosis patients due to biofilm formation.
+Produces PEEP: Phospholipase C (degrades cell membranes); Endotoxin (fever, shock); Exotoxin A (inactivates EF-2); Pigments: pyoverdine and pyocyanin (blue-green pigment A ; also generates reactive oxygen species).
+Curved, flagellated (motile), gram ⊝ rod A that is triple ⊕: catalase ⊕, oxidase ⊕, and urease ⊕ (can use urea breath test or fecal antigen test for diagnosis).
+Urease produces ammonia, creating an alkaline environment, which helps H pylori survive in acidic mucosa.
+They are obligate intracellular organisms that cause mucosal infections.
+2 forms:
+
+Elementary body (small, dense) is “Enfectious” and Enters cell via Endocytosis; transforms into reticulate body.
+Reticulate body Replicates in cell by fission; Reorganizes into elementary bodies.
+A , nongonococcal urethritis, PID, and reactive arthritis.
+Chlamydophila pneumoniae and Chlamydophila psittaci cause atypical pneumonia; transmitted by aerosol.
+Chlamydial cell wall lacks classic peptidoglycan (due to reduced muramic acid), rendering β-lactam antibiotics ineffective.
+Chlamys = cloak (intracellular).
+C psittaci—has an avian reservoir (parrots), causes atypical pneumonia.
+Lab diagnosis: PCR, nucleic acid amplification test.
+Cytoplasmic inclusions (reticulate bodies) seen on Giemsa or fluorescent antibody– stained smear.
+Treatment: azithromycin (favored because one-time treatment) or doxycycline.
+Add ceftriaxone for possible concomitant gonorrhea.
+Rickettsial diseases and vector-borne illnesses Treatment: doxycycline.
+Rickettsia rickettsii, vector is tick.
+Despite its name, disease occurs primarily in the South Atlantic states, especially North Carolina.
+Rash typically starts at wrists A and ankles and then spreads to trunk, palms, and soles.
+Classic triad—headache, fever, rash (vasculitis).
+Palms and soles rash is seen in Coxsackievirus A infection (hand, foot, and mouth disease), Rocky Mountain spotted fever, and 2° Syphilis (you drive CARS using your palms and soles).
+Q fever is caused by a Quite Complicated Bug because it has no rash or vector and its causative organism can survive outside in its endospore form.
+Not in the Rickettsia genus, but closely related.
+Classic cause of atypical “walking pneumonia” (insidious onset, headache, nonproductive cough, patchy or diffuse interstitial infiltrate).
+Systemic or superficial fungal infection.
+Latex agglutination test detects polysaccharide capsular antigen and is more sensitive and specific.
+Most infections are asymptomatic.
+Immunosuppression (eg, AIDS) predisposes to disease.
+Diffuse, bilateral ground-glass opacities on chest imaging, with pneumatoceles B .
+Disc-shaped yeast seen on methenamine silver stain of lung tissue C or with fluorescent antibody.
+Treatment/prophylaxis: TMP-SMX, pentamidine, dapsone (prophylaxis as single agent, or treatment in combination with TMP), atovaquone.
+Start prophylaxis when CD4+ count drops to < 200 cells/mm3 in HIV patients.
+Causes sporotrichosis.
+Dimorphic fungus.
+Exists as a cigar-shaped yeast at 37 ºC in the human body and as hyphae with spores in soil (conidia).
+Lives on vegetation.
+Toxoplasma Immunocompetent: gondii mononucleosis-like symptoms, ⊝ heterophile antibody test Reactivation in AIDS  brain abscesses usually seen as multiple ring-enhancing lesions on MRI
+
+A Congenital toxoplasmosis: classic triad of chorioretinitis, hydrocephalus, and intracranial calcifications
+
+Cysts in meat (most Serology, biopsy Sulfadiazine + common); oocysts (tachyzoite)
+
+Plasmodium P vivax/ovale P falciparum P malariae A B Malaria—fever, headache, anemia, splenomegaly P vivax/ovale—48-hr cycle (tertian; includes fever on first day and third day, thus fevers are actually 48 hr apart); dormant form (hypnozoite) in liver P falciparum—severe; irregular fever patterns; parasitized RBCs occlude capillaries in brain (cerebral malaria), kidneys, lungs P malariae—72-hr cycle (quartan) Anopheles mosquito Blood smear: trophozoite ring form within RBC A , schizont containing merozoites; red granules (Schüffner stippling) B throughout RBC cytoplasm seen with P vivax/ovale Chloroquine (for sensitive species); if resistant, use mefloquine or atovaquone/ proguanil If life-threatening, use intravenous quinidine or artesunate (test for G6PD deficiency) For P vivax/ovale, add primaquine for hypnozoite (test for G6PD deficiency) Babesia C Babesiosis—fever and hemolytic anemia; predominantly in northeastern United States; asplenia  risk of severe disease Ixodes tick (also vector for Borrelia burgdorferi and Anaplasma spp) Blood smear: ring form C1 , “Maltese cross” C2 ; PCR Atovaquone + azithromycin
+
+Intestinal tapeworm Ingestion of larvae encysted in Praziquantel undercooked pork
+
+Cysticercosis, Ingestion of eggs in food Praziquantel; albendazole for neurocysticercosis (cystic contaminated with human neurocysticercosis CNS lesions, seizures)
+
+D (“eggshell Ingestion of eggs in food Albendazole calcification”) in liver E ; cyst contaminated with dog feces rupture can cause anaphylaxis Sheep are an intermediate host
+
+Liver and spleen enlargement (S mansoni, egg with lateral spine
+
+A ), fibrosis, inflammation, portal hypertension
+
+Chronic infection with S haematobium (egg with terminal spine
+
+B ) can lead to squamous cell carcinoma of the bladder (painless hematuria) and pulmonary hypertension Snails are intermediate host; Praziquantel cercariae penetrate skin of humans in contact with contaminated fresh water (eg, swimming or bathing)
+
+Associated with cholangiocarcinoma
+
+Sarcoptes scabiei Mites burrow into stratum corneum and Common in children, crowded populations cause scabies—pruritus (worse at night) and (jails, nursing homes); transmission through serpiginous burrows (lines) often between skin-to-skin contact (most common) or via fingers and toes
+
+A .
+fomites.
+Treatment: permethrin cream, washing/drying all clothing/bedding, treat close contacts.
+Tzanck test—a smear of an opened skin vesicle to detect multinucleated giant cells A commonly seen in HSV-1, HSV-2, and VZV infection.
+Contain hemagglutinin (binds sialic acid and promotes viral entry) and neuraminidase (promotes progeny virion release) antigens.
+Patients at risk for fatal bacterial superinfection, most commonly S aureus, S pneumoniae, and H influenzae.
+Causes mild disease in children but serious congenital disease (a TORCH infection).
+They include those that cause parainfluenza (croup), mumps, measles, RSV, and human metapneumovirus, which causes respiratory tract infection (bronchiolitis, pneumonia) in infants.
+Palivizumab (monoclonal antibody against F protein) prevents pneumonia caused by RSV infection in premature infants.
+Palivizumab for Paramyxovirus (RSV) Prophylaxis in Preemies.
+Acute Also called croup.
+Caused by parainfluenza viruses.
+Virus membrane contains hemagglutinin laryngotracheobronchitis (binds sialic acid and promotes viral entry) and neuraminidase (promotes progeny virion release) antigens.
+Results in a “seal-like” barking cough and inspiratory stridor.
+Narrowing of upper trachea and subglottis leads to characteristic steeple sign on x-ray A .
+Severe croup can result in pulsus paradoxus 2° to upper airway obstruction.
+Mumps virus Uncommon due to effectiveness of MMR  Mumps makes your parotid glands and testes as vaccine.
+big as POM-Poms.
+Symptoms: Parotitis A , Orchitis (inflammation of testes), aseptic Meningitis, and Pancreatitis.
+Can cause sterility (especially after puberty).
+A .
+Example of passive-active immunity.
+Travels to the CNS by migrating in a retrograde fashion (via dynein motors) up nerve axons after binding to ACh receptors.
+Progression of disease: fever, malaise • agitation, photophobia, hydrophobia, hypersalivation • paralysis, coma • death.
+Infection more commonly from bat, raccoon, and skunk bites than from dog bites in the United States; aerosol transmission (eg, bat caves) also possible.
+A filovirus A that targets endothelial cells, phagocytes, hepatocytes.
+Following an incubation period of up to 21 days, presents with abrupt onset of flu-like symptoms, diarrhea/vomiting, high fever, myalgia.
+Can progress to DIC, diffuse hemorrhage, shock.
+Transmission requires direct contact with bodily fluids, fomites (including dead bodies), infected bats or primates (apes/monkeys); high incidence of nosocomial infection.
+Supportive care, no definitive treatment.
+Strict isolation of infected individuals and barrier practices for health care workers are key to preventing transmission.
+Extrahepatic manifestations of hepatitis B and C
+
+Anti-HBe Antibody to HBeAg; indicates low transmissibility.
+Relative concentration of reactants
+
+Level of detection
+
+Incubation Prodrome, period acute disease gp120: gp41:
+
+Diploid genome (2 molecules of RNA).
+The 3 structural genes (protein coded for): p17: Matrix protein • env (gp120 and gp41): • Formed from cleavage of gp160 to form Lipid envelope envelope glycoproteins.
+• gp120—attachment to host CD4+ T cell.
+p24:  • gp41—fusion and entry.
+RNA proteins, respectively.
+• pol—Reverse transcriptase, Integrase, Protease; RIP “Pol” (Paul)
+
+Reverse transcriptase synthesizes dsDNA from genomic RNA; dsDNA integrates into host genome.
+Virus binds CD4 as well as a coreceptor, either CCR5 on macrophages (early infection) or CXCR4 on T cells (late infection).
+Homozygous CCR5 mutation = immunity.
+Heterozygous CCR5 mutation = slower course.
+Presumptive diagnosis made with HIV-1/2 Ag/ Western blot tests are no longer recommended Ab immunoassays.
+These immunoassays by the CDC for confirmatory testing.
+detect viral p24 Ag capsid protein and IgG Abs HIV-1/2 Ag/Ab testing is not recommended in to HIV-1/2.
+Very high sensitivity/specificity.
+babies with suspected HIV due to maternally
+
+Viral load tests determine the amount of viral transferred antibody.
+HIV-1 NAT        HIV-1 NAT NAT: nucleic acid test
+
+Time course of untreated HIV infection +/– Acute HIV infection Skin and mucous Systemic immuno-Viral dissemination membrane defciency/AIDS-Seeding of lymphoid organs Clinical latency infections defning illnesses
+
+Dashed lines on CD4+ count axis indicate moderate immunocompromise Four stages of untreated infection: (< 400 CD4+ cells/mm3) and when AIDS-defining illnesses emerge (< 200 1.
+Flu-like (acute) CD4+ cells/mm3).
+2.
+Feeling fine (latent)
+
+Most patients who do not receive treatment eventually die of complications of 3.
+Falling count HIV infection.
+4.
+Final crisis During clinical latency phase, virus replicates in lymph nodes
+
+Common diseases of  CD4+ cell count  reactivation of past infections (eg, TB, HSV, shingles), dissemination of HIV-positive adults bacterial infections and fungal infections (eg, coccidioidomycosis), and non-Hodgkin lymphomas.
+Prions Prion diseases are caused by the conversion of a normal (predominantly α-helical) protein termed prion protein (PrPc) to a β-pleated form (PrPsc), which is transmissible via CNS-related tissue (iatrogenic CJD) or food contaminated by BSE-infected animal products (variant CJD).
+PrPsc resists protease degradation and facilitates the conversion of still more PrPc to PrPsc.
+Resistant to standard sterilizing procedures, including standard autoclaving.
+Accumulation of PrPsc results in spongiform encephalopathy and dementia, ataxia, and death.
+Creutzfeldt-Jakob disease—rapidly progressive dementia, typically sporadic (some familial forms).
+Bovine spongiform encephalopathy—also called “mad cow disease.”
+
+Kuru—acquired prion disease noted in tribal populations practicing human cannibalism.
+Be serious!” (B cereus)
+
+C botulinum Improperly canned foods (toxins), raw honey (spores)
+
+Salmonella Poultry, meat, and eggs
+
+S aureus Meats, mayonnaise, custard; preformed toxin a V vulnificus can also cause wound infections from contact with contaminated water or shellfish.
+Common causes of pneumonia
+
+Common causes of meningitis
+
+Give ceftriaxone and vancomycin empirically (add ampicillin if Listeria is suspected).
+Viral causes of meningitis: enteroviruses (especially coxsackievirus), HSV-2 (HSV-1 = encephalitis), HIV, West Nile virus (also causes encephalitis), VZV.
+In HIV: Cryptococcus spp.
+Note: Incidence of Group B streptococcal meningitis in neonates has  greatly due to screening and antibiotic prophylaxis in pregnancy.
+Incidence of H influenzae meningitis has  greatly due to conjugate H influenzae vaccinations.
+Today, cases are usually seen in unimmunized children.
+MRI is best for detecting acute infection and detailing anatomic involvement ( A , right).
+sigNs aND symPtoms No inflammation Thin, white discharge
+
+A with fishy odor lab FiNDiNgs Clue cells pH > 4.5 ⊕ KOH whiff test
+
+Inflammation (“strawberry Inflammation cervix”) Thick, white, “cottage cheese” Frothy, yellow-green, foul-discharge
+
+B pH normal (4.0–4.5) pH > 4.5 Metronidazole Azoles Treat sexual partner(s)
+
+TORCH infections Microbes that may pass from mother to fetus.
+Nonspecific signs common to many ToRCHHeS infections include hepatosplenomegaly, jaundice, thrombocytopenia, and growth retardation.
+Other important infectious agents include Streptococcus agalactiae (group B streptococci), E coli, and Listeria monocytogenes—all causes of meningitis in neonates.
+Parvovirus B19 causes hydrops fetalis.
+Red rashes of childhood Sexually transmitted infections
+
+Top bugs—Chlamydia trachomatis (subacute, often undiagnosed), Neisseria gonorrhoeae (acute).
+C trachomatis—most common bacterial STI in the United States.
+Signs include cervical motion tenderness, adnexal tenderness, purulent cervical discharge
+
+A .
+PID may include salpingitis, endometritis, hydrosalpinx, and tubo-ovarian abscess.
+Salpingitis is a risk factor for ectopic pregnancy, infertility, chronic pelvic pain, and adhesions.
+Can lead to perihepatitis (Fitz-Hugh–Curtis syndrome)—infection and inflammation of liver capsule and “violin string” adhesions of peritoneum to liver
+
+B .
+Nosocomial infections E coli (UTI) and S aureus (wound infection) are the two most common causes.
+Rash Beginning at head and moving down with Rubella virus postauricular lymphadenopathy
+
+Beginning at head and moving down; preceded by Measles virus cough, coryza, conjunctivitis, and Koplik spots
+
+Can also lead to myalgia and paralysis Poliovirus
+
+Tetanus Muscle spasms and spastic paralysis (eg, lockjaw, Clostridium tetani
+
+Branching rods in oral infection, sulfur granules Actinomyces israelii
+
+Chronic granulomatous disease Catalase ⊕ microbes, especially S aureus
+
+Human bite Human oral flora (eg, Eikenella, Fusobacterium)
+
+Neutropenic patients Candida albicans (systemic), Aspergillus
+
+Pneumonia in cystic fibrosis, burn infection Pseudomonas aeruginosa
+
+Puncture wound, lockjaw Clostridium tetani
+
+Pus, empyema, abscess S aureus
+
+Fluoroquinolones Ciprofoxacin Levofoxacin, etc Quinolone Nalidixic acid Chloramphenicol Clindamycin Linezolid Macrolides Azithromycin Clarithromycin Erythromycin Streptogramins Quinupristin Dalfopristin Rifampin Aminoglycosides Gentamicin Glycylcycline Tigecycline Neomycin Amikacin Tobramycin Streptomycin Tetracyclines Tetracycline Doxycycline Minocycline PROTEIN SYNTHESIS Penicillinase-sensitive penicillins Penicillin G, V Ampicillin Amoxicillin Penicillinase-resistant penicillins Oxacillin Nafcillin Dicloxacillin Antipseudomonal Ticarcillin Piperacillin Cephalosporins (I-V) 1st—Cefazolin, etc 2nd—Cefoxitin, etc 3rd—Ceftriaxone, etc 4th—Cefepime 5th—Ceftaroline PEPTIDOGLYCAN SYNTHESIS CELL WALL SYNTHESIS MEMBRANE INTEGRITY GYRASEDNA INTEGRITY (via free radicals) mRNA SYNTHESIS (RNA polymerase) Carbapenems Imipenem Meropenem Ertapenem Doripenem Monobactams Aztreonam PEPTIDOGLYCAN CROSS-LINKING Glycopeptides Vancomycin Bacitracin 30S SUBUNIT 50S SUBUNIT 50S 30S30S 50S 30S 50S Sulfonamides Sulfamethoxazole Sulfsoxazole Sulfadiazine FOLIC ACID SYNTHESIS AND REDUCTION (DNA methylation) PABA DHF THF Trimethoprim Cellmembrane Cellwall BACTERIAL CELL DNA mRNA DNA gyrase Ribosomes RNA polymerase – – – – – – – – – Metronidazole – Daptomycin (gram ˜) Polymyxins (gram °)
+
+Penicillin G, V Penicillin G (IV and IM form), penicillin V (oral).
+Prototype β-lactam antibiotics.
+mecHaNism D-Ala-D-Ala structural analog.
+Bind penicillin-binding proteins (transpeptidases).
+Block transpeptidase cross-linking of peptidoglycan in cell wall.
+Activate autolytic enzymes.
+cliNical Use Mostly used for gram ⊕ organisms (S pneumoniae, S pyogenes, Actinomyces).
+Also used for gram ⊝ cocci (mainly N meningitidis) and spirochetes (mainly T pallidum).
+Bactericidal for gram ⊕ cocci, gram ⊕ rods, gram ⊝ cocci, and spirochetes.
+β-lactamase sensitive.
+aDVerse eFFects Hypersensitivity reactions, direct Coombs ⊕ hemolytic anemia, drug-induced interstitial nephritis.
+resistaNce β-lactamase cleaves the β-lactam ring.
+Mutations in PBPs.
+aDVerse eFFects Hypersensitivity reactions, rash, pseudomembranous colitis.
+mecHaNism oF resistaNce Penicillinase (a type of β-lactamase) cleaves β-lactam ring.
+Penicillinase-resistant penicillins Dicloxacillin, nafcillin, oxacillin.
+mecHaNism Same as penicillin.
+Narrow spectrum; penicillinase resistant because bulky R group blocks access of β-lactamase to β-lactam ring.
+cliNical Use S aureus (except MRSA).
+“Use naf (nafcillin) for staph.” aDVerse eFFects Hypersensitivity reactions, interstitial nephritis.
+mecHaNism oF resistaNce MRSA has altered penicillin-binding protein target site.
+Antipseudomonal penicillins Piperacillin, ticarcillin.
+mecHaNism Same as penicillin.
+Extended spectrum.
+Penicillinase sensitive; use with β-lactamase inhibitors.
+cliNical Use Pseudomonas spp.
+and gram ⊝ rods.
+aDVerse eFFects Hypersensitivity reactions.
+4th generation (cefepime)—gram ⊝ organisms, with  activity against Pseudomonas and gram ⊕ organisms.
+5th generation (ceftaroline)—broad gram ⊕ and gram ⊝ organism coverage; unlike 1st–4th generation cephalosporins, ceftaroline covers MRSA, and Enterococcus faecalis—does not cover Pseudomonas.
+aDVerse eFFects Hypersensitivity reactions, autoimmune hemolytic anemia, disulfiram-like reaction, vitamin K deficiency.
+Low rate of cross-reactivity even in penicillin-allergic patients.
+• nephrotoxicity of aminoglycosides.
+mecHaNism oF resistaNce Inactivated by cephalosporinases (a type of β-lactamase).
+Structural change in penicillin-binding proteins (transpeptidases).
+cliNical Use Gram ⊕ cocci, gram ⊝ rods, and anaerobes.
+Wide spectrum and significant side effects limit use to life-threatening infections or after other drugs have failed.
+Meropenem has a  risk of seizures and is stable to dehydropeptidase I.
+Chloramphenicol, Clindamycin Erythromycin (macrolides) Linezolid “Buy AT 30, CCEL (sell) at 50.” cliNical Use Severe gram ⊝ rod infections.
+Synergistic with β-lactam antibiotics.
+Neomycin for bowel surgery.
+Multidrug-resistant organisms (MRSA, VRE) or infections requiring deep tissue penetration.
+aDVerse eFFects GI symptoms: nausea, vomiting.
+mecHaNism Blocks peptidyltransferase at 50S ribosomal subunit.
+Bacteriostatic.
+cliNical Use Meningitis (Haemophilus influenzae, Neisseria meningitidis, Streptococcus pneumoniae) and rickettsial diseases (eg, Rocky Mountain spotted fever [Rickettsia rickettsii]).
+Limited use due to toxicity but often still used in developing countries because of low cost.
+cliNical Use Atypical pneumonias (Mycoplasma, Chlamydia, Legionella), STIs (Chlamydia), gram ⊕ cocci (streptococcal infections in patients allergic to penicillin), and B pertussis.
+aDVerse eFFects MACRO: Gastrointestinal Motility issues, Arrhythmia caused by prolonged QT interval, acute Cholestatic hepatitis, Rash, eOsinophilia.
+Increases serum concentration of theophylline, oral anticoagulants.
+Clarithromycin and erythromycin inhibit cytochrome P-450.
+mecHaNism oF resistaNce Methylation of 23S rRNA-binding site prevents binding of drug.
+Polymyxins Colistin (polymyxin E), polymyxin B.
+mecHaNism Cation polypeptides that bind to phospholipids on cell membrane of gram ⊝ bacteria.
+Disrupt cell membrane integrity  leakage of cellular components  cell death.
+cliNical Use Salvage therapy for multidrug-resistant gram ⊝ bacteria (eg, P aeruginosa, E coli, K pneumoniae).
+Polymyxin B is a component of a triple antibiotic ointment used for superficial skin infections.
+Rifabutin favored over rifampin in patients with HIV infection due to less cytochrome P-450 stimulation.
+Rifampin ramps up cytochrome P-450, but rifabutin does not.
+mecHaNism oF resistaNce Mutations reduce drug binding to RNA polymerase.
+Monotherapy rapidly leads to resistance.
+mecHaNism  synthesis of mycolic acids.
+Bacterial catalaseperoxidase (encoded by KatG) needed to convert INH to active metabolite.
+mecHaNism oF resistaNce Mutations leading to underexpression of KatG.
+mecHaNism Mechanism uncertain.
+Pyrazinamide is a prodrug that is converted to the active compound pyrazinoic acid.
+Works best at acidic pH (eg, in host phagolysosomes).
+cliNical Use Mycobacterium tuberculosis.
+aDVerse eFFects Hyperuricemia, hepatotoxicity.
+mecHaNism  carbohydrate polymerization of mycobacterium cell wall by blocking arabinosyltransferase.
+cliNical Use Mycobacterium tuberculosis.
+Antimicrobial cliNicalsceNario meDicatioN prophylaxis Exposure to meningococcal infection Ceftriaxone, ciprofloxacin, or rifampin
+
+History of recurrent UTIs TMP-SMX
+
+Malaria prophylaxis for travelers Atovaquone-proguanil, mefloquine, doxycycline, primaquine, or chloroquine (for areas with sensitive species)
+
+Prevention of gonococcal conjunctivitis in Erythromycin ointment on eyes newborn
+
+Prevention of postsurgical infection due to Cefazolin
+
+Prophylaxis of strep pharyngitis in child with Benzathine penicillin G or oral penicillin V prior rheumatic fever
+
+Treatment of highly MRSA: vancomycin, daptomycin, linezolid, tigecycline, ceftaroline, doxycycline.
+resistant bacteria VRE: linezolid, tigecycline, and streptogramins (quinupristin, dalfopristin).
+Multidrug-resistantP aeruginosa, multidrug-resistantAcinetobacter baumannii: polymyxins B and E (colistin).
+aDVerse eFFects Fever/chills (“shake and bake”), hypotension, nephrotoxicity, arrhythmias, anemia, IV phlebitis (“amphoterrible”).
+Hydration  nephrotoxicity.
+toxicity.
+mecHaNism Same as amphotericin B.
+Topical use only as too toxic for systemic use.
+cliNical Use “Swish and swallow” for oral candidiasis (thrush); topical for diaper rash or vaginal candidiasis.
+mecHaNism Inhibits DNA and RNA biosynthesis by conversion to 5-fluorouracil by cytosine deaminase.
+cliNical Use Systemic fungal infections (especially meningitis caused by Cryptococcus) in combination with amphotericin B.
+Fluconazole for chronic suppression of cryptococcal meningitis in AIDS patients and candidal infections of all types.
+Clotrimazole and miconazole for topical fungal infections.
+Voriconazole for Aspergillus and some Candida.
+Isavuconazole for serious Aspergillus and Mucor infections.
+cliNical Use Dermatophytoses (especially onychomycosis—fungal infection of finger or toe nails).
+aDVerse eFFects GI upset, headaches, hepatotoxicity, taste disturbance.
+Echinocandins Anidulafungin, caspofungin, micafungin.
+mecHaNism Inhibit cell wall synthesis by inhibiting synthesis of β-glucan.
+cliNical Use Invasive aspergillosis, Candida.
+aDVerse eFFects GI upset, flushing (by histamine release).
+mecHaNism Interferes with microtubule function; disrupts mitosis.
+Deposits in keratin-containing tissues (eg, nails).
+cliNical Use Oral treatment of superficial infections; inhibits growth of dermatophytes (tinea, ringworm).
+aDVerse eFFects Teratogenic, carcinogenic, confusion, headaches, disulfiram-like reaction,  cytochrome P-450 and warfarin metabolism.
+mecHaNism Blocks detoxification of heme into hemozoin.
+Heme accumulates and is toxic to plasmodia.
+cliNical Use Treatment of plasmodial species other than P falciparum (frequency of resistance in P falciparum is too high).
+Resistance due to membrane pump that  intracellular concentration of drug.
+Treat P falciparum with artemether/lumefantrine or atovaquone/proguanil.
+For life-threatening malaria, use quinidine in US (quinine elsewhere) or artesunate.
+Hepatitis C therapy Chronic HCV infection treated with multidrug therapy that targets specific steps within HCV replication cycle (HCV-encoded proteins).
+Examples of drugs are provided.
+Grazoprevir Inhibits NS3/4A, a viral protease, preventing Grazoprevir: headache, fatigue Simeprevir viral replication Simeprevir: photosensitivity reactions, rash
+
+Ribavirin Inhibits synthesis of guanine nucleotides by Hemolytic anemia, severe teratogen competitively inhibiting IMP dehydrogenase Used as adjunct in cases refractory to newer medications
+
+Disinfection and Goals include the reduction of pathogenic organism counts to safe levels (disinfection) and the sterilization inactivation of all microbes including spores (sterilization).
+Autoclave Pressurized steam at > 120°C.
+Sporicidal.
+May not reliably inactivate prions.
+Alcohols Denature proteins and disrupt cell membranes.
+Not sporicidal.
+Chlorhexidine Denatures proteins and disrupts cell membranes.
+Not sporicidal.
+Chlorine Oxidizes and denatures proteins.
+Sporicidal.
+SAFe Children Take Really Good Care.
+“Digressions, objections, delight in mockery, carefree mistrust are signs of health; everything unconditional belongs in pathology.” “You cannot separate passion from pathology any more than you can separate a person’s spirit from his body.”
+
+The fundamental principles of pathology are key to understanding diseases in all organ systems.
+The inflammatory response itself can be harmful to the host if the reaction is excessive (eg, septic shock), prolonged (eg, persistent infections such as TB), or inappropriate (eg, autoimmune diseases such as SLE).
+Fever Pyrogens (eg, LPS) induce macrophages to release IL-1 and TNF  COX activity in perivascular cells of hypothalamus • PGE2  temperature set point Acute inflammation Transient and early response to injury or infection.
+Characterized by neutrophils in tissue A , often with associated edema.
+Rapid onset (seconds to minutes) and short duration (minutes to days).
+Represents a reaction of the innate immune system (ie, less specific response than chronic inflammation).
+STIMuLI Infections, trauma, necrosis, foreign bodies.
+extravasation
+
+GlyCAM-1, CD34
+
+L-selectin CD11/18 integrins  (LFA-1, Mac-1) VLA-4 integrin
+
+Chronic inflammation Prolonged inflammation characterized by mononuclear infiltration (macrophages, lymphocytes, plasma cells), which leads to simultaneous tissue destruction and repair (including angiogenesis and fibrosis).
+May be preceded by acute inflammation.
+STIMuLI Persistent infections (eg, TB, T pallidum, certain fungi and viruses)  type IV hypersensitivity, autoimmune diseases, prolonged exposure to toxic agents (eg, silica) and foreign material.
+MeDIATOrS Macrophages are the dominant cells.
+Interaction of macrophages and T lymphocytes  chronic inflammation.
+OuTCOMeS Scarring, amyloidosis, and neoplastic transformation (eg, chronic HCV infection  chronic inflammation  hepatocellular carcinoma; Helicobacter pylori infection  chronic gastritis • gastric adenocarcinoma).
+FGF Stimulates angiogenesis TGF-β Angiogenesis, fibrosis
+
+EGF Stimulates cell growth via tyrosine kinases (eg, EGFR/ErbB1)
+
+HISTOLOGY Focus of epithelioid cells (activated macrophages with abundant pink cytoplasm) surrounded by lymphocytes and multinucleated giant cells (formed by fusion of several activated macrophages).
+Two types: Caseating: associated with Central necrosis.
+Seen with infectious etiologies (eg, TB, fungal).
+Noncaseating A : no central necrosis.
+Seen with autoimmune diseases (eg, sarcoidosis, Crohn disease).
+APCs  present antigens to CD4+ Th cells and secrete IL-12 • CD4+ Th cells differentiate into Th1 cells Th1 secretes  IFN-γ • macrophage activation
+
+Macrophages  cytokine secretion (eg, TNF)  formation of epithelioid macrophages and giant cells.
+Anti-TNF therapy can cause sequestering granulomas to break down • disseminated disease.
+Always test for latent TB before starting anti-TNF therapy.
+Associated with hypercalcemia due to  1α-hydroxylase activity in activated macrophages, resulting in  vitamin D activity.
+Bacterial: Mycobacteria (tuberculosis, leprosy), Bartonella henselae (cat scratch disease; stellate necrotizing granulomas), Listeria monocytogenes (granulomatosis infantiseptica), Treponema pallidum (3° syphilis)
+
+Fungal: endemic mycoses (eg, histoplasmosis)
+
+Parasitic: schistosomiasis Immune-mediated: sarcoidosis, Crohn disease, 1° biliary cholangitis, subacute (de Quervain/ granulomatous) thyroiditis
+
+Vasculitis: granulomatosis with polyangiitis (Wegener), eosinophilic granulomatosis with polyangiitis (Churg-Strauss), giant cell (temporal) arteritis, Takayasu arteritis
+
+Foreign bodies: berylliosis, talcosis, hypersensitivity pneumonitis
+
+Scar formation Occurs when repair cannot be accomplished by cell regeneration alone.
+Nonregenerated cells (2° to severe acute or chronic injury) are replaced by connective tissue.
+70–80% of tensile strength regained at 3 months; little tensile strength regained thereafter.
+Associated with excess TGF-β.
+Normal cells Normal cells with basal  apical polarity.
+See cervical example A , which shows normal cells and spectrum of dysplasia, as discussed below.
+Examples: α-blockers ( risk of hypotension)
+
+Anticholinergics, antidepressants, antihistamines, opioids ( risk of delirium, sedation, falls, constipation, urinary retention)
+
+Benzodiazepines ( risk of delirium, sedation, falls)
+
+NSAIDs ( risk of GI bleeding, especially with concomitant anticoagulation)
+
+PPIs ( risk of C difficile infection)
+
+AChE inhibitors, organophosphates Atropine > pralidoxime
+
+Antimuscarinic, anticholinergic agents Physostigmine (crosses BBB), control hyperthermia
+
+Arsenic Dimercaprol, succimer β-blockers Atropine, glucagon, saline
+
+Iron (Fe) Deferoxamine, deferasirox, deferiprone
+
+Salicylates NaHCO3 (alkalinize urine), dialysis
+
+Warfarin Vitamin K (delayed effect), PCC (prothrombin complex concentrate)/FFP (immediate effect)
+
+Anticholinergics (eg, atropine, TCAs, Sympatholytics (eg, α2-agonists) tropicamide, scopolamine, antihistamines)
+
+Drugs of abuse (eg, amphetamines, cocaine, Drugs of abuse (eg, heroin/opioids) LSD), meperidine
+
+Sympathomimetics Parasympathomimetics (eg, pilocarpine), organophosphates
+
+Sulfa drugs Sulfonamide antibiotics, Sulfasalazine, Scary Sulfa Pharm FACTS Probenecid, Furosemide, Acetazolamide, Celecoxib, Thiazides, Sulfonylureas.
+Patients with sulfa allergies may develop fever, urinary tract infection, Stevens-Johnson syndrome, hemolytic anemia, thrombocytopenia, agranulocytosis, acute interstitial nephritis, and urticaria (hives).
+Patient harm can occur despite multiple safeguards when “the holes in the cheese line up.”
+
+Types of medical May involve patient identification, diagnosis, monitoring, nosocomial infection, medications, errors procedures, devices, documentation, handoffs.
+Medical errors should be disclosed to patients, independent of immediate outcome (harmful or not).
+“Symptoms, then, are in reality nothing but the cry from suffering organs.” “Man is an intelligence in servitude to his organs.” “When every part of the machine is correctly adjusted and in perfect harmony, health will hold dominion over the human organism by laws as natural and immutable as the laws of gravity.” —Andrew T.
+Capillary fluid Starling forces determine fluid movement through capillary membranes: exchange • Pc = capillary hydrostatic pressure—pushes fluid out of capillary πi = interstitial fluid colloid osmotic pressure—pulls fluid out of capillary Jv = net fluid flow = Kf [(Pc − Pi) −σ(πc −πi)] Kf = capillary permeability to fluid σ= reflection coefficient (measure of capillary permeability to protein) Edema—excess fluid outflow into interstitium commonly caused by: •  capillary pressure ( Pc; eg, HF) •  capillary permeability ( Kf; eg, toxins, infections, burns) •  interstitial fluid colloid osmotic pressure (• πi; eg, lymphatic blockage) •  plasma proteins (• πc; eg, nephrotic syndrome, liver failure, protein malnutrition)
+
+D-transposition of great vessels leaves LV (posterior)  separation of systemic
+
+Pulmonary and pulmonary circulations.
+PROGRESSION Inflammation important in pathogenesis: endothelial cell dysfunction  macrophage and LDL accumulation  foam cell formation  fatty streaks  smooth muscle cell migration (involves PDGF and FGF), proliferation, and extracellular matrix deposition  fibrous plaque  complex atheromas A  calcification (calcium content correlates with risk of complications).
+Symptoms: fever (most common), new murmur, Roth spots (round white spots on retina surrounded by hemorrhage B ), Osler nodes (Ouchy raised lesions on finger or toe pads C due to immune complex deposition), Janeway lesions (small, painless, erythematous lesions on palm or sole) D , splinter hemorrhages E on nail bed.
+Causes include idiopathic (most common; presumed viral), confirmed infection (eg, coxsackievirus B), neoplasia, autoimmune (eg, SLE, rheumatoid arthritis), uremia, cardiovascular (acute STEMI or Dressler syndrome), radiation therapy.
+Treatment: NSAIDs, colchicine, glucocorticoids, dialysis (uremia).
+Parasitic (eg, Trypanosoma cruzi, Toxoplasma gondii)
+
+Bacterial (eg, Borrelia burgdorferi, Mycoplasma pneumoniae, Corynebacterium diphtheriae)
+
+Toxins (eg, carbon monoxide, black widow venom)
+
+Drugs (eg, doxorubicin, cocaine)
+
+Autoimmune (eg, Kawasaki disease, sarcoidosis, SLE, polymyositis/dermatomyositis)
+
+Complications include sudden death, arrhythmias, heart block, dilated cardiomyopathy, HF, mural thrombus with systemic emboli.
+Thyroid storm Uncommon but serious complication that occurs when hyperthyroidism is incompletely treated/ untreated and then significantly worsens in the setting of acute stress such as infection, trauma, surgery.
+Presents with agitation, delirium, fever, diarrhea, coma, and tachyarrhythmia (cause of death).
+May see  LFTs.
+Treat with the 4 P’s: β-blockers (eg, Propranolol), Propylthiouracil, corticosteroids (eg, Prednisolone), Potassium iodide (Lugol iodine).
+Iodide load  T4 synthesis  Wolff-Chaikoff effect.
+(vitamin D defciency, ˜ Ca2+ intake, (hyperplasia, adenoma, chronic kidney disease) carcinoma) 1° hypoparathyroidism PTH-independent (surgical resection, hypercalcemia autoimmune) (excess Ca2+ intake, cancer, ° vitamin D)
+
+Due to injury to parathyroid glands or their blood supply (usually during surgery), autoimmune destruction, or DiGeorge syndrome.
+Findings: tetany, hypocalcemia, hyperphosphatemia.
+Insulin noncompliance or  requirements from  stress (eg, infection)  excess fat breakdown and • ketogenesis from  free fatty acids • ketone bodies (β-hydroxybutyrate > acetoacetate).
+Gastrin G cells (antrum of stomach, duodenum) in chronic atrophic gastritis (eg, H pylori)
+
+Intrinsic factor Parietal cells Vitamin B12–binding Autoimmune destruction (stomach A ) protein (required for B12 of parietal cells  chronic uptake in terminal ileum) gastritis and pernicious anemia.
+Iron Absorbed as Fe2+ in duodenum Iron Fist, Bro
+
+Clinically relevant in patients with small bowel disease or after resection (eg, vitamin B12
+
+Vitamin B Absorbed in terminal ileum along with bile salts, requires intrinsic factor
+
+Think of IgA, the Intra-gut Antibody
+
+Unencapsulated lymphoid tissue A found in lamina propria and submucosa of ileum.
+Contain specialized M cells that sample and present antigens to immune cells.
+IgA receives protective secretory component and is then transported across the epithelium to the gut to deal with intraluminal antigen.
+Molecular Chromosomal instability pathway: mutations in APC cause FAP and most sporadic cases of CRC pathogenesis of via adenoma-carcinoma sequence; (firing order of events is “AK-53”).
+colorectal cancer Microsatellite instability pathway: mutations or methylation of mismatch repair genes (eg, MLH1) cause Lynch syndrome and some sporadic CRC (via serrated polyp pathway).
+Overexpression of COX-2 has been linked to colorectal cancer, NSAIDs may be chemopreventive.
+Etiologies include alcohol, nonalcoholic steatohepatitis, chronic viral hepatitis, autoimmune hepatitis, biliary disease, genetic/metabolic disorders.
+Portal hypertension— pressure in portal venous system.
+Associated with viral infection (especially VZV and influenza) that has been treated with aspirin.
+Aspirin metabolites • β-oxidation by reversible inhibition of mitochondrial enzymes.
+Salicylates aren’t a ray (Reye) of sunSHINE for kids: Steatosis of liver/hepatocytes Hypoglycemia/Hepatomegaly Infection (VZV, influenza) Not awake (coma) Encephalopathy
+
+Alcoholic cirrhosis Final and usually irreversible form.
+Associated with HBV (+/− cirrhosis) and all other causes of cirrhosis (including HCV, alcoholic and nonalcoholic fatty liver disease, autoimmune disease, hemochromatosis, Wilson disease, α1-antitrypsin deficiency) and specific carcinogens (eg, aflatoxin from Aspergillus).
+May lead to Budd-Chiari syndrome.
+Findings: jaundice, tender hepatomegaly, ascites, polycythemia, anorexia.
+Spreads hematogenously.
+Diagnosis: • α-fetoprotein; ultrasound or contrast CT/MRI
+
+B , biopsy.
+Autoimmune reaction Classically in middle-aged Anti-mitochondrial antibody ⊕, infiltrate women.
+ IgM.
+Associated with other +/–  granulomas autoimmune conditions of lobular bile (eg, Hashimoto thyroiditis, ducts.
+rheumatoid arthritis, celiac disease).
+Treatment: ursodiol.
+age, obesity, genetics, biliary tract infection 2 types of stones:
+
+Cholesterol stones (radiolucent with 10–20% opaque due to calcifications)—80% of stones.
+Pigment stones A (black = radiopaque, Ca2+ bilirubinate, hemolysis; brown = radiolucent, infection).
+Associated with Crohn disease, chronic hemolysis, alcoholic cirrhosis, advanced age, biliary infections, total parenteral nutrition (TPN).
+Risk factors (4 F’s): 1.
+2.
+3.
+4.
+Most common complication is cholecystitis; can also cause acute pancreatitis, ascending cholangitis.
+Calculous cholecystitis—most common type; due to gallstone impaction in the cystic duct resulting in inflammation and gallbladder wall thickening (arrows in B ); can produce 2° infection.
+Acalculous cholecystitis—due to gallbladder stasis, hypoperfusion, or infection (CMV); seen in critically ill patients.
+Murphy sign: inspiratory arrest on RUQ palpation due to pain.
+Pain may radiate to right shoulder (due to irritation of phrenic nerve).
+Ascending cholangitis Infection of biliary tree usually due to obstruction that leads to stasis/bacterial overgrowth.
+Charcot triad of cholangitis includes jaundice, fever, RUQ pain.
+Reynolds pentad is Charcot triad plus altered mental status and shock (hypotension).
+Causes: Idiopathic, Gallstones, Ethanol, Trauma, Steroids, Mumps, Autoimmune disease, Scorpion sting, Hypercalcemia/Hypertriglyceridemia (> 1000 mg/dL), ERCP, Drugs (eg, sulfa drugs, NRTIs, protease inhibitors).
+I GET SMASHED.
+Diagnosis by 2 of 3 criteria: acute epigastric pain often radiating to the back,  serum amylase or lipase (more specific) to 3× upper limit of normal, or characteristic imaging findings.
+Complications: pseudocyst B (lined by granulation tissue, not epithelium), abscess, necrosis, hemorrhage, infection, organ failure (ALI/ARDS, shock, renal failure), hypocalcemia (precipitation of Ca2+ soaps).
+aDVerse eFFeCts  risk of C difficile infection, pneumonia, acute interstitial nephritis.
+Vitamin B12 malabsorption;  serum Mg2+ and • Ca2+ absorption (potentially leading to increased fracture risk in elderly).
+Numbers Hypersegmented neutrophils (nucleus has 6+  in bacterial infections.
+Phagocytic.
+lobes) are seen in vitamin B / folate deficiency.
+A 12 Multilobed nucleus A .
+Specific granules A left shift with  band cells (immature contain leukocyte alkaline phosphatase neutrophils) reflects states of  myeloid (LAP), collagenase, lysozyme, and proliferation (eg, bacterial infections, CML).
+lactoferrin.
+Can function as antigen-presenting cell via MHC II.
+Important cellular component of granulomas (eg, TB, sarcoidosis).
+Macro = large; phage = eater.
+Dendritic cells Highly phagocytic antigen-presenting cells (APCs) A .
+Function as link between innate and adaptive immune systems.
+Express MHC class II and Fc receptors on surface.
+Defend against helminthic infections (major basic protein).
+Bilobate nucleus.
+Packed with large eosinophilic granules of uniform size
+
+A .
+Highly phagocytic for antigen-antibody complexes.
+Causes of eosinophilia = PACCMAN: Parasites Asthma Eosinophilic granulomatosis with polyangiitis (Churg-Strauss syndrome) Chronic adrenal insufficiency Myeloproliferative disorders Allergic processes Neoplasia (eg, Hodgkin lymphoma)
+
+Lymphocytes Refer to B cells, T cells, and NK cells.
+B cells and T cells mediate adaptive immunity.
+NK cells are part of the innate immune response.
+Round, densely staining nucleus with small amount of pale cytoplasm
+
+A .
+Natural killer cells Important in innate immunity, especially against intracellular pathogens.
+Larger than B and T cells, with distinctive cytoplasmic lytic granules (containing perforin and granzymes) that, when released, act on target cells to induce apoptosis.
+Distinguish between healthy and infected cells by identifying cell surface proteins (induced by stress, malignant transformation, or microbial infections).
+Mediate humoral immune response.
+When antigen is encountered, B cells differentiate into plasma cells (which produce antibodies) and memory cells.
+Can function as an APC.
+Mediate cellular immune response.
+Most circulating lymphocytes are T cells (80%).
+T = Thymus.
+CD4+ helper T cells are the primary target of HIV.
+Rule of 8: MHC II × CD4 = 8; MHC I × CD8 = 8.
+Plasma cells Produce large amounts of antibody specific to Multiple myeloma is a plasma cell dyscrasia.
+a particular antigen.
+“Clock-face” chromatin distribution and eccentric nucleus, abundant
+
+RER, and well-developed Golgi apparatus (arrows in A ).
+Liver disease, ESRD, pyruvate Smaller and more uniform (“burr cells”) kinase deficiency projections than acanthocytes
+
+Bone marrow infiltration (eg, RBC “sheds a tear” because it’s (“teardrop cells”) myelofibrosis) mechanically squeezed out of its home in the bone marrow
+
+MAHAs (eg, DIC, TTP/HUS, Fragmented RBCs (eg, “helmet” cells) HELLP syndrome), mechanical hemolysis (eg, heart valve prosthesis)
+
+G6PD deficiency Due to removal of Heinz bodies by cells”) splenic macrophages
+
+Hereditary elliptocytosis Caused by mutation in genes encoding RBC membrane proteins (eg, spectrin)
+
+Hereditary spherocytosis, Small, spherical cells without autoimmune hemolytic anemia central pallor
+
+HbC disease, Asplenia,  “HALT,” said the hunter to his Liver disease, Thalassemia target
+
+Sickle cell anemia Sickling occurs with low O2 conditions (eg, high altitude, acidosis)
+
+Sideroblastic anemias (eg, lead Perinuclear mitochondria with (eg, in ringed poisoning, myelodysplastic excess iron (forming ring in sideroblasts) syndromes, alcoholism) ringed sideroblasts) Require Prussian blue stain to be visualized
+
+Functional hyposplenia (eg, sickle Basophilic nuclear remnants (do cell disease), asplenia not contain iron) Usually removed by splenic macrophages
+
+Sideroblastic anemias, thalassemias Basophilic ribosomal precipitates (do not contain iron)
+
+G6PD deficiency Denatured and precipitated hemoglobin (contain iron) Phagocytic removal of Heinz bodies  bite cells Requires supravital stain (eg, crystal violet) to be visualized
+
+Reticulocyte index Also called corrected reticulocyte count.
+Used to correct falsely elevated reticulocyte count in anemia.
+aEvolutionary reasoning—pathogens use circulating iron to thrive.
+The body has adapted a system in which iron is stored within the cells of the body and prevents pathogens from acquiring circulating iron.
+Macrocytic anemias MCV > 100 fL.
+Associated with conditions such as chronic infections, neoplastic disorders, chronic kidney disease, and autoimmune diseases (eg, SLE, rheumatoid arthritis).
+ iron,  TIBC,  ferritin.
+Normocytic, but can become microcytic.
+Aplastic anemia Caused by failure or destruction of hematopoietic stem cells due to: • Radiation and drugs (eg, benzene, chloramphenicol, alkylating agents, antimetabolites)
+
+Viral agents (eg, EBV, HIV, hepatitis viruses)
+
+Idiopathic (immune mediated, 1° stem cell defect); may follow acute hepatitis  reticulocyte count, • EPO.
+Pancytopenia characterized by anemia, leukopenia, and thrombocytopenia (not to be confused with aplastic crisis, which causes anemia only).
+Symptoms: fatigue, malaise, pallor, purpura, mucosal bleeding, petechiae, infection.
+Pathogenesis: low O2, high altitude, or acidosis precipitates sickling (deoxygenated HbS polymerizes)  anemia, vaso-occlusive disease.
+Newborns are initially asymptomatic because of  HbF and  HbS.
+Heterozygotes (sickle cell trait) have resistance to malaria.
+8% of African Americans carry an HbS allele.
+Sickle cells are crescent-shaped RBCs A .
+“Crew cut” on skull x-ray due to marrow expansion from  erythropoiesis (also seen in thalassemias).
+Complications in sickle cell disease:
+
+Aplastic crisis (transient arrest of erythropoiesis due to parvovirus B19).
+Autosplenectomy (Howell-Jolly bodies)  risk of infection by encapsulated organisms (eg, S pneumoniae).
+Splenic infarct/sequestration crisis.
+Salmonella osteomyelitis.
+Seen in CLL, Mycoplasma pneumoniae infections, infectious Mononucleosis.
+Direct Coombs test—anti-Ig antibody (Coombs reagent) added to patient’s RBCs.
+RBCs agglutinate if RBCs are coated with Ig.
+For comparison, Indirect Coombs test—normal RBCs added to patient’s serum.
+If serum has anti-RBC surface Ig, RBCs agglutinate when Coombs reagent added.
+In contrast, corticosteroids sequester eosinophils in lymph nodes and cause apoptosis of lymphocytes.
+Usually seen with neutrophilia in the acute response to infection or inflammation.
+Called leukoerythroblastic reaction when left shift is seen with immature RBCs.
+Occurs with severe response (eg, fibrosis, tumor taking up space in marrow).
+Hereditary thrombosis syndromes leading to hypercoagulability
+
+Blood transfusion risks include infection transmission (low), transfusion reactions, iron overload (may lead to 2° hemochromatosis), hypocalcemia (citrate is a Ca2+ chelator), and hyperkalemia (RBCs may lyse in old blood units).
+May be associated with autoimmune diseases and viral infections (eg, HIV, EBV, HTLV).
+Complications:  infection risk, 1° amyloidosis (AL).
+Overproduction of IgM (macroglobulinemia because IgM is the largest Ig).
+Clinical features:
+
+Hyperviscosity syndrome:
+
+Retinal hemorrhages Bone marrow analysis shows  >10% small lymphocytes with IgM-containing vacuoles (lymphoplasmacytic lymphoma).
+Complication: thrombosis.
+syndromes hematopoiesis  defects in cell maturation with bilobed (“duet”) nuclei A .
+Leukemias Unregulated growth and differentiation of WBCs in bone marrow  marrow failure  anemia ( RBCs), infections ( mature WBCs), and hemorrhage ( platelets).
+Can be inherited or 2° to strong immunologic activation (eg, after EBV infection, malignancy).
+Antibody-heparin-PF4 complex activates platelets • thrombosis and thrombocytopenia.
+Highest risk with unfractionated heparin.
+Abciximab is made from monoclonal antibody Fab fragments.
+mechanISm Monoclonal antibody against VEGF.
+mechanISm Monoclonal antibody against CD20, which is found on most B-cell neoplasms.
+Both  risk of thromboembolic events (eg, DVT, PE) and “hot flashes.” mechanISm Monoclonal antibody against HER-2 (c-erbB2), a tyrosine kinase receptor.
+Helps kill cancer cells that overexpress HER-2 through inhibition of HER-2 initiated cellular signaling and antibody-dependent cytotoxicity.
+Treatment: bisphosphonates, teriparatide, SERMs, rarely calcitonin; denosumab (monoclonal antibody against RANKL).
+Branch of obturator artery
+
+MUSCULOSKELETAL, SKIN, AND CONNECTIVE TISSUE ` pathology SECTION III 464
+
+MUSCULOSKELETAL, SKIN, AND CONNECTIVE TISSUE ` pathology SECTION III 465
+
+Anaplastic small blue cells of neuroectodermal origin (resemble lymphocytes)
+
+F .
+Lupus nephritis (glomerular deposition of DNA-anti-DNA immune complexes) can be nephritic or nephrotic (causing hematuria or proteinuria).
+Most common and severe type is diffuse proliferative.
+Common causes of death in SLE: Renal disease (most common), Infections, Cardiovascular disease (accelerated CAD).
+1° or 2° autoimmune disorder (most commonly in SLE).
+Triad of autoimmunity, noninflammatory vasculopathy, and collagen deposition with fibrosis.
+Associated with anti-Scl-70 antibody (anti-DNA topoisomerase-I antibody) and anti-RNA polymerase III.
+Also with CREST syndrome: Calcinosis cutis C , anti-Centromere antibody, Raynaud phenomenon, Esophageal dysmotility, Sclerodactyly, and Telangiectasia.
+More benign clinical course.
+MUSCULOSKELETAL, SKIN, AND CONNECTIVE TISSUE ` dERmatology SECTION III 479
+
+Cellulitis Acute, painful, spreading infection of deeper dermis and subcutaneous tissues.
+Usually from S pyogenes or S aureus.
+Often starts with a break in skin from trauma or another infection D .
+Varicella zoster virus Causes varicella (chickenpox) and zoster (shingles).
+Varicella presents with multiple crops of lesions in various stages from vesicles to crusts.
+Zoster is a reactivation of the virus in dermatomal distribution (unless it is disseminated).
+Hairy leukoplakia Irregular, white, painless plaques on lateral tongue that cannot be scraped off
+
+J .
+EBV mediated.
+Occurs in HIV-positive patients, organ transplant recipients.
+Contrast with thrush (scrapable) and leukoplakia (precancerous).
+Used instead of aspirin to avoid Reye syndrome in children with viral infection.
+Risk of Reye syndrome in children treated with aspirin for viral infection.
+Infliximab, adalimumab, certolizumab, golimumab
+
+Anti-TNF-α monoclonal antibody.
+Rheumatoid arthritis, psoriasis, ankylosing spondylitis
+
+Inflammatory bowel disease, rheumatoid arthritis, ankylosing spondylitis, psoriasis Predisposition to infection, including reactivation of latent TB, since TNF is important in granuloma formation and stabilization.
+Can also lead to drug-induced lupus.
+Multiple sclerosis Autoimmune inflammation and demyelination of CNS (brain and spinal cord) with subsequent axonal damage.
+Progressive multifocal Demyelination of CNS B due to destruction of oligodendrocytes (2° to reactivation of latent leukoencephalopathy JC virus infection).
+Seen in 2–4% of patients with AIDS.
+Rapidly progressive, usually fatal.
+Predominantly involves parietal and occipital areas; visual symptoms are common.
+ risk associated with natalizumab.
+Other disorders Krabbe disease, metachromatic leukodystrophy, adrenoleukodystrophy.
+Most common subtype of Guillain-Barré syndrome.
+Autoimmune condition that destroys Schwann cells via inflammation and demyelination of motor fibers, sensory fibers, peripheral nerves (including CN III-XII).
+Likely facilitated by molecular mimicry and triggered by inoculations or stress.
+Despite association with infections (eg, Campylobacter jejuni, viruses [eg, Zika]), no definitive causal link to any pathogen.
+Infection causes destruction of cells in anterior horn of spinal cord (LMN death).
+Signs of infection: malaise, headache, fever, nausea, etc.
+Acquired risk factors:  age, smoking, excessive alcohol use, excessive sunlight, prolonged corticosteroid use, diabetes mellitus, trauma, infection.
+Congenital risk factors: classic galactosemia, galactokinase deficiency, trisomies (13, 18, 21), TORCH infections (eg, rubella), Marfan syndrome, Alport syndrome, myotonic dystrophy, neurofibromatosis 2.
+Iris Lens Suspended from ciliary body by zonule fbers.
+Muscular fbers and position.
+2° to pituitary tumor mass effect, carotid-cavernous fistula, or cavernous sinus thrombosis related to infection.
+Common causes of loss of orientation: alcohol, drugs, fluid/electrolyte imbalance, head trauma, hypoglycemia, infection, nutritional deficiencies, hypoxia.
+Depersonalization/ Persistent feelings of detachment or estrangement from one’s own body, thoughts, perceptions, derealization and actions (depersonalization) or one’s environment (derealization).
+Intact reality testing (vs disorder psychosis).
+Delirium “Waxing and waning” level of consciousness with acute onset,  attention span,  level of arousal.
+Characterized by disorganized thinking, hallucinations (often visual), misperceptions (eg, illusions), disturbance in sleep-wake cycle, cognitive dysfunction, agitation.
+Reversible.
+Usually 2° to other identifiable illness (eg, CNS disease, infection, trauma, substance abuse/ withdrawal, metabolic/electrolyte disturbances, hemorrhage, urinary/fecal retention), or medications (eg, anticholinergics), especially in the elderly.
+Most common presentation of altered mental status in inpatient setting, especially in the ICU or during prolonged hospital stays.
+EEG may show diffuse background rhythm slowing.
+Delirium = changes in sensorium.
+Treatment: identification and management of underlying condition.
+Associated with hydronephrosis (eg, ureteropelvic junction obstruction), renal stones, infection,  risk of renal cancer.
+Higher incidence in chromosomal aneuploidy (eg, Turner syndrome, trisomies 13, 18, 21).
+*Components of glomerular fltration barrier.
+acidosis
+
+Distal renal Inability of > 5.5 • Amphotericin B toxicity,  risk for calcium tubular acidosis α-intercalated cells to analgesic nephropathy, phosphate kidney (type 1) secrete H+  no new congenital anomalies stones (due to  urine
+
+HCO3 is generated (obstruction) of urinary pH and  bone • metabolic acidosis tract, autoimmune turnover related to diseases (eg, SLE) buffering)
+
+Defect in PCT > 5.5 when
+
+HCO3 reabsorption resorptive  excretion of threshold
+
+Urine can be acidified by exceeded; α-intercalated cells in < 5.5 when collecting duct, but not HCO3 enough to overcome depleted • Fanconi syndrome,  risk for multiple myeloma, hypophosphatemic carbonic anhydrase rickets (in Fanconi inhibitors syndrome) (eg, diabetic hyporeninism, ACE inhibitors, ARBs, NSAIDs, heparin, cyclosporine, adrenal insufficiency) or aldosterone resistance (eg, K+-sparing diuretics, nephropathy due to obstruction, TMP-SMX)
+
+Casts in urine Presence of casts indicates that hematuria/pyuria is of glomerular or renal tubular origin.
+Nomenclature of glomerular disorders Glomerular diseases  GBM damage  loss of RBCs into urine • hematuria Hematuria, RBC casts in urine  oliguria, azotemia, release, HTN
+
+Proteinuria often in the subnephrotic range (< 3.5 g/ day) but in severe cases may be in nephrotic range
+
+Massive proteinuria (> 3.5 g/ day) with hypoalbuminemia, edema
+
+Frothy urine with fatty casts
+
+Associated with hypercoagulable state due to antithrombin III loss in urine and  risk of infection (loss of IgGs in urine and soft tissue compromise by edema) May be 1° (eg, direct podocyte damage) or 2° (podocyte damage from systemic process):
+
+Kidney Can lead to severe complications such as hydronephrosis, pyelonephritis, and acute kidney injury.
+Obstructed stones stone presents with unilateral flank tenderness, colicky pain radiating to groin, hematuria.
+Treat and prevent by encouraging fluid intake.
+Calcium Calcium Radiopaque Radiopaque Shaped like oxalate: envelope
+
+Calcium Radiopaque Radiopaque Wedge-phosphate: shaped • pH prism Calcium stones most common (80%); calcium oxalate more common than calcium phosphate stones.
+Can result from ethylene glycol (antifreeze) ingestion, vitamin C abuse, hypocitraturia (associated with  urine pH), malabsorption (eg, Crohn disease).
+Treatment: thiazides, citrate, low-sodium diet.
+Treatment: low-sodium diet, thiazides.
+B Account for 15% of stones.
+Caused by infection magnesium with urease ⊕ bugs (eg, Proteus mirabilis, phosphate Staphylococcus saprophyticus, Klebsiella) (struvite) that hydrolyze urea to ammonia  urine alkalinization.
+Commonly form staghorn calculi
+
+C .
+Treatment: eradication of underlying infection, surgical removal of stone.
+D About 5% of all stones.
+Risk factors:  urine visible or rosettes volume, arid climates, acidic pH.
+Strong association with hyperuricemia (eg, gout).
+Often seen in diseases with  cell turnover (eg, leukemia).
+Treatment: alkalinization of urine, allopurinol.
+opaque radiopaque which Cystine-reabsorbing PCT transporter loses function, causing cystinuria.
+Transporter defect also results in poor reabsorption of Ornithine, Lysine, Arginine (COLA).
+Cystine is poorly soluble, thus stones form in urine.
+Usually begins in childhood.
+Can form staghorn calculi.
+Sodium cyanide nitroprusside test ⊕.
+“SIXtine” stones have SIX sides.
+Treatment: low sodium diet, alkalinization of urine, chelating agents (eg, penicillamine) if refractory.
+Less commonly may be 2° to other processes such as systemic infections (eg, Mycoplasma) or autoimmune diseases (eg, Sjögren syndrome, SLE, sarcoidosis).
+May be triggered Acute pyelonephritis, Analgesics (NSAIDs), by recent infection or immune stimulus.
+Diabetes mellitus (SAAD papa with papillary necrosis).
+Failure of urachus to involute can lead to anomalies that may increase risk of infection and/or malignancy (eg, adenocarcinoma) if not treated.
+Contains maternal immunoglobulins (conferring passive immunity; mostly IgA), macrophages, lymphocytes.
+Breast milk reduces infant infections and is associated with  risk for child to develop asthma, allergies, diabetes mellitus, and obesity.
+Koilocytes A are pathognomonic of HPV infection.
+May progress slowly to invasive carcinoma if left untreated.
+Pathogenesis includes  leptin (due to  fat) and  cortisol (stress, excessive exercise).
+Chronic prostatitis—either bacterial or nonbacterial (eg, 2° to previous infection, nerve problems, chemical irritation).
+ free prostate-specific antigen (PSA).
+Risk of PID with insertion (contraindicated in active pelvic infection).
+Alveolar macrophages clear debris and participate in immune response.
+Most common acute cause is viral URI; may lead to superimposed bacterial infection, most commonly H influenzae, S pneumoniae, M catarrhalis.
+Paranasal sinus infections may extend to the orbits, cavernous sinus, and brain, causing complications (eg, orbital cellulitis, cavernous sinus syndrome, meningitis).
+Head and neck cancer Mostly squamous cell carcinoma.
+Risk factors include tobacco, alcohol, HPV-16 (oropharyngeal), EBV (nasopharyngeal).
+Field cancerization: carcinogen damages wide mucosal area • multiple tumors that develop independently after exposure.
+Commonly due to postoperative complications of cardiothoracic procedures (≤ 14 days), esophageal perforation, or contiguous spread of odontogenic/retropharyngeal infection.
+Chronic mediastinitis—also known as fibrosing mediastinitis; due to  proliferation of connective tissue in mediastinum.
+TYPE PRESENTATION PAThOlOgY OThER Bronchiectasis Findings: purulent sputum, recurrent infections (most often P aeruginosa), hemoptysis, digital clubbing.
+Chronic necrotizing infection of bronchi or obstruction permanently dilated airways.
+Granulomatosis with polyangiitis (Wegener)
+
+Drug toxicity (eg, bleomycin, busulfan, amiodarone, methotrexate)
+
+Hypersensitivity pneumonitis—mixed type III/IV hypersensitivity reaction to environmental antigen.
+Causes dyspnea, cough, chest tightness, fever, headache.
+Often seen in farmers and those exposed to birds.
+Sarcoidosis Characterized by immune-mediated, widespread noncaseating granulomas A , elevated serum ACE levels, and elevated CD4/CD8 ratio in bronchoalveolar lavage fluid.
+More common in African-American females.
+Due to malignancy, inflammation/infection (eg, pneumonia, collagen vascular disease), trauma (occurs in states of  vascular permeability).
+Must be drained due to risk of infection.
+Gout, intellectual disability, self-mutilating behavior in a Lesch-Nyhan syndrome (HGPRT deficiency, X-linked 37 boy recessive)
+
+Arachnodactyly, lens dislocation (upward and temporal), Marfan syndrome (fibrillin defect) 52 aortic dissection, hyperflexible joints
+
+Calf pseudohypertrophy Muscular dystrophy (most commonly Duchenne, due to 61 X-linked recessive frameshift mutation of dystrophin gene)
+
+Child uses arms to stand up from squat Duchenne muscular dystrophy (Gowers sign) 61
+
+Slow, progressive muscle weakness in boys Becker muscular dystrophy (X-linked non-frameshift 61 deletions in dystrophin; less severe than Duchenne)
+
+Infant with cleft lip/palate, microcephaly or Patau syndrome (trisomy 13) 63 holoprosencephaly, polydactyly, cutis aplasia
+
+Infant with microcephaly, rocker-bottom feet, clenched Edwards syndrome (trisomy 18) 63 hands, and structural heart defect
+
+Dilated cardiomyopathy, edema, alcoholism or Wet beriberi (thiamine [vitamin B1] deficiency) 66 malnutrition
+
+Dermatitis, dementia, diarrhea Pellagra (niacin [vitamin B3] deficiency) 67
+
+Swollen gums, mucosal bleeding, poor wound healing, Scurvy (vitamin C deficiency: can’t hydroxylate proline/ 69 petechiae lysine for collagen synthesis)
+
+Chronic exercise intolerance with myalgia, fatigue, McArdle disease (skeletal muscle glycogen phosphorylase 87 painful cramps, myoglobinuria deficiency)
+
+Infant with hypoglycemia, hepatomegaly Cori disease (debranching enzyme deficiency) or Von 87 Gierke disease (glucose-6-phosphatase deficiency, more severe)
+
+Myopathy (infantile hypertrophic cardiomyopathy), Pompe disease (lysosomal α-1,4-glucosidase deficiency) 88 (sphingomyelin accumulation), central retinal artery occlusion
+
+Hepatosplenomegaly, pancytopenia, osteoporosis, Gaucher disease (glucocerebrosidase [β-glucosidase] avascular necrosis of femoral head, bone crises deficiency)
+
+Male child, recurrent infections, no mature B cells Bruton disease (X-linked agammaglobulinemia)
+
+Recurrent cold (noninflamed) abscesses, eczema, high Hyper-IgE syndrome (Job syndrome: neutrophil 116 serum IgE,  eosinophils chemotaxis abnormality) “Strawberry tongue” Scarlet fever 136, Kawasaki disease 314
+
+Abdominal pain, diarrhea, leukocytosis, recent antibiotic Clostridium difficile infection
+
+Back pain, fever, night sweats Pott disease (vertebral TB)
+
+Adrenal hemorrhage, hypotension, DIC Waterhouse-Friderichsen syndrome (meningococcemia) 142, 349
+
+Large rash with bull’s-eye appearance Erythema migrans from Ixodes tick bite (Lyme disease: 146 Borrelia)
+
+Ulcerated genital lesion Nonpainful, indurated: chancre (1° syphilis, Treponema 147, pallidum) 184 Painful, with exudate: chancroid (Haemophilus ducreyi)
+
+Smooth, moist, painless, wart-like white lesions on Condylomata lata (2° syphilis) 147 genitals
+
+Fever, chills, headache, myalgia following antibiotic Jarisch-Herxheimer reaction (rapid lysis of spirochetes 148 treatment for syphilis results in endotoxin-like release)
+
+Dog or cat bite resulting in infection Pasteurella multocida (cellulitis at inoculation site) 149 Rash on palms and soles Coxsackie A, 2° syphilis, Rocky Mountain spotted fever 150 Black eschar on face of patient with diabetic ketoacidosis Mucor or Rhizopus fungal infection 153
+
+Chorioretinitis, hydrocephalus, intracranial calcifications Congenital toxoplasmosis 156
+
+Child with fever later develops red rash on face that Erythema infectiosum/fifth disease (“slapped cheeks” 164 spreads to body appearance, caused by parvovirus B19)
+
+Fever, cough, conjunctivitis, coryza, diffuse rash Measles 170
+
+Small, irregular red spots on buccal/lingual mucosa with Koplik spots (measles [rubeola] virus) 170 blue-white centers
+
+Bounding pulses, wide pulse pressure, diastolic heart Aortic regurgitation 291 murmur, head bobbing
+
+Continuous “machine-like” heart murmur PDA (close with indomethacin; keep open with PGE
+
+Chest pain on exertion Angina (stable: with moderate exertion; unstable: with 304 Chest pain, pericardial effusion/friction rub, persistent Dressler syndrome (autoimmune-mediated post-MI
+
+Chest pain with ST depressions on ECG Angina (⊝ troponins) or NSTEMI (⊕ troponins) 307 fever following MI fibrinous pericarditis, 2 weeks to several months after acute episode)
+
+Painful, raised red lesions on pads of fingers/toes Osler nodes (infective endocarditis, immune complex
+
+Painless erythematous lesions on palms and soles Janeway lesions (infective endocarditis, septic emboli/ 311 microabscesses)
+
+Retinal hemorrhages with pale centers Roth spots (bacterial endocarditis)
+
+Distant heart sounds, distended neck veins, hypotension Beck triad of cardiac tamponade
+
+Cervical lymphadenopathy, desquamating rash, coronary Kawasaki disease (mucocutaneous lymph node syndrome, 314 aneurysms, red conjunctivae and tongue, hand-foot treat with IVIG and aspirin) changes
+
+Palpable purpura on buttocks/legs, joint pain, abdominal Immunoglobulin A vasculitis (Henoch-Schönlein 315 pain (child), hematuria purpura, affects skin and kidneys)
+
+Telangiectasias, recurrent epistaxis, skin discoloration, Hereditary hemorrhagic telangiectasia (Osler-Weber-316 arteriovenous malformations, GI bleeding, hematuria Rendu syndrome)
+
+Skin hyperpigmentation, hypotension, fatigue 1° adrenocortical insufficiency  ACTH, • α-MSH (eg, 349 Addison disease)
+
+Cutaneous flushing, diarrhea, bronchospasm Carcinoid syndrome (right-sided cardiac valvular lesions, 352 • 5-HIAA)
+
+Cold intolerance, weight gain, brittle hair Hypothyroidism 341
+
+Cutaneous/dermal edema due to deposition of Myxedema (caused by hypothyroidism, Graves disease 340 mucopolysaccharides in connective tissue [pretibial])
+
+No lactation postpartum, absent menstruation, cold Sheehan syndrome (postpartum hemorrhage leading to 339 intolerance pituitary infarction)
+
+Deep, labored breathing/hyperventilation Diabetic ketoacidosis (Kussmaul respirations) 347 Pancreatic, pituitary, parathyroid tumors MEN 1 (autosomal dominant) 351
+
+Thyroid tumors, pheochromocytoma, MEN 2B (autosomal dominant RET mutation) 351 ganglioneuromatosis, Marfanoid habitus
+
+Thyroid and parathyroid tumors, pheochromocytoma MEN 2A (autosomal dominant RET mutation) 351 Jaundice, palpable distended non-tender gallbladder Courvoisier sign (distal malignant obstruction of biliary 398 tree)
+
+Vomiting blood following gastroesophageal lacerations Mallory-Weiss syndrome (alcoholic and bulimic patients) 377 Dysphagia (esophageal webs), glossitis, iron deficiency Plummer-Vinson syndrome (may progress to esophageal 377 anemia squamous cell carcinoma)
+
+Enlarged, hard left supraclavicular node Virchow node (abdominal metastasis) 379
+
+Arthralgias, adenopathy, cardiac and neurological Whipple disease (Tropheryma whipplei) symptoms, diarrhea
+
+Severe RLQ pain with palpation of LLQ Rovsing sign (acute appendicitis)
+
+Severe RLQ pain with deep tenderness McBurney sign (acute appendicitis)
+
+Hamartomatous GI polyps, hyperpigmented macules on Peutz-Jeghers syndrome (inherited, benign polyposis can 387 mouth, feet, hands, genitalia cause bowel obstruction;  cancer risk, mainly GI)
+
+Multiple colon polyps, osteomas/soft tissue tumors, Gardner syndrome (subtype of FAP)
+
+Abdominal pain, ascites, hepatomegaly Budd-Chiari syndrome (posthepatic venous thrombosis) 392
+
+Hyperphagia, hypersexuality, hyperorality Klüver-Bucy syndrome (bilateral amygdala lesion)
+
+Resting tremor, athetosis, chorea Basal ganglia lesion “Worst headache of my life” Subarachnoid hemorrhage
+
+Resting tremor, rigidity, akinesia, postural instability, Parkinson disease (loss of dopaminergic neurons in
+
+Chorea, dementia, caudate degeneration Huntington disease (autosomal dominant CAG repeat 520 expansion)
+
+Nystagmus, intention tremor, scanning speech, bilateral Multiple sclerosis 523 internuclear ophthalmoplegia
+
+Café-au-lait spots, Lisch nodules (iris hamartoma), Neurofibromatosis type I 525 cutaneous neurofibromas, pheochromocytomas, optic gliomas
+
+Vascular birthmark (port-wine stain) of the face Nevus flammeus (benign, but associated with Sturge-525 Weber syndrome)
+
+Renal cell carcinoma (bilateral), hemangioblastomas, von Hippel-Lindau disease (dominant tumor suppressor 525 angiomatosis, pheochromocytoma gene mutation)
+
+Hyperreflexia, hypertonia, Babinski sign present UMN damage 529
+
+Hyporeflexia, hypotonia, atrophy, fasciculations LMN damage 529
+
+Spastic weakness, sensory loss, bowel/bladder dysfunction Spinal cord lesion 530
+
+Unilateral facial drooping involving forehead LMN facial nerve (CN VII) palsy; UMN lesions spare the 532 forehead
+
+Episodic vertigo, tinnitus, hearing loss Ménière disease 534
+
+Ptosis, miosis, anhidrosis Horner syndrome (sympathetic chain lesion) 540
+
+Conjugate horizontal gaze palsy, horizontal diplopia Internuclear ophthalmoplegia (damage to MLF; may be 543 unilateral or bilateral)
+
+Polyuria, renal tubular acidosis type II, growth failure, Fanconi syndrome (multiple combined dysfunction of the 586 electrolyte imbalances, hypophosphatemic rickets proximal convoluted tubule)
+
+Athlete with polycythemia 2° to erythropoietin injection
+
+Periorbital and/or peripheral edema, proteinuria (> 3.5g/ Nephrotic syndrome day), hypoalbuminemia, hypercholesterolemia
+
+Hereditary nephritis, sensorineural hearing loss,  Alport syndrome (mutation in collagen IV) retinopathy, lens dislocation
+
+Streak ovaries, congenital heart disease, horseshoe kidney, Turner syndrome (45,XO) 638 cystic hygroma at birth, short stature, webbed neck, lymphedema
+
+Red, itchy, swollen rash of nipple/areola Paget disease of the breast (sign of underlying neoplasm) 650
+
+Fibrous plaques in tunica albuginea of penis with Peyronie disease (connective tissue disorder) 651 abnormal curvature
+
+Hypoxemia, polycythemia, hypercapnia Chronic bronchitis (hyperplasia of mucous cells, “blue
+
+Pink complexion, dyspnea, hyperventilation Emphysema (“pink puffer,” centriacinar [smoking] or
+
+Bilateral hilar adenopathy, uveitis Sarcoidosis (noncaseating granulomas)  AFP in amniotic fluid/maternal serum Down syndrome, Edwards syndrome 63
+
+Large granules in phagocytes, immunodeficiency Chédiak-Higashi disease (congenital failure of 117 phagolysosome formation)
+
+Recurrent infections, eczema, thrombocytopenia Wiskott-Aldrich syndrome 117
+
+Optochin sensitivity Sensitive: S pneumoniae; resistant: viridans streptococci 134 (S mutans, S sanguis)
+
+Novobiocin response Sensitive: S epidermidis; resistant: S saprophyticus 134 Bacitracin response Sensitive: S pyogenes (group A); resistant: S agalactiae 134 (group B)
+
+Branching gram ⊕ rods with sulfur granules Actinomyces israelii 139
+
+Hilar lymphadenopathy, peripheral granulomatous lesion Ghon complex (1° TB: Mycobacterium bacilli) 140 in middle or lower lung lobes (can calcify)
+
+Cardiomegaly with apical atrophy Chagas disease (Trypanosoma cruzi) 158
+
+Enlarged cells with intranuclear inclusion bodies “Owl eye” appearance of CMV 165
+
+Eosinophilic globule in liver Councilman body (viral hepatitis, yellow fever), represents 168 hepatocyte undergoing apoptosis
+
+Eosinophilic inclusion bodies in cytoplasm of Negri bodies of rabies
+
+Ring-enhancing brain lesion on CT/MRI in AIDS Toxoplasma gondii, CNS lymphoma
+
+Psammoma bodies Meningiomas, papillary thyroid carcinoma, 211 mesothelioma, papillary serous carcinoma of the
+
+Sheets of medium-sized lymphoid cells with scattered Burkitt lymphoma (t[8:14] c-myc activation, associated 430 pale, tingible body–laden macrophages (“starry sky” with EBV; “starry sky” made up of malignant cells) histology) • Monoclonal gammopathy of undetermined significance (MGUS consequence of aging)
+
+Stacks of RBCs Rouleaux formation (high ESR, multiple myeloma) 423 Azurophilic peroxidase ⊕ granular inclusions in Auer rods (AML, especially the promyelocytic [M3] type) 432 granulocytes and myeloblasts “Brown” tumor of bone Hyperparathyroidism or osteitis fibrosa cystica (deposited 464 hemosiderin from hemorrhage gives brown color) “Soap bubble” in femur or tibia on x-ray Giant cell tumor of bone (generally benign) 464
+
+Raised periosteum (creating a “Codman triangle”) Aggressive bone lesion (eg, osteosarcoma, Ewing 465 sarcoma, osteomyelitis) “Onion skin” periosteal reaction Ewing sarcoma (malignant small blue cell tumor) 465 Anti-IgG antibodies Rheumatoid arthritis (systemic inflammation, joint 466 pannus, boutonniere and swan neck deformities)
+
+Rhomboid crystals, ⊕ birefringent Pseudogout (calcium pyrophosphate dihydrate crystals) 467 Needle-shaped, ⊝ birefringent crystals Gout (monosodium urate crystals) 467  uric acid levels Gout, Lesch-Nyhan syndrome, tumor lysis syndrome, 467 loop and thiazide diuretics “Bamboo spine” on x-ray Ankylosing spondylitis (chronic inflammatory arthritis: 469 HLA-B27)
+
+Antinuclear antibodies (ANAs: anti-Smith and anti-SLE (type III hypersensitivity) 470 dsDNA)
+
+Anti-histone antibodies Drug-induced SLE (eg, hydralazine, isoniazid, 250 phenytoin, procainamide)
+
+Bloody or yellow tap on lumbar puncture Xanthochromia (due to subarachnoid hemorrhage) 513 Eosinophilic cytoplasmic inclusion in neuron Lewy body (Parkinson disease and Lewy body dementia) 520 Extracellular amyloid deposition in gray matter of brain Senile plaques (Alzheimer disease)
+
+Depigmentation of neurons in substantia nigra Parkinson disease (basal ganglia disorder: rigidity, resting 520 tremor, bradykinesia)
+
+Silver-staining spherical aggregation of tau proteins in Pick bodies (Pick disease: progressive dementia, changes 520 neurons in personality)
+
+Streptococcus pneumoniae Penicillin/cephalosporin (systemic infection, pneumonia), 187, vancomycin (meningitis) 190
+
+Staphylococcus aureus MSSA: nafcillin, oxacillin, dicloxacillin 188, (antistaphylococcal penicillins); MRSA: vancomycin, 190, daptomycin, linezolid, ceftaroline 195
+
+Enterococci Vancomycin, aminopenicillins/cephalosporins 189, 190
+
+Rickettsia rickettsii Doxycycline, chloramphenicol 192
+
+Clostridium difficile Oral metronidazole; if refractory, oral vancomycin 190, 195
+
+Mycobacterium tuberculosis RIPE (rifampin, isoniazid, pyrazinamide, ethambutol) 196
+
+Influenza Oseltamivir, zanamivir 201
+
+CMV Ganciclovir, foscarnet, cidofovir 202
+
+Patent ductus arteriosus Close with indomethacin; keep open with PGE analogs 282 Stable angina Sublingual nitroglycerin 304
+
+Kawasaki disease IVIG, aspirin 314
+
+Granulomatosis with polyangiitis (Wegener) Cyclophosphamide, corticosteroids 315
+
+Arrhythmia in damaged cardiac tissue Class IB antiarrhythmic (lidocaine, mexiletine) 322 Prolactinoma Cabergoline/bromocriptine (dopamine agonists) 330 Diabetes insipidus Desmopressin (central); hydrochlorothiazide, 338 indomethacin, amiloride (nephrogenic)
+
+SIADH Fluid restriction, IV hypertonic saline, conivaptan/ 338 tolvaptan, demeclocycline
+
+Diabetic ketoacidosis Fluids, insulin, K+ 347
+
+Diabetes mellitus type 2 Dietary intervention, oral hypoglycemics, and insulin (if 347 refractory)
+
+Pheochromocytoma α-antagonists (eg, phenoxybenzamine)
+
+Crohn disease Corticosteroids, infliximab, azathioprine
+
+Ulcerative colitis 5-ASA preparations (eg, mesalamine), 6-mercaptopurine, 382 infliximab, colectomy
+
+Acute promyelocytic leukemia (M3) All-trans retinoic acid, arsenic trioxide
+
+Drug of choice for anticoagulation in pregnancy or renal Low-molecular-weight heparin
+
+Long-term anticoagulation Warfarin, dabigatran, rivaroxaban and apixaban 436, 437
+
+Warfarin reversal Fresh frozen plasma (acute), vitamin K (non-acute) 436
+
+Osteoporosis Calcium/vitamin D supplementation (prophylaxis); 462 bisphosphonates, PTH analogs, SERMs, calcitonin, denosumab (treatment)
+
+Chronic gout Xanthine oxidase inhibitors (eg, allopurinol, febuxostat); 467 pegloticase; probenecid
+
+Acute gout attack NSAIDs, colchicine, glucocorticoids 467
+
+Migraine Abortive therapies (eg, sumatriptan, NSAIDs); prophylaxis 518 (eg, propranolol, topiramate, CCBs, amitriptyline)
+
+Multiple sclerosis Disease-modifying therapies (eg, β-interferon, 523 natalizumab); for acute flares, use IV steroids
+
+Tonic-clonic seizures Levetiracetam, phenytoin, valproate, carbamazepine 544
+
+Anorexia Nutrition, psychotherapy, SSRIs 567
+
+Alcoholism Disulfiram, acamprosate, naltrexone, supportive care 571 ADHD Methylphenidate, amphetamines, CBT, atomoxetine, guanfacine, clonidine
+
+Bipolar disorder Mood stabilizers (eg, lithium, valproic acid, carbamazepine), atypical antipsychotics
+
+Generalized anxiety disorder SSRIs, SNRIs (first line); buspirone (second line)
+
+Benign prostatic hyperplasia α1-antagonists, 5α-reductase inhibitors, PDE-5 inhibitors 654
+
+Infertility Leuprolide, GnRH (pulsatile), clomiphene
+
+Prostate adenocarcinoma/uterine fibroids Leuprolide, GnRH (continuous)
+
+Erectile dysfunction Sildenafil, tadalafil, vardenafil 686
+
+Pulmonary arterial hypertension (idiopathic) Sildenafil, bosentan, epoprostenol 686
+
+Mitochondrial inheritance Disease occurs in both males and females, inherited 59 through females only
+
+Intellectual disability Down syndrome, fragile X syndrome 62, 63
+
+Vitamin deficiency (USA) Folate (pregnant women are at high risk; body stores only 68 3to 4-month supply; prevents neural tube defects)
+
+Bacterial meningitis (newborns and kids) Group B streptococcus/E coli/Listeria monocytogenes 180 (newborns), S pneumoniae/N meningitidis (kids/teens)
+
+HLA-DR3 Diabetes mellitus type 1, SLE, Graves disease, Hashimoto 100 thyroiditis (also associated with HLA-DR5), Addison disease
+
+HLA-DR4 Diabetes mellitus type 1, rheumatoid arthritis, Addison 100 disease
+
+Bacteria associated with gastritis, peptic ulcer disease, and H pylori 146 gastric malignancies (eg, adenocarcinoma, MALToma)
+
+Infection 2° to blood transfusion Hepatitis C
+
+Food poisoning (exotoxin mediated) S aureus, B cereus
+
+Osteomyelitis with IV drug use Pseudomonas, Candida, S aureus
+
+UTI E coli, Staphylococcus saprophyticus (young women) 181 Sexually transmitted disease C trachomatis (usually coinfected with N gonorrhoeae)
+
+Nosocomial pneumonia S aureus, Pseudomonas, other enteric gram ⊝ rods
+
+Pelvic inflammatory disease C trachomatis, N gonorrhoeae
+
+Infections in chronic granulomatous disease S aureus, E coli, Aspergillus (catalase ⊕)
+
+Metastases to bone Prostate, breast > kidney, thyroid, lung
+
+Metastases to brain Lung > breast > melanoma, colon, kidney
+
+Metastases to liver Colon >> stomach > pancreas 223
+
+S3 heart sound  ventricular filling pressure (eg, mitral regurgitation, 287 HF), common in dilated ventricles
+
+S4 heart sound Stiff/hypertrophic ventricle (aortic stenosis, restrictive 287 cardiomyopathy)
+
+Constrictive pericarditis TB (developing world); idiopathic, viral illness (developed 287 world)
+
+Holosystolic murmur VSD, tricuspid regurgitation, mitral regurgitation 291
+
+Heart murmur, congenital Mitral valve prolapse 291
+
+Chronic arrhythmia Atrial fibrillation (associated with high risk of emboli) 295 Cyanosis (early; less common) Tetralogy of Fallot, transposition of great vessels, truncus 298 arteriosus, total anomalous pulmonary venous return, tricuspid atresia
+
+Late cyanotic shunt (uncorrected left to right becomes Eisenmenger syndrome (caused by ASD, VSD, PDA; 299 right to left) results in pulmonary hypertension/polycythemia)
+
+Hypertension, 2° Renal artery stenosis, chronic kidney disease (eg, 300 polycystic kidney disease, diabetic nephropathy),
+
+Aortic aneurysm, thoracic Marfan syndrome (idiopathic cystic medial degeneration) 302 Aortic aneurysm, abdominal Atherosclerosis, smoking is major risk factor 302
+
+Aortic aneurysm, ascending or arch 3° syphilis (syphilitic aortitis), vasa vasorum destruction 303 Sites of atherosclerosis Abdominal aorta > coronary artery > popliteal artery
+
+Right heart failure due to a pulmonary cause Cor pulmonale
+
+Heart valve in bacterial endocarditis Mitral > aortic (rheumatic fever), tricuspid (IV drug abuse) 310 Endocarditis presentation associated with bacterium S aureus (acute, IVDA, tricuspid valve), viridans 310 streptococci (subacute, dental procedure), S bovis (colon cancer), culture negative (Coxiella, Bartonella, HACEK)
+
+Temporal arteritis Risk of ipsilateral blindness due to occlusion of
+
+Recurrent inflammation/thrombosis of small/medium Buerger disease (strongly associated with tobacco) 314 vessels in extremities
+
+Cardiac 1° tumor (kids) Rhabdomyoma, often seen in tuberous sclerosis
+
+Cardiac tumor (adults) Metastasis, myxoma (90% in left atrium; “ball valve”)
+
+Congenital adrenal hyperplasia, hypotension 21-hydroxylase deficiency 1° hyperparathyroidism Adenomas, hyperplasia, carcinoma 345 2° hyperparathyroidism Hypocalcemia of chronic kidney disease 345 • Paraneoplastic (due to ACTH secretion by tumors)
+
+Tumor of the adrenal medulla (kids) Neuroblastoma (malignant) 350
+
+Tumor of the adrenal medulla (adults) Pheochromocytoma (usually benign) 350
+
+Refractory peptic ulcers and high gastrin levels Zollinger-Ellison syndrome (gastrinoma of duodenum or 351, pancreas), associated with MEN1 352
+
+Acute gastric ulcer associated with CNS injury Cushing ulcer ( intracranial pressure stimulates vagal 379 gastric H+ secretion)
+
+Acute gastric ulcer associated with severe burns Curling ulcer (greatly reduced plasma volume results in 379 sloughing of gastric mucosa)
+
+Bilateral ovarian metastases from gastric carcinoma Krukenberg tumor (mucin-secreting signet ring cells) 379 Chronic atrophic gastritis (autoimmune) Predisposition to gastric carcinoma (can also cause 379 pernicious anemia)
+
+Alternating areas of transmural inflammation and normal Skip lesions (Crohn disease) 382 colon
+
+Site of diverticula Sigmoid colon 383
+
+Hepatocellular carcinoma Cirrhotic liver (associated with hepatitis B and C, alcoholism, and hemochromatosis) 1° liver cancer Hepatocellular carcinoma (chronic hepatitis, cirrhosis, 392 hemochromatosis, α1-antitrypsin deficiency, Wilson disease)
+
+Congenital conjugated hyperbilirubinemia (black liver) Dubin-Johnson syndrome (inability of hepatocytes to
+
+Hemochromatosis Multiple blood transfusions or hereditary HFE mutation 395 (can result in heart failure, “bronze diabetes,” and  risk of hepatocellular carcinoma)
+
+Pancreatitis (acute) Gallstones, alcohol
+
+Pancreatitis (chronic) Alcohol (adults), cystic fibrosis (kids)
+
+Bleeding disorder with GpIb deficiency Bernard-Soulier syndrome (defect in platelet adhesion to 427 von Willebrand factor)
+
+DIC Severe sepsis, obstetric complications, cancer, burns, 428 trauma, major surgery, acute pancreatitis, APL
+
+Malignancy associated with noninfectious fever Hodgkin lymphoma 429
+
+Type of Hodgkin lymphoma Nodular sclerosis (vs mixed cellularity, lymphocytic 429 predominance, lymphocytic depletion) t(14;18) Follicular lymphomas (BCL-2 activation, anti-apoptotic 430 oncogene) t(8;14) Burkitt lymphoma (c-myc fusion, transcription factor 430 oncogene)
+
+Type of non-Hodgkin lymphoma Diffuse large B-cell lymphoma 430
+
+Age ranges for patient with ALL/CLL/AML/CML ALL: child, CLL: adult > 60, AML: adult ∼ 65, CML: 432, adult 45–85 433
+
+Malignancy (kids) Leukemia, brain tumors 432, 526 t(9;22) Philadelphia chromosome, CML (BCR-ABL oncogene, 434 tyrosine kinase activation), more rarely associated with ALL
+
+Vertebral compression fracture Osteoporosis (type I: postmenopausal woman; type II: 462 elderly man or woman)
+
+HLA-B27 Psoriatic arthritis, ankylosing spondylitis, IBD-associated 469 arthritis, reactive arthritis (formerly Reiter syndrome)
+
+Tumor of infancy Strawberry hemangioma (grows rapidly and regresses
+
+Actinic (solar) keratosis Precursor to squamous cell carcinoma
+
+Atrophy of the mammillary bodies Wernicke encephalopathy (thiamine deficiency causing ataxia, ophthalmoplegia, and confusion) “Some books are to be tasted, others to be swallowed, and some few to be chewed and digested.” “Always read something that will make you look good if you die in the middle of it.” —P.J.
+www.memorangapp.com Flash
+
+Picmonic www.picmonic.com Review $25–$480
+
+Radiopaedia.org www.radiopaedia.org Cases/Test Free
+
+B– The Pathology Guy
+
+Friedlander www.pathguy.com Review Free
+
+A First Aid for the Basic Sciences: General Principles Le McGraw-Hill, 2017, 528 pages Review $55 A First Aid Cases for the USMLE Step 1 Le McGraw-Hill, 2018, 496 pages Cases $50 A– First Aid for the Basic Sciences: Organ Systems Le McGraw-Hill, 2017, 912 pages Review $72 A– Crush Step 1: The Ultimate USMLE Step 1 Review O’Connell Elsevier, 2017, 704 pages Review $45 A– Cracking the USMLE Step 1 Princeton Review Princeton Review, 2013, 832 pages Review $45 B+ USMLE Step 1 Secrets in Color Brown Elsevier, 2016, 800 pages, ISBN 9780323396790 Review $43 B+ Step-Up to USMLE Step 1 2015 Jenkins Lippincott Williams & Wilkins, 2014, 528 pages Review $50 B+ USMLE Step 1 Lecture Notes 2018 Kaplan Kaplan Medical, 2018, ~2700 pages Review $330 B+ USMLE Images for the Boards: A Comprehensive Image-Based Review Tully Elsevier, 2012, 296 pages Review $42 B USMLE Step 1 Made Ridiculously Simple Carl MedMaster, 2017, 416 pages, Review/Test 1000 q $30 B medEssentials for the USMLE Step 1 Manley Kaplan, 2012, 588 pages Review $55
+
+Anatomy, Embryology, and Neuroscience
+
+A– High-Yield  Gross Anatomy Dudek Lippincott Williams & Wilkins, 2014, 320 pages Review $43 A– Clinical Anatomy Made Ridiculously Simple Goldberg MedMaster, 2016, 175 pages Review $30 B+ High-Yield Embryology Dudek Lippincott Williams & Wilkins, 2013, 176 pages Review $56 B+ High-Yield Neuroanatomy Fix Lippincott Williams & Wilkins, 2015, 208 pages Review/ Test/50 q $40
+
+Anatomy, Embryology, and Neuroscience (continued)
+
+B+ Anatomy—An Essential Textbook Gilroy Thieme, 2017, 528 pages Text/ Test/400 q $48 B+ Netter’s Anatomy Flash Cards Hansen Saunders, 2018, 688 flash cards Flash cards $40 B+ Crash Course: Anatomy Stenhouse Elsevier, 2015, 288 pages Review $45 B BRS Embryology Dudek Lippincott Williams & Wilkins, 2014, 336 pages Review/ Test/220 q $56 B Anatomy Flash Cards: Anatomy on the Go Gilroy Thieme, 2013, 752 flash cards Flash cards $60 B Clinical Neuroanatomy Made Ridiculously Simple Goldberg MedMaster, 2014, 90 pages + CD-ROM Review/Test/ Few q $26 B Netter’s Anatomy Coloring Book Hansen Elsevier, 2018, 392 pages Review $20 B Case Files: Anatomy Toy McGraw-Hill, 2014, 416 pages Cases $35 B– Case Files: Neuroscience Toy McGraw-Hill, 2014, 432 pages Cases $35
+
+A– BRS Behavioral Science Fadem Lippincott Williams & Wilkins, 2016, 384 pages Review/ Test/700 q $52 B+
+
+High-Yield Biostatistics, Epidemiology, Glaser Lippincott Williams & Wilkins, 2013, Review $43 and Public Health 168 pages
+
+Pixorize www.pixorize.com Review $100–$130
+
+B+ Medical Biochemistry—An Illustrated Review Panini Thieme, 2013, 441 pages Review/ Test/400 q $40 B Lange Flash Cards Biochemistry and Genetics Baron McGraw-Hill, 2017, 196 flash cards Flash cards $40 B Lippincott Illustrated Reviews:  Biochemistry Ferrier Lippincott Williams & Wilkins, 2017, 560 pages Review/ Test/200 q $78 B BRS Biochemistry, Molecular Biology, and Genetics Lieberman Lippincott Williams & Wilkins, 2013, 432 pages Review/Test $54 B Case Files: Biochemistry Toy McGraw-Hill, 2014, 480 pages Cases $35 B PreTest Biochemistry and Genetics Wilson McGraw-Hill, 2017, 592 pages Test/500 q $38
+
+B+ BRS Cell Biology and Histology Gartner Lippincott Williams & Wilkins, 2018, 448 pages Review/ Test/320 q $54 B+ Crash Course: Cell Biology and Genetics Stubbs Elsevier, 2015, 216 pages Review/Print + online $47 B
+
+Wheater’s Functional Histology Young Elsevier, 2013, 464 pages Text $83
+
+A– Basic Immunology Abbas Elsevier, 2019, 336 pages Review $70 A– Clinical Microbiology Made Ridiculously Simple Gladwin MedMaster, 2019, 418 pages Review $38 A– Medical Microbiology and Immunology Flash Cards Rosenthal Elsevier, 2016, 192 flash cards Flash cards $40 B+ Lippincott Illustrated Reviews: Immunology Doan Lippincott Williams & Wilkins, 2012, 384 pages Reference/ Test/Few q $75 B+ Microcards: Microbiology Flash Cards Harpavat Lippincott Williams & Wilkins, 2015, 312 flash cards Flash cards $53 B+ Review of Medical Microbiology and Immunology Levinson McGraw-Hill, 2018, 832 pages Review/ Test/654 q $63 B+ How the Immune System Works Sompayrac Wiley-Blackwell, 2019, 168 pages Review $50 B Case Studies in Immunology: Clinical Companion Geha W.
+W.
+Norton & Company, 2016, 384 pages Cases $62 B Pretest: Microbiology Kettering McGraw-Hill, 2013, 480 pages Test/500 q $38 B Case Files: Microbiology Toy McGraw-Hill, 2014, 416 pages Cases $36 B Lange Microbiology and Infectious Diseases Flash Cards, 3e Somers McGraw-Hill Education, 2017, 358 pages Flash cards $46 B– Lippincott Illustrated Reviews: Microbiology Cornelissen Lippincott Williams & Wilkins, 2019, 448 pages Review/Test/ Few q $73
+
+A+ Pathoma: Fundamentals of Pathology Sattar Pathoma, 2019, 218 pages Review/ Lecture $85–$120 A– Rapid Review: Pathology Goljan Elsevier, 2018, 864 pages Review/ Test/500 q $65 A– Robbins and Cotran Review of Pathology Klatt Elsevier, 2014, 504 pages Test/1100 q $55 A– Crash Course: Pathology Xiu Elsevier, 2019, 438 pages Review $40 B High-Yield Histopathology Dudek Lippincott Williams & Wilkins, 2017, 320 pages Review $36 B Pathophysiology of Disease: Introduction to Clinical Medicine Hammer McGraw-Hill, 2018, 832 pages Text $90 B Haematology at a Glance Mehta Blackwell Science, 2014, 136 pages Review $49 B Pocket Companion to Robbins and Cotran Pathologic Basis of Disease Mitchell Elsevier, 2016, 896 pages Review $40 B BRS Pathology Schneider Lippincott Williams & Wilkins, 2013, 480 pages Review/ Test/450 q $54
+
+B+ Crash Course: Pharmacology Battista Elsevier, 2019, 336 pages Review $40 B+ Master the Boards USMLE Step 1 Pharmacology Flashcards Fischer Kaplan, 2015, 200 flash cards Flash cards $55 B+ BRS Pharmacology Rosenfeld Lippincott Williams & Wilkins, 2019, 384 pages Review/ Test/200 q $55 B Lange Pharmacology Flash Cards Baron McGraw-Hill, 2017, 266 flash cards Flash cards $39 B Pharmacology Flash Cards Brenner Elsevier, 2017, 230 flash cards Flash cards $45 B Katzung & Trevor’s Pharmacology: Examination and Board Review Trevor McGraw-Hill, 2018, 592 pages Review/ Test/800 q $54 B Lippincott Illustrated Reviews: Pharmacology Whalen Lippincott Williams & Wilkins, 2018, 576 pages Review/ Test/380 q $75
+
+A– BRS Physiology Costanzo Lippincott Williams & Wilkins, 2018, 304 pages Review/ Test/350 q $54 A– Pathophysiology of Heart Disease Lilly Lippincott Williams & Williams, 2015, 480 pages Review $57 A– PreTest Physiology Metting McGraw-Hill, 2013, 528 pages Test/500 q $38 A– Color Atlas of Physiology Silbernagl Thieme, 2015, 472 pages Review $50 B+ BRS Physiology Cases and Problems Costanzo Lippincott Williams & Wilkins, 2012, 368 pages Cases $58 B+ Physiology Costanzo Saunders, 2017, 528 pages Text $60 B+ Vander’s Renal Physiology Eaton McGraw-Hill, 2018, 224 pages Text $49 B+ Acid-Base, Fluids, and Electrolytes Made Ridiculously Simple Preston MedMaster, 2017, 166 pages Review $24 B+ Pulmonary Pathophysiology: The Essentials West Lippincott Williams & Wilkins, 2017, 264 pages Review/ Test/75 q $57 B Rapid Review: Physiology Brown Elsevier, 2011, 384 pages Test/350 q $39 B Endocrine Physiology Molina McGraw-Hill, 2018, 320 pages Review $59 B– Netter’s Physiology Flash Cards Mulroney Saunders, 2015, 450 flash cards Flash cards $40 calcinosis, Raynaud phenomenon, esophageal dysfunction, sclerosis, and telangiectasias [syndrome] left, liver
+
+LA left atrial, left atrium
+
+LM lateral meniscus, left main coronary artery, light microscopy
+
+LT labile toxin, leukotriene
+
+LV left ventricle, left ventricular
+
+MAC membrane attack complex, minimum alveolar concentration
+
+MAP mean arterial pressure, mitogen-activated protein
+
+Med cond* medial condyle MELAS mitochondrial encephalopathy, lactic acidosis, and stroke-syndrome like episodes
+
+MGUS monoclonal gammopathy of undetermined significance MHC major histocompatibility complex
+
+MIRL membrane inhibitor of reactive lysis
+
+MMR measles, mumps, rubella [vaccine]
+
+MR medial rectus [muscle], mitral regurgitation
+
+NPH neutral protamine Hagedorn, normal pressure hydrocephalus 1,25-OH D3 calcitriol (active form of vitamin D) 25-OH D3 storage form of vitamin D
+
+OVLT organum vasculosum of the lamina terminalis
+
+P-450 cytochrome P-450 family of enzymes
+
+PA posteroanterior, pulmonary artery
+
+Pao2 partial pressure of oxygen in arterial blood
+
+Pao2 partial pressure of oxygen in alveolar blood
+
+PAP Papanicolaou [smear], prostatic acid phosphatase
+
+PC platelet count, pyruvate carboxylase
+
+Pco2 partial pressure of carbon dioxide
+
+PCP phencyclidine hydrochloride, Pneumocystis jirovecii pneumonia
+
+PDA patent ductus arteriosus, posterior descending artery
+
+Pi plasma interstitial osmotic pressure, inorganic phosphate PICA posterior inferior cerebellar artery
+
+PIP2 phosphatidylinositol 4,5-bisphosphate
+
+PIP3 phosphatidylinositol 3,4,5-bisphosphate
+
+Po2 partial pressure of oxygen
+
+PV plasma volume, venous pressure
+
+R correlation coefficient, right, R variable [group]
+
+R3 Registration, Ranking, & Results [system]
+
+RANK-L receptor activator of nuclear factor-κ B ligand
+
+RR relative risk, respiratory rate
+
+RV residual volume, right ventricle, right ventricular
+
+SE standard error [of the mean]
+
+SIADH syndrome of inappropriate [secretion of] antidiuretic hormone
+
+SV splenic vein, stroke volume
+
+TCA tricarboxylic acid [cycle], tricyclic antidepressant
+
+V1, V2 vasopressin receptors
+
+Vd volume of distribution
+
+V(D)J variable, (diversity), joining gene segments rearranged to form Ig genes
+
+VH variable region, heavy chain [antibody]
+
+VL variable region, light chain [antibody]
+
+VPL ventral posterior nucleus, lateral
+
+VPM ventral posterior nucleus, medial
+
+VPN vancomycin, polymyxin, nystatin [media] V˙ /Q˙ ventilation/perfusion [ratio]
+
+XR X-linked recessive XX/XY normal complement of sex chromosomes for female/male ZDV zidovudine [formerly AZT]

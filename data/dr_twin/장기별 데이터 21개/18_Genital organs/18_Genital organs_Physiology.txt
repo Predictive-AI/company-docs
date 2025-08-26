@@ -1,0 +1,622 @@
+They are found in the epididymis of the testis and in the “hair cells” of the inner ear.
+Their core also contains actin filaments and accessory proteins.
+A third apical membrane feature is cilia (
+
+Fig.
+2.10 ).
+Cilia may be either motile (called secondary cilia) or non-motile (called primary cilia).
+The motile cilia contain a microtubule core arranged in a characteristic “9+2” pattern (nine pairs of microtubules around the circumference of the cilium, and one pair of microtubules in the center).
+Dynein is the molecular motor that drives the movement of the cilium.
+TheWeber test isusedtoevaluatethemagnitudeofconductionhearingloss.Inthistest,thebaseofavibratingtuningforkisplacedagainstthemiddleoftheperson’sforehead,andthepersonisaskedtolocalizethesound.Normally,thesoundisnotlocalizedtoaparticularear.However,ifthepersonhasconductivehearingloss(e.g.,duetoapuncturedtympanicmembrane,fluidinthemiddleear,otosclerosis,orlossofcontinuityoftheossicularchain),thesoundislocalizedtothedeafearbecauseitisconductedtothecochleathroughbone.Thesoundisalsoconductedtothecochleaoftheundamagedear,butbone-conductedsounddoesnotactivatetheorganofCortiaswellasdoessoundconductednormallythroughthetympanicmembraneandossiclechain.OnereasonwhythesoundintheWebertestisnotlocalizedtothenormalearmaybethathearinginthenormalearisinhibitedbytheambientsoundlevel(auditory masking).
+Thecalorictestismoreusefulbecauseitcandistinguishbetweenmalfunctionofthelabyrinthsonthetwosides.Theneckisbentbackwardabout60degreessothatthetwohorizontalcanalsareessentiallyvertical.Ifwarmwaterisintroducedintotheleftear,theendolymphintheouterportionoftheloopoftheleftsemicircularcanaltendstoriseasthespecificgravityoftheendolymphdecreasesbecauseofheating.Thissetsupaconvectionflowofendolymph,andasaresult,thekinociliaoftheleftampullarycresthaircellsaredeflectedtowardtheutricle,asiftheheadhadrotatedtotheleft;thedischargeoftheafferentfibersthatsupplythiscanalincreases;andnystagmusoccurswiththefastphasetowardtheleft.Thenystagmusproducesasensationthattheenvironmentisspinningtotheright,andthepersontendstofalltotheright.Theoppositeeffectsareproducedifcoldwaterisplacedintheear.AmnemonicexpressionthatcanhelpinrememberingthedirectionofthenystagmusinthecalorictestisCOWS (“coldopposite,warmsame”).Inotherwords,coldwaterinoneearresultsinafastphaseofnystagmustowardtheoppositeside,andwarmwatercausesafastphasetowardthesameside.
+posterior parietal areas).
+Activity in the superior colliculus is related to computation of the direction and amplitude of the saccade.
+Indeed, the deep layers of the superior colliculus contain a topographic motor map of saccade locations.
+From the superior colliculus, information is forwarded to distinct sites for control of horizontal and vertical saccades, referred to as the horizontal and vertical gaze centers, respectively.
+Itwastraditionalpolicytodelaycorrectivesurgeryforachildbornwithacongenitalcataractuntilthechildwasolderandmoreabletocopewiththestressofsurgery.However,ifthecorrectionisdeferreduntilafterthe“criticalperiod,”fullrecoveryoffunctionisunlikely.Similarly,childrenbornwithamblyopia, aconditioncharacterizedbystrabismus(crosseye)becauseofrelativeweaknessofoneoftheextraocularmuscles,tendtousetheunaffectedeyeinpreference.Inbothcases,earlysurgeryisnowcommonpracticesothatthecorticalcircuitrycanbecorrectlysculptedbybalancedinputfromthetwoeyes.
+Such remapping can also occur after surgical amputation of the second and third digits of the hand.
+Before surgery, each of the digits was represented in discrete and somatotopically organized areas of the postcentral gyrus (SI cortex).
+After surgery, the area that represented the amputated digits is now mapped with an enlarged representation of the adjacent digits (
+
+Fig.
+10.11 ).
+Conversely, individuals born with syndactyly (fusion of two or more digits of the hand) have a single or mostly overlapping representation of these digits in the SI cortex.
+After corrective surgery, the independent digits come to have distinctive representations.
+Even more remarkable is that monkeys that were trained on a sensory discrimination task requiring repeated daily use of their fingertips showed cortical differences after training.
+Not only were the SI cortical territories of their fingertips larger than before training but also the number of cortically recorded receptive fields on the fingertips was likewise increased.
+•Fig.
+Radialmuscle,irisα Contraction(mydriasis)++ —Sphinctermuscle,irisα —Contraction(miosis)+++ Ciliarymuscleβ Relaxationforfarvision+ Contractionfornearvision+++
+
+Sinoatrialnodeβ1Increaseinheartrate++ Decreaseinheartrate;vagalarrest+++ Atriaβ1IncreaseincontractilityandconductionDecreaseincontractilityand(usually)velocity++ increaseinconductionvelocity++ Atrioventricular(AV)nodeβ1IncreaseinautomaticityandDecreaseinconductionvelocity;AVblockconductionvelocity++ +++ His-Purkinjesystemβ1IncreaseinautomaticityandLittleeffectconductionvelocity+++ Ventriclesβ1Increaseincontractility,conductionSlightdecreaseincontractilityvelocity,automaticity,andrateofidioventricularpacemakers+++
+
+Coronaryα,β2Constriction+;dilation
+
+Skeletalmuscleα,β2Constriction++;dilation c,e
+
+Pulmonaryα,β2Constriction+;dilation
+
+Abdominalviscera,renalα,β2Constriction+++;dilation + —Salivaryglandsα Constriction+++ Dilation++ Veins (Systemic) α,β2Constriction++;dilation++ —
+
+Responses of Effector Organs to Autonomic Nerve Impulses—cont’d 11.1
+
+Effector Organs Receptor Type Adrenergic Impulses,a Responsesb Cholinergic Impulses,a Responsesb
+
+Bronchialmuscleβ2Relaxation+ Contraction++ Bronchialglands?Inhibition(?)Stimulation+++
+
+Motilityandtoneα2,β2Decrease(usually) + Increase+++ Sphinctersα Contraction(usually)+ Relaxation(usually)+ SecretionInhibition(?)Stimulation+++
+
+Motilityandtoneα2,β2Decrease + Increase+++ Sphinctersα Contraction(usually)+ Relaxation(usually)+ SecretionInhibition(?)Stimulation+++ Gallbladder and Ducts Relaxation+ Contraction+
+
+Motilityandtoneα Increase(usually)Increase(?)Uterus α,β2Pregnant:contraction(α);Variable nonpregnant:relaxation(β)Sex Organs, Male α Ejaculation+++ Erection+++ + Generalizedsecretion+++ Spleen Capsule α,β2Contraction+++;relaxation+ —
+
+Adrenal Medulla —SecretionofepinephrineandnorepinephrineLiver α,β2Glycogenolysis,gluconeogenesis β2Increasedsecretion+ —Fatcellsα,β1Lipolysis
+
+FromGoodmanLS,GilmanA.The Pharmacological Basis of Therapeutics.
+M2 receptors are the most abundant receptor type in smooth muscle, including smooth muscle in the intestines, uterus, trachea, and bladder.
+While describing the various linkages, identify congenital conditions that commonly affect particular structures and how they might contribute to a myopathy.
+2.
+12thed.NewYork:Chapman&Hall;1994.)
+
+AvarietyofmutationalstudieshavebeenconductedtoascertaintheregionoftheDHPRthatiscriticalforopeningoftheRYR.Onepossiblesiteofinteraction(depictedin
+
+Fig.12.10 )isthemyoplasmicloopbetweentransmembranedomainsIIandIIIintheα1subunitoftheDHPR.Thevoltage-sensingregionoftheDHPRinvolvedinintramembranouschargemovementisthoughttoresideintheS4transmembranesegmentsoftheα1subunit.GeneticmutationsintheRYRorDHPR,orinboth,havebeenassociatedwithpathologicaldisturbancesinmyoplasmic[Ca++].Suchdisturbancesincludemalignanthyperthermiaandcentralcoredisease,asdescribedlater.ThesemutationsaretypicallyobservedinthemyoplasmicportionoftheRYR,althoughmutationshavealsobeenobservedinamyoplasmicloopintheDHPR.ResultsofstudiesindicatethattheproteinStac3isalsoimportantforthecouplingoftheDHPRtotheRYRinskeletalmuscleandthatamutationinStac3thatispresentintherarecongenitaldisorderNativeAmericanmyopathyresultsinimpairedexcitation-contractioncouplinginskeletalmuscle.
+a.
+Action potential potential Sarcolemma b.
+Myoplasmic [Ca++] c.
+Twitch force Calsequestrin Terminal cisternae of SRRYR Actin-myosin interaction DHPR T tubule Ca++ Ca++ SERCA ATP ADP + Pi 0 8040 120 160 200 •Fig.
+12.8.
+onstriated, or smooth, muscle cells are a major component of hollow organs such as the alimentary canal, airways, vasculature, and urogenital tract.
+Examples of multiunit smooth muscle include the vas deferens of the male genital tract and the iris of the eye.
+In some organs the smooth muscle cells contract rhythmically or intermittently, whereas in other organs the smooth muscle cells are continuously active and maintain a level of “tone.” Smooth muscle exhibiting rhythmic or intermittent activity is termed phasic smooth muscle and includes smooth muscles in the walls of the gastrointestinal (GI) and urogenital tracts.
+The smooth muscle cells of some tissues (e.g., uterus) have no innervation.
+14.14
+
+The myometrium, which is the smooth muscle component of the uterus, undergoes hypertrophy as parturition (birth) approaches.
+Althoughsmoothmuscleisinvolvedinphysiologicaladjustmentstoexercise,sustainedchangesinthe mechanicalloadingthatinducecellularadaptationsareusuallytheresultofapathologicalcondition(e.g.,hypertension).Afairlycommonexampleinmenisurinary bladder hypertrophy causedbybenignorcancerous enlargementoftheprostategland,whichobstructsthebladderoutlet.Theclinicalresultisdifficultyurinating, •Fig.
+SomepeoplehaveaccessoryAVpathways.Becausethesepathwaysoftenserveasapartofareentryloop(seethesection“ ”),theycanbeassociatedwithseriouscardiacrhythmdisturbances.Wolff-Parkinson-Whitesyndrome,acongenitaldisturbance,isthemostcommonclinicaldisorderinwhichabypasstractofmyocardialfibersbecomesanaccessorypathwaybetweentheatriaandventricles.Ordinarily,thesyndromecausesnofunctionalabnormality.ThedisturbanceiseasilydetectedonanECGbecauseaportionoftheventricleisexcitedviathebypasstractbeforetheremainderoftheventricleisexcitedviatheAVnodeandtheHis-Purkinjesystem.Thispreexcitationappearsasabizarreconfigurationintheventricular(QRS)complexoftheECG.Onoccasion,however,areentryloopdevelopsinwhichtheatrialimpulsetravelstotheventriclesviaoneofthetwoAVpathways(AVnodeorbypasstract)andthenbacktotheatriathroughtheotherofthesetwopathways.Continuouscirclingaroundtheloopleadstoaveryrapidrhythm(supraventriculartachycardia).Thisrapidrhythmmaybeincapacitatingbecauseitmightnotallowsufficienttimeforventricularfilling.TransientblockoftheAVnodebyaninjectionofadenosineintravenouslyorbyareflexiveincreaseinvagalactivity(bypressingontheneckoverthecarotidsinusregion)usuallyabolishesthetachycardiaandrestoresanormalsinusrhythm.
+The atrial plateau (phase 2) is briefer and less developed, and repolarization (phase 3) is slower (see
+
+Fig.
+16.10 ) than in a typical ventricular fiber.
+The action potential duration in atrial myocytes is briefer than that in ventricular myocytes because efflux of K+ is greater during the plateau in atrial myocytes than in ventricular myocytes.
+The presence of an ultrarapid K+ current (IKur) in atrial myocytes, but not in ventricular myocytes, contributes to greater K+ efflux and shorter action potentials in atrial myocytes.
+ThepathologicalsignificanceofEADswasrecognizedinconnectionwiththecongenitalanddrug-inducedlongQTsyndrome.Astheactionpotentiallengthens,EADsoccurandcausetriggeredautomaticity.Intheelectrocardiogram,thisproblemismanifestedaspolymorphicventriculartachycardia,alsocalledtorsades de pointes.
+Normal Q SQ S P P T R R Long QT A B
+
+Insomeindividuals,theintervalbetweentheQRScomplexandtheTwaveisabnormallyprolonged,aconditiontermedlong QT syndrome (Fig.16.35 ).SeveralcongenitalformsoflongQTsyndromehavebeenidentifiedinhumansubjects.TwoofthemanygenesthathavebeenidentifiedasabasisforthissyndromearetheHERG gene(aK+ channelgene),locatedonchromosome7,andtheSCN5A gene(aNa+ gene),locatedonchromosome3.PatientswithcongenitalformsoflongQTsyndromemayhaveperiodicepisodesofsyncope(fainting),andapproximately10%ofpediatricsubjectswiththisdisordermaydiesuddenly,withoutanyprecedingsymptoms.Insomeindividualswithsilentionchannelmutations,longQTsyndromemaynotbeevidentuntiladrugistakenthataffectstheionchannelinvolved.Manydrugs,includingseveralantiarrhythmicagents,havebeenidentifiedascausingacquiredlongQTsyndrome.
+However, in congenital absence of the pericardium or after its surgical removal, cardiac function is not seriously affected.
+Theductusarteriosusoccasionallyfailstocloseafterbirth.Inthenewborn,thiscongenitalcardiovascularabnormality,calledpatent ductus arteriosus, cansometimesbecorrectedbytheadministrationofnonsteroidalanti-inflammatoryagentssuchasibuprofen.Ifthisdoesnotresultinclosureoftheductusorifthechildisolder,closuremustbeachievedsurgically.
+1.
+Thefactthatleftatrialpressureexceedsrightatrialpressureaccountsfortheobservationthatinindividualswithcongenitalatrialseptaldefectsinwhichthetwoatriacommunicatewitheachotherviaapatentforamenovale,thedirectionofshuntflowisusuallyfromlefttotherightsideoftheheart.
+•Fig.
+The efferent fibers of the cranial division of the parasympathetic nervous system innervate the blood vessels of the head and some of the viscera, whereas fibers of the sacral division innervate blood vessels of the genitalia, bladder,
+
+CHAPTER 18 Regulation of the Heart and Vasculature and large bowel.
+Parasympathetic fibers innervate the head, viscera, and genitalia; they do not innervate the skin and muscle.
+6.
+Clinically,right ventricular heart failure maybecausedbyocclusivediseasepredominantlyofthecoronaryvesselstotherightventricle.Thesevesselsareaffectedmuchlesscommonlythanthevesselstotheleftventricle.Themajorhemodynamiceffectsofacuteright-sidedheartfailurearepronouncedreductionsincardiacoutputandarterialbloodpressure,andtheprincipaltreatmentisinfusionofbloodorplasma.Bypassoftherightventricle(byanastomosisoftherightatriumtothepulmonaryartery)maybeperformedsurgicallyinpatientswithcertaincongenital cardiac defects, suchasseverenarrowingofthetricuspidvalveormaldevelopmentoftherightventricle.Theeffectsofacuteright-sidedheartfailureorrightventricularbypassaredirectionallysimilartothosepredictedpreviouslyfromanalysisofthemodelshownin
+
+Fig.19.13
+
+Role of the Heart Rate in Control of Cardiac Output
+
+Cardiac output is the product of stroke volume and heart rate.
+A condition known as congenital diaphragmatic hernia is an example of a congenital lung disease.
+Inamethacholinechallengetest,spirometrymeasurementsaremadeafterthepatientinhalesincreasingconcentrationsofthemuscarinicagonistmethacholine.ThetestisstoppedwhenFEV1fallsby20%ormoreorwhenamaximumconcentration(25mg/mL)ofmethacholinehasbeeninhaled.Theconcentrationofmethacholinethatproducesa20%decreaseinFEV1iscalledtheprovocation concentration (PC)20.
+ThelowerthePC20,themoresensitiveanindividualistomethacholine.MostindividualswithasthmahaveaPC20lessthan8mg/mLofmethacholine.
+Inrestrictivelungdiseasessuchaspulmonaryfibrosis,lungcomplianceisdecreased.Lungvolumesaredecreased,butflowratesarereasonablynormal.Someofthechangesinpulmonaryfunctionvaluesinobstructiveandrestrictivepulmonarydiseasesareshownin
+
+Table22.1
+
+Inthethirdtrimesterofpregnancy,theenlargeduterusincreasesintraabdominalpressureandrestrictsmovementofthediaphragm.TheFRC,asaresult,decreases.Thischangeinlungvolumeresultsindecreasedlungcomplianceandincreasedairwayresistanceinotherwisehealthywomen.
+•Fig.
+It can be congenital or develop as part of an autoimmune process.
+The decrease in secretion reduces the pH in the oral cavity, which causes tooth decay and is associated with esophageal erosions.
+Reduced secretion also causes difficulty swallowing.
+The ability to measure and monitor a wide range of molecular components that are indicative of overall health is useful in diagnosis and monitoring.
+Saliva is easy to access, and collection of it is noninvasive.
+It is used to identify individuals with disease (presence of biomarkers) and to monitor the progress of affected individuals under treatment.
+Crigler-Najjar syndrome isaconditionassociatedwithmutationsinthehepatocyteenzymeUGT.IntypeICrigler-Najjarsyndrome,acongenitalmissensemutationresultsincompletelackofthisenzyme,whereaspatientswithtypeIICrigler-NajjarsyndromehaveamildermutationthatreducesUGTlevelstoabout10%ofthoseseeninnormalindividuals.Thuswithvaryingdegreesofseverity,Crigler-Najjarsyndromeimpairstheabilityofhepatocytestoconjugatebilirubin.Theunconjugatedbilirubinregurgitatesbackintothecirculationandbindstoalbumin,withanassociatedriskofneurologicalinjuryiflevelsriseprecipitously.TheonlyeffectivetreatmentoftypeICrigler-Najjarsyndromeatpresentislivertransplantation,althoughgenetherapymaybeapromisingoptioninthenearfuture.ThosewithtypeIIdiseasecansometimesbemanagedeffectivelywithbluelight.Thisconvertscirculatingunconjugatedbilirubintoformsthataremorewatersolubleandthuslessfirmlyboundtoalbumin,whichcanbeexcretedinurine.
+For example, mutations in the nephrin gene (NPHS1) in congenital nephrotic syndrome lead to abnormal or absent slit diaphragms, causing massive proteinuria and renal failure.
+In addition, mutations in the podocin gene (NPHS2) cause autosomal recessive, steroid-resistant nephrotic syndrome.
+These naturally occurring mutations and knockout studies in mice demonstrate that nephrin, NEPH-1, podocin, CD2-AP, and α-actinin-4 play key roles in normal glomerular podocyte structure and function.
+• Fig.
+33.10 Anatomy of podocyte foot processes.
+This figure illustrates the proteins that make up the slit diaphragm between two adjacent foot processes.
+Nephrin and NEPH1 are membrane-spanning proteins that have large extracellular domains that interact.
+Under the control of positive feedback loops, something has got to give; for example, positive feedback loops control processes that lead to rupture of a follicle through the ovarian wall or expulsion of a fetus from the uterus.
+38.4
+
+Hormones Produced to a Significant Degree by Peripheral Conversion
+
+LungsAngiotensinIIKidney1,25-DihydroxyvitaminD(vitaminD)Adipose,mammaryglands,otherorgansEstradiol-17β Liver,sebaceousgland,otherorgansTestosteroneGenitalskin,prostate,otherorgans5-Dihydrotestosterone(DHT)ManyorgansTriiodothyronine •Fig.
+For example, estrogen synthesis by the ovary and placenta requires at least two cell types to complete the conversion of cholesterol to estrogen.
+Endocrinediseasescanbebroadlycategorizedashyperfunctionorhypofunctionofaspecifichormonalpathway.Hypofunctioncanbecausedbylackofactivehormoneorbyhormone resistance asaresultofinactivationofhormonereceptorsorpostreceptordefects.Testicular feminization syndrome isadramaticformofhormoneresistanceinwhichtheandrogenreceptorismutatedandcannotbeactivatedbyandrogens.Inpatientsinwhomthediagnosisisnotmadebeforepuberty,thetestisbecomeshyperstimulatedbecauseofabrogationofthenegativefeedbackbetweenthetestisandthepituitarygland.Theincreasedandrogenlevels 1.
+Parathyroid hormone–related peptide (PTHrP) isapeptideparacrinehormoneproducedbyseveraladulttissues(skin,hair,breast),whereitmayregulateproliferationanddifferentiation.Italsoplaysaroleinrelaxationofsmoothmuscleinresponsetostretchinbloodvessels,uterus,andbladder.Duringlactation,PTHrPpromotesmaternalboneresorptionandthetransportofcalciumintomilk.Duringdevelopment,PTHrPregulatescalciumtransportacrosstheplacentaandisakeyregulatorofchondrocyteproliferationanddifferentiationinthegrowthplateoflongbones.The30aminoacidsattheN-terminusofPTHrPhavesignificantstructuralhomologywithPTH.PTHrPisnotregulatedbycirculatingCa++ andnormallydoesnotplayaroleinCa/Pihomeostasisinadults.However,certaintumorssecretehighlevelsofPTHrP,whichcauseshypercalcemia of malignancy andsymptomsthatresemblehyperparathyroidism.
+Hormonal Regulation of Calcium and Phosphate Metabolism 1,25-(OH)2D3 24,25-(OH)2D3 •Fig.
+Oxytocin primarily acts on the pregnant uterus to induce labor and on myoepithelial cells of the breast to promote milk letdown during nursing.
+As such the gonadotrope plays an integral role in the hypothalamic-pituitary-testis axis and the hypothalamic-pituitary-ovarian axis (
+
+Fig.
+This is of interest in the context of IGF-responsive cancers (e.g., prostate cancer), which may overexpress one or more IGFBP proteases.
+GH plays a dual role in metabolism that is highly dependent on physiological context.
+At the risk of oversimplification, its dual roles are to: (1) promote growth and protein anabolism when nutritional status is favorable, and (2) switch fuel consumption to lipids, sparing glucose in the fasted state.
+•Fig.
+In infants, insufficient fetal thyroid hormone causes congenital hypothyroidism, characterized by irreversible intellectual disability and short stature (see In the Clinic box).
+Fig.42.12 ]).Affectedindividualshavesevereintellectualdisability,shortstaturewithincompleteskeletaldevelopment,coarsefacialfeatures,andaprotrudingtongue.Themostcommoncauseofhypothyroidisminchildrenworldwideisiodidedeficiency.Historically,iodidedeficiencywasviewedasamajorcauseofhypothyroidismincertainmountainousregionsofSouthAmerica,Africa,andAsia,butrecentevidencesuggeststhattheproblemisevenmorewidespread.Thistragicformofendemic hypothyroidism canbepreventedbypublichealthprogramsthataddiodidetotablesaltorprovideyearlyinjectionsofaslowlyabsorbediodidepreparation.Congenital defects arealesscommoncauseofneonatal/childhypothyroidism.Inmostcasesthethyroidglandsimplydoesnotdevelop(thyroid gland dysgenesis).
+Lessfrequentcausesofchildhood •Fig.
+42.12 A,Normal6-year-oldchild(left) andacongenitallyhypothyroid17-year-old(right) fromthesamevillageinanareaofendemichypothyroidism.Notetheshortstature,obesity,malformedlegs,anddullexpressionoftheintellectuallydisabledhypothyroidchild.Otherfeaturesareaprominentabdomen,aflatbroadnose,ahypoplasticmandible,dryscalyskin,delayedpuberty,andmuscleweakness.Radiographsofthehandcomparinganormal13-year-old(B)tothatofa13-year-oldsufferingfromhypothyroidism(C).Notethatthepatientwithhypothyroidismhasamarkeddelayindevelopmentofthesmallbonesofthehands,ingrowthplatesateitherendofthefingers,andinthegrowthplateofthedistalradius.(A,FromDelangeFM.In:BravermanLE,UtigerRD[eds].Werner and Ingbar’s The Thyroid.
+7thed.Philadelphia:Lippincott-Raven;1996.B,FromTannerJMetal.
+Philadelphia:Saunders;1975.) hypothyroidismaremutationsingenesinvolvedinthyroidhormoneproduction(e.g.NIS,TPO,thyroglobulin,pendrin)orblockingantibodiestotheTSHreceptor.Theseverityoftheneurologicalandskeletaldefectsiscloselylinkedtothetimingofdiagnosisandthyroidhormone(T4)replacement,withearlytreatmentresultinginanormalcognitiveabilityandsubtleneurologicaldeficits.Ontheotherhand,ifhypothyroidismatbirthremainsuntreatedforonly2to4weeks,theCNSwillnotmaturenormallyinthefirstyearoflife.Developmentalmilestonessuchassitting,standing,andwalkingwillbelate,andsevereirreversiblecognitivedeficitscanresult.Hypothyroidbabiesusuallyappearnormalatbirthbecauseofprotectionbymaternalthyroidhormones.Neonatal screening (T4andTSHlevels)hasthereforeplayedacriticalroleindiagnosisandpreventionofcongenitalhypothyroidism.
+Absence of the hormone causes congenital hypothyroidism, characterized by poor brain development, short stature, and immature skeletal development.
+Treatment of congenital thyroid dysfunction: achievements and challenges.
+Best Pract Res Clin Endocrinol Metab.
+2015;29:399-413.
+Upon completion of this chapter the student should be able to answer the following questions: 1.
+Map out the hypothalamic-pituitary-adrenal axis, including the “loophole” in the feedback mechanisms that leads to excessive androgen production (e.g., in congenital adrenal hyperplasia) in the face of an enzyme deficiency specific to the zona fasciculata and cortisol synthesis.
+9.
+Review the regulation and actions of aldosterone.
+Arteriolardilation:↓ BP↑ Arteriolarvasoconstriction; (β2)(muscle)↑ BP(α1)(splanchnic,renal,cutaneous,genital)
+
+BP,bloodpressure.
+Duringadrenalandrogenexcess(e.g.,adrenaltumor,Cushing’ssyndrome,congenitaladrenalhyperplasia),masculinization of women canoccur.Thisinvolvesmasculinizationoftheexternalgenitalia(e.g.,enlargedclitoris)inuteroandexcessivefacialandbodyhair(calledhirsutism)andacneinadultwomen.Excessiveadrenalandrogensalsoappeartoplayaroleinovariandysovulation(i.e.,polycysticovariansyndrome).
+43.14 ).Thismeansthatanenzymaticdefectassociatedwiththesynthesisofcortisol(e.g.,CYP21Bdeficiency)isassociatedwithadramaticincreaseinbothACTH(nonegativefeedbackfromcortisol)andadrenalandrogens(becauseoftheelevatedACTH).Itisthis“loophole”inthehypothalamic-pituitary-adrenalaxisthatgivesriseto congenital adrenal hyperplasia (CAH).
+Regulation of Zona Reticularis Function
+
+ACTH is the primary regulator of the zona reticularis.
+Increasedcortisolsecretioncausesweightgainwithacharacteristiccentripetalfatdistributionanda“buffalohump.”
+
+Thefaceappearsrounded(fatdeposition),andthecheeksmaybereddened,inpartbecauseofthepolycythemia.Thelimbsarethinowingtoskeletalmusclewasting(fromincreasedproteolysis),andmuscleweaknessisevident(frommuscleproteolysisandhypokalemia).Proximalmuscleweaknessisapparent,sothepatientmayhavedifficultyclimbingstairsorrisingfromasittingposition.Theabdominalfataccumulationcoupledwithatrophyoftheabdominalmusclesandthinningoftheskinproducesalargeprotrudingabdomen.Purpleabdominalstriaeareseenasaresultofdamagetotheskinbytheprolongedproteolysis,increasedintraabdominalfat,andlossofabdominalmuscletone.Capillaryfragilityoccursbecauseofdamagetotheconnectivetissuesupportingthecapillaries.Patientsarelikelytoshowsignsofosteoporosisandpoorwoundhealing.Theyhavemetabolicdisturbancesthatincludeglucoseintolerance,hyperglycemia,andinsulinresistance(see
+
+Fig.43.10 ).Prolongedhypercortisolismcanleadtomanifestationsofdiabetesmellitus.Becauseofsuppressionoftheimmunesystemcausedbyglucocorticoids,patientsaremoresusceptibletoinfection.Themineralocorticoidactivitiesofglucocorticoidsandthepossibleincreaseinaldosteronesecretionproducesaltretentionandsubsequentwaterretentionthatresultinhypertension.Excessiveandrogensecretioninwomencanproducehirsutism,malepatternbaldness,andclitoralenlargement(adrenogenitalsyndrome).
+AnyenzymeblockagethatdecreasescortisolsynthesiswillincreaseACTHsecretionandproduceadrenalhyperplasia.Themostcommonformofcongenitaladrenalhyperplasiaisduetodeficiencyoftheenzyme21-hydroxylase (CYP21).
+Congenital adrenal hyperplasia is caused by a congenital enzyme deficiency that blocks production of cortisol.
+The enzyme blockage results in elevated
+
+De Bosscher K, et al.
+Activation of the glucocorticoid receptor in acute inflammation: the SEDIGRAM concept.
+Trends Pharmacol Sci.
+2016;37:4-16.
+Guerineau NC, et al.
+Functional chromaffin cell plasticity in response to stress: focus on nicotinic, gap junction, and voltage-gated Ca2+ channels.
+Adrenal steroidogenesis and congenital adrenal hyperplasia.
+Endocrinol Metab Clin North Am.
+2015;44: 275-296.
+Whittier X, Saag KG.
+Glucocorticoid-induced osteoporosis.
+Rheum Dis Clin North Am.
+2016;42:177-189.
+Upon completion of this chapter the student should be able to answer the following questions: 1.
+Describe the general anatomical components of the male and female reproductive system.
+2.
+Map out the organization of the testis, with the Sertoli cells and developing sperm cells within the intralobular compartment, and the Leydig cells and capillary plexus within the interlobular/interstitial compartment.
+3.
+Describe the processes of spermatogenesis and spermiogenesis.
+4.
+List the functions of the Sertoli cell.
+5.
+Diagram the male hypothalamus/pituitary/testis axis, including all cell types and hormones involved.
+7.
+Map out the organization of the ovary, and describe the various stages of follicular development, ovulation and corpus luteum formation.
+8.
+List the stages and control of female germ cell progression from oogonia to egg.
+9.
+The clinical ramifications of this hormonal dependence include infertility in the face of low sex hormone production, ambiguous genitalia in dysregulated hormone or receptor expression, and hormone-responsive cancers, especially uterine and breast cancer in women and prostate cancer in men.
+The male reproductive system has evolved for continuous lifelong gametogenesis coupled with occasional internal insemination with a high density of sperm (>60 × 106/ mL in 3–5 mL of semen).
+The Testis
+
+Unlike the ovaries, the testes reside outside the abdominal cavity in the scrotum (
+
+Fig.
+44.1).
+This location maintains testicular temperature at about 2°C lower than body temperature, which is crucial for optimal sperm development.
+The human testis is covered by a connective tissue capsule and divided into about 300 lobules by fibrous septa (
+
+Fig.
+44.2 ).
+Within each lobule are two to four loops of seminiferous tubules.
+Each loop empties into an anastomosing network of tubules called the rete testis.
+The rete testis is continuous with small ducts, the efferent ductules, that lead the sperm out of the testis into the head of the epididymis on the superior pole of the testis (see
+
+Fig.
+44.2 ).
+Once in the epididymis, the sperm pass from the head, to the body, to the tail of the epididymis and then to the vas (ductus) deferens.
+Viable sperm can be stored in the tail of the epididymis and vas deferens for several months.
+• Fig.
+44.1 Anatomy of the male reproductive system.
+(Modified from Drake RL et al.
+Gray’s Anatomy for Students.
+entire length of the tubule or in synchrony with every other tubule; there are about 500 seminiferous tubules per testis; see later).
+Because the seminiferous tubules within one testis are about 400 m in length, spermatozoa are continually being generated at many sites within the testis at any given time.
+The Sertoli Cell
+
+Sertoli cells are the true epithelial cells of the seminiferous epithelium and extend from the basal lamina to the lumen (see
+
+Fig.
+44.4 , St).
+Sertoli cells surround sperm cells and provide structural support within the epithelium, and they form adhering and gap junctions with all stages of sperm cells.
+Through formation and breakdown of these junctions, Sertoli cells guide sperm cells toward the lumen as they advance to later stages of spermatogenesis.
+Spermiation requires the final breakdown of Sertoli–sperm cell junctions.
+Another important structural feature of Sertoli cells is the formation of tight junctions between adjacent Sertoli cells (
+
+Fig.
+44.6 ).
+These tight junctions form the physical basis for the blood-testis barrier (see
+
+Fig.
+44.6 ), which creates a specialized immunologically safe microenvironment for developing sperm.
+The peritubular compartment contains the primary endocrine cell of the testis, the Leydig cell (
+
+Fig.
+44.7 ).
+Major sites of 5α-reductase 2 expression are the male urogenital tract, genital skin, hair follicles, and liver.
+5α-Reductase 2 generates DHT, which is required for masculinization of the external genitalia in utero and for many of the changes associated with puberty, including growth and activity of the prostate gland (see ), growth of the penis, darkening and folding of the scrotum, growth of pubic and axillary hair, growth of facial and body hair, and increased muscle mass (
+
+Fig.
+44.9 ).
+The onset of 5α-reductase 1 expression occurs at puberty.
+The AR resides in the cytoplasm bound to chaperone proteins in the absence of ligand.Testosterone-AR
+
+HO 3˜-HSD CYP17 (17-hydroxylase) CH3 CH3 CH3 C O CH3 OH Pregnenolone OH CH3 CH3 CH3 O C O CH3 CH3 CH3 O H C O Progesterone 17(OH) Progesterone Type III 17˜-HSD Into seminiferous tubule T + ABP T • ABP (predominantly as T) SHBG + T CH3 CH3 O O Androstenedione CH3 CH3 O OH Testosterone (T) CH3 CH3 O OH Dihydrotestosterone (DHT) Into peripheral circulation CYP19 (adipose tissue) 5°-Reductase (genital skin, prostate) Estradiol-17˜Leydig cell HO SHBG • T •Fig.
+Only about 30% of the 17-ketosteroids in urine are from the testis; the rest are produced from adrenal androgens.
+The testis is regulated by an endocrine axis (Fig.
+Thereisanimportant“loophole”inthemalereproductiveaxisthatisbasedonthefactthatintratesticular levels of testosterone needtobegreaterthan100-foldhigherthancirculatinglevelsofthehormonetomaintainnormalratesofspermatogenesis,yetitisthecirculating levels of testosterone (and estradiol) thatprovidethenegativefeedbacktothepituitaryandhypothalamus.ThismeansthatexogenousadministrationoftestosteronecanraisecirculatinglevelsoftestosteroneandestradiolsufficienttoinhibitLHbutnotsufficienttoaccumulateinthetestisattherequiredconcentrationfornormalspermatogenesis.However,thedecreasedLHlevelswilldiminishintratesticularproductionoftestosteronebyLeydigcells,whichresultsinreducedlevels ofspermatogenesis(Fig.44.11 ).This“loophole”iscurrentlybeinginvestigatedasapossiblestrategyfordevelopingamale oral contraceptive.
+Itisalsothebasisforsterility insomecasesofsteroid abuse inmen.
+The epithelium of the epididymis is secretory and adds numerous components to the seminal fluid.
+Spermatozoa that enter the head of the epididymis are weakly motile but are strongly unidirectionally motile by the time they exit the tail.
+Spermatozoa also undergo the process of decapacitation, which involves changes in the cell membrane to prevent spermatozoa from undergoing the acrosome reaction before contact with an egg (see later).
+Sperm become capacitated by the female reproductive tract within the oviduct.
+44.11 Thedifferenceinintratesticulartestosteroneversuscirculatingtestosteroneconcentrationsanditsimportanceinthehypothalamic-pituitary-testisaxis.Upper panel, Feedbackloopinanormaladultman.Lower panel, Administrationoftestosterone(oranandrogenicanalogue)increasescirculatingtestosterone(androgen)levels,whichinturnincreasenegativefeedbackonreleaseofLH.DecreasedLHlevelsdiminishLeydigcellactivityandintratesticularproductionofandrogen.Loweredintratesticulartestosteronelevelsresultinreducedspermproductionandcancauseinfertility.(Theinhibinfeedbackloophasbeenomittedfromthisdiagram.)(ModifiedfromWhiteBA,PorterfieldSP.Endocrine Physiology.
+4thed.Philadelphia:Mosby;2013.) 2.
+Sperm storage and emission.
+Sperm are stored in the tail The vas deferens has a very thick muscularis that is richly of the epididymis and vas deferens for several months innervated by sympathetic nerves.
+Normally in response without loss of viability.
+The primary function of the vas to repeated tactile stimulation of the penis during coitus, deferens, besides providing a storage site, is to propel the muscularis of the vas deferens receives bursts of symsperm during sexual intercourse into the male urethra.
+pathetic stimulation that cause peristaltic contractions.
+Emptying of the contents of the vas deferens into the prostatic urethra is called emission.
+Emission immediately precedes ejaculation, which is the propulsion of semen out of the male urethra.
+3.
+Production and mixing of sperm with seminal contents.
+During emission, contraction of the vas deferens coincides with contraction of the muscular coats of the two accessory sex glands, the seminal vesicles (right and left) and the prostate gland (which surrounds the prostatic urethra).
+At this point, sperm become mixed with all the components of semen.
+The seminal vesicles secrete approximately 60% of the volume.
+These glands are the primary source of fructose, a critical nutrient for sperm.
+The seminal vesicles also secrete semenogelins, which induce coagulation of semen immediately after ejaculation.
+The alkaline secretions of the prostate, which make up about 30% of the volume, are high in citrate, zinc, spermine, and acid phosphatase.
+Prostate-specific antigen (PSA) is a serine protease that liquefies coagulated semen after a few minutes.
+The female reproductive system is composed of the gonads, called ovaries, and the female reproductive tract, which includes the oviducts, uterus, cervix, vagina, and external genitalia.
+The Ovary
+
+The ovary is located within a fold of peritoneum called the broad ligament, usually close to the lateral wall of the pelvic cavity (
+
+Fig.
+44.13 ).
+Because the ovary extends into the peritoneal cavity, ovulated eggs briefly reside within the peritoneal cavity before they are captured by the oviducts.
+The ovary is divided into an outer cortex and inner medulla (
+
+Fig.
+44.14 ).
+Neurovascular elements innervate the medulla of the ovary.
+The cortex of the ovary is composed of a densely cellular stroma.
+Within this stroma reside the ovarian follicles (see
+
+Fig.
+44.14, F ), which contain a primary oocyte surrounded by follicle cells.
+44.14 Histology of the ovary.
+CL, corpus luteum; F, follicle.
+(Modified from Young B et al.
+Wheater’s Functional Histology.
+A Text and Colour Atlas.
+5th ed.
+London: Churchill Livingstone; 2006.) and a layer of simple epithelium consisting of ovarian surface epithelial cells.
+There are no ducts emerging from the ovary to convey its gametes to the reproductive tract.
+Thus the process of ovulation involves an inflammatory event that erodes the wall of the ovary.
+After ovulation the ovarian surface epithelial cells rapidly divide to repair the wall.
+The majority of ovarian cancer originates from this highly proliferative epithelium.
+Growth, Development, and Function  of the Ovarian Follicle
+
+The ovarian follicle is the functional unit of the ovary, and it performs both gametogenic and endocrine functions.
+A histological section of the ovary from a premenopausal cycling woman contains follicular structures at many different stages of development.
+The life history of a follicle can be divided into the following stages: 1.
+2.
+3.
+4.
+dominant (preovulatory, graafian) follicle 5.
+dominant follicle within the periovulatory period 6.
+corpus luteum (of menstruation or of pregnancy) 7.
+Fig.
+44.15 ) represent the earliest and simplest follicular structure in the ovary.
+At menopause, less than 1000 primordial follicles are left in the ovary.
+Primordial follicles are lost primarily from death as a result of follicular atresia.
+However, a small subset of primordial follicles will enter follicular growth in waves.
+Because the ovarian follicular reserve represents a fixed finite number, the rate at which resting primordial follicles die or begin to develop (or both) will determine the reproductive life span of a woman.
+Age at the onset of menopause has a strong genetic component but is also influenced by environmental factors.
+For example, cigarette smoking significantly depletes the ovarian reserve.
+An overly rapid rate of atresia or development will deplete the reserve and give rise to premature ovarian insufficiency.
+Pituitary gonadotropins maintain a normal ovarian reserve by promoting the general health of the ovary.
+Mural granulosa cells become highly steroidogenic and remain in the ovary after ovulation to differentiate into the corpus luteum.
+Cumulus cells are the inner cells that surround the oocyte (they are also referred to as the cumulus oophorus and corona radiata).
+The innermost layer of cumulus cells maintains gap and adhesion junctions with the oocyte.
+Cumulus cells are released with the oocyte (collectively referred to as the cumulus-oocyte complex) during the process of ovulation.
+The Dominant Follicle During the Periovulatory Period
+
+The periovulatory period is defined as the time from the onset of the LH surge to expulsion of the cumulus-oocyte complex out of the ovary (i.e., ovulation).
+This process lasts for 32 to 36 hours in women.
+Starting at the same time and superimposed on the process of ovulation is a change in the steroidogenic function of theca and mural granulosa cells.
+Thus the LH surge induces the onset of complex processes during the periovulatory period that complete the gametogenic function of the ovary for a given month and switches the endocrine function to prepare the female reproductive tract for implantation and gestation.
+The LH surge induces dramatic structural changes in the dominant follicle that involves its rupture, ovulation of the cumulus-oocyte complex, and biogenesis of a new structure called the corpus luteum from the remaining thecal and mural granulosa cells.
+Major structural changes occur during this transition: 1.
+Regression appears to involve release of the prostaglandin PGF2α from both granulosa lutein cells and the uterus in response to declining levels of progesterone during the second week of the luteal phase.
+The corpus luteum is ultimately turned into a scarlike body called the corpus albicans, which sinks into the medulla of the ovary and is slowly absorbed.
+The Gamete
+
+The LH surge induces two parallel events, ovulation and luteinization.
+If ovulation occurs normally, the corpus luteum is devoid of a gamete.
+As discussed later the midluteal phase is synchronized with early embryogenesis so the uterus is optimally primed when a blastocyst tumbles into the uterus around day 22 of the menstrual cycle.
+Estradiol continues to be produced by theca lutein cells and granulosa lutein cells.
+The thecal cells typically persist and repopulate the cellular stroma of the ovary.
+The thecal cells retain LH receptors and the ability to produce androgens and are collectively referred to as the “interstitial gland” of the ovary.
+Follicles can undergo atresia at any time during development.
+The reproductive function of the menstrual cycle is the collective orchestration by ovarian hormones of the functions of the hypothalamus, pituitary, uterus, oviduct, cervix, and vagina—and even the ovary itself—to: (1) produce a fertilizable gamete (egg), (2) provide a supportive environment for intercourse, reception of sperm, fertilization of egg and early embryogenesis, (3) prepare the uterine lining for implantation, placentation and pregnancy, and (4) minimize the possibility of a superimplantation (i.e., a second implantation) from occurring, and/or prevent an ascending infection from moving up to the uterus from the vagina.
+The first half of the monthly menstrual cycle is referred to as the follicular phase of the ovary and is characterized by recruitment and growth of a large antral follicle, selection of the dominant follicle, and growth of the dominant follicle until ovulation.
+The second half of the monthly menstrual cycle is referred to as the luteal phase of the ovary and is dominated by hormonal secretions of the corpus luteum.
+The corpus luteum must secrete both progesterone and estradiol for progression of the normal cycle.
+A highly dynamic “conversation” occurs among the ovary, pituitary, and hypothalamus in which the events of the menstrual cycle are orchestrated, beginning with the ovary at the end of the luteal phase of a previous nonfertile cycle (
+
+Fig.
+44.23 ).
+Events that follow are numbered according to
+
+Fig.
+44.24 : Event 1: In the absence of fertilization and implantation, the corpus luteum regresses and dies (called luteolysis).
+Event 5: The ovary’s response to declining FSH levels is follicular atresia of all of the recruited follicles except for one dominant follicle (see
+
+Fig.
+Follicular Phase LATE LUTEAL (d25-28) MID-LUTEAL (d17-24) Corpus luteum from ovulated dominant follicle Large antral recruitable follicles Dying corpus luteum (corpus albicans) If no implantation no rescue by hCG Maintains active corpus luteum FSH recruits large antral follicles new cycle starts Loss of negative feedack from ovary after corpus luteum dies Gonado-tropes GnRH neurons Kisspeptin neurons GnRH rapid pulses Gonado-tropes GnRH neurons Kisspeptin neurons GnRH slow pulses (–)(–)High P4 moderate & inhibition FSH Peak Basal LH & FSH No E2 inhibin or P4 B.
+Luteal Phase
+
+CHAPTER 44 The Male and Female Reproductive Systems 809 1.
+Corpus luteum dies, E and P levels fall.
+5.
+Declining FSH levels progressively cause atresia of all but 1 follicle – leading to selection of dominant follicle, which produces high levels of E.
+9.
+The corpus luteum progressively becomes less sensitive to basal LH – dies if levels of LH-like activity (i.e., hCG) do not increase.
+3.
+FSH recruits a cohort of large antral follicles to enter rapid growth phase.
+Follicles secrete low amounts of E and inhibin.
+7.
+LH surge induces meiotic maturation, ovulation and luteinization.
+The corpus luteum produces high P, along with E and inhibin.
+4.
+E and inhibin negatively feed back on FSH.
+FSH LH Pituitary
+
+Progesterone OvaryEstradiol-17˜2.
+Pituitary responds to falling E and P by increasing FSH secretion.
+6.
+High E has positive feedback on gonadotropes— LH (and some FSH) surges.
+8.
+High P, E and inhibin negatively feed back on LH and FSH, returning them to basal levels.
+•Fig.
+44.24 Thehumanmenstrualcycle,withemphasisonthe“dialogue”betweenovaryandpituitarygonadotropes.NotethattherelativechangesinthelevelsofE2andinhibinareshownbythesameline.
+From this sequence of events it is evident that the ovary is the primary clock for the menstrual cycle.
+The timing of the two main pituitary-based events—the transient rise in FSH that recruits large antral follicles and the LH surge that induces ovulation—is determined by two ovarian events.
+The Oviduct
+
+The oviducts (also called the uterine tubes and the fallopian tubes) are muscular tubes with the distal ends close to the surface of each ovary and the proximal ends traversing the wall of the uterus.
+The oviducts are divided into four sections (going from distal to proximal): the infundibulum, or open end of the oviduct, which has fingerlike projections called fimbriae that sweep over the surface of the ovary; the ampulla, which has a relatively wide lumen and extensive folding of the mucosa; the isthmus, which has a relatively narrow lumen and less mucosal folding; and the intramural or uterine segment, which extends through the uterine wall at the superior corners of the uterus (
+
+Fig.
+44.25
+
+The main functions of the oviducts are to: 1.
+Capture the cumulus-oocyte complex at ovulation and transfer the complex to a midway point (the ampullary-isthmus junction), where fertilization takes place.
+Oviductal secretions coat and infuse the cumulusoocyte complex and are likely required for viability and fertilizability.
+2.
+Provide a site for sperm storage.
+Women who ovulate up to 5 days after sexual intercourse can get pregnant.
+Sperm remain viable by adhering to the epithelial cells lining the isthmus.
+The secretions of the oviduct also induce capacitation and hyperactivity of sperm.
+3.
+Secrete fluids that provide nutritional support to the preimplantation embryo.
+The timing of movement of the embryo into the uterus is critical because the uterus has an implantation window of about 3 days.
+4thed.Philadelphia:Mosby;2013.)Fundus of uterusIsthmusAmpulla Infundibulum with fimbriae Uterine (fallopian) tube Ovary Body (corpus) of uterus Internal genitalia External genitalia Cervix of uterus Vagina Clitoris Vaginal introitus Opening of female urethra Mons pubis Labia majora Labia minora
+
+The wall of the oviduct is composed of a mucosa (called the endosalpinx), a two-layered muscularis (called the myosalpinx), and an outer-lying connective tissue (the perisalpinx).
+The endosalpinx is thrown into many folds, almost to the extent that the lumen is obliterated, and is lined by a simple epithelium made up of two cell types: ciliated cells and secretory cells.
+The cilia are most numerous at the infundibular end and propel the cumulus-oocyte complex toward the uterus.
+The cilia on the fimbriae are the sole mechanism for transport of the ovulated cumulus-oocyte complex.
+Once the complex passes through the ostium of the oviduct and enters the ampulla, it is moved by both cilia and peristaltic contractions of the muscularis.
+The secretory cells produce a protein-rich mucus that is conveyed along the oviduct to the uterus by the cilia.
+This ciliary-mucus escalator maintains a healthy epithelium, moves the cumulus-oocyte complex toward the uterus, and may provide directional cues for swimming sperm.
+Movement of the cumulus-oocyte complex slows at the ampullary-isthmus junction, where fertilization normally takes place.
+The Uterus
+
+The uterus is a single organ that sits in the midline of the pelvic cavity between the bladder and the rectum.
+The mucosa of the uterus is called the endometrium, the three-layered thick muscularis is called the myometrium, and the outer connective tissue and serosa are called the perimetrium.
+The parts of the uterus are (1) the fundus, which is the portion that rises superiorly from the entrance of the oviducts, (2) the body of the uterus, which makes up most of the uterus, (3) the isthmus, a short narrowed part of the body at its inferior end, and (4) the cervix, which extends into the vagina (see Figs.
+44.13 and 43.25).
+Because the cervical mucosa is distinct from the rest of the uterus and does not undergo the process of menstruation, it will be discussed separately later.
+The established functions of the uterus are all related to fertilization and pregnancy (discussed later).
+The main functions of the uterus are to: 1.
+assist movement of sperm from the vagina to the oviducts 2.
+provide a suitable site for attachment and implantation of the blastocyst, including a thick nutrient-rich stroma 3.
+limit the invasiveness of the implanting embryo so it stays in the endometrium and does not reach the myometrium 811 •Fig.
+provide strong muscular contractions to expel the fetus and placenta at term To understand the function of the uterus and uterine changes during nonfertile menstrual cycles, the fine structure of the endometrium and the relationship of uterine blood supply to the endometrium will be reviewed (Fig.
+44.26).
+The luminal surface of the endometrium is covered with a simple cuboidal/columnar epithelium.
+The epithelium is •Fig.
+The rising levels of estrogen during the mid to late follicular phase of the ovary induce the proliferative phase of the uterine endometrium.
+In addition, estrogen induces expression of progesterone receptors, thereby “priming” the uterine endometrium so it can respond to progesterone during the luteal phase of the ovary.
+By ovulation, the thickness of the stratum functionalis has been reestablished under the proliferative actions of estradiol-17β (see
+
+Fig.
+44.27 ).
+After ovulation the corpus luteum produces high levels of progesterone along with estradiol-17β.
+The luteal phase of the ovary switches the proliferative phase of the uterine endometrium to the secretory phase.
+In general, progesterone inhibits further endometrial growth and induces differentiation of epithelial and stromal cells.
+Progesterone induces the uterine glands to secrete a nutrient-rich product that supports blastocyst viability.
+As the secretory phase proceeds the mucosal uterine glands become corkscrewed and sacculated (see
+
+Fig.
+44.27 ).
+Progesterone also induces changes in adhesivity of the surface epithelium, thereby generating the “window of receptivity” for implantation of an embryo (see nancy).
+Additionally, progesterone promotes differentiation of stromal cells into “predecidual cells,” which must be prepared to form the decidua of pregnancy or to orchestrate menstruation in the absence of pregnancy.
+•Fig.
+Menstruation coincides with the early follicular phase of the ovary.
+Because endometrial tissue is naturally sloughed in fragments that contain viable cells, endometrial tissue occasionally gains access to other parts of the female tract (e.g., oviducts, ovary), as well as the lower part of the abdomen and associated structures (e.g., rectouterine pouch of Douglas, as shown in
+
+Fig.
+44.13 ).
+These implants give rise to endometriosis—a foci of hormonally responsive endometrial tissue outside the uterus.
+The Cervix
+
+The cervix is the inferior extension of the uterus that projects into the vagina (see
+
+Figs.
+44.13 44.25 ).
+It has a mucosa that lines the endocervical canal, which has a highly elastic lamina propria and a muscularis that is continuous with the myometrium.
+The part of the cervix that extends into the vaginal vault is called the ectocervix, whereas the part surrounding the endocervical canal is called the endocervix.
+The openings of the endocervical canal at the uterus and vagina are called the internal cervical os and the external cervical os, respectively.
+The cervix acts as a gateway to the upper female tract—at midcycle the endocervical canal facilitates sperm viability and entry.
+At term, cervical softening and dilation allow passage of the newborn and placenta from the uterus into the vagina.
+Hormonal Regulation of Cervical Mucus During the Menstrual Cycle
+
+The endocervical canal is lined by simple columnar epithelium that secretes cervical mucus in a hormonally responsive manner.
+The mucosa is surrounded by a relatively thin (i.e., relative to the uterus and cervix) two-layered muscularis and an outer connective tissue.
+The vaginal wall is innervated by branches of the pudendal nerve, which contribute to sexual pleasure and orgasm during intercourse.
+Hormonal Regulation During the Menstrual Cycle
+
+The superficial cells of the vaginal epithelium are continually desquamating, and the nature of these cells is influenced by the hormonal environment.
+The External Genitalia
+
+The female external genitalia are surrounded by the labia majora (homologues of the scrotum) laterally and the mons pubis anteriorly (see
+
+Fig.
+44.25 ).
+The vulva collectively refers to an area that includes the labia majora and mons pubis plus the labia minora, the clitoris, the vestibule of the vagina, the vestibular bulbs (glands), and the external urethral orifice.
+The vulva is also referred to as the pudendum by clinicians.
+The external genitalia and vagina are responsive to androgens (testosterone and dihydrotestosterone) and estrogen.
+Both hormones have profound effects on the ovary, oviduct, uterus, cervix, vagina, and external genitalia and on the hypothalamus and pituitary.
+Although the ovary is the primary site of estrogen production, peripheral aromatization of androgens to estrogens can generate locally high levels of estradiol-17β in some tissues.
+Indeed, it is the endocrine function of fetal placental tissue that maintains a quiescent gravid uterus, (2) alters maternal physiology to ensure fetal nutrition in utero, (3) alters maternal pituitary function and mammary gland development to ensure ongoing fetal nutrition after birth, and determines the time of labor and delivery (also called parturition).
+Just before ovulation the ovary is in the late follicular stage and produces high levels of estrogen.
+At this time the ovary is in the midluteal phase and secreting large amounts of progesterone.
+Progesterone stimulates secretion from the uterine glands, which provide nutrients to the embryo.
+This is referred to as histiotropic nutrition and is an important
+
+CHAPTER 44 The Male and Female Reproductive Systems 817 •Fig.
+44.30 Synchronizationofeventsofthemenstrualcycle(ovaryandendometrium)withfertiliza-tion,earlyembryonicdevelopmentwithintheoviduct,andimplantationofembryo(blastocyst)intotheuterineendometrium.E2,estradiol;P4,progesterone.(ModifiedfromWhiteBA,PorterfieldSP.Endocrine Physiology.
+4thed.Philadelphia:Mosby;2013.)d13 Peak E2 levels Onset of LH surge Dominant follicle-high E2 output d7 Ovary and pituitary Late follicular phase d13 Resumption of meiosis d20 Blastocyst in uterus d14 d15 Early luteal phase d15 First polar body and arrest at metaphase II 35 hours after onset of LH surge d21 Late luteal phase Growth of functional zone Induction of P4 receptors P4 induces secretion from E2-primed glands, and opposition of E2 mitogenic effects Receptive period Decreased antiadhesion protein expression Increased adhesion protein expression Uterine endometrium Arrested primary oocyte Egg and embryo Late proliferative phase Early secretory phase Late secretory phase d28 Rescue of CL by hCG d20 d24 d16 Fertilization pronuclear stage d23 Blastocyst hatches from zona pellucida and implantation begins on day 22–23 (6–7 days after fertilization) d22d17 2-cell embryo d26 Completion of interstitial implantation mode of maternal-to-fetal transfer of nutrients for about the first trimester of pregnancy, after which it is replaced by hemotropic nutrition (see later).
+Progesterone inhibits myometrial contraction and prevents release of paracrine factors (e.g., cytokines, prostaglandins, chemokines, and vasoconstrictors) that lead to menstruation.
+Progesterone induces the “window of receptivity” in the uterine endometrium, which exists from about day 20 to day 24 of the menstrual cycle.
+This receptive phase is associated with increased adhesivity of the endometrial epithelium and involves formation of cellular extensions called pinopodes on the apical surface of endometrial epithelia, along with increased expression of adhesive proteins (e.g., integrins, cadherins) and decreased expression of antiadhesive proteins (e.g., mucins) in the apical cell membrane.
+When a fertilized egg implants in the uterus, the uterine endometrium is at its full thickness, is actively secreting, and is capable of tightly adhering to the implanting embryo.
+Fertilization accomplishes both recombination of genetic material to form a new genetically distinct organism and initiation of events that begin embryonic development.
+Several steps must occur to achieve successful (unassisted) fertilization (Fig.
+Thus the first week of embryogenesis takes place within the lumens of the oviduct and uterus.
+For most of this time the embryo remains encapsulated by the zona pellucida.
+The first two cleavages take about 2 days, and the embryo reaches a 16-cell morula by 3 days.
+The outer cells of the morula become tightly adhesive with each other and begin transporting fluid into the embryonic mass.
+During days 4 and 5 the transport of fluid generates a cavity called the blastocyst cavity, and the embryo is now called a blas
+
+Fig.
+44.33 ).
+The blastocyst is composed of two subpopulations of cells: an eccentric inner cell mass and an outer epithelial-like layer of trophoblasts.
+The region of the trophoblast layer immediately adjacent to the inner cell mass is referred to as the embryonic pole, and it is this region that attaches to the uterine endometrium at
+
+Fig.
+44.33
+
+The embryo resides within the oviduct during the first 3 days and then enters the uterus.
+By 5 to 6 days of develop ment the trophoblasts of the blastocyst secrete proteases that digest the outer-lying zona pellucida.
+At this point, corresponding to about day 22 of the menstrual cycle, the “hatched” blastocyst is able to adhere to and implant into the receptive uterine endometrium (see
+
+Fig.
+Thedecidualresponseoccursonlyintheuterus.Thusthehighlyinvasivenatureofthehumanembryoposesconsiderablerisktothemotherinthecaseofectopic implantation.
+Ectopic implantation referstoimplantationofanembryoatasiteotherthantheuterus,andectopic pregnancy referstoadevelopingembryoatasiteofectopicimplantation.Mostectopicpregnancies(>90%)occurwithintheoviducts(calledtubal pregnancies),buttheycanalsooccurintheovaryandabdominalcavity.Implantationintheoviductsisoftenassociatedwithlong-terminfectionandinflammation(calledpelvic inflammatory disease)andobstructionofthetube.Inatubalpregnancythehighlyinvasivenatureofthehumansyncytiotrophoblast,whichisnormallymoderatedbytheuterinedecidualresponse,usuallyleadstoburrowingoftheimplantedembryothroughthewalloftheoviduct.Althoughabdominalpregnanciescanproceedtoterm,undetectedoviductalpregnanciesusuallyleadtoruptureoftheoviductalwall.Theresultinginternalhemorrhagecanbecatastrophictothemotherandrequiresimmediatesurgicalintervention.
+The placenta produces a high amount of progesterone, which is absolutely required to maintain a quiescent myometrium and a pregnant uterus.
+Progesterone production by the placenta is largely unregulated—the placenta produces as much progesterone as the supply of cholesterol and the levels of CYP11A1 and 3β-HSD allow (
+
+Fig.
+44.35 ).
+Notably, placental steroidogenesis differs from that in the adrenal cortex, ovaries, and testis in that cholesterol is transported into the placental mitochondria by a mechanism that is independent of StAR protein.
+Thus this first step in steroidogenesis is not a regulated rate-limiting step in the placenta as it is in other steroidogenic glands.
+This means that fetuses with an inactivating mutation in StAR protein will develop lipoid congenital adrenal hyperplasia (see ) and hypogonadism but will have normal progesterone levels produced by their placenta.
+Progesterone production by the placenta does not require fetal tissue.
+Consequently, progesterone levels are largely independent of fetal health and cannot be used as a measure of fetal health.
+Maternal progesterone levels continue to increase throughout pregnancy.
+•Fig.
+CRH itself promotes myometrial contractions by sensitizing the uterus to oxytocin and prostaglandins (see ).
+Because estrogens stimulate prostaglandin synthesis in the uterus, amnion, and chorion, the rising estrogen levels late in gestation can increase uterine prostaglandin formation before parturition.
+Uterine size is thought to be a factor regulating parturition because stretch of smooth muscle, including the uterus, increases muscle contraction.
+In addition, uterine stretch stimulates uterine prostaglandin production.
+Multiple births generally occur prematurely.
+With onset of the luteal phases of the ovary, progesterone and estrogen induce ductal growth and formation of rudimentary alveoli.
+4thed.Philadelphia:Mosby;2013.)Magnocellular neurons Parvicellular neurons Lactotropes Gonadotropes Lactational amenorrhea Parvicellular neurons Hypothalamus Breast Ovary Pars distalis Pars nervosa ˜ GnRH˜ Dopamine ˜ LH and FSH ° PRF??
+° Prolactin GalactopoiesisConcentration of myoepithelial cells Milk let-down Sucking at nipple ° Oxytocin (lactogenesis).
+Emergency contraception involveshormonaltreatmentdesignedtoinhibitordelayovulation,inhibitcorpusluteumfunction,disruptthefunctionoftheoviductsanduterus,oranycombinationofthesemechanisms.Forexample,candidatesforemergencycontraceptionincludewomenwhoaresexuallyassaultedorwhoexperiencedfailureofabarriermethod(e.g.,rupturedcondom).Therearemorethan20typesofcommerciallyavailable“morning-after”pills.Thecurrentlypreferredmedicationislevonorgestrel (Plan B), whichisasyntheticprogestin-onlypill.Theefficacyofthepillisinverselycorrelatedwiththetimeitistakenafterintercourse.Theexactmechanismofactionisnotknown.Treatmenthasnoeffectifimplantationhasoccurred.
+Medical(hormonal) termination ofpregnancy(abortion)canbeachievedupto49days’gestationbyadministrationofmifepristone (RU-486), aprogesteronereceptorantagonistthatinducescollapseofthepregnantendometrium.Mifepristoneisfollowed48hourslaterbyingestionorvaginalinsertionofasynthetic prostaglandin E (e.g.,misoprostol),whichinducesmyometrialcontractions.
+alveolar and ductal lumens.
+The reproductive systems are composed of gonads, an internal reproductive tract with associated glands, and external genitalia.
+Seminiferous tubules in the testis contain Sertoli cells and developing sperm cells.
+4.
+Spermatogenesis refers to the progression of sperm cells from spermatogonia through the processes of meiosis and spermiogenesis to form mature spermatozoa.
+5.
+Sertoli cells have many functions, including production of androgen-binding protein (ABP) and fluid and creation of the blood-testis barrier.
+7.
+Leydig cells are stromal cells that reside outside the seminiferous tubules.
+It can be converted peripherally to DHT, which is more active in certain tissues (e.g., prostate), or to estradiol.
+9.
+Leydig cells are regulated within a hypothalamicpituitary-testicular axis.
+The hypothalamus produces GnRH, which stimulates pituitary gonadotropes to secrete LH and FSH.
+Testosterone, DHT, and estradiol have numerous actions on the male reproductive tract, external genitalia, and male secondary sex characteristics, as well as on other organ systems (e.g., blood cell production, lipoprotein production, bone maturation).
+11.
+The male tract includes tubal structures (epididymis, ductus deferens, and male urethra), accessory sex glands (seminal vesicles, prostate), and the penis.
+The seminal vesicles and the prostate produce most of the ejaculate, which nourishes, buffers, and protects sperm.
+12.
+The follicle is the functional unit of the ovary.
+Follicles contain epithelial cells (granulosa and cumulus) and outer stromal cells (thecal).
+All these cells surround a primary oocyte that remains arrested in the first meiotic prophase until just before ovulation.
+14.
+Follicles develop from the smallest (primordial) to a large antral follicle over a period of months.
+The latter part of follicular development requires gonadotropins.
+15.
+The menstrual cycle refers to an approximately 28-day cycle that is driven by the following ovarian events: development of one large antral follicle to a preovulatory follicle (follicular phase), ovulation, and formation and death of a corpus luteum of menstruation (luteal phase).
+16.
+The follicular phase of the ovary corresponds to the menstrual and proliferative phases of the uterine endometrium.
+The luteal phase of the ovary corresponds to the secretory phase of the uterine endometrium.
+17.
+One dominant follicle is selected per menstrual cycle—usually the largest follicle with the most FSH receptors.
+18.
+High levels of estradiol occur around midcycle and exert positive feedback on gonadotropin secretion.
+This induces the LH (and a smaller FSH) surge.
+The midcycle gonadotropin surge induces (a) meiotic maturation of the primary oocyte so that it progresses to a secondary oocyte (with one polar body) arrested at metaphase of the second meiotic division, (b) breakdown of the ovarian and follicular wall so that the oocyte-cumulus complex is extruded (called ovulation), and (c) differentiation of the remaining follicular cells into a corpus luteum.
+The corpus luteum produces high levels of progesterone, estradiol, and inhibin.
+19.
+If pregnancy does not occur, the corpus luteum will die in 14 days.
+This constitutes the luteal phase of the menstrual cycle.
+20.
+The oviducts capture the ovulated cumulus-oocyte complex and transport it medially into the oviduct and toward the uterus.
+During the mid to late follicular phase (days 6–14 of the menstrual cycle), the ovary produces estradiol, which induces all cells of the endometrium to proliferate (called the proliferative phase of the uterus).
+23.
+After ovulation the ovary enters the luteal phase (days 16–28) and produces progesterone.
+Progesterone stimulates secretion from the uterine glands (called the secretory phase of the uterus).
+24.
+In the absence of an implanting embryo the corpus luteum dies, progesterone production ceases, and the uterine endometrium is sloughed (called the menstrual phase, or period, of the uterus—this corresponds to days 1 to 5 of the follicular phase of the ovary).
+25.
+The cervix is the lower portion of the uterus.
+Cervical mucus is hormonally regulated so that at midcycle in response to estrogen, cervical mucus promotes entry of sperm into the uterus from the vagina.
+During the luteal phase in response to progesterone, cervical mucus becomes thick and poses a barrier to entry of sperm and microbes into the uterus.
+We wish to thank Dr.
+Lisa Mehlmann for her advice on this chapter, and especially for help in drawing
+
+Figures 44.31 44.32
+
+Achar S, et al.
+Is DHT production by 5alpha-reductase friend or foe in prostate cancer?
+Front Oncol.
+2014;4:article 247.
+26.
+Fertilization is a complex series of events that occur in the oviduct and lead to penetration of the oocyte by sperm.
+27.

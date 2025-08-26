@@ -1,0 +1,209 @@
+Many tissues, especially the skin, oral mucosa, conjunctiva, and gastrointestinal tract, are constantly colonized by microbial communities—called the microbiome—that consist of archaea, bacteria, and fungi but cause no damage to the host.
+These are also called commensal microorganisms, since they can have a symbiotic relationship with the host.
+Such individuals frequently develop lung infections caused by bacteria that colonize the epithelial surface but do not cross it (see Fig.
+2.7).
+In the gut, peristalsis is an important mechanism for keeping both food and infectious agents moving through the body.
+2.5 Many barriers prevent pathogens from crossing epithelia and colonizing tissues.
+The cilia propel the mucus outward and help prevent colonization of the airways by bacteria.
+The dehydrated mucus layer impairs the ability of cilia to propel it, leading to frequent bacterial colonization and resulting inflammation of the airway.
+Courtesy of J.
+Ritter.
+antimicrobial peptides.
+The body rapidly repairs damaged epithelial surfaces, but even without epithelial damage, pathogens may establish infection by specifically adhering to and colonizing epithelial surfaces, using the attachment to avoid being dislodged by the flow of air or fluid across the surface.
+Through particular cell-surface interactions, highly differentiated epithelia protect against both microbial colonization and invasion.
+The self-renewal of these two types of cells is dependent on a cytokine called interleukin 34 (IL-34) that is produced in these tissues and acts on the same receptor as macrophage-colony stimulating factor (M-CSF).
+Cortez, V.S., Robinette, M.L., and Colonna, M.: Innate lymphoid cells: new insights into function and development.
+Curr.
+Opin.
+Immunol.
+2015, 32:71–77.
+Spits, H., Artis, D., Colonna, M., Diefenbach, A., Di Santo, J.P., Eberl, G., Koyasu, S., Locksley, R.M., McKenzie, A.N., Mebius, R.E., et al.: Innate lymphoid cells—a proposal for uniform nomenclature.
+Nat.
+Rev.
+Immunol.
+2013, 13:145–149.
+3‑24 NK cells are activated by type I interferon and macrophage‑derived cytokines.
+This is colonized by cells of hematopoietic origin that give rise to large numbers of thymocytes, which are committed to the T-cell lineage, and to intrathymic dendritic cells.
+Thymocytes are not simply passengers within the thymus: they influence the arrangement of the thymic epithelial cells on which they depend for survival, inducing the formation of a reticular epithelial structure that surrounds the developing thymocytes (Fig.
+8.17).
+The cellular architecture of the human thymus is illustrated in Fig.
+8.16.
+Major activities of effector cytokines are highlighted in CsF, colony-stimulating factor; IBd, inflammatory bowel disease; no, red.
+The mixture of cytokines secreted by a given cell type produces nitric oxide.
+Krug, A., Veeraswamy, R., Pekosz, A., Kanagawa, O., Unanue, E.R., Colonna, M., and Cella, M.: Interferon-producing cells fail to induce proliferation of naïve T cells but can promote expansion and T helper 1 differentiation of antigen-experienced unpolarized T cells.
+J.
+Exp.
+Med.
+2003, 197:899–906.
+Swiecki, M., and Colonna, M.: Unraveling the functions of plasmacytoid dendritic cells during viral infections, autoimmunity, and tolerance.
+Immunol.
+Rev.
+2010, 234:142–162.
+XBP1 is also required for plasma cells to colonize bone marrow successfully.
+IgA antibodies secreted onto the mucosal surfaces of the intestinal, respiratory, and reproductive tracts are particularly important in inhibiting the colonization of these surfaces by pathogens and in preventing infection of the epithelial cells.
+Hu, C.C., Dougan, S.K., McGehee, A.M., Love, J.C., and Ploegh, H.L.: XBP-1 regulates signal transduction, transcription factors and bone marrow colonization in B cells.
+EMBO J.
+2009, 28:1624–1636.
+In Chapters 2 and 3, we saw how innate immunity is brought into play in the earliest phases of an infection and is probably sufficient to prevent colonization of the body by most of the microorganisms encountered in the environment.
+The infectious agent colonizes and its numbers increase as it replicates.
+It must either adhere to the epithelial surface and colonize it, or penetrate it to replicate in the tissues (Fig.
+11.2).
+This scanning electron micrograph of mouse colon shows the head of the parasite buried in an epithelial cell and its posterior lying free in the lumen.
+Panel b: a cross-section of crypts from the colon of a mouse infected with T.
+trichiura shows the markedly increased production of mucus by goblet cells in the intestinal epithelium.
+The mucus is seen as large droplets in vesicles inside the goblet cells and stains dark blue with periodic acid–Schiff reagent.
+Magnification ×400.
+pathogen colonizes the surface of the lung epithelium and invades lung tissue.
+The requirement for CD4 T cells seems to be due, at least in part, to a requirement for the macrophage-activating cytokines IFN-γ and TNF-α produced by TH1 cells.
+11-9 TH2 cells coordinate type 2 responses to expel intestinal helminths and repair tissue injury.
+In the developing world, the intestines of virtually all animals and humans are colonized by helminth parasites (Fig.
+11.14).
+In the intestines, which are the most common site of worm infestation, each of these actions is a critical component of the host response, as it helps to eliminate parasites that have attached to the epithelium and decreases the surface area available for colonization.
+The receptor for
+
+TH17 IL-17 and IL-22 produced by TH17 cells induce the production of antimicrobial peptides by epithelial cells IL-17 IL-22 antimicrobial peptides IL-22 produced by TH17 increases epithelial cell turnover Increased epithelial cell division and shedding impairs bacterial colonization Direct killing or growth inhibition of bacteria attached to the epithelium turnover IL-22
+
+Fig.
+IL-17 induces these cells to secrete various cytokines, including IL-6, which amplifies the TH17 response, and the hematopoietic factor granulocyte colony-stimulating factor (G-CSF), which increases the production of neutrophils by the bone marrow.
+IL-17 also stimulates production of the chemokines CXCL8 and CXCL2, the receptors for which (CXCR1 and CXCR2) are uniquely expressed by neutrophils (see Fig.
+11.8).
+IL-22 also stimulates the proliferation and shedding of epithelial cells as a mechanism to deprive bacteria and fungi of a ‘foothold’ for colonization at epithelial surfaces.
+Early in infection, Salmonella can colonize the intestinal epithelium similarly to other enteric Gram-negative pathogens.
+During this period, a TH17 response dominates, resulting in a robust IL-17induced influx of neutrophils that engulf extracellular bacteria and IL-22induced release of antimicrobial proteins that restrain bacterial growth in the intestinal lumen.
+At the same time, the healthy large intestine is colonized by at least a thousand species of bacteria that live in symbiosis with their host and are known as commensal microorganisms, or the microbiota.
+These bacteria are present at levels of at least 1012 organisms per milliliter in the colon contents, making them the most numerous cells in the body by a factor of 10.
+Substantial populations of viruses and fungi are also found in the healthy intestine.
+The other mucosal surfaces are also colonized by substantial populations of resident commensal organisms (Fig.
+12.4).
+The colon contains the greatest number of different species of microbiome variation is due to body area and accounts for (over 1000 as estimated from individual surveys).
+The color key 13% of the variation in microbial identity between samples taken indicates the four bacterial phyla that contain the majority of from these sites.
+a, adapted from Dethlefsen, L., et al.: Nature commensal species.
+Ubiquitous commensal bacteria include 2007, 449:811‑818.
+b, from Huttenhower, C., et al.: Nature 2012, Lactobacillus and Clostridium spp.
+(Firmicutes), Bifidobacterium spp.
+486:207–214.
+tract.
+Several thousand isolated lymphoid follicles can be identified microscopically throughout the small and large intestines, but they are more frequent in the large intestine, correlating with the load of local microorganisms.
+However, they contain mainly B cells and develop only after birth in response to antigen stimulation due to colonization of the gut by commensal microorganisms.
+The mucosal surface and lymphoid aggregates of the large intestine drain to part of the mesenteric lymph node and to a separate node known as the caudal lymph node, found close to the bifurcation of the aorta.
+Effector lymphocytes that have been primed in the large intestine do not express CCR9 but instead express CCR10.
+CCR10 may respond to CCL28 (blue circles) produced by colon epithelial cells to fulfill a similar function.
+Within the intestine there seems to be regional specialization of chemokine expression, as CCL25 is not expressed outside the small intestine and CCR9 is not required for migration of lymphocytes to the colon.
+However, the colon, lactating mammary gland, and salivary glands express CCL28 (MEC, mucosal epithelial chemokine), which is a ligand for the receptor CCR10 on gut-primed lymphocytes and attracts IgA-producing B lymphoblasts to these tissues.
+Migratory populations of dendritic cells that continuously take up local antigens in the tissue and transport them to the draining lymph nodes are also found in the large intestine and other mucosal surfaces such as the lung.
+The ratio of IgA1 to IgA2 varies markedly depending on the tissue, being about 10:1 in the blood and upper respiratory tract, about 3:2 in the small intestine, and 2:3 in the colon.
+The higher proportion of plasma cells secreting IgA2 in the large intestine might result because the high density of commensal microorganisms at this site drives the production of cytokines that cause selective class switching.
+In mice, only one IgA isotype is found, and it is most closely similar to IgA2 in humans.
+In the small intestine, these are mostly FoxP3-negative, whereas in the colon, FoxP3positive T cells dominate.
+IELs are also present in the large intestine, although there are fewer of them relative to the number of epithelial cells and the proportion of CD4 T cells is greater than in the small intestine.
+In the intestine, there are two layers of mucus, an outer loose layer and a much denser inner layer, found mostly in the large intestine.
+Although bacteria can penetrate the loose layer of mucus, they are normally kept away from the surface of the epithelial cells by the inner dense layer, and defects in this structure compromise antimicrobial defense.
+The surfaces of the healthy body are colonized by large numbers of microorganisms, collectively referred to as the microbiota, or microbiome, composed mostly of bacteria, but also archaea, viruses, fungi, and protozoa .
+The intestine is the largest source of these organisms, although all the other mucosal tissues harbor their own, distinct populations of microbes.
+We each harbor more than 1000 species of commensal bacteria in our intestine, and they are present in greatest numbers in the colon and lower ileum.
+As many of the species cannot be grown in culture, their exact numbers and identities are only now being established by high-throughput sequencing techniques.
+In humans, there are several major phyla of bacteria, plus the archaea—in descending order, Firmicutes, Bacteroidetes, Proteobacteria, Actinobacteria, and Archaea.
+There are at least 1014 of these microorganisms that collectively weigh about 1 kg.
+Short-chain fatty acids (SCFAs), such as acetate, propionate, and especially butyrate, produced by anaerobic metabolism of dietary carbohydrates by commensal bacteria are an essential source of energy for colonic enterocytes through their entry as substrates into the tricarboxylic acid (TCA) cycle.
+Surgical procedures, such as ileostomy, that remove the normal fecal flow to the colon can cause a syndrome called diversion colitis, in which enterocytes starved of SCFAs undergo inflammation and necrosis.
+Providing SCFAs to the affected colon segment can reverse this condition.
+Another important property of commensal organisms is that they interfere with the ability of pathogenic bacteria to colonize and invade the gut, partly by competing for space and nutrients.
+Treatment with antibiotics causes massive death of the commensal bacteria that normally colonize the colon.
+This effect is illustrated in germ-free, or gnotobiotic, mice, in which there is no colonization of the gut by microorganisms.
+Colonization of mice with segmented filamentous bacteria (SFB) enhances IgA production, accumulation of IELs, and the number of intestinal effector TH17 T cells (see Fig.
+12.23).
+Conversion of dietary tryptophan by lactobacilli into kynurenine metabolites can activate the AhR (see Section 12-14) and enhance IL-22 production by ILC3.
+Polysaccharide A (PSA) from Bacteroides fragilis drives the differentiation of Treg cells in a TLR-2-dependent manner.
+Also, several Clostridium species stimulate the preferential generation of FoxP3+ regulatory T cells in the colon, perhaps by promoting a TGF-β-rich environment and by producing SCFAs.
+Besides providing energy to colonic enterocytes, butyrate and other SCFAs may also act to drive the generation of FoxP3+ Tregs, although the molecular mechanism is still unclear.
+Clostridia also induce production of TGF‑β by epithelial cells.
+This results in active mucosal tolerance and the production of local IgA antibodies that restrict colonization by the microorganisms, but ‘ignorance’ of these antigens by the systemic immune system.
+However if ‘naive’ CD4+ T cells (CD4+CD45RBhi) are purified and transferred, the host mice develop severe inflammation of the colon.
+This can be prevented by co‑transferring the CD4+CD25+ FoxP3+ T cells that were removed during the purification of the naive CD4+ T‑cell population.
+The effects of these regulatory T cells are blocked by neutralizing TGF‑β in vivo and are also dependent on IL‑10.
+The intestinal inflammation caused by naive CD4+ T cells requires the presence of the microbiota, as it is prevented in germ‑free mice, or by treatment with antibiotics.
+These experiments demonstrate that some CD4+ T cells in normal animals are capable of provoking inflammatory responses against the intestinal microbiota, but that these are normally held in check by regulatory T cells.
+Micrographs from Powrie, F., et al.: J.
+Exp Med.
+1996, 183:2669–2674.
+Recruitment of lymphocytes to the colon, lactating mammary gland, and salivary glands 12.4 Multiple Choice: Which of the following is a correct statement?
+A.
+Baptista, A.P., Olivier, B.J., Goverse, G., Greuter, M., Knippenberg, M., Kusser, K., Domingues, R.G., Veiga-Fernandes, H., Luster, A.D., Lugering, A., et al.: Colonic patch and colonic SILT development are independent and differentially regulated events.
+Mucosal Immunol 2013, 6:511–521.
+Kim, S.V., Xiang, W.V., Kwak, C., Yang, Y., Lin, X.W., Ota, M., Sarpel, U., Rifkin, D.B., Xu, R., and Littman, D.R.: GPR15-mediated homing controls immune homeostasis in the large intestine mucosa.
+Science 2013, 340:1456–1459.
+Macpherson, A.J., Geuking, M.B., Slack, E., Hapfelmeier, S., and McCoy, K.D.: The habitat, double life, citizenship, and forgetfulness of IgA.
+Immunol.
+Rev.
+2012, 245:132–146.
+Chung, H., Pamp, S.J., Hill, J.A., Surana, N.K., Edelman, S.M., Troy, E.B., Reading, N.C., Villablanca, E.J., Wang, S., Mora, J.R., et al.: Gut immune maturation depends on colonization with a host-specific microbiota.
+Cell 2012, 149:1578–1593.
+Coccia, M., Harrison, O.J., Schiering, C., Asquith, M.J., Becher, B., Powrie, F., and Maloy, K.J.
+In this regard it is notable that despite the impaired release of cytolytic granules, the release of IFNγ by CTLs and NK cells of patients with this disorder is not typically impaired, which contributes to the heightened activity of macrophages and associated inflammatory disorder caused by an increased release of proinflammatory cytokines such TNF, IL6, and macrophage colonystimulating factor (MCSF).
+Extracellular bacterial pathogens replicate outside of host cells, whether on the surfaces of barrier tissues they colonize (for example, gastrointestinal or respiratory tract), or in tissue spaces or blood following invasion across barrier epithelia.
+Fimbriae or pili are expressed on the bacterial surface and used for attachment to hostcell surfaces and are major antigenic targets for antibodymediated blockade of bacterial attachment and colonization.
+The gene locus encoding the expressed Neisseria pilus (pilE) can undergo recombination with partial pilin genes stored in ‘silent’ (pilS) loci to generate a constantly shifting pilus for display on the bacterial surface.
+Because CCR5 dominates on CD4expressing immune cells resident at the major sites of viral transmission—sites that are constantly exposed to commensal microbes and thus harbor large numbers of activated immune cells (mucosal tissues of the female and male genital tracts or rectum for sexual transmission; upper gastrointestinal tract for mothertochild transmission)—CCR5tropic R5 strains of virus are typically required for transmission, and dominate early in infection.
+Infection occurs across two types of epithelium: the stratified, or multilayered, squamous epithelium that lines the mucosae of the vagina, foreskin of the penis, ectocervix, rectum, oropharynx, and esophagus; or the singlelayered columnar epithelium lining endocervix, rectum, and upper GI tract.
+Epithelial cells of the rectum and endocervix can express CCR5 and have been shown to selectively translocate R5, but not X4, HIV variants through the epithelial monolayer.
+Other molecules expressed by epithelial cells also participate; gp120binding glycosphingolipids expressed by epithelial cells of the vaginal or ectocervical mucosae also foster transcytosis of virus across the epithelium.
+This may be of special significance in the eczematous process, since a very large fraction of individuals with chronic eczema show persistent colonization with S.
+aureus and resolution of the eczema is facilitated by elimination of the Staphylococcus, in addition to suppression of the inflammatory response.
+The observation that loss-of-function mutations in a protease inhibitor in Netherton’s syndrome led to the development of multiple allergies provides additional support for the possibility that protease inhibitors might be novel therapeutic targets in some allergic disorders.
+Furthermore, the cysteine protease papain, derived from the papaya fruit, is used as a meat.
+Papain can
+
+Fig.
+14.5 Netherton’s syndrome illustrates the association of proteases with the development of high levels of IgE and allergy.
+This cluster includes the genes for IL-3, IL-4, IL-5, IL-9, IL-13, and granulocyte–macrophage colony-stimulating factor (GM-CSF).
+In particular, genetic variation in the promoter region of the gene encoding IL-4 has been associated with raised IgE levels in atopic individuals.
+The variant promoter directs increased expression of a reporter gene in experimental systems and thus might produce increased IL-4 in vivo.
+Atopy has also been associated with a gain-of-function mutation of the α subunit of the IL-4 receptor, with the mutation causing increased signaling after ligation of the receptor.
+A second set of genes in this region of chromosome 5 belongs to the TIM family (for T cell, immunoglobulin domain, and mucin domain).
+Furthermore, early colonization of the gut by commensal bacteria such as lactobacilli and bifidobacteria, or infection by gut pathogens such as Toxoplasma gondii or Helicobacter pylori, is associated with a reduced prevalence of allergic disease.
+A protective role for FoxP3-expressing Treg cells has been demonstrated in several autoimmune syndromes in mice, including diabetes, EAE, SLE, and inflammation of the large intestine, or colon (colitis).
+For example, although most members of a colony of NOD mice develop diabetes, they do so at different ages.
+Moreover, disease onset often differs from one animal colony to the next, even though all the mice are genetically identical.
+Thus, environmental variables must be, in part, determining the rate of diabetes development in genetically susceptible individuals.
+Particularly striking is the importance of the intestinal microbiota in the development of IBD in mice that
+
+Fig.
+15.30 The enzyme peptidyl arginine deiminase converts the arginine residues of tissue proteins to citrulline.
+Conversely, certain intestinal microbes—such as segmented filamentous bacteria (SFB)—present in some mouse colonies promote intestinal TH17 responses that have been linked to intestinal inflammation.
+Patients with CD have episodes of severe inflammation that commonly affect the terminal ileum, with or without involvement of the colon—hence the alternative name ‘regional ileitis’ for this disease—but any part of the gastrointestinal tract can be involved.
+The disease is characterized by chronic inflammation and granulomatous lesions in the mucosa and sub-mucosa of the intestine.
+Genetic analysis of patients with CD and their families has identified a growing list of disease-susceptibility genes (see Fig.
+15.34).
+Some tumors, such as colon and cervical cancers, lose the expression of a particular MHC class I molecule, perhaps through immune selection by T cells specific for a peptide presented by that MHC class I molecule (see Fig.
+16.14, third panel).
+In experimental studies, when a tumor loses expression of all MHC class I molecules (Fig.
+16.15), it can no longer be recognized by cytotoxic T cells, although it might become susceptible to NK cells (Fig.
+16.16).
+Tumors that lose only one MHC class I molecule might be able to avoid recognition by specific CD8 cytotoxic T cells while still remaining resistant to NK cells, conferring a selective advantage in vivo.
+In this therapy, a patient’s monocytes are extracted from peripheral blood and cultured with a fusion protein containing the antigen prostatic acid phosphatase (PAP), which is expressed by most prostate cancers, and the cytokine granulocyte–macrophage colony-stimulating factor (GM-CSF), which induces monocytes to undergo maturation to monocyte-derived dendritic cells.
+Similarly, tumor cells may be transfected with the gene encoding granulocyte–macrophage colony-stimulating factor (GM-CSF) in order to induce the maturation of tumor-proximal monocytes into monocytederived dendritic cells.
+Bendandi, M., Gocke, C.D., Kobrin, C.B., Benko, F.A., Sternas, L.A., Pennington, R., Watson, T.M., Reynolds, C.W., Gause, B.L., Duffey, P.L., et al.: Complete molecular remissions induced by patient-specific vaccination plus granulocyte-monocyte colony-stimulating factor against lymphoma.
+Nat.
+Med.
+1999, 5:1171–1177.
+Egen, J.G., Kuhns, M.S., and Allison, J.P.: CTLA-4: new insights into its biological function and use in tumor immunotherapy.
+Nat.
+Immunol.
+2002, 3:611–618.
+Hamid, O., Robert, C., Daud, A., Hodi, F.S., Hwu, W.J., Kefford, R., Wolchok, J.D., Hersey, P., Joseph, R.W., Weber, J.S., et al.: Safety and tumor responses with lambrolizumab (anti-PD-1) in melanoma.
+N.
+Engl.
+J.
+Med.
+2013, 369:134–144.
+Hodi, F.S., O'Day, S.J., McDermott, D.F., Weber, R.W., Sosman, J.A., Haanen, J.B., Gonzalez, R., Robert, C., Schadendorf, D., Hassel, J.C.
+et al.: Improved survival with ipilimumab in patients with metastatic melanoma.
+N.
+Engl.
+J.
+appendix A gut-associated lymphoid tissue located at the beginning of the colon.
+APRIL A TNF family cytokine related to BAFF that binds the receptors TACI and BCMA on B cells to promote survival and regulate differentiation.
+apurinic/apyrimidinic endonuclease 1 (APE1) A DNA repair endonuclease involved in class switch recombination.
+CCL28 (MEC, mucosal epithelial chemokine) Chemokine made by colonic intestinal cells, salivary gland, and lactating mammary gland cells that binds CCR10 to recruit B lymphocytes producing IgA into these tissues.
+CCR1   Chemokine receptor expressed by neutrophils, monocytes, B cells, and dendritic cells, that binds several chemokines, including CCL6 and CCL9.
+CCR6 Chemokine receptor expressed by follicular and marginal zone B cells and dendritic cells that binds CCL20.

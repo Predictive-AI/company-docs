@@ -1,0 +1,896 @@
+One class of such ligands includes steroids (corticosteroids, mineralocorticoids, sex steroids, vitamin D) and thyroid hormone, whose receptors stimulate the transcription of genes by binding to specific DNA sequences (often called response elements) near the gene whose expression is to be regulated.
+These “gene-active” receptors belong to a protein family that evolved from a common precursor.
+Dissection of the receptors by recombinant DNA techniques has provided insights into their molecular mechanism.
+Cyclic Adenosine Monophosphate (cAMP)
+
+Acting as an intracellular second messenger, cAMP mediates such hormonal responses as the mobilization of stored energy (the breakdown of carbohydrates in liver or triglycerides in fat cells stimulated by β-adrenomimetic catecholamines), conservation of water by the kidney (mediated by vasopressin), Ca2+ homeostasis (regulated by parathyroid hormone), and increased rate and contractile force of heart muscle (β-adrenomimetic catecholamines).
+In some cases, the change in receptor number is caused by other hormones; for example, thyroid hormones increase both the number of β adrenoceptors in rat heart muscle and cardiac sensitivity to catecholamines.
+Similar changes probably contribute to the tachycardia of thyrotoxicosis in patients and may account for the usefulness of propranolol, a β-adrenoceptor antagonist, in ameliorating symptoms of this disease.
+In other cases, the agonist ligand itself induces a decrease in the number (eg, down-regulation) or coupling efficiency (eg, desensitization) of its receptors.
+These mechanisms (discussed previously under Signaling Mechanisms & Drug Action) may contribute to two clinically important phenomena: first, tachyphylaxis or tolerance to the effects of some drugs (eg, biogenic amines and their congeners), and second, the “overshoot” phenomena that follow withdrawal of certain drugs.
+These phenomena can occur with either agonists or antagonists.
+An antagonist may increase the number of receptors in a critical cell or tissue by preventing down-regulation caused by an endogenous agonist.
+When the antagonist is withdrawn, the elevated number of receptors can produce an exaggerated response to physiologic concentrations of agonist.
+Potentially disastrous withdrawal symptoms can result for the opposite reason when administration of an agonist drug is discontinued.
+In this situation, the number of receptors, which has been decreased by drug-induced down-regulation, is too low for endogenous agonist to produce effective stimulation.
+A pregnane X receptor (PXR), a member of the steroid-retinoidthyroid hormone receptor family, has recently been shown to mediate CYP3A induction by various chemicals (dexamethasone, rifampin, mifepristone, phenobarbital, atorvastatin, and hyperforin, a constituent of St.
+Thyroid dysfunction has been associated with altered metabolism of some drugs and of some endogenous compounds as well.
+Hypothyroidism increases the half-life of antipyrine, digoxin, methimazole, and some β blockers, whereas hyperthyroidism has the opposite effect.
+A few clinical studies in diabetic patients indicate no apparent impairment of drug metabolism, although impairment has been noted in diabetic rats.
+Patients with Graves’ disease (hyperthyroidism) also have such autoantibodies that may facilitate the development of atrial fibrillation.
+Adrenoceptors also modulate the secretion of parathyroid hormone, calcitonin, thyroxine, and gastrin; however, the physiologic significance of these control mechanisms is probably limited.
+Excessive catecholamine action is an important aspect of the pathophysiology of hyperthyroidism, especially in relation to the heart (see Chapter 38).
+The β antagonists are beneficial in this condition.
+The effects presumably relate to blockade of adrenoceptors and perhaps in part to the inhibition of peripheral conversion of thyroxine to triiodothyronine.
+The latter action may vary from one β antagonist to another.
+Propranolol has been used extensively in patients with thyroid storm (severe hyperthyroidism); it is used cautiously in patients with this condition to control supraventricular tachycardias that often precipitate heart failure.
+Propranolol reduces the frequency and intensity of migraine headache.
+Other β-receptor antagonists with preventive efficacy include metoprolol and probably also atenolol, timolol, and nadolol.
+The mechanism is not known.
+•Propranolol•Nadolol•TimololBlock β1 and β2 LowerHRandBP•reducerenin Hypertension•anginapectoris•arrhythmias•migraine•hyperthyroidism•glaucoma(topical timolol) Oral,parenteral•Toxicity: Bradycardia•worsenedasthma•fatigue•vividdreams•coldhands•Metoprolol•Atenolol•Betaxolol•NebivololBlock β1 > β2 LowerHRandBP•reducerenin•maybesaferinasthma Anginapectoris•hypertension•arrhythmias•glaucoma(topicalbetaxolol) Toxicity: Bradycardia•fatigue•vividdreams•coldhands•Butoxamine1 Blocks β2 > β1 Increases peripheral resistance No clinical indication Toxicity: Asthma provocation •Pindolol•Acebutolol•Carteolol•Bopindolol1 •Oxprenolol1 •Celiprolol1 •Penbutololβ1, β2, with intrinsic sympathomimetic (partial agonist) effect LowerBP•modestlylowerHR Hypertension•arrhythmias•migraine•mayavoidworseningof bradycardia Oral•Toxicity: Fatigue•vividdreams•coldhands•Carvedilol•Medroxalol1 •Bucindolol1 (see labetalol above) β > α1 block Heart failure Oral,longhalf-life•Toxicity: Fatigue 1Not available in the USA.
+GENERIC NAME AVAILABLE AS ALPHA BLOCKERS Alfuzosin Uroxatral Doxazosin Generic, Cardura Phenoxybenzamine Dibenzyline Phentolamine Generic Prazosin Generic, Minipress Silodosin Rapaflo Tamsulosin Flomax Terazosin Generic, Hytrin Tolazoline Priscoline BETA BLOCKERS Acebutolol Generic, Sectral Atenolol Generic, Tenormin Betaxolol Oral Kerlone Ophthalmic Generic, Betoptic Bisoprolol Generic, Zebeta Carteolol Oral Cartrol Ophthalmic Generic, Ocupress PREP AR A TIONS A V AIL ABLE*GENERIC NAME AVAILABLE AS Carvedilol Coreg Esmolol Brevibloc Labetalol Generic, Normodyne, Trandate Levobunolol Betagan Liquifilm, others Metipranolol OptiPranolol Metoprolol Generic, Lopressor, Toprol Nadolol Generic, Corgard Nebivolol Bystolic Penbutolol Levatol Pindolol Generic, Visken Propranolol Generic, Inderal Sotalol Generic, Betapace Timolol Oral Generic, Blocadren Ophthalmic Generic, Timoptic TYROSINE HYDROXYLASE INHIBITOR Metyrosine Demser * In the USA.
+Rarely, delayed hypothyroidism occurs, owing to thiocyanate inhibition of iodide uptake by the thyroid.
+Methemoglobinemia during infusion of nitroprusside has also been reported.
+However, the patient should undergo the usual screening tests including renal func-tion, thyroid function, and serum electrolyte measurements.
+High-output failure can result from hyperthyroidism, beriberi, anemia, and arteriovenous shunts.
+This form of failure responds poorly to the drugs discussed in this chapter and should be treated by correcting the underlying cause.
+Amiodarone may result in hypothyroidism or hyperthyroidism.
+Thyroid function should be evaluated before initiating treatment and should be monitored periodically.
+Because effects have been described in virtually every organ system, amiodarone treatment should be reevaluated whenever new symptoms develop in a patient, including arrhythmia aggravation.
+Amiodarone is variably absorbed with a bioavailability of 35–65%.
+No thyroid dysfunction or pulmonary toxicity has been reported in short-term studies.
+These include not only abnormalities of internal homeostasis, such as hypoxia or electrolyte abnormalities (especially hypokalemia or hypomagnesemia), but also drug therapy and underlying disease states such as hyperthyroidism or cardiac disease.
+Hyperthyroidism is an important treatable cause of atrial fibrillation, and a thyroid panel should be obtained at the time of diagnosis to exclude this possibility.
+• Esmolol: Short-acting, IV only; used for intraoperative and other acute arrhythmias
+
+Atrial arrhythmias and prevention of recurrent infarction and sudden death
+
+Oral, parenteral • duration 4–6 h • Toxicity: Asthma, AV blockade, acute heart failure • Interactions: With other cardiac depressants and hypotensive drugs
+
+CLASS 3 •AmiodaroneBlocks IKr, INa, ICa-L channels, βadrenoceptors Prolongs action potential duration andQTinterval•slowsheartrateandAVnodeconduction•lowincidence of torsades de pointes Serious ventricular arrhythmias and supraventricular arrhythmias Oral,IV•variableabsorptionandtissueaccumulation•hepaticmetabolism,eliminationcomplexandslow•Toxicity: Bradycardia and heart block in diseased heart, peripheral vasodilation, pulmonaryandhepatictoxicity•hyper-orhypothyroidism.•Interactions: Many, based on CYP metabolism •DofetilideIKr block Prolongs action potential, effective refractory period Maintenance or restoration of sinus rhythm in atrial fibrillation Oral•renalexcretion•Toxicity: Torsades de pointes (initiate in hospital with monitoring)•Interactions: Additive with other QT-prolonging drugs
+
+Sotalol: β-Adrenergic and IKr blocker, direct action potential prolongation properties, use for ventricular arrhythmias, atrial fibrillation
+
+Ibutilide: Potassium channel blocker, may activate inward current; IV use for conversion in atrial flutter and fibrillation
+
+Dronedarone: Amiodarone derivative; multichannel actions, reduces mortality in patients with atrial fibrillation
+
+Vernakalant: Investigational in the USA, multichannel actions in atria, prolongs atrial refractoriness, effective in atrial fibrillation
+
+GENERIC NAME AVAILABLE AS SODIUM CHANNEL BLOCKERS Disopyramide Generic, Norpace, Norpace CR Flecainide Generic, Tambocor Lidocaine Generic, Xylocaine Mexiletine Generic, Mexitil Procainamide Generic, Pronestyl, Procan-SR Propafenone Generic, Rythmol Quinidine sulfate (83% quinidine base) Generic Quinidine gluconate (62% quinidine base) Generic Quinidine polygalacturonate (60% quinidine base) Cardioquin BETA BLOCKERS LABELED FOR USE AS ANTIARRHYTHMICS Acebutolol Generic, Sectral Esmolol Generic, Brevibloc Propranolol Generic, Inderal CALCIUM CHANNEL BLOCKERS Diltiazem Generic, Cardizem GENERIC NAME AVAILABLE AS ACTION POTENTIAL-PROLONGING AGENTS Amiodarone Generic, Cordarone Dofetilide Tikosyn Dronedarone Multaq Ibutilide Generic, Corvert Sotalol Generic, Betapace Verapamil Generic, Calan, Isoptin MISCELLANEOUS Adenosine Generic, Adenocard Magnesium sulfate Generic DRUGS THAT ACT ON CHLORIDE CHANNELS Ivacaftor (labeled for use in cystic fibrosis) Kalydeco Crofelemer (labeled for use in diarrhea induced by anti-HIV drugs) Fulyzaq PREP AR A TIONS A V AIL ABLE
+
+Antzelevitch C, Burashnikov A: Overview of basic mechanisms of cardiac arrhythmia.
+Card Electrophysiol Clin 2011;3:23.
+ADH, antidiuretic hormone; PTH, parathyroid hormone.
+(proximal convoluted tubule, PCT).
+Potassium ions (K+) are reabsorbed via the paracellular pathway.
+Water is reabsorbed passively, through both a transcellular pathway (mediated by a specific water channel, aquaporin-1 [AQP1]) and a paracellular pathway (likely mediated by claudin-2).
+R, parathyroid hormone (PTH) receptor.
+transport in the DCT is an electrically neutral thiazide-sensitive Na+/Cl− cotransporter (NCC; Figure 15–4).
+Because K+ does not recycle across the apical membrane of the DCT as it does in the TAL, there is no lumen-positive potential in this segment, and Ca2+ and Mg2+ are not driven out of the tubular lumen by electrical forces.
+Instead, Ca2+ is actively reabsorbed by the DCT epithelial cell via an apical Ca2+ channel and basolateral Na+/Ca2+ exchanger (Figure 15–4).
+This process is regulated by parathyroid hormone.
+Since vitamin D–induced intestinal absorption and parathyroid hormone–induced renal reabsorption of Ca2+ can be increased, loop diuretics do not generally cause hypocalcemia.
+However, in disorders that cause hypercalcemia, Ca2+ excretion can be enhanced by treatment with loop diuretics combined with saline infusion.
+Loop diuretics have also been shown to induce expression of the cyclooxygenase COX-2, which participates in the synthesis of prostaglandins from arachidonic acid.
+Loop agents can cause hypercalciuria, which can lead to mild hypocalcemia and secondary hyperparathyroidism.
+Although thiazides rarely cause hypercalcemia as a result of this enhanced reabsorption, they can unmask hypercalcemia due to other causes (eg, primary hyperparathyroidism, carcinoma, sarcoidosis).
+Although there are numerous medical conditions (hyperparathyroidism, hypervitaminosis D, sarcoidosis, malignancies, etc) that cause hypercalciuria, many patients with such stones exhibit a defect in proximal tubular Ca2+ reabsorption.
+The production of angiotensinogen is increased by corticosteroids, estrogens, thyroid hormones, and ANG II.
+It is present in cholinergic presynaptic neurons in the central nervous system, and in peripheral peptidergic neurons innervating diverse tissues including the heart, lungs, gastrointestinal and urogenital tracts, skin, eyes, ovaries, and thyroid gland.
+Like calcitonin, CGRP is present in large quantities in the C cells of the thyroid gland.
+In patients with TITF-1 gene mutations, thyroid and pulmonary abnormalities may also be present (brain-thyroid-lung syndrome).
+Dystonia has resulted from administration of dopaminergic agents, lithium, serotonin reuptake inhibitors, carbamazepine, and metoclopramide; and postural tremor from theophylline, caffeine, lithium, valproic acid, thyroid hormone, tricyclic antidepressants, and isoproterenol.
+Several studies suggest that lithium may uncouple receptors from their G proteins; indeed, two of lithium’s most common side effects, polyuria and subclinical hypothyroidism, may be due to
+
+FIGURE 29–4 Effect of lithium on the IP3 (inositol trisphosphate) and DAG (diacylglycerol) second-messenger system.
+uncoupling of the vasopressin and thyroid-stimulating hormone (TSH) receptors from their G proteins.
+Decreased Thyroid Function
+
+Lithium probably decreases thyroid function in most patients exposed to the drug, but the effect is reversible or nonprogressive.
+Few patients develop frank thyroid enlargement, and fewer still show symptoms of hypothyroidism.
+Although initial thyroid testing followed by regular monitoring of thyroid function has been proposed, such procedures are not cost-effective.
+Obtaining a serum TSH concentration every 6–12 months, however, is prudent.
+C.
+Medical workup including complete blood cell count, thyroid func-tion tests, and a chemistry panel reveals no abnormalities.
+She is started on fluoxetine for a presumed major depressive episode and referred for cognitive behavioral psychotherapy.
+What CYP450 and pharmacodynamic interactions might be associated with fluoxetine use in this patient?
+Which class of antidepressants would be contraindicated in this patient?
+Thyroid dysregulation has also been reported in depressed patients.
+Up to 25% of depressed patients are reported to have abnormal thyroid function.
+Clinical hypothyroidism often presents with depressive symptoms, which resolve with thyroid hormone supplementation.
+Thyroid hormones are also commonly used in conjunction with standard antidepressants to augment therapeutic effects of the latter.
+Finally, sex steroids are also implicated in the pathophysiology of depression.
+Use in patients with endocrine disease—Patients with adrenal insufficiency (Addison’s disease) and those with hypothyroidism (myxedema) may have prolonged and exaggerated responses to opioids.
+Because seriously ill or hospitalized patients may require a large number of drugs, there is always a possibility of drug interactions when the opioid analgesics are administered.
+Table 31–5 lists
+
+TABLE 31–5 Opioid drug interactions.
+some of these drug interactions and the reasons for not combining the named drugs with opioids.
+The following section describes the most important and widely used opioid analgesics, along with features peculiar to specific agents.
+Data about doses approximately equivalent to 10 mg of intramuscular morphine, oral versus parenteral efficacy, duration of analgesia, and intrinsic activity (maximum efficacy) are presented in Table 31–2.
+Morphine, hydromorphone, and oxymorphone are strong agonists useful in treating severe pain.
+These prototypic agents have been described in detail above.
+Heroin (diamorphine, diacetylmorphine) is potent and fast-acting, but its use is prohibited in the USA and Canada.
+Aspirin, hepatic disease, and hyperthyroidism augment warfarin’s effects—aspirin by its effect on platelet function and the latter two by increasing the turnover rate of clotting factors.
+The third-generation cephalosporins eliminate the bacteria in the intestinal tract that produce vitamin K and, like warfarin, also directly inhibit vitamin K epoxide reductase.
+Pharmacodynamic reductions of anticoagulant effect occur with increased vitamin K intake (increased synthesis of clotting factors), the diuretics chlorthalidone and spironolactone (clotting factor concentration), hereditary resistance (mutation of vitamin K reactivation cycle molecules), and hypothyroidism (decreased turnover rate of clotting factors).
+Drugs with no significant effect on anticoagulant therapy include ethanol, phenothiazines, benzodiazepines, acetaminophen, opioids, indomethacin, and most antibiotics.
+These factors, as well as hypothyroidism, can aggravate the lipemia.
+Coronary and peripheral atherosclerosis occurs with increased frequency.
+Weight loss, together with decreased fat, cholesterol, and alcohol consumption, may be sufficient, but a fibrate or niacin is usually needed to control the condition.
+These agents can be given together in more resistant cases.
+ACTH, adrenocorticotropin; ADH, antidiuretic hormone [vasopressin]; CRH, corticotropin-releasing hormone; DA, dopamine; FSH, follicle-stimulating hormone; GH, growth hormone; GHRH, growth hormone-releasing hormone; GnRH, gonadotropin-releasing hormone; LH, luteinizing hormone; PRL, prolactin; SST, somatostatin; TRH, thyrotropin-releasing hormone; TSH, thyroid-stimulating hormone.
+Three pituitary hormones—thyroid-stimulating hormone (TSH, thyrotropin), follicle-stimulating hormone (FSH), and luteinizing hormone (LH)— are dimeric proteins that activate G protein-coupled receptors (see Chapter 2).
+TSH, FSH, and LH share a common α subunit.
+Their β subunits, though somewhat similar to each other, differ enough to confer receptor specificity.
+TSH and TRH production are inhibited by the two key thyroid hormones, thyroxine and triiodothyronine (see Chapter 38).
+Feedback regulation is critical to the physiologic control of thyroid, adrenal cortical, and gonadal function and is also important in pharmacologic treatments that affect these systems.
+The hypothalamic hormonal control of GH and prolactin differs from the regulatory systems for TSH, FSH, LH, and ACTH.
+The hypothalamus does not produce a hormone that specifically stimulates prolactin secretion, although TRH can stimulate prolactin release, particularly when TRH concentrations are high in the setting of primary hypothyroidism.
+Dimerization of two GH receptors is stimulated by a single GH molecule and activates
+
+TABLE 37–3 Diagnostic uses of thyroid-stimulating hormone and adrenocorticotropin.
+signaling cascades mediated by receptor-associated JAK tyrosine kinases and STATs (see Chapter 2).
+Children must be observed closely for slowing of growth velocity, which could indicate a need to increase the dosage or the possibility of epiphyseal plate fusion or intercurrent problems such as hypothyroidism or malnutrition.
+He may already have or may subsequently develop ACTH/ cortisol and TSH/thyroid hormone deficiencies and thus may require supplementation with hydrocortisone and levothyroxine, in addition to supplementation with GH and testosterone.
+He should also be evaluated for the pres-ence of central diabetes insipidus and, if present, treated with desmopressin, a V2 vasopressin receptor–selective analog.
+Betty J.
+Because of poor medication adherence to methimazole and propranolol, she received radioactive iodine (RAI) therapy, developed hypothyroidism, and was started on levothyroxine 100 mcg daily.
+Her thyroid gland is not palpable and her reflexes are delayed.
+Laboratory findings include a thyroid-stimulating hormone (TSH) level of 24.9 μIU/mL (normal 0.45–4.12 μIU/mL) and a free thyroxine level of 8 pmol/L (normal 10–18 pmol/L).
+Evaluate the management of her past history of hyperthyroidism and assess her current thyroid status.
+Identify your treatment recommendations to maximize control of her current thyroid status.
+The normal thyroid gland secretes sufficient amounts of the thyroid hormones—triiodothyronine (T3) and tetraiodothyronine (T4, thyroxine)—to normalize growth and development, body temperature, and energy levels.
+Calcitonin, the second type of thyroid hormone, is important in the regulation of calcium metabolism and is discussed in Chapter 42.
+The recommended daily adult iodide (I−)† intake is 150 mcg (200 mcg during pregnancy and lactation and up to 250 mcg for children).
+* This chapter is dedicated to Dr.
+Francis S.
+Greenspan, co-author, mentor, colleague, and friend who will be sorely missed by his many colleagues and by his patients for his kindness, generosity, and expert care as chief of the Thyroid Clinic at UCSF.
+†In this chapter, the term “iodine” denotes all forms of the element; the term “iodide” denotes only the ionic form, I−
+
+Iodide, ingested from food, water, or medication, is rapidly absorbed and enters an extracellular fluid pool.
+The thyroid gland removes about 75 mcg a day from this pool for hormone synthesis, and the balance is excreted in the urine.
+If iodide intake is increased, the fractional iodine uptake by the thyroid is diminished.
+Biosynthesis of Thyroid Hormones
+
+Once taken up by the thyroid gland, iodide undergoes a series of enzymatic reactions that incorporate it into active thyroid hormone (Figure 38–1).
+The first step is the transport of iodide into the thyroid gland by an intrinsic follicle cell basement membrane protein called the sodium/iodide symporter (NIS).
+This can be inhibited by large doses of iodides as well as anions (eg, thiocyanate (SCN−), pertechnetate (TcO4−), and perchlorate (CIO4−).
+At the apical cell membrane a second I− transport enzyme called pendrin controls the flow of iodide across the membrane.
+At the apical – – – −I−ProteolysisI°MIT-DIT-T3-T4 Transport PeroxidaseOrganification Thyroid gland Thyroglobulin Peripheral tissues T4, T3 Blood Iodides –Iodides, thioamides
+
+SCN–, ClO4
+
+T4, T3 – Radiocontrast media, °-blockers, corticosteroids, amiodarone
+
+FIGURE 38–1 Biosynthesis of thyroid hormones.
+The sites of action of various drugs that interfere with thyroid hormone biosynthesis are shown.
+cell membrane, iodide is oxidized by thyroidal peroxidase (TPO) to iodine, in which form it rapidly iodinates tyrosine residues within the thyroglobulin molecule to form monoiodotyrosine (MIT) and diiodotyrosine (DIT).
+This process is called iodide organification.
+Thyroidal peroxidase is transiently blocked by high levels of intrathyroidal iodide and blocked more persistently by thioamide drugs.
+Gene expression of TPO is stimulated by thyroid-stimulating hormone (TSH).
+Two molecules of DIT combine within the thyroglobulin molecule to form l-thyroxine (T4).
+One molecule of MIT and one molecule of DIT combine to form T3.
+In addition to thyroglobulin, other proteins within the gland may be iodinated, but these iodoproteins do not have hormonal activity.
+Thyroxine, T3, MIT, and DIT are released from thyroglobulin by exocytosis and proteolysis of thyroglobulin at the apical colloid border.
+The MIT and DIT are then deiodinated within the gland, and the iodine is reutilized.
+This process of proteolysis is also blocked by high levels of intrathyroidal iodide.
+Eighty percent of T3 circulating in the blood is derived from peripheral metabolism of thyroxine and the rest from direct thyroid secretion (see below, Figure 38–2).
+Transport of Thyroid Hormones
+
+Thyroxine and T3 in plasma are reversibly bound to protein, primarily thyroxine-binding globulin (TBG).
+Only about 0.04% of total T4 and 0.4% of T3 exist in the free form (as FT4 and FT3).
+Many physiologic and pathologic states and drugs affect T4, T3, and thyroid transport.
+Peripheral Metabolism of Thyroid Hormones
+
+The primary pathway for the peripheral metabolism of thyroxine is deiodination by three 5′deiodinase enzymes (D1, D2, D3).
+Deiodination of T4 may occur by monodeiodination of the outer ring, producing 3,5,3′-triiodothyronine (T3), which is three to four times more potent than T4.
+A polymorphism in the D2 gene can reduce T3 activation and impair thyroid hormone response.
+The pharmacokinetics of thyroid hormones are listed in Table 38–1.
+Evaluation of Thyroid Function
+
+The tests used to evaluate thyroid function are listed in Table 38–2.
+FIGURE 38–2 Peripheral metabolism of thyroxine.
+(Adapted, with permission, from Gardner DG, Shoback D [editors]: Greenspan’s Basic & Clinical Endocrinology, 8th ed.
+McGraw-Hill, 2007.
+Copyright © The McGraw-Hill Companies, Inc.)
+
+A.
+Thyroid-Pituitary Relationships
+
+Control of thyroid function via thyroid-pituitary feedback is also discussed in Chapter 37.
+TRH is secreted into capillaries of the pituitary portal venous system, and in the pituitary gland, TRH stimulates the synthesis and release of thyrotropin (thyroid-stimulating hormone, TSH).
+TSH in turn stimulates an adenylyl cyclase–mediated mechanism in the thyroid cell to increase the synthesis and release of T4 and T3.
+T3, the more active of the two hormones, acts in a negative feedback fashion in the pituitary to block the action of TSH and in the hypothalamus to
+
+TABLE 38–1 Summary of thyroid hormone kinetics.
+inhibit the synthesis and secretion of TRH.
+Autoregulation of the Thyroid Gland
+
+The thyroid gland also regulates its uptake of iodide and thyroid hormone synthesis by intrathyroidal mechanisms that are independent of TSH.
+In certain disease states (eg, Hashimoto’s thyroiditis), this can inhibit thyroid hormone synthesis and result in hypothyroidism.
+Hyperthyroidism can result from the loss of the Wolff-Chaikoff block in susceptible individuals (eg, multinodular goiter).
+C.
+Abnormal Thyroid Stimulators
+
+In Graves’ disease (see below), lymphocytes secrete a TSH receptor–stimulating antibody (TSH-R Ab [stim]), also known as thyroid-stimulating immunoglobulin (TSI).
+This immunoglobulin binds to the TSH receptor and stimulates the gland in the same fashion as TSH itself.
+The duration of its effect, however, is much longer than that of TSH.
+TSH receptors are also found in orbital fibrocytes, which may be stimulated by high levels of TSH-R Ab [stim] and can cause ophthalmopathy.
+The structural formulas of thyroxine and triiodothyronine as well as reverse triiodothyronine (rT3) are shown in Figure 38–2.
+All of these naturally occurring molecules are levo (l) isomers.
+TABLE 38–2 Typical adult values for thyroid function tests.
+1Results may vary with different laboratories.
+2Exception is central hypothyroidism.
+The synthetic dextro (d) isomer of thyroxine, dextrothyroxine, has approximately 4% of the biologic activity of the l-isomer as evidenced by its lesser ability to suppress TSH secretion and correct hypothyroidism.
+T4 and T3 absorption appears not to be affected by mild hypothyroidism but may be impaired in severe myxedema with ileus.
+These factors are important in switching from oral to parenteral therapy.
+In patients with hyperthyroidism, the metabolic clearances of T4 and T3 are increased and the half-lives decreased; the opposite is true in patients with hypothyroidism.
+Despite this change in clearance, the normal hormone concentration is maintained in the majority of euthyroid patients as a result of compensatory hyperfunction of the thyroid.
+However, patients dependent on T4 replacement medication may require increased dosages to maintain clinical effectiveness.
+A similar compensation occurs if binding sites are altered.
+The reverse occurs when thyroid binding sites are decreased.
+Mechanism of Action
+
+A model of thyroid hormone action is depicted in Figure 38–4, which shows the free forms of thyroid hormones, T4 and T3, dissociated from thyroid-binding proteins, entering the cell by the active transporters (eg, monocarboxylate transporter 8 [MCT8], MCT10, and organic anion transporting polypeptide [OATP1C1]).
+Transporter mutations can result in a clinical syndrome of mental retardation, myopathy, and low serum T4 levels (Allan-Herndon-Dudley syndrome).
+Within the cell, T4 is converted to T3 by 5′-deiodinase, and the T3 enters the nucleus, where T3 binds to a specific T3 thyroid receptor protein, a member of the c-erb oncogene family.
+Mutations in both α and β genes have been associated with generalized thyroid hormone resistance.
+Cigarette smoking and environmental agents (eg, polychlorinated biphenyls) also may interfere with receptor action.
+Differing concentrations of receptor forms in different tissues may account for variations in T3 effect on these tissues.
+Most of the effects of thyroid on metabolic processes appear to be mediated by activation of nuclear receptors that lead to increased formation of RNA and subsequent protein synthesis, eg, increased formation of Na+/K+-ATPase.
+This is consistent with the observation that the action of thyroid is manifested in vivo with a time lag of hours or days after its administration.
+T4,T3
+
+FIGURE 38–3 The hypothalamic-pituitary-thyroid axis.
+Acute psychosis or prolonged exposure to cold may activate the axis.
+Hypothalamic thyroid-releasing hormone (TRH) stimulates pituitary thyroid-stimulating hormone (TSH) release, while somatostatin and dopamine inhibit it.
+TSH stimulates T4 and T3 synthesis and release from the thyroid, and they in turn inhibit both TRH and TSH synthesis and release.
+Large numbers of thyroid hormone receptors are found in the most hormone-responsive tissues (pituitary, liver, kidney, heart, skeletal muscle, lung, and intestine), while few receptor sites occur in hormone-unresponsive tissues (spleen, testes).
+Effects of Thyroid Hormones
+
+The thyroid hormones are responsible for optimal growth, development, function, and maintenance of all body tissues.
+Excess or inadequate amounts result in the signs and symptoms of hyperthyroidism or hypothyroidism, respectively (Table 38–4).
+Thyroid hormone is critical for the development and functioning of nervous, skeletal, and reproductive tissues.
+Thyroid deprivation in early life results in irreversible mental retardation and dwarfism—typical of congenital cretinism.
+Effects on growth and calorigenesis are accompanied by a pervasive influence on metabolism of drugs as well as carbohydrates, fats, proteins, and vitamins.
+Conversely, the secretion and degradation rates of virtually all other hormones, including catecholamines, cortisol, estrogens, testosterone, and insulin, are affected by thyroid status.
+Many of the manifestations of thyroid hyperactivity resemble sympathetic nervous system overactivity (especially in the cardiovascular system), although catecholamine levels are not increased.
+Changes in catecholamine-stimulated adenylyl cyclase activity as measured by cAMP are found with changes in thyroid activity.
+Thyroid hormone increases the numbers of β receptors and enhances amplification of the β-receptor signal.
+Other clinical symptoms reminiscent of excessive epinephrine activity (and partially alleviated by adrenoceptor antagonists) include lid lag and retraction, tremor, excessive sweating, anxiety, and nervousness.
+The opposite constellation of effects is seen in hypothyroidism (Table 38–4).
+See the Preparations Available section at the end of this chapter for a list of available preparations.
+These preparations may be synthetic (levothyroxine, liothyronine, liotrix) or of animal origin (desiccated thyroid).
+Thyroid hormones are not effective and can be detrimental in the management of obesity, abnormal vaginal bleeding, or depression if thyroid hormone levels are normal.
+Recent meta-analysis of T3 co-administered with antidepressants showed some depression benefits, but the results were inconclusive and further confirmation for its optimal use is required.
+Synthetic levothyroxine is the preparation of choice for thyroid replacement and suppression therapy because of its stability, content uniformity, low cost, lack of allergenic foreign protein, easy laboratory measurement of serum levels, and long half-life (7 days), which permits once-daily to weekly administration.
+Although liothyronine (T3) is three to four times more potent than levothyroxine, it is not recommended for routine replacement therapy because of its shorter half-life (24 hours), requiring multiple daily doses, and difficulty in monitoring its adequacy of
+
+TABLE 38–3 Drug effects and thyroid function.
+Inhibition of TRH or TSH secretion without induction of Bexarotene, dopamine, bromocriptine, cabergoline, levodopa, corticosteroids, hypothyroidism or hyperthyroidism somatostatin, octreotide, metformin, interleukin-6, heroin
+
+Inhibition of thyroid hormone synthesis or release Iodides (including amiodarone), lithium, aminoglutethimide, thioamides, ethionamide, with the induction of hypothyroidism (or occasionally tyrosine kinase inhibitors (eg, sunitinib, sorafenib, imatinib), HIV protease inhibitors hyperthyroidism)
+
+Alteration of thyroid hormone transport and serum total T3 and T4 levels, but usually no modification of FT4 or TSH
+
+Increased TBG Estrogens, tamoxifen, raloxifene, heroin, methadone, mitotane, 5-fluorouracil, perphenazine
+
+Decreased TBG Androgens, anabolic steroids, glucocorticoids, danazol, L-asparaginase, nicotinic acid
+
+Displacement of T3 and T4 from TBG with transient Salicylates, fenclofenac, mefenamic acid, intravenous furosemide, heparin
+
+Alteration of T4 and T3 metabolism with modified serum T3 and T4 levels but not TSH levels (unless receiving thyroxine replacement therapy)
+
+Increased hepatic metabolism, enhanced degradation Nicardipine, phenytoin, carbamazepine, primidone, phenobarbital, rifampin, rifabutin, of thyroid hormone tyrosine kinase inhibitors (eg, sunitinib, sorafenib, imatinib), sertraline, quetiapine replacement by conventional laboratory tests.
+Using the more expensive thyroxine and liothyronine fixed-dose combination (liotrix) and desiccated thyroid has not been shown to be more effective than T4 administration alone.
+T3 is best reserved for short-term TSH suppression.
+The use of desiccated thyroid rather than synthetic preparations is never justified, since the disadvantages of protein antigenicity, product instability, variable hormone concentrations, and difficulty in laboratory monitoring far outweigh the advantage of lower cost.
+Significant amounts of T3 found in some thyroid extracts may produce significant elevations in T3 levels and toxicity.
+Exact equi-effective doses have not been determined.
+Approximate equivalence of desiccated thyroid 60 mg (1 gr) to 80 to 100 mcg of levothyroxine, and approximately 37.5 mcg of liothyronine has been reported.
+Any dosage conversions should be re-titrated based on laboratory and clinical response.
+The shelf life of desiccated thyroid is not known with certainty, but its potency is better preserved if it is kept dry.
+Reduction of thyroid activity and hormone effects can be accomplished by agents that interfere with the production of thyroid hormones, by agents that modify the tissue response to thyroid hormones, or by glandular destruction with radiation or surgery.
+Goitrogens are agents that suppress secretion of T3 and T4 to subnormal levels and thereby increase TSH, which in turn produces glandular enlargement (goiter).
+The antithyroid compounds used clinically include the thioamides, iodides, and radioactive iodine.
+FIGURE 38–4 Model of the interaction of T3 with the T3 receptor.
+A: Inactive phase—the unliganded T3 receptor dimer bound to the thyroid hormone response element (TRE) along with corepressors acts as a suppressor of gene transcription.
+B: Active phase—T3 and T4 circulate bound to thyroid-binding proteins (TBPs).
+There it binds to the ligand-binding domain of the thyroid receptor (TR) monomer.
+This promotes disruption of the TR homodimer and heterodimerization with retinoid X receptor (RXR) on the TRE, displacement of corepressors, and binding of coactivators.
+The TR-coactivator complex activates gene transcription, which leads to alteration in protein synthesis and cellular phenotype.
+TR-LBD, T3 receptor ligand-binding domain; TR-DBD, T3 receptor DNA-binding domain; RXR-LBD, retinoid X receptor ligand-binding domain; RXR-DBD, retinoid X receptor DNA-binding domain; T3, triiodothyronine; T4, tetraiodothyronine, L-thyroxine.
+(Adapted, with permission, from Gardner DG, Shoback D [editors]: Greenspan’s Basic & Clinical Endocrinology, 8th ed.
+McGraw-Hill, 2007.
+Copyright © The McGraw-Hill Companies, Inc.) methimazole (other than agranulocytosis or hepatitis).
+The chemical structures of these compounds are shown in Figure 38–5.
+The The thioamides methimazole and propylthiouracil are major thiocarbamide group is essential for antithyroid activity.
+drugs for treatment of thyrotoxicosis.
+In the United Kingdom, carbimazole, which is converted to methimazole in vivo, is widely used.
+Methimazole is about ten times more potent than propylthiouracil and is the drug of choice in adults and children.
+Due Methimazole is completely absorbed but at variable rates.
+It is readily to a black box warning about severe hepatitis, propylthiouracil accumulated by the thyroid gland and has a volume of distribution should be reserved for use during the first trimester of pregnancy, similar to that of propylthiouracil.
+Excretion is slower than with pro-in thyroid storm, and in those experiencing adverse reactions to pylthiouracil; 65–70% of a dose is recovered in the urine in 48 hours.
+TABLE 38–4 Manifestations of thyrotoxicosis and hypothyroidism.
+1The anemia of hyperthyroidism is usually normochromic and caused by increased red blood cell turnover.
+The anemia of hypothyroidism may be normochromic, hyperchromic, or hypochromic and may be due to decreased production rate, decreased iron absorption, decreased folic acid absorption, or to autoimmune pernicious anemia.
+LDH, lactic dehydrogenase; AST, aspartate aminotransferase.
+FIGURE 38–5 Structure of thioamides.
+The thiocarbamide moiety is shaded in color.
+In contrast, propylthiouracil is rapidly absorbed, reaching peak serum levels after 1 hour.
+The volume of distribution approximates total body water with accumulation in the thyroid gland.
+The short plasma half-life of these agents (1.5 hours for propylthiouracil and 6 hours for methimazole) has little influence on the duration of the antithyroid action or the dosing interval because both agents are accumulated by the thyroid gland.
+For propylthiouracil, giving the drug every 6–8 hours is reasonable since a single 100 mg dose can inhibit iodine organification by 60% for 7 hours.
+Since a single 30 mg dose of methimazole exerts an antithyroid effect for longer than 24 hours, a single daily dose is effective in the management of mild to severe hyperthyroidism.
+Both thioamides cross the placental barrier and are concentrated by the fetal thyroid, so that caution must be employed when using these drugs in pregnancy.
+Because of the risk of fetal hypothyroidism, both thioamides are classified as FDA pregnancy category D (evidence of human fetal risk based on adverse reaction data from investigational or marketing experience, see Chapter 59).
+Of the two, propylthiouracil is preferable during the first trimester of pregnancy because it is more strongly protein-bound and, therefore, crosses the placenta less readily.
+The major action is to prevent hormone synthesis by inhibiting the thyroid peroxidase-catalyzed reactions and blocking iodine organification.
+In addition, they block coupling of the iodotyrosines.
+They do not block uptake of iodide by the gland.
+Propylthiouracil but not methimazole also inhibits the peripheral deiodination of T4 and T3 (Figure 38–1).
+The major clinical use for potassium perchlorate is to block thyroidal reuptake of I− in patients with iodide-induced hyperthyroidism (eg, amiodarone-induced hyperthyroidism).
+However, potassium perchlorate is rarely used clinically because it is associated with aplastic anemia.
+Prior to the introduction of the thioamides in the 1940s, iodides were the major antithyroid agents; today they are rarely used as sole therapy.
+Iodides have several actions on the thyroid.
+In susceptible individuals, iodides can induce hyperthyroidism (Jod-Basedow phenomenon) or precipitate hypothyroidism.
+Improvement in thyrotoxic symptoms occurs rapidly—within 2–7 days—hence the value of iodide therapy in thyroid storm.
+In radiation emergencies involving release of radioactive iodine isotopes, the thyroid-blocking effects of potassium iodide can protect the gland from subsequent damage if administered before radiation exposure.
+Adverse reactions to iodine (iodism) are uncommon and in most cases reversible upon discontinuance.
+They include acneiform rash (similar to that of bromism), swollen salivary glands, mucous membrane ulcerations, conjunctivitis, rhinorrhea, drug fever, metallic taste, bleeding disorders, and rarely, anaphylactoid reactions.
+131I is the only isotope used for treatment of thyrotoxicosis.
+(Others are used in diagnosis.) Administered orally in solution as sodium 131I, it is rapidly absorbed, concentrated by the thyroid, and incorporated into storage follicles.
+Its therapeutic effect depends on emission of β rays with an effective half-life of 5 days and a penetration range of 400–2000 μm.
+Within a few weeks after administration, destruction of the thyroid parenchyma is evidenced by epithelial swelling and necrosis, follicular disruption, edema, and leukocyte infiltration.
+Advantages of radioiodine include easy administration, effectiveness, low expense, and absence of pain.
+Fears of radiation-induced genetic damage, leukemia, and neoplasia have not been realized after more than 50 years of clinical experience with radioiodine therapy for hyperthyroidism.
+Radioactive iodine should not be administered to pregnant women or nursing mothers, since it crosses the placenta to destroy the fetal thyroid gland and it is excreted in breast milk.
+Beta blockers without intrinsic sympathomimetic activity (eg, metoprolol, propranolol, atenolol) are effective therapeutic adjuncts in the management of thyrotoxicosis since many of these symptoms mimic those associated with sympathetic stimulation.
+Propranolol has been the β blocker most widely studied and used in the therapy of thyrotoxicosis.
+Beta blockers cause clinical improvement of hyperthyroid symptoms but do not typically alter thyroid hormone levels.
+Propranolol at doses greater than 160 mg/d may also reduce T3 levels approximately 20% by inhibiting the peripheral conversion of T4 to T3.
+Hypothyroidism is a syndrome resulting from deficiency of thyroid hormones and is manifested largely by a reversible slowing down of all body functions (Table 38–4).
+In infants and children, there is striking retardation of growth and development that results in dwarfism and irreversible mental retardation.
+The etiology and pathogenesis of hypothyroidism are outlined in Table 38–5.
+Hypothyroidism can occur with or without thyroid enlargement (goiter).
+The laboratory diagnosis of hypothyroidism in the adult is easily made by the combination of low free thyroxine and elevated serum TSH levels (Table 38–2).
+The most common cause of hypothyroidism in the United States at this time is probably Hashimoto’s thyroiditis, an immunologic disorder in genetically predisposed individuals.
+In this condition, there is evidence of humoral immunity in the presence of antithyroid antibodies and lymphocyte sensitization to thyroid antigens.
+Genetic mutations as discussed previously and certain medications also can cause hypothyroidism (Table 38–5).
+Except for hypothyroidism caused by drugs, which can be treated in some cases by simply removing the depressant agent, the general strategy of replacement therapy is appropriate.
+The most satisfactory preparation is levothyroxine, administered as either a branded or generic preparation.
+Multiple trials have documented that combination levothyroxine plus liothyronine is not superior to levothyroxine alone although some patients remain unwell on thyroxine alone.
+In patients requiring suppression therapy post-thyroidectomy for thyroid cancer, the average daily dosage of T4 is 2.2 mcg/kg or 1 mcg/lb.
+Higher thyroxine requirements have also been reported in patients with celiac disease and Helicobacter pylori gastritis; thyroxine doses may be lower following treatment.
+TABLE 38–5 Etiology and pathogenesis of hypothyroidism.
+1Iodides, lithium, fluoride, thioamides, aminosalicylic acid, phenylbutazone, amiodarone, perchlorate, ethionamide, thiocyanate, cytokines (interferons, interleukins), bexarotene, tyrosine kinase inhibitors, etc.
+See Table 38–3.
+In long-standing hypothyroidism and in older patients with underlying cardiac disease, it is imperative to start with reduced dosages of levothyroxine, 12.5–25 mcg/d for 2 weeks, before increasing by 12.5–25 mcg/d every 2 weeks until euthyroidism or drug toxicity is observed.
+Special Problems in Management of Hypothyroidism
+
+A.
+In this situation, the low levels of circulating thyroid hormone actually protect the heart against increasing demands that could result in angina pectoris, atrial fibrillation, or myocardial infarction.
+Myxedema Coma
+
+Myxedema coma is an end state of untreated hypothyroidism.
+It is associated with progressive weakness, stupor, hypothermia, hypoventilation, hypoglycemia, hyponatremia, water intoxication, shock, and death.
+Myxedema coma is a medical emergency.
+The patient should be treated in the intensive care unit, since tracheal intubation and mechanical ventilation may be required.
+Hypothyroidism and Pregnancy
+
+Hypothyroid women frequently have anovulatory cycles and are therefore relatively infertile until restoration of the euthyroid state.
+This has led to the widespread use of thyroid hormone for infertility, although there is no evidence for its usefulness in infertile euthyroid patients.
+In a pregnant hypothyroid patient receiving thyroxine, it is extremely important that the daily dose of thyroxine be adequate because early development of the fetal brain depends on maternal thyroxine.
+In many hypothyroid patients, an increase in the thyroxine dose (about 25–30%) is required to normalize the serum TSH level during pregnancy.
+It is reasonable to counsel women to take one extra dose of their current thyroxine tablet twice a week separated by several days as soon as they are pregnant.
+Thyroxine should also be administered apart from prenatal vitamins and calcium by at least 4 hours.
+Because of the elevated maternal TBG levels and, therefore, elevated total T4 levels, adequate maternal thyroxine dosages warrant maintenance of TSH between 0.1 and 3.0 mIU/L (eg, first trimester, 0.1–2.5 mIU/L; second trimester, 0.2–3.0 mIU/L; third trimester, 0.3–3.0 mIU/L) and the total T4 at or above the upper range of normal.
+D.
+Subclinical Hypothyroidism
+
+Subclinical hypothyroidism, defined as an elevated TSH level and normal thyroid hormone levels, occurs in 4–10% of the general population and increases to 20% in women older than age 50.
+Levothyroxine should be individualized based on the risks and benefits of treatment.
+The consensus of expert thyroid organizations concluded that thyroid hormone therapy should be considered for patients with TSH levels greater than 10 mIU/L while close TSH monitoring is appropriate for those with lower TSH elevations.
+E.
+Drug-Induced Hypothyroidism
+
+Drug-induced hypothyroidism (Table 38–3) can be satisfactorily managed with levothyroxine therapy if the offending agent cannot be stopped.
+In the case of amiodarone-induced hypothyroidism, levothyroxine therapy may be necessary even after discontinuance because of amiodarone’s very long half-life.
+Hyperthyroidism (thyrotoxicosis) is the clinical syndrome that results when tissues are exposed to high levels of thyroid hormone (Table 38–4).
+The most common form of hyperthyroidism is Graves’ disease, or diffuse toxic goiter.
+The presenting signs and symptoms of Graves’ disease are set forth in Table 38–4.
+Graves’ disease is considered to be an autoimmune disorder in which a defect in suppressor T lymphocytes stimulates B lymphocytes to synthesize antibodies (TSH-R Ab [stim]) to thyroidal antigens.
+The TSH-R Ab [stim] is directed against the TSH receptor in the thyroid cell membrane and stimulates growth and biosynthetic activity of the thyroid cell.
+Genetics, the postpartum state, cigarette smoking, and physical and emotional stress increase TSH-R Ab [stim] development.
+A genetic predisposition is shown by a high frequency of HLA-B8 and HLA-DR3 in Caucasians, HLA-Bw46 and HLA-B5 in Chinese, and HLA-B17 in African Americans.
+Spontaneous remission occurs but some patients require years of antithyroid therapy.
+In most patients with hyperthyroidism, T3, T4, FT4, and FT3 are elevated and TSH is suppressed (Table 38–2).
+Radioiodine uptake is usually markedly elevated as well.
+Antithyroglobulin, thyroid peroxidase, and TSH-R Ab [stim] antibodies are usually present.
+Management of Graves’ Disease
+
+The three primary methods for controlling hyperthyroidism are antithyroid drug therapy, destruction of the gland with radioactive iodine, and surgical thyroidectomy.
+Antithyroid Drug Therapy
+
+Drug therapy is most useful in young patients with small glands and mild disease.
+Methimazole (preferred) or propylthiouracil is administered until the disease undergoes spontaneous remission.
+This is the only therapy that leaves an intact thyroid gland, but it does require a long period of treatment and observation (12–18 months), and there is a 50–60% incidence of relapse.
+Methimazole is preferable to propylthiouracil (except in pregnancy and thyroid storm) because it has a lower risk of serious liver injury and can be administered once daily, which may improve adherence.
+Antithyroid drug therapy is usually begun with divided doses, shifting to maintenance therapy with single daily doses when the patient becomes clinically euthyroid.
+Alternatively, therapy is started with propylthiouracil, 100–150 mg every 6 or 8 hours until the patient is euthyroid, followed by gradual reduction of the dose to the maintenance level of 50–150 mg once daily.
+In addition to inhibiting iodine organification, propylthiouracil also inhibits the conversion of T4 to T3, so it brings the level of activated thyroid hormone down more quickly than does methimazole.
+The best clinical guide to remission is reduction in the size of the goiter.
+Laboratory tests most useful in monitoring the course of therapy are serum FT3, FT4, and TSH levels.
+Reactions to antithyroid drugs have been described above.
+A minor rash can often be controlled by antihistamine therapy.
+Because the more severe reaction of agranulocytosis is often heralded by sore throat or high fever, patients receiving antithyroid drugs must be instructed to discontinue the drug and seek immediate medical attention if these symptoms develop.
+White cell and differential counts and a throat culture are indicated in such cases, followed by appropriate antibiotic therapy.
+Treatment should also be stopped if significant elevations in transaminases (two to three times the upper limit of normal) occur.
+B.
+Thyroidectomy
+
+A near-total thyroidectomy is the treatment of choice for patients with very large glands or multinodular goiters.
+Patients are treated with antithyroid drugs until euthyroid (about 6 weeks).
+About 80–90% of patients will require thyroid supplementation following near-total thyroidectomy.
+C.
+In patients without heart disease, the therapeutic dose may be given immediately in a range of 80–120 μCi/g of estimated thyroid weight corrected for uptake.
+In patients with underlying heart disease or severe thyrotoxicosis and in elderly patients, it is desirable to treat with antithyroid drugs (preferably methimazole) until the patient is euthyroid.
+The medication is stopped for 2 to 3 days before RAI is administered so as not to interfere with RAI retention but can be restarted 3–5 days later, and then gradually tapered over 4–6 weeks as thyroid function normalizes.
+Iodides should be avoided to ensure maximal 131I uptake.
+Six to 12 weeks following the administration of RAI, the gland will shrink in size and the patient will usually become euthyroid or hypothyroid.
+A second dose may be required if there is minimal response 3 months post-RAI.
+Hypothyroidism occurs in about 80% of patients following RAI.
+Serum FT4 and TSH levels should be monitored regularly.
+When hypothyroidism develops, prompt replacement with oral levothyroxine, 50–150 mcg daily, should be instituted.
+D.
+Adjuncts to Antithyroid Therapy
+
+During the acute phase of thyrotoxicosis, β-adrenoceptor–blocking agents without intrinsic sympathomimetic activity are appropriate in symptomatic patients aged 60 years or more, in those with heart rates greater than 90 beats/min, and in those with cardiovascular disease.
+Propranolol, 20–40 mg orally every 6 hours, or metoprolol, 25–50 mg orally every 6–8 hours, will control tachycardia, hypertension, and atrial fibrillation.
+Beta-adrenoceptor–blocking agents are gradually withdrawn as serum thyroxine levels return to normal.
+Diltiazem, 90–120 mg three or four times daily, can be used to control tachycardia in patients in whom β blockers are contraindicated, eg, those with asthma.
+Dihydropyridine calcium channel blockers may not be as effective as diltiazem or verapamil.
+Adequate nutrition and vitamin supplements are essential.
+These forms of hyperthyroidism occur often in older women with nodular goiters.
+Free thyroxine is moderately elevated or occasionally normal, but FT3 or T3 is strikingly elevated.
+Single toxic adenomas can be managed with either surgical excision of the adenoma or with radioiodine therapy.
+Toxic multinodular goiter is usually associated with a large goiter and is best treated by preparation with methimazole (preferable) or propylthiouracil followed by subtotal thyroidectomy.
+During the acute phase of a viral infection of the thyroid gland, there is destruction of thyroid parenchyma with transient release of stored thyroid hormones.
+A similar state may occur in patients with Hashimoto’s thyroiditis.
+These episodes of transient thyrotoxicosis have been termed spontaneously resolving hyperthyroidism.
+Supportive therapy is usually all that is necessary, such as β-adrenoceptor–blocking agents without intrinsic sympathomimetic activity (eg, propranolol) for tachycardia and aspirin or nonsteroidal anti-inflammatory drugs to control local pain and fever.
+Corticosteroids may be necessary in severe cases to control the inflammation.
+Thyroid storm, or thyrotoxic crisis, is sudden acute exacerbation of all of the symptoms of thyrotoxicosis, presenting as a life-threatening syndrome.
+Vigorous management is mandatory.
+Release of thyroid hormones from the gland is retarded by the administration of saturated solution of potassium iodide, 5 drops orally every 6 hours starting 1 hour after giving thioamides.
+Management requires effective treatment of the thyroid disease, usually by total surgical excision or 131I ablation of the gland plus oral prednisone therapy (see below).
+Ideally, women in the childbearing period with severe disease should have definitive therapy with 131I or subtotal thyroidectomy prior to pregnancy in order to avoid an acute exacerbation of the disease during pregnancy or following delivery.
+If thyrotoxicosis does develop during pregnancy, RAI is contraindicated because it crosses the placenta and may injure the fetal thyroid.
+The dosage of propylthiouracil must be kept to the minimum necessary for control of the disease (ie, <300 mg/d), because it may affect the function of the fetal thyroid gland.
+Alternatively, a subtotal thyroidectomy can be safely performed during the mid trimester.
+It is essential to give the patient a thyroid supplement during the balance of the pregnancy.
+Graves’ disease may occur in the newborn infant, due either to passage of maternal TSH-R Ab [stim] through the placenta, stimulating the thyroid gland of the neonate, or to genetic transmission of the trait to the fetus.
+Laboratory studies reveal an elevated free T4, a markedly elevated T3, and a low TSH—in contrast to the normal infant, in whom TSH is elevated at birth.
+TSH-R Ab [stim] is usually found in the serum of both the child and the mother.
+If caused by maternal TSH-R Ab [stim], the disease is usually self-limited and subsides over a period of 4–12 weeks, coinciding with the fall in the infant’s TSH-R Ab [stim] level.
+However, treatment is necessary because of the severe metabolic stress the infant experiences.
+Therapy includes propylthiouracil at a dosage of 5–10 mg/kg daily in divided doses at 8-hour intervals; Lugol’s solution (8 mg of iodide per drop), 1 drop every 8 hours; and propranolol, 2 mg/kg daily in divided doses.
+Careful supportive therapy is essential.
+If the infant is very ill, oral prednisone, 2 mg/ kg daily in divided doses, will help block conversion of T4 to T3.
+These medications are gradually reduced as the clinical picture improves and can be discontinued by 6–12 weeks.
+Subclinical hyperthyroidism is defined as a suppressed TSH level (below the normal range) in conjunction with normal thyroid hormone levels.
+The consensus of thyroid experts concluded that hyperthyroidism treatment is appropriate in those with TSH less than 0.1 mIU/L, while close monitoring of the TSH level is appropriate for those with less TSH suppression.
+In addition to those patients who develop hypothyroidism caused by amiodarone, approximately 3% of patients receiving this drug will develop hyperthyroidism instead.
+Two types of amiodaroneinduced thyrotoxicosis have been reported: iodine-induced (type I), which often occurs in persons with underlying thyroid disease (eg, multinodular goiter, Graves’ disease); and an inflammatory thyroiditis (type II) that occurs in patients without thyroid disease due to leakage of thyroid hormone into the circulation.
+Treatment of type I requires therapy with thioamides, while type II responds best to glucocorticoids.
+Since it is not always possible to differentiate between the two types, thioamides and glucocorticoids are often administered together.
+If possible, amiodarone should be discontinued; however, rapid improvement does not occur due to its long half-life.
+Nontoxic goiter is a syndrome of thyroid enlargement without excessive thyroid hormone production.
+Enlargement of the thyroid gland is often due to TSH stimulation from inadequate thyroid hormone synthesis.
+The most common cause of nontoxic goiter worldwide is iodide deficiency, but in the United States, it is Hashimoto’s thyroiditis.
+Similarly, in Hashimoto’s thyroiditis and dyshormonogenesis, adequate thyroxine therapy—150–200 mcg/d orally—will suppress pituitary TSH and result in slow regression of the goiter as well as correction of hypothyroidism.
+Neoplasms of the thyroid gland may be benign (adenomas) or malignant.
+The primary diagnostic test is a fine needle aspiration biopsy and cytologic examination.
+Benign lesions may be monitored for growth or symptoms of local obstruction, which would mandate surgical excision.
+Levothyroxine therapy is not recommended for the suppression of benign nodules, especially in iodine sufficient areas.
+Management of thyroid carcinoma requires a total thyroidectomy, postoperative radioiodine therapy in selected instances, and lifetime replacement with levothyroxine.
+The evaluation for recurrence of some thyroid malignancies often involves withdrawal of thyroxine replacement for 4–6 weeks— accompanied by the development of hypothyroidism.
+Tumor recurrence is likely if there is a rise in serum thyroglobulin (ie, a tumor marker) or a positive 131I scan when TSH is elevated.
+Alternatively, administration of recombinant human TSH (Thyrogen) can produce comparable TSH elevations without discontinuing thyroxine and avoiding hypothyroidism.
+Recombinant human TSH is administered intramuscularly once daily for 2 days.
+A rise in serum thyroglobulin or a positive 131I scan will indicate a recurrence of the thyroid cancer.
+Levothyroxine (T4) Generic, Levoxyl, Levo-T, Levothroid, Levolet*, Novothyrox, Synthroid, Tirosint (capsule), Unithroid
+
+Liothyronine (T3) Generic, Cytomel, Triostat (IV)
+
+Liotrix (a 4:1 ratio of T4: T3) Thyrolar
+
+Radioactive iodine (131I) sodium Iodotope, Sodium Iodide I 131 Therapeutic
+
+Methimazole Generic, Tapazole
+
+Oral potassium iodide tablets IOSAT, Thyro-Block, Thyro-Safe
+
+American Thyroid Association: Professional Guidelines.
+Available at: www.thyroid.
+org/professionals/ata-professional-guidelines/.
+American Thyroid Association Task Force on Radiation Safety et al: Radiation safety in the treatment of patients with thyroid diseases by radioiodine 131I: Practice recommendations of the American Thyroid Association.
+Thyroid 2011;21:335.
+Chen AY et al: American Thyroid Association Statement on Optimal Surgical Management of Goiter.
+Thyroid 2014;24:181.
+Cooper DS, Ladenson PW: The thyroid gland.
+In: Gardner DG, Shoback D (editors): Greenspan’s Basic & Clinical Endocrinology, 9th ed.
+McGraw-Hill, 2011.
+Haugen BR et al: 2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer: The American Thyroid Association Guidelines Task Force on Thyroid Nodules and Differentiated Thyroid Cancer.
+Thyroid 2016;26:1.
+Rugge JB, Bougatsos C, Chou R: Screening and treatment of thyroid dysfunction: An evidence review for the U.S.
+Preventive Services Task Force.
+Ann Intern Med.
+2015;162:35.
+U.S.
+Department of Health and Human Services: Potassium iodide as a thyroid blocking agent in radiation emergencies.
+Available at: www.fda.
+gov/downloads/Drugs/GuidanceComplianceRegulatoryInformation/Guidances/ UCM080542.pdf.
+Chatterjee VK et al: Thyroid in 2012: Advances in thyroid development, hormone action and neoplasia.
+Nat Rev Endocrinol 2013;9:74.
+Galli E, Pingitore A, Iervasi G: The role of thyroid hormone in the pathophysiology *Not available in United States.
+Lin JZ et al: Gene specific actions of thyroid hormone receptor subtypes.
+PLoS One 2013;8:e52407.
+Porcu E et al: A meta-analysis of thyroid-related traits reveals novel loci and gender-specific differences in the regulation of thyroid function.
+PLoS Genet 2013;9:e1003266.
+Taylor PN, Peeters R, Dayan CM.
+Genetic abnormalities in thyroid hormone deiodinases.
+Curr Opin Endocrinol Diabetes Obes 2015;22:402.
+Warner A, Mittag J.
+Thyroid hormone and the central control of homeostasis.
+J Mol Endocrinol 2012;49:R29.
+Management of Hypothyroidism
+
+Cappola AR: Levothyroxine prescription not as simple as it seems.
+JAMA Intern Med.
+2014;174:32.
+Escobar-Morreale HF et al: Treatment of hypothyroidism with levothyroxine or a combination of levothyroxine plus L-triiodothyronine.
+Best Pract Res Clin Endocrinol Metab.
+2015;29:57.
+Gereben B et al: Scope and limitations of iodothyronine deiodinases in hypothyroidism.
+Nat.
+Rev Endocrinol 2015;11:642.
+Jonklaas B et al: American Thyroid Association Task Force on Thyroid Hormone Replacement: Guidelines for the Treatment of Hypothyroidism.
+Thyroid 2014;24:1670.
+Visser WE et al: Different causes of reduced sensitivity to thyroid hormone: Diagnosis and clinical management.
+Clin Endocrinol (Oxf) 2013;79:595.
+Wiersinga WM: Paradigm shifts in thyroid hormone replacement therapies for hypothyroidism.
+Nat Rev Endocrinol 2014;10:164.
+Blum MR et al: Subclinical thyroid dysfunction and fracture risk: A meta-analysis.
+JAMA 2015;313:2055.
+Burns RB et al: Should we treat for subclinical hypothyroidism?
+Grand rounds discussion from Beth Israel Deaconess Medical Center.
+Ann Intern Med 2016;164:764.
+Hennessey JV, Espaillat R: Diagnosis and management of subclinical hypothyroidism in elderly adults: A review of the literature.
+J Am Geriatr Soc 2015;63:1663.
+Javed Z, Sathyapalan T: Levothyroxine treatment of mild subclinical hypothyroidism: A review of potential risks and benefits.
+Ther Adv Endocrinol Metab 2016;7:12.
+Pasqualetti G et al: Subclinical hypothyroidism and cognitive impairment: Systematic review and meta-analysis.
+J Clin Endocrinol Metab 2015;100:4240.
+Antithyroid Agents and Management of Hyperthyroidism
+
+Akmal A, Kung J: Propylthiouracil, and methimazole, and carbimazole-related hepatotoxicity.
+Expert Opin Drug Saf 2014;13:1397.
+Bartalena L et al: Management of hyperthyroidism due to Graves’ disease: frequently asked questions and answers (if any).
+J Endocrinol Invest 2016;39:1105.
+Burch HB, Cooper DS.
+Management of Graves disease: A review.
+JAMA 2015;314:2544.
+Chiha M, Samarasinghe S, Kabaker AS: Thyroid storm: An updated review.
+J Intensive Care Med 2015;30:131
+
+Ma C et al: Radioiodine therapy versus antithyroid medications for Graves’ disease.
+Cochrane Database Syst Rev 2016;2:CD010094.
+Ross DS et al: 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis.
+Thyroid 2016;26:1343.
+Sundaraesh V et al: Comparative effectiveness of therapies for Graves’ hyperthyroidism: A systematic review and network meta-analysis.
+J Clin Endocrinol Metab 2013;98:367.
+Pearce EN: Thyroid disorders during pregnancy and postpartum.
+Best Pract Res Clin Obstet Gynaecol 2015;29:700.
+Stagnaro-Green A et al: Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and Postpartum.
+Thyroid 2011;21:1081.
+The Effects of Drugs on Thyroid Function
+
+Danzi S, Klein I: Amiodarone induced thyroid dysfunction.
+J Intensive Care Med 2015;30:179.
+Fallahi P et al: Thyroid dysfunctions induced by tyrosine kinase inhibitors.
+Expert Opin Drug Saf 2014;13:723.
+Hamed SA: The effect of antiepileptic drugs on thyroid hormonal function: Causes and implications, Expert Rev Clin Pharmacol 2015:8:741.
+Haugen BR: Drugs that suppress TSH or cause central hypothyroidism.
+Best Pract Res Clin Endocrinol Metab 2009;23:793.
+Kibirige D et al: Spectrum of lithium induced thyroid abnormalities: A current perspective.
+Thyroid Res 2013;6:3.
+Kundra P, Burman KD: The effect of medications on thyroid function tests.
+Med Clin North Am 2012;96:283.
+Zimmermann MB, Boelaert K: Iodine deficiency and thyroid disorders.
+Lancet Diabetes Endocrinol 2015;3:286.
+The initial methimazole treatment was appropriate and preferable to propylthiouracil because of its longer duration of action allowing once daily dosing and its improved safety profile.
+JP presents with the typical signs and symptoms of hypothyroidism following RAI despite levothyroxine replacement.
+Either radioactive iodine or thyroidectomy are reasonable and effective strategies for definitive treat-ment of her hyperthyroidism, especially before becoming pregnant to avoid an acute hyperthyroid exacerbation during pregnancy or following delivery.
+Her hypothy-roid symptoms should have been easily corrected by the addition of levothyroxine dosed correctly at 1.7 mcg/kg/ day or 100 mcg daily.
+Thyroid function tests should be monitored after 6–8 weeks of therapy, obtained before thyroxine administration to avoid transient hormone alter-ations, and the dosage adjusted to achieve a normal TSH level and resolution of hypothyroid symptoms.
+George P.
+CBG is increased in pregnancy, with estrogen administration, and in hyperthyroidism.
+It is decreased by hypothyroidism, genetic defects in synthesis, and protein deficiency states.
+The half-life of cortisol in the circulation is normally about 60–90 minutes; it may be increased when hydrocortisone (the pharmaceutical preparation of cortisol) is administered in large amounts or when stress, hypothyroidism, or liver disease is present.
+These proteins are members of the superfamily of nuclear receptors, which includes steroid, sterol (vitamin D), thyroid, retinoic acid, and many other receptors with unknown or nonexistent ligands (orphan receptors).
+All these receptors interact with the promoters of—and regulate the transcription of—target genes (Figure 39–4).
+In the absence of the hormonal ligand, glucocorticoid receptors are primarily cytoplasmic, in oligomeric complexes with chaperone heat-shock proteins (hsp).
+The most important of these are two molecules of hsp90, although other proteins (eg, hsp40, hsp70, FKBP5) are also involved.
+Glucocorticoids given chronically suppress the pituitary release of ACTH, growth hormone, thyroid-stimulating hormone, and luteinizing hormone.
+Given orally to several patients with Cushing’s syndrome due to ectopic ACTH production or adrenal carcinoma, it was able to reverse the cushingoid phenotype, eliminate carbohydrate intolerance, normalize blood pressure, correct thyroid and gonadal hormone suppression, and to ameliorate the psychological sequelae of hypercortisolism in these patients.
+Two genes code for two estrogen receptor isoforms, α and β, which are members of the superfamily of steroid, sterol, retinoic acid, and thyroid receptors.
+Estrogens also decrease the rate of resorption of bone by promoting the apoptosis of osteoclasts and by antagonizing the osteoclastogenic and pro-osteoclastic effects of parathyroid hormone and interleukin 6.
+Changes in serum proteins and other effects on endocrine function (see above) must be taken into account when thyroid, adrenal, or pituitary function is being evaluated.
+Increases in sedimentation rate are thought to be due to increased levels of fibrinogen.
+3.
+Headache is mild and often transient.
+SHBG is increased in plasma by estrogen, by thyroid hormone, and in patients with cirrhosis of the liver.
+They are ligands of peroxisome proliferator-activated receptor gamma (PPAR-f), part of the steroid and thyroid superfamily of nuclear receptors.
+Both exenatide and liraglutide stimulate thyroidal C-cell (parafollicular) tumors in rodents.
+Human thyroidal C cells express very few GLP-1 receptors, and the relevance to human therapy is unclear.
+The drugs, however, should not be used in persons with a past medical or family history of medullary thyroid cancer or multiple endocrine neoplasia (MEN) syndrome type 2.
+Sitagliptin is given orally as 100 mg once daily, has an oral bioavailability of over 85%, achieves peak concentrations within 1–4 hours, and has a half-life of approximately 12 hours.
+It is primarily excreted in the urine, in part by active tubular secretion of the drug.
+Serum calcium (Ca) and phosphorus (P) concentrations are controlled principally by three hormones, 1,25-dihydroxyvitamin D (D), fibroblast growth factor 23 (FGF23), and parathyroid hormone (PTH), through their action on absorption from the gut and from bone and on renal excretion.
+Three hormones serve as the principal regulators of calcium and phosphate homeostasis: parathyroid hormone (PTH), fibroblast growth factor 23 (FGF23), and vitamin D via its active metabolite 1,25-dihydroxyvitamin D (1,25[OH]2D) (Figure 42–2).
+The role of calcitonin (CT) is less critical during adult life but may play a greater role during pregnancy and lactation.
+The term vitamin D, when used without a subscript, refers to both vitamin D2 (ergocalciferol) and vitamin D3 (cholecalciferol).
+This applies also to the metabolites of vitamin D2 and D3.
+Vitamin D2 and its metabolites differ from vitamin D3 and its metabolites only in the side chain where they contain a double bond between C-22–23 and a methyl group at C-24 (Figure 42–3).
+Other hormones—calcitonin, prolactin, growth hormone, insulin, insulin-like growth factors, thyroid hormone, glucocorticoids, and sex steroids—influence calcium and phosphate homeostasis under certain physiologic circumstances and can be considered secondary regulators.
+Deficiency or excess of these secondary regulators within a physiologic range does not produce the disturbance of calcium and phosphate homeostasis that is observed in situations of deficiency or excess of PTH, FGF23, and vitamin D.
+A 1,25(OH)2D in blood 1,25(OH) D
+
+PTH +– FGF23Thyroid 1,25(OH)2D 1,25(OH)2D
+
+FIGURE 42–2 The hormonal interactions controlling bone mineral homeostasis.
+In the body (A), 1,25-dihydroxyvitamin D (1,25[OH]2D) is produced by the kidney under the control of parathyroid hormone (PTH), which stimulates its production, and fibroblast growth factor 23 (FGF23), which inhibits its production.
+1,25(OH)2D in turn inhibits the production of PTH by the parathyroid glands and stimulates FGF23 release from bone.
+1,25(OH)2D is the principal regulator of intestinal calcium and phosphate absorption.
+Parathyroid hormone (PTH) is a single-chain peptide hormone composed of 84 amino acids.
+It is produced in the parathyroid gland in a precursor form of 115 amino acids, the excess 31 amino terminal amino acids being cleaved off before secretion.
+The parathyroid gland also contains the vitamin D receptor (VDR) and the enzyme, CYP27B1, that produces 1,25(OH)2D, thus enabling circulating or endogenously produced 1,25(OH)2D to suppress PTH production.
+1,25(OH)2D also induces the CaSR, making the parathyroid gland more sensitive to suppression by calcium.
+Biologic activity resides in the amino terminal region of PTH such that synthetic PTH 1-34 (available as teriparatide) is fully active.
+However, a full length form of PTH (rhPTH 1-84, Natpara) has recently been approved for treatment of hypoparathyroidism, as has an analog of PTHrP (abaloparatide).
+Loss of the first two amino terminal amino acids eliminates most biologic activity.
+As mentioned earlier, full-length PTH (rhPTH 1-84) has been approved in part for these renal effects, which otherwise limit standard calcium and calcitriol treatment of hypoparathyroidism.
+Doxercalciferol and paricalcitol are approved for the treatment of secondary hyperparathyroidism in patients with chronic kidney disease.
+Eldecalcitol is approved in Japan for the treatment of osteoporosis.
+Other analogs are being investigated for the treatment of various malignancies.
+Parathyroid hormone (PTH), on the other hand, stimulates 1,25(OH)2D3 production but inhibits 24,25(OH)2D3 production.
+The insert (shaded) shows the side chain for ergosterol, vitamin D2, and the active vitamin D2 metabolites.
+Ergosterol is converted to vitamin D2 (ergocalciferol) by UV radiation similar to the conversion of 7-dehydrocholesterol to vitamin D3.
+Vitamin D2, in turn, is metabolized to 25-hydroxyvitamin D2, 1,25-dihydroxyvitamin D2, and 24,25-dihydroxyvitamin D2 via the same enzymes that metabolize vitamin D3.
+In humans, corresponding D2 and D3 metabolites have equivalent biologic effects, although they differ in pharmacokinetics.
++, facilitation; –, inhibition; P, phosphorus; Ca, calcium; PTH, parathyroid hormone; FGF23, fibroblast growth factor 23.
+Such analogs have less hypercalcemic, hypercalciuric effects than calcitriol, an important aspect of their use in the management of conditions such as psoriasis and hyperparathyroidism.
+The mechanism of action of the vitamin D metabolites remains under active investigation.
+Because it is the ionized free concentration of extracellular calcium that is detected by the parathyroid gland, increases in serum phosphate levels reduce the ionized calcium levels, leading to enhanced PTH secretion.
+Whether the parathyroid gland expresses phosphate receptors that mediate the direct action of phosphate on PTH secretion remains unclear.
+Such feedback regulation is appropriate to the net effect of PTH to raise serum calcium and reduce serum phosphate levels.
+Since 1,25(OH)2D raises serum calcium and phosphate, whereas 24,25(OH)2D has less effect, such feedback
+
+TABLE 42–2 Actions of parathyroid hormone (PTH), vitamin D, and FGF23 on gut, bone, and kidney.
+1Direct effect.
+Vitamin D also indirectly increases urine calcium owing to increased calcium absorption from the intestine and decreased PTH.
+regulation is again appropriate.
+1,25(OH)2D directly inhibits PTH secretion (independent of its effect on serum calcium) by a direct inhibitory effect on PTH gene transcription.
+The parathyroid gland expresses both the VDR and CYP27B1, so that endogenous production of 1,25(OH)2D within the parathyroid gland may be more important for the regulation of PTH secretion than serum levels of 1,25(OH)2D.
+This provides yet another negative feedback loop.
+In patients with chronic renal failure who frequently are deficient in producing 1,25(OH)2D due in part to elevated FGF23 levels, loss of this 1,25(OH)2D-mediated feedback loop coupled with impaired phosphate excretion and intestinal calcium absorption leads to secondary hyperparathyroidism.
+The ability of 1,25(OH)2D to inhibit PTH secretion directly is being exploited with calcitriol analogs that have less effect on serum calcium because of their lesser effect on intestinal calcium absorption.
+Such drugs are proving useful in the management of secondary hyperparathyroidism accompanying chronic kidney disease and may be useful in selected cases of primary hyperparathyroidism.
+1,25(OH)2D also stimulates the production of FGF23.
+This completes the negative feedback loop in that FGF23 inhibits 1,25(OH)2D production while promoting hypophosphatemia, which in turn inhibits FGF23 production and stimulates 1,25(OH)2D production.
+The calcitonin secreted by the parafollicular cells of the mammalian thyroid is a single-chain peptide hormone with 32 amino acids and a molecular weight of 3600.
+A disulfide bond between positions 1 and 7 is essential for biologic activity.
+Calcitonin is produced from a precursor with a molecular weight of 15,000.
+The circulating forms of calcitonin are multiple, ranging in size from the monomer (molecular weight 3600) to forms with an apparent molecular weight of 60,000.
+Whether such heterogeneity includes precursor forms or covalently linked oligomers is not known.
+Because of its chemical heterogeneity, calcitonin preparations are standardized by bioassay in rats.
+In the adult human, no readily demonstrable problem develops in cases of calcitonin deficiency (thyroidectomy) or excess (medullary carcinoma of the thyroid).
+CaSR is widely distributed but has its greatest concentration in the parathyroid gland.
+By activating the parathyroid gland CaSR, cinacalcet inhibits PTH secretion.
+Cinacalcet is approved for the treatment of secondary hyperparathyroidism in chronic kidney disease and for the treatment of parathyroid carcinoma.
+CaSR antagonists are also being developed, and may be useful in conditions of hypoparathyroidism or as a means to stimulate intermittent PTH secretion in the treatment of osteoporosis.
+The chemistry and pharmacology of the thiazide family of drugs are discussed in Chapter 15.
+More commonly, they serve as clues to an underlying disorder in hormonal regulators (eg, primary hyperparathyroidism), target tissue response (eg, chronic kidney disease), or drug misuse (eg, vitamin D intoxication).
+In such cases, treatment of the underlying disorder is of prime importance.
+On the other hand, chronic kidney disease can be a primary cause of bone disease because of altered handling of calcium and phosphate, decreased 1,25(OH)2D production, increased FGF23 levels, and secondary hyperparathyroidism.
+Its major causes (other than thiazide therapy) are hyperparathyroidism and cancer, with or without bone metastases.
+Other causes of hypercalcemia—particularly primary hyperparathyroidism—do not respond to glucocorticoid therapy.
+The major causes of hypocalcemia in the adult are hypoparathyroidism, vitamin D deficiency, chronic kidney disease, and malabsorption.
+Hypocalcemia can also accompany the infusion of potent bisphosphonates and denosumab for the treatment of osteoporosis, but this is seldom of clinical significance unless the patient is already hypocalcemic at the onset of the infusion.
+Neonatal hypocalcemia is a common disorder that usually resolves without therapy.
+The roles of PTH, vitamin D, and calcitonin in the neonatal syndrome are under investigation.
+However, in patients with hypoparathyroidism, teriparatide or rhPTH 1-84 may prove useful (only rhPTH 1-84 has been FDA approved for this condition).
+A number of calcium preparations are available for intravenous, intramuscular, and oral use.
+Calcium gluceptate (0.9 mEq calcium/mL), calcium gluconate (0.45 mEq calcium/mL), and calcium chloride (0.68–1.36 mEq calcium/mL) are available for intravenous therapy.
+Hyperphosphatemia is a common complication of renal failure and is also found in all types of hypoparathyroidism (idiopathic, surgical, and pseudohypoparathyroidism), vitamin D intoxication, and the rare syndrome of tumoral calcinosis (usually due to insufficient bioactive FGF23).
+Hypophosphatemia is associated with a variety of conditions, including primary hyperparathyroidism, vitamin D deficiency, idiopathic hypercalciuria, conditions associated with increased bioactive FGF23 (eg, X-linked and autosomal dominant hypophosphatemic rickets and tumor-induced osteomalacia), other forms of renal phosphate wasting (eg, Fanconi’s syndrome), overzealous use of phosphate binders, and parenteral nutrition with inadequate phosphate content.
+Acute hypophosphatemia may cause a reduction in the intracellular levels of high-energy organic phosphates (eg, ATP), interfere with normal hemoglobin-to-tissue oxygen transfer by decreasing red cell 2,3-diphosphoglycerate levels, and lead to rhabdomyolysis.
+However, clinically significant acute effects of hypophosphatemia are seldom seen, and emergency treatment is generally not indicated.
+The calcimimetic agent cinacalcet, discussed previously, has been approved for secondary hyperparathyroidism and is in clinical trials for the treatment of primary hyperparathyroidism.
+If such drugs prove efficacious and cost effective, medical management of this disease will need to be reconsidered.
+Primary hyperparathyroidism is often associated with low levels of 25(OH)D, suggesting that mild vitamin D deficiency may be contributing to the elevated PTH levels, although this could also be due to the stimulation by PTH of 1,25(OH)2D production that in turn induces CYP24A1, which will increase 25(OH) D (and 1,25(OH)2D) catabolism.
+Vitamin D supplementation in such situations has proved safe with respect to further elevations of serum and urine calcium levels, but calcium should be monitored nevertheless when vitamin D supplementation is provided.
+In PTH deficiency (idiopathic or surgical hypoparathyroidism) or an abnormal target tissue response to PTH (pseudohypoparathyroidism), serum calcium falls and serum phosphate rises.
+In such patients, 1,25(OH)2D levels are usually low, presumably reflecting the lack of stimulation by PTH of 1,25(OH)2D production.
+The skeletons of patients with idiopathic or surgical hypoparathyroidism are normal except for a slow turnover rate.
+A number of patients with pseudohypoparathyroidism appear to have osteitis fibrosa, suggesting that the normal or high PTH levels found in such patients are capable of acting on bone but not on the kidney.
+The distinction between pseudohypoparathyroidism and idiopathic hypoparathyroidism is made on the basis of normal or high PTH levels but deficient renal response (ie, diminished excretion of cAMP or phosphate) in patients with pseudohypoparathyroidism.
+The principal therapeutic goal is to restore normocalcemia and normophosphatemia.
+Standard therapy involves the use of calcitriol and dietary calcium supplements.
+However, many patients develop hypercalciuria with this regimen, which limits the ability to correct the hypocalcemia.
+Full-length PTH (rhPTH 1-84, Natpara) has recently been approved for the treatment of hypoparathyroidism and reduces the need for large doses of calcium and calcitriol with less risk of hypercalciuria.
+However, substantial epidemiologic and some prospective trial data indicate that a higher level, such as 20–30 ng/mL, is required to optimize intestinal calcium absorption, optimize the accrual and maintenance of bone mass, reduce falls and fractures, and prevent a wide variety of diseases including diabetes mellitus, hyperparathyroidism, autoimmune diseases, and cancer.
+An expert panel for the Institute of Medicine (IOM) has recommended that a level of 20 ng/mL (50 nM) was sufficient, although up to 50 ng/mL (125 nM) was considered safe.
+The major sequelae of chronic kidney disease (CKD) that impact bone mineral homeostasis are deficient 1,25(OH)2D production, retention of phosphate with an associated reduction in ionized calcium levels, and the secondary hyperparathyroidism that results from the parathyroid gland response to lowered serum ionized calcium and low 1,25(OH)2D.
+As a result hypocalcemia usually develops, furthering the development of secondary hyperparathyroidism.
+However, the most common cause of hypercalcemia is the development of severe secondary (sometimes referred to as tertiary) hyperparathyroidism.
+Treatment often requires parathyroidectomy.
+These patients do not respond favorably to parathyroidectomy.
+Deferoxamine, an agent used to chelate iron (see Chapter 57), also binds aluminum and is being used to treat this disorder.
+The choice of vitamin D preparation to be used in the setting of chronic kidney disease depends on the type and extent of bone disease and hyperparathyroidism.
+Individuals with vitamin D deficiency or insufficiency should first have their 25(OH)D levels restored to normal (20–30 ng/mL) with vitamin D.
+Calcifediol or 1,25(OH)2D3 (calcitriol) rapidly corrects hypocalcemia and at least partially reverses secondary hyperparathyroidism and osteitis fibrosa.
+Two analogs of calcitriol—doxercalciferol and paricalcitol— are approved in the United States for the treatment of secondary hyperparathyroidism of chronic kidney disease.
+(In Japan, maxacalcitol [22-oxa-calcitriol] and falecalcitriol [26,27 F61,25(OH)2D3] are approved for this purpose.) Their principal advantage is that they are less likely than calcitriol to induce hypercalcemia for any given reduction in PTH (less true for falecalcitriol).
+Their greatest impact is in patients in whom the use of calcitriol may lead to unacceptably high serum calcium levels.
+Regardless of the drug used, careful attention to serum calcium and phosphate levels is required.
+A calcium × phosphate product (in mg/dL units) less than 55 is desired with both calcium and phosphate in the normal range.
+Calcium adjustments in the diet and dialysis bath and phosphate restriction (dietary and with oral ingestion of phosphate binders) should be used along with vitamin D metabolites.
+Monitoring of serum PTH and alkaline phosphatase levels is useful in determining whether therapy is correcting or preventing secondary hyperparathyroidism.
+However, calcifediol is only approved in the United States for use in chronic kidney disease and secondary hyperparathyroidism.
+Osteoporosis is most commonly associated with loss of gonadal function as in menopause but may also occur as an adverse effect of long-term administration of glucocorticoids or other drugs, including those that inhibit sex steroid production; as a manifestation of endocrine disease such as thyrotoxicosis or hyperparathyroidism; as a feature of malabsorption syndrome; as a consequence of alcohol abuse and cigarette smoking; or without obvious cause (idiopathic).
+Strontium (Sr2+), parathyroid hormone (PTH), and vitamin D promote bone formation and can increase bone mineral density in subjects who respond to them throughout the period of treatment, although PTH and vitamin D in high doses also activate bone resorption.
+Reports of such combination therapy are encouraging in this otherwise debilitating disease, although prolonged treatment often leads to secondary hyperparathyroidism.
+More recently the use of FGF23 antibodies for children with X-linked hypophosphatemic (XLH) rickets has shown promise and may become the treatment of choice for these conditions.
+These distinctly different autosomal recessive diseases present as childhood rickets that do not respond to conventional doses of vitamin D.
+Pseudovitamin D–deficiency rickets is due to an isolated deficiency of 1,25(OH)2D production caused by mutations in 25(OH)-D1α-hydroxylase (CYP27B1).
+This condition is treated with calcitriol (0.25–0.5 mcg daily).
+Hereditary vitamin D–resistant rickets (HVDRR) is caused by mutations in the gene for the vitamin D receptor.
+The serum levels of 1,25(OH)2D are very high in HVDRR but inappropriately low for the level of calcium in pseudovitamin D–deficient rickets.
+Treatment with large doses of calcitriol has been claimed to be effective in restoring normocalcemia in some HVDRR patients, presumably those with a partially functional vitamin D receptor, although many patients are completely resistant to all forms of vitamin D.
+Calcium and phosphate infusions have been shown to correct the rickets in some children, similar to studies in mice in which the VDR gene has been deleted.
+These diseases are rare.
+Mutations in CYP24A1, the enzyme catabolizing 25(OH)D and 1,25(OH)2D, have recently been found to account for a number of cases of idiopathic infantile hypercalcemia.
+However, these mutations have also been described in adults with previously unexplained hypercalcemia and elevated 1,25(OH)2D levels.
+At this point no definitive therapy has been established, but vitamin D supplementation needs to be avoided.
+This is seldom more than a biochemical observation unless the patient has a disease such as hyperparathyroidism in which bone turnover is accelerated.
+Accordingly, one should screen patients for such disorders before starting thiazide therapy and monitor serum and urine calcium when therapy has begun.
+An alternative to thiazides is allopurinol.
+Some studies indicate that hyperuricosuria is associated with idiopathic hypercalcemia and that a small nidus of urate crystals could lead to the calcium oxalate stone formation characteristic of idiopathic hypercalcemia.
+Allopurinol, 100–300 mg daily, may reduce stone formation by reducing uric acid excretion.
+A number of relative and absolute contraindications to IFN also exist, which include the presence of decompensated cirrhosis and hypersplenism, thyroid disease, autoimmune diseases, severe coronary artery disease, renal transplant disease, pregnancy, seizures and psychiatric illness, concomitant use of certain drugs, retinopathy, thrombocytopenia and leucopenia.
+Induction of autoantibodies may occur, causing exacerbation or unmasking of autoimmune disease (particularly thyroiditis).
+Caution is advised in the setting of psychiatric disease, epilepsy, thyroid disease, ischemic cardiac disease, severe renal insufficiency, and cytopenia.
+Alfa interferons are abortifacient in primates and should not be administered in pregnancy.
+Potential drug-drug interactions include increased theophylline and methadone levels.
+It should be used with caution in patients with optic neuropathy, renal or thyroid disease, or nonamebic hepatic disease.
+The drug should be discontinued if it produces persistent diarrhea or signs of iodine toxicity (dermatitis, urticaria, pruritus, fever).
+It is contraindicated in patients with intolerance to iodine.
+Diloxanide furoate is a dichloroacetamide derivative.
+It is an effective luminal amebicide but is not active against trophozoites.
+In the gut, diloxanide furoate is split into diloxanide and furoic acid; about 90% of the diloxanide is rapidly absorbed and then conjugated to form the glucuronide, which is promptly excreted in the urine.
+The unabsorbed diloxanide is the active antiamebic substance.
+Diloxanide furoate is not available commercially in the USA but can be obtained from some compounding pharmacies.
+It does not produce serious adverse effects.
+Flatulence is common, but nausea and abdominal cramps are infrequent and rashes are rare.
+The drug is not recommended in pregnancy.
+Paromomycin sulfate is an aminoglycoside antibiotic (see also Chapter 45) that is not significantly absorbed from the gastrointestinal tract.
+It is used as a luminal amebicide and has no effect against extraintestinal organisms.
+The small amount absorbed is slowly excreted unchanged, mainly by glomerular filtration.
+Exposure to ionizing radiation has been well documented as a significant risk factor for a number of cancers, including acute leukemias, thyroid cancer, breast cancer, lung cancer, soft tissue sarcoma, and basal cell and squamous cell skin cancers.
+Chemical carcinogens (particularly those in tobacco smoke) as well as azo dyes, aflatoxins, asbestos, benzene, and radon all have been well documented as leading to a wide range of human cancers.
+ABVD Doxorubicin (Adriamycin, hydroxydaunorubicin), bleomycin, vinblastine, dacarbazine
+
+CHOP Cyclophosphamide, doxorubicin (Adriamycin, hydroxydaunorubicin), vincristine (Oncovin), prednisone
+
+CMF Cyclophosphamide, methotrexate, fluorouracil
+
+COP Cyclophosphamide, vincristine (Oncovin), prednisone
+
+FAC 5-Fluorouracil, doxorubicin (Adriamycin, hydroxydaunorubicin), cyclophosphamide
+
+FEC 5-Fluorouracil, epirubicin, cyclophosphamide
+
+FOLFIRI 5-Fluorouracil, leucovorin, irinotecan
+
+FOLFOX 5-Fluorouracil, leucovorin, oxaliplatin
+
+MP Melphalan, prednisone
+
+MOPP Mechlorethamine, vincristine (Oncovin), procarbazine, prednisone
+
+PCV Procarbazine, lomustine, vincristine
+
+PEB Cisplatin (platinum), etoposide, bleomycin
+
+VAD Vincristine, doxorubicin (Adriamycin, hydroxydaunorubicin), dexamethasone
+
+XELOX Capecitabine, oxaliplatin
+
+Several viruses have been implicated in the etiology of various human cancers.
+Drug Mechanism of Action Clinical Applications Acute Toxicity Delayed Toxicity
+
+Bleomycin Oxygen free radicals bind Hodgkin’s and non-Hodgkin’s Allergic reactions, Skin toxicity, pulmoto DNA causing singleand lymphoma, germ cell cancer, head fever, hypotension nary fibrosis, mucositis, double-strand DNA breaks and neck cancer alopecia
+
+Daunorubicin Oxygen free radicals bind AML, ALL Nausea and vomit-Cardiotoxicity (see to DNA causing singleand ing, fever, red urine text), alopecia, double-strand DNA breaks;
+
+Doxorubicin Oxygen free radicals bind to DNA causing singleand double-strand DNA breaks; inhibits topoisomerase II; intercalates into DNA
+
+Etoposide Inhibits topoisomerase II Breast cancer, non-small cell lung Hypersensitivity Neurotoxicity, fluid retencancer, prostate cancer, gastric cancer, tion, myelosuppression head and neck cancer, ovarian cancer,
+
+Breast cancer, Hodgkin’s and non-Hodg-Nausea, red urine Cardiotoxicity (see text), kin’s lymphoma, soft tissue sarcoma, (not hematuria) alopecia, myelosuppresovarian cancer, non-small cell and small sion, stomatitis cell lung cancer, thyroid cancer, Wilms’ tumor, neuroblastoma
+
+ALL, acute lymphoblastic leukemia; AML, acute myelogenous leukemia; CML, chronic myelogenous leukemia.
+Vincristine is another alkaloid derivative of Vinca rosea and is closely related in structure to vinblastine.
+Its mechanism of action, mechanism of resistance, and clinical pharmacology are identical to those of vinblastine.
+Despite these similarities to vinblastine, vincristine has a strikingly different spectrum of clinical activity and safety profile, which results, in large part, from its higher affinity for axonal microtubules.
+Doxorubicin is one of the most important anti-cancer drugs in clinical practice, with major clinical activity in cancers of the breast, endometrium, ovary, testicle, thyroid, stomach, bladder, liver, and lung; in soft tissue sarcomas; and in several childhood cancers, including neuroblastoma, Ewing’s sarcoma, osteosarcoma, and rhabdomyosarcoma.
+However, given the well-documented late effects of radiation therapy, which include hypothyroidism, an increased risk of secondary cancers, and coronary artery disease, combined-modality therapy with a brief course of combination chemotherapy and involved field radiation therapy is now the recommended approach.
+Other adverse effects of thalidomide include peripheral neuropathy, constipation, rash, fatigue, hypothyroidism, and increased risk of deep-vein thrombosis.
+Thrombosis is sufficiently frequent, particularly in the hematologic malignancy population, that most patients are placed on some type of anticoagulant when thalidomide treatment is initiated.
+Owing to thalidomide’s serious toxicity profile, considerable effort has been expended in the development of analogs.
+Immunomodulatory derivatives of thalidomide are termed IMiDs.
+Some IMiDs are much more potent than thalidomide in regulating cytokines and affecting T-cell proliferation.
+Lenalidomide is an oral IMiD that in animal and in vitro studies has been shown to be similar to thalidomide in action, but with less toxicity, especially teratogenicity.
+Lenalidomide was approved by the FDA when trials showed its effectiveness in the treatment of the myelodysplastic syndrome with the chromosome 5q31 deletion.
+Clinical trials using lenalidomide to treat multiple myeloma showed similar efficacy, leading to approval for both primary and relapsed/refractory myeloma.
+Pomalidomide (originally called CC-4047) is a newer oral IMiD that is FDA approved.
+Like the other IMiDs, it has myriad mechanisms of actions including antiangiogenic activity, inhibition of TNF-α, and stimulation of apoptosis and cytotoxic T-cell activity.
+Most clinical trials of pomalidomide have targeted patients with relapsed/refractory multiple myeloma, for which the FDA approved the drug in 2013.
+Both lenalidomide and pomalidomide have side effect profiles similar to that of thalidomide.
+Azathioprine is a prodrug of mercaptopurine and, like mercaptopurine, functions as an antimetabolite (see Chapter 54).
+Although its action is presumably mediated by conversion to mercaptopurine and further metabolites, it has been more widely used than mercaptopurine for immunosuppression in humans.
+Nonetheless, with immunosuppressive therapy, remissions can be obtained in many instances of autoimmune hemolytic anemia, idiopathic thrombocytopenic purpura, type 1 diabetes, Hashimoto’s thyroiditis, and temporal arteritis.
+Epidemiologic studies have established increases in various cancers including melanoma, breast, pancreatic, and thyroid cancers.
+These findings and animal studies provided a sufficient basis for the IARC to classify some co-planar PCBs as class 1, carcinogenic to humans, in volume 100 of the IARC monographs.
+Introduction to Toxicology: Occupational & Environmental 1015
+
+A comprehensive EPA fact sheet on PCBs may be found at https:// www.epa.gov/pcbs.
+The polybrominated biphenyls (PBBs) and their ethers (PBDEs) share many of the toxic and environmentally damag ing persistent qualities of PCBs.
+They were introduced as fire retardants in the 1950s and have been used in massive quantities since that time.
+Compounds that affect thyroid function are also of concern.
+Since 1998, the process of prioritization, screening, and testing of chemicals for such actions has been undergoing worldwide development.
+These chemicals mimic, enhance, or inhibit a hormonal action.
+In patients with high bone lead burdens, slow release from the skeleton may elevate blood lead concentrations for years after exposure ceases, and pathologic high bone turnover states such as hyperthyroidism or prolonged immobilization may result in frank lead intoxication.
+Radioactive substances such as iodinated 125I albumin and radioiodine can cause thyroid suppression in infants and may increase the risk of subsequent thyroid cancer as much as tenfold.
+Prolonged treatment with octreotide may result in hypothyroidism.
+Octreotide also can cause bradycardia.
+IBS is an idiopathic chronic, relapsing disorder characterized by abdominal discomfort (pain, bloating, distention, or cramps) in association with alterations in bowel habits (diarrhea, constipation, or both).
+With episodes of abdominal pain or discomfort, patients note a change in the frequency or consistency of their bowel movements.
+Pharmacologic therapies for IBS are directed at relieving abdominal pain and discomfort and improving bowel function.
+For patients with predominant diarrhea, antidiarrheal agents, especially loperamide, are helpful in reducing stool frequency and fecal urgency.
+For patients with predominant constipation, fiber supplements may lead to softening of stools and reduced straining; however, increased gas production may exacerbate bloating and abdominal discomfort.
+Consequently, osmotic laxatives, especially milk of magnesia, are commonly used to soften stools and promote increased stool frequency.
+Use with caution in patients with heart disease; high blood pressure; diabetes; thyroid disease; trouble urinating due to an enlarged prostate gland.
+These agents should be avoided or used cautiously by patients with type 1 diabetes and patients with hypertension, angina, or hyperthyroidism.
+Thyroid hormones: [P] Reduced thyroid absorption.
+See also Anticoagulants, oral.
+E, Expected; HP, Highly predictable.
+Interaction occurs in almost all patients receiving the interacting combination; P, Predictable.
+Interaction occurs in most patients receiving the combination; NP, Not predictable.
+Interaction occurs only in some patients receiving the combination; NE, Not established.
+Insufficient data available on which to base estimate of predictability.
+TABLE 66–1 Important drug interactions.
+Thyroid hormones: [P] Decreased thyroxine absorption.
+See also Antacids.
+Clonidine: [NE] Inhibited antiparkinsonism effect.
+Haloperidol: [NP] Inhibited antiparkinsonism effect.
+Metoclopramide: [NP] Inhibited antiparkinsonism effect.
+Monoamine oxidase inhibitors (MAOIs): [P] Hypertensive reaction (carbidopa prevents the interaction).
+Papaverine: [NE] Inhibited antiparkinsonism effect.
+Phenothiazines: [P] Inhibited antiparkinsonism effect.
+Phenytoin: [NE] Inhibited antiparkinsonism effect.
+Pyridoxine: [P] Inhibited antiparkinsonism effect (carbidopa prevents the interaction).

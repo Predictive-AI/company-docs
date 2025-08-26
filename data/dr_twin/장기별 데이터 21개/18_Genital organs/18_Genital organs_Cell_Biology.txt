@@ -1,0 +1,259 @@
+We can get a rough indication by considering a species that has one of the smallest known genomes—the bacterium Mycoplasma genitalium (Figure 1–10).
+This organism lives as a parasite in mammals, and its environment provides it with many of its small molecules ready-made.
+Nevertheless, it still has to make all the large molecules—DNA, RNAs, and proteins—required for the basic processes of heredity.
+It has about 530 genes, about 400 of which are essential.
+Its genome of 580,070 nucleotide pairs represents 145,018 bytes of information—about as much as it takes to record the text of one chapter of this book.
+Cell biology may be complicated, but it is not impossibly so.
+The minimum number of genes for a viable cell in today’s environments is probably not less than 300, although there are only about 60 genes in the core set that is shared by all living species.
+The individual cell is the minimal self-reproducing unit of living matter, and it consists of a self-replicating collection of catalysts.
+Central to this reproduction is the transmission of genetic information to progeny cells.
+Every cell on our planet stores its genetic information in the same chemical form—as double-stranded DNA.
+The cell replicates its information by separating the paired DNA strands and using each as a template for polymerization to make a new DNA strand with a complementary sequence of nucleotides.
+The same strategy of templated polymerization is used to transcribe portions of the information from DNA into molecules of the closely related polymer, RNA.
+These RNA molecules in turn guide the synthesis of protein molecules by the more complex machinery of translation, involving a large multi-molecular machine, the ribosome.
+Some, such as animals, fungi, and the many different bacteria that live in the human gut, get it by feeding on other living things or the organic chemicals they produce; such organisms 0.2 µm
+
+Figure 1–10 Mycoplasma genitalium.
+scanning electron micrograph showing the irregular shape of this small bacterium, reflecting the lack of any rigid cell wall.
+of the 530 genes of Mycoplasma genitalium, 43 code for transfer, ribosomal, and other non-messenger RnAs.
+Functions are known, or can be guessed, for 339 of the genes coding for protein: of these, 154 are involved in replication, transcription, translation, and related processes involving dnA, RnA, and protein; 98 in the membrane and surface structures of the cell; 46 in the transport of nutrients and other molecules across the membrane;  71 in energy conversion and the synthesis and degradation of small molecules; and 12 in the regulation of cell division and other processes.
+note that these categories are partly overlapping, so that some genes feature twice.
+(A, from s.
+Razin et al., Infect.
+Immun.
+30:538–546, 1980.
+With permission from the American society for microbiology; B, courtesy of Roger cole, in medical microbiology, 4th ed.
+[s.
+Baron ed.].
+Galveston: university of Texas medical Branch, 1996.) are called organotrophic (from the Greek word trophe, meaning “food”).
+Others derive their energy directly from the nonliving world.
+These primary energy converters fall into two classes: those that harvest the energy of sunlight, and those that capture their energy from energy-rich systems of inorganic chemicals in the environment (chemical systems that are far from chemical equilibrium).
+Organisms of the former class are called phototrophic (feeding on sunlight); those of the latter are called lithotrophic (feeding on rock).
+Organotrophic organisms could not exist without these primary energy converters, which are the most plentiful form of life.
+Phototrophic organisms include many types of bacteria, as well as algae and plants, on which we—and virtually all the living things that we ordinarily see around us—depend.
+(2008) complete chemical synthesis, assembly, and cloning of a Mycoplasma genitalium genome.
+Science 319, 1215–1220.
+Glass JI, Assad-Garcia n, Alperovich n et al.
+(2006) essential genes of a minimal bacterium.
+Proc.
+Natl Acad.
+Sci.
+USA 103, 425–430.
+harris Jk, kelley sT, spiegelman GB et al.
+(2003) The genetic core of the universal ancestor.
+Genome Res.
+13, 407–413.
+koonin ev (2005) orthologs, paralogs, and evolutionary genomics.
+Annu.
+Rev.
+Genet.
+39, 309–338.
+noller h (2005) RnA structure: reading the ribosome.
+Science 309, 1508–1514.
+Rinke c, schwientek P, sczyrba A et al.
+(2013) Insights into the phylogeny and coding potential of microbial dark matter.
+Nature 499, 431–437.
+Watson Jd & crick Fhc (1953) molecular structure of nucleic acids.
+A structure for deoxyribose nucleic acid.
+Nature 171, 737–738.
+The Diversity of Genomes and the Tree of Life
+
+Blattner FR, Plunkett G, Bloch cA et al.
+(1997) The complete genome sequence of Escherichia coli k-12.
+Science 277, 1453–1474.
+Boucher y, douady cJ, Papke RT et al.
+(2003) lateral gene transfer and the origins of prokaryotic groups.
+Annu.
+Rev.
+Genet.
+37, 283–328.
+cavicchioli R (2010) Archaea–timeline of the third domain.
+Nat.
+Rev.
+Microbiol.
+9, 51–61.
+choudhuri s (2014) Bioinformatics for Beginners: Genes, Genomes, molecular evolution, databases and Analytical Tools, 1st ed.
+san diego: Academic Press.
+dixon B (1997) Power unseen: how microbes Rule the World.
+oxford:oxford university Press.
+handelsman J (2004) metagenomics: applications of genomics to uncultured microorganisms.
+Microbiol.
+Mol.
+Biol.
+Rev.
+68, 669–685.
+Polymorphisms Can Aid the Search for Mutations Associated with Disease
+
+Mutations that give rise, in a reproducible way, to rare but clearly defined abnormalities, such as albinism, hemophilia, or congenital deafness, can often be identified by studies of affected families.
+Such single-gene, or monogenic, disorders are often referred to as Mendelian because their pattern of inheritance is easy to track.
+Moreover, individuals who inherit the causative mutation will exhibit the abnormality irrespective of environmental factors such as diet or exercise.
+But for many common diseases, the genetic roots are more complex.
+Instead of a single allele of a single gene, such disorders stem from a combination of contributions from multiple genes.
+And often, environmental factors have strong influences on the severity of the disorder.
+For these multigenic conditions, such as diabetes or arthritis, population studies are often helpful in tracking down the genes that increase the risk of getting the disease.
+In population studies, investigators collect DNA samples from a large number of people who have the disease and compare them to samples from a group of people who do not have the disease.
+They look for variants—SNPs, for example— that are more common among the people who have the disease.
+For example, studies of an extensive collection of mutants in Mycoplasma genitalium—the organism with the smallest known genome—have identified the minimum complement of genes essential for cellular life.
+Growth under laboratory conditions requires about three-quarters of the 480 protein-coding genes in
+
+M.
+genitalium.
+Approximately 100 of these essential genes are of unknown function, which suggests that a surprising number of the basic molecular mechanisms that underlie life have yet to be discovered.
+Collections of mutant organisms are also available for many animal and plant species.
+For example, it is possible to “order,” by phone or email from a consortium of investigators, a deletion or insertion mutant for almost all coding genes in Drosophila.
+This electron micrograph is of a testosterone-secreting leydig cell in the human testis.
+Smooth muscle forms the contractile portion of the stomach, intestine, and uterus, as well as the walls of arteries and many other structures requiring slow and sustained contractions.
+Likewise, cilia along the oviduct help to sweep eggs toward the uterus.
+The movement of a cilium or a flagellum is produced by the bending of its core, which is called the axoneme.
+The axoneme is composed of microtubules and their associated proteins, arranged in a distinctive and regular pattern.
+Nine special doublet microtubules (comprising one complete and one partial micro-tubule fused together so that they share a common tubule wall) are arranged in a ring around a pair of single microtubules (Figure 16–63).
+Almost all forms of motile eukaryotic flagella and cilia (from protozoans to humans) have this characteristic arrangement.
+The microtubules extend continuously for the length of the axoneme, which can be 10–200 μm.
+At regular positions along the length of the microtubules, accessory proteins cross-link the microtubules together.
+Figure 16–63 The arrangement of microtubules in a flagellum or cilium.
+(A) Electron micrograph of the flagellum of a green-alga cell (Chlamydomonas) shown in cross section, illustrating the distinctive “9 + 2” arrangement of microtubules.
+(B) Diagram of the parts of a flagellum or cilium.
+The various projections from the microtubules link the microtubules together and occur at regular intervals along the length of the axoneme.
+(C) High-resolution electron tomography image of an outer doublet microtubule showing structural details and features inside the microtubules called microtubule inner proteins (MIPs).
+(A, courtesy of Lewis Tilney; C, courtesy of Daniela Nicastro.) 942 Chapter 16: The Cytoskeleton
+
+Molecules of axonemal dynein form bridges between the neighboring doublet microtubules around the circumference of the axoneme (Figure 16–64).
+Figure 17–59 Crossovers between homologs in the human testis.
+In these immunofluorescence micrographs, antibodies have been used to stain the synaptonemal complexes (red), the centromeres (blue), and the sites of crossing-over (green).
+note that all of the bivalents have at least one crossover and none have more than four.
+(modified from a.
+Lynn et al., Science 296:2222–2225, 2002.
+With permission from aaas.)
+
+At least two kinds of regulation influence the location and number of crossovers that form, neither of which is well understood.
+Both operate before the synaptonemal complex assembles.
+One ensures that at least one crossover forms between the members of each homolog pair, as is necessary for normal homolog segregation in meiosis I.
+In the other, called crossover interference, the presence of one crossover event inhibits another from forming close by, perhaps by locally depleting proteins required for converting a double-strand DNA break into a stable crossover.
+The sorting of chromosomes that takes place during meiosis is a remarkable feat of intracellular bookkeeping.
+In humans, each meiosis requires that the starting cell keep track of 92 chromatids (46 chromosomes, each of which has duplicated), distributing one complete set of each type of autosome to each of the four haploid progeny.
+Not surprisingly, mistakes can occur in allocating the chromosomes during this elaborate process.
+Down syndrome in humans, for example, which is the leading cause of mental retardation, is caused by an extra copy of chromosome 21, usually resulting from nondisjunction during meiosis I in the female ovary.
+Segregation errors during meiosis I increase greatly with advancing maternal age.
+Haploid gametes are produced by meiosis, in which a diploid nucleus undergoes two successive cell divisions after one round of DNA replication.
+Meiosis is dominated by a prolonged prophase.
+At the start of prophase, the chromosomes have replicated and consist of two tightly joined sister chromatids.
+Homologous chromosomes then pair up and become progressively more closely juxtaposed as prophase proceeds.
+The tightly aligned homologs undergo genetic recombination, forming crossovers that help hold each pair of homologs together during metaphase I.
+Meiosis-specific, kinetochore-associated proteins help ensure that both sister chromatids in a homolog attach to the same spindle pole; other kinetochore-associated proteins ensure that the homologs remain connected at their centromeres during anaphase I, so that homologs rather than sister chromatids are segregated in meiosis I.
+After meiosis I, meiosis II follows rapidly, without DNA replication, in a process that resembles mitosis, in that sister chromatids are pulled apart at anaphase.
+A fertilized mouse egg and a fertilized human egg are similar in size, yet they produce animals of very different sizes.
+What factors in the control of cell behavior in humans and mice are responsible for these size differences?
+The same fundamental question can be asked for each organ and tissue in an animal’s body.
+Most human cancers arise in epithelial tissues such as those in the lung, intestinal tract, breast, and prostate.
+Such cancer cells display many abnormalities in their behavior, including a decreased ability to adhere to the extracellular matrix and to one another at specialized cell–cell junctions.
+In the next chapter, we discuss the remarkable structures and functions of the extracellular matrix and cell junctions.
+Animal cells can activate an intracellular death program and kill themselves in a controlled way when they are irreversibly damaged, no longer needed, or are a threat to the organism.
+In most cases, these deaths occur by apoptosis: the cells shrink, condense, and frequently fragment, and neighboring cells or macrophages rapidly phagocytose the cells or fragments before there is any leakage of cytoplasmic contents.
+Apoptosis is mediated by proteolytic enzymes called caspases, which cleave specific intracellular proteins to help kill the cell.
+Caspases are present in all nucleated animal cells as inactive precursors.
+Initiator caspases are activated when brought into proximity in activation complexes: once activated, they cleave and thereby activate downstream executioner caspases, which then cleave various target proteins in the cell, producing an amplifying, irreversible proteolytic cascade.
+Cells use at least two distinct pathways to activate initiator caspases and trigger a caspase cascade leading to apoptosis: the extrinsic pathway is activated by extracellular ligands binding to cell-surface death receptors; the intrinsic pathway is activated by intracellular signals generated when cells are stressed.
+Each pathway uses its own initiator caspases, which are activated in distinct activation complexes: in the extrinsic pathway, the death receptors recruit caspase-8 via adaptor proteins to form the DISC; in the intrinsic pathway, cytochrome c released from the intermembrane space of mitochondria activates Apaf1, which assembles into an apoptosome and recruits and activates caspase-9.
+Intracellular Bcl2 family proteins and IAP proteins tightly regulate the apoptotic program to ensure that cells kill themselves only when it benefits the animal.
+Both anti-apoptotic and pro-apoptotic Bcl2 family proteins regulate the intrinsic pathway by controlling the release of mitochondrial intermembrane proteins, while IAP proteins inhibit activated caspases and promote their degradation.
+Figure 18–13 How the chemical ABT737 inhibits anti-apoptotic Bcl2 family proteins.
+As shown in Figure 18–10B, an apoptotic signal results in activation of Bh3-only proteins, which interact with a long hydrophobic groove in anti-apoptotic Bcl2 family proteins, thereby preventing them from blocking apoptosis.
+Using the crystal structure of the groove, the drug shown in (A), called ABt-737, was designed and synthesized to bind tightly in the groove, as shown for the anti-apoptotic Bcl2 family protein, BclXL, in (B).
+By inhibiting the activity of these proteins, the drug promotes apoptosis in any cell that depends on them for survival.
+(pDB code: 2YXJ.) how many forms of programmed cell death exist?
+What are the underlying mechanisms and benefits of each?
+thousands of caspase substrates have been identified.
+Which ones are the critical proteins that must be cleaved to trigger the major cell remodeling events underlying apoptosis?
+how did the intrinsic pathway of apoptosis evolve, and what is the advantage of having mitochondria play such a central role in regulating apoptosis?
+how are “don’t eat me” signals eliminated or inactivated during apoptosis to allow the cells to be phagocytosed?
+Which statements are true?
+Explain why or why not.
+18–1 In normal adult tissues, cell death usually balances cell division.
+18–2 Mammalian cells that do not have cytochrome c should be resistant to apoptosis induced by DNA damage.
+Discuss the following problems.
+In the Drosophila ovary, for example, Dally is partly responsible for the restricted localization and function of a signaling protein called Dpp, which blocks differentiation of the germ-line stem cells: when the gene encoding Dally is mutated, Dpp activity is greatly reduced and oocyte development is abnormal.
+Several matrix proteins also interact with signal proteins.
+The type IV collagen of basal laminae interacts with Dpp in Drosophila, for example.
+Fibronectin contains a type III fibronectin repeat that interacts with VEGF, and another domain that interacts with another growth factor called hepatocyte growth factor (HGF), thereby promoting the activities of these factors.
+The cells of the prostate gland, on the other hand, respond to the androgen hormone testosterone, and in prostate cancer, components of the androgen receptor signaling pathway (a variety of nuclear hormone receptor signaling; see Chapter 15) are often mutated.
+In the normal gut lining, Wnt signaling is critical, and Wnt pathway mutations are present in most colorectal cancers.
+A mouse was genetically engineered in a way that allows both copies of its PTEN tumor suppressor gene to be inactivated in the prostate gland, simultaneously with the prostate-specific activation of a gene engineered to produce the enzyme luciferase (derived from fireflies).
+After an injection of luciferin (the substrate molecule for luciferase) into the mouse’s bloodstream, the cells in the prostate emit light and can be detected by their bioluminescense in a live mouse, as seen in the 67-day-old animal at the left.
+Cells lacking the PTEN phosphatase enzyme contain elevated amounts of the Akt activator, PI(3,4,5)P3, and this causes the prostate cells to proliferate abnormally, progressing over time to form a cancer.
+The light intensity in these experiments is proportional to the number of prostate-cell descendants, increasing from light blue to green, to yellow, to red in this representation.
+(Adapted from  C.-P.
+Liao et al., Cancer Res.
+67:7525– 7533, 2007.)
+
+Figure 20–29 Oncogene collaboration in transgenic mice.
+The graphs show the incidence of tumors in three types of transgenic mouse strains, one carrying a Myc oncogene, one carrying a Ras oncogene, and one carrying both oncogenes.
+For these experiments, two lines of transgenic mice were first generated.
+Examples include a range
+
+SOUTH AMERICA NORTH AMERICA HAWAII JAPAN CHINA AFRICA prostate, colon, breast prostate, colon, breast stomach naso-pharyngeal Burkitt’s lymphoma Burkitt’s lymphoma (A) EASTERN EUROPE Hodgkin’s disease
+
+Figure 20–37 Cancer incidence is related to environmental influences.
+This map of the world shows the rates of cancer increasing (red arrows) or decreasing (blue arrows) when specific populations move from one location to another.
+Such observations suggest the importance of environmental factors, including diet, in dictating cancer risk.
+(B) Some estimated effects of environment and lifestyle on cancer in the United States (US).
+Recent reductions in deaths per 100,000 populationdeaths per 100,000 population0 20 40 60 80 0 20 40 60 80stomach breast lung and bronchus uterus ovary pancreas stomach prostate lung and bronchus leukemia liver pancreas treatment.
+Age-adjusted data like these are needed to compensate for the inevitable increase in cancer as people live longer, on average.
+(Adapted from Cancer Facts and Figures, 2012.
+Data from U.S.
+Mortality Volumes 1930 to 1959, U.S.
+Mortality Data 1960 to 2008, National Center for health Statistics, Centers for Disease Control and
+
+Prevention.
+Patients who have only one functional copy of the Brca1 gene, which is required for homologous recombination, are at much higher risk for cancer of the breast and ovary.
+Cancers that arise in these tissues in these patients can be treated successfully with olaparib.
+Explain how it is that treatment with olaparib kills the cancer cells in these patients, but does not harm their normal cells.
+20–11 The Tasmanian devil, a carnivorous Australian marsupial, is threatened with extinction by the spread of a fatal disease in which a malignant oral–facial tumor interferes with the animal’s ability to feed.
+You have been called in to analyze the source of this unusual cancer.
+Similarly, if one of the cells in a two-cell mouse embryo is destroyed by pricking it with a needle and the resulting “half-embryo” is placed in the uterus of a foster mother to develop, in many cases a perfectly normal mouse will emerge.
+At the opposite extreme, the structure of the egg defines the future axes of the body.
+This is the case for most species, including insects such as Drosophila, as we shall see shortly.
+Many other organisms lie between the two extremes.
+or oocyte, and the follicle cells that surround it in the ovary.
+In the stages before fertilization, the anteroposterior and dorsoventral axes of the future embryo become defined by four systems of egg-polarity genes that create landmarks— either mRNA or protein—in the developing oocyte.
+Following fertilization, each landmark serves as a beacon, providing a signal that organizes the developmental process in its neighborhood.
+The nature of the genes emerged from studies of mutants in which the patterning of the embryo was altered.
+One class of mutations gave embryos with disrupted polarity—for example, tail-end structures at both ends of the body, with no head-end structures.
+This class of mutations identified the set of egg-polarity genes.
+The egg-polarity gene responsible for the signal that organizes the anterior end of the embryo is called Bicoid.
+A deposit of Bicoid mRNA molecules is localized, before fertilization, at the anterior end of the egg.
+Upon fertilization, the mRNA is translated to produce Bicoid protein.
+This protein is an intracellular morphogen and transcription regulator that diffuses away from its source to form a concentration gradient within the syncytial cytoplasm, with its maximum at the head end of the embryo (Figure 21–16).
+The different concentrations of Bicoid along the A-P axis help determine different cell fates by regulating the transcrip tion of genes in the nuclei of the syncytial blastoderm (discussed in Chapter 7).
+Of the three other egg-polarity gene systems, two contribute to patterning the syncytial nuclei along the A-P axis and one to patterning them along the D-V axis.
+In flowering, the meristem cells switch to making the components of a flower, with its sepals and petals, its stamens carrying pollen, and its ovary containing the female gametes.
+To time the switch correctly, the plant has to take account of both past and present conditions.
+One important cue, for many plants, is day length.
+To sense this, the plant uses its circadian clock—an endogenous 24-hour rhythm of gene expression—to generate a signal for flowering only when there is light for the appropriate part of the day.
+The clock itself is influenced by light, and the plant in effect uses the clock to compare past to present lighting conditions.
+Important parts of the genetic circuitry underlying these phenomena have been identified, including the phytochromes and cryptochromes that act as light receptors (discussed in Chapter 15).
+The flowering signal that is carried from the leaves to the stem cells via the vasculature depends on the product of Flowering locus T (Ft).
+But this signal will trigger flowering only if the plant is in a receptive condition from prior long-term cold exposure.
+Many plants need winter before they will flower—a process called vernalization.
+Cold over a period of weeks or months progressively reduces the level of expression of a remarkable gene called Flowering locus C (Flc).
+Flc encodes a transcriptional repressor that suppresses expression of the Ft flowering promoter.
+How does vernalization shut down Flc so as to lift the block to flowering?
+The effect involves a noncoding RNA called Coolair that overlaps with the Flc gene and is produced when the temperature is low (Figure 21–44).
+Together with cold-induced chromatin modifiers, including Polycomb-group proteins, Coolair coordinates the switching of Flc chromatin to a silent state (discussed in Chapters 4 and 7).
+The degree of silencing depends on the length of cold exposure enabling the plants to distinguish the odd chilly night from the whole of winter.
+The effect on the chromatin is long lasting, persisting through many rounds of cell division even as the weather grows warmer.
+Thus vernalization creates a persistent block in production of Flc, enabling the Ft signal to be generated when day length is sufficiently long.
+Figure 21–44 Temporal control of flowering in Arabidopsis.
+the Flc gene is active and blocks flowering when plants have been grown without exposure to winterlike temperatures.
+exposure to a prolonged period of cold leads to the production of the noncoding rNa Coolair, which overlaps with the Flc gene.
+coolair induces long-term chromatin changes that turn off Flc.
+these changes persist after the end of the cold period and allow the plant to flower when other environmental conditions are favorable for flowering.
+Mutations affecting the regulation of Flc expression alter the time of flowering and thus the ability of a plant to flourish in a given climate.
+The whole control system governing the switch to flowering is thus of vital importance for agriculture, especially in an era of rapid climate change.
+The example of vernalization suggests a general point about the role of chromatin modification in developmental timing.
+The plant uses changes in chromatin to record its experience of prolonged cold.
+San Diego, ca: academic press, 2000.) genitalia leg toesfoot intra-abdominalpharynx tongue teeth, gums, and jawlower lip lips upper lip facenoseeyethumbindexmiddleringlittlehandwristforearmelbowarmshoulderheadnecktrunkhip
+
+Figure 21–76 A map of the body surface in the human brain.
+Human papillomavirus, for example, which causes genital warts, is responsible for more than 90% of cervical cancers (see Figure 20–40).
+The recent development of a vaccine against the most abundant cancer-associated strains of human papillomavirus promises to prevent many of these cancers in the future.
+The protective boundaries of some other human tissues (eyes, nasal passages, respiratory tract, mouth, digestive tract, urinary tract, and female genital tract) are less robust.

@@ -1,0 +1,363 @@
+Myoglobin structure and function
+
+Myoglobin, a hemeprotein present in heart and skeletal muscle, functions both as an oxygen reservoir and as an oxygen carrier that increases the rate of oxygen transport within the muscle cell.
+[Note: Surprisingly, mouse myoglobin double knockouts (see p.
+502) have an apparently normal phenotype.] Myoglobin consists of a single polypeptide chain that is structurally similar to the individual polypeptide chains of the tetrameric hemoglobin molecule.
+This homology makes myoglobin a useful model for interpreting some of the more complex properties of hemoglobin.
+1.
+α-Helical content: Myoglobin is a compact molecule, with ~80% of its polypeptide chain folded into eight stretches of α-helix.
+These α-helical regions, labeled A to H in Figure 3.2A, are terminated either by the presence of proline, whose five-membered ring cannot be accommodated in an α-helix (see p.
+16) or by β-bends and loops stabilized by hydrogen bonds and ionic bonds (see p.
+19).
+[Note: Ionic bonds are also termed electrostatic interactions or salt bridges.] 2.
+Location of polar and nonpolar amino acid residues: The interior of the globular myoglobin molecule is composed almost entirely of nonpolar amino acids.
+They are packed closely together, forming a structure stabilized by hydrophobic interactions between these clustered residues (see p.
+19).
+In contrast, polar amino acids are located almost exclusively on the surface, where they can form hydrogen bonds, both with each other and with water.
+3.
+Binding of the heme group: The heme group of the myoglobin molecule sits in a crevice, which is lined with nonpolar amino acids.
+Notable exceptions are two histidine residues (see Fig.
+3.2B).
+One, the proximal histidine (F8), binds directly to the Fe2+ of heme.
+The second, or distal histidine (E7), does not directly interact with the heme group but helps stabilize the binding of O2 to Fe2+ .
+Thus, the protein, or globin, portion of myoglobin creates a special microenvironment for the heme that permits the reversible binding of one oxygen molecule (oxygenation).
+The simultaneous loss of electrons by Fe2+ (oxidation to the ferric [Fe3+] form) occurs only rarely.
+C.
+The activities of many of these enzymes are routinely determined for diagnostic purposes in diseases of the heart, liver, skeletal muscle, and other tissues.
+Isoenzymes and heart disease
+
+Isoenzymes (also called isozymes) are enzymes that catalyze the same reaction.
+However, they do not necessarily have the same physical properties because of genetically determined differences in amino acid sequence.
+For this reason, isoenzymes may contain different numbers of charged amino acids, which allows electrophoresis (the movement of charged particles in an electric field) to separate them (Fig.
+5.21).
+Different organs commonly contain characteristic proportions of different isoenzymes.
+They are particularly useful when the electrocardiogram (ECG) is difficult to interpret such as when there have been previous episodes of heart disease.
+1.
+Isoenzyme quaternary structure: Many isoenzymes contain different subunits in various combinations.
+For example, CK occurs as three isoenzymes.
+Each isoenzyme is a dimer composed of two polypeptides (called B and M subunits) associated in one of three combinations: CK1 = BB, CK2 = MB, and CK3 = MM.
+Each CK isoenzyme shows a characteristic electrophoretic mobility (see Fig.
+5.21).
+In cardiac muscle, about one third is MB with the rest as MM.] 2.
+Diagnosis of myocardial infarction: Measurement of blood levels of proteins with cardiac specificity (biomarkers) is used in the diagnosis of MI.
+Appearance of this hybrid isoenzyme in plasma is virtually specific for infarction of the myocardium.
+Cardiac-specific isoforms (cTn) are released into the plasma in response to cardiac damage.
+They are highly sensitive and specific for damage to cardiac tissue.
+Tissues with the greatest ATP requirement (for example, the central nervous system, skeletal and heart muscle, and the liver) are most affected by defects in oxidative phosphorylation.
+The opposite is seen in the cardiac isozyme.
+For example, in the liver and heart, this ratio is lower than in exercising muscle.
+Consequently, the liver and heart oxidize lactate (obtained from the blood) to pyruvate.
+Heart muscle exclusively oxidizes lactate to carbon dioxide and water via the TCA cycle.
+3.
+Oxidative decarboxylation to acetyl CoA
+
+Oxidative decarboxylation of pyruvate by the PDHC is an important pathway in tissues with a high oxidative capacity such as cardiac muscle (Fig.
+8.24).
+PDHC irreversibly converts pyruvate, the end product of aerobic glycolysis, into acetyl CoA, a TCA cycle substrate (see p.
+109) and the carbon source for fatty acid synthesis (see p.
+183).
+B.
+Carboxylation to oxaloacetate
+
+Carboxylation of pyruvate to oxaloacetate by pyruvate carboxylase is a biotin-dependent reaction (see Fig.
+8.24).
+This irreversible reaction is important because it replenishes the TCA cycle intermediate and provides substrate for gluconeogenesis (see p.
+118).
+C.
+Reduction to ethanol (microorganisms)
+
+The reduction of pyruvate to ethanol occurs by the two reactions summarized in Figure 8.24.
+The decarboxylation of pyruvate to acetaldehyde by thiamine-requiring pyruvate decarboxylase occurs in yeast and certain other microorganisms but not in humans.
+VIII.
+CHAPTER SUMMARY
+
+Most pathways can be classified as either catabolic (degrade complex molecules to a few simple products with ATP production) or anabolic (synthesize complex end products from simple precursors with ATP hydrolysis).
+The rate of a metabolic pathway can respond to regulatory signals such as intracellular allosteric activators or inhibitors.
+Intercellular signaling provides for the integration of metabolism.
+A particular enzyme may be defective in a single tissue, such as the liver (resulting in hypoglycemia) or muscle (causing muscle weakness), or the defect may be more generalized, affecting a variety of tissues, such as the heart and kidneys.
+A variety of tissues are affected, with the most severe pathology resulting from heart damage.
+Correct answer = A.
+Generalized accumulation of glycogen, severe hypotonia, and death from heart failure 1.4.
+Severe fasting hypoglycemia, lactic acidemia, hyperuricemia, and hyperlipidemia 1.5.
+Use by the tissues
+
+Most of the TAG contained in chylomicrons is broken down in the capillary beds of skeletal and cardiac muscle and adipose tissue.
+The TAG is degraded to FFA and glycerol by lipoprotein lipase (LPL).
+It can also be synthesized from the amino acids lysine and methionine by an enzymatic pathway found in the liver and kidneys but not in skeletal or cardiac muscle.
+Primary carnitine deficiency is caused by defects in a membrane transporter that prevent uptake of carnitine by cardiac and skeletal muscle and the kidneys, causing carnitine to be excreted.
+Treatment includes carnitine supplementation.
+Secondary carnitine deficiency occurs primarily as a result of defects in fatty acid oxidation leading to the accumulation of acylcarnitines that are excreted in the urine, decreasing carnitine availability.
+CPT-II deficiency can affect the liver and cardiac and skeletal muscle.
+Ketone bodies are important sources of energy for the peripheral tissues because they 1) are soluble in aqueous solution and, therefore, do not need to be incorporated into lipoproteins or carried by albumin as do the other lipids; 2) are produced in the liver during periods when the amount of acetyl CoA present exceeds the oxidative capacity of the liver; and 3) are used in proportion to their concentration in the blood by extrahepatic tissues, such as skeletal and cardiac muscle, the intestinal mucosa, and the renal cortex.
+Phosphatidalcholine (abundant in heart muscle) is the other quantitatively significant ether lipid in mammals.
+Gaucher disease, in which macrophages become engorged with glucocerebroside, and Fabry disease, in which globosides accumulate in the vascular endothelial lysosomes of the brain, heart, kidneys, and skin, are treated by recombinant human enzyme replacement therapy, but the monetary cost is extremely high.
+However, their use has been associated with increased risk of heart attacks, likely as a result of decreased PGI2 synthesis (see B.
+below), and some have been withdrawn from the market.
+B.
+This difference is the basis of low-dose aspirin therapy used to lower the risk of stroke and heart attacks by decreasing formation of thrombi.]
+
+C.
+It is characterized by pain in the extremities, a red-purple skin rash (generalized angiokeratomas), and kidney and cardiac complications.
+Aspirin has an antithrombogenic effect: It prevents formation of blood clots that could occlude heart vessels.
+Triacylglycerol degradation by lipoprotein lipase: LPL is an extracellular enzyme that is anchored to the capillary walls of most tissues but predominantly those of adipose tissue and cardiac and skeletal muscle.
+Lipoprotein lipase expression: LPL is synthesized by adipose tissue and by cardiac and skeletal muscle.
+Expression of the tissue-specific isozymes is regulated by nutritional state and hormonal level.
+[Note: The highest concentration of LPL is in cardiac muscle, reflecting the use of FA to provide much of the energy needed for cardiac function.] 6.
+Chylomicron remnant formation: As the chylomicron circulates, and >90% of the TAG in its core is degraded by LPL, the particle decreases in size and increases in density.
+In addition, the C apolipoproteins (but not apo B or E) are returned to HDL.
+Lipoprotein (a) and heart disease
+
+Lipoprotein (a), or Lp(a), is nearly identical in structure to an LDL particle.
+Its distinguishing feature is the presence of an additional apolipoprotein molecule, apo(a), which is covalently linked at a single site to apo B-100.
+Circulating levels of Lp(a) are determined primarily by genetics.
+However, factors such as diet may play some role, as trans FA have been reported to increase it.
+The physiologic function of Lp(a) is unknown.
+When present in large quantities in the plasma, Lp(a) is associated with an increased risk of coronary heart disease.
+It is hypothesized that elevated Lp(a) slows the breakdown of blood clots that trigger heart attacks because it competes with plasminogen for binding to fibrin.] Niacin reduces Lp(a), as well as LDL-C and TAG, and raises HDLC.
+VII.
+Nonhepatic disease: Aminotransferases may be elevated in nonhepatic diseases such as those that cause damage to cardiac or skeletal muscle.
+High blood phenylalanine in the mother has a teratogenic effect, causing microcephaly and congenital heart abnormalities in the fetus.
+They increase the degradation of glycogen and triacylglycerol as well as increase blood pressure and the output of the heart.
+These effects are part of a coordinated response to prepare the individual for stress and are often called the “fight-or-flight” reactions.
+2.
+Synthesis: The catecholamines are synthesized from tyrosine, as shown in Figure 21.15.
+Tyrosine is first hydroxylated by tyrosine hydroxylase to form L-3,4-dihydroxyphenylalanine (DOPA) in a reaction analogous to that described for the hydroxylation of phenylalanine (see p.
+263).
+[Note: The presence of creatine kinase (MB isozyme) in the plasma is indicative of heart damage and is used in the diagnosis of myocardial infarction (see p.
+65).] 2.
+Degradation: Creatine and creatine phosphate spontaneously cyclize at a slow but constant rate to form creatinine, which is excreted in the urine.
+The most immediate response is an increase in glucose transport into adipocytes and skeletal and cardiac muscle cells that occurs within seconds of insulin binding to its membrane receptor.
+However, in the cardiac isozyme, the kinase domain is activated by epinephrine-mediated phosphorylation (see p.
+100).
+Diabetes is the leading cause of adult blindness and amputation and a major cause of renal failure, nerve damage, heart attacks, and strokes.
+Most cases of diabetes mellitus can be separated into two groups (Fig.
+Elderly people typically do not go on tight control because hypoglycemia can cause strokes and heart attacks in this population.
+Diabetes is the leading cause of adult blindness and amputation and a major cause of renal failure, nerve damage, heart attacks, and stroke.
+Diabetes can be classified into two groups, type 1 (T1D) and type 2 (T2D).
+T1D constitutes ~10% of >29 million cases of diabetes in the United States.
+Excess fat located in the abdomen (upper body, apple shape), as reflected in waist size, is associated with greater risk for hypertension, insulin resistance, diabetes, dyslipidemia, and coronary heart disease as compared to fat located in the hips and thighs (lower body, pear shape).
+A person’s weight is determined by genetic and environmental factors.
+Compared with other women of the same body weight who have a gynoid (pear-shaped) fat pattern, her android fat pattern places her at greater risk for diabetes, hypertension, dyslipidemia, and coronary heart disease.
+Dietary fats most strongly influence the incidence of coronary heart disease (CHD), but evidence linking dietary fat and the risk for cancer or obesity is much weaker.
+Plasma lipids and coronary heart disease
+
+Plasma cholesterol may arise from the diet or from endogenous biosynthesis.
+In either case, cholesterol is transported between the tissues in combination with protein and phospholipids as lipoproteins.
+1.
+In contrast, elevated levels of high-density lipoprotein cholesterol (HDL
+
+C) have been associated with a decreased risk for heart disease (see p.
+235).
+Dietary ω-3 PUFA suppress cardiac arrhythmias, reduce plasma TAG, decrease the tendency for thrombosis, lower blood pressure, and substantially reduce risk of cardiovascular mortality (Fig.
+27.12), but they have little effect on LDL-C or HDL-C levels.
+Evidence suggests that they have anti-inflammatory effects.
+The ω-3 PUFA, principally α-linolenic acid, 18:3(9,12,15), are found in plant oils, such as flaxseed and canola, and some nuts, such as walnuts.
+The AMDR for αlinolenic acid is 0.6%–1.2%.
+Fish oil contains the long-chain ω-3 docosahexaenoic acid (DHA, 22:6) and eicosapentaenoic acid (EPA, 20:5).
+Two fatty fish (for example, salmon) meals per week are recommended.
+For patients with documented CHD, 1 g/day of fish oils is recommended, while 2–4 g/day is prescribed to lower TAG.
+Other dietary factors affecting coronary heart disease
+
+Moderate consumption of alcohol (up to 1 drink/day for women and up to 2 drinks/day for men) decreases the risk of CHD, because there is a positive correlation between moderate alcohol (ethanol) consumption and the plasma concentration of HDL-C.
+However, because of the potential dangers of alcohol abuse, health professionals are reluctant to recommend increased alcohol consumption to their patients.
+Red wine may provide cardioprotective benefits in addition to those resulting from its alcohol content (for example, red wine contains phenolic compounds that inhibit lipoprotein oxidation; see p.
+235).
+[Note: These antioxidants are also present in raisins and grape juice.] Figure 27.15 summarizes the effects of dietary fats.
+[Note: Recent studies (including meta-analyses) have raised questions concerning the current guidelines for dietary fat in the prevention of CHD.]
+
+VI.
+DIETARY CARBOHYDRATES
+
+The primary role of dietary carbohydrates is to provide energy.
+Although self-reported caloric intake in the United States peaked in 2003 and is now declining, the incidence of obesity has dramatically increased (see p.
+349).
+During this same period, carbohydrate consumption has significantly increased (as fat consumption decreased), leading some observers to link obesity with carbohydrate consumption.
+However, obesity has also been related to increasingly inactive lifestyles and to calorie-dense foods served in expanded portion size.
+Carbohydrates are not inherently fattening.
+A.
+Classification
+
+Dietary carbohydrates are classified as simple sugars (monosaccharides and disaccharides), complex sugars (polysaccharides), and fiber.
+1.
+Monosaccharides: Glucose and fructose are the principal monosaccharides found in food.
+Glucose is abundant in fruits, sweet corn, corn syrup, and honey.
+Free fructose is found together with free glucose in honey and fruits (for example, apples).
+a.
+High-fructose corn syrup: High-fructose corn syrups (HFCS) are corn syrups that have undergone enzymatic processing to convert their glucose into fructose and have then been mixed with pure corn syrup (100% glucose) to produce a desired sweetness.
+In the United States, HFCS 55 (containing 55% fructose and 42% glucose) is commonly used as a substitute for sucrose in beverages, including soft drinks, with HFCS 42 used in processed foods.
+The composition and metabolism of HFCS and sucrose are similar, the major difference being that HFCS is ingested as a mixture of monosaccharides (Fig.
+27.16).
+It causes the release of norepinephrine, increasing blood pressure and heart rate.
+Patients who take an MAOI and consume such foods are at risk for a hypertensive crisis.
+X.
+CHAPTER SUMMARY
+
+The Dietary Reference Intakes (DRI) provide estimates of the amounts of nutrients required to prevent deficiencies and maintain optimal health and growth.
+Elevated levels of cholesterol in low-density lipoproteins (LDL-C) result in increased risk for coronary heart disease (CHD).
+In contrast, elevated levels of cholesterol in high-density lipoproteins (HDL-C) have been associated with a decreased risk for CHD.
+Dietary or drug treatment of hypercholesterolemia is effective in decreasing LDL-C, increasing HDLC, and reducing the risk for CHD.
+Dietary ω-3 polyunsaturated fats suppress cardiac arrhythmias and reduce plasma triacylglycerols, decrease the tendency for thrombosis, and substantially reduce the risk of cardiovascular mortality.
+Carbohydrates provide energy and fiber to the diet.
+When they are consumed as part of a diet in which caloric intake is equal to energy expenditure, they do not promote obesity.
+Dietary protein provides essential amino acids.
+Protein quality is a measure of its ability to provide the essential amino acids required for tissue maintenance.
+Proteins from animal sources, in general, have a higher-quality protein than that derived from plants.
+However, proteins from different plant sources may be combined in such a way that the result is equivalent in nutritional value to animal protein.
+Positive nitrogen (N) balance occurs when N intake exceeds N excretion.
+It is observed in situations in which tissue growth occurs, for example, in childhood, pregnancy, or during recovery from an emaciating illness.
+Negative N balance occurs when N losses are greater than N intake.
+It is associated with inadequate dietary protein; lack of an essential amino acid; or during physiologic stresses such as trauma, burns, illness, or surgery.
+Kwashiorkor occurs when protein deprivation is relatively greater than the reduction in total calories.
+It is characterized by edema.
+Marasmus occurs when calorie deprivation is relatively greater than the reduction in protein.
+No edema is seen.
+Both are extreme forms of protein-energy malnutrition (PEM).
+Nutrition Facts labels give consumers information about the nutritional content of packaged foods.
+Medical assessment of nutritional status includes dietary history, anthropometric measures, and laboratory data.
+Each life stage has specific nutrition needs.
+Growth charts are used to monitor the growth pattern of an individual from birth through adolescence.
+Drug–nutrient interactions are of concern, especially in older adults.
+Choose the ONE best answer.
+7.1.
+For the child shown at right, which of the statements would support a diagnosis of kwashiorkor?
+The child:
+
+A.
+Symptoms include hyperexcitability of skeletal muscles and nerves and cardiac arrhythmias.
+With hypermagnesemia, hypotension is seen.
+[Note: Magnesium sulfate is used in the treatment of preeclampsia, a hypertensive disorder of pregnancy.]
+
+C.
+Sodium, chloride, and potassium
+
+These macrominerals are considered together because they play important roles in several physiologic processes.
+Chronic hypertension can damage the heart, kidneys, and blood vessels.
+Modest reductions in Na+ intake have been shown to result in modest reductions in BP.
+[Note: Some populations (for example, African Americans) are “salt sensitive” and have larger responses to Na+.] b.
+[Note: Increasing dietary K+ decreases BP by increasing Na+ excretion.] There is a narrow range for normal serum K+ levels, and even modest changes (up or down, resulting in hyper-or hypokalemia) can result in cardiac arrhythmias and skeletal muscle weakness.
+[Note: Hypokalemia can result from the inappropriate use of laxatives to lose weight.] No UL for K+ has been established.
+III.
+MICROMINERALS (TRACE MINERALS)
+
+The trace minerals include copper (Cu), iron (Fe), manganese (Mn), and zinc (Zn).
+They are required by adults in amounts between 1 and 100 mg/day.
+A.
+Copper
+
+Cu is a key component of several enzymes that play critical functions in the body (Fig.
+29.5).
+Hyperpigmentation with hyperglycemia (“bronze diabetes”) and damage to the liver (a major storage site for Fe), pancreas, and heart may be seen.
+In HH, serum Fe and Tf saturation are elevated.
+Treatment is phlebotomy or use of Fe chelators.
+[Note: Fe overload is seen with mutations to proteins of Fe metabolism that result in inappropriately low levels of hepcidin.
+It can result in hemosiderosis (the deposition of hemosiderin, an intracellular, insoluble storage form of Fe).]
+
+C.
+Manganese
+
+Mn is important for the function of several enzymes (Fig.
+29.10).
+Whole grains, legumes (for example, beans and peas), nuts, and tea (especially green tea) are good sources of the mineral.
+Consequently, Mn deficiency in humans is rare.
+Toxicity from foods and/or supplements is also rare (UL = 11 mg/day for adults).
+D.
+Zinc
+
+Zn plays important structural and catalytic functions in the body.
+Zinc fingers are supersecondary structures (motifs, see p.
+18) in proteins (for example, transcription factors) that bind to DNA and regulate gene expression (Fig.
+29.11).
+Hundreds of enzymes require Zn for activity.
+Examples include alcohol dehydrogenase, which oxidizes ethanol to acetaldehyde (see p.
+317); carbonic anhydrase, which is important in the bicarbonate buffer system (see p.
+30); porphobilinogen synthase of heme synthesis, which is inhibited by lead (lead replaces the zinc; see p.
+279); and the nonmitochondrial isoform of superoxide dismutase (SOD), which also requires Cu (see Fig.
+29.5).
+Dietary sources of Zn include meat, fish, eggs, and dairy products.
+Phytates (phosphate storage molecules in some plant products) irreversibly bind Zn in the intestine, decreasing its absorption, and can result in a deficiency.
+[Note: Phytates may also bind Ca2+ and nonheme Fe.] Several drugs (for example, penicillamine) chelate metals, and their use may cause Zn deficiency.
+[Note: Severe deficiency is seen with a defect in the intestinal transporter for Zn that results in the malabsorption disorder acrodermatitis enteropathica.
+This can cause nervousness, weight loss, increased perspiration and heart rate, protruding eyes (exophthalmos, Fig.
+29.16), and goiter.
+B.
+Selenium
+
+Se is present in ~25 human proteins (selenoproteins) as a constituent of the amino acid selenocysteine, which is derived from serine (see p.
+268).
+Selenoproteins include glutathione peroxidase that oxidizes glutathione in the reduction of hydrogen peroxide, a ROS, to water (see p.
+148); thioredoxin reductase that reduces thioredoxin, a coenzyme of ribonucleotide reductase (see p.
+Family history reveals that his father and paternal aunt died of heart disease at age 45 and 39 years, respectively.
+[Note: BJ had not eaten for ~8 hours prior to the blood draw.]
+
+Diagnosis: MI, the irreversible necrosis (death) of heart muscle secondary to ischemia (decreased blood supply), is caused by the occlusion (blockage) of a blood vessel most commonly by a blood clot (thrombus).
+BJ subsequently is determined to have heterozygous familial hypercholesterolemia (FH), also known as type IIa hyperlipidemia.
+Prognosis: Patients with heterozygous FH have ~50% of the normal number of functional LDL receptors and a hypercholesterolemia (two to three times normal) that puts them at high risk (>50% risk) for premature coronary heart disease (CHD).
+However, <5% of patients with hypercholesterolemia have FH.
+Nutrition Nugget: Dietary recommendations for individuals with heterozygous FH include limiting saturated fats to <7% of total calories and cholesterol to <200 mg/day, substituting unsaturated fats for saturated fats, and adding soluble fiber (10–20 g/day) and plant sterols (2 g/day) for their hypocholesterolemic effects.
+Fiber increases BA excretion.
+Heart muscle normally uses aerobic metabolism to meet its energy needs.
+However, in hypoxia, anaerobic glycolysis is increased.
+What allosteric activator of glycolysis is responsible for this effect?
+With hypoxia, what will be the end product of glycolysis?
+TQ4.
+One of the reasons for encouraging smoking cessation and exercise for BJ is that these changes raise the level of HDL, and elevated HDL reduces the risk for CHD.
+How does a rise in HDL reduce the risk for CHD?
+Case 2: Severe Fasting Hypoglycemia
+
+Patient Presentation: JS is a 4-month-old boy whose mother is concerned about the “twitching” movements he makes just before feedings.
+Removal of cholesterol from endothelial cells prevents its accumulation (as cholesterol or cholesteryl ester), decreasing the risk of heart disease.
+Case 4: Rapid Heart Rate, Headache, and Sweating
+
+Patient Presentation: BE is a 45-year-old woman who presents with concerns about sudden (paroxysmal), intense, brief episodes of headache, sweating (diaphoresis), and a racing heart (palpitations).
+Focused History: BE reports that the attacks started ~3 weeks ago.
+They last from 2 to 10 minutes, during which time she feels quite anxious.
+During the attacks, it feels as though her heart is skipping beats (arrhythmia).
+At first, she thought the attacks were related to recent stress at work and maybe even menopause.
+Blood pressure was elevated (150/100 mm Hg), as was the heart rate (110–120 beats/minute).
+Pertinent Findings: The physical examination was remarkable for JF’s pale appearance, mild scleral icterus (jaundice), mild splenomegaly, and increased heart rate (tachycardia).
+JF’s urine tested positive for hemoglobin (hemoglobinuria).
+It is also associated with hypertension, diabetes, and heart disease.
+Case-Related Questions: Choose the ONE best answer.
+Q1.
+Allopurinol is converted in the body to oxypurinol, which functions as a noncompetitive inhibitor of an enzyme in purine metabolism.
+Which of the following statements concerning purine metabolism and its regulation is correct?
+A.
+As a noncompetitive inhibitor, oxypurinol increases the apparent Michaelis constant (Km) of the target enzyme.
+B.
+Colchicine inhibits xanthine oxidase, an enzyme of purine degradation.
+C.
+Glutamate provides two of the nitrogen atoms of the purine ring.
+D.
+In purine nucleotide synthesis, the ring system is first constructed and then attached to ribose 5-phosphate.
+E.
+Oxypurinol inhibits the amidotransferase that initiates degradation of the purine ring system.
+F.
+Partial or complete enzymic deficiencies in the salvage of purine bases are characterized by hyperuricemia.
+Q2.
+Purines are one type of nitrogenous base found in nucleotides.
+Pyrimidines are the other.
+Which of the following statements is true of the pyrimidines?
+A.
+Carbamoyl phosphate synthetase I is the regulated enzymic activity in pyrimidine ring synthesis.
+B.
+Methotrexate decreases synthesis of the pyrimidine nucleotide thymidine monophosphate.
+C.
+Orotic aciduria is a pathology of pyrimidine degradation.
+D.
+Pyrimidine nucleotide synthesis is independent of 5-phosphoribosyl-1pyrophosphate (PRPP).
+Q3.
+IR is subsequently shown to have a form of PRPP synthetase that shows increased enzymic activity.
+Why does this result in hyperuricemia?
+Case 8: No Bowel Movement
+
+Patient Presentation: DW is a 48-hour-old female who has not yet had a bowel movement.
+Case 4: Rapid Heart Rate, Headache, and Sweating with a Pheochromocytoma
+
+Answer = D.
+Degradation of both epinephrine and norepinephrine (NE) involves methylation by catechol-O-methyltransferase (COMT) that produces normetanephrine from NE and metanephrine from epinephrine (see figure at right).
+Both of these products are deaminated to vanillylmandelic acid by monoamine oxidase (MAO).
+The substrate for the synthesis of the catecholamines is tyrosine, which gets hydroxylated to 3,4dihydroxyphenylalanine (DOPA) by tetrahydrobiopterin-requiring tyrosine hydroxylase.
+DOPA is converted to dopamine by a pyridoxal phosphate– requiring decarboxylase.
+[Note: Most carboxylases require biotin.] NE is converted to epinephrine by methylation, and S-adenosylmethionine provides the methyl group.
+Answer = A.
+NE released from the sympathetic nervous system functions as a neurotransmitter that acts on postsynaptic neurons and causes, for example, increased heart rate.

@@ -1,0 +1,393 @@
+The Henderson-Hasselbalch equation is useful in determining how much drug is found on either side of a membrane that separates two compartments that differ in pH, for example, the stomach (pH 1.0–1.5) and blood plasma (pH 7.4).
+IV.
+CONCEPT MAPS
+
+Students sometimes view biochemistry as a list of facts or equations to be memorized, rather than a body of concepts to be understood.
+Details provided to enrich understanding of these concepts inadvertently turn into distractions.
+What seems to be missing is a road map—a guide that provides the student with an understanding of how various topics fit together to “tell a story.” Therefore, in this text, a series of biochemical concept maps have been created to graphically illustrate relationships between ideas presented in a chapter and to show how the information can be grouped or organized.
+A concept map is, thus, a tool for visualizing the connections between concepts.
+Material is represented in a hierarchic fashion, with the most inclusive, most general concepts at the top of the map, and the more specific, less general concepts arranged beneath.
+The concept maps ideally function as templates or guides for organizing information, so the student can readily find the best ways to integrate new information into knowledge they already possess.
+Concept map construction is described below.
+A.
+Concept boxes and links
+
+Educators define concepts as “perceived regularities in events or objects.” In the biochemical maps, concepts include abstractions (for example, free energy), processes (for example, oxidative phosphorylation), and compounds (for example, glucose 6-phosphate).
+These broadly defined concepts are prioritized with the central idea positioned at the top of the page.
+The concepts that follow from this central idea are then drawn in boxes (Fig.
+1.13A).
+The size of the type indicates the relative importance of each idea.
+Lines are drawn between concept boxes to show which are related.
+The label on the line defines the relationship between two concepts, so that it reads as a valid statement (that is, the connection creates meaning).
+The lines with arrowheads indicate in which direction the connection should be read (Fig.
+1.14).
+B.
+For example, pepsin, a digestive enzyme in the stomach, is maximally active at pH 2, whereas other enzymes, designed to work at neutral pH, are denatured by such an acidic environment (Fig.
+5.8).
+VI.
+MICHAELIS-MENTEN KINETICS
+
+Leonor Michaelis and Maude Menten proposed a simple model that accounts for most of the features of many enzyme-catalyzed reactions.
+In this model, the enzyme reversibly combines with its substrate to form an ES complex that subsequently yields product, regenerating the free enzyme.
+The reaction model, involving one substrate molecule, is represented below: where S is the substrate.
+E is the enzyme.
+ES is the enzyme–substrate complex.
+P is the product.
+k1, k−1, and k2 (or, kcat) are rate constants.
+A.
+Michaelis-Menten equation
+
+The Michaelis-Menten equation describes how reaction velocity varies with substrate concentration:
+
+The following assumptions are made in deriving the Michaelis-Menten rate equation.
+1.
+Enzyme and substrate relative concentrations: The substrate concentration ([S]) is much greater than the concentration of enzyme so that the percentage of total substrate bound by the enzyme at any one time is small.
+2.
+Steady-state assumption: The concentration of the ES complex does not change with time (the steady-state assumption), that is, the rate of formation of ES is equal to that of the breakdown of ES (to E + S and to E + P).
+In general, an intermediate in a series of reactions is said to be in steady state when its rate of synthesis is equal to its rate of degradation.
+3.
+Initial velocity: Initial reaction velocities (vo) are used in the analysis of enzyme reactions.
+This means that the rate of the reaction is measured as soon as enzyme and substrate are mixed.
+At that time, the concentration of product is very small, and therefore, the rate of the back reaction from product to substrate can be ignored.
+B.
+Important conclusions 1.
+Km characteristics: Km, the Michaelis constant, is characteristic of an enzyme and its particular substrate and reflects the affinity of the enzyme for that substrate.
+Km is numerically equal to the substrate concentration at which the reaction velocity is equal to one half Vmax.
+Km does not vary with enzyme concentration.
+a.
+Small Km: A numerically small (low) Km reflects a high affinity of the enzyme for substrate, because a low concentration of substrate is needed to half-saturate the enzyme—that is, to reach a velocity that is one half Vmax (Fig.
+5.9).
+b.
+Large Km: A numerically large (high) Km reflects a low affinity of enzyme for substrate because a high concentration of substrate is needed to half-saturate the enzyme.
+2.
+Velocity relationship to enzyme concentration: The rate of the reaction is directly proportional to the enzyme concentration because [S] is not limiting.
+For example, if the enzyme concentration is halved, the initial rates of the reaction (vo) and that of Vmax are reduced to half that of the original.
+3.
+Reaction order: When [S] is much less (<<) than Km, the velocity of the reaction is approximately proportional to the substrate concentration (Fig.
+5.10).
+The rate of reaction is then said to be first order with respect to substrate.
+When [S] is much greater (>>) than Km, the velocity is constant and equal to Vmax.
+The rate of reaction is then independent of substrate concentration (the enzyme is saturated with substrate) and is said to be zero order with respect to substrate concentration (see Fig.
+5.10).
+D.
+Lineweaver-Burk plot
+
+When vo is plotted against [S], it is not always possible to determine when Vmax has been achieved because of the gradual upward slope of the hyperbolic curve at high substrate concentrations.
+However, if 1/vo is plotted versus 1/[S], a straight line is obtained (Fig.
+5.11).
+This plot, the
+
+Lineweaver-Burk plot (also called a double-reciprocal plot) can be used to calculate Km and Vmax as well as to determine the mechanism of action of enzyme inhibitors.
+The equation describing the Lineweaver-Burk plot is: where the intercept on the x axis is equal to − 1/Km, and the intercept on the y axis is equal to 1/Vmax.
+[Note: The slope = Km/Vmax.]
+
+VII.
+ENZYME INHIBITION
+
+Any substance that can decrease the velocity of an enzyme-catalyzed reaction is called an inhibitor.
+Inhibitors can be reversible or irreversible.
+Irreversible inhibitors bind to enzymes through covalent bonds.
+Lead, for example, forms covalent bonds with the sulfhydryl side chain of cysteine in proteins.
+Ferrochelatase, an enzyme involved in heme synthesis (see p.
+279), is irreversibly inhibited by lead.
+[Note: An important group of irreversible inhibitors are the mechanism-based inhibitors that are converted by the enzyme itself to a form that covalently links to the enzyme, thereby inhibiting it.
+They also are referred to as “suicide” inhibitors.] Reversible inhibitors bind to enzymes through noncovalent bonds and, thus, dilution of the enzyme–inhibitor complex results in dissociation of the reversibly bound inhibitor and recovery of enzyme activity.
+The two most commonly encountered types of reversible inhibition are competitive and noncompetitive.
+A.
+Competitive inhibition
+
+This type of inhibition occurs when the inhibitor binds reversibly to the same site that the substrate would normally occupy and, therefore, competes with the substrate for that site.
+1.
+Effect on Vmax: The effect of a competitive inhibitor is reversed by increasing the concentration of substrate.
+At a sufficiently high [S], the 2.
+Effect on Km: A competitive inhibitor increases the apparent Km for a given substrate.
+This means that, in the presence of a competitive inhibitor, more substrate is needed to achieve one half Vmax.
+3.
+Effect on the Lineweaver-Burk plot: Competitive inhibition shows a characteristic Lineweaver-Burk plot in which the plots of the inhibited and uninhibited reactions intersect on the y axis at 1/Vmax (Vmax is reaction velocity reaches the Vmax observed in the absence of inhibitor, that is, Vmax is unchanged (Fig.
+5.12).
+unchanged).
+The inhibited and uninhibited reactions show different x-axis intercepts, indicating that the apparent Km is increased in the presence of the competitive inhibitor because − 1/Km moves closer to zero from a negative value (see Fig.
+5.12).
+[Note: An important group of competitive inhibitors are the transition state analogs, stable molecules that approximate the structure of the transition state, and, therefore, bind the enzyme more tightly than does the substrate.] 4.
+Statin drugs as examples of competitive inhibitors: This group of antihyperlipidemic agents competitively inhibits the rate-limiting (slowest) step in cholesterol biosynthesis.
+This reaction is catalyzed by hydroxymethylglutaryl coenzyme A reductase (HMG CoA reductase; see p.
+221).
+Statins, such as atorvastatin (Lipitor) and pravastatin (Pravachol), are structural analogs of the natural substrate for this enzyme and compete effectively to inhibit HMG CoA reductase.
+The final products of carbohydrate digestion are the monosaccharides glucose, galactose, and fructose that are absorbed by cells (enterocytes) of the small intestine.
+A.
+Salivary α-amylase
+
+The major dietary polysaccharides are of plant (starch, composed of amylose and amylopectin) and animal (glycogen) origin.
+During mastication (chewing), salivary α-amylase acts briefly on dietary starch and glycogen, hydrolyzing random α(1→4) bonds.
+[Note: There are both α(1→4)-and β(1→4)-endoglucosidases in nature, but humans do not produce the latter.
+Therefore, we are unable to digest cellulose, a carbohydrate of plant origin containing β(1→4) glycosidic bonds between glucose residues.] Because branched amylopectin and glycogen also contain α(1→6) bonds, which α-amylase cannot hydrolyze, the digest resulting from its action contains a mixture of short, branched and unbranched oligosaccharides known as dextrins (Fig.
+7.9).
+[Note: Disaccharides are also present as they, too, are resistant to amylase.]
+
+Carbohydrate digestion halts temporarily in the stomach, because the high acidity inactivates salivary α-amylase.
+B.
+Pancreatic α-amylase
+
+When the acidic stomach contents reach the small intestine, they are neutralized by bicarbonate secreted by the pancreas, and pancreatic αamylase continues the process of starch digestion.
+C.
+Intestinal disaccharidases
+
+The final digestive processes occur primarily at the mucosal lining of the duodenum and upper jejunum and include the action of several disaccharidases (see Fig.
+7.9).
+For example, isomaltase cleaves the α(1→6) bond in isomaltose, and maltase cleaves the α(1→4) bond in maltose and maltotriose, each producing glucose.
+Sucrase cleaves the α(1→2) bond in sucrose, producing glucose and fructose, and lactase (β-galactosidase) cleaves the β(1→4) bond in lactose, producing galactose and glucose.
+[Note: The substrates for isomaltase are broader than its name suggests, and it hydrolyzes the majority of maltose.] Trehalose, an α(1→1) disaccharide of glucose found in mushrooms and other fungi, is cleaved by trehalase.
+These enzymes are transmembrane proteins of the brush border on the luminal (apical) surface of the enterocytes.
+Sucrase and isomaltase are enzymic activities of a single protein that is cleaved into two functional subunits, which remain associated in the cell membrane and form the sucrase-isomaltase (SI) complex.
+In contrast, maltase is one of two enzymic activities of the single membrane protein maltase-glucoamylase (MGA) that does not get cleaved.
+Its second enzymic activity, glucoamylase, cleaves α(1→4) glycosidic bonds in dextrins.
+D.
+Intestinal absorption of monosaccharides
+
+The upper jejunum absorbs the bulk of the monosaccharide products of digestion.
+However, different sugars have different mechanisms of absorption (Fig.
+7.10).
+For example, galactose and glucose are taken into enterocytes by secondary active transport that requires a concurrent uptake (symport) of sodium (Na+) ions.
+The transport protein is the sodium-dependent glucose cotransporter 1 (SGLT-1).
+[Note: Sugar transport is driven by the Na+ gradient created by the Na+-potassium (K+) ATPase that moves Na+ out of the enterocyte and K+ in (see Fig.
+7.10).] Fructose absorption utilizes an energy-and Na+-independent monosaccharide transporter (GLUT-5).
+All three monosaccharides are transported from the enterocytes into the portal circulation by yet another transporter, GLUT-2.
+[Note: See p.
+97 for a discussion of these transporters.]
+
+E.
+Abnormal degradation of disaccharides
+
+The overall process of carbohydrate digestion and absorption is so efficient in healthy individuals that ordinarily all digestible dietary carbohydrate is absorbed by the time the ingested material reaches the lower jejunum.
+Alterations in disaccharide degradation can also be caused by a variety of intestinal diseases, malnutrition, and drugs that injure the mucosa of the small intestine.
+For example, brush border enzymes are rapidly lost in normal individuals with severe diarrhea, causing a temporary, acquired enzyme deficiency.
+Therefore, patients suffering or recovering from such a disorder cannot drink or eat significant amounts of dairy products or sucrose without exacerbating the diarrhea.
+2.
+Lactose intolerance: Over 60% of the world’s adults are lactose intolerant (Fig.
+7.11).
+This is particularly manifested in certain populations.
+For example, up to 90% of adults of African or Asian descent are lactase deficient.
+Consequently, they are less able to metabolize lactose than are individuals of Northern European origin.
+The final digestive processes occur at the mucosal lining of the small intestine.
+Several disaccharidases (for example, lactase [β-galactosidase], sucrase, isomaltase, and maltase) produce monosaccharides (glucose, galactose, and fructose).
+These enzymes are transmembrane proteins of the luminal brush border of intestinal mucosal cells (enterocytes).
+Absorption of the monosaccharides requires specific transporters.
+GLUT-5 is unusual in that it is the primary transporter for fructose (not glucose) in the small intestine and the testes (see p.
+87).
+B.
+Sodium-and ATP-dependent cotransport system
+
+This energy-requiring process transports glucose against (up) its concentration gradient (that is, from low extracellular concentrations to higher intracellular concentrations) as Na+ is transported down its electrochemical gradient.
+[Note: The gradient is created by the Na+potassium (K+) ATPase (see Fig.
+7.10, p.
+87).] Because this secondary active transport process requires the concurrent uptake (symport) of Na+, the transporter is a sodium-dependent glucose cotransporter (SGLT).
+This type of cotransport occurs in the epithelial cells of the intestine (see p.
+[Note: The small intestine can also make glucose.] Figure 10.1 shows the relationship of gluconeogenesis to other essential pathways of energy metabolism.
+carbon dioxide.
+II.
+SUBSTRATES
+
+Gluconeogenic precursors are molecules that can be used to produce a net synthesis of glucose.
+The most important gluconeogenic precursors are glycerol, lactate, and α-keto acids obtained from the metabolism of glucogenic amino acids.
+[Note: All but two amino acids (leucine and lysine) are glucogenic (see p.
+262).]
+
+A.
+Glycerol
+
+Glycerol is released during the hydrolysis of triacylglycerols (TAG) in adipose tissue (see p.
+It is found in the liver (which processes most of the dietary fructose), kidneys, and the small intestine and converts fructose to fructose 1-phosphate, using ATP as the phosphate donor.
+[Note: These three tissues also contain aldolase B, discussed in section B.]
+
+B.
+Fructose 1-phosphate cleavage
+
+Fructose 1-phosphate is not phosphorylated to fructose 1,6-bisphosphate as is fructose 6-phosphate (see p.
+99) but is cleaved by aldolase B (also called fructose 1-phosphate aldolase) to two trioses, dihydroxyacetone phosphate (DHAP) and glyceraldehyde.
+[Note: Humans express three aldolase isozymes (the products of three different genes): aldolase A in most tissues; aldolase B in the liver, kidneys, and small intestine; and aldolase C in the brain.
+All cleave fructose 1,6-bisphosphate produced during glycolysis to DHAP and glyceraldehyde 3-phosphate (see p.
+101), but only aldolase B cleaves fructose 1-phosphate.] DHAP can be used in glycolysis or gluconeogenesis, whereas glyceraldehyde can be metabolized by a number of pathways, as illustrated in Figure 12.3.
+C.
+Kinetics
+
+The rate of fructose metabolism is more rapid than that of glucose because triose production from fructose 1-phosphate bypasses phosphofructokinase-1, the major rate-limiting step in glycolysis (see p.
+99).
+D.
+These enzymes are found in the liver, kidneys, and small intestine.
+The digestion of dietary lipids begins in the stomach and is completed in the small intestine.
+The process is summarized in Figure 15.2.
+A.
+Digestion in the stomach
+
+Lipid digestion in the stomach is limited.
+It is catalyzed by lingual lipase that originates from glands at the back of the tongue and gastric lipase that is secreted by the gastric mucosa.
+Both enzymes are relatively acid stable, with optimal pH values of 4 to 6.
+These acid lipases hydrolyze FA from TAG molecules, particularly those containing short-or medium-chainlength (≤12 carbons) FA such as are found in milk fat.
+Consequently, these lipases play a particularly important role in lipid digestion in infants for whom milk fat is the primary source of calories.
+Emulsification in the small intestine
+
+The critical process of dietary lipid emulsification occurs in the duodenum.
+Emulsification increases the surface area of the hydrophobic lipid droplets so that the digestive enzymes, which work at the interface of the droplet and the surrounding aqueous solution, can act effectively.
+Degradation by pancreatic enzymes
+
+The dietary TAG, cholesteryl esters, and phospholipids are enzymatically degraded (digested) in the small intestine by pancreatic enzymes, whose secretion is hormonally controlled.
+1.
+Triacylglycerol degradation: TAG molecules are too large to be taken up efficiently by the mucosal cells (enterocytes) of the intestinal villi.
+Control: Pancreatic secretion of the hydrolytic enzymes that degrade dietary lipids in the small intestine is hormonally controlled (Fig.
+15.4).
+Cells in the mucosa of the lower duodenum and jejunum produce the peptide hormone cholecystokinin (CCK), in response to the presence of lipids and partially digested proteins entering these regions of the upper small intestine.
+It also decreases gastric motility, resulting in a slower release of gastric contents into the small intestine (see p.
+353).
+Other intestinal cells produce another peptide hormone, secretin, in response to the low pH of the chyme entering the intestine from the stomach.
+Absorption by enterocytes
+
+FFA, free cholesterol, and 2-MAG are the primary products of lipid digestion in the jejunum.
+Bile salts are absorbed in the terminal ileum, with <5% being lost in the feces.
+[Note: Relative to other dietary lipids, cholesterol is only poorly absorbed by the enterocytes.
+Drug therapy (for example, with ezetimibe) can further reduce cholesterol absorption in the small intestine.] Because short-and medium-chain FA are water soluble, they do not require the assistance of mixed micelles for absorption by the intestinal mucosa.
+F.
+Triacylglycerol and cholesteryl ester resynthesis
+
+The mixture of lipids absorbed by the enterocytes migrates to the smooth endoplasmic reticulum (SER) where biosynthesis of complex lipids takes place.
+The long-chain FA are first converted into their activated form by fatty acyl coenzyme A (CoA) synthetase (thiokinase), as shown in Figure 15.6.
+Using the fatty acyl CoA derivatives, the 2-MAG absorbed by the enterocytes are converted to TAG through sequential reacylations by two acyltransferases, acyl CoA:monoacylglycerol acyltransferase and acyl CoA:diacylglycerol acyltransferase.
+Lysophospholipids are reacylated to form phospholipids by a family of acyltransferases, and cholesterol is acylated primarily by acyl CoA:cholesterol acyltransferase (see p.
+232).
+[Note: Virtually all long-chain FA entering the enterocytes are used in this fashion to form TAG, phospholipids, and cholesteryl esters.
+Short-and medium-chain FA are not converted to their CoA derivatives and are not reesterified to 2-MAG.
+228).] The lipoprotein particles are released by exocytosis from enterocytes into the lacteals (lymphatic vessels in the villi of the small intestine).
+This lymph is called chyle (as opposed to chyme, the name given to the semifluid mass of partially digested food that passes from the stomach to the duodenum), and the particles are named chylomicrons.
+CHAPTER SUMMARY
+
+Dietary lipid digestion begins in the stomach and continues in the small intestine (Fig.
+15.8).
+Cholesteryl esters, phospholipids, and triacylglycerols (TAG) containing long-chain-length fatty acids (FA) are degraded in the small intestine by pancreatic enzymes.
+In contrast, TAG in milk fat contain short-to medium-chainlength FA and are degraded in the stomach by acid lipases (lingual lipase and gastric lipase).
+The hydrophobic nature of lipids requires that dietary lipids be emulsified for efficient degradation.
+Emulsification occurs in the small intestine using peristaltic action (mechanical mixing) and bile salts (detergents).
+The primary products of dietary lipid degradation are 2monoacylglycerol, nonesterified (free) cholesterol, and free FA.
+These compounds, plus the fat-soluble vitamins, form mixed micelles that facilitate dietary lipid absorption by intestinal mucosal cells (enterocytes).
+These cells use activated long-chain FA to regenerate TAG and cholesteryl esters and also synthesize protein (apolipoprotein [apo] B-48), all of which are then assembled with the fat-soluble vitamins into lipoprotein particles called chylomicrons.
+Patients with cystic fibrosis have difficulties with digestion because their pancreatic secretions are less able to reach the small intestine, the primary site of lipid digestion.
+E.
+Formation of triacylglycerol-rich chylomicrons is independent of protein synthesis in the intestinal mucosa.
+Correct answer = D.
+Patients with cystic fibrosis, a genetic disease resulting in a deficiency of a functional chloride transporter, have thickened mucus that impedes the flow of pancreatic enzymes into the duodenum.
+In the duodenum, TAG are degraded to one 2-monoacylglycerol + two free FA that get absorbed.
+History revealed that for several days prior, his appetite was decreased owing to a stomach virus.
+[Note: Systemic inhibition of COX-1, with subsequent damage to the stomach and the kidneys and impaired clotting of blood, is the basis of aspirin’s toxicity.] Aspirin (but not other NSAID) also induces synthesis of lipoxins (anti-inflammatory mediators made from arachidonic acid) and resolvins and protectins (inflammationresolving mediators made from EPA).
+Inhibitors specific for COX-2 (the coxibs, for example, celecoxib) were designed to reduce pathologic inflammatory processes mediated by COX-2 while maintaining the physiologic functions of COX-1.
+Bile can either pass directly from the liver, where it is synthesized, into the duodenum through the common bile duct, or be stored in the gallbladder when not immediately needed for digestion.
+A.
+In the duodenum (pH ~6), this group will be protonated in half of the molecules (the bile acids) and deprotonated in the rest (the bile salts).
+In the intestine, they are reabsorbed in the terminal ileum via the apical sodium (Na+)–bile salt cotransporter and returned to the blood via a separate transport system.
+181).] The continuous process of secretion of bile salts into the bile, their passage through the duodenum where some are deconjugated then dehydroxylated to secondary bile salts, their uptake in the ileum, and their subsequent return to the liver as a mixture of primary and secondary forms is termed the enterohepatic circulation (Fig.
+18.11).
+Between 15 and 30 g of bile salts are secreted from the liver into the duodenum each day, yet only ~0.5 g (<3%) is lost daily in the feces.
+Bile salts are efficiently reabsorbed (>95%) in the intestinal ileum by a sodium–bile salt cotransporter, returned to the blood, and carried by albumin back to the liver where they are taken up by the hepatic isoform of the cotransporter and reused (enterohepatic circulation, which bile acid sequestrants reduce).
+Proteolytic enzymes responsible for degrading proteins are produced by three different organs: the stomach, the pancreas, and the small intestine (Fig.
+19.4).
+A.
+Digestion by gastric secretion
+
+The digestion of proteins begins in the stomach, which secretes gastric juice, a unique solution containing hydrochloric acid (HCl) and the proenzyme pepsinogen.
+1.
+Hydrochloric acid: Stomach HCl is too dilute (pH 2–3) to hydrolyze proteins.
+The acid, secreted by the parietal cells of the stomach, functions instead to kill some bacteria and to denature proteins, thereby making them more susceptible to subsequent hydrolysis by proteases.
+2.
+Pepsin: This acid-stable endopeptidase is secreted by the chief cells of the stomach as an inactive zymogen (or proenzyme), pepsinogen.
+[Note: In general, zymogens contain extra amino acids in their sequences that prevent them from being catalytically active.
+Removal of these amino acids permits the proper folding required for an active enzyme.] In the presence of HCl, pepsinogen undergoes a conformational change that allows it to cleave itself (autocatalysis) to the active form, pepsin, which releases polypeptides and a few free amino acids from dietary proteins.
+B.
+Digestion by pancreatic enzymes
+
+On entering the small intestine, the polypeptides produced in the stomach by the action of pepsin are further cleaved to oligopeptides and amino acids by a group of pancreatic proteases that include both endopeptidases (that cleave within) and exopeptidases (that cut at an end).
+Zymogen release: The release and activation of the pancreatic zymogens are mediated by the secretion of cholecystokinin, a polypeptide hormone of the small intestine (see p.
+176).
+3.
+Celiac disease (celiac sprue) is a disease of malabsorption resulting from immune-mediated damage to the small intestine in response to ingestion of gluten (or gliadin produced from gluten), a protein found in wheat, barley, and rye.
+C.
+Digestion of oligopeptides by small intestine enzymes
+
+The luminal surface of the enterocytes contains aminopeptidase, an exopeptidase that repeatedly cleaves the N-terminal residue from oligopeptides to produce even smaller peptides and free amino acids.
+D.
+Amino acid and small peptide intestinal absorption
+
+Most free amino acids are taken into enterocytes via sodium-dependent secondary active transport by solute carrier (SLC) proteins of the apical membrane.
+At least seven different transport systems with overlapping amino acid specificities are known.
+Di-and tripeptides, however, are taken up by a proton-linked peptide transporter (PepT1).
+The peptides are then hydrolyzed to free amino acids.
+Regardless of their source, free amino acids are released from enterocytes into the portal system by sodium-independent transporters of the basolateral membrane.
+Absorption abnormalities
+
+The small intestine and the proximal tubules of the kidneys have common transport systems for amino acid uptake.
+Free amino acids in the body are produced by hydrolysis of dietary protein by proteases activated from their zymogen form in the stomach and intestine, degradation of tissue proteins, and de novo synthesis.
+This amino acid pool is consumed in the synthesis of body protein, metabolized for energy, or its members used as precursors for other nitrogen-containing compounds.
+Free amino acids from digestion are taken up by intestinal enterocytes via sodium-dependent secondary active transport.
+Small peptides are taken up via proton-linked transport.
+Note that body protein is simultaneously degraded and resynthesized, a process known as protein turnover.
+The concentration of a cellular protein may be determined by regulation of its synthesis or degradation.
+The ATP-dependent, cytosolic, selective ubiquitin–proteasome and ATP-independent, relatively nonselective lysosomal acid hydrolases are the two major enzyme systems that are responsible for degrading proteins.
+Nitrogen cannot be stored, and amino acids in excess of the biosynthetic needs of the cell are quickly degraded.
+The first phase of catabolism involves the transfer of the α-amino groups through transamination by pyridoxal phosphate–dependent aminotransferases (transaminases), followed by oxidative deamination of glutamate by glutamate dehydrogenase, forming ammonia and the corresponding α-keto acids.
+A portion of the free ammonia is excreted in the urine.
+PURINE NUCLEOTIDE DEGRADATION
+
+Degradation of dietary nucleic acids occurs in the small intestine, where pancreatic nucleases hydrolyze them to nucleotides.
+The nucleotides are sequentially degraded by intestinal enzymes to nucleosides, phosphorylated sugars, and free bases.
+Uric acid is the end product of intestinal purine degradation.
+Degradation in the small intestine
+
+Ribonucleases and deoxyribonucleases, secreted by the pancreas, hydrolyze dietary RNA and DNA to oligonucleotides that are further hydrolyzed by pancreatic phosphodiesterases, producing a mixture of 3′and 5′-mononucleotides.
+At the intestinal mucosal surface, nucleotidases remove the phosphate groups hydrolytically, releasing nucleosides that are taken into enterocytes by sodium-dependent transporters and degraded by nucleosidases (nucleoside phosphorylases) to free bases plus (deoxy) ribose 1-phosphate.
+Dietary purine bases are not used to any appreciable extent for the synthesis of tissue nucleic acids.
+Instead, they are degraded to uric acid in the enterocytes.
+They are released from the small intestine after the ingestion of food, causing an anticipatory rise in insulin levels and, thus, are referred to as incretins.
+In the absence of food intake (between meals), the stomach produces ghrelin, an orexigenic (appetite-stimulating) hormone that drives hunger.
+Soluble fiber is the edible part of plants that is resistant to digestion and absorption in the human small intestine but is completely or partially fermented by bacteria to short-chain fatty acids in the large intestine.
+Insoluble fiber passes through the digestive track largely unchanged.
+Dietary fiber provides little energy but has several beneficial effects.
+First, it adds bulk to the diet (Fig.
+27.17).
+Fiber can absorb 10–15 times its own weight in water, drawing fluid into the lumen of the intestine and increasing bowel motility and promoting bowel movements (laxation).
+Soluble fiber delays gastric emptying and can result in a sensation of fullness (satiety).
+B12 deficiency can result from decreased absorption caused by achlorhydria (reduced stomach acid, see p.
+381).
+372), poor absorption caused by pathology of the small intestine, alcoholism, or treatment with drugs (for example, methotrexate) that are dihydrofolate reductase inhibitors (see Fig.
+28.2).
+A folate-free diet can cause a deficiency within a few weeks.
+A primary result of folic acid deficiency is megaloblastic anemia (see Fig.
+28.4), caused by diminished synthesis of purine nucleotides and TMP, which leads to an inability of cells (including RBC precursors) to make DNA and, therefore, an inability to divide.
+2.
+Folate and neural tube defects: Spina bifida and anencephaly, the most common neural tube defects (NTD), affect ~3,000 pregnancies in the United States annually.
+Folic acid supplementation before conception and during the first trimester has been shown to significantly reduce NTD.
+B12 is released from food in the acidic environment of the stomach.
+[Note:
+
+Malabsorption of cobalamin in the elderly is most often due to reduced secretion of gastric acid (achlorhydria).] Free B12 then binds a glycoprotein (R-protein or haptocorrin), and the complex moves into the intestine.
+The cobalamin–IF complex travels through the intestine and binds to a receptor (cubilin) on the surface of mucosal cells in the ileum.
+The cobalamin is transported into the mucosal cell and, subsequently, into the general circulation, where it is carried by its binding protein (transcobalamin).
+It is released into bile and efficiently reabsorbed in the ileum.
+Severe malabsorption of vitamin B12 leads to pernicious anemia.
+Apo B mRNA is made in the liver and the small intestine.
+However, in the intestine only, the cytosine (C) base in the CAA codon for glutamine is enzymatically deaminated to uracil (U), changing the sense codon to the nonsense or stop codon UAA, as shown in Figure 33.13.
+Secretin causes the pancreas to release bicarbonate to raise the pH of the chyme coming to the intestine from the stomach.
+Diagnosis: Meconium ileus (obstruction of the ileum by meconium, the first stool produced by newborns) was confirmed by abdominal x-rays.
+About 98% of full-term newborns with meconium ileus have cystic fibrosis (CF).
+Diagnosis of CF was subsequently confirmed with a chloride sweat test.
+Treatment: The ileus was successfully treated nonsurgically.
+For management of the CF, the family was referred to the CF center at the regional children’s hospital.
+Prognosis: CF is the most common life-limiting autosomal-recessive disease in Caucasians.
+Case-Related Questions: Choose the ONE best answer.
+Q1.
+CF is the result of mutations to the gene that encodes the CF transmembrane conductance regulator (CFTR) protein that functions as a chloride channel in the apical membrane of epithelial cells on a mucosal surface.
+Which of the following statements concerning CF is correct?
+A.
+Clinical manifestations of CF are the consequence of chloride retention with increased water reabsorption that causes mucus on the epithelial surface to be excessively thick and sticky.
+B.
+An inability to absorb vitamin B12 leads to pernicious anemia and is most commonly caused by decreased production of intrinsic factor (IF) by the parietal cells of the stomach (see figure at right).
+Vitamins D and A, in complex with their receptors, bind to DNA and alter gene expression.
+Thiamine (vitamin B1) is a coenzyme in the oxidative decarboxylation of pyruvate and αketoglutarate and, therefore, is important in energy metabolism in most cells.
+Methotrexate inhibits dihydrofolate reductase, the enzyme that reduces dihydrofolate to tetrahydrofolate (THF), the functional coenzyme form of folate.
+This results in decreased availability of THF.
+It is pyridoxine (vitamin B6) as pyridoxal phosphate that is the coenzyme for most reactions involving amino acids.

@@ -1,0 +1,1332 @@
+Smooth endoplasmic reticulum (SER) may be abundant in certain cell types such as gonads and liver where it serves as the site of steroid hormone and lipoprotein synthesis, as well as the modification of hydrophobic compounds such as drugs into water-soluble molecules for export.
+Cells catabolize the wide variety of molecules that they endocytose, as well as their own repertoire of proteins and organelles—all of which are constantly being degraded and renewed.
+Breakdown of these constituents takes place at three different sites, ultimately serving different  functions.
+Proteasomes are “disposal” complexes that degrade denatured or otherwise “tagged” cytosolic proteins and release short peptides.
+However, in cells that synthesize steroid hormones (e.g., in the gonads or adrenals), or that catabolize lipid-soluble molecules (e.g., in the liver), the SER may be particularly conspicuous.
+Indeed, repeated exposure to compounds that are metabolized by the SER (e.g., phenobarbital, which is catabolized by the cytochrome P-450 system) leads to a reactive hyperplasia of the SER.
+The SER also is responsible for sequestering intracellular calcium; subsequent release from the SER into the cytosol can mediate a number of responses to extracellular signals.
+The most important secreted molecules include growth factors, discussed later; cytokines, a term reserved for mediators of inflammation and immune responses (also discussed in Chapters 3 and 5); and hormones, which are secreted by endocrine organs and act on different cell types (Chapter 20).
+Signaling pathways also can be classified into different types based on the spatial relationships between the sending and receiving cells:
+
+Paracrine signaling.
+Cells in just the immediate vicinity are affected.
+Paracrine signaling may involve trans-membrane “sending” molecules that activate receptors on adjacent cells or secreted factors that diffuse for only short distances.
+In some instances, the latter is achieved by having secreted factors bind tightly to ECM.
+Autocrine signaling occurs when molecules secreted by a cell affect that same cell.
+This can serve as a means to entrain groups of cells undergoing synchronous differentiation during development, or it can be used to amplify (positive feedback) or dampen (negative feedback) a response.
+Synaptic signaling.
+Endocrine signaling.
+A hormone is released into the bloodstream and acts on target cells at a distance.
+Regardless of the nature of an extracellular stimulus (paracrine, synaptic, or endocrine), the signal it conveys is transmitted to the cell via a specific receptor protein.
+Signaling molecules (ligands) bind their respective receptors and initiate a cascade of intracellular events culminating in the desired cellular response.
+Ligands usually have high affinities for receptors and at physiologic concentrations bind receptors with exquisite specificity.
+Receptors may be present on the cell surface or located within the cell (
+
+Fig.
+Examples include vitamin D and steroid hormones, which activate nuclear hormone receptors.
+In other settings, a small and/or nonpolar signaling ligand can diffuse into adjacent cells.
+Binding of a ligand to a cell surface receptor mediates signaling by inducing clustering of the receptor (receptor http://ebooksmedicine.net
+
+Transcription of nuclear Transcription of Transcription A Nucleus hormone target gene notch target gene
+
+Inactivation by hydrolysis of GTP
+
+Activation of transcription
+
+Fig.
+1.12 Receptor-mediated signaling.
+In mature organisms, highly proliferative and hormone-responsive tissues undergo cycles of proliferation and cell loss that are often determined by the levels of growth factors.
+In these situations, the cell death is always by apoptosis, ensuring that unwanted cells are eliminated without eliciting potentially harmful inflammation.
+Physiologic adaptations usually represent responses of cells to normal stimulation by hormones or endogenous chemical mediators (e.g., the hormone-induced enlargement of the breast and uterus during pregnancy), or to the demands of mechanical stress (in the case of bones and muscles).
+Pathologic adaptations are responses to stress that allow cells to modulate their structure and function and thus escape injury, but at the expense of normal function, such as squamous metaplasia of bronchial epithelium in smokers.
+Physiologic and pathologic adaptations can take several distinct forms, as described in the following text.
+Hypertrophy is an increase in the size of cells resulting in an increase in the size of the organ.
+In contrast, hyperplasia (discussed next) is an increase in cell number.
+Stated another way, in pure hypertrophy there are no new cells, just bigger cells containing increased amounts of structural proteins and organelles.
+Hyperplasia is an adaptive response in cells capable of replication, whereas hypertrophy occurs when cells have a limited capacity to divide.
+Hypertrophy and hyperplasia also can occur together, and obviously both result in an enlarged organ.
+Hypertrophy can be physiologic or pathologic and is caused either by increased functional demand or by growth factor or hormonal stimulation.
+The massive physiologic enlargement of the uterus during pregnancy occurs as a consequence of estrogen-stimulated smooth muscle hypertrophy and smooth muscle hyperplasia (
+
+Fig.
+2.20 ).
+The mechanisms driving cardiac hypertrophy involve at least two types of signals: mechanical triggers, such as stretch, and soluble mediators that stimulate cell growth, such as growth factors and adrenergic hormones.
+These stimuli turn on signal transduction pathways that lead to the induction of a number of genes, which in turn stimulate synthesis of many cellular proteins, including growth factors and structural proteins.
+The result is the synthesis of more proteins and myofilaments per cell, which increases the force generated with each contraction, enabling the cell to meet increased work demands.
+There may also be a switch of contractile proteins from adult to fetal or neonatal forms.
+For example, after a normal menstrual period there is a burst of uterine epithelial proliferation that is normally tightly regulated by the stimulatory effects of pituitary hormones and ovarian estrogen and the inhibitory effects of progesterone.
+A disturbance in this balance leading to increased estrogenic stimulation causes endometrial hyperplasia, which is a common cause of abnormal menstrual bleeding.
+Benign prostatic hyperplasia is another common example of pathologic hyperplasia induced in responses to hormonal stimulation by androgens.
+Causes of atrophy include a decreased workload (e.g., immobilization of a limb to permit healing of a fracture), loss of innervation, diminished blood supply, inadequate nutrition, loss of endocrine stimulation, and aging (senile atrophy).
+Although some of these stimuli are physiologic (e.g., the loss of hormone stimulation in menopause) and others are pathologic (e.g., denervation), the fundamental cellular changes are similar.
+Hypertrophy:increasedcellandorgansize,ofteninresponsetoincreasedworkload;inducedbygrowthfactorsproducedinresponsetomechanicalstressorotherstimuli;occursintissuesincapableofcelldivision
+
+Hyperplasia:increasedcellnumbersinresponsetohormonesandothergrowthfactors;occursintissueswhosecellsareabletodivideorcontainabundanttissuestemcells
+
+Atrophy:decreasedcellandorgansize,asaresultofdecreasednutrientsupplyordisuse;associatedwithdecreasedsynthesisofcellularbuildingblocksandincreasedbreakdownofcellularorganellesandautophagy
+
+Metaplasia:changeinphenotypeofdifferentiatedcells,ofteninresponsetochronicirritation,thatmakescellsbetterabletowithstandthestress;usuallyinducedbyaltereddifferentiationpathwayoftissuestemcells;mayresultinreducedfunctionsorincreasedpropensityformalignanttransformation
+
+Under some circumstances, cells may accumulate abnormal amounts of various substances, which may be harmless or may cause varying degrees of injury.
+The substance may be located in the cytoplasm, within organelles (typically lysosomes), or in the nucleus, and it may be synthesized by the affected cells or it may be produced elsewhere.
+The main pathways of abnormal intracellular accumulations are inadequate removal and degradation or excessive production of an endogenous substance, or deposition of an abnormal exogenous material (
+
+Fig.
+2.24 ).
+Selected examples of each are described as follows.
+Fatty Change.
+Fatty change, also called steatosis, refers to any accumulation of triglycerides within parenchymal cells.
+The major causes of hypercalcemia are (1) increased secretion of parathyroid hormone, due to either primary parathyroid tumors or production of parathyroid hormone–related protein by other malignant tumors; (2) destruction of bone due to the effects of accelerated turnover (e.g., Paget disease), immobilization, or tumors (increased bone catabolism associated with multiple myeloma, leukemia, or diffuse skeletal metastases); (3) vitamin D–related disorders including vitamin D intoxication and sarcoidosis (in which macrophages activate a vitamin D precursor); and (4) renal failure, in which phosphate retention leads to secondary hyperparathyroidism.
+Fattychange:accumulationoffreetriglyceridesincells,resultingfromexcessiveintakeordefectivetransport(oftenbecauseofdefectsinsynthesisoftransportproteins);manifestationofreversiblecellinjury
+
+Cholesteroldeposition:resultofdefectivecatabolismandexcessiveintake;seeninmacrophagesandsmoothmusclecellsofvesselwallsinatherosclerosis
+
+Depositionofproteins:reabsorbedproteinsinkidneytubules;immunoglobulinsinplasmacells
+
+Depositionofglycogen:inmacrophagesofpatientswithdefectsinlysosomalenzymesthatbreakdownglycogen(glycogenstoragediseases)
+
+Depositionofpigments:typicallyindigestiblepigments,suchascarbon,lipofuscin(breakdownproductoflipidper-oxidation),oriron(usuallyresultingfromoverload,asinhemosiderosis)
+
+Dystrophiccalcification:depositionofcalciumatsitesofcellinjuryandnecrosis
+
+Metastaticcalcification:depositionofcalciuminnormaltissues,causedbyhypercalcemia(usuallyaconsequenceofparathyroidhormoneexcess)
+
+Individuals age because their cells age.
+Serotonin (5-hydroxytryptamine) is a preformed vasoactive mediator present in platelets and certain neuroendocrine cells, such as in the gastrointestinal tract, and in mast cells in rodents but not humans.
+Substance P has many biologic functions, including the transmission of pain signals, regulation of blood pressure, stimulation of hormone secretion by endocrine cells, and in increasing vascular permeability.
+When Lewis discovered the role of histamine in inflammation, one mediator was thought to be enough.
+Now, we are wallowing in them!
+Yet, from this large compendium, it is likely that a few mediators are most important for the reactions of acute inflammation in vivo, and these are summarized in
+
+Table 3.8 .
+The hypercoagulability associated with oral contraceptive use and the hyperestrogenic state of pregnancy may be related to increased hepatic synthesis of coagulation factors and reduced synthesis of anti-thrombin
+
+III.
+In disseminated cancers, release of procoagulant tumor products (e.g., mucin from adenocarcinoma) predisposes to thrombosis.
+Cytokines such as TNF and IL-1, stress-induced hormones (such as glucagon, growth hormone, and glucocorticoids), and catecholamines all drive gluconeogenesis.
+These mechanisms include baroreceptor reflexes, release of catecholamines and anti-diuretic hormone, activation of the renin-angiotensin-aldersterone axis, and generalized sympathetic stimulation.
+In these examples, antibodies to the acetylcholine (ACh) receptor impair neuromuscular transmission in myasthenia gravis, and antibodies against the thyroid-stimulating hormone (TSH) receptor activate thyroid cells in Graves disease.
+In Graves disease, antibodies against the thyroid-stimulating hormone receptor stimulate thyroid epithelial cells to secrete thyroid hormones, resulting in hyperthyroidism.
+Antibodies against hormones and other essential proteins can neutralize and block the actions of these molecules, causing functional derangements.
+The underlying mechanisms are not well understood, but may involve the effects of hormones and other factors.
+The gender bias of SLE is partly attributable to actions of sex hormones and partly related to genes on the X chromosome, independent of hormone effects.
+Drugs such as hydralazine, procainamide, and D-penicillamine can induce an SLE-like disorder.
+TTR is a transporter of the hormone thyroxine.
+Endocrine Amyloid.
+Microscopic deposits of localized amyloid may be found in certain endocrine tumors, such as medullary carcinoma of the thyroid gland, islet tumors of the pancreas, pheochromocytomas, and undifferentiated carcinomas of the stomach, and in the islets of Langerhans in individuals with type 2 diabetes mellitus.
+In these settings, the amyloidogenic proteins seem to be derived either from polypeptide hormones (e.g., medullary carcinoma) or from unique proteins (e.g., islet amyloid polypeptide).
+Amyloid of Aging.
+Several well-documented forms of amyloid deposition occur with aging.
+Senile systemic amyloidosis refers to the systemic deposition of amyloid in elderly patients (usually in their seventies and eighties).
+Neoplasms derived from hormone responsive tissues often also require endocrine support, and such dependencies sometimes can be exploited therapeutically.
+In common medical usage, a neoplasm often is referred to as a tumor, and the study of tumors is called oncology (from oncos, “tumor,” and logos, “study of”).
+Among tumors, the division of neoplasms into benign and malignant categories is based on a judgment of a tumor’s potential clinical behavior.
+A tumor is said to be benign when its microscopic and gross characteristics are considered to be relatively innocent, implying that it will remain localized and is amenable to local surgical removal.
+Affected patients generally survive.
+Of note, however, benign tumors can produce more than localized lumps, and sometimes they produce significant morbidity or are even lethal.
+Malignant, as applied to a neoplasm, implies that the lesion can invade and destroy adjacent structures and spread to distant sites (metastasize) to cause death.
+Malignant tumors are collectively referred to as cancers, derived from the Latin word for “crab”—that is, they adhere to any part that they seize in an obstinate manner, similar to a crab’s behavior.
+Not all cancers pursue so deadly a course.
+The most aggressive are also some of the most curable, but the designation malignant constitutes a red flag.
+For example, benign neoplasms and even well-differentiated cancers of endocrine glands frequently elaborate the hormones characteristic of their cell of origin.
+Similarly, well-differentiated squamous cell carcinomas produce keratin (see
+
+Fig.
+Cancers of nonendocrine origin may produce so-called “ectopic hormones.” For example, certain lung carcinomas may produce adrenocorticotropic hormone (ACTH), parathyroid hormone– like hormone, insulin, glucagon, and others.
+More is said about these so-called “paraneoplastic” phenomena later.
+Also of relevance in the discussion of differentiation and anaplasia is dysplasia, referring to disorderly proliferation.
+Fig.
+There is strong evidence that lifelong cumulative exposure to estrogen stimulation, particularly if unopposed by progesterone, increases the risk for developing cancers of the endometrium and breast, both of which are estrogen-responsive tissues.
+Infectious agents.
+It is estimated that infectious agents cause approximately 15% of cancers worldwide.
+They may arise secondary to chronic inflammation or hormonal disturbances (in endocrine-sensitive tissues), or may occur spontaneously.
+Molecular analyses have shown that precursor lesions often possess some of the genetic lesions found in their associated cancers (discussed later).
+However, progression to cancer is not inevitable, and it is important to recognize precursor lesions because their removal or reversal lowers cancer risk.
+Squamous metaplasia and dysplasia of bronchial mucosa, seen in in habitual smokers—a risk factor for lung carcinoma (Chapter 13)
+
+Endometrial hyperplasia and dysplasia, seen in women with unopposed estrogenic stimulation—a risk factor for endometrial carcinoma (Chapter 19)
+
+Leukoplakia of the oral cavity, vulva, and penis, which may progress to squamous cell carcinoma (Chapters 15, 18, and 19)
+
+Villous adenoma of the colon, associated with a high risk for progression to colorectal carcinoma (Chapter 15)
+
+In this context it also may be asked, “What is the risk for malignant change in a benign neoplasm?”—or, stated differently, “Are benign tumors precancers?” In general the answer is no, but inevitably there are exceptions, and perhaps it is better to say that each type of benign tumor is associated with a particular level of risk, ranging from high to virtually nonexistent.
+However, causative mutations sometimes are inherited in the germ line and are therefore present in http://ebooksmedicine.net
+
+Neurofibromatosis1and2NF1, NF2
+
+BreastandovariantumorsBRCA1, BRCA2
+
+Multipleendocrineneoplasia1and2MEN1, RET
+
+HereditarynonpolyposiscoloncancerMSH2, MLH1, MSH6 every cell in the body, placing the affected individual at high risk for developing cancer.
+Understandably, in families in which these germ line mutations are passed from generation to generation, cancer behaves like an inherited trait (
+
+Table 6.4 ).
+We will touch on important familial cancer syndromes and associated genes and cancers later in this chapter.
+Presented next is a discussion of the varied genetic lesions that underlie altered cancer gene expression and function.
+The genetic changes found in cancers vary from point mutations involving single nucleotides to abnormalities large enough to produce gross changes in chromosome structure.
+In certain neoplasms, genetic abnormalities are nonrandom and highly characteristic.
+Carcinogenicity of some chemicals is augmented by subsequent administration of promoters (e.g., phorbol esters, hormones, phenols, certain drugs), which are by themselves nontumorigenic.
+To be effective, repeated or sustained exposure to the promoter must follow the application of the mutagenic chemical, or initiator (
+
+Fig.
+6.32 ).
+The initiation-promotion sequence of chemical carcinogenesis raises an important question: Since promoters are not mutagenic, how do they contribute to tumorigenesis?
+Although the effects of tumor promoters are pleiotropic,
+
+Metabolic activation Additional mutationsProliferation Normal cell CARCINOGEN MALIGNANT NEOPLASM PRENEOPLASTIC CLONE Cell proliferation: Altered differentiation Permanent DNA lesion: Initiated cell Binding to DNA: Adduct formation Electrophilic intermediates Detoxification DetoxificationINITIATIONDNA repair Cell death PROMOTION Excretion
+
+Fig.
+6.32 Generalschemaofeventsinchemicalcarcinogenesis.Notethatpromoterscauseclonalexpansionoftheinitiatedcell,thusproducingapreneoplasticclone.Furtherproliferationinducedbythepromoterorotherfactorscausesaccumulationofadditionalmutationsandemergenceofamalignanttumor.
+induction of cell proliferation is a sine qua non of tumor promotion.
+It seems most likely that while the application of an initiator may cause the mutational activation of an oncogene such as RAS, subsequent application of promoters leads to clonal expansion of initiated (mutated) cells.
+Forced to proliferate, the initiated clone of cells accumulates additional mutations, developing eventually into a malignant tumor.
+Indeed, the concept that sustained cell proliferation increases the risk for mutagenesis, and hence promotes neoplastic transformation, also is applicable to human carcinogenesis.
+Indeed, both malignant and benign tumors may cause problems because of (1) location and impingement on adjacent structures, (2) functional activity such as hormone synthesis or the development of paraneoplastic syndromes, (3) bleeding and infections when the tumor ulcerates through adjacent surfaces, (4) symptoms that result from rupture or infarction, and (5) cachexia or wasting.
+The following discussion considers the effects of a tumor on the host, the grading and clinical staging of cancer, and the laboratory diagnosis of neoplasms.
+Location is crucial in both benign and malignant tumors.
+A small (1-cm) pituitary adenoma can compress and destroy the surrounding normal gland, giving rise to hypopituitarism.
+Signs and symptoms related to hormone production are often seen in patients with benign and malignant neoplasms arising in endocrine glands.
+Similarly, some adenomas and carcinomas of the adrenal cortex disrupt homeostatic mechanisms by elaborating steroid hormones (e.g., aldosterone, which induces sodium retention, hypertension, and hypokalemia).
+Such hormonal activity is more likely with a well-differentiated benign tumor than with a corresponding carcinoma.
+Symptom complexes that occur in patients with cancer and that cannot be readily explained by local or distant spread of the tumor or by the elaboration of hormones indigenous to the tissue of origin of the tumor are referred to as paraneoplastic syndromes.
+Hypercalcemia in cancer patients is multifactorial, but the most important mechanism is the synthesis of a parathyroid hormone–related protein (PTHrP) by tumor cells.
+Also implicated are other tumor-derived factors, such as TGF-α and the active form of vitamin D.
+T0 is used to indicate an in situ http://ebooksmedicine.net
+
+MyastheniaBronchogeniccarcinoma,thymomaImmunologic
+
+DisordersofthecentralandperipheralBreastcarcinoma,teratomaImmunologicnervoussystems
+
+Osseous, Articular, and Soft-Tissue Changes
+
+NephroticsyndromeVariouscancersTumorantigens,immunecomplexes
+
+ACTH, Adrenocorticotropichormone;IL-1, interleukin-1;TGF-α, transforminggrowthfactor-α;TNF, tumornecrosisfactor.
+lesion.
+N0 would mean no nodal involvement, whereas N1 to N3 would denote involvement of an increasing number and range of nodes.
+M0 signifies no distant metastases, whereas M1 or sometimes M2 reflects the presence and estimated number of metastases.
+In modern practice, grading and staging of tumors are being supplemented by molecular characterization, described later.
+Cachexia, definedasprogressivelossofbodyfatandleanbodymass,accompaniedbyprofoundweakness,anorexia,andanemia,iscausedbyreleaseofcytokinesbythetumororhost.
+Paraneoplasticsyndromes,definedassystemicsymptomsthatcannotbeexplainedbytumorspreadorbyhormones appropriatetothetissue,arecausedbytheectopicproductionandsecretionofbioactivesubstancessuchasACTH,PTHrP,orTGF-α.
+Immunocytochemical detection of estrogen receptors allows prognostication and directs therapeutic intervention in breast cancers.
+Biochemical assays for tumor-associated enzymes, hormones, and other tumor markers in the blood cannot be utilized for definitive diagnosis of cancer; however, they are used with varying success as screening tests and have utility in monitoring the response to therapy or detecting disease recurrence.
+The application of these assays is considered with many of the specific forms of neoplasia discussed in other chapters, so only a few examples suffice here.
+PSA, used to screen for prostatic adenocarcinoma, is one of the most frequently used tumor markers in clinical practice.
+http://ebooksmedicine.net
+
+Clathrin Coated vesicle Recycling vesicle Endosome Lysosome Cholesterol HMG-CoA reductaseDNA RNA RibosomeReceptor protein Endoplasmic reticulum Receptor Golgi apparatus Plasma membrane PCSK9 StimulatesInhibitsInhibitsAmino acids Coated pit Cell membrane, steroid hormones, and bile acidsStorage of cholesterol esters Oversupply of cholesterol Synthesis of cholesterol Synthesis of LDL receptors
+
+Fig.
+In contrast to exocrine insufficiency, endocrine insufficiency (i.e., diabetes) is uncommon in CF and occurs late in the course of the disease especially with improved survival of patients with CF.
+In keeping with the testicular atrophy, the serum testosterone levels are lower than normal, and urinary gonadotropin levels are elevated.
+Only rarely are patients with the Klinefelter syndrome fertile, and presumably such persons are mosaics with a large proportion of 46,XY cells.
+The sterility is due to impaired spermatogenesis, sometimes to the extent of total azoospermia.
+Whereas loss of one copy of SHOX can explain the growth deficit in Turner syndrome, it cannot explain other important clinical features such as cardiac malformations and endocrine abnormalities.
+Hormones regulate surfactant synthesis.
+Corticosteroids stimulate the formation of surfactant lipids and associated proteins.
+Therefore, conditions associated with intrauterine stress and fetal growth restriction, which increase corticosteroid release, lower the risk of developing RDS.
+Most organochlorines are endocrine disruptors and have anti-estrogenic or anti-androgenic activity in laboratory animals, but long-term health effects in humans have not been firmly established.
+Nonpesticide organochlorines include polychlorinated biphenyls (PCBs) and dioxin (TCDD [2,3,7,8-tetrachlorodibenzo-p-dioxin]).
+BPA has long been known as a potential endocrine disruptor.
+In addition, infants who drink from BPA-containing containers may be particularly susceptible to BPA’s endocrine effects.
+In 2010, Canada was the first country to list BPA as a toxic substance, and the largest makers of baby bottles and “sippy” cups have stopped using BPA in the manufacturing process.
+The extent of the human health risks associated with BPA remains uncertain, however, and requires further study.
+Because they are widely used, estrogens and oral contraceptives (OCs) are discussed next in more detail.
+In addition, acetaminophen and aspirin, which are nonprescription drugs but are important
+
+Fig.
+Zsolt Argenyi, Depart-ment of Pathology,University of Washington,Seattle,Washington.) http://ebooksmedicine.net
+
+Table 8.5 Some Common Adverse Drug Reactions and Their Agents
+
+Granulocytopenia,aplasticanemia,pancytopeniaAnti-neoplasticagents,immunosuppressives,andchloramphenicol
+
+Hemolyticanemia,thrombocytopeniaPenicillin,methyldopa,quinidine
+
+Urticaria,macules,papules,vesicles,petechiae,exfoliativedermatitis,fixedAnti-neoplasticagents,sulfonamides,hydantoins,someantibiotics,anddrugeruptions,abnormalpigmentationmanyotheragents
+
+ArrhythmiasTheophylline,hydantoins
+
+CardiomyopathyDoxorubicin,daunorubicin
+
+AcutetubularnecrosisAminoglycosideantibiotics,cyclosporine,amphotericinB
+
+TubulointerstitialdiseasewithpapillarynecrosisPhenacetin,salicylates
+
+InterstitialfibrosisBusulfan,nitrofurantoin,bleomycin
+
+DiffusehepatocellulardamageHalothane,isoniazid,acetaminophen
+
+CholestasisChlorpromazine,estrogens,contraceptiveagents
+
+Lupuserythematosussyndrome(drug-inducedlupus)Hydralazine,procainamide *Featureinalmosthalfofalldrug-relateddeaths.
+causes of accidental or intentional overdose, merit special comment.
+The most common type of MHT (previously referred to as hormone replacement therapy, or HRT) consists of the administration of estrogens together with a progestogen.
+Because of the risk of uterine cancer, estrogen therapy alone is used only in hysterectomized women.
+These newer analyses showed that MHT effects depend on the type of hormone therapy regimen used (combination estrogen-progestin versus estrogen alone), the age and risk factor status of the woman at the start of treatment, the duration of the treatment, and possibly the hormone dose, formulation, and route of administration.
+The current risk:benefit consensus can be summarized as follows:
+
+Combination estrogen-progestin increases the risk of breast cancer after a median time of 5 to 6 years.
+In contrast, estrogen alone in women with hysterectomy is associated with a borderline reduction in the risk of breast cancer.
+Protective effects in younger women depend in part on the response of estrogen receptors in healthy vascular endothelium.
+Whether risks of VTE and stroke are lower with transdermal than oral routes of estrogen administration warrants further study.
+As can be appreciated from these associations, assessment of risks and benefits when considering the use of MHT in women is complex.
+Currently prescribed OCs contain a smaller amount of estrogens (less than 50 µg/day) and clearly have fewer side effects than those reported for earlier formulations.
+Hence, the results of epidemiologic studies must be interpreted in the context of the dosage.
+Thromboembolism: Most studies indicate that OCs, including the newer low-dose (less than 50 µg of estrogen) preparations, are associated with a threefold to sixfold increased risk of venous thrombosis and pulmonary thromboembolism resulting from increased hepatic synthesis of coagulation factors.
+This risk may be even higher with newer “third-generation” OCs that contain synthetic progestins, particularly in women who are carriers of the factor V Leiden mutation.
+To put this complication into context, however, the risk of thromboembolism associated with OC use is two to six times lower than the risk of thromboembolism associated with pregnancy.
+A healthy diet provides (1) sufficient energy, in the form of carbohydrates, fats, and proteins, for the body’s daily metabolic needs; (2) essential (as well as nonessential) amino acids and fatty acids, used as building blocks for synthesis of structural and functional proteins and lipids; and (3) vitamins and minerals, which function as co-enzymes or hormones in vital metabolic pathways or, as in the case of calcium and phosphate, as important structural components.
+In primary malnutrition, one or all of these components are missing from the diet.
+By contrast, in secondary, or conditional, malnutrition, the dietary intake of nutrients is adequate, and malnutrition results from nutrient malabsorption, impaired use or storage, excess losses, or increased requirements.
+The causes of secondary malnutrition can be grouped into three general but overlapping categories: GI diseases, chronic wasting diseases, and acute critical illness.
+Malnutrition is widespread and may be gross or subtle.
+Some common causes of dietary insufficiencies are listed here.
+Poverty.
+Homeless people, elderly persons, and children of the poor often suffer from severe malnutrition as well as trace nutrient deficiencies.
+In poor countries, poverty, together with droughts, crop failure, and livestock deaths, creates the setting for malnourishment of children and adults.
+Ignorance.
+Even the affluent may fail to recognize that infants, adolescents, and pregnant women have increased nutritional needs.
+Ignorance about the nutritional content of various foods also contributes to malnutrition, as follows: (1) iron deficiency often develops in infants exclusively fed artificial milk diets; (2) polished rice used as the mainstay of a diet may lack adequate amounts of thiamine; and (3) iodine often is lacking in food and water in regions removed from the oceans, unless supplementation is provided.
+Chronic alcoholism.
+Alcoholic persons may sometimes suffer from malnutrition but are more frequently lacking in several vitamins, especially thiamine, pyridoxine, folate, and vitamin A, as a result of dietary deficiency, defective GI absorption, abnormal nutrient utilization and storage, increased metabolic needs, and an increased rate of loss.
+Leptin (discussed later under “Obesity”) production is low, which may stimulate the hypothalamic-pituitary-adrenal axis to produce the high levels of cortisol that contribute to lipolysis.
+In addition, effects on the endocrine system are prominent.
+Amenorrhea, resulting from decreased secretion of gonadotropin-releasing hormone (and consequent decreased secretion of luteinizing and follicle-stimulating hormones), is so common that its presence is almost a diagnostic feature.
+Other common findings, related to decreased thyroid hormone release, include cold intolerance, bradycardia, constipation, and changes in the skin and hair.
+In addition, dehydration and electrolyte abnormalities are frequent findings.
+Body hair may be increased but usually is fine and pale (lanugo).
+Bone density is decreased, most likely because of low estrogen levels, which mimics the postmenopausal acceleration of osteoporosis.
+It should be noted, however, that any reduction in the level of serum calcium is rapidly corrected by excess secretion of parathyroid hormone.
+Hence tetany is quite uncommon.
+Our attention here is focused on the function of vitamin D in the regulation of serum calcium levels.
+Metabolism.
+Conversion of 25-OH-D to 1,25-dihydroxyvitamin D [1,25-(OH)2-D] (biologically the most active form of vitamin D) by α1-hydroxylase in the kidney
+
+Renal production of 1,25-(OH)2-D is regulated by three mechanisms:
+
+Hypocalcemia stimulates secretion of parathyroid hormone (PTH), which in turn augments the conversion of 25-OH-D to 1,25-(OH)2-D by activating α1-hydroxylase.
+Hypophosphatemia directly activates α1-hydroxylase, thereby increasing the formation of 1,25(OH)2-D.
+In a feedback loop, increased levels of 1,25-(OH)2-D downregulate the synthesis of this metabolite by inhibiting the action of α1-hydroxylase (decreases in 1,25(OH)2-D have the opposite effect).
+Functions.
+Like retinoids and steroid hormones, 1,25(OH)2-D acts by binding to a high-affinity nuclear receptor that in turn binds to regulatory DNA sequences, thereby inducing transcription of specific target genes.
+The receptors for 1,25-(OH)2-D are present in most nucleated cells of the body, and they transduce signals that result in various biologic activities, beyond those involved in calcium and phosphorus homeostasis.
+8.20 (A)NormalvitaminDmetabolism.(B)VitaminDdeficiency.Thereisinadequatesubstratefortherenalhydroxylase(1),yieldingadeficiencyof1,25-(OH)2D(2),anddeficientabsorptionofcalciumandphosphorusfromthegut(3),withconsequentdepressedserumlevelsofboth(4).Thehypocalcemiaactivatestheparathyroidglands(5),causingmobilizationofcalciumandphosphorusfrombone(6a).Simultaneously,parathyroidhormone(PTH)induceswastingofphosphateintheurine(6b) andcalciumretention.Consequently,theserumlevelsofcalciumarenormalornearlynormal,butthephosphateislow;hence,mineralizationisimpaired(7).
+Anorexianervosaisself-inducedstarvation;itischaracterizedbyamenorrheaandmultiplemanifestationsoflowthyroidhormonelevels.Bulimiaisaconditioninwhichfoodbingesalternatewithinducedvomiting.
+VitaminsAandDarefat-solublevitaminswithawiderangeofactivities.VitaminCandmembersofthevitaminBfamilyarewater-soluble(
+
+Table8.9 listsvitaminfunctionsanddeficiencysyndromes).
+Peptide YY, which is released postprandially by endocrine cells in the ileum and colon, is a satiety signal.
+POMC/CART neurons activate efferent neurons that enhance energy expenditure and weight loss through the production of molecules such as α-melanocyte stimulating hormone (MSH) that reduce food intake (anorexigenic effect).
+MSH signals through melanocortin receptor (MC4R).
+Discussed next are two important components of the afferent system that regulate appetite and satiety: leptin and gut hormones, and adiponectin that regulates fat consumption.
+http://ebooksmedicine.net
+
+Leptin is secreted by fat cells, and its output is regulated by the adequacy of fat stores.
+BMI and body fat stores are directly related to leptin secretion.
+With abundant adipose tissue, leptin secretion is stimulated, and the hormone crosses the blood–brain barrier and travels to the hypothalamus, where it reduces food intake by stimulating POMC/ CART neurons and inhibiting NPY/AgRP neurons.
+The opposite sequence of events occurs when there are inadequate stores of body fat: Leptin secretion is diminished and food intake is increased.
+In persons of stable weight, the activities of these pathways are balanced.
+Leptin also increases energy expenditure by stimulating physical activity, energy expenditure, and thermogenesis, and these may be the most important catabolic effects mediated by leptin through the hypothalamus.
+Although the effects of leptin on food intake and energy expenditure can be readily demonstrated in nonobese mice and humans, the anorexigenic response of leptin is blunted in states of obesity despite high levels of circulating leptin.
+Such leptin resistance in obese mice can be bypassed by intraventricular injection of leptin.
+In keeping with this observation, injections of leptin in obese humans fail to affect food intake and energy expenditure, dashing initial enthusiasm of leptin therapy for obesity.
+In rodents and humans, loss-of-function mutations affecting components of the leptin pathway give rise to massive obesity.
+Mice with mutations that disable the leptin gene or its receptor fail to sense the adequacy of fat stores, so they behave as if they are undernourished, eating ravenously.
+As in mice, mutations of the leptin gene or receptor in humans, although rare, may cause massive obesity.
+More common are mutations in the melanocortin receptor-4 gene (MC4R), found in 4% to 5% of patients with massive obesity.
+In addition to leptin and adiponectin, adipose tissue produces other mediators, such as cytokines, chemokines, and steroid hormones, which allow adipose tissue to function as a link between lipid metabolism, nutrition, and inflammatory responses.
+The total number of adipocytes is established by the time of adolescence and is higher in people who were obese as children, providing another reason for concern about childhood obesity.
+Although in adults approximately 10% of adipocytes turn over annually, the number of adipocytes remains constant, regardless of individual body mass.
+Diets fail in part because the loss of fat from adipocytes causes leptin levels to fall, stimulating the appetite and diminishing energy expenditure.
+Gut hormones are rapidly acting initiators and terminators of volitional eating.
+Prototypical examples are ghrelin and peptide YY (PYY).
+PYY is secreted from endocrine cells in the ileum and colon in response to the consumption of food.
+It decreases appetite and augments a sense of fullness (satiety).
+Obesity has effects on steroid hormones that regulate cell growth and differentiation in the breast, uterus, and other tissues.
+Specifically, obesity increases the synthesis of estrogen from androgen precursors, increases androgen synthesis in ovaries and adrenals, and enhances estrogen availability in obese persons by inhibiting the production of sex-hormone–binding globulin (SHBG) in the liver.
+[A review of cancer risks associated with smokeless tobacco worldwide.]
+
+Casals-Casas C, Desvergne B: Endocrine disruptors: from endocrine to metabolic disruption, Annu Rev Phys 73:135, 2011.
+[An update discussing the scope and possible consequences of human exposure to this class of chemical.]
+
+Global Burden of Disease Study 2010: Lancet, epublished December 13, 2012.
+[An entire issue of this journal devoted to a detailed summary of the latest global disease data from the GBD project.]
+
+Graham C, Mullen A, Whelan K: Obesity and gastrointestinal microbiota: a review of associations and mechanisms, Nutr Rev 73:376, 2016.
+[A review of the emerging data on the role of the microbiome in obesity.]
+
+Gregor MF, Hotamisligil GS: Inflammatory mechanisms in obesity, Annu Rev Immunol 29:445, 2011.
+[A paper showing that children who have undergone CT scans have a 24% increased risk of cancer, adding to accruing evidence that CT scans increase the risk of secondary cancers in children and adolescents.]
+
+Manson JE, Hsia J, Johnson KC, et al: Estrogen plus progestin and the risk of coronary heart disease, N Engl J Med 349:523, 2003.
+[A landmark study from the Women’s Health Initiative.]
+
+Nigro E, Scudiero O, Monaco ML, et al: New insights into adiponectin role in obesity and obesity-related diseases, Biomed Res Int 2014:658913, 2014.
+doi: 10.1155/2014/658913.
+Epub July 7, 2014.
+[Role of adiponectin in fat utilization and other systemic effects.]
+
+Pope CA, Ezzati M, Dockery DW: Fine-particulate air pollution and life expectancy in the United States, N Engl J Med 360:376, 2009.
+[A http://ebooksmedicine.net paper correlating increases in life expectancy in major U.S.
+[A paper documenting the decrease in breast cancer that followed its linkage to menopausal hormone therapy.]
+
+Rice KM, Walker EM Jr, Wu M, et al: Environmental mercury and its toxic effects, J Prev Med Public Health 47:74, 2014.
+[Mercury toxicity review.]
+
+Roberts DL, Dive C, Renehan AG: Biological mechanisms linking obesity and cancer risk: new perspectives, Annu Rev Med 61:301, 2010.
+[A discussion of the possible interactions between obesity and cancer.]
+
+Seitz HK, Stickel F: Molecular mechanisms of alcohol-mediated carcinogenesis, Nat Rev Cancer 7:599, 2007.
+[A review of the multifactorial effects of alcohol that may contribute to cancer development.]
+
+Tang X-H, Gudas LJ: Retinoids, retinoic acid receptors, and cancer, Annu Rev Pathol 6:345, 2011.
+[A review of the role of retinoids in cancer, with a focus on solid tumors.] van der Klaauw AA, Farooqi IS: The hunger genes: pathways to obesity, Cell 161:119, 2015.
+Such disorders include the following: • Gene defects in enzymes involved in aldosterone metabolism (e.g., aldosterone synthase, 11β-hydroxylase, 17α
+
+Table 10.2 Types and Causes of Hypertension (Systolic and Diastolic)
+
+Adrenocorticalhyperfunction(Cushingsyndrome,primaryaldosteronism,congenitaladrenalhyperplasia,licoriceingestion)
+
+Exogenoushormones(glucocorticoids,estrogen[includingpregnancy-inducedandoralcontraceptives],sympathomimeticsandtyraminecontainingfoods,monoamineoxidaseinhibitors)
+
+PsychogenicIncreasedintracranialpressureSleepapneaAcutestress,includingsurgery hydroxylase), leading to increased aldosterone secretion, increased salt and water resorption, and plasma volume expansion • Mutations in proteins that affect sodium resorption (as in Liddle syndrome, which is caused by mutations that prevent the normal degradation of the ENaC sodium channel, leading to increased distal tubular resorption of sodium)
+
+Although the specific triggers are unknown, it appears that both altered renal sodium handling and increased vascular resistance contribute to essential hypertension.
+Hypertensionoccasionallyiscausedbysingle-genedisordersorissecondarytodiseasesoftherenalarteries,kidneys,adrenalglands,orotherendocrineorgans.
+Although a salutary effect of estrogen has long been proposed to explain this gender difference, clinical trials have shown no benefit of hormonal therapy for prevention of vascular disease.
+Indeed, estrogen replacement after 65 years of age appears to actually increase cardiovascular risk.
+In addition to atherosclerosis, gender also influences other factors that can affect outcome in patients with IHD, such as hemostasis, infarct healing, and myocardial remodeling.
+Hyperlipidemia—and, more specifically, hypercholesterolemia—is a major risk factor for development of atherosclerosis and is sufficient to induce lesions in the absence of other risk factors.
+The main cholesterol component associated with increased risk is low-density lipoprotein (LDL) cholesterol (“bad cholesterol”); LDL distributes cholesterol to peripheral tissues.
+This typically occurs during or after the third trimester, and may be related to hormone-induced vascular remodeling and the hemodynamic stresses of the perinatal period.
+Dissection is unusual in the presence of substantial atherosclerosis or other causes of medial scarring, presumably because the medial fibrosis inhibits propagation of the dissecting hematoma (see
+
+Fig.
+10.20
+
+Hypertension is the major risk factor for aortic dissection.
+Aortas in hypertensive patients show narrowing of the vasa vasorum associated with degenerative changes in ECM and variable loss of medial SMCs, suggesting that diminished flow through the vasa vasorum is contributory.
+Spider telangiectasias commonly occur on the face, neck, or upper chest and most frequently are associated with hyperestrogenic states (e.g., in pregnant women or patients with cirrhosis).
+Hereditary hemorrhagic telangiectasia (Osler-Weber-Rendu disease) is an autosomal dominant disorder caused by mutations in genes that encode components of the TGF-β signaling pathway in ECs.
+However, menopause—with declining estrogen production—is associated with exacerbation of coronary artery disease, and IHD is the most common cause of death in older adult women.
+The vast majority of MIs are caused by acute thrombosis within coronary arteries (
+
+Fig.
+11.7 ).
+Rather, hypercoagulable states are the usual precursor to NBTE; such conditions include chronic disseminated intravascular coagulation, hyperestrogenic states, and those associated with underlying malignancy, particularly mucinous adenocarcinomas.
+This last association probably relates to the procoagulant effect of circulating mucin and/or tissue factor elaborated by these tumors.
+Endocardial trauma, such as from an indwelling catheter, also is a well-recognized predisposing condition.
+Antiangiogenic cleavage products of the hormone prolactin (which rises late in pregnancy) and placental-derived antagonists to the VEGF have been implicated.
+Fortunately, approximately one half of these patients spontaneously recover normal function.
+With the exception of anemia caused by chronic renal failure or chronic inflammation (described
+
+Table 12.1 Classification of Anemia According to Underlying Mechanism
+
+Acute:traumaChronic:gastrointestinaltractlesions,gynecologicdisturbances
+
+MembraneabnormalitiesMembraneskeletonproteins:spherocytosis,elliptocytosisMembranelipids:abetalipoproteinemia
+
+EnzymedeficienciesEnzymesofhexosemonophosphateshunt:glucose-6-phosphatedehydrogenase,glutathionesynthetaseGlycolyticenzymes:pyruvatekinase,hexokinaseDisordersofhemoglobinsynthesisStructurallyabnormalglobinsynthesis(hemoglobinopathies):sicklecellanemia,unstablehemoglobinsDeficientglobinsynthesis:thalassemiasyndromes
+
+Membranedefect:paroxysmalnocturnalhemoglobinuria
+
+Antibody-mediatedIsohemagglutinins:transfusionreactions,immunehydrops(Rhdiseaseofthenewborn)Autoantibodies:idiopathic(primary),drug-associated,systemiclupuserythematosusMechanicaltraumatoredcellsMicroangiopathichemolyticanemias:thromboticthrombocytopenicpurpura,disseminatedintravascularcoagulationDefectivecardiacvalvesInfections:malaria
+
+Disturbedproliferationanddifferentiationofstemcells:aplasticanemia,pureredcellaplasia
+
+DisturbedproliferationandmaturationoferythroblastsDefectiveDNAsynthesis:deficiencyorimpaireduseofvitaminB12andfolicacid(megaloblasticanemias)Anemiaofrenalfailure(erythropoietindeficiency)Anemiaofchronicdisease(ironsequestration,relativeerythropoietindeficiency)AnemiaofendocrinedisordersDefectivehemoglobinsynthesis
+
+Deficienthemesynthesis:irondeficiency,sideroblasticanemiasDeficientglobinsynthesis:thalassemiasMarrowreplacement:primaryhematopoieticneoplasms(acuteleukemia,myelodysplasticsyndromes)Marrowinfiltration(myelophthisicanemia):metastaticneoplasms,granulomatousdisease later), the decrease in tissue oxygen tension that accompanies anemia triggers increased production of the growth factor erythropoietin from specialized cells in the kidney.
+Anemia that stems from ineffective hematopoiesis (the premature death of marrow erythroid progenitors) is associated with inappropriate increases in iron absorption from the gut, which can lead to iron overload (secondary hemochromatosis) with consequent damage to endocrine organs and the heart.
+Microcytic(irondeficiency,thalassemia)
+
+Normocyticbutwithabnormalshapes(hereditaryspherocytosis,sicklecelldisease)
+
+Acute: shortnessofbreath,organfailure,shock
+
+Pallor,fatigue,lassitude
+
+Withhemolysis:jaundiceandgallstones
+
+Withineffectiveerythropoiesis:ironoverload,heartandendocrinefailure
+
+Ifsevereandcongenital:growthretardation,bonedeformitiesduetoreactivemarrowhyperplasia
+
+ANEMIAOFBLOODLOSS:HEMORRHAGE
+
+Anemia of blood loss can be divided into anemia caused by acute bleeding (hemorrhage) and anemia caused by chronic blood loss (described later).
+The influences that predispose to venous thrombosis in the legs are discussed in Chapter 4, but the following risk factors are paramount: (1) prolonged bed rest (particularly with immobilization of the legs); (2) surgery, especially orthopedic surgery on the knee or hip; (3) severe trauma (including burns or multiple fractures); (4) congestive heart failure; (5) in women, the period around parturition or the use of oral contraception pills with high estrogen content; http://ebooksmedicine.net (6) disseminated cancer; and (7) primary disorders of hypercoagulability (e.g., factor V Leiden) (Chapter 4).
+Riskfactorsincludeprolongedbedrest,kneeorhipsurgery,severetrauma,congestiveheartfailure,useoforalcontraceptives(especiallythosewithhighestrogencontent),disseminatedcancer,andgeneticcausesofhypercoagulability.
+The four major histologic types of carcinomas of the lung are adenocarcinoma, squamous cell carcinoma, small cell carcinoma (a subtype of neuroendocrine carcinoma), and large cell carcinoma (
+
+Table 13.6 ).
+In some cases, there is a combination of histologic patterns (e.g., small cell carcinoma and adenocarcinoma).
+Squamous cell and small cell carcinomas have the strongest association with smoking, but there is also an association with adenocarcinoma.
+Until recently, carcinomas of the lung were classified into two broad groups: small cell lung cancer (SCLC) and non–small cell lung cancer (NSCLC), the latter including adenocarcinoma, squamous and large cell carcinoma, and large cell neuroendocrine carcinomas.
+This classification has been recently replaced by a 2015 World Health Organization classification (a simplified version of which is shown in Table 13.6).
+The reason for this historic division is that virtually all SCLCs have metastasized by the time of diagnosis.
+Therefore, they are best treated with systemic chemotherapy, with or without radiation therapy.
+By contrast, NSCLCs are more likely to be resectable and usually respond poorly to conventional chemotherapy.
+However, therapies are now available that target specific oncoproteins that are found in a subset of NSCLC, mainly adenocarcinomas but also squamous cell carcinomas.
+Thus, if adequate tissue is available, NSCLC is subjected to molecular analysis to determine if targeted therapy is warranted.
+In addition, new immunotherapy approaches (checkpoint blockade, discussed in Chapter 6) are now approved for a subset of NSCLC and are being tested in SCLC.
+Large cell carcinomas areundifferentiatedmalignantepithelialtumorsthatlackthecytologicfeaturesofneuroendocrinecarcinomaandshownoevidenceofglandularorsquamousdifferentiation.Thecellstypicallyhavelargenuclei,prominentnucleoli,andmoderateamountsofcytoplasm.
+Small cell lung carcinomas (SCLCs)generallyappearaspalegray,centrally located masses thatextendintothelungparenchyma.Thesecancersarecomposedofrelativelysmalltumorcellswitharoundtofusiformshape,scantcytoplasm,andfinelygranularchromatinwithasaltandpepperappearance.Numerousmitoticfiguresarepresent(
+
+Fig.13.46 ).Necrosisisinvariablypresentandmaybeextensive.Thetumorcellsarefragileandoftenshowfragmentationand“crushartifact”insmallbiopsyspecimens.Anotherfeature,bestappreciatedincytologicspecimens,isnuclearmoldingresultingfromcloseappositionoftumorcellsthathavescantcytoplasm.Thesetumorsexpressavarietyofneuroendocrinemarkers( http://ebooksmedicine.net
+
+Fig.
+13.7 )andmaysecreteahostofpolypeptidehormonesthatmayresultinparaneoplasticsyndromes(seelater).Bythetimeofdiagnosis,mostwillhavemetastasizedtohilarandmediastinallymphnodes.Inthe2015WHOClassification,SCLCisgroupedtogetherwithlargecellneuroendocrinecarcinoma,anotherveryaggressivetumorthatexhibitsneuroendocrinemorphologyandexpressesneuroendocrinemarkers(synaptophysin,chromogranin,andCD56).Mixed patterns (e.g.,adenosquamouscarcinoma,mixedadenocarcinoma,smallcellcarcinoma)areseenin10%orlessoflungcarcinomas.
+These include hypercalcemia caused by secretion of a parathyroid hormone–related peptide; (2) Cushing syndrome (from increased production of adrenocorticotropic hormone); syndrome of inappropriate secretion of anti-diuretic hormone; (4) neuromuscular syndromes, including a myasthenic syndrome, peripheral neuropathy, and polymyositis; clubbing of the fingers and hypertrophic pulmonary osteoarthropathy; and (6) coagulation abnormalities, including migratory thrombophlebitis, nonbacterial endocarditis, and disseminated intravascular coagulation.
+They are best thought of a low-grade neuroendocrine carcinomas and are subclassified as typical or atypical; both are often resectable and curable.
+They occasionally occur as part of the multiple endocrine neoplasia syndrome (Chapter 20).
+Evenpenetratinglesionspushintothelungsubstancealongabroadfrontandarewelldemarcated.Peripheralcarcinoidsarelesscommon.Although5%to15%ofcarcinoidshavemetastasizedtothehilarnodesatpresentation,distantmetastasesarerare.Histologically,typical carcinoids, liketheircounterpartsintheintestinaltract,arecomposedofnestsofuniformcellsthathaveregularroundnucleiwith“salt-and-pepper”chromatin,absentorraremitosesandlittlepleomorphism(see
+
+Fig.13.47B ).Atypical carcinoid tumorsdisplayahighermitoticrateandsmallfociofnecrosis.Thesetumorshaveahigherincidenceoflymphnodeanddistantmetastasisthantypicalcarcinoids.Unliketypicalcarcinoids,theatypicaltumorshaveTP53 mutationsin20%to40%ofcases.Typicalcarcinoid,atypicalcarcinoid,andlargecellneuroendocrineandsmallcellcarcinomacanbeviewedasacontinuumofincreasinghistologicaggressivenessandmalignantpotentialwithinthespectrumofpulmonaryneuroendocrineneoplasms.
+Fig.
+[An updated classification of interstitial lung diseases, which is used widely by clinicians, radiologists, and pathologists.] http://ebooksmedicine.net studentconsult.com
+
+Mechanisms of Glomerular Injury and ChronicKidneyDisease
+
+Neoplasms of the Kidney
+
+The kidney is a structurally complex organ that has evolved to carry out a number of important functions: excretion of the waste products of metabolism, regulation of body water and salt, maintenance of acid balance, and secretion of a variety of hormones and prostaglandins.
+Uremia is characterized not only by failure of renal excretory function but also by a host of metabolic and endocrine alterations incident to renal damage.
+Uncommonly, these tumors produce other hormone-like substances, resulting in hypercalcemia, hypertension, Cushing syndrome, or feminization or masculinization.
+These, as noted in Chapter 6, are paraneoplastic syndromes.
+In some patients, the primary tumor remains silent and is discovered only after metastases produce symptoms.
+The antral glands are similar but also contain endocrine cells, such as G cells, that release gastrin to stimulate luminal acid secretion by parietal cells within the gastric fundus and body.
+The well-developed glands of the body and fundus also contain chief cells that produce and secrete digestive enzymes such as pepsin.
+Gastritis results from mucosal injury.
+When neutrophils are present, the lesion is referred to as acute gastritis.
+When cell injury and regeneration are present but inflammatory cells are rare or absent, the term gastropathy is applied.
+Neuroendocrine tumors, also referred to as carcinoid tumors, arise from neuroendocrine organs (e.g., the endocrine pancreas) and neuroendocrine-differentiated gastrointestinal epithelia (e.g., G cells).
+Gastric neuroendocrine tumors may be associated with endocrine cell hyperplasia, chronic atrophic gastritis, and Zollinger-Ellison syndrome.
+These tumors were called “carcinoid” because they are slower growing than carcinomas.
+The most current WHO classification describes these as low-or intermediate-grade neuroendocrine tumors.
+High-grade neuroendocrine tumors, termed neuroendocrine carcinoma, resemble small cell carcinoma of the lung (Chapter 13) and, in the gastrointestinal tract, are most common in the jejunum.
+http://ebooksmedicine.net
+
+Fig.
+15.17 Gastrointestinalcarcinoidtumor(neuroendocrinetumor).(A)Carcinoidtumorsoftenformasubmucosalnodulecomposedoftumorcellsembeddedindensefibroustissue.(B)Highmagnificationshowstheblandcytologythattypifiesneuroendocrinetumors.Thechromatintexture,withfineandcoarseclumps,frequentlyassumesa“salt-and-pepper”pattern.Despitetheirinnocuousappearance,tumorscanbeaggressive.
+Fig.15.17A ).Thetumorsareyellowortaninappearanceandelicitanintensedesmoplasticreactionthatmaycausekinkingofthebowelandobstruction.Onhistologicexamination,neuroendocrinetumorsarecomposedofislands,trabeculae,strands,glands,orsheetsofuniformcellswithscant,pinkgranularcytoplasmandaround-to-ovalstipplednucleus(
+
+Fig.15.17B
+
+The peak incidence of neuroendocrine tumors is in the sixth decade, but they may appear at any age.
+Symptoms are determined by the hormones produced.
+The most important prognostic factor for gastrointestinal neuroendocrine tumors is location: • Foregut neuroendocrine (carcinoid) tumors found within the stomach, duodenum proximal to the ligament of Treitz, and esophagus, rarely metastasize and are generally cured by resection.
+Rare duodenal gastrin-producing neuroendocrine tumors, also termed gastrinomas, may present with symptoms related to increased acid production, including pain and/or bleeding from gastroduodenal ulcers, refractory gastroesophageal reflux, and diarrhea due to inactivation of pancreatic enzymes by excessive gastric acid.
+Midgut neuroendocrine (carcinoid) tumors arise in the jejunum and ileum, are often multiple and tend to be aggressive.
+In these tumors, depth of local invasion, size, and the presence of necrosis and mitoses are associated with poor outcome.
+Hindgut neuroendocrine (carcinoid) tumors arising in the appendix and colorectum are typically discovered incidentally.
+Those in the appendix occur at any age and are almost uniformly pursue a benign course.
+Rectal tumors tend to produce polypeptide hormones and may manifest with abdominal pain and weight loss.
+Because they are usually discovered when small, metastasis of rectal neuroendocrine tumors is uncommon.
+Low-orintermediate-gradeneuroendocrine (carcinoid) tumors arisefromthediffusecomponentsoftheendocrinesystemandaremostcommoninthegastrointestinaltract,particularlythesmallintestine.Tumorsofthesmallintestinetendtobemostaggressive,whilethoseoftheappendixarealmostalwaysbenign.
+A variety of endocrine and skin disturbances may also occur.
+Among malignant small-intestinal tumors, adenocarcinomas and carcinoid (neuroendocrine) tumors have roughly equal rates of occurrence, followed by lymphomas and sarcomas.
+The most common tumor of the appendix is the carcinoid, or well-differentiated neuroendocrine tumor.
+It usually is discovered incidentally at the time of surgery or on examination of a resected appendix.
+This neoplasm most frequently involves the distal tip of the appendix, where it produces a solid bulbous swelling up to 2 to 3 cm in diameter.
+Although intramural and transmural extension may be evident, nodal metastases are very infrequent, and distant spread is exceptionally rare.
+Conventional adenomas or non–mucin-producing adenocarcinomas also occur in the appendix and may cause obstruction and enlargement that mimics the changes of acute appendicitis.
+Mucocele, a dilated appendix filled with mucin, may simply stem from an obstructed appendix containing inspissated mucin or may be a consequence of mucinous cystadenoma or mucinous cystadenocarcinoma.
+In the latter instance invasion through the appendiceal wall can lead to intraperitoneal seeding and spread.
+In women, the resulting peritoneal implants may be mistaken for mucinous ovarian tumors.
+In the most advanced cases, the abdomen fills with tenacious, semisolid mucin, a condition called pseudomyxoma peritonei.
+Themostcommontumoroftheappendix,thecarcinoid, orwell-differentiated neuroendocrine tumor, ismostoftendiscoveredincidentallyandisalmostalwaysbenign
+
+Theclinicalpresentationofappendicealadenocarcinomacanbeindistinguishablefromthatofacuteappendicitis,althoughtheformertendstopresentinolderpatients.
+Hennessey PT, Westra WH, Califano JA: Human papillomavirus and head and neck squamous cell carcinoma: recent evidence and clinical implications, J Dent Res 88:300, 2009.
+[A discussion of head and neck cancers associated with HPV.]
+
+Leemans CR, Braakhuis BJ, Brakenhoff RH: The molecular biology of head and neck cancer, Nat Rev Cancer 11:9, 2011.
+[A discussion of the molecular biology of head and neck cancer.]
+
+Leivo I: Insights into a complex group of neoplastic disease: advances in histopathologic classification and molecular pathology of salivary gland cancer, Acta Oncol 45:662, 2006.
+[A good review of the histologic spectrum of salivary gland tumors.]
+
+Abonia JP, Rothenberg ME: Eosinophilic esophagitis: rapidly advancing insights, Annu Rev Med 63:421–434, 2012.
+[A comprehensive review of eosinophilic esophagitis.]
+
+Boeckxstaens GE, Zaninotto G, Richter JE: Achalasia, Lancet 383:83–93, 2014.
+[A clinically focused discussion of achalasia.]
+
+Clave P, Shaker R: Dysphagia: current reality and scope of the problem, Nat Rev Gastroenterol Hepatol 12:259–270, 2015.
+[A brief review of dysphagia management.]
+
+McDonald SAC, Graham TA, Lavery DL, et al: The Barrett’s gland in phenotype space, Cell Mol Gastroenterol Hepatol 1:41–54, 2015.
+[A detailed diiscussion of Barrett esophagus and metaplasia.]
+
+Spechler SJ, Souza RF: Barrett’s esophagus, N Engl J Med 371:836–845, 2014.
+[A clinically oriented review of Barrett esophagus.]
+
+Lin JT: Screening of gastric cancer: who, when, and how, Clin Gastroenterol Hepatol 12:135–138, 2014.
+[A discussion of gastric cancer screening indications and efficacy.]
+
+Shaib YH, Rugge M, Graham DY, et al: Management of gastric polyps: an endoscopy-based approach, Clin Gastroenterol Hepatol 11:1374– 1384, 2013.
+[A discussion of gastric polyps and their management.]
+
+Wroblewski LE, Peek RM Jr: Helicobacter pylori in gastric carcinogenesis: mechanisms, Gastroenterol Clin North Am 42:285–298, 2013.
+[A comprehensive review of gastritis-associated gastric cancer.]
+
+Schappi MG, Staiano A, Milla PJ, et al: A practical guide for the diagnosis of primary enteric nervous system disorders, J Pediatr Gastroenterol Nutr 57:677–686, 2013.
+[Clinically oriented approach to the acute abdomen.]
+
+Deschamps L, Couvelard A: Endocrine tumors of the appendix: a pathologic review, Arch Pathol Lab Med 134:871, 2010.
+Hyperestrogenemia due to impaired estrogen metabolism in male patients with chronic liver failure can give rise to palmar erythema (a reflection of local vasodilatation) and spider angiomas of the skin.
+Such male hyperestrogenemia also leads to hypogonadism and gynecomastia.
+Hypogonadism also may occur in women from disruption of hypothalamic-pituitary axis functioning.
+Hemochromatosis is caused by excessive absoprtion of iron, which is primarily deposited in parenchymal organs such as the liver and pancreas, as well as in the heart, joints, and endocrine organs.
+It results most commonly from an inherited disorder, hereditary hemochromatosis.
+When iron accumulation occurs as a consequence of parenteral administration of iron, usually in the form of transfusions, it is called acquired hemochromatosis.
+Secondary iron overload also can complicate diseases that are associated with persistent ineffective erythropoiesis, particularly thalassemia and myelodysplastic syndromes (Chapter 12).
+As discussed in Chapter 12, the total body iron pool ranges from 2 to 6 gm in normal adults; about 0.5 gm is stored in hepatocytes.
+As discussed in Chapter 12, hepcidin is a circulating peptide hormone that acts as a key negative regulator of intestinal iron uptake.
+Diverse mutations in several genes have been described in hereditary hemochromatosis, all of which lower hepcidin levels or diminish hepcidin function.
+Sex hormone exposure (e.g., oral contraceptive pills, anabolic steroids) markedly increases the frequency of all types of hepatic adenoma, and cessation of exposure to sex hormones often—but not always—leads to tumor regression, clearly linking sex hormones to the growth and survival of tumor cells in some cases.
+In the United States, less than 5% to 6% of the population younger than 40 years of age has stones, in contrast with 25% to 30% of those older than http://ebooksmedicine.net
+
+Table 16.6 Risk Factors for Gallstones
+
+Demography:NorthernEuropeans,NorthandSouthAmericans,Native
+
+Americans,MexicanAmericansAdvancingageFemalesexhormones
+
+Demography:AsianmorethanWestern,ruralmorethanurbanChronichemolysis(e.g.,sicklecellanemia,hereditaryspherocytosis)BiliaryinfectionGastrointestinaldisorders:ilealdisease(e.g.,Crohndisease),ileal resectionorbypass,cysticfibrosiswithpancreaticinsufficiency 80 years of age.
+The prevalence in women of all ages is about twice as high as in men.
+Ethnic and geographic.
+Cholesterol gallstone prevalence approaches 50% to 75% in certain Native American populations (Pima, Hopi, and Navajo), whereas pigment stones are rare.
+The high prevalence in these populations seems to be related to biliary cholesterol hypersecretion.
+Heredity.
+Estrogens increase hepatic cholesterol uptake and synthesis, leading to excess biliary secretion of cholesterol.
+These effects explain the increased risk for gallstone disease with oral contraceptive use and with pregnancy.
+Obesity, rapid weight loss, and treatment with the hypocholesterolemic agent clofibrate also are strongly associated with increased biliary cholesterol secretion and risk for gallstone disease.
+Acquired disorders.
+Riskfactorsforthedevelopmentofcholesterolstonesareadvancingage,femalegender,estrogenuse,obesity,andheredity.
+Cholecystitisalmostalwaysoccursinassociationwithcholelithiasis,althoughinabout10%ofcasesitoccursintheabsenceofgallstones.
+Acutecalculouscholecystitisisthemostcommonreasonforemergencycholecystectomy.
+The islets of Langerhans scattered in the pancreas serve critical endocrine functions, and the exocrine portion that makes up the bulk of this organ is a major source of enzymes that are essential for digestion.
+The endocrine portion constitutes only 1% to 2% of the pancreas and is composed of about 1 million cell clusters, the islets of Langerhans; these cells secrete insulin, glucagon, and somatostatin.
+The most significant disorders of the endocrine pancreas are diabetes mellitus and neoplasms; these are discussed in detail in Chapter 20 and are not discussed further here.
+Approximately 2% of pancreatic neuroendocrine tumors (Chapter 20) arise in ectopic pancreatic tissue.
+These include the following:
+
+Non–gallstone-related obstruction of the pancreatic ducts (e.g., due to pancreatic cancer or other periampullary neoplasms, pancreas divisum, biliary “sludge,” or parasites, particularly Ascaris lumbricoides and Clonorchis sinensis)
+
+Medications including anti-convulsants, cancer chemotherapeutic agents, thiazide diuretics, estrogens, and more than 85 others in clinical use
+
+Infections with mumps virus or coxsackievirus, which can directly infect pancreatic exocrine cells
+
+Metabolic disorders, including hypertriglyceridemia, hyperparathyroidism, and other hypercalcemic states http://ebooksmedicine.net
+
+Table 17.1 Etiologic Factors in Acute Pancreatitis
+
+HyperlipoproteinemiaHypercalcemiaDrugs(e.g.,azathioprine) *MostcommoncausesintheUnitedStates.
+Exocrine insufficiency typically predates endocrine dysfunction, and patients with severe loss of islets can develop diabetes mellitus (Chapter 20).
+In other patients, severe chronic pain may dominate the clinical picture.
+Atrophic changes similar to those in cryptorchid testes may be caused by other insults, including chronic ischemia, trauma, irradiation, and anti-neoplastic chemotherapy, as well as conditions associated with chronically elevated estrogen levels (e.g., cirrhosis).
+Dihydrotestosterone (DHT), the ultimate mediator of prostatic growth, is synthesized in the prostate from circulating testosterone by the action of the enzyme 5α-reductase, type 2.
+Although testosterone can also bind to androgen receptors and stimulate growth, DHT is 10 times more potent.
+Initial treatment is pharmacologic, using targeted therapeutic agents that inhibit the formation of DHT from testosterone (such as 5-alpha reductase inhibitors) or that relax prostatic smooth muscle by blocking α1-adrenergic receptors.
+Various surgical techniques are reserved for severely symptomatic cases that are recalcitrant to medical therapy.
+BPHischaracterizedbyproliferationofbenignstromalandglandularelements.DHT,anandrogenderivedfromtestosterone,isthemajorhormonalstimulusforproliferation.
+BPHoriginatesintheperiurethraltransitionzone.Thehyper-plasticnodulesexhibitvariableproportionsofstromaandglands.Hyperplasticglandsarelinedbytwocelllayers,aninnercolumnarlayerandanouterlayercomposedofflattenedbasalcells.
+Advanced metastatic carcinoma is treated by androgen deprivation, either by orchiectomy or by administration of synthetic agonists of luteinizing hormone–releasing hormone (LHRH).
+The most common cervical carcinomas are squamous cell carcinomas (75%), followed by adenocarcinomas and mixed adenosquamous carcinomas (20%) and small cell neuroendocrine carcinomas (<5%).
+All of these types of carcinomas are associated with HPV.
+Fig.19.8 ).Microscopically,theinvasivetumorsoftenconsistoftonguesandnestsofsquamouscellsthatproduceadesmoplasticstromalresponse.Gradingisbasedonthedegreeofsquamousdifferentiation,whichrangesfromminimaltowell-differentiatedtumorsthatelaboratekeratinpearls.Raretumorswithneuroendocrinedifferentiationresemblesmallcellcarcinomasofthelungmorphologically.Tumorsencirclingthecervixandpenetratingintotheunderlyingstromaproduceabarrelcervix,whichcanbeidentifiedbydirectpalpation.Extensionintotheparametrialsofttissuescanaffixtheuterustothesurroundingpelvicstructures.Thelikelihoodofspreadtopelviclymphnodescorrelateswiththedepthoftumorinvasionandthepresenceoftumorcellsinvascularspaces.Theriskofmetastasisincreasesfromlessthan1%fortumorslessthan3mmindepthtomorethan10%afterinvasionexceeds3mm.
+Fig.19.8Cervicaloswithsurrounding,invasive,exophyticcervicalcarcinoma.
+Mortality is most strongly predicted by tumor stage and, in the case of neuroendocrine carcinomas (which pursue an aggressive course) to cell type.
+Endocervical polyps are benign polypoid masses seen protruding from the endocervical mucosa (sometimes through the exocervix).
+They can be as large as a few centimeters and have a smooth, glistening surface with underlying cystically dilated spaces filled with mucinous secretions.
+The surface epithelium and lining of the underlying cysts are composed of the same mucus-secreting columnar cells that line the endocervical canal.
+Stromal cells also make aromatase, leading to local production of estrogen.
+Less common causes of anovulation are
+
+Endocrine disorders, such as thyroid disease, adrenal disease, or pituitary tumors.
+Ovarian lesions, such as a functioning ovarian tumor (granulosa cell tumors) or polycystic ovarian syndrome (see section on that follows).
+Generalized metabolic disturbances, such as obesity, malnutrition, or other chronic systemic disorders.
+Dysfunctional uterine bleeding also may result from an inadequate luteal phase, which is thought to stem from
+
+Table19.2CausesofAbnormalUterineBleedingbyAgeGroup
+
+ReproductiveageComplicationsofpregnancy(abortion,trophoblasticdisease,ectopicpregnancy)Proliferations(leiomyoma,adenomyosis,polyps,endometrialhyperplasia,carcinoma)AnovulatorycycleOvulatorydysfunctionalbleeding(e.g.,inadequatelutealphase)
+
+Proliferations(carcinoma,hyperplasia,polyps)
+
+PostmenopauseProliferations(carcinoma,hyperplasia,polyps)Endometrialatrophy http://ebooksmedicine.net insufficient production of progesterone by the corpus luteum.
+Adenomyosisreferstogrowthofendometriumintothemyometriumoftenwithuterineenlargement.
+An excess of estrogen relative to progestin, if sufficiently prolonged or marked, can induce exaggerated endometrial proliferation (hyperplasia), which is an important precursor of endometrial carcinoma.
+A common cause of estrogen excess is obesity, as adipose tissue converts steroid precursors into estrogens.
+Other potential causes of estrogen excess include failure of ovulation (such as in perimenopause), prolonged administration of estrogenic steroids without counterbalancing progestin, and estrogen-producing ovarian lesions (such as polycystic ovary syndrome and granulosa-theca cell tumors of the ovary).
+Endometrial hyperplasia is placed in two categories based on the presence of cytologic atypia: hyperplasia without atypia and hyperplasia with atypia (
+
+Fig.
+19.11).
+The importance of this classification is that the presence of cytologic atypia correlates with the development or concurrent finding of endometrial carcinoma.
+Hyperplasia without cellular atypia carries a low risk (between 1% and 3%) for progression to endometrial carcinoma, whereas hyperplasia with atypia, also called endometrial intraepithelial neoplasia (EIN), is associated with a much higher risk (20%–50%).
+When hyperplasia with atypia is discovered, it must be carefully evaluated for the presence of cancer and usually warrants a hysterectomy in patients no longer desiring fertility.
+Unopposed estrogen is also a risk factor for the most common type of endometrial carcinoma (see later), and inactivation of the PTEN tumor suppressor gene has been identified at a substantial frequency in hyperplasia with atypia (approximately 50%) and endometrioid carcinoma (>70%).
+Along with clinicopathologic and epidemiologic studies, these findings indicate that hyperplasia with atypia is a precursor lesion for endometrioid endometrial carcinoma.
+Fig.19.11Endometrialhyperplasia.(A)Anovulatoryor“disordered”endo-metriumcontainingdilatedglands.(B)Hyperplasiawithoutatypia,character-izedbynestsofcloselypackedglands.(C)Hyperplasiawithatypia,seenasglandularcrowdingandcellularatypia.
+Endometrioid cancers arise in association with estrogen excess in the setting of endometrial hyperplasia in perimenopausal women, whereas serous cancers arise in the setting of endometrial atrophy in older postmenopausal women.
+The endometrioid type accounts for 80% of cases of endometrial carcinomas.
+These tumors are designated as endometrioid because of their histologic similarity to normal endometrial glands.
+Risk factors for this type of carcinoma include (1) obesity, (2) diabetes, (3) hypertension, (4) infertility, and (5) exposure to unopposed estrogen.
+Many of these risk factors result in increased estrogenic stimulation of the endometrium and are associated with endometrial hyperplasia.
+In fact, it is well recognized that prolonged estrogen replacement therapy and estrogen-secreting ovarian tumors increase the risk of the endometrioid type of endometrial carcinoma.
+It accounts, for roughly 15% of tumors and is not associated with unopposed estrogen or endometrial hyperplasia.
+Endometrialhyperplasiaresultsfromunopposedendogenousorexogenousestrogen.
+Riskfactorsfordevelopingendometrialhyperplasiaincludeanovulatorycycles,polycysticovarysyndrome,estrogen-producingovariantumor,obesity,andestrogentherapywithoutcounterbalancingprogestin.
+Hyperplasiaisclassifiedbasedoncytologicatypia,whichdeterminestheriskofdevelopingendometrioidcarcinoma.
+Onthebasisofclinicalandmoleculardata,twomajortypesofendometrialcarcinomaarerecognized:
+
+Endometrioid carcinoma isassociatedwithestrogenexcessandendometrialhyperplasia.EarlymolecularchangesincludeinactivationofDNAmismatchrepairgenesandthePTEN gene.
+Estrogens and possibly oral contraceptives stimulate the growth of leiomyomas; conversely, these tumors shrink postmenopausally.
+Polycystic ovarian syndrome (formerly called Stein-Leventhal syndrome) is a complex endocrine disorder characterized by hyperandrogenism, menstrual abnormalities, polycystic ovaries, chronic anovulation, and decreased fertility.
+It usually comes to attention after menarche in teenage girls or young adults who present with oligomenorrhea, hirsutism, infertility, and sometimes with obesity.
+The ovaries are usually twice the normal size, gray-white with a smooth outer cortex, and studded with subcortical cysts 0.5 to 1.5 cm in diameter.
+Histologic examination shows a thickened, fibrotic ovarian capsule overlying innumerable cystic follicles lined by granulosa cells with a hyperplastic luteinized theca interna.
+Sexcord–stromaltumorsmaydisplaydifferentiationtowardgranulosa,Sertoli,Leydig,orovarianstromalcelltype.Dependingondifferentiation,theymayproduceestrogensorandrogens.
+Germcelltumors(mostlycysticteratomas)arethemostcommonovariantumorinyoungwomen;thevastmajorityarebenign.
+Until rupture occurs, an ectopic pregnancy may be indistinguishable from a normal pregnancy, with cessation of menstruation and elevation of serum and urinary placental hormones.
+Under the influence of these hormones, the endometrium (in approximately 50% of cases) undergoes the characteristic hypersecretory and decidual changes of pregnancy.
+The absence of elevated gonadotropin levels does not exclude the diagnosis because poor attachment and necrosis of the ectopic placenta are common.
+Rupture of an ectopic pregnancy may be catastrophic, with the sudden onset of intense abdominal pain and signs of an acute abdomen, often followed by shock.
+Prompt surgical intervention is necessary.
+http://ebooksmedicine.net
+
+Ectopicpregnancyisdefinedasimplantationofthefertilizedovumoutsideoftheuterinecorpus.Approximately1%ofpregnanciesimplantectopically;themostcommonsiteisthefallopiantube.
+Chronicsalpingitiswithscarringisamajorriskfactorfortubalectopicpregnancy.
+Ruptureofanectopicpregnancyisamedicalemergencythat,ifleftuntreated,mayresultinexsanguinationanddeath.
+Gestational trophoblastic disease refers to an abnormal proliferation of fetal trophoblast cells.
+The World Health Organization broadly divides these diseases into two categories: molar lesions and nonmolar lesions.
+The molar lesions are further divided into partial, complete, and invasive hydatidiform moles.
+The nonmolar category consists of choriocarcinoma and other more uncommon types of trophoblast-derived malignancies.
+Clinicians prefer the umbrella term gestational trophoblastic disease because the response to therapy, as judged by the hormone levels, is significantly more important than pathologic subtyping of lesions.
+However, the genetics, pathology, and natural history of these disorders are sufficiently distinct to merit discussion of each.
+There is an increase in both stroma and epithelial cells resulting from an imbalance between estrogens, which stimulate breast tissue, and androgens, which counteract these effects.
+Regardless of presenting symptom, the likelihood of malignancy increases with age.
+http://ebooksmedicine.net
+
+Table19.6FactorsAssociatedWithDevelopmentofInvasiveCarcinoma
+
+Womenwithnoriskfactors1.03% 1.2–9.04%–30%
+
+Germlinetumorsuppressorgenemutation(e.g.,BRCA1 mutation)2.0–45.06%to>90%
+
+Ageatmenarche<12years1.34%
+
+Ageatmenopause>55years1.5–2.05%–6%
+
+Firstlivebirth<20years(protective)0.51.6%
+
+Firstlivebirth20–35years1.5–2.05%–6%
+
+Firstlivebirth>35years2.0–3.06%–10%
+
+Neverpregnant(nulliparous)3.010%
+
+Breast-feeding(slightlyprotective)0.82.6%
+
+Proliferativediseasewithoutatypia1.5–2.05%–6%
+
+Proliferativediseasewithatypia(ALHandADH)4.0–5.013%–17%
+
+Carcinomainsitu(ductalorlobular)8.0–10.025%–30%
+
+Ionizingradiation1.1–1.43.6%–4.6%
+
+Mammographicdensity3.0–7.010%–23%
+
+Postmenopausalobesityandweightgain1.1–3.03.6%–10%
+
+Postmenopausalhormonereplacement1.1–3.03.6%–10%
+
+Alcoholconsumption1.1–1.43.6%–4.6%
+
+Alcoholconsumption1.1–1.43.6%–4.6% aRelativeriskisthelikelihoodofdevelopingcancercomparedtoawomanwithnoriskfactors—whoserelativeriskis1.0.Absolutelifetimeriskisthefractionofwomenexpectedtodevelopinvasivecarcinomawithoutariskreducingintervention.Forwomenwithnoriskfactors,thereisabouta3%chanceofdevelopinginvasivebreastcancer.bThemostcommonfamilyhistoryisamotherwhodevelopedcanceraftermenopause.Thishistorydoesnotincreasetheriskofherdaughters.
+Although the incidence in the United States decreased slightly in 2002 and then stabilized (changes attributed to a decrease in the use of postmenopausal hormone therapy and a plateau in the number of women undergoing mammographic screening), the worldwide incidence and mortality is increasing at an alarming rate.
+In the most clinically useful classification system, breast cancers are divided based on the expression of hormone receptors—estrogen receptor (ER) and progesterone receptor (PR)—and the expression of the human epidermal growth factor receptor 2 (HER2, also known as ERBB2), into three major groups:
+
+ER positive (HER2 negative; 50%–65% of cancers)
+
+HER2 positive (ER positive or negative; 10%–20% of cancers)
+
+Triple negative (ER, PR, and HER2 negative; 10%–20% of cancers)
+
+These three groups show striking differences in patient characteristics, pathologic features, treatment response, metastatic patterns, time to relapse, and outcome ( 19.7
+
+Fig.
+19.26 ).
+Within each group are additional histologic subtypes (discussed later), some of which also have clinical importance.
+Table19.7SummaryoftheMajorBiologicTypesofBreastCancer
+
+Estrogen receptor positive, HER2-negative Estrogen receptor negative, HER2-negative HER2-positive
+
+Fig.19.26Ageandtheincidenceofbreastcancersubtypes.
+An alternative classification system with substantial overlap relies on gene expression profiling.
+Early age of menarche, nulliparity, absence of breastfeeding, and older age at first pregnancy are all associated with increased risk, probably because each increases the exposure of “at-risk” breast epithelial cells to estrogenic stimulation.
+Ionizing Radiation.
+Postmenopausal obesity, postmenopausal hormone replacement, mammographic density, and alcohol consumption also have been implicated as risk factors.
+The risk associated with obesity probably is due to exposure of the breast to estrogen produced by adipose tissue.
+In keeping with this, obesity is only associated with an increased risk of tumors that express ER.
+The three major subtypes of breast cancer defined by differential expression of hormone receptors and HER2 arise through more-or-less distinct pathways that involve the stepwise acquisition of driver mutations in the epithelial cells of the duct/lobular system (
+
+Fig.
+19.27 ).
+Estrogens stimulate the production of growth factors, such as transforming growth factor-α, platelet-derived growth factor, fibroblast growth factor, and others, which may promote tumor development through paracrine and autocrine mechanisms.
+In addition, ER regulates dozens of other genes in an estrogen-dependent fashion, some of which are important for tumor development or growth.
+Hormonal influences likely drive proliferation during the development of cancers from precursor lesions (which typically strongly express ER) to fully malignant and even metastatic carcinomas.
+The clearest measure of the importance of estrogen is found in the therapeutic benefits of estrogen antagonists, which reduce the development of ER-positive cancers in women at high risk and are mainstays in the treatment of established ER-positive tumors.
+Environmental Factors.
+DCIShasawidevarietyofhistologicappearances,includingsolid,comedo,cribriform,papillary,micropapillary,and“clinging”types.Nuclearappearancesrangefromblandandmonotonous(lownucleargrade)topleomorphic(highnucleargrade).Thedistinctivecomedosubtypeischaracterizedbyextensivecentralnecrosis,whichproducestoothpastelikenecrotictissuethatextrudesfromtransectedductsonapplicationofgentlepressure.CalcificationsfrequentlyareassociatedwithDCIS(
+
+Fig.19.28C ),resultingfromcalcificationofnecroticdebrisorsecretorymaterial.DCISconstitutesonly5%ofbreastcancersinunscreenedpopulationsbutupto30%inscreenedpopulations,largelybecauseoftheabilityofmammographytodetectcalcifications.CurrenttreatmentstrategiesforDCISusesurgeryandirradiationtoeradicatethelesion.Treatmentwithanti-estrogenicagentssuchastamoxifenalsoisusedtodecreasetheriskofrecurrenceofER-positiveDCIS.Theprognosisisexcellent,withgreaterthan97%long-termsurvival.Ifuntreated,DCISprogressestoinvasivecancerinroughlyone-thirdofcases,usuallyinthesamebreastandquadrantastheearlierDCIS.
+Invasiveductalcarcinomaisatermusedforallcarcinomasthatcannotbesubclassifiedintooneofthespecializedtypesdescribedbelow.Amajority(70%–80%)ofcancersfallsintothisgroup.ThistypeofcancerusuallyisassociatedwithDCIS.Themicroscopicappearancevaries,rangingfromtumorswithwell-developedtubulesandlow-gradenuclei(
+
+Fig.19.29A )totumorsconsistingofsheetsofanaplasticcells.Mostinvasiveductalcarcinomasproduceadesmoplasticresponse,whichreplacesnormalbreastfat(resultinginamammographicdensity;
+
+Fig.19.29B )andeventuallyleadstotheappearanceofahard,palpableirregularmass.About50%to65%ofductalcarcinomasareERpositive,20%areHER2positive,and15%arenegativeforbothERandHER2(
+
+Table19.7
+
+InvasivelobularcarcinomaconsistsofinfiltratingcellsthataremorphologicallysimilartothetumorcellsseeninLCIS;indeed,two-thirdsofthecasesareassociatedwithLCIS.Thesetumorscomprise10%to15%ofallbreastcarcinomas.Thecellsinvadestromaindividuallyandoftenarealignedin“single-file”(
+
+Fig.19.29C ).Althoughmostmanifestaspalpablemassesormammographicdensities,asignificantsubgroupinvadewithoutproducingadesmoplasticresponse;suchtumorsmaybeclinicallyoccultanddifficulttodetectbyimaging(
+
+Fig.19.29D ).Thepatternofmetastasisoflobularcarcinomaisuniqueamongbreastcancers,astheyfrequentlyspreadtocerebrospinalfluid,serosalsurfaces,gastrointestinaltract,ovary,uterus,andbonemarrow.Almostalllobularcarcinomasexpresshormonereceptors,whereasHER2overexpressionisrare.
+The greatest clinical value of these assays is their http://ebooksmedicine.net
+
+The clinical outcome for a woman with breast cancer ability to identify patients with slow-growing, anti-can be predicted based on the molecular and morphologic estrogen-responsive cancers who can be spared the features of the cancer and its stage at the time of diagnosis.
+toxicity of chemotherapy.
+Factors that influence outcome include the following: • Tumor stage.
+“Stage” is a measure of the extent of tumor • Biologic type.
+It is based on features of the primary ing proliferative rate), expression of hormone receptors, tumor (T), involvement of regional lymph nodes (N), and expression of HER2.
+and the presence of distant metastases (M) (
+
+Fig.
+19.30
+
+Proliferation is evaluated by mitotic count and is The AJCC/UICC staging system, used in the United closely tied to responsiveness to cytotoxic chemother-States and Europe, classifies tumors as T1, T2, and T3 apy.
+the chest wall, or are clinically diagnosed as inflamma-
+
+Expression of estrogen or progesterone receptors pre-tory carcinoma.
+The majority of cancers first metastasize to dicts response to anti-estrogen therapy.
+The growth of regional nodes, and nodal involvement is a very strong hormone receptor–positive cancers can be inhibited for prognostic factor.
+http://seer.cancer.gov
+
+Breast cancer specific survivalEstrogen receptor positive cancers (solid lines) Estrogen receptor negative cancers (dashed lines) Stage 0 Stage 1 Stage 2 Stage 3 Stage 4 0.2 0.4 0.6 0.8 1.0 http://ebooksmedicine.net three positive nodes.
+Survival declines to ~71% at Stage
+
+II.
+Second, although the growth of ER-positive cancers is held in check for years by anti-estrogen therapy, this therapy is not curative and these cancers may eventually become resistant to treatment.
+Endocrine therapy with tamoxifen and aromatase inhibitors is very effective for ER-positive cancers, which may remain dormant for many years.
+ImmunecheckpointBlockingantibodiestoPD-L1,PD-1,andIHCforimmunecheckpointUnderinvestigationinpatientswithproteinsotherimmunecheckpointproteinsproteins—notyetvalidatedtriple-negativebreastcancer
+
+ER, Estrogenreceptor;HRR, homologousrecombinationrepair;IHC, immunohistochemistry;ISH, insituhybridization.
+[The translation of the biologic types of cancer into clinical practice is discussed.] http://ebooksmedicine.net studentconsult.com
+
+Pituitary Adenomas: General Features
+
+Other Forms of Thyroiditis
+
+Pathogenesis of Type 1 Diabetes
+
+Pathogenesis of Type 2 Diabetes
+
+Monogenic Forms of Diabetes
+
+Other Subtypes of Diabetes
+
+Acute Metabolic Complications of
+
+Chronic Complications of Diabetes
+
+AdrenocorticalHyperfunction:Hyperadrenalism
+
+Hypercortisolism: Cushing Syndrome
+
+Chronic Adrenocortical Insufficiency: Addison Disease
+
+The endocrine system is conprised of a widely distributed group of organs that work together to maintain the body’s metabolic equilibrium, or homeostasis.
+The cells of the endocrine system achieve this by secreting molecules, which are frequently called hormones, that act on target cells distant from their site of synthesis.
+A hormone typically is carried by the blood from the endocrine gland to its target tissues.
+Most hormones are secreted in response to other, so-called trophic, hormones, which are produced in response to particular metabolic needs.
+Production of a hormone often downregulates the activity of the gland that secretes the stimulating trophic hormone, a process known as feedback inhibition.
+Hormones can be classified into several broad categories, based on the nature of their receptors: • Hormones that act by binding to cell surface receptors: This large class of compounds is composed of two groups: (1) peptide hormones, such as growth hormone and insulin, and (2) small molecules, such as epinephrine.
+Binding of these hormones to cell surface receptors leads to an increase in intracellular second messengers, such as cyclic adenosine monophosphate (cAMP), inositol 1,4,5-trisphosphate (IP3), and ionized calcium.
+Elevated levels of one or more of these compounds can activate intracellular signaling pathways that may stimulate cell growth or differentiation, or alter cell function.
+• Hormones that act by binding to intracellular receptors: Many lipid-soluble hormones pass through the plasma membrane by diffusion to interact with receptors in the cytosol or the nucleus.
+The resulting hormone-receptor complexes bind specifically to regulatory elements in DNA, thereby affecting the expression of specific target genes.
+Hormones of this type include steroids (e.g., estrogen, progesterone, glucocorticoids), retinoids (vitamin A), and thyroxine.
+Endocrine diseases generally are caused by: (1) underproduction or overproduction of hormones, with associated biochemical and clinical consequences; (2) end-organ resistance to the effects of a hormone; or (3) neoplasms, which may be nonfunctional or may be associated with overproduction or underproduction of hormones.
+In many settings, the study of endocrine diseases relies heavily on biochemical measurements of the levels of hormones, their regulators, and other metabolites.
+Along with the hypothalamus, the pituitary has a central role in the regulation of most of the other endocrine glands.
+The anterior pituitary, or adenohypophysis, produces trophic hormones that stimulate the production of hormones from the thyroid, adrenal, and other glands.
+The anterior pituitary is composed of epithelial cells derived embryologically from the developing oral cavity.
+In routine histologic sections, a colorful array of cells containing basophilic cytoplasm, eosinophilic cytoplasm, or poorly staining (chromophobic) cytoplasm is present (
+
+Fig.
+20.1 ).
+Detailed studies using electron microscopy and immunohistochemical techniques have demonstrated that the staining properties of these cells are related to the presence of different polypeptide hormones within their cytoplasm that control the activity of other endocrine glands.
+The release of these pituitary hormones is under the control of factors produced in the hypothalamus; while most hypothalamic factors are stimulatory and promote pituitary hormone release, others (e.g., somatostatin and dopamine) are inhibitory (
+
+Fig.
+20.2 ).
+Rarely, signs and symptoms of pituitary disease may be caused by overproduction or underproduction of hypothalamic factors, rather than a primary pituitary abnormality.
+Symptoms and signs of pituitary disease fall into the following categories:
+
+Fig.20.1Normalanteriorpituitarygland.Theglandispopulatedbyseveraldistinctcelltypesthatexpressdifferentpeptidehormones.Thesehormonesarebasophilic(blue),eosinophilic(red),ornonstaininginroutinesectionsstainedwithhematoxylinandeosin,whichallowsthevariouscelltypestobeidentified.Notealsothepresenceofafinereticulinnetworkbetweenthecells.
+Hyperpituitarism related effects: Hyperpituitarism arises from excessive secretion of trophic hormones.
+It most often results from an anterior pituitary adenoma but also may be caused by other pituitary and extrapituitary lesions, as discussed later.
+The symptoms and signs of hyperpituitarism are discussed in the context of individual tumors later in the chapter (see
+
+Table 20.1
+
+Hypopituitarismrelatedeffects:Hypopituitarismiscaused by deficiency of trophic hormones and results from a variety of destructive processes that may damage the pituitary, including ischemic injury, surgery, radiation, and inflammatory reactions.
+In addition, nonfunctional pituitary adenomas may encroach upon and destroy the normal anterior pituitary, causing hypopituitarism.
+Some of these produce hormones and result in endocrine abnormalities, and others are nonfunctional and produce mass effects.
+We discuss first the general features of pituitary adenomas, then specific tumors.
+PituitaryAdenomas:GeneralFeatures
+
+The most common cause of hyperpituitarism is a hormone-producing adenoma arising in the anterior lobe.
+Other, less common, causes include hyperplasia and carcinomas of the anterior pituitary, secretion of hormones by some extrapituitary tumors, and certain hypothalamic disorders.
+Some salient features of pituitary adenomas are as follows: • Pituitary adenomas are classified on the basis of hormone(s) produced by the neoplastic cells, which are detected by immunohistochemical stains performed on tissue sections (
+
+Table 20.1 http://ebooksmedicine.net
+
+Fig.20.2Thehypothalamic/pituitaryaxis.Thehypothalamusregulatesthesecretionofhormonesfromtheadenohypophysis(anteriorpituitarygland)byreleasingstimulatory(corticotropin-releasinghormone,CRH;growthhormone–releasinghormone,GHRH;gonadotropin-releasinghormone,GnRH;thyrotropin-releasinghormone(TRH)andinhibitoryfactors(growthhormoneinhibitoryhormone,GIHorsomatostatin;prolactininhibitoryfactor,PIFordopamine).Theseinturnmodulatethereleaseofsixhormonesfromtheanteriorpituitary:adrenocorticotropichormone(ACTHorcorticotropin);follicle-stimulatinghormone(FSH);growthhormone(GH,orsomatotropin);luteinizinghormone(LH);prolactin(PRL);andthyroid-stimulatinghormone(TSH,orthyrotropin).
+Pituitary adenomas can be functional (hormone producing) or nonfunctioning (not producing hormone), or silent (i.e., demonstration of hormone production at the tissue level only, without clinical manifestations of hormone excess).
+Both functional and nonfunctioning pituitary adenomas usually are composed of a single cell type and produce at most a single predominant hormone, but there are exceptions.
+Some pituitary adenomas secrete two different hormones (growth hormone and prolactin being the most common combination); rarely, pituitary adenomas are plurihormonal.
+Pituitary adenomas are designated as microadenomas if they are less than 1 cm in diameter and macroadenomas if they exceed 1 cm in diameter.
+Table20.1ClassificationofPituitaryAdenomas • Nonfunctioning adenomas are likely to come to clinical attention at a later stage and are, therefore, more likely to be macroadenomas.
+Because of their larger size, nonfunctioning adenomas may encroach upon and destroy adjacent anterior pituitary parenchyma, leading to hypopituitarism.
+Several genetic abnormalities associated with pituitary adenomas have been identified: • G-protein mutations are one of the most common genomic alterations in pituitary adenomas.
+G-proteins play a critical role in signal transduction, transmitting signals from cell surface receptors e.g.
+growth
+
+MammosomatotrophProlactin,GHMammosomatotrophadenomasCombinedfeaturesofGHandprolactinexcess
+
+GonadotrophFSH,LHGonadotrophadenomasHypogonadism,masseffects,Silentgonadotrophadenomas(“nullcell,”oncocyticadenomas)andhypopituitarism
+
+ACTH,Adrenocorticotrophichormone;FSH,follicle-stimulatinghormone;GH,growthhormone;LH,luteinizinghormone;POMC,pro-opiomelanocortin;TSH,thyroid-stimulatinghormone.*Notethatnonfunctional(silent)adenomasineachcategoryexpressthecorrespondinghormone(s)withintheneoplasticcells,asdeterminedbyspecialimmunohistochemicalstainingontissues.However,theseadenomasdonotproducetheassociatedclinicalsyndrome,andtypicallypresentwithmass effects accompaniedbyhypopituitarism duetodestructionofnormalpituitaryparenchyma.Thesefeaturesareparticularlycommonwithgonadotrophadenomas.PartiallyadaptedfromAsaSL,EssatS:Thepathogenesisofpituitarytumors.AnnuRevPathol4:97,2009.
+http://ebooksmedicine.net
+
+P P GDP ˜°˛P P P GTP P P GDP Receptor Ligand (GHRH, TSH, PTH) ˜°˛P P P GTP Adenyl cyclase cAMP Proliferation Hormone synthesis and secretion Mutation ˜°˛
+
+Fig.20.3G-proteinsignalinginendocrineneoplasia.MutationsthatleadtoG-proteinhyperactivityareseeninavarietyofendocrineneoplasms,includingpituitary,thyroid,andparathyroidadenomas.Gproteinsplayacriticalroleinsignaltransduction,transmittingsignalsfromcellsurfacereceptors(GHRH,TSH,orPTHreceptor)tointracellulareffectors(e.g.,adenylcyclase),whichthengeneratesecondmessengers(cAMP,cyclicadenosinemonophosphate).GDP, Guanosinediphosphate;GTP, guanosinetriphosphate;P, inorganicphosphate.
+hormone–releasing hormone (GHRH) receptor, to intracellular effectors (e.g., adenyl cyclase), which then generate second messengers (e.g., cAMP).
+G-proteins are heterotrimeric proteins, composed of a specific α-subunit that binds guanine nucleotides and interacts with both cell surface receptors and intracellular effectors (
+
+Fig.
+20.3 ); the β-and γ-subunits are noncovalently bound to the α-subunit.
+Gs is a stimulatory G protein that has a pivotal role in signal transduction in several endocrine organs, including the pituitary.
+The α-subunit of Gs (Gsα) is encoded by the GNAS gene.
+In the basal state, Gs exists in an inactive state, with guanosine diphosphate (GDP) bound to the guanine nucleotide-binding site of Gsα.
+On interaction with the ligand-bound cell surface receptor, GDP dissociates, and guanosine triphosphate (GTP) binds to Gsα, activating the G protein.
+The activation of Gsα results in the generation of cAMP, which is a potent mitogenic stimulus in several endocrine cells (e.g., pituitary somatotrophs and corticotrophs, thyroid follicular cells, parathyroid cells), promoting cellular proliferation and hormone synthesis and secretion.
+Normally, Gsα activation is transient because of an intrinsic GTPase activity in the α-subunit, which hydrolyzes GTP into GDP.
+GNAS mutations also have been described in a minority of corticotroph adenomas; but are absent in thyrotroph, lactotroph, and gonadotroph adenomas, which arise from cells whose hypothalamic release hormones do not signal via cAMP-dependent pathways.
+Approximately 5% of pituitary adenomas arise as a result of an inherited predisposition.
+Four genes have been identified thus far as a cause of familial pituitary adenomas: MEN1, CDKN1B, PRKAR1A, and AIP.
+These genes regulate transcription and the cell cycle.
+Of note, somatic mutations of these four genes are rarely encountered in sporadic pituitary adenomas.
+Molecular abnormalities associated with aggressive behavior include aberrations in cell cycle checkpoint genes, such as overexpression of cyclin D1, mutations of TP53, and epigenetic silencing of the retinoblastoma gene (RB).
+In addition, activating mutations of the RAS oncogene are observed in rare pituitary carcinomas.
+The functions of these genes were discussed in Chapter 6.
+Fig.20.4Pituitaryadenoma.Thismassive,nonfunctioningadenomahasgrownfarbeyondtheconfinesofthesellaturcicaandhasdistortedtheoverlyingbrain.Nonfunctioningadenomastendtobelargeratthetimeofdiagnosisthanthosethatsecreteahormone.
+http://ebooksmedicine.net
+
+Fig.20.5Pituitaryadenoma.Themonomorphismofthesecellscontrastswiththeadmixtureofcellsseeninthenormalanteriorpituitaryglandin
+
+Fig.20.1 .Notealsotheabsenceofthereticulinnetwork.
+Themostcommoncauseofhyperpituitarismisananteriorlobepituitaryadenoma.
+Pituitaryadenomascanbemacroadenomas(>1cmindiameter)ormicroadenomas(<1cmacross),andonclinicalevaluation,theycanbefunctionalornonfunctioning.
+Macroadenomasmaypotentiallyleadtomasseffects,includingvisualdisturbances.
+Functioningadenomasareassociatedwithdistinctendocrinesignsandsymptoms.
+MutationoftheGNAS gene,whichresultsinconstitutiveactivationofastimulatoryGprotein,isoneofthemorecommongeneticalterations.
+Thetwodistinctivemorphologicfeaturesofmostadenomasaretheircellularmonomorphismandabsenceofareticulinnetwork.
+Adenomas arising from different pituitary cells produce hormones characteristic of that cell type and cause clinical syndromes that reflect the activity of the hormones.
+Prolactin-secreting lactotroph adenomas are the most frequent type of hyperfunctioning pituitary adenoma, accounting for about 30% of all clinically recognized cases.
+They range in size from microadenomas to large, expansile tumors associated with considerable mass effect.
+Prolactin is demonstrable within the cytoplasm of the neoplastic cells by immunohistochemical techniques.
+Prolactin secretion by lactotroph adenomas is highly efficient, such that even microadenomas can secrete sufficient hormone to induce systemic symptoms.
+Hyperprolactinemia causes amenorrhea, galactorrhea, loss of libido, and infertility.
+Hyperprolactinemia also is a feature of other conditions, including pregnancy, high-dose estrogen therapy, renal failure, hypothyroidism, hypothalamic lesions, and dopamine-inhibiting drugs (e.g., reserpine).
+In addition, any mass in the suprasellar compartment may disturb the normal inhibitory influence of hypothalamus on prolactin secretion, resulting in hyperprolactinemia—a mechanism known as the stalk effect.
+Thus, mild elevations of serum prolactin (<200 µg/L) in a patient with a pituitary adenoma do not necessarily indicate a prolactin-secreting neoplasm.
+Growth hormone–secreting somatotroph adenomas are the second most common type of functioning pituitary adenoma, and cause gigantism in children or acromegaly in adults.
+Because the clinical manifestations of excess growth hormone may be subtle, somatotroph cell adenomas may be quite large by the time they come to clinical attention.
+On microscopic examination, growth hormone– producing adenomas are composed of densely or sparsely granulated cells, and immunohistochemical staining demonstrates growth hormone within the cytoplasm of the neoplastic cells.
+Small amounts of immunoreactive prolactin often are present as well.
+Persistent growth hormone excess stimulates the hepatic secretion of insulin-like growth factor 1 (IGF1), which acts in conjunction with growth hormone to induce overgrowth of bones and muscle.
+If a growth hormone– secreting adenoma develops before the epiphyses close, as is the case in prepubertal children, excessive levels of growth hormone and IGF1 result in gigantism.
+This condition is characterized by a generalized increase in body size, with disproportionately long arms and legs.
+If elevated levels of growth hormone and IGF1 persist or develop after closure of the epiphyses, affected individuals develop acromegaly, in which growth is most conspicuous in soft tissues, skin, viscera, and the bones of the face, hands, and feet.
+Enlargement of the jaw results in its protrusion (prognathism), broadening of the lower face, and separation of the teeth.
+The hands and feet are enlarged, and the fingers are broad and sausage-like.
+In most instances gigantism is accompanied by evidence of acromegaly.
+These changes may develop slowly over decades before being recognized, hence the adenoma may be quite large before it is detected.
+Persistent growth hormone excess also is associated with metabolic abnormalities, the most important of which is diabetes mellitus.
+This arises because of growth hormone–induced peripheral insulin resistance, which “blunts” the body’s response to elevated glucose levels (see “ ”, later).
+Failure to suppress growth hormone production in response to an oral load of glucose is one of the most sensitive tests for acromegaly.
+Other manifestations of growth hormone excess include gonadal dysfunction, generalized muscle weakness, hypertension, arthritis, congestive heart failure, and an increased risk for gastrointestinal cancers.
+http://ebooksmedicine.net
+
+Excess production of ACTH by functioning corticotroph adenomas leads to adrenal hypersecretion of cortisol and the development of hypercortisolism (also known as Cushing syndrome).
+When the hypercortisolism is caused by excessive production of ACTH by the pituitary, it is called Cushing disease after the neurosurgeon Harvey Cushing who first described the disorder.
+Most corticotroph adenomas are small (microadenomas) at the time of diagnosis.
+These adenomas stain positively with periodic acid–Schiff (PAS) stains, as a result of the accumulation of glycosylated ACTH protein.
+ACTH also can be specifically detected by immunohistochemical methods.
+Because the adrenals are absent in individuals with Nelson syndrome, hypercortisolism does not develop.
+Instead, patients present with the mass effects of the pituitary tumor.
+Patients with Cushing syndrome often have hyperpigmented skin because of increased production of melanocyte stimulating hormone (MSH), which is derived from the same precursor as ACTH so its synthesis accompanies that of ACTH.
+Other pituitary adenomas are associated with hormonal disorders not considered part of hyperpituitarism, or are nonfunctional and do not produce hormonal disturbances.
+Gonadotroph adenomas are so named because they produce hormones (luteinizing hormone [LH] and follicle-stimulating hormone [FSH]) that act on reproductive organs (gonads).
+These adenomas can be difficult to recognize because they secrete hormones inefficiently and variably and the secretory products usually do not cause a recognizable clinical syndrome.
+They are typically detected when the tumors become large enough to cause signs and symptoms related to local mass effects, such as impaired vision, headaches, diplopia, or pituitary apoplexy.
+The neoplastic cells usually demonstrate immunoreactivity for the common gonadotropin α-subunit and the specific β-FSH and β-LH subunits; FSH usually is the predominant secreted hormone.
+Thyrotroph (thyroid-stimulating hormone [TSH]–producing) adenomas account for about 1% of all pituitary adenomas and constitute a rare cause of hyperthyroidism.
+Nonfunctioning pituitary adenomas are a heterogeneous group that constitutes 25% to 30% of all pituitary tumors.
+Not surprisingly, the typical presentation is characterized by mass effects.
+Prolactinomas: amenorrhea,galactorrhea,lossoflibido,andinfertility
+
+Growth hormone (somatotroph cell) adenomas: gigantism(children),acromegaly(adults),andimpairedglucosetoleranceanddiabetesmellitus
+
+Corticotrophcelladenomas:Cushingsyndrome,hyperpigmentation
+
+Allpituitaryadenomas,particularlynonfunctioningadenomas,maybeassociatedwithmasseffectsandhypopituitarism.
+Clinically significant hypopituitarism may occur with loss or absence of 75% or more of the anterior pituitary parenchyma.
+Less frequently, disorders that interfere with the delivery of pituitary hormone–releasing factors from the hypothalamus, such as hypothalamic tumors, cause hypofunction of the anterior pituitary.
+Hypopituitarism accompanied by evidence of posterior pituitary dysfunction in the form of diabetes insipidus (discussed later) is almost always of hypothalamic origin.
+Most cases of anterior pituitary hypofunction are caused by the following:
+
+Ischemic necrosis of the anterior pituitary, called Sheehan syndrome, or postpartum necrosis of the anterior pituitary, is the most common form of clinically significant necrosis of the anterior pituitary.
+During pregnancy, the anterior pituitary enlarges, mainly because of an increase in the size and number of prolactin-secreting cells.
+Iatrogenic causes include ablation of the pituitary by surgery or radiation http://ebooksmedicine.net • Other, less common causes of anterior pituitary hypo-function include inflammatory lesions such as sarcoidosis or tuberculosis, trauma, and metastatic tumors involving the pituitary
+
+The clinical manifestations of anterior pituitary hypo-function depend on the specific hormones that are lacking.
+In children, growth failure (pituitary dwarfism) may occur as a result of growth hormone deficiency.
+Gonadotropin or gonadotropin-releasing hormone (GnRH) deficiency leads to amenorrhea and infertility in women and to decreased libido, impotence, and loss of pubic and axillary hair in men.
+The hypothalamic neurons produce two peptides: anti-diuretic hormone (ADH) and oxytocin.
+ADH is a nonapeptide hormone synthesized predominantly in the supraoptic nucleus.
+The hormone acts on the collecting tubules of the kidney to promote the resorption of free water.
+The follicles are lined by cuboidal to low columnar epithelium, which is filled with thyroglobulin, the iodinated precursor protein of active thyroid hormone.
+In response to trophic factors from the hypothalamus, TSH (also called thyrotropin) is released by thyrotrophs in the anterior pituitary into the circulation.
+20.3, activation of stimulatory G-protein results in an increase in intracellular cAMP levels, which stimulates thyroid hormone synthesis and release.
+The binding proteins maintain the serum unbound (free) T3 and T4 concentrations within narrow limits while ensuring that the hormones are readily available to the tissues.
+http://ebooksmedicine.net
+
+TRH Pituitary Thyroid T3, T4 T3, T4 Thyroid hormone receptor Target gene TSH TSH receptor G protein GTP GDP cAMP G Gene expression on
+
+Fig.20.6Homeostasisinthehypothalamus-pituitary-thyroidaxisandmechanismofactionofthyroidhormones.Secretionofthyroidhormones(T3andT4)iscontrolledbytrophicfactorssecretedbyboththehypothalamusandtheanteriorpituitarygland.DecreasedlevelsofT3andT4stimulatethereleaseofthyrotropin-releasinghormone(TRH)fromthehypothalamusandthyroid-stimulatinghormone(TSH)fromtheanteriorpituitary,causingT3andT4levelstorise.ElevatedT3andT4levels,inturn,suppressthesecretionofbothTRHandTSH.Thisrelationshipistermedanegative-feedback loop.
+TSHbindstotheTSHreceptoronthethyroidfollicularepithelium,whichcausesactivationofGproteins,releaseofcyclicAMP(cAMP),andcAMPmediatedsynthesisandreleaseofthyroidhormones(i.e.,T3andT4).Intheperiphery,T3andT4interactwiththethyroidhormonereceptor(TR)andformacomplexthattranslocatestothenucleusandbindstoso-called“thyroidresponseelements”(TREs)ontargetgenes,therebyinitiatingtranscription.
+In the periphery, the majority of free T4 is deiodinated to T3; the latter binds to thyroid hormone nuclear receptors in target cells with 10-fold greater affinity than T4 and has proportionately greater activity.
+Binding of thyroid hormone to its nuclear thyroid hormone receptor (TR) creates a hormone-receptor complex that regulates the transcription of a subset of cellular genes.
+This produces diverse cellular effects, including increased carbohydrate and lipid catabolism and protein synthesis in a wide range of cell types.
+The net result of these processes is an increase in the basal metabolic rate.
+Such diseases include conditions associated with excessive release of thyroid hormones (hyperthyroidism), thyroid hormone deficiency (hypothyroidism), and mass lesions of the thyroid.
+In certain conditions, however, the oversupply either is related to excessive release of preformed thyroid hormone (e.g., in thyroiditis) or comes from an extrathyroidal source, rather than a hyperfunctioning gland (
+
+Table 20.2 ).
+The three most common causes of thyrotoxicosis are associated with hyperfunction of the gland:
+
+Diffuse hyperplasia of the thyroid associated with Graves disease, a form of autoimmune thyroid disease (accounts for 85% of cases)
+
+Hyperfunctional (“toxic”) adenoma of the thyroid
+
+The clinical manifestations of thyrotoxicosis are protean and are mainly attributable to the hypermetabolic state induced by thyroid hormone and overactivity of the sympathetic nervous system:
+
+Constitutional symptoms: The skin of thyrotoxic individuals tends to be soft, warm, and flushed because of increased blood flow and peripheral vasodilation to increase heat loss; heat intolerance and excessive sweating are common.
+Increased sympathetic activity and hypermetabolism result in weight loss despite increased appetite.
+Gastrointestinal: Stimulation of the gut results in rapid transit time (hypermotility), which can cause fat malabsorption and steatorrhea.
+Cardiac: Palpitations and tachycardia are common due to both increased cardiac contractility and increased
+
+Table20.2CausesofThyrotoxicosis
+
+TSH, Thyroid-stimulatinghormone.*AssociatedwithincreasedTSH;allothercausesofthyrotoxicosisassociatedwithdecreasedTSH.
+Apathetic hyperthyroidism refers to thyrotoxicosis occurring in older adults, in whom the typical features of thyroid hormone excess often are blunted.
+Once the diagnosis of thyrotoxicosis has been confirmed by a combination of TSH and free thyroid hormone assays, measurement of radioactive iodine uptake by the thyroid gland can be valuable in determining the etiology.
+Hypothyroidism is caused by structural or functional derangements that interfere with thyroid hormone production.
+Genetic defects that perturb thyroid development (thyroid dysgenesis) or the synthesis of thyroid hormone (dyshormonogenetic goiter) are rare overall but the most common cause of congenital hypothyroidism in the U.S.
+By contrast, enzyme defects that interfere with thyroid hormone synthesis are a cause of sporadic cretinism.
+Normally, maternal hormones that are critical to fetal brain development, including T3 and T4, cross the placenta.
+By contrast, reduction in maternal thyroid hormones later in pregnancy, after the fetal thyroid has developed, allows normal brain development.
+Thyroid hormones regulate the transcription of several sarcolemmal genes, such as calcium ATPases, whose encoded products are critical in maintaining efficient cardiac output.
+The serum TSH concentration is increased in primary hypothyroidism because of a loss of feedback inhibition of thyrotropin-releasing hormone (TRH) and TSH production by the hypothalamus and pituitary, respectively.
+In some cases, however, it may be preceded by transient thyrotoxicosis caused by disruption of thyroid follicles, with secondary release of thyroid hormones (hashitoxicosis).
+During this phase, free T4 and T3 concentrations are elevated, TSH is diminished, and radioactive iodine uptake is decreased.
+Transient hyperthyroidism may occur, as in other cases of thyroiditis, as a result of disruption of thyroid follicles and release of excessive thyroid hormone.
+It mostly affects middle-aged women, who present with a painless neck mass or features of thyroid hormone excess.
+Many manifestations of Graves disease are caused by autoantibodies against the TSH receptor that bind to, and stimulate, thyroid follicular cells independent of endogenous trophic hormones.
+This IgG antibody binds to the TSH receptor and mimics the action of TSH, stimulating adenyl cyclase, with resultant increased release of thyroid hormones.
+Diffuse and multinodular goiters are the result of impaired synthesis of thyroid hormone, most often caused by dietary iodine deficiency.
+Impairment of thyroid hormone synthesis leads to a compensatory rise in the serum TSH, which drives the hypertrophy and hyperplasia of thyroid follicular cells and, ultimately, enlargement of the thyroid gland.
+The degree of thyroid enlargement is proportional to the level and duration of thyroid hormone deficiency.
+These compensatory changes overcome the hormone deficiency and maintain a euthyroid metabolic state in the vast majority of affected individuals.
+Sporadic goiter may be caused by several conditions, including the excessive ingestion of substances that interfere with thyroid hormone synthesis, such as calcium and vegetables belonging to the Brassicaceae (also called Cruciferae) family (e.g., cabbage, cauliflower, Brussels sprouts, turnips).
+In other instances goiter may result from inherited enzymatic defects that interfere with thyroid hormone synthesis (dyshormonogenetic goiter).
+In most cases, however, the cause of sporadic goiter is not apparent.
+MORPHOLOGYEarlyinitsdevelopment,TSH-inducedhypertrophyandhyperplasiaofthyroidfollicularcellsusuallyresultindiffuse,symmetricenlargementofthegland(diffusegoiter).Thefolliclesarelinedbycrowdedcolumnarcells,whichmaypileupandformprojectionssimilartothoseseeninGravesdisease.Ifdietaryiodinesubsequentlyincreases,orifthedemandsforthyroidhormonedecrease,thefollicularepitheliuminvolutestoformanenlarged,colloid-richgland(colloidgoiter).Thecutsurfaceofthethyroidinsuchcasesusuallyisbrown,glassy-appearing,andtranslucent.Onmicroscopicexamination,thefollicularepitheliummaybehyperplasticintheearlystagesofdiseaseorflattenedandcuboidalduringperiodsofinvolution.Colloidisabundantduringthelatterperiods.
+Multinodular goiters typically are hormonally silent, but a minority (approximately 10% over 10 years) manifest with thyrotoxicosis secondary to the development of autonomous nodules that produce thyroid hormone independent of TSH stimulation.
+This condition, known as toxic multinodular goiter or Plummer syndrome, is not accompanied by the infiltrative ophthalmopathy and dermopathy of Graves disease–associated thyrotoxicosis.
+The incidence of malignancy in long-standing multinodular goiters is low (<5%) but not zero, and concern for malignancy arises with goiters that demonstrate sudden changes in size or associated symptoms (e.g., hoarseness).
+Although the vast majority of adenomas are nonfunctional, a small proportion produce thyroid hormones (toxic adenomas), causing clinically apparent thyrotoxicosis.
+In general, follicular adenomas are not forerunners to carcinomas; nevertheless, shared genetic alterations support the possibility that at least a subset of follicular carcinomas arise in preexisting adenomas.
+Activating (gain-of-function) somatic mutations in one of two components of this signaling system—most often the gene encoding the TSH receptor itself (TSHR) and, less commonly, the α-subunit of Gs (GNAS)—allow follicular cells to secrete thyroid hormone independent of TSH stimulation (thyroid autonomy).
+Thus, autonomy in both toxic goiter and toxic adenomas stems from the ability of follicular cells to release thyroid hormone independent of trophic factors (i.e., TSH).
+A minority of nonfunctioning follicular adenomas (<20%) exhibit mutations in RAS or other other genes, genetic alterations that are shared with follicular carcinomas (discussed later).
+MORPHOLOGYThetypicalthyroidadenomaisasolitary,sphericallesionthatcompressestheadjacentnonneoplasticthyroid.Theneoplasticcellsaredemarcatedfromtheadjacentparenchymabyawell-defined,intactcapsule(
+
+Fig.20.12A ).Onmicroscopicexamination,theconstituentcellsarearrangedinuniformfolliclesthatcontaincolloid(see
+
+Fig.20.12B ).Occasionally,theneoplasticcellsacquirebrightlyeosinophilicgranularcytoplasm(oxyphilorHürthlecellchange)(
+
+Fig.20.13 ).Similartoendocrinetumorsatotheranatomicsites,evenbenignfollicularadenomasoccasionallyexhibitfocalnuclearpleomorphism,atypia,andprominentnucleoli(endocrineatypia);bythemselves,thesefeaturesdonotconstituteevidenceofmalignancy.Thehallmarkofallfollicularadenomasisthepresenceofanintactwell-formedcapsuleencirclingthetumor.Carefulevaluationoftheintegrityofthecapsuleisthereforecriticalindistinguishingfollicularadenomasfromfollicularcarcinomas,whichdemonstratecapsularand/orvascularinvasion(discussedlater).
+One third to one half of follicular carcinomas also have a unique (2;3) (q13;p25) translocation that disrupts PAX8, a paired homeobox gene that is important in thyroid development, and the peroxisome proliferator–activated receptor gene (PPARG), whose gene product is a nuclear hormone receptor implicated in terminal differentiation of cells.
+Anaplastic carcinomas.
+These highly aggressive tumors can arise de novo or, more commonly, by progression of a well-differentiated papillary or follicular carcinoma.
+Molecular alterations present in anaplastic carcinomas include those also seen in well-differentiated carcinomas (e.g., RAS or PIK3CA mutations), as well as additional mutations that are specific to anaplastic carcinoma.
+The most common of these unique mutations are loss-of-function mutations in TP53, which are believed to have an important role in the development of anaplastic carcinomas.
+Familial medullary thyroid carcinomas occur in multiple endocrine neoplasia type 2 (MEN-2) (see later) and are associated with germ line RET proto-oncogene mutations that lead to constitutive activation of the RET tyrosine kinase receptor.
+Medullary carcinomas of the thyroid are neuroendocrine tumors derived from the parafollicular cells, or C cells, of the thyroid.
+Like normal C cells, medullary carcinomas secrete calcitonin, measurement of which plays an important role in the diagnosis and postoperative follow-up of patients.
+In some cases, the tumor cells elaborate other polypeptide hormones such as somatostatin, serotonin, and vasoactive intestinal peptide.
+Medullary carcinomas arise sporadically in about 70% of cases.
+The remaining 30% are familial, occurring in the setting of multiple endocrine neoplasia (MEN) syndrome 2A or 2B, or familial medullary thyroid carcinoma without an associated MEN syndrome, as discussed later.
+Both familial and sporadic medullary forms are associated with gain-of-function driver mutations in the RET receptor tyrosine kinase.
+Sporadic medullary carcinomas, as well as familial cases without an associated MEN syndrome, occur in adults, with a peak incidence in the fifth and sixth decades.
+Cases associated with MEN-2A or MEN-2B, by contrast, tend to occur in younger patients, including children.
+In some instances the initial manifestations are caused by the secretion of a peptide hormone (e.g., diarrhea caused by the secretion of vasoactive intestinal peptide).
+Most of the gland is composed of chief cells which have secretory granules containing parathyroid hormone (PTH).
+The activity of the parathyroid glands is controlled by the level of free (ionized) calcium in the blood, rather than by trophic hormones secreted by the hypothalamus and pituitary.
+Primary hyperparathyroidism is a common endocrine disorder and an important cause of hypercalcemia.
+There was a dramatic increase in the detection of cases in the latter half of the 20th century, mainly due to routine performance of serum calcium assays in hospitalized patients.
+The frequency of occurrence of the various parathyroid
+
+Themorphologicchangesinprimaryhyperparathyroidismincludethoseintheparathyroidglandsandinotherorgansaffectedbyhypercalcemia.In75%to80%ofcases,oneoftheparathyroidglandsharborsasolitaryadenoma.Thetypicalparathyroidadenomaisawell-circumscribed,soft,tannodule,investedbyadelicatecapsule.Bydefinition,parathyroidadenomasareconfinedtoasinglegland(
+
+Fig.20.19 ).Theotherglandsarenormalinsizeorsomewhatshrunken,asaresultoffeedbackinhibitionbyelevatedserumcalcium.Mostparathyroidadenomasweighbetween0.5and5g.Onmicroscopicexamination,parathyroidadenomasarecomposedpredominantlyofchiefcells(
+
+Fig.20.20 ).Arimofcompressed,non-neoplasticparathyroidtissue,generallyseparatedbyafibrouscapsule,oftenisvisibleattheedgeoftheadenoma.Thechiefcellsoftheadenomaarelargerandshowgreaternuclearsizevariabilitythannormalchiefcells.Cellswithbizarreandpleomorphicnucleiareoftenseenwithinadenomas(so-called“endocrineatypia”)andmustnotbetakenasasignofmalignancy.Mitoticfiguresarerare.Incontrastwiththenormalparathyroidparenchyma,adiposetissueisinconspicuouswithinadenomas.
+The most common cause of clinically apparent hypercalcemia
+
+Table20.4CausesofHypercalcemia
+
+PTH, Parathyroidhormone;PTH-rP, PTH-relatedprotein.*Primaryhyperparathyroidismisthemostcommoncauseofhypercalcemiaoverall.
+Autoimmune hypoparathyroidism: This is a hereditary polyglandular deficiency syndrome arising from auto-antibodies to multiple endocrine organs (parathyroid, thyroid, adrenals, and pancreas).
+The endocrine pancreas consists of the islets of Langerhans, which contain four major cell types—beta, alpha, delta, and PP (pancreatic polypeptide) cells.
+The most important disease of the endocrine pancreas is diabetes mellitus, caused by deficient production or action of insulin.
+Diabetes mellitus is a group of metabolic disorders characterized by hyperglycemia.
+Of note, many acute conditions associated with stress, such as severe infections, burns, or trauma, can lead to transient hyperglycemia due to secretion of hormones such as catecholamines and cortisol that oppose the effects of insulin.
+The diagnosis of diabetes requires persistence of hyperglycemia following resolution of the acute illness.
+Impaired glucose tolerance (prediabetes) is defined as: 1.
+Normal glucose homeostasis is tightly regulated by three interrelated processes: (1) glucose production in the liver; (2) glucose uptake and utilization by peripheral tissues, chiefly skeletal muscle; and (3) the actions of insulin and counterregulatory hormones (especially glucagon).
+Oral intake of food leads to secretion of multiple hormones, notably the incretins produced by cells in the intestines.
+These hormones stimulate insulin secretion from beta cells, and also reduce glucagon secretion and delay gastric emptying, which promotes satiety.
+The incretin effect is significantly blunted in patients with type 2 diabetes, and restoring incretin function can lead to improved glycemic control and loss of weight (through restoration of satiety).
+These observations have resulted in the development of new classes of drugs for patients with type 2 diabetes that mimic incretins or enhance the levels of endogenous incretins through delaying their degradation.
+The liver, skeletal muscle, and adipose tissue are the major tissues where insulin resistance manifests as follows:
+
+Failure to inhibit endogenous glucose production (gluconeogenesis) in the liver, which contributes to high fasting blood glucose levels
+
+Abnormally low glucose uptake and glycogen synthesis in skeletal muscle following a meal, which contributes to a high postprandial blood glucose level
+
+Failure to inhibit hormone-sensitive lipase in adipose tissue, leading to excess circulating free fatty acids (FFAs), which, as will be discussed, exacerbates the state of insulin resistance
+
+Few factors play as important a role in the development of insulin resistance as obesity.
+The association of obesity with type 2 diabetes has been recognized for decades, with visceral obesity being common in a majority of affected patients.
+Adipose tissue is not merely a passive storage depot for fat; it also is an endocrine organ that releases hormones in response to changes in metabolic status.
+A variety of proteins secreted into the systemic circulation by adipose tissue have been identified that are known collectively as adipokines (or adipose cytokines).
+Several mechanisms have been implicated in causing beta cell dysfunction in type 2 diabetes, including the following:
+
+Abnormal incretin effect, leading to reduced secretion of hormones that promote insulin release (discussed earlier)
+
+Amyloid replacement of islets, present in more than 90% of diabetic islets (see ).
+Secondary diabetes arising as a result of endocrinopathies (for example, Cushing syndrome or growth hormone excess) have been described in relevant portions of this chapter.
+20.24
+
+Since insulin is a major anabolic hormone, its deficiency has widespread effects.
+The plasma glucose usually is in the range of 500 to 700 mg/dL as a result of absolute insulin deficiency and unopposed effects of counter-regulatory hormones (epinephrine, glucagon).
+The marked hyperglycemia causes an osmotic diuresis and dehydration characteristic of the ketoacidotic state.
+The second major effect is activation of the ketogenic machinery.
+Insulin deficiency leads to activation of hormone-sensitive lipase, with resultant excessive breakdown of adipose stores, giving rise to increased FFAs, which are oxidized by the liver to produce ketones.
+http://ebooksmedicine.net
+
+Pancreatic neuroendocrine tumors (PanNETs), also known as islet cell tumors, are rare in comparison with tumors of the exocrine pancreas, accounting for only 2% of all pancreatic neoplasms.
+These tumors have a propensity to elaborate pancreatic hormones, but some are nonfunctional.
+The latter typically are larger at the time of diagnosis, since they come to clinical attention later in their natural history than functional PanNETs, which often present with symptoms related to excessive hormone production.
+Fig.20.33Pancreaticneuroendocrinetumor(PanNET),alsocalledislet cell tumor.
+MORPHOLOGYGastrinomasmayariseinthepancreas,theperipancreaticregion,orthewalloftheduodenum.Overone-halfofgastrin-producingtumorsarelocallyinvasiveorhavealreadymetastasizedatthetimeofdiagnosis.Inapproximately25%ofpatients,gastrinomasariseinconjunctionwithotherendocrinetumors,thusconformingtotheMEN-1syndrome(discussedlater);MEN-1–associatedgastrinomasfrequentlyaremultifocal,whilesporadicgastrinomasusuallyaresingle.Aswithinsulin-secretingtumorsofthepancreas,gastrin-producingtumorsarehistologicallyblandandrarelyexhibitmarkedanaplasia.
+The adrenal glands are paired endocrine organs consist-consists of three layers of distinct cell types.
+The adrenal cortex synthesizes three different types of steroids:
+
+Glucocorticoids (principally cortisol), synthesized primarily in the zona fasciculata, with a small contribution from the zona reticularis
+
+Mineralocorticoids, the most important being aldosterone, generated in the zona glomerulosa
+
+Sex steroids (estrogens and androgens), produced largely in the zona reticularis
+
+The adrenal medulla is composed of chromaffin cells, which synthesize and secrete catecholamines, mainly epinephrine.
+ADRENOCORTICAL HYPERFUNCTION: HYPERADRENALISM
+
+There are three distinctive hyperadrenal clinical syndromes, each caused by abnormal production of one or more of the hormones produced by the three layers of the cortex:
+
+Cushing syndrome, characterized by an excess of cortisol
+
+Hyperaldosteronism, caused by an excess of mineralocorticoid
+
+Adrenogenital or virilizing syndromes, caused by an excess of androgens
+
+The clinical features of some of these syndromes show some similarities because of the shared functions of adrenal steroids.
+Hypercortisolism: Cushing Syndrome
+
+Hypercortisolism (Cushing syndrome) is caused by elevated glucocorticoid levels.
+In clinical practice, the vast majority of cases of Cushing syndrome are the result of administration of exogenous glucocorticoids (iatrogenic).
+The remaining cases are endogenous, and the three most common disorders are as follows (
+
+Fig.
+20.34
+
+Primary hypothalamic-pituitary diseases associated with hypersecretion of ACTH
+
+Secretion of ectopic ACTH by nonpituitary neoplasms
+
+Primary adrenocortical neoplasms (adenoma or carcinoma) and, rarely, primary cortical hyperplasia
+
+Primary hypothalamic-pituitary disease associated with hypersecretion of ACTH, also known as Cushing disease,
+
+Fig.
+20.34 Schematic representation of the various forms of Cushing syndrome: The three endogenous forms, as well as the more common exogenous (iatrogenic) form.
+ACTH, Adrenocorticotropic hormone.
+accounts for approximately 70% of cases of spontaneous, endogenous Cushing syndrome.
+The prevalence of this disorder is about four times higher among women than among men, and it occurs most frequently during young adulthood (the twenties and thirties).
+Corticotroph cell hyperplasia may be primary or, much less commonly, secondary to excessive ACTH release by a hypothalamic corticotropinreleasing hormone (CRH)–producing tumor.
+The cortical hyperplasia is, in turn, responsible for the hypercortisolism.
+Secretion of ectopic ACTH by nonpituitary tumors accounts for about 10% of cases of Cushing syndrome.
+In addition to tumors that elaborate ectopic ACTH, occasional neuroendocrine neoplasms produce ectopic CRH, which, in turn, causes ACTH secretion and hypercortisolism.
+The biochemical hallmark of adrenal Cushing syndrome is elevated levels of cortisol and low serum levels of ACTH.
+Inacross-section,theadrenalcortexisyellowandthickened,andasubtlenodularityisevident.TheabnormalglandwasfromapatientwithACTH-dependentCushingsyndrome,inwhombothadrenalglandswerediffuselyhyperplastic.ACTH, Adrenocorticotropichormone.
+Morphologicchangesintheadrenalglandsalsodependonthecauseofthehypercortisolismandinclude:(1)corticalatrophy, (2)diffusehyperplasia,(3)macronodularormicronodularhyperplasia,or(4)anadenomaorcarcinoma.
+Inpatientsinwhomthesyndromeresultsfromexogenousglucocorticoids,suppressionofendogenousACTHresultsinbilateralcorticalatrophy,duetoalackofstimulationofthezonafasciculataandzonareticularisbyACTH.Thezonaglomerulosaisofnormalthicknessinsuchcases,becausethisportionofthecortexfunctionsindependentlyofACTH.Incasesofendogenoushypercortisolism,bycontrast,theadrenalseitherarehyperplasticorcontainacorticalneoplasm.
+Aidan Carney, Department of Medicine, Mayo Clinic, Rochester, Minnesota.)
+
+Thesetumorsarenonencapsulatedmassesfrequentlyexceeding200to300ginweight,havingalloftheanaplasticcharacteristicsofcancer,asdetailedlater.Withfunctioningtumors,bothbenignandmalignant,theadjacentadrenalcortexandthatofthecontralateraladrenalglandareatrophic,asaresultofsuppressionofendogenousACTHbyhighcortisollevels.
+The signs and symptoms of Cushing syndrome represent an exaggeration of the known actions of glucocorticoids.
+Cushing syndrome usually develops gradually and, like many other endocrine abnormalities, may be quite subtle in its early stages.
+Hypercortisolism causes selective atrophy of fast-twitch (type II) myofibers, with resultant decreased muscle mass and proximal limb weakness.
+Glucocorticoids induce gluconeogenesis and inhibit the uptake of glucose by cells, resulting in secondary diabetes with its attendant hyperglycemia, glucosuria, and polydipsia.
+Cortisol also has diverse effects on calcium metabolism that lead to resorption of bone, which results in the development of osteoporosis, with consequent increased susceptibility to fractures.
+http://ebooksmedicine.net
+
+Fig.20.38ApatientwithCushingsyndrome.Characteristicfeaturesincludecentralobesity,“moonfacies,”andabdominalstriae.(Reproduced with permis-sion from Lloyd RV, et al: Atlasofnontumorpathology:endocrinediseases.Washington, DC, American Registry of Pathology, 2002.)
+
+In pituitary and ectopic Cushing syndrome, ACTH levels are elevated and the urine is characterized by high levels of excreted corticosteroids.
+Themostcommoncauseofhypercortisolismisexogenousadministrationofsteroids.
+EndogenoushypercortisolismmostoftenissecondarytoanACTH-producingpituitarymicroadenoma(Cushing disease), followedbyprimaryadrenalneoplasms(ACTH-independent hypercortisolism)andparaneoplasticACTHproductionbytumors(e.g.,small-celllungcancer).
+The adrenal cortex secretes two compounds—dehydroepiandrosterone and androstenedione—which require conversion to testosterone in peripheral tissues for their androgenic effects.
+CAH represents a group of autosomal recessive disorders, each characterized by a hereditary defect in an enzyme involved in adrenal steroid biosynthesis, particularly cortisol.
+In these conditions, decreased cortisol production results in a compensatory increase in ACTH secretion due to absence of feedback inhibition.
+The resultant adrenal hyperplasia causes increased production of cortisol precursor steroids, which are then channeled into synthesis of androgens with virilizing activity.
+Certain enzyme defects also may impair aldosterone secretion, adding salt loss to the virilizing syndrome.
+The most common enzymatic defect in CAH is 21-hydroxylase deficiency, which accounts for more than 90% of cases.
+21-hydroxylase deficiency may range in degree from a total lack to a mild loss, depending on the nature of the underlying mutation.
+In the adrenal glands cortisol, aldosterone and sex steroids are synthesized from cholesterol through various intermediates.
+21-hydroxylase is required for synthesis of cortisol and aldosterone but not sex steroids.
+Thus, a deficiency of this enzyme reduces cortisol and aldosterone synthesis and shunts the common precursors into the sex steroid pathway.
+Concomitant cortisol deficiency places individuals with CAH at risk for acute adrenal insufficiency (discussed later).
+Treatment of CAH is with exogenous glucocorticoids, which, in addition to providing adequate levels of glucocorticoids, also suppress ACTH levels, thereby decreasing the excessive synthesis of the steroid hormones responsible for many of the clinical abnormalities.
+Mineralocorticoid supplementation is required in the salt-wasting variants of CAH.
+CAHconsistsofagroupofautosomalrecessivedisorderscharacterizedbydefectsinsteroidbiosynthesis,usuallycortisol;themostcommonsubtypeiscausedbydeficiencyoftheenzyme21-hydroxylase.
+ReductionincortisolproductioncausesacompensatoryincreaseinACTHsecretion,whichinturnstimulatesandrogenproduction.Androgenshavevirilizingeffects,includingmasculinizationinfemales(ambiguousgenitalia,oligomenorrhea,hirsutism),precociouspubertyinmales,and,insomeinstances,salt(sodium)wastingandhypotension.
+Table20.7CausesofAdrenalInsufficiency
+
+APS1, APS2, Autoimmunepolyendocrinesyndrometypes1and2;AIRE, autoimmuneregulatorgene.
+Acute adrenocortical insufficiency occurs most commonly in the clinical settings listed in
+
+Table 20.7 .
+Individuals with chronic adrenocortical insufficiency may develop an acute crisis after any stress that taxes their limited physiologic reserves.
+In patients maintained on exogenous corticosteroids, rapid withdrawal of steroids or failure to increase steroid doses in response to an acute stress may precipitate a similar adrenal crisis, because of the inability of the atrophic adrenals to produce glucocorticoid hormones.
+Autoimmune adrenalitis may occur in association with several distinct autoimmune polyendocrine syndromes (APS).
+ACTH deficiency may occur alone, but in some instances, it is only one part of panhypopituitarism, associated with multiple pituitary hormone deficiencies.
+In patients with primary disease, the destruction of the adrenal cortex prevents a response to exogenously administered ACTH in the form of increased plasma levels of cortisol.
+By contrast, secondary adrenocortical insufficiency is characterized by low serum ACTH and a prompt rise in plasma cortisol levels in response to ACTH administration.
+In patients with primary adrenal disease, increased levels of ACTH precursor hormone stimulate melanocytes, with resultant hyperpigmentation of the skin and mucosal surfaces.
+The face, axillae, nipples, areolae, and perineum are particularly common sites of hyperpigmentation.
+By contrast, hyperpigmentation is not seen in patients with secondary adrenocortical insufficiency because melanotropic hormone levels are not increased.
+Decreased mineralocorticoid (aldosterone) activity in patients with primary adrenal insufficiency results in potassium retention and sodium loss, with consequent hyperkalemia, hyponatremia, volume depletion, and hypotension, whereas secondary hypoadrenalism is characterized by deficient cortisol and androgen output but normal or near-normal aldosterone synthesis.
+Hypoglycemia occasionally may occur as a result of glucocorticoid deficiency and impaired gluconeogenesis.
+It is more common in infants and children than adults.
+ChronicadrenalinsufficiencyintheWesternworldmostoftenissecondarytoautoimmuneadrenalitis,whichoccursinthecontextofautoimmunepolyendocrinesyndromes.
+Not all adrenocortical neoplasms, however, elaborate steroid hormones.
+Determination of whether a cortical neoplasm is functional or not is based on clinical evaluation and measurement of the hormone or its metabolites in the laboratory.
+MORPHOLOGYAdrenocorticaladenomasweredescribedearlierinthediscussionsofCushingsyndromeandhyperaldosteronism.Mostcorticaladenomasdonotcausehyperfunctionandusuallyareencounteredasincidentalfindingsatthetimeofautopsyorduringabdominalimagingforanunrelatedcause.Infact,thehalf-facetiousappellationof“adrenalincidentaloma”hascreptintothemedicallexicontodescribetheseincidentallydiscoveredtumors.Oncutsurface,adenomasusuallyareyellowtoyellow-brown,owingtothepresenceoflipidwithintheneoplasticcells(see
+
+Fig.20.37 ).Asageneralruletheyaresmall,averaging1to2cmindiameter.Onmicroscopicexamination,adenomasarecomposedofcellssimilartothosepopulatingthenormaladrenalcortex.Aswithotherendocrinetumors,pleomorphismmaybeencounteredinbenigntumorsandisnotareliablemarkerofmalignancy.
+Pheochromocytomas are neoplasms composed of chromaffin cells, which, like their nonneoplastic counterparts, synthesize and release catecholamines and, in some cases, other peptide hormones.
+These tumors are of special importance because, although uncommon, they (like aldosterone-secreting adenomas) give rise to a surgically correctable form of hypertension.
+In some cases, pheochromocytomas secrete other hormones such as ACTH and somatostatin and may therefore be associated with clinical features related to the effects of these and other peptide hormones.
+http://ebooksmedicine.net
+
+The MEN syndromes are a group of inherited diseases caused by proliferative lesions (hyperplasias, adenomas, and carcinomas) of multiple endocrine organs.
+Like other inherited cancer disorders (Chapter 6), endocrine tumors arising in the context of MEN syndromes have certain distinctive features that are not shared with their sporadic counterparts:
+
+These tumors occur at a younger age than that typical for sporadic cancers.
+They arise in multiple endocrine organs, either synchronously (at the same time) or metachronously (at different times).
+Even in one organ, the tumors often are multifocal.
+The tumors usually are preceded by an asymptomatic stage of endocrine hyperplasia involving the cell of origin of the tumor (e.g., patients with MEN-2 almost universally demonstrate C cell hyperplasia in the thyroid parenchyma adjacent to medullary thyroid carcinomas).
+These tumors are usually more aggressive and recur in a higher proportion of cases than similar endocrine tumors that occur sporadically.
+MEN-1 syndrome is caused by germ line mutations in the MEN1 tumor suppressor gene, which encodes a protein called Menin.
+Menin is a component of several different transcription factor complexes, and loss of Menin function leads to deregulation of the corresponding binding partners, promoting endocrine neoplasia.
+Endocrine tumors of the pancreas are the leading cause of death in MEN-1.
+These tumors usually are aggressive and present with metastatic disease.
+Pancreatic endocrine tumors often are functional (i.e., secrete hormones).
+Zollinger-Ellison syndrome, associated with gastrinomas, and hypoglycemia, associated with insulinomas, are common endocrine manifestations.
+Pituitary.
+The most frequent pituitary tumor in patients with MEN-1 syndrome is a prolactin-secreting macroadenoma.
+In some cases, acromegaly develops in association with somatotropin-secreting tumors.
+MEN-2 syndrome actually comprises two distinct groups of disorders that are unified by the occurrence of activating (i.e., gain-of-function) mutations of the RET proto-oncogene at chromosomal locus 10q11.2.
+A strong genotype-phenotype correlation has been recognized for the MEN-2 syndromes, and differences in mutation patterns account for the variable features in the two subtypes.
+MEN-2 is inherited in an autosomal dominant pattern.
+Extraendocrine manifestations are characteristic in patients with MEN-2B.
+As with reviews in this journal, the text spans genetics, symptoms, diagnosis, and management and can be a very useful supplement to the text for the curious reader.]
+
+Faillot S, Assie G: Endocrine tumors: the genomics of adrenocortical tumors, Eur J Endocrinol 174:R249–R265, 2016.
+Systemic factors that affect this balance include hormones, vitamin D, inflammatory cytokines (e.g., IL-1), and growth factors (e.g., bone morphogenetic factors).
+The mechanisms are complex, but parathyroid hormone (PTH), IL-1, and glucocorticoids promote osteoclast differentiation and bone turnover.
+In contrast, BMPs and sex hormones (estrogen, testosterone) generally block osteoclast differentiation or activity by favoring OPG expression.
+Although osteoporosis can be secondary to endocrine disorders (e.g., hyperthyroidism), gastrointestinal disorders (e.g., malnutrition), or drugs (e.g., corticosteroids), most osteoporosis is primary.
+The most common forms of osteoporosis are the senile and postmenopausal types.
+The following discussion relates largely to these forms of osteoporosis.
+Estrogen deficiency plays the major role in this phenomenon and close to 40% of postmenopausal women are affected by osteoporosis.
+Decreased estrogen levels after menopause increase both bone resorption and formation but the latter does not keep up with the former, leading to high-turnover osteoporosis.
+The decreased estrogen may increase secretion of inflammatory cytokines by monocytes.
+These cytokines stimulate osteoclast recruitment and activity by increasing the levels of RANKL, diminishing the expression of OPG, decreasing osteoclast proliferation, and preventing osteoclast apoptosis.
+Cytokines such as IL-6, TNF-α, and IL-1 also have been implicated in postmenopausal osteoporosis, either independently or as downstream mediators of estrogen signaling.
+Although menopausal hormone therapy has been used to prevent fracture, complications, particularly deep venous thrombosis and stroke, have prompted the search for more selective estrogen receptor modulators.
+Both rickets and osteomalacia are manifestations of vitamin D deficiency or its abnormal metabolism (detailed in Chapter 8).
+Isolated hyperparathyroidism peaks in middle adulthood and slightly earlier if presenting as a component of multiple endocrine neoplasia (MEN, types I and IIA).
+Mazabraud syndrome: fibrous dysplasia and soft tissue myxoma
+
+McCune-Albright syndrome: polyostotic fibrous dysplasia, café-au-lait skin pigmentations, and endocrine abnormalities, especially precocious puberty
+
+All of the aforementioned variants result from a somatic gain-of-function mutation in GNAS1, the gene that is also mutated in pituitary adenomas (Chapter 20).
+The mutations produce a constitutively active Gs-protein that promotes cellular proliferation by increasing cellular levels of cAMP.
+The phenotype depends on the stage of embryo-genesis when the mutation is acquired and on the fate of the cell harboring the mutation.
+[Seminal paper elucidating the molecular pathways that underly osteoporosis.]
+
+Weitzmann MN, Pacifici R: Estrogen deficiency and bone loss: an inflammatory tale, J Clin Invest 116:1186–1194, 2006.
+[Excellent review of current understanding of the relationship between estrogen and osteoporosis.]
+
+Silva BC, Bilezikian JP: Parathyroid hormone: anabolic and catabolic actions on the skeleton, Curr Opin Pharmacol 22:41–50, 2015.
+[Nice summary of effects of parathyroid hormone on calcium and bone metabolism.]
+
+Roodman GD, Windle JJ: Paget disease of bone, J Clin Invest 115:200– 208, 2005.
+In keeping with the infectious nature of PrPsc, there are well-established cases of iatrogenic transmission by contaminated deep implantation electrodes and human growth hormone preparations.

@@ -1,0 +1,378 @@
+(a) this section of cells in the urine-collecting ducts of the kidney was stained with hematoxylin and eosin, two dyes commonly used in histology.
+each duct is made of closely packed cells (with nuclei stained red) that form a ring.
+the ring is surrounded by extracellular matrix, stained purple.
+(B) this section of a young plant root is stained with two dyes, safranin and fast green.
+the fast green stains the cellulosic cell walls while the safranin stains the lignified xylem cell walls bright red.
+(a, from p.r.
+Wheater et al., Functional histology, 2nd ed.
+London: Churchill Livingstone, 1987; B, courtesy of stephen grace.)
+
+Figure 9–11 RNA in situ hybridization.
+as described in Chapter 8 (see Figure 8–62), it is possible to visualize the distribution of different rnas in tissues using in situ hybridization.
+this example shows the three-dimensional structure of the golgi apparatus from a rat kidney cell.
+several thick sections (250 nm) of the cell were tilted in a high-voltage electron microscope, along two different axes, and about 160 different views recorded.
+the digital data allow individual thin slices of the complete three-dimensional data set, or tomogram, to be viewed; for example, the serial slices, each only 4 nm thick, are shown in (a) and (B).
+Very little changes from one slice to the next, but using the full data set, and manually color-coding the membranes (B), one can obtain a full three-dimensional reconstruction, at a resolution of about  7 nm, of the complete golgi complex and its associated vesicles (C).
+(From M.s.
+Ladinsky et al., J.Cell Biol.
+144:1135–1149, 1999.
+With permission from the authors.)
+
+Looking at CeLLs anD MoLeCULes in the eLeCtron MiCrosCope
+
+Figure 9–48 Combining cryoelectronmicroscope tomography and single-particle reconstruction.
+small, unfixed, rapidly frozen specimens can be examined while still frozen.
+in this example, the small nuclei of the amoeba Dictyostelium were gently isolated and then very rapidly frozen before a series of angled views were recorded with the aid of a tilting microscope stage.
+these digital views are combined by eM tomographs to produce a three-dimensional tomogram.
+In epithelial cells, such as those that line the gut or the tubules of the kidney, certain plasma membrane enzymes and transport proteins are confined to the apical surface of the cells, whereas others are confined to the basal and lateral surfaces (Figure 10–34).
+This asymmetric distribution of membrane proteins is often essential for the function of the epithelium, as we discuss in Chapter 11 (see Figure 11–11).
+The lipid compositions of these two membrane domains are also different, demonstrating that epithelial cells can prevent the diffusion of lipid as well as protein molecules between the domains.
+The barriers set up by a specific type of intercellular junction (called a tight junction, discussed in Chapter 19; see Figure 19–18) maintain the separation of both protein and lipid molecules.
+Some mammalian cells, such as nerve and kidney cells, devote up to two-thirds of their total metabolic energy consumption to such transport processes.
+Cells can also transfer macromolecules and even large particles across their membranes, but the mechanisms involved in most of these cases differ from those used for transferring small molecules, and they are discussed in Chapters 12 and 13.
+We begin this chapter by describing some general principles of how small water-soluble molecules traverse cell membranes.
+We then consider, in turn, the two main classes of membrane proteins that mediate this transmembrane traffic: transporters, which undergo sequential conformational changes to transport specific small molecules across membranes, and channels, which form narrow pores, allowing passive transmembrane movement, primarily of water and small inorganic ions.
+Transporters can be coupled to a source of energy to catalyze active transport, which together with selective passive permeability, creates large differences in the composition of the cytosol compared with that of either the extracellular fluid (Table 11–1) or the fluid within membrane-enclosed organelles.
+By generating inorganic ion-concentration differences across the lipid bilayer, cell membranes can store potential energy in the form of electrochemical gradients, which drive various transport processes, convey electrical signals in electrically excitable cells, and (in mitochondria, chloroplasts, and bacteria) make most of the cell’s ATP.
+We now know that humans with similar mutations suffer from various inherited diseases that hinder the transport of a specific solute or solute class in the kidney, intestine, or other cell type.
+Individuals with the inherited disease cystinuria, for example, cannot transport certain amino acids (including cystine, the disulfide-linked dimer of cysteine) from either the urine or the intestine into the
+
+Figure 11–1 The relative permeability of a synthetic lipid bilayer to different classes of molecules.
+The smaller the molecule and, more importantly, the less strongly it associates with water, the more rapidly the molecule diffuses across the bilayer.
+Figure 11–2 Permeability coefficients for the passage of various molecules through synthetic lipid bilayers.
+The rate of flow of a solute across the bilayer is directly proportional to the difference in its concentration on the two sides of the membrane.
+Multiplying this concentration difference (in mol/cm3) by the permeability coefficient (in cm/sec) gives the flow of solute in moles per second per square centimeter of bilayer.
+A concentration difference of tryptophan of 10–4 mol/cm3 (10–4 mol / 10–3 L = 0.1 M), for example, would cause a flow of 10–4 mol/cm3 × 10–7 cm/sec = 10–11 mol/sec through 1 cm2 of bilayer, or 6 × 104 molecules/sec through 1 μm2 of bilayer.
+blood; the resulting accumulation of cystine in the urine leads to the formation of cystine stones in the kidneys.
+All membrane transport proteins that have been studied in detail are multi-pass transmembrane proteins—that is, their polypeptide chains traverse the lipid bilayer multiple times.
+By forming a protein-lined pathway across the membrane, these proteins enable specific hydrophilic solutes to cross the membrane without coming into direct contact with the hydrophobic interior of the lipid bilayer.
+Transporters and channels are the two major classes of membrane transport proteins (Figure 11–3).
+Transporters (also called carriers, or permeases) bind the specific solute to be transported and undergo a series of conformational changes that alternately expose solute-binding sites on one side of the membrane and then on the other to transfer the solute across it.
+Channels, by contrast, interact with the solute to be transported much more weakly.
+They form continuous pores that extend across the lipid bilayer.
+When open, these pores allow specific solutes (such as inorganic ions of appropriate size and charge and in some cases small molecules, including water, glycerol, and ammonia) to pass through them and thereby cross the membrane.
+Not surprisingly, transport through channels occurs at a much faster rate than transport mediated by transporters.
+Although water can slowly diffuse across synthetic lipid bilayers, cells use dedicated channel proteins (called water channels, or aquaporins) that greatly increase the permeability of their membranes to water, as we discuss later.
+Active Transport Is Mediated by Transporters Coupled to an Energy Source
+
+All channels and many transporters allow solutes to cross the membrane only passively (“downhill”), a process called passive transport.
+In the case of transport of a single uncharged molecule, the difference in the concentration on the two sides of the membrane—its concentration gradient—drives passive transport and determines its direction (Figure 11–4A).
+If the solute carries a net charge, however, both its concentration gradient and the electrical potential difference across the membrane, the membrane potential, influence its transport.
+The concentration gradient and the electrical gradient combine to form a net driving force, the electrochemical gradient, for each charged solute (Figure 11–4B).
+We discuss electrochemical gradients in more detail later and in Chapter 14.
+Intestinal and kidney epithelial cells contain a variety of symporters that are driven by the Na+ gradient across the plasma membrane.
+Each Na+-driven symporter is specific for importing a small group of related sugars or amino acids into the cell.
+Because the Na+ tends to move into the cell down its electrochemical gradient, the sugar or amino acid is, in a sense, “dragged” into the cell with it.
+The greater the electrochemical gradient for Na+, the more solute is pumped
+
+Figure 11–7 Three ways of driving active transport.
+The actively transported molecule is shown in orange, and the energy source is shown in red.
+Redox driven active transport is discussed in Chapter 14 (see Figures 14–18 and 14–19).
+Figure 11–8 This schematic diagram shows transporters functioning as uniporters, symporters, and antiporters coupled transport (Movie 11.1).
+Figure 11–9 Mechanism of glucose transport fueled by a Na+ gradient.
+As in the model shown in Figure 11–5,  the transporter alternates between inward-open and outward-open states via an occluded intermediate state.
+Binding of  Na+ and glucose is cooperative—that is, the binding of either solute increases the protein’s affinity for the other.
+Since the  Na+ concentration is much higher in the extracellular space than in the cytosol, glucose is more likely to bind to the transporter in the outward-facing state.
+The transition to the occluded state occurs only when both Na+ and glucose are bound; their precise interactions in the solute-binding sites slightly stabilize the occluded state and thereby make this transition energetically favorable.
+Stochastic fluctuations caused by thermal energy drive the transporter randomly into the inward-open or outward-open conformation.
+If it opens outwardly, nothing is achieved, and the process starts all over.
+However, whenever it opens inwardly, Na+ dissociates quickly in the low-Na+-concentration environment of the cytosol.
+Glucose dissociation is likewise enhanced when Na+ is lost, because of cooperativity in binding of the two solutes.
+The overall result is the net transport of  both Na+ and glucose into the cell.
+Because the occluded state is not formed when only one of the solutes is bound, the transporter switches conformation only when it is fully occupied or fully empty, thereby assuring strict coupling of the transport of Na+ and glucose.
+into the cell (Figure 11–9).
+A typical animal cell devotes almost one-third of its energy to fueling this pump, and the pump consumes even more energy in nerve cells and in cells that are dedicated to transport processes, such as those forming kidney tubules.
+Since the Na+-K+ pump drives three positively charged ions out of the cell for every two it pumps in, it is electrogenic: it drives a net electric current across the membrane, tending to create an electrical potential, with the cell’s inside being negative relative to the outside.
+This electrogenic effect of the pump, however, seldom directly contributes more than 10% to the membrane potential.
+The remaining 90%, as we discuss later, depends only indirectly on the Na+-K+ pump.
+Figure 11–14 The pumping cycle of the sarcoplasmic reticulum Ca2+ pump.
+Ion pumping proceeds by a series of stepwise conformational changes in which movements of the pump’s three cytosolic domains [the nucleotide-binding domain (N), the phosphorylation domain (P), and the activator domain (A)] are mechanically coupled to movements of the transmembrane α helices.
+Helix movement opens and closes passageways through which Ca2+ enters from the cytosol and binds to the two centrally located Ca2+ binding sites.
+The two Ca2+ then exit into the SR lumen and are replaced by two H+, which are transported in the opposite direction.
+The Ca2+-dependent phosphorylation and H+-dependent dephosphorylation of aspartic acid are universally conserved steps in the reaction cycle of all P-type pumps: they cause the conformational transitions to occur in an orderly manner, enabling the proteins to do useful work.
+(Adapted from C.
+Toyoshima et al., Nature 432:361–368, 2004 and
+
+J.V.
+Møller et al., Q.
+Rev.
+Biophys.
+43:501– 566, 2010.)
+
+Figure 11–15 The function of the Na+-K+ pump.
+This P-type ATPase  actively pumps Na+ out of and K+ into a cell against their electrochemical gradients.
+It is structurally closely related to the  Ca2+ ATPase but differs in its selectivity for ions: for every molecule of ATP hydrolyzed by the pump, three Na+ are pumped out and two K+ are pumped in.
+As in the  Ca2+ pump, an aspartate is phosphorylated and dephosphorylated during the pumping cycle (Movie 11.4).
+ABC Transporters Constitute the Largest Family of Membrane Transport Proteins
+
+The last type of transport ATPase that we discuss is the family of the ABC transporters, so named because each member contains two highly conserved ATPase domains, or ATP-Binding “Cassettes,” on the cytosolic side of the membrane.
+ATP binding brings together the two ATPase domains, and ATP hydrolysis leads to their dissociation (Figure 11–16).
+These movements of the cytosolic domains are transmitted to the transmembrane segments, driving cycles of conformational changes that alternately expose solute-binding sites on one side of the membrane and then on the other, as we have seen for other transporters.
+In this way, ABC transporters harvest the energy released upon ATP binding and hydrolysis to drive transport of solutes across the bilayer.
+The transport is directional toward inside or toward outside, depending on the particular conformational change in the solute binding site that is linked to ATP hydrolysis (see Figure 11–16).
+ABC transporters constitute the largest family of membrane transport proteins and are of great clinical importance.
+The first of these proteins to be characterized was found in bacteria.
+Aquaporins are particularly abundant in animal cells that must transport water at high rates, such as the epithelial cells of the kidney or exocrine cells that must transport or secrete large volumes of fluids, respectively (Figure 11–19).
+Aquaporins must solve a problem that is opposite to that facing ion channels.
+To avoid disrupting ion gradients across membranes, they have to allow the rapid passage of water molecules while completely blocking the passage of ions.
+The three-dimensional structure of an aquaporin reveals how it achieves this remarkable selectivity.
+The channels have a narrow pore that allows water molecules to traverse the membrane in single file, following the path of carbonyl oxygens that line one side of the pore (Figure 11–20A and B).
+Hydrophobic amino acids line the other side of the pore.
+The pore is too narrow for any hydrated ion to enter, and the energy cost of dehydrating an ion would be enormous because the hydrophobic wall of the pore cannot interact with a dehydrated ion to compensate for the loss of water.
+This design readily explains why the aquaporins cannot conduct K+,
+
+Figure 11–19 The role of aquaporins in fluid secretion.
+This type of oxidation reaction is particularly important in liver and kidney cells, where the peroxisomes detoxify various harmful molecules that enter the bloodstream.
+About 25% of the ethanol we drink is oxidized to acetaldehyde in this way.
+In addition, when excess H2O2 accumulates in the cell, catalase converts it to H2O through the reaction
+
+A major function of the oxidation reactions performed in peroxisomes is the breakdown of fatty acid molecules.
+The process, called β oxidation, shortens the alkyl chains of fatty acids sequentially in blocks of two carbon atoms at a time, thereby converting the fatty acids to acetyl CoA.
+The peroxisomes then export the acetyl CoA to the cytosol for use in biosynthetic reactions.
+In mammalian cells, β oxidation occurs in both mitochondria and peroxisomes; in yeast and plant cells, however, this essential reaction occurs exclusively in peroxisomes.
+These individuals, whose cells contain “empty” peroxisomes, have severe abnormalities in their brain, liver, and kidneys, and they die soon after birth.
+A mutation in the gene encoding peroxin Pex5 causes one form of the disease.
+A defect in Pex7, the receptor for the N-terminal import signal, causes a milder peroxisomal disease.
+Similarly, kidney cells regulate the insertion of aquaporins and V-ATPase into the plasma membrane to increase water and acid excretion, respectively, both in response to hormones.
+Phagocytosis is a special form of endocytosis in which a cell uses large endocytic vesicles called phagosomes to ingest large particles such as microorganisms and dead cells.
+(1999) golgi structure in three dimensions: functional insights from the normal rat kidney cell.
+J.
+Cell Biol.
+144, 1135–1149.
+Munro s (2011) The golgin coiled-coil proteins of the golgi apparatus.
+Cold spring Harb.
+Perspect.
+Biol.
+3, a005256.
+pfeffer s (2010) how the golgi works: a cisternal progenitor model.
+Proc.
+natl acad.
+sci.
+Usa 107, 19614–19618.
+varki a (2011) evolutionary forces shaping the golgi glycosylation machinery: why cell surface glycans are universal to living cells.
+Cold spring Harb.
+Perspect.
+Biol.
+3, a005462.
+Transport from the Trans Golgi Network to Lysosomes andrews nw (2000) regulated secretion of conventional lysosomes.
+Trends Cell Biol.
+10, 316–321.
+bonifacino Js & rojas r (2006) retrograde transport from endosomes to the trans-golgi network.
+nat.
+rev.
+Mol.
+Cell Biol.
+7, 568–579.
+de duve c (2005) The lysosome turns fifty.
+nat.
+Cell Biol.
+7, 847–849.
+futerman ah & van Meer g (2004) The cell biology of lysosomal storage disorders.
+nat.
+rev.
+Mol.
+Cell Biol.
+5, 554–565.
+kraft c & Martens s (2012) Mechanisms and regulation of autophagosome formation.
+Curr.
+Opin.
+Cell Biol.
+24, 496–501.
+Mizushima n, yoshimori T & ohsumi y (2011) The role of atg proteins in autophagosome formation.
+annu.
+rev.
+Cell Dev.
+Biol.
+27, 107–132.
+parzych kr & klionsky dJ (2014) an overview of autophagy: morphology, mechanism, and regulation.
+antioxid.
+redox signal.
+20, 460–473.
+A well-studied example of this common type of regulation is the stimulation of glycogen breakdown in skeletal muscle cells induced by the hormone adrenaline (epinephrine).
+Adrenaline’s binding to a G-protein-coupled
+
+Figure 15–14 The importance of rapid turnover.
+The graphs show the predicted relative rates of change in the intracellular concentrations of molecules with differing turnover times when their synthesis rates are either (A) decreased or (B) increased suddenly by a factor of 10.
+In both cases, the concentrations of those molecules that are normally degraded rapidly in the cell (red lines) change quickly, whereas the concentrations of those that are normally degraded slowly (green lines) change proportionally more slowly.
+The numbers (in blue) on the right are the half-lives assumed for each of the different molecules.
+switchlike responses.
+Some cell responses increase gradually as the concentration of extracellular signal molecule increases, eventually reaching a plateau as the signaling pathway is saturated, resulting in a hyperbolic response curve (blue line).
+In other cases, the signaling system reduces the response at low signal concentrations and then produces a steeper response at some intermediate signal concentration—resulting in a sigmoidal response curve (red line).
+In still other cases, the response is more abrupt and switchlike; the cell switches completely between a low and high response, without any stable intermediate response (green line).
+cell-surface receptor increases the intracellular concentration of cyclic AMP, which both activates an enzyme that promotes glycogen breakdown and inhibits an enzyme that promotes glycogen synthesis.
+Like intracellular metabolic pathways (discussed in Chapter 2) and the systems controlling gene activity (Chapter 7), most intracellular signaling systems incorporate feedback loops, in which the output of a process acts back to regulate that same process.
+We discussed the mathematical analysis of feedback loops in Chapter 8.
+In positive feedback, the output stimulates its own production; in negative feedback, the output inhibits its own production (Figure 15–17).
+Feedback loops are of great general importance in biology, and they regulate many chemical and physical processes in cells.
+Those that regulate cell signaling can either operate exclusively within the target cell or involve the secretion of extracellular signals.
+Here, we focus on those feedback loops that operate entirely within the target cell; even the simplest of these loops can produce complex and interesting effects.
+Positive feedback in a signaling pathway can transform the behavior of the responding cell.
+The same signal molecule can activate many different GPCR family members; for example, adrenaline activates at least 9 distinct GPCRs, acetylcholine another 5, and the neurotransmitter serotonin at least 14.
+The different receptors for the same signal are usually expressed in different cell types and elicit different responses.
+Despite the chemical and functional diversity of the signal molecules that activate them, all GPCRs have a similar structure.
+They consist of a single polypeptide chain that threads back and forth across the lipid bilayer seven times, forming a cylindrical structure, often with a deep ligand-binding site at its center (Figure 15–21).
+(A) GPCRs that bind small ligands such as adrenaline have small extracellular domains, and the ligand usually binds deep within the plane of the membrane to a site that is formed by amino acids from several transmembrane segments.
+GPCRs that bind protein ligands have a large extracellular domain (not shown here) that contributes to ligand binding.
+(B) The structure of the β2-adrenergic receptor, a receptor for the neurotransmitter adrenaline, illustrates the typical cylindrical arrangement of the seven transmembrane helices in a GPCR.
+The ligand (orange) binds in a pocket between the helices, resulting in conformational changes on the cytoplasmic surface of the receptor that promote G-protein activation (not shown).
+(PDB code: 3P0G.)
+
+Some G Proteins Regulate the Production of Cyclic AMP
+
+Cyclic AMP (cAMP) acts as a second messenger in some signaling pathways.
+An extracellular signal can increase cAMP concentration more than twentyfold in seconds (Figure 15–24).
+Cortisol is produced in the cortex of the adrenal glands and influences the metabolism of many types of cells.
+Vitamin D is synthesized in the skin in response to sunlight; after it has been converted to its active form in the liver or kidneys, it regulates Ca2+ metabolism, promoting Ca2+ uptake in the gut and reducing its excretion in the kidneys.
+Other characteristics of this multifaceted disorder include hearing loss, polycystic kidney disease, diabetes, obesity, and polydactyly, suggesting that primary cilia have functions in many aspects of human physiology.
+Microtubules are stiff polymers of tubulin molecules.
+They assemble by addition of GTP-containing tubulin subunits to the free end of a microtubule, with one end (the plus end) growing faster than the other.
+Hydrolysis of the bound GTP takes place
+
+Figure 16–66 Primary cilia.
+Tight junctions in the epithelium lining the small intestine, for example, are 10,000 times more permeable to inorganic ions, such as Na+, than the tight junctions in the epithelium lining the urinary bladder.
+The movement of ions and other molecules between epithelial cells is called paracellular transport, and tissue-specific differences in transport rates generally result from differences in the proteins that form tight junctions.
+tight Junctions Contain Strands of transmembrane adhesion proteins
+
+When tight junctions are visualized by freeze-fracture electron microscopy, they are seen as a branching network of sealing strands that completely encircles the
+
+Figure 19–17 Desmosomes, hemidesmosomes, and the intermediate filament network.
+A specific claudin found in kidney epithelial cells, for example, is needed to let Mg2+ pass between the cells of the kidney tubules so that this ion can be resorbed from the urine into the blood.
+A mutation in the gene encoding this claudin results in excessive loss of Mg2+ in the urine.
+Like the cadherin molecules of an adherens junction, the claudins and occludins of a tight junction interact with each other on their extracellular sides to promote junction assembly.
+Also as in adherens junctions, the organization of adhesion proteins in a tight junction depends on additional proteins that bind the cytoplasmic side of the adhesion proteins.
+The key organizational proteins at tight junctions are the zonula occludens (ZO) proteins.
+The three major members of the ZO family—ZO-1, ZO-2, and ZO-3—are large scaffold proteins that provide a structural support on which the tight junction is built.
+These intracellular molecules cell cell 0.3 µm 12 consist of strings of protein-binding domains, typically including several PDZ domains—segments about 80 amino acids long that can recognize and bind the C-terminal tails of specific partner proteins (Figure 19–22).
+One domain of these scaffold proteins can attach to a claudin protein, while others can attach to occludin or the actin cytoskeleton.
+Moreover, one molecule of scaffold protein can bind to another.
+In this way, the cell can assemble a mat of intracellular proteins that organizes and positions the sealing strands of the tight junction.
+The tight-junctional network of sealing strands usually lies just apical to adherens and desmosome junctions that bond the cells together mechanically; the whole assembly is called a junctional complex (see Figure 19–2).
+The parts of this junctional complex depend on each other for their formation.
+For example, anticadherin antibodies that block the formation of adherens junctions also block the formation of tight junctions.
+Tight junctions block the passageways through the gaps between epithelial cells, preventing extracellular molecules from leaking from one side of an epithelium to the other.
+Another type of junctional structure has a radically different function: it bridges gaps between adjacent cells so as to create direct channels from the
+
+Figure 19–21 A model of a tight junction.
+In other locations, such as the kidney glomerulus, a basal lamina lies between two cell sheets and functions as a selective filter (Figure 19–50).
+Basal laminae have more than simple structural and filtering roles, however.
+Basal laminae (yellow) surround certain cells (such as skeletal muscle cells), underlie epithelia, and are interposed between two cell sheets (as in the kidney glomerulus).
+Note that, in the kidney glomerulus, both cell sheets have gaps in them, and the basal lamina has a filtering as well as a supportive function, helping to determine which molecules will pass into the urine from the blood.
+the filtration also depends on other protein-based structures, called slit diaphragms, that span the intercellular gaps in the epithelial sheet.
+In the kidney glomerulus, an unusually thick basal lamina acts as one of the layers of a molecular filter, helping to prevent the passage of macromolecules from the blood into the urine as urine is formed (see Figure 19–50).
+The proteoglycan in
+
+Figure 19–52 The structure of laminin.
+(a) the best-understood family member is laminin-111, shown here with some of its binding sites for other molecules (yellow boxes).
+Laminins are multidomain glycoproteins composed of three polypeptides (α, β, and γ) that are disulfide-bonded into an asymmetric crosslike structure.
+Each of the polypeptide chains is more than 1500 amino acids long.
+Five types of α chains, four types of β chains, and three types of γ chains are known, and various combinations of these subunits can assemble to form a large variety of different laminins, which are named according to numbers assigned to each of their three subunits: laminin-111, for example, contains α1, β1, and γ1 subunits.
+Type IV collagen also has a role: in a human hereditary kidney disorder (Alport syndrome), mutations in a type IV collagen gene result in an irregularly thickened and dysfunctional glomerular filter.
+Laminin mutations, too, can disrupt the function of the kidney filter, but in a different way—by interfering with the differentiation of the cells that contact it and support it.
+The basal lamina can act as a selective barrier to the movement of cells, as well as a filter for molecules.
+The lamina beneath an epithelium, for example, usually prevents fibroblasts in the underlying connective tissue from making contact with the epithelial cells.
+Basal laminae provide mechanical support for epithelia; they form the interface and attachment between epithelia and connective tissue; they serve as filters in the kidney; they act as barriers to keep cells in their proper compartments; they influence cell polarity and cell differentiation; and they guide cell migration during development and tissue regeneration.
+Cells make extracellular matrix, organize it, and degrade it.
+The matrix in its turn exerts powerful influences on the cells.
+The influences are exerted chiefly through transmembrane cell adhesion proteins that act as matrix receptors.
+These proteins tie the matrix outside the cell to the cytoskeleton inside it, but their role goes far beyond simple passive mechanical attachment.
+Through them, components of the matrix can affect almost any aspect of a cell’s behavior.
+The matrix receptors have a crucial role in epithelial cells, mediating their interactions with the basal lamina beneath them.
+They are no less important in connective-tissue cells, mediating the cells’ interactions with the matrix that surrounds them.
+Several types of molecules can function as matrix receptors or co-receptors, including the transmembrane proteoglycans.
+But the principal receptors on animal cells for binding most extracellular matrix proteins are the integrins.
+Like the cadherins and the key components of the basal lamina, integrins are part of the fundamental architectural toolkit that is characteristic of multicellular animals.
+By contrast, mice that were homozygous for a defined mutation in the gene for laminin γ-1, which eliminated just the binding site for nidogen, died at birth with severe defects in lung and kidney formation.
+The mutant portion of the laminin γ-1 chain is thought to have no other function than to bind nidogen, and does not affect laminin structure or its ability to assemble into the basal lamina.
+How would you explain these genetic observations, which are summarized in Table Q19–1?
+What would you predict would be the phenotype of a mouse that was homozygous for knockouts of both nidogen genes?
+This example illustrates the spread of a tumor from an organ such as the bladder to the liver.
+The Rb gene is also missing in several common types of sporadic cancer, including carcinomas of lung, breast, and bladder.
+Chronic infection  VINYL CHLORIDE:  BENZENE:  ARSENIC: skin carcinomas, bladder cancer  ASBESTOS:  RADIUM:
+
+Figure 20–39 Age-adjusted cancer death rates, United States, 1930–2008.
+Selected death rates, adjusted to the age distribution of the US population, are plotted for (A) females and (B) males.
+Another group of cells moves into the space between ectoderm and endoderm and forms the mesoderm, which will give rise to muscles, connective tissues, blood, kidney, and various other components.
+Further cell movements and accompanying cell differentiations create and refine the embryo’s architecture.
+the mesoderm also forms the muscles, the entire vascular system—including the heart, blood vessels, and blood cells—and the tubules, ducts, and supporting tissues of the kidneys and gonads.
+The pluripotency is lost as gastrulation proceeds: a cell located in the endodermal germ layer, for example, can give rise to the cell types that will line the gut or form gut-derived organs such as the liver or pancreas, but it no longer has the potential to form mesoderm-derived structures such as skeleton, heart, or kidney.
+Such a cell is said to be determined for an endodermal fate.
+For ectoderm, epidermal precursors are located ventrally, and future neurons are found dorsally; for mesoderm, precursors for notochord, muscle, kidney, and blood are arranged from dorsal to ventral.
+All this can be represented by a fate map that shows which cell types derive from which regions of the blastula (Figure 21–28).
+The fate map confronts us with the central question: how are the cells in different positions driven toward their different fates?
+We have already explained how maternal factors deposited in the developing frog egg define its animal-vegetal axis, and how cortical rotation triggered by fertilization defines the orientation of the dorsoventral axis (see Figure 21–14).
+But how does the establishment of axes lead on to the subdivision of the embryo into the future body parts?
+The maternal gene products lead to the formation of signaling centers on the vegetal and dorsal sides of the embryo.
+The dorsal signaling center in particular has a special place in the history of developmental biology.
+In each case, the upper panels show cells in a specific tissue [a petal for Arabidopsis, a pronephric (kidney) tubule for the salamander]; the lower panels show the gross anatomy—flowers for Arabidopsis, the whole body for the salamander.
+In the case of Arabidopsis flowers, increase in cell size increases organ size.
+By contrast, the salamander and its individual organs attain their normal standard size regardless of ploidy, because large cell size is compensated for by fewer cells.
+this indicates that the size of an organism or organ in this species is not controlled simply by counting cell divisions or cell numbers; size must somehow be regulated at the level of total cell mass.
+[a–D, from c.
+Breuer et al., Plant Cell 19:3655–3668, 2007.
+With permission from the american Society of plant Biologists; e, adapted from G.
+Fankhauser, in analysis of Development (B.h.
+Willier, p.a.
+Weiss and V.
+hamburger, eds), pp.
+126–150.
+philadelphia: Saunders, 1955.] for example, are about five times the size of those in a haploid salamander, but there are only one-fifth as many cells.
+This scaling operates not only in the body as a whole, but in its individual organs.
+The imaginal discs of Drosophila provide another striking example of homeostatic size control.
+These are epithelial pouches that grow by cell proliferation during the larval period and, during the pupal stage, form the organs and extremities of the adult fly (Figure 21–60).
+Experiments have been chiefly done on the wing imaginal disc.
+Mutations in components of the cell-cycle control machinery can be used to speed up or slow down the rate of cell division in the disc.
+Remarkably, such mutations can result in an excessive number of abnormally small cells
+
+Figure 21–60 The imaginal discs in the Drosophila larva (below) and the structures in the adult (above) that they give rise to.
+[after J.W.
+Fristrom et al., in problems in Biology: rNa in Development (e.W.
+hanley, ed.), p.
+382.
+Salt Lake city: University of Utah press, 1969.]
+
+Figure 21–61 Pituitary dwarf and pituitary giant.
+the “giant” on the  right is robert Ladlow (1914–1940), the tallest recorded man at 8 feet  11 inches (2.72 m), together with his father, who was almost 6 feet tall (1.82 m).
+the dwarf on the left is General tom thumb, which was the stage name of charles Sherwood Stratton (1838–1883).
+On his 18th birthday, he was measured at 2 feet 8.5 inches (82.6 cm) tall, and at his death, he was  3 feet 4 inches (102 cm).(Images from http://en.wikipedia.org/wiki/ File:robert_Wadlow.jpg.
+© Bettmann/cOrBIS.) or a reduced number of abnormally large cells, respectively, leaving the size (area) and patterning of the adult wing practically unchanged.
+Thus, the size of the disc is not regulated so as to contain a set number of cells.
+Instead, there must be a regulatory mechanism that halts growth when the disc’s total cell mass reaches the appropriate value, so that the size and pattern of the adult wing that develops from the disc are normal.
+Remarkably, developing discs—or even disc fragments, taken out of their normal context and transplanted into the abdomen of an adult female—will grow until they reach their normal size.
+Smooth muscle cells (d, from the urinary bladder of a guinea-pig) are so named because they do not appear striated; they belong to the connective-tissue family and are closely related to fibroblasts.
+erythropoiesis depends on the hormone erythropoietin
+
+The best understood of the CSFs that act as hormones is the glycoprotein erythropoietin, which is produced in the kidneys and regulates erythropoiesis, the formation of red blood cells, to which we now turn.
+A lack of oxygen or a shortage of erythrocytes stimulates specialized cells in the kidney to synthesize and secrete increased amounts of erythropoietin into the bloodstream.
+Muscle, kidney, and liver, by contrast, each showed a small number of labeled cells that retained their label, apparently without further division or loss.
+The protective boundaries of some other human tissues (eyes, nasal passages, respiratory tract, mouth, digestive tract, urinary tract, and female genital tract) are less robust.
+Whereas many epithelial barriers such as the skin and the lining of the mouth and large intestine are densely populated by normal flora, others, including the lining of the lower lung and the bladder, are normally kept nearly sterile.
+The epithelial lining of the bladder and the upper gastrointestinal tract also has a thick layer of mucus, and
+
+Figure 23–14 Plague bacteria within a flea.
+Those that infect the urinary tract, for example, adhere tightly to the epithelial lining via specific adhesins, which are proteins or protein complexes that recognize and bind to cell-surface molecules on the epithelium.
+An important group of adhesins in E.
+coli strains that infect the kidney are components of the pili—surface projections that can be several micrometers long and thus able to span the thickness of the protective mucus layer; at the tip of each pilus is an adhesin protein that binds tightly to the D-galactose–D-galactose disaccharide on glycolipids on the surface of kidney cells (Figure 23–15).
+Strains of E.
+coli that infect the bladder rather than the kidney express a second kind of pilus with a different adhesin protein that binds to bladder epithelial cells.
+It is the specificity of the adhesin proteins on the tips of the two types of pili that is responsible for the bacteria’s colonizing of the different parts of the urinary tract.
+coli in the infected bladder of a mouse.
+coli, a common cause of bladder and kidney infections.
+The bacteria are attached to the surface of epithelial cells lining the infected bladder.
+(B) A closeup view of one of the bacteria showing the pili on its surface.
+(C) An E.
+coli pilus has adaptor proteins on its tip that bind to glycolipids on the surface of kidney cells.
+(A, from G.E.
+Soto and S.J.
+Hultgren,  J.
+Bacteriol.
+181:1059–1071, 1999.
+With permission from the American Society for Microbiology; B, courtesy of D.G.
+Thanassi and S.J.
+Hultgren, Methods 20:111–126, 2000.
+Pathogens often colonize the host by adhering to or invading the epithelial surfaces that line the respiratory, gastrointestinal, and urinary tracts, as well as the other body surfaces in direct contact with the environment.
+epithelial Surfaces Serve as Barriers to Infection
+
+In vertebrates, the first encounters with infectious organisms are typically at the epithelial surfaces that form the skin and line the respiratory, digestive, urinary, and reproductive tracts.
+erythropoietin   A hormone produced by the kidney that stimulates the production of red blood cells in bone marrow.
+ESCRT protein complexes   Four protein complexes (ESCRT-0, ESCRT-1, ESCRT-2, and ESCRT-3) that act sequentially to shepherd mono-ubiquitylated membrane proteins on endosomal membranes into intralumenal vesicles.
+ESCRT-3 complex catalyzes the pinching-off reaction.

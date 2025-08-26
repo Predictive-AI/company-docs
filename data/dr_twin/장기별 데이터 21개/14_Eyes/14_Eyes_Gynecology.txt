@@ -1,0 +1,934 @@
+The words used, the patterns of speech, the manner in which words are delivered, even body language and eye contact, are all important aspects of the patient–physician interaction.
+The patient should be viewed directly and spoken to with eye contact so that the physician is not perceived as “looking off into the distance” (9).
+Laughter and Humor Humor is an essential component that promotes open communication.
+It can be either appropriate or inappropriate.
+Appropriate humor allows the patient to diffuse anxiety and understand that (even in difficult situations) laughter can be healthy (43,44).
+Inappropriate humor would horrify, disgust, offend, or generally make a patient feel uncomfortable or insulted.
+Laughter can be used as an appropriate means of relaxing the patient and making her feel better.
+If clinical findings or confirmatory testing strongly suggest a serious condition (e.g., malignancy), the gravity and urgency of this situation must be conveyed in a manner that does not unduly alarm or frighten the individual.
+Honest answers should be provided to any specific questions the patient may want to discuss (49,50).
+Allowing time for questions is important, and scheduling a follow-up visit to discuss treatment options after the patient has an opportunity to consider the options and recommendations is often valuable.
+The patient should be encouraged to bring a partner or family member with her to provide moral support, to serve as another listener to absorb and digest the discussion, and to assist with questions.
+The patient should be encouraged to write down any questions or concerns she may have and bring them with her to a subsequent visit; important issues may not come to mind easily during an office visit.
+If the patient desires a second opinion, it should always be facilitated.
+Physicians should not feel threatened by patient attempts to gain information and knowledge.
+Valuable information can be provided by interviews with ancillary support staff and by providing pamphlets and other materials produced for patient education.
+Some studies demonstrated that the use of pamphlets is highly effective in promoting an understanding of the condition and treatment options.
+Others showed that the use of audiotapes, videotapes, or information on an Internet site has a positive impact on knowledge and can decrease anxiety (51–53).
+There are numerous medical Web sites that can be accessed, although the accuracy of the information is variable and must be carefully reviewed by physicians before recommending sites to patients.
+Physicians should be familiar with Internet sources offering accurate information and be prepared to provide the addresses of these sites if the patient expresses interest (54).
+The relationship between the patient and her physician, as with all aspects of social interaction, is subject to constant change.
+The state of our health is dynamic and it affects our ability to communicate with others, including conversations between patients and physicians.
+Open communication between patient and physician can help achieve maximum effectiveness in diagnosis, treatment, and compliance for all patients.
+Adverse outcomes and near misses allow the organization to examine its processes of care with an eye to continuous improvement.
+In an assessment of the factors leading up to serious adverse events in hospitals, communication problems were the most frequently identified root cause, occurring in almost three-fourths of cases.
+No one should be hesitant to raise questions and concerns when an unsafe situation is observed.
+Adverse outcomes and near misses allow the organization to examine its processes of care with an eye to continuous improvement.
+With such a system in place, the reporting of safety problems and concerns will often increase dramatically.
+This in turn allows the hospital or other health care organization to initiate programs to address these issues and to make “first, do no harm” a reality.
+Communication In an assessment of the factors leading up to serious adverse events in hospitals, communication problems were the most frequently identified root cause, occurring in almost three-fourths of cases (18).
+One study showed that the vast majority of surveyed physicians, nurses, and administrators had witnessed disruptive behavior by physicians (53).
+Nurses and other hospital employees also commit disruptive behavior, but it is far less common than
+
+Table 3.2 Examples of Dangerous Abbreviations and Dose Expressions
+
+Modified from Reiter RC, Yielding L, Gluck PA.
+Clinical performance improvement: assessing the quality and safety of women health care.
+Individuals are surveyed to provide a “snapshot” of health events in the population at a particular time.
+Cross-sectional studies are often called prevalence studies because the disease exists at the time of the study, and the longitudinal follow-up and disease duration are not known.
+Prevalence is the existing number of cases at a specific point in time.
+Cross-sectional studies are often done to evaluate a diagnostic test.
+The value of the test (predictor) is compared with the outcome (disease).
+The results of these evaluations are often
+
+Prevalence of disease is 50%
+
+Sensitivity (a/a + c): 95/100 = 95% Specificity (d/b + d): 95/100 = 95% PPV (a/a + b): 95/100 = 95% NPV (d/c + d): 95/100 = 95%
+
+Prevalence of disease is 9%
+
+Sensitivity: 95/100 = 95% Specificity: 950/1000 = 95% PPV: 95/145 = 65.5% NPV: 950/955 = 99.5%
+
+Figure 4.4 Comparison of sensitivity, specificity and predictive values when the prevalence of the disease varies.
+presented as sensitivity and specificity.
+The sensitivity and specificity represent the characteristics of a given diagnostic test and do not vary by population characteristics.
+In contrast the negative and positive predictive values of a test do vary with the baseline characteristics of a population such as prevalence of a disease (Fig.
+4.4).
+Descriptive studies, case reports and case series, do not include comparison groups.
+In a case report or case series, the characteristics of individuals who have a particular disease are described.
+A case report usually describes an unusual clinical scenario or procedure in a single patient, whereas a case series usually includes a larger group of patients with similar exposures or outcomes.
+Just because members of a case series share a particular characteristic, it cannot be assumed that there is a cause-and-effect relationship.
+Hypotheses about exposures and disease may be developed from descriptive studies that should then be explored in analytic studies.
+Because a case series has no comparison group, statistical tests of association between the exposure and outcome cannot be performed.
+A case series usually does not yield any measure of association other than estimates of the frequency of a particular characteristic among members included in the case series.
+Presenting and Understanding the Results of Analytic Studies
+
+To present the results of clinical trials or observational studies, a variety of rates and measures may be derived, as summarized below.
+To judge the scientific validity of the results of clinical studies, an investigator needs to consider whether the finding could have occurred simply by chance, by performing appropriate statistical testing, or if there are other possible explanations for the reported association, including bias or confounding.
+Besides statistical significance and freedom from bias or confounding, there are several additional criteria that can be applied to judge whether the treatment truly did affect disease outcome or whether an exposure truly caused the disease, as outlined below.
+Rates and Measures The terminology associated with rates and measures include (Fig.
+4.5):
+
+Incidence (IR)—frequency of newly identified disease or event (outcome).
+Prevalence (PR)—frequency of an existing disease or outcome during a specified period or point in time.
+Odds Ratios (OR)—ratio of the probability of an exposure in one group (cases) compared with probability of the exposure in another group (controls).
+Relative Risk (RR)—ratio of risk in the exposed group compared with the risk in the unexposed group.
+If the RR = 1 (or not significantly different from 1) then the risk in the exposed group is equal to the risk in the nonexposed group.
+RR >1 may suggest a positive association with the exposed group having greater risk than the nonexposed group, whereas a RR <1 implies a negative association with the exposed group having less risk than the nonexposed group.
+Absolute Risk Reduction (ARR)—the difference in risk between the unexposed (control) group and the exposed (treatment) group.
+ Overall Incidence Rate (IR): (a + c) (a + b + c + d)  Odds Ratio (OR): (a/b) (c/d)  Relative Risk (RR): (a/(a + b)) (d/(c + d))  Relative Risk Reductions (RRR): 1-RR x 100%  Absolute Risk Reduction (ARR): (a/(a +b)) – (d/(c + d))  Number Needed to Treat (NNT): 1 ARR
+
+Figure 4.5 Calculating rates and measures.
+Relative Risk Reduction (RRR)—the percentage of reduction in the risk comparing the unexposed (control) group to the exposed (treatment) group.
+Number Needed to Treat (NNT)—represents the number of people who would need treatment (or the intervention) to prevent one additional outcome (to calculate the NNT, take the inverse of the ARR, i.e., 1 ÷ ARR).
+Sensitivity—among the people who have the outcome, this is the proportion who have a positive test.
+Specificity—among the people who do not have the outcome, this is the proportion who have a negative test.
+Negative Predictive Value (NPV)—among the people who have a negative test, this is the proportion who do not have the outcome.
+Positive Predictive Value (PPV)—among the people who have a positive test, this is the proportion who have the outcome.
+Pierce LM, Reyes M, Thor KB, et al.
+Murray MJ, Meyer WR, Zaino RJ, et al.
+A critical analysis of the accuracy, reproducibility, and clinical utility of histologic endometrial dating in infertile women.
+Fertil Steril 2004;81:1333–1343.
+65.
+Coutifaris C, Myers ER, Guzick DS, et al.
+Histologic dating of timed endometrial biopsy tissue is not related to fertility status.
+Fertil Steril 2004;82:1264–1272.
+66.
+Peters H, Byskov AG, Grinsted J.
+Follicular growth in fetal and prepubertal ovaries in humans and other primates.
+J Clin Endocrinol Metab 1978;7:469–485.
+67.
+Himelstein-Braw R, Byskov AG, Peters H, et al.
+The USPSTF has recognized that scientific evidence, including evidence derived from a variety of research designs other than randomized clinical trials, does
+
+Table 8.5 High-Risk Factors
+
+Bone mineral density screening∗ Postmenopausal women younger than age 65 years: history of prior fracture as an adult; family history of osteoporosis; Caucasian; dementia; poor nutrition; smoking; low weight and BMI; estrogen deficiency caused by early (age younger than 45 years) menopause, bilateral oophorectomy, or prolonged (longer than 1 year) premenopausal amenorrhea; low lifelong calcium intake; alcoholism; impaired eyesight despite adequate correction; history of falls; inadequate physical activity All women: certain diseases or medical conditions and certain drugs associated with an increased risk of osteoporosis
+
+Colorectal cancer screening† Colorectal cancer or adenomatous polyps in first-degree relative younger than age 60 years or in two or more first-degree relatives of any ages; family history of familial adenomatous polyposis or hereditary non-polyposis colon cancer; history of colorectal cancer, adenomatous polyps, inﬂammatory bowel disease, chronic ulcerative colitis, or Crohn’s disease
+
+Diphtheria and reduced tetanus Adults who have or who anticipate having close contact with an infant aged less than 12 toxoids and acellular pertussis months and health care providers.
+When possible, women should receive Tdap before vaccine‡ becoming pregnant.
+A simple device called the T-ACE questionnaire (Tolerance; been Annoyed by criticism of drinking; felt need to Cut down; need for Eye-opener) can be used to elicit information about alcohol use and identify problem drinkers (44).
+Women should be questioned in a nonjudgmental fashion about their alcohol use and directed to counseling services as required.
+Reports of “fullness” in the face or exploding pressure behind the eyes often are elicited as well as increasing pain with bending over.
+Pressure and percussion over the malar areas can cause severe pain.
+These eye findings occur in less than one-third of women.
+In elderly adults, symptoms are often more subtle, with presentations of unexplained weight loss, atrial fibrillation, or new onset angina pectoris.
+Menstrual abnormalities span from regular menses to light ﬂow to anovulatory menses and associated infertility.
+Goiter is common in younger women with Graves disease, but may be absent in older women.
+Beyer FR, Dickinson HO, Nicolson D, et al.
+Combined calcium, magnesium and potassium supplementation for the management of primary hypertension in adults.
+Cochrane Database Syst Rev 2006;3: CD004805.
+25.
+Wright JM, Musini VM.
+First line drugs for hypertension.
+Cochrane Database Syst Rev 2009;3:CD001841.
+26.
+Freis ED.
+Critique of the clinical importance of diuretic-induced hypokalemia and elevated cholesterol level.
+Arch Intern Med 1989; 149:2640–2648.
+27.
+Brunner E, Rees K, Ward K, et al.
+When surveyed at 6 months postpartum, more women who had postpartum insertion were wearing IUDs than were those who had scheduled for interval insertion (94).
+Goodman and colleagues found many fewer repeat abortions among women followed after postabortal IUD insertion compared to a cohort of women choosing non-IUD methods of contraception after an induced abortion (94).
+At the contraceptive visit, the patient’s history is obtained and a physical examination, screening for Neisseria gonorrhoeae and chlamydia in high-risk women, and detailed counseling regarding risks and alternatives are provided.
+The IUD usually is inserted during menses to be sure the patient is not pregnant, but it can be inserted at any time in the cycle if pregnancy can be excluded (95).
+The copper-T380A IUD can be inserted within 5 days of unprotected intercourse for 100% effective emergency contraception.
+There are limited data on effective treatment of pain during IUD insertion.
+One randomized nonblinded study suggested a benefit with 2% lidocaine gel applied to the cervical canal 5 minutes before insertion.
+Other techniques such as paracervical block were not evaluated.
+Premedication with oral prostaglandin inhibitors such as ibuprofen is strongly advised, although evidence of its benefit with modern IUDs is limited (96).
+Two cases of retinal vein thrombosis were reported.
+Both women were hypertensive and one of them smoked cigarettes (237).
+DMPA is not associated with teratogenesis (238).
+Nor is it associated with affective disorders or mood changes (239).
+There is widespread support for use of DMPA during lactation when the DMPA is initiated at or after 6 weeks postpartum.
+There is good evidence that neither infant growth nor lactation is impaired by DMPA or progestin-only oral contraceptives (240).
+Rosenberg MJ, Meyers A, Roy V.
+Retinal venous occlusion associated with depot medroxyprogesterone acetate.
+Br J Ophthalmol 2007;91:1254.
+238.
+Kaunitz AM.
+Injectable long-acting contraceptives.
+Clin Obstet Gynecol 2001;44:73–91.
+239.
+Westhoff C.
+Depot medroxyprogesterone acetate contraception: metabolic parameters and mood changes.
+J Reprod Med 1996;41:401–406.
+240.
+Rodriguez MA, Kaunitz AM.
+Of the women they surveyed, 0.7% were raped during the past year, equaling an estimated 683,000 adult women who were raped during a 12-month period.
+Of the women surveyed, 39% were raped more than once.
+Ruptured blood vessels in the retina may be the result of trauma from choking.
+If oral penetration has taken place, injuries of the mouth and pharynx may occur (154).
+Injury to the oral cavity, including a torn frenulum, broken teeth, trauma to the uvula, and injuries of the hard and soft palate, are related to forced fellatio.
+Evidence of trauma is more likely when the assault has occurred out of doors or is perpetrated by a stranger (155).
+Fugl-Meyer AR, Sj¨ogren Fugl-Meyer K.
+Sj¨ogrenFugl-MeyerK,Fugl-MeyerAR.
+Sexual disabilities are not singularities.
+Int J Impot Res 2002;14:487–493.
+45.
+Cayan S, Bozlu M, Canpolat B, et al.
+The assessment of sexual functions in women with male partners complaining of erectile dysfunction: Does treatment of male sexual dysfunction improve female partner’s sexual functions?
+J Sex Marital Ther 2004;30:333–341.
+46.
+Hajjar RR, Kamel HK.
+Sex in the nursing home.
+Clin Geriatr Med 2003;19:575–586.
+47.
+Santoro N, Komi J.
+Prevalence and impact of vaginal symptoms among postmenopausal women.
+JSexMed 2009;6:2133–2142.
+48.
+Santoro N, Torrens J, Crawford S, et al.
+Correlates of circulating androgens in midlife women: the study of women’s health across the nation.
+J Clin Endocrinol Metab 2005;90:4836–4845.
+49.
+Davis SR, Davison SL, Donath S, et al.
+Circulating androgen levels in self-reported sexual function in women.
+JAMA 2005;294:91–96.
+50.
+Basson R, Brotto LA, Petkau J, et al.
+Role of androgens in women’s sexual dysfunction.
+Menopause 2010;17:962–971.
+51.
+Peng YS, Chiang CK, Kao TW, et al.
+Sexual dysfunction in female hemodialysis patients: a multicenter study.
+Obermeyer CM.
+The consequences of female circumcision for health and sexuality: an update on the evidence.
+Cult Health Sex 2005;7:443–461.
+110.
+Elnashar A, Abelhady R.
+Stefansson JH, Messina JA, Meyerowitz S.
+Transcendental meditation (TM) is a simple, natural, effortless procedure practiced for 15 to 20 minutes in the morning and evening while sitting comfortably with the eyes closed.
+During this technique, the individual experiences a unique state of restful alertness.
+Transcendental meditation is useful in the treatment of hypertension.
+In one study involving stimulation of an acupuncture point located on the lateral aspect of the foot that corresponds to the visual cortex, magnetic resonance imaging detected activity of the visual cortex of the brain equivalent to the activity seen when a light is shone in the eye.
+No activity was seen when an acupuncture needle was placed 1 cm away from the designated acupuncture point (15).
+Many of the CAM approaches that claim to have an effect and yet seem to be inconsistent with the biomedical model deserve further investigation.
+A 1997 National Institutes of Health Consensus Panel established that there was convincing evidence for the use of acupuncture in the treatment of postoperative dental pain as well as nausea and vomiting (16).
+In another study based in a university medical center that surveyed patients undergoing outpatient surgery, 64% of patients were using supplements: 90% of them were using vitamins, 43% were using garlic extracts, 32% ginkgo biloba, 30% St.
+John’s wort, 18% ma huang, 12% echinacea, and others were using aloe, cascara, and licorice (112).
+Effects on Surgery Many of the most commonly used substances have effects of which surgeons and anesthesiologists should be aware.
+Whereas both unilocular and multilocular cysts frequently resolve with observation, the finding of a solid component mandates surgical assessment because of the high risk of a germ cell tumor (20).
+Additional imaging studies, such as CT scanning, MRI, or Doppler ﬂow studies, may be helpful in establishing the diagnosis (21).
+Differential Diagnosis Fewer than 2% of ovarian malignancies occur in children and adolescents (22).
+Ovarian tumors account for approximately 1% of all malignant tumors in these age groups.
+Prepubertal Pelvic Masses Unilocular cysts are virtually always benign, even in this age group, and will regress in
+
+Figure 14.8 Management of pelvic masses in premenarchal and adolescent girls.
+3 to 6 months; thus, they do not require surgical management with oophorectomy or oophorocystectomy.
+Close observation is recommended, and there is a risk of ovarian torsion that must be discussed with the child’s parents (27).
+Recurrence rates after cyst aspiration (either ultrasonographically guided or with laparoscopy) may be as high as 50%.
+Asymptomatic unilocular cystic masses are best managed conservatively because the likelihood of malignancy is low.
+If surgical management is required based on symptoms or uncertainty of diagnosis, attention should be directed to minimizing the risks of subsequent
+
+Figure 14.15 A: Paratubal cyst.
+B: Paratubal cyst, incised.
+infertility resulting from pelvic adhesions.
+In addition, every effort should be made to conserve ovarian tissue.
+In the presence of a malignant unilateral ovarian mass, management may include unilateral oophorectomy rather than more radical surgery, even if the ovarian tumor metastasized (see Chapter 37).
+Analysis of frozen sections may not be reliable.
+In general, conservative surgery is appropriate; further surgery can be performed, if necessary, after an adequate histologic evaluation of the ovarian tumor.
+When symptoms persist in a patient with the clinical diagnosis of PID or tubo-ovarian abscess, laparoscopy should be considered to confirm the diagnosis.
+A clinical diagnosis may be incorrect in as many as one-third of patients (118).
+The surgical management of inﬂammatory masses is rarely necessary in adolescents, except to treat rupture of tuboovarian abscess or failure of medical management with broad-spectrum antibiotics (see Chapter 18).
+Some surgeons advocated laparoscopy to perform irrigation, lysis of adhesions, drainage of unilateral or bilateral pyosalpinx or tubo-ovarian abscess, or extirpation of significant disease (126).
+If surgical management is required because of failed medical therapy, conservative, unilateral adnexectomy usually can be performed in these situations, rather than a pelvic clean-out, thereby maintaining reproductive potential.
+Serous cystadenomas are often multilocular, sometimes with papillary components (Fig.
+14.22).
+The surface epithelial cells secrete serous ﬂuid, resulting in a watery cyst content.
+Psammoma bodies, which are areas of fine calcific granulation, may be scattered within the tumor and are visible on radiograph.
+A frozen section is necessary to distinguish between benign, borderline, and malignant serous tumors because this distinction cannot be made on gross examination alone.
+Mucinous ovarian tumors may grow to large dimensions.
+Benign mucinous tumors typically have a lobulated, smooth surface, are multilocular, and may be bilateral in up to 10% of cases.
+Mucoid material is present within the cystic loculations.
+Five to 10% of mucinous ovarian tumors are malignant.
+They may be difficult to distinguish histologically from metastatic gastrointestinal malignancies.
+The ultrasonographic examination provides information about the size of the mass and its consistency—unilocular cyst, mixed echogenicity, multiloculated cyst, or solid mass—which can help determine management (Figs.
+14.24 and 14.25).
+Solid components, mural nodules, papillary excrescences, and ascites increase the suspicion of malignancy (220).
+A number of different ultrasound scoring systems were developed in an effort to quantify risks of malignancy.
+Transvaginal and transabdominal ultrasonography are complementary in the diagnosis of pelvic masses, particularly those that have an abdominal component.
+Transvaginal ultrasonography has the advantage of providing additional information about the internal architecture or anatomy of the mass.
+Heterogeneous pelvic masses, described as tubo-ovarian abscesses on transabdominal ultrasonography, can be differentiated as pyosalpinx, hydrosalpinx, tubo-ovarian complex, and tubo-ovarian abscess with transvaginal ultrasonography (Fig.
+14.26).
+The diagnostic accuracy of transvaginal ultrasonography in diagnosing endometrioma can be quite high (Fig.
+14.27).
+Figure 14.24 Transvaginal ultrasound of a unilocular ovarian cyst.
+CT seldom is indicated as a primary diagnostic procedure, although it may be helpful in planning treatment when a malignancy is strongly suspected or when a nongynecologic disorder may be present.
+Abdominal ﬂat-plate radiography is not a primary diagnostic procedure, although if used for other indications, it may reveal calcifications that can assist in the discovery or diagnosis of a mass.
+Pelvic calcifications (teeth) consistent with a benign cystic teratoma, a calcified uterine fibroid, or scattered calcifications consistent with psammoma bodies of a papillary serous cystadenoma can be seen with abdominal radiography (Fig.
+14.28).
+Figure 14.25 Transvaginal ultrasonogram of a complex, predominantly solid mass.
+Figure 14.26 Transvaginal ultrasonogram of bilateral tubo-ovarian abscesses.
+Table 14.13 Ultrasonographic Characteristics of Adnexal Masses That May Be Useful in Predicting Malignancy
+
+Unilocular cyst vs.
+multilocular vs.
+solid components
+
+Regular contour vs.
+irregular border
+
+Smooth walls vs.
+nodular vs.
+irregular
+
+Presence or absence of ascites
+
+Unilateral vs.
+An explanation of this diagnosis should be conveyed to the patient, along with a discussion of the likely course of the disease (e.g., growth of uterine leiomyomas, regression of fibroids at menopause, regression of a follicular cyst, the uncertain malignant potential of an ovarian mass).
+All options for management should be presented and discussed, although it is appropriate for the physician to state a recommended approach with an explanation of the reasons for the recommendation.
+Management should be based on the primary symptoms and may include observation with close follow-up, temporizing surgical therapies, medical management, or definitive surgical procedures.
+The management of uterine leiomyomas is dependent on the patient’s age and proximity to anticipated menopause, symptoms, patient preference, and the experience and skills of the clinician.
+Variability in reporting data regarding severity of symptoms, uterine anatomy, and response to therapy makes it difficult to compare different types of therapies, which include observation, medical, surgical, and radiologic-based techniques (see Chapter 15 for discussion of uterine fibroids).
+Ovarian Masses The now-routine application of ultrasound technology to gynecologic examinations led to the more frequent detection of ovarian cysts, sometimes as an incidental finding.
+Ultrasonography is a relatively easy diagnostic study to perform, but this ease led to the labeling of physiologic ovarian morphology and cystic follicles, as pathologic and the subsequent referral of patients for therapies, including surgery, without indications.
+Treatment of ovarian masses that are suspected to be functional tumors is expectant (Fig.
+14.24).
+A number of randomized prospective studies showed no acceleration of the resolution of functional ovarian cysts (some of which were associated with the use of clomiphene citrate or human menopausal gonadotropins) with oral contraceptives compared with observation alone (200).
+Oral contraceptives are effective in reducing the risk of subsequent ovarian cysts and may be appropriate for women who desire both contraception and their noncontraceptive benefits.
+Symptomatic cysts should be evaluated promptly, although mildly symptomatic masses suspected to be functional should be managed with analgesics rather than surgery to avoid the risk of surgical complications, including the development of adhesions that may impair subsequent fertility.
+Surgical intervention is warranted in the presence of severe pain or the suspicion of malignancy or torsion.
+Behcet’s Disease This systemic condition is characterized by genital and oral ulcerations with ocular inﬂammation and many other manifestations (244).
+The cause and the most effective therapy are not well established, although anti-inﬂammatory and immunosuppressive therapies may be effective (245).
+It is suggested that when the cyst is asymptomatic, small (<5–10 cm in diameter), unilocular, and thin walled, with a normal CA125 level, the risk of malignancy is extremely low and these masses can be followed conservatively, without surgery (220,264,265).
+Risk of malignancy in unilocular ovarian cystic tumors less than 10 centimeters in diameter.
+Obstet Gynecol 2003;102:594–599.
+266.
+ACOG Committee Opinion No.
+280.
+Tubo-Ovarian Abscess Tubo-ovarian abscesses, a complication of acute salpingo-oophoritis, are usually unilateral and multilocular (20).
+The symptoms and signs are similar to those of acute salpingitis.
+A ruptured tubo-ovarian abscess is a life-threatening surgical emergency because gram-negative endotoxic shock can develop rapidly.
+Konincky RP, Meuleman C, Demeyere S, et al.
+Suggestive evidence that pelvic endometriosis is a progressive disease, whereas deeply infiltrating endometriosis is associated with pelvic pain.
+Fertil Steril 1991;55:759–765.
+81.
+Porpora MG, Koninckx PR, Piazze J, et al.
+Correlation between endometriosis and pelvic pain.
+J Am Assoc Gynecol Laparosc 1999;6:429–434.
+82.
+Berkley KJ, Rapkin AJ, Papka RE.
+The pains of endometriosis.
+Science 2005;308:1587–1589.
+83.
+Stratton P, Berkley K.
+Chronic pelvic pain and endometriosis: translational evidence of the relationship and implications.
+Hum Reprod Update 2011;17:327–346.
+84.
+Tokushige N, Markham R, Russell P, et al.
+Different types of small nerve fibers in eutopic endometrium and myometrium in women with endometriosis.
+Fertil Steril 2007;88:795–803.
+85.
+Stout AL, Steege JF, Dodson WC, et al.
+Relationship of laparoscopic findings to self-report of pelvic pain.
+Am J Obstet Gynecol 1991;164[Pt 1]:73–79.
+86.
+Rapkin AJ.
+Adhesions and pelvic pain: a retrospective study.
+Obstet Gynecol 1986;68:13–15.
+87.
+Steege JF, Scott AL.
+Resolution of chronic pelvic pain after laparoscopic lysis of adhesions.
+Am J Obstet Gynecol 1991;165:278–283.
+88.
+Swank DJ, Swank-Bordewijk SC, Hop W, et al.
+Laparoscopic adhesiolysis in patients with chronic abdominal pain: a blinded randomized controlled multi-centre trial.
+Lancet 2003;361:1247–1251.
+89.
+Swank DJ, Van Erp WF, Repelaer Van Driel O, et al.
+A prospective analysis of predictive factors on the results of laparoscopic adhesiolysis in patients with chronic abdominal pain.
+Surg Laparosc Endosc Percutan Tech 2003;13:88–94.
+90.
+Hammoud A, Gago LA, Diamond M.
+Adhesions in patients with chronic pelvic pain: a role for adhesiolysis?
+Fertil Steril 2004;82:1483–1491.
+91.
+Peters AAW, Trimbos-Kemper GCM, Admiral C, et al.
+A randomized clinical trial on the benefit of adhesiolysis in patients with intraperitoneal adhesions and chronic pelvic pain.
+Br J Obstet Gynaecol 1992;99:59–62.
+92.
+Howard FM, El-Minawi AM, Sanchez R.
+Conscious pain mapping by laparoscopy in women with chronic pelvic pain.
+Obstet Gynecol 2000;96:934–939.
+93.
+Gupta A, McCarthy S.
+Koninckx PR, Meuleman C, Demeyere S, et al.
+Suggestive evidence that pelvic endometriosis is a progressive disease, whereas deeply infiltrating endometriosis is associated with pelvic pain.
+Fertil Steril 1991;55:759–765.
+7.
+Meuleman C, Vandenabeele B, Fieuws S, et al.
+High prevalence of endometriosis in infertile women with normal ovulation and normospermic partners.
+Fertil Steril 2009;92:68–74.
+8.
+Liu DTY, Hitchcock A.
+Endometriosis: its association with retrograde menstruation, dysmenorrhoea and tubal pathology.
+Br J Obstet Gynecol 1986;93:859–862.
+9.
+Moen MH.
+Endometriosis in women at interval sterilization.
+Acta Obstet Gynecol Scand 1987;66:451–454.
+10.
+Kirshon B, Poindexter AN, Fast J.
+Endometriosis in multiparous women.
+J Reprod Med 1989;34:215–217.
+11.
+Mahmood TA, Templeton A.
+Prevalence and genesis of endometriosis.
+Hum Reprod 1991;6:544–549.
+12.
+Moen MH, Muus KM.
+Endometriosis in pregnant and non-pregnant women at tubal sterilization.
+Hum Reprod 1991;6:699–702.
+13.
+Waller KG, Lindsay P, Curtis P, et al.
+The prevalence of endometriosis in women with infertile partners.
+Eur J Obstet Gynecol Reprod Biol 1993;48:135–139.
+14.
+Waller KG, Shaw MD.
+Kao LC, Germeyer A, Tulac S, et al.
+Expression profiling of endometrium from women with endometriosis reveals candidate genes for disease-based implantation failure and infertility.
+Endocrinology 2003;144:2870–2881.
+115.
+Kyama CM, Mihalyi A, Simsa P, et al.
+Role of cytokines in the endometrial-peritoneal cross-talk and development of endometriosis [review].
+Front Biosci (Elite Ed) 2009;1:444–454.
+116.
+Nasu K, Yuge A, Tsuno A, et al.
+Brosens IA, Verleyen A, Cornillie FJ.
+The morphologic effect of short-term medical therapy of endometriosis.
+Am J Obstet Gynecol 1987;157:1215–1221.
+389.
+Fedele L, Bianchi S, Viezzoli T, et al.
+Gestrinone versus danazol in the treatment of endometriosis.
+Fertil Steril 1989;51:781–785.
+390.
+Wingfield M, Healy DL.
+Endometriosis: medical therapy.
+Baillieres Clin Obstet Gynecol 1993;7:813–838.
+391.
+Hornstein MD, Gleason RE, Barbieri RL.
+A randomized double-blind prospective trial of two doses of gestrinone in the treatment of endometriosis.
+Fertil Steril 1990;53:237–241.
+392.
+Gestrinone Italian Study Group.
+Gestrinone versus a GnRHa for the treatment of pelvic pain associated with endometriosis: a multicenter, randomized, double-blind study.
+Fertil Steril 1996;66:911– 919.
+393.
+Barbieri RL, Ryan KJ.
+Nonpitting edema is indicative of extracellular ﬂuid excess, whereas patients with orthostasis, sunken eyes, parched mouth, and decreased skin turgor have extracellular volume contraction.
+Assessment of end-organ disease in the retina, kidney, and carotid arteries or evidence of peripheral vascular disease by the presence of foot ulcers should alert the clinician to the presence of small-or large-vessel disease.
+Diabetic nephropathy should be documented carefully preoperatively.
+Imaging studies using contrast dye should be avoided, and alternative testing should be performed to reduce the incidence of acute tubular necrosis.
+If a contrast study must be performed, adequate hydration both before and after the procedure is essential, and oral metformin should be withheld for 24 to 48 hours after the procedure.
+Meyer RD.
+Risk factors and comparisons of clinical nephrotoxicity of aminoglycosides.
+Am J Med 1986;80:119–125.
+264.
+Shusterman N, Strom BL, Murray TG, et al.
+The clarity and illumination of the optics allow a better appreciation of fine detail than is possible with the naked eye.
+Laparoscopy is the standard method for the diagnosis of endometriosis and adhesions because no other imaging technique provides the same degree of sensitivity and specificity.
+There are limitations to laparoscopy.
+The view of the operative field may be restricted, and if tissue or ﬂuid becomes attached to the lens, vision may be obscured.
+Soft tissues, intramural myomas, or the inside of a hollow viscus cannot be palpated.
+For assessment of these tissues, an imaging modality, such as ultrasonography, computed tomography (CT), or magnetic resonance imaging (MRI), is superior.
+Because of its ability to view soft tissue, ultrasonography is more accurate than laparoscopy for the evaluation of the inside of adnexal masses.
+The image is obtained by a distally positioned lens and transmitted to the eyepiece via a series of rod shaped lenses.
+The eyepiece can be used to view the peritoneal contents directly or can serve as a point of attachment for a digital video camera.
+Some endoscopes transmit the image through a collection of densely packed fiberoptic bundles—an approach that diminishes resolution, but allows ﬂexibility of the endoscope, and that is of great value for small-caliber telescopes or when the device is designed to be steerable with an articulated distal end.
+Another option is to position a digital chip on the end of the system, which then functions as a camera, obviating the need to have any lenses or fibers to transmit the image, a design that is colloquially called “chip-on-a-stick.”
+
+A laparoscope with an integrated straight channel, parallel to the optical axis, is called an operating laparoscope because the channel allows for the introduction of operating instruments.
+Operative endoscopes are of relatively larger caliber than standard laparoscopes, may have smaller fields of view, and may present increased risks associated with the use of monopolar electrosurgical instruments.
+Standard, viewing-only laparoscopes permit better visualization at a given diameter.
+In general, the wider the diameter of the laparoscope, the brighter the image, resulting from either more light or wider lenses, which improve the viewing experience for the surgeon.
+Narrow-diameter laparoscopes generally allow reduced transfer of light both into and out of the peritoneal cavity; therefore, they require a more sensitive camera or a more powerful light source for adequate illumination.
+In the past, ideal illumination was provided by 10-mm diagnostic laparoscopes, but improvements in optics allowed the 5-mm diameter laparoscope to become the standard in many operating rooms (Fig.
+23.10).
+The viewing angle depicts the relationship of the visual field to the axis of the endoscope and typically ranges from 0 to 45 degrees to the horizontal.
+The 0-degree scope is the standard for gynecologic surgery.
+The 30-degree angle scope is invaluable in difficult situations, such as the performance of laparoscopic sacrocolpopexy, some myomectomies, and hysterectomy in the presence of large myomas.
+The video camera is usually attached to the eyepiece of the endoscope where it captures the image and transmits it to the body of the camera located outside the operative field, where it is processed and sent to a monitor and, if desired, a recording device (Fig.
+23.11).
+Laparoscopes without an optical path were introduced, with the sensor located on the distal tip of the endoscope, a design that requires a remote camera location.
+The resolution capability of the monitor should be at least equal to that provided by the camera.
+Most monitors have the potential to display about 800 horizontal lines of resolution while high definition (HD) systems generally possess 1,080 lines.
+The more light transmitted through the endoscope, the better the video visualization.
+The best
+
+Figure 23.11 Laparoscopic tower.
+This tower comprises a monitor (A), a camera body or base unit (B) attached to a camera sensor; a light source (C) attached to a cable, which in turn will be connected with the endoscope; a still-image printer (D), and an insufﬂation machine (E).
+A video recorder is shown in (F).
+available output is achieved from 250 to 300 watts, usually using xenon or metal halide bulbs.
+Most camera systems are integrated with the light source to vary light output automatically, depending on the amount of exposure required.
+Light guides or cables transmit light from the source to the endoscope via a bundle of densely packed optical fibers (fiberoptic).
+Fiberoptic cables lose function over time, generally secondary to breakage of the fiber bundles, especially if they are mishandled.
+Creation of a Working Space
+
+The peritoneal cavity is only a potential space, so it is necessary to fill it with a gas, typically CO2, to create a working environment.
+Other approaches are being explored that use mechanical lifting systems that allow room air into the peritoneal cavity.
+Carbon dioxide is injected into the peritoneal cavity under pressure by a machine called an insufﬂator.
+Meyer WR, Walsh BW, Grainger DA, et al.
+Thermal balloon and rollerball ablation to treat menorrhagia: a multicenter comparison.
+Obstet Gynecol 1998;92:98–103.
+196.
+Magos AL, Baumann R, Lockwood GM, et al.
+Experience with the first 250 endometrial resections for menorrhagia.
+Lancet 1991;337:1074–1078.
+197.
+Wortman M, Daggett A.
+Hysteroscopic endomyometrial resection.
+JSLS 2000;4:197–207.
+198.
+Overton C, Hargreaves J, Maresh M.
+A national survey of the complications of endometrial destruction for menstrual disorders: the MISTLETOE study.
+Minimally invasive surgical techniques— laser, EndoThermal or endorescetion.
+Br J Obstet Gynaecol 1997;104:1351–1359.
+199.
+Munro MG.
+Complications of hysteroscopic and uterine resectoscopic surgery.
+Obstet Gynecol Clin North Am 2010;37:399–425.
+200.
+Lethaby A, Shepperd S, Cooke I, et al.
+Endometrial resection and ablation versus hysterectomy for heavy menstrual bleeding.
+Cochrane Database Syst Rev 2000;2:CD000329.
+201.
+Pinion SB, Parkin DE, Abramovich DR, et al.
+Randomised trial of hysterectomy, endometrial laser ablation, and transcervical endometrial resection for dysfunctional uterine bleeding.
+BMJ 1994;309:979–983.
+202.
+Eskandar MA, Vilos GA, Aletebi FA, et al.
+Hysteroscopic endometrial ablation is an effective alternative to hysterectomy in women with menorrhagia and large uteri.
+J Am Assoc Gynecol Laparosc 2000;7:339–345.
+203.
+Alexander DA, Naji AA, Pinion SB, et al.
+Randomised trial comparing hysterectomy with endometrial ablation for dysfunctional uterine bleeding: psychiatric and psychosocial aspects.
+BMJ 1996;312:280– 284.
+204.
+Castano PM, Adekunle L.
+Transcervical sterilization.
+Semin Reprod Med 2010;28:103–109.
+205.
+Sugimoto O.
+Diagnostic and therapeutic hysteroscopy for traumatic intrauterine adhesions.
+Am J Obstet Gynecol 1978;131:539–547.
+206.
+March CM, Israel R.
+Gestational outcome following hysteroscopic lysis of adhesions.
+Fertil Steril 1981;36:455–459.
+207.
+Schlaff WD, Hurst BS.
+Preoperative sonographic measurement of endometrial pattern predicts outcome of surgical repair in patients with severe Asherman’s syndrome.
+Fertil Steril 1995;63:410–413.
+208.
+Cooper NA, Smith P, Khan KS, et al.
+Vaginoscopic approach to outpatient hysteroscopy: a systematic review of the effect on pain.
+BJOG 2010;117:532–539.
+209.
+Cooper NA, Khan KS, Clark TJ.
+Local anaesthesia for pain control during outpatient hysteroscopy: systematic review and meta-analysis.
+BMJ 2010;340:c1130.
+210.
+Cicinelli E, Didonna T, Schonauer LM, et al.
+Paracervical anesthesia for hysteroscopy and endometrial biopsy in postmenopausal women.
+A randomized, double-blind, placebo-controlled study.
+J Reprod Med 1998;43:1014–1018.
+211.
+Munro MG, Brooks PG.
+Use of local anesthesia for office diagnostic and operative hysteroscopy.
+J Minim Invasive Gynecol 2010;17:709– 718.
+212.
+Preutthipan S, Herabutya Y.
+Vaginal misoprostol for cervical priming before operative hysteroscopy: a randomized controlled trial.
+Obstet Gynecol 2000;96:890–894.
+213.
+Thomas JA, Leyland N, Durand N, et al.
+The use of oral misoprostol as a cervical ripening agent in operative hysteroscopy: a double-blind, placebo-controlled trial.
+Am J Obstet Gynecol 2002;186:876– 879.
+214.
+Waddell G, Desindes S, Takser L, et al.
+Cervical ripening using vaginal misoprostol before hysteroscopy: a double-blind randomized trial.
+J Minim Invasive Gynecol 2008;15:739–744.
+215.
+Oppegaard KS, Lieng M, Berg A, et al.
+A combination of misoprostol and estradiol for preoperative cervical ripening in postmenopausal women: a randomised controlled trial.
+BJOG 2010;117:53–61.
+216.
+Phillips DR, Nathanson H, Milim SJ, et al.
+Reyes DA, Tang B, Cuschieri A.
+Minimal access surgery (MAS)related surgeon morbidity syndromes.
+Surg Endosc 2006;20:1–13.
+14.
+Gofrit ON, Mikahail AA, Zorn KC, et al.
+Surgeons’ perceptions and injuries during and after urologic laparoscopic surgery.
+Urology 2008;71:404–407.
+15.
+Peiretti M, Zanagnolo V, Bocciolone L, et al.
+Robotic surgery: changing the surgical approach for endometrial cancer in a referral cancer center.
+J Minim Invasive Gynecol 2009;16:427–431.
+16.
+DeNardis SA, Holloway RW, Bigsby GEt, et al.
+All of these drugs have side effects, the most common of which are dry mouth resulting from decreased saliva production, increased heart rate because of vagal blockade, feelings of constipation resulting from decreased gastrointestinal motility, and occasionally, blurred vision caused by blockade of the sphincter of the iris and the ciliary muscle of the lens of the eye.
+Medications commonly used to treat these conditions are listed in Table 26.9.
+A prevalence of 28% has been reported among patients seeking benign gynecologic care and 36% of primary care patients surveyed (13,14).
+The prevalence of fecal incontinence in the United States is expected to increase 59% from 10.6 million in 2010 to 16.8 million in 2050 as the population ages (15).
+Epidemiologic studies of fecal incontinence are compromised by social stigmata and the lack of a uniform definition.
+Definitions of fecal incontinence vary with respect to the type of material passed (solid, liquid, or gas), the frequency and duration of events (once in a lifetime to twice a week), and the impact on quality of life.
+Most authors agree that the true prevalence of this condition is underestimated in the current scientific literature.
+A large health survey in the United States found age, female gender, physical limitations, and poor general health to be independent risk factors associated with fecal incontinence (16).
+Fecal incontinence has tremendous psychosocial and economic implications for individuals and society as a whole.
+The loss of such a basic function can be emotionally devastating, leading to poor self-esteem, depression, social isolation, and decreased quality of life (13,14,17).
+Fecal incontinence is the second leading reason for nursing home placement in the United States, even though less than one-third of individuals with this condition seek medical attention (13,17).
+Solomon MJ, Young CJ, Eyers AA, et al.
+Randomized clinical trial of laparoscopic versus open abdominal rectopexy for rectal prolapse.
+Br J Surg 2002;89:35–39.
+233.
+Tou S, Brown SR, Malik AI, et al.
+Surgery for complete rectal prolapse in adults.
+Cochrane Database Syst Rev 2008;4:CD001758.
+234.
+Delorme R.
+Wagner T, Wirth J, Meyer J, et al.
+Autosomal sex reversal and campomelic dysplasia are caused by mutations in and around the SRY-related gene SOX9.
+Cell 1994;79:1111–1120.
+16.
+Zanaria E, Bardoni B, Dabovic B, et al.
+Xp duplications and sex reversal.
+Philos Trans R Soc Lond B Biol Sci 1995;350:291–296.
+17.
+Cotinot C, Pailhoux E, Jaubert F, et al.
+Molecular genetics of sex determination.
+Semin Reprod Med 2002;20:157–167.
+18.
+Barbaux S, Niaudet P, Gubler MC, et al.
+Donor splice-site mutations in WTI are responsible for Frasier syndrome.
+Nat Genet 1997;17:467–470.
+19.
+MacLaughlin DT, Donahoe PK.
+Mechanisms of disease: sex determination and differentiation.
+N Engl J Med 2004;350:367–378.
+20.
+Achermann JC, Ito M, Hindmarsh PC, et al.
+Amrhein JA, Meyer WJ III, Jones HW Jr, et al.
+Androgen insensitivity in man: evidence of genetic heterogeneity.
+Proc Natl Acad Sci USA 1976;73:891–894.
+69.
+Rock JA.
+Anomalous development of the vagina.
+Semin Reprod Endocrinol 1986;4:1–28.
+70.
+Frank RT.
+The formation of an artificial vagina.
+Am J Obstet Gynecol 1938;35:1053–1055.
+71.
+Rock JA, Zacur HA, Diugi AM, et al.
+Pregnancy success following surgical correction of imperforate hymen and complete transverse vaginal septum.
+Obstet Gynecol 1982;59:448–451.
+72.
+Williams EA.
+Uterovaginal agenesis.
+Ann R Coll Surg Engl 1976;58:266–277.
+73.
+Ingram JN.
+The bicycle seat stool in the treatment of vaginal agenesis and stenosis: a preliminary report.
+Am J Obstet Gynecol 1982;140:867–873.
+74.
+McIndoe A.
+Hair that shows no androgen dependence includes lanugo, eyebrows, and eyelashes.
+The hair of the limbs and portions of the trunk exhibits minimal sensitivity to androgens.
+All affected women should be advised to notify their physicians of chronic headaches, visual disturbances (particularly tunnel vision consistent with bitemporal hemianopsia), and extraocular muscle palsies.
+Formal visual field testing is rarely helpful, unless imaging suggests compression of the optic nerves.
+Autopsy and radiographic series reveal that 14.4% to 22.5% of the US population harbor microadenomas, and approximately 25% to 40% stain positively for prolactin (292).
+Clinically significant pituitary tumors requiring some type of intervention affect only 14 per 100,000 individuals (292)
+
+Expectant Management In women who do not desire fertility, expectant management can be used for both microadenomas and hyperprolactinemia without an adenoma while menstrual function remains intact.
+Keye WR, Yuen BH, Knopf RF, et al.
+Puscheck EE, Jeyendran RS.
+The impact of male factor on recurrent pregnancy loss.
+Curr Opin Obstet Gynecol 2007;19:222–228.
+59.
+Ghanem H, Shamloul R.
+An evidence-based perspective to the medical treatment of male infertility: a short review.
+Urol Int 2009;82:125–129.
+60.
+Oliva A, Dotta A, Multigner L.
+Pentoxifylline and antioxidants improve sperm quality in male patients with varicocele.
+Fertil Steril 2009;91:1536–1539.
+61.
+Practice Committee of American Society for Reproductive Medicine.
+Report on varicocele and infertility.
+Fertil Steril 2008;90:S247–249.
+62.
+Pasqualotto FF, Lucon AM, de Goes PM, et al.
+Semen profile, testicular volume, and hormonal levels in infertile patients with varicoceles compared with fertile men with and without varicoceles.
+Fertil Steril 2005;83:74–77.
+63.
+Pasqualotto FF, Sundaram A, Sharma RK, et al.
+Semen quality and oxidative stress scores in fertile and infertile patients with varicocele.
+Fertil Steril 2008;89:602–607.
+64.
+Marmar JL, Agarwal A, Prabakaran S, et al.
+Reassessing the value of varicocelectomy as a treatment for male subfertility with a new meta-analysis.
+Fertil Steril 2007;88:639–648.
+65.
+Pasqualotto FF, Pasqualotto EB.
+Reassessing the value of varicocelectomy as a treatment for male subfertility with a new meta-analysis.
+Fertil Steril 2007;88:1710.
+66.
+Group ECW.
+Intrauterine insemination.
+Hum Reprod Update 2009;15:265–277.
+67.
+Carroll N, Palmer JR.
+A comparison of intrauterine versus intracervical insemination in fertile single women.
+Fertil Steril 2001;75:656– 660.
+68.
+Besselink DE, Farquhar C, Kremer JA, et al.
+Cervical insemination versus intra-uterine insemination of donor sperm for subfertility.
+Cochrane Database Syst Rev 2008;2:CD000317.
+69.
+Kovacic B, Vlaisavljevic V, Reljic M.
+Clinical use of pentoxifylline for activation of immotile testicular sperm before ICSI in patients with azoospermia.
+J Androl 2006;27:45–52.
+70.
+Custers IM, Flierman PA, Maas P, et al.
+Immobilisation versus immediate mobilisation after intrauterine insemination: randomised controlled trial.
+BMJ 2009;339:b4080.
+71.
+Bensdorp AJ, Cohlen BJ, Heineman MJ, et al.
+Intra-uterine insemination for male subfertility.
+Cochrane Database Syst Rev 2007;3:CD000360.
+72.
+Cohlen BJ, Vandekerckhove P, te Velde ER, et al.
+Timed intercourse versus intra-uterine insemination with or without ovarian hyperstimulation for subfertility in men.
+Cochrane Database Syst Rev 2000;2:CD000360.
+73.
+Francavilla F, Sciarretta F, Sorgentone S, et al.
+Intrauterine insemination with or without mild ovarian stimulation in couples with male subfertility due to oligo/astheno-and/or teratozoospermia or antisperm antibodies: a prospective cross-over trial.
+Fertil Steril 2009;92:1009–1011.
+74.
+Ford WC, Mathur RS, Hull MG.
+Intrauterine insemination: is it an effective treatment for male factor infertility?
+Baillieres Clin Obstet Gynaecol 1997;11:691–710.
+75.
+Merviel P, Heraud MH, Grenier N, et al.
+Predictive factors for pregnancy after intrauterine insemination (IUI): an analysis of 1038 cycles and a review of the literature.
+Fertil Steril 2010;93:79–88.
+76.
+Badawy A, Elnashar A, Eltotongy M.
+Effect of sperm morphology and number on success of intrauterine insemination.
+Fertil Steril 2009;91:777–781.
+77.
+Dickey RP, Taylor SN, Lu PY, et al.
+Effect of diagnosis, age, sperm quality, and number of preovulatory follicles on the outcome of multiple cycles of clomiphene citrate-intrauterine insemination.
+Fertil Steril 2002;78:1088–1095.
+78.
+Van Voorhis BJ, Barnett M, Sparks AE, et al.
+Effect of the total motile sperm count on the efficacy and cost-effectiveness of intrauterine insemination and in vitro fertilization.
+Fertil Steril 2001;75:661– 668.
+79.
+Bagis T, Haydardedeoglu B, Kilicdag EB, et al.
+Single versus double intrauterine insemination in multi-follicular ovarian hyper-stimulation cycles: a randomized trial.
+Hum Reprod 2010;25:1684– 1690.
+80.
+Practice Committee of American Society for Reproductive Medicine; Practice Committee of Society for Assisted Reproductive Technology.
+Genetic considerations related to intracytoplasmic sperm injection (ICSI).
+Fertil Steril 2008;90:S182–S184.
+81.
+ESHRE Capri Workshop Group.
+Male infertility update.
+Hum Reprod 1998;13:2025–2032.
+82.
+Rosen MP, Shen S, Dobson AT, et al.
+Oocyte degeneration after intracytoplasmic sperm injection: a multivariate analysis to assess its importance as a laboratory or clinical marker.
+Fertil Steril 2006;85:1736–1743.
+83.
+Keegan BR, Barton S, Sanchez X, et al.
+Isolated teratozoospermia does not affect in vitro fertilization outcome and is not an indication for intracytoplasmic sperm injection.
+Fertil Steril 2007;88:1583– 1588.
+84.
+Practice Committee of American Society for Reproductive Medicine; Practice Committee of Society for Assisted Reproductive Technology.
+Round spermatid nucleus injection (ROSNI).
+Fertil Steril 2008;90:S199–S201.
+85.
+Practice Committee of American Society for Reproductive Medicine.
+Intracytoplasmic sperm injection (ICSI).
+Fertil Steril 2008;90:S187.
+86.
+Practice Committee of American Society for Reproductive Medicine in collaboration with Society for Male Reproduction and Urology.
+Evaluation of the azoospermic male.
+Fertil Steril 2008;90:S74–S77.
+87.
+Lee R, Li PS, Goldstein M, et al.
+A decision analysis of treatments for nonobstructive azoospermia associated with varicocele.
+Fertil Steril 2009;92:188–196.
+88.
+Weedin JW, Khera M, Lipshultz LI.
+Varicocele repair in patients with nonobstructive azoospermia: a meta-analysis.
+JUrol 2010;183:2309–2315.
+89.
+Pryor JL, Kent-First M, Muallem A, et al.
+Microdeletions in the Y chromosome of infertile men.
+N Engl J Med 1997;336:534–539.
+90.
+Ferlin A, Arredi B, Speltra E, et al.
+Sauer R, Roussev R, Jeyendran RS, et al.
+Prevalence of antiphospholipid antibodies among women experiencing unexplained infertility and recurrent implantation failure.
+Fertil Steril 2010; 93:2441–2443.
+278.
+Practice Committee of American Society for Reproductive Medicine.
+Anti-phospholipid antibodies do not affect IVF success.
+Fertil Steril 2008;90:S172–S173.
+279.
+Bellver J, Soares SR, Alvarez C, et al.
+Papanikolaou EG, D’Haeseleer E, Verheyen G, et al.
+Live birth rate is significantly higher after blastocyst transfer than after cleavage-stage embryo transfer when at least four embryos are available on day 3 of embryo culture.
+A randomized prospective study.
+Hum Reprod 2005;20:3198–3203.
+363.
+Lane M, Gardner DK.
+Embryo culture medium: which is the best?
+Best Pract Res Clin Obstet Gynaecol 2007;21:83–100.
+364.
+Blake DA, Farquhar CM, Johnson N, et al.
+Cleavage stage versus blastocyst stage embryo transfer in assisted conception.
+Cochrane Database Syst Rev 2007;4:CD002118.
+365.
+Ambartsumyan G, Clark AT.
+Robb JA, Benirschke K, Barmeyer R.
+Puscheck EE, Jeyendran RS.
+The impact of male factor on recurrent pregnancy loss.
+Curr Opin Obstet Gynecol 2007;19:222–228.
+285.
+Dewan S, Puscheck EE, Coulam CB, et al.
+Y-chromosome microdeletions and recurrent pregnancy loss.
+Fertil Steril 2006;85: 441–445.
+286.
+Rubio C, Sim´on C, Blanco J, et al.
+Implications of sperm chromosome abnormalities in recurrent miscarriage.
+J Assist Reprod Genet 1999;16:253–258.
+287.
+Saxena P, Misro MM, Chaki SP, et al.
+Is abnormal sperm function an indicator among couples with recurrent pregnancy loss?
+Fertil Steril 2008;90:1854–1858.
+288.
+Gil-Villa AM, Cardona-Maya W, Agarwal A, et al.
+Naeye RL.
+Murray MJ, Meyer WR, Zaino RJ, et al.
+A critical analysis of the accuracy, reproducibility, and clinical utility of histologic endometrial dating in fertile women.
+Fertil Steril 2004;81:1333–1343.
+334.
+Coulam CB, Wagenknecht D, McIntyre JA, et al.
+Occurrence of other reproductive failures among women with recurrent spontaneous abortion.
+Am J Reprod Immunol 1991;25:96–98.
+335.
+Fedele L, Acaia B, Parazzini F, et al.
+Ectopic pregnancy and recurrent spontaneous abortion: two associated reproductive failures.
+Obstet Gynecol 1989;73:206–208.
+336.
+Acaia B, Parazzini F, La Vecchia C, et al.
+Increased frequency of complete hydatidiform mole in women with repeated abortion.
+Gynecol Oncol 1988;31:310–314.
+337.
+Hughes N, Hamilton EF, Tulandi T.
+Obstetric outcome in women after multiple spontaneous abortions.
+J Reprod Med 1991;36:165– 166.
+338.
+Martius JA, Steck T, Oehler MK, et al.
+Meyer LR, Klipstein S, Hazlett WD, et al.
+A prospective randomized controlled trial of preimplantation genetic screening in the “good prognosis” patient.
+Fertil Steril 2009;91:1731–1738.
+357.
+Hardarson T, Hanson C, Lundin K, et al.
+Preimplantation genetic screening in women of advanced maternal age caused a decrease in clinical pregnancy rate: a randomized controlled trial.
+Hum Reprod 2008;23:2806–2812.
+358.
+Remoh´J, Gallardo E, Levy M, et al.
+Oocyte donation in women with recurrent pregnancy loss.
+Hum Reprod 1996;11:2048–3051.
+359.
+Querleu D, Brasme TL, Parmentier D.
+Ultrasound-guided transcervical metroplasty.
+Fertil Steril 1990;54:995–998.
+360.
+Karande VC, Gleicher N.
+Resection of uterine septum using gynaecoradiological techniques.
+Hum Reprod 1999;14:1226–1229.
+361.
+Raziel A, Herman A, Strassburger D, et al.
+The outcome of in vitro fertilization in unexplained habitual aborters concurrent with secondary infertility.
+Fertil Steril 1997;67:88–92.
+362.
+Fedele L, Bianchi S.
+Habitual abortion: endocrinological aspects.
+Curr Opin Obstet Gynecol 1995;7:351–356.
+363.
+Karamardian LM, Grimes DA.
+Luteal phase deficiency: effect of treatment on pregnancy rates.
+Am J Obstet Gynecol 1992;167:1391– 1398.
+364.
+Clifford K, Rai R, Watson H, et al.
+Mayer K, Meyer S, Reinholz-Muhly M, et al.
+Malignant mesotheliomas should be distinguished from benign multicystic peritoneal mesothelioma (multilocular peritoneal inclusion cyst), and ovarian tumor implants and primary peritoneal m¨ullerian neoplasms.
+Clinical Features More than 80% of epithelial ovarian cancers are found in postmenopausal women (Fig.
+37.8).
+In postmenopausal women with unilocular cysts measuring 8 to 10 cm or less and normal serial CA125 levels, expectant management is acceptable, and this approach may decrease the number of surgical interventions (100–102).
+The diagnosis of an ovarian cancer requires an exploratory laparotomy.
+The preoperative evaluation of the patient with an adnexal mass is outlined in Figure 14.19 (see Chapter 14).
+Before the planned exploration, the patient should undergo routine hematologic and biochemical assessments.
+A preoperative evaluation in a patient undergoing laparotomy should include a radiograph of the chest.
+Abdominal and pelvic computed tomography (CT) or MRI are of limited value for a patient with a definite pelvic mass (103–105).
+Other neoplasms were reported (e.g., adenocarcinomas, melanomas, which may arise from the skin or retinal anlage, and sarcomas, including leiomyosarcomas and mixed mesodermal tumors) (2).
+Carcinomas may arise from any of the epithelial elements.
+The preoperative evaluation and differential diagnosis of immature teratomas are the same as for other germ cell tumors.
+Some of these lesions will contain calcifications similar to those of mature teratomas, which can be detected by a radiograph of the abdomen or by ultrasonography.
+Persistent unilocular ovarian cysts in a general population of postmenopausal women: is there a place for expectant management?
+Obstet Gynecol 2003;102:589– 593.
+101.
+Modesitt SC, Pavlik EJ, Ueland FR, et al.
+Risk of malignancy in unilocular ovarian cystic tumors less than 10 centimeters in diameter.
+Obstet Gynecol 2003;102:594–599.
+102.
+Roman LD.
+Small cystic pelvic masses in older women: is surgical removal necessary?
+Gynecol Oncol 1998;69:1–2.
+103.
+Bristow RE, Duska LR, Lambrou NC, et al.
+A model for predicting surgical outcome in patients with advanced ovarian carcinoma using computed tomography.
+Cancer 2000;89:1532–1540.
+104.
+Togashi K.
+Ovarian cancer: the clinical role of US, CT, and MRI.
+Eur Radiol 2003;13(Suppl 4):L87–L104.
+105.
+Jung SE, Lee JM, Rha SE, et al.
+CT and MR imaging of ovarian tumors with emphasis on differential diagnosis.
+Radiographics 2002;22:1305–1325.
+106.
+Makhija S, Howden N, Edwards R, et al.
+Positron emission tomography/computed tomography imaging for the detection of recurrent ovarian and fallopian tube carcinoma: a retrospective review.
+Gynecol Oncol 2002;85:53–58.
+107.
+Kurokawa T, Yoshida Y, Kawahara K, et al.
+Whole-body PET with FDG is useful for following up an ovarian cancer patient with only rising CA-125 levels within the normal range.
+Ann Nucl Med 2002;16:491–493.
+108.
+Hacker NF, Berek JS, Lagasse LD.
+Gastrointestinal operations in gynecologic oncology.
+In: Knapp RE, Berkowitz RS, eds.
+Gynecologic oncology.
+2nd ed.
+New York: McGraw-Hill, 1993:361–375.
+109.
+Plentl AM, Friedman EA.
+The Nissen-Meyer study from Norway showed that a single course of cyclophosphamide improved overall survival rates (92).
+Numerous trials demonstrated the benefit of adjuvant chemotherapy for certain subgroups of patients (93).
+Meyer W.
+Nissen-Meyer R.
+The Scandinavian clinical trials.
+Experientia Suppl 1982;41:571–579.
+93.
+Bonadonna G, Valagussa P.

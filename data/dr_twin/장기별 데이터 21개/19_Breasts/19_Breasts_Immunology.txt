@@ -1,0 +1,93 @@
+The Mls antigens in these mouse strains are encoded by retroviruses, such as the mouse mammary tumor virus, that have become stably integrated at various sites in the mouse chromosomes.
+The HV4 loop is the predominant binding site for viral superantigens, at least for the Mls antigens encoded by the endogenous mouse mammary tumor viruses.
+Fig.
+Acha-Orbea, H., Finke, D., Attinger, A., Schmid, S., Wehrli, N., Vacheron, S., Xenarios, I., Scarpellino, L., Toellner, K.M., MacLennan, I.C., et al.: Interplays between mouse mammary tumor virus and the cellular and humoral immune response.
+Immunol.
+Rev.
+1999, 168:287–303.
+Kappler, J.W., Staerz, U., White, J., and Marrack, P.: T cell receptor Vb elements which recognize Mls-modified products of the major histocompatibility complex.
+Nature 1988, 332:35–40.
+Rasmussen, L.K., Johnsen, L.B., Petersen, T.E., and Sørensen, E.S.: Human GlyCAM-1 mRNA is expressed in the mammary gland as splicing variants and encodes various aberrant truncated proteins.
+Immunol.
+Lett.
+2002, 83:73–75.
+Rosen, S.D.: Ligands for L-selectin: homing, inflammation, and beyond.
+Annu.
+Rev.
+Immunol.
+2004, 22:129–156.
+The principal sites of IgA synthesis and secretion are the gut, the respiratory epithelium, the lactating breast, and various other exocrine glands such as the salivary and tear glands.
+It is believed that the primary functional role of IgA antibodies is to protect epithelial surfaces from infectious agents, just as IgG antibodies protect the extracellular spaces inside tissues.
+IgA antibodies are secreted in breast milk and are transferred to the gut of the newborn infant, where they provide protection from newly encountered bacteria until the infant can synthesize its own protective antibody.
+Maternal IgG is ingested by the newborn animal from its mother’s milk and colostrum, the protein-rich fluid secreted by the early postnatal mammary gland.
+Dimeric IgA predominates in secretions across epithelia, including breast milk.
+The fetus receives IgG from the mother by transplacental transport.
+It also includes the exocrine glands associated with these organs, such as the conjunctivae and lacrymal glands of the eye, the salivary glands, and the lactating breast (Fig.
+12.1).
+respiratory tract gastrointestinal tract urogenital tract conjunctiva esophagus stomach intestine sinus middle ear trachea lungs oral cavity lachrymal gland salivary gland Mucosal tissues of the human body mammary gland kidney uterus bladder vagina Fig.
+The lactating breast is also part of the mucosal immune system.
+be protected.
+The human immunodeficiency virus (HIV) that causes AIDS enters through the mucosa of the urogenital tract or is secreted into breast milk and passed from mother to child in this way.
+However, the colon, lactating mammary gland, and salivary glands express CCL28 (MEC, mucosal epithelial chemokine), which is a ligand for the receptor CCR10 on gut-primed lymphocytes and attracts IgA-producing B lymphoblasts to these tissues.
+Nevertheless, some lymphocytes that have been primed in the GALT, for example, can also recirculate as effector cells to other mucosal tissues such as the respiratory tract, urogenital tract, and lactating breast.
+An important example of this is the induction of IgA antibody production in the lactating breast by natural infection or vaccination of mucosal surfaces such as the intestine.
+This is because the vasculature of the lactating breast expresses MAdCAM-1 and the phenomenon is a crucial means of generating protective immunity that can be transmitted to infants by passive transfer of the antibodies in milk.
+Most IgA antibody is synthesized in plasma cells lying just beneath epithelial basement membranes of the gut, the respiratory epithelia, the tear and salivary glands, and the lactating mammary gland.
+The IgA dimer linked by a J chain diffuses across the basement membrane and is bound by the pIgR on the basolateral surface of the epithelial cell.
+The bound complex undergoes transcytosis, by which it is transported in a vesicle across the cell to the apical surface.
+There the pIgR is cleaved, leaving the extracellular IgA‑binding component bound to the IgA molecule as the so‑called secretory component.
+Although not shown, carbohydrate on the secretory component binds to mucins in mucus and holds the IgA at the epithelial surface.
+The residual piece of the pIgR is nonfunctional and is degraded.
+IgA is transported across epithelia in this way into the lumina of several organs that are in contact with the external environment.
+Fig.
+12.12 Mucosal IgA has several functions in epithelial surfaces.
+Recruitment of lymphocytes to the colon, lactating mammary gland, and salivary glands 12.4 Multiple Choice: Which of the following is a correct statement?
+A.
+An important route of virus transmission is from an infected mother to child, which can occur in utero, during birth, or through breast milk.
+Rates of transmission from an untreated infected mother to her child vary (from about 15% to 45%), depending on the viral load in the mother and whether the mother breastfeeds the child, as breastfeeding increases the risk of transmission.
+The use of antiretroviral drugs to decrease maternal viral load during pregnancy dramatically reduces the transmission rate to the child (see Section 1335).
+The virus can be transmitted as free infectious particles or via infected cells for which the virus has tropism (for example, CD4 T cells and macrophages).
+Infected cells are found in blood, but can also be present in semen or vaginal secretions, as well as breast milk; free virus is present in blood, semen, vaginal fluid, or mother’s milk.
+As we discuss in the next section, HIV virions can differentially express gp120 variants that bind either CCR5 or CXCR4, thereby influencing the cell types infected.
+The routine use of condoms greatly reduces the risk of HIV transmission, as does restraint from breastfeeding by infected mothers of newborns.
+Strains of mice lacking the RAG and STAT1 proteins, thus being deficient in both adaptive and certain innate immune mechanisms, develop gut epithelial and breast tumors.
+HER-2/neu is overexpressed in many adenocarcinomas, including breast and ovarian cancers, where it is associated with a poor clinical prognosis.
+An example is underglycosylated mucin, MUC-1, which is expressed by several tumors, including breast and pancreatic cancers.
+The sixth category consists of novel proteins that are generated when one or more introns are retained in the mRNA transcribed from a gene, which occurs in melanoma.
+Striking improvements in survival have been reported for breast cancer patients treated with the monoclonal antibody trastuzumab (Herceptin), which targets the receptor HER-2/neu.
+This receptor is overexpressed in about one-quarter of breast cancer patients and is associated with a poor prognosis.
+Herceptin is thought to act by blocking the binding of the natural ligand (so far unidentified) to this receptor, and by downregulating the level of expression of the receptor.
+DNA vaccines are being tested in human trials for malaria, influenza, HIV infection, and breast cancer.
+Hortobagyi, G.N.: Trastuzumab in the treatment of breast cancer.
+N.
+Engl.
+J.
+Med.
+2005, 353:1734–1736.
+Kreitman, R.J., Wilson, W.H., Bergeron, K., Raggio, M., Stetler-Stevenson, M., FitzGerald, D.J., and Pastan, I.: Efficacy of the anti-CD22 recombinant immunotoxin BL22 in chemotherapy-resistant hairy-cell leukemia.
+N.
+Engl.
+J.
+Med.
+2001, 345:241–247.
+Verma, S., Miles, D., Gianni, L., Krop, I.E., Welslau, M., Baselga, J., Pegram, M., Oh, D.Y., Diéras, V., Guardino, E., et al.: Trastuzumab emtansine for HER2-positive advanced breast cancer.
+N.
+Engl.
+J.
+Med.
+2012, 367:1783–1791.
+Weiner, L.M., Dhodapkar MV, and Ferrone S.: Monoclonal antibodies for cancer immunotherapy.
+Lancet 2009, 373:1033–1040.
+CCL28 (MEC, mucosal epithelial chemokine) Chemokine made by colonic intestinal cells, salivary gland, and lactating mammary gland cells that binds CCR10 to recruit B lymphocytes producing IgA into these tissues.
+CCR1   Chemokine receptor expressed by neutrophils, monocytes, B cells, and dendritic cells, that binds several chemokines, including CCL6 and CCL9.
+CCR6 Chemokine receptor expressed by follicular and marginal zone B cells and dendritic cells that binds CCL20.
+HER-2/neu A receptor tyrosine kinase overexpressed in many cancers, particularly breast cancer, that is the target of trastuzumab (Herceptin) used in its treatment.
+T-DM1 An antibody-drug conjugate combining trastuzumab (Herceptin) with mertansine used to treat recurrent metastatic breast cancer previously treated with a different trastuzumab drug conjugate.
+TdT See terminal deoxynucleotidyl transferase.
+TEPs See thioester-containing proteins.
+terminal deoxynucleotidyl transferase (TdT) Enzyme that inserts nontemplated N-nucleotides into the junctions between gene segments in T-cell receptor and immunoglobulin V-region genes during their assembly.
+thymus A central lymphoid organ, in which T cells develop, situated in the upper part of the middle of the chest, just behind the breastbone.
+trastuzumab Humanized antibody to HER-2/neu used in treatment of breast cancer.
+TRECs See T-cell receptor excision circles.
+TRIF An adaptor protein that alone is involved in signaling by TLR-3, and that when paired with TRAM, functions in signaling by TLR-4.
+TRIKA1 A complex of the E2 ubiquitin ligase UBC13 and cofactor Uve1A, that interacts with TRAF6 in forming the K63 polyubiquitin signaling scaffold in TLR signaling downstream of MyD88.

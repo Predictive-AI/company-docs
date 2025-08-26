@@ -1,0 +1,1180 @@
+Examples of large molecules lost during routine fixation in aqueous fixatives are:  glycogen (an intracellular storage carbohydrate common in liver and muscle cells), and  proteoglycans and glycosaminoglycans (extracellular complex carbohydrates found in connective tissue).
+These molecules can be preserved, however, by using a non-aqueous fixative  for glycogen or by adding specific binding agents to the fixative solution that preserve extracellular carbohydrate-containing molecules.
+Soluble components, ions, and small molecules are also lost during the preparation of paraffin sections.
+chapter 1 TABLE Some Basic and Acidic Dyes1.2 Dye Color Basic dyes Methyl green Green Methylene blue Blue Pyronin G Red Toluidine blue Blue Acidic dyes Acid fuchsin Red Aniline blue Blue Eosin Red Orange G Orange
+
+Intermediary metabolites, glucose, sodium, chloride, and similar substances are lost during preparation of routine H&E paraffin sections.
+Many of these substances can be studied in special preparations, sometimes with considerable loss of structural integrity.
+These small soluble ions and molecules do not make up the formed elements of a tissue; they participate in synthetic processes or cellular reactions.
+When they can be preserved and demonstrated by specific  At a slightly acidic to neutral pH (5 to 7), sulfate and phos phate groups are ionized and available for reaction with the basic dye by electrostatic linkages.
+ At low pH (below 4), only sulfate groups remain ionized methods, they provide invaluable information about cell metabolism, active transport, and other vital cellular pro cesses.
+Water, a highly versatile molecule, participates in these reactions and processes and contributes to the stabilization of macromolecular structure through hydrogen bonding.
+Chemical Basis of Staining
+
+Hematoxylin and eosin are the most commonly used dyes in histology.
+An acidic dye, such as eosin, carries a net negative charge on its colored portion and is described by the general formula [Na dye ].
+A basic dye carries a net positive charge on its colored portion and is described by the general formula [dye Cl ].
+Hematoxylin does not meet the definition of a strict basic dye but has properties that closely resemble those of a basic dye.
+The color of a dye is not related to whether it is basic or acidic, as can be noted by the examples of basic and acidic dyes listed in Table 1.2.
+Basic dyes react with anionic components of cells and tissue (components that carry a net negative charge).
+Anionic components include the phosphate groups of nucleic acids, the sulfate groups of glycosaminoglycans, and the carboxyl groups of proteins.
+The ability of such anionic groups to react with a basic dye is called basophilia [Gr., base-loving].
+Tissue components that stain with hematoxylin also exhibit basophilia.
+The reaction of the anionic groups varies with pH.
+Thus:  At a high pH (about 10), all three groups are ionized and avail able for reaction by electrostatic linkages with the basic dye.
+and react with basic dyes.
+Therefore, staining with basic dyes at a specific pH can be used to focus on specific anionic groups; because the specific anionic groups are found predominantly on certain macromolecules, the staining serves as an indicator of these macromolecules.
+As mentioned, hematoxylin is not, strictly speaking, a basic dye.
+It is used with a mordant (i.e., an intermediate link between the tissue component and the dye).
+The mordant causes the stain to resemble a basic dye.
+The linkage in the tissue–mordant–hematoxylin complex is not a simple electrostatic linkage; when sections are placed in water, hematoxylin does not dissociate from the tissue.
+Hematoxylin lends itself to those staining sequences in which it is followed by aqueous solutions of acidic dyes.
+True basic dyes, as distinguished from hematoxylin, are not generally used in sequences in which the basic dye is followed by an acidic dye.
+The basic dye then tends to dissociate from the tissue during the aqueous solution washes between the two dye solutions.
+Acidic dyes react with cationic groups in cells and tissues, particularly with the ionized amino groups of proteins.
+The reaction of cationic groups with an acidic dye is called acidophilia [Gr., acid-loving].
+Reactions of cell and tissue components with acidic dyes are neither as specific nor as precise as reactions with basic dyes.
+Although electrostatic linkage is the major factor in the primary binding of an acidic dye to the tissue, it is not the only one; because of this, acidic dyes are sometimes used in combinations to color different tissue constituents selectively.
+For example, three acidic dyes are used in the Mallory staining technique: aniline blue, acid fuchsin, and orange G.
+In general, a capture reagent, either a dye or a heavy metal, is used to trap or bind the reaction product of the enzyme by precipitation at the site
+
+FIGURE 1.3 • Electron histochemical procedure for localization of membrane ATPase in epithelial cells of rabbit gallbladder.
+Dark areas visible on the electron micrograph show the location of the enzyme ATPase.
+In recent clinical studies, mono-clonal antibodies conjugated with immunotoxins, chemotherapy agents, or radioisotopes have been used to deliver therapeutic agents to specific tumor cells in the body.
+The membranous organelles include:  the plasma (cell) membrane, a lipid bilayer that forms the cell boundary as well as the boundaries of many organelles within the cell; rough-surfaced endoplasmic reticulum (rER), a region of endoplasmic reticulum associated with ribosomes and the site of protein synthesis and modification of newly synthesized proteins;  smooth-surfaced endoplasmic reticulum (sER), a region of endoplasmic reticulum involved in lipid and steroid synthesis but not associated with ribosomes; Golgi apparatus, a membranous organelle composed of multiple ﬂattened cisternae responsible for modifying, sorting, and packaging proteins and lipids for intracellular or extracellular transport;  endosomes, membrane-bounded compartments interposed within endocytotic pathways that have the major function of sorting proteins delivered to them via endocytotic vesicles and redirecting them to different cellular compartments for their final destination;  lysosomes, small organelles containing digestive enzymes that are formed from endosomes by targeted delivery of unique lysosomal membrane proteins and lysosomal enzymes;  transport vesicles—including pinocytotic vesicles, endocytotic vesicles, and coated vesicles—that are involved in both endocytosis and exocytosis and vary in shape and the material that they transport;  mitochondria, organelles that provide most of the energy to the cell by producing adenosine triphosphate (ATP) in the process of oxidative phosphorylation; and  peroxisomes, small organelles involved in the production and degradation of H2O2 and degradation of fatty acids.
+Nucleus 3–10 Largest organelle within the cell Surrounded by two membranes (nuclear with distinct boundary envelope) containing nuclear pore complexes and perinuclear cisternal space Often visible nucleoli and Regions with condensed and diffused chromatin pattern regions chromatin pattern (heterochromatin and euchromatin) Nucleolus 1–2 Roughly circular, basophilic Dense, nonmembranous structure region within the nucleus containing fbrillar and granular material Visible in living cells throughout interphase with interference microscopy Plasma membrane 0.008–0.01 Not visible External membrane and membranes surrounding membranous organelles of cell; two inner and outer electron-dense layers separated by intermediate electron-lucent layer rER Area 5–10 Often observed as basophilic Flattened sheets, sacs, and tubes of region of cytoplasm referred membranes with attached ribosomes to as ergastoplasm sER Throughout Not visible Flattened sheets, sacs, and tubes of cytoplasm Cytoplasm in region of sER may membranes without attached ribosomes exhibit distinct eosinophilia Golgi apparatus Area 5–10 Sometimes observed as Stack of fattened membrane sheets, “negative staining” region often adjacent to one side of nucleus Appears as network in heavy metal–stained preparations Visible in living cells with interference microscopy TABLE Review of Organelles and Cytoplasmic Inclusions: A Key to Light Microscopic and Electron Microscopic Identification2.1 Organelle or Inclusion Size (m) Light Microscopic Features Electron Microscopic Features continued next page chapter 2 Cell Cytoplasm MEMBRANOUS ORGANELLES TABLE Review of Organelles and Cytoplasmic Inclusions: A Key to Light Microscopic and Electron Microscopic Identification (Cont.)2.1 Organelle or Inclusion Size (m) Light Microscopic Features Electron Microscopic Features Secretory vesicles 0.050–1.0 Observed only when vesicles Many relatively small, membrane-bounded are very large (e.g., zymogen vesicles of uniform diameter, often granules in pancreas) polarized on one side of cell Mitochondria 0.2–7 Sometimes observed in Two-membrane system: Outer membrane favorable situations (e.g., liver and inner membrane arranged in numerous or nerve cells) as miniscule, dark folds (cristae) dots; visible in living cells stained In steroid-producing cells, inner membrane with vital dyes (e.g., Janus green) arranged in tubular cristae Endosomes 0.02–0.5 Not visible Tubulovesicular structures with subdivided lumen containing electron-lucent material or other smaller vesicles Lysosomes 0.2–0.5 Visible only after special enzyme Membrane-bounded vesicles, often electron histochemical staining dense Peroxisomes 0.2–0.5 Visible only after special enzyme Membrane-bounded vesicles, often with histochemical staining electron-dense crystalloid inclusions Cytoskeletal elements 0.006–0.025 Only observed when organized Long, linear staining pattern with width into large structures (e.g., muscle and features characteristic of each fbrils) flament type Ribosomes 0.025 Not visible Minute dark dots, often associated with the rER Glycogen 0.010–0.040 Observed as a “purple haze” Nonmembranous, extremely dense grapelike region of cytoplasm inclusions metachromasia with toluidine blue–stained specimen Lipid droplets 0.2–5, up Readily visible when extremely Nonmembranous inclusions to 80 large (e.g., in adipocytes) Generally appear as a void in the section Appear as large empty holes in section (lipid itself is usually removed by embedding solvents)
+
+The plasma membrane is a lipid-bilayered structure visible with transmission electron microscopy.
+They are associated with the plasma
+
+TABLE Organelles and Cytoplasmic Inclusions: Functions and Pathologies 2.2 Organelle or Inclusion Function Examples of Associated Pathologies Nucleus Storage and use of genome Inherited genetic diseases; environmentally induced mutations Nucleolus Synthesis of rRNA and partial Werner syndrome (premature aging assembly of ribosomal subunits disease) Involved in regulation of cell cycle Malfunctions of cell cycle leading to cancerogenesis Plasmamembrane Ion and nutrient transport Cystic fbrosis Recognition of environmental signal Intestinal malabsorption syndromes Cell-to-cell and cell-to-extracellular Lactose intolerance matrix adhesions rER Binds ribosomes engaged in translating Pseudoachondroplasia mRNA for proteins destined for secretion Calcium phosphate dihydrate crystal or for membrane insertion deposition disease Also involved in chemical modifcations of proteins and membrane lipid synthesis sER Involved in lipid and steroid metabolism Hepatic endoplasmic reticular storage disease Golgi apparatus Chemical modifcation of proteins I-cell disease Sorting and packaging of molecules Polycystic kidney disease for secretion or transport to other organelles Secretory vesicles Transport and storage of secreted proteins Lewy bodies of Parkinson’s disease to plasma membrane Proinsulin diabetes Mitochondria Aerobic energy supply (oxidative Mitochondrial myopathies such as MERRFa , phosphorylation, ATP) MELASb, Kearns-Sayre syndromes, and Initiation of apoptosis Leber’s hereditary optic atrophy Endosomes Transport of endocytosed material M-6-P receptor defciency Biogenesis of lysosomes Lysosomes Digestion of macromolecules Lysosomal storage diseases (see  Folder 2.1, Clinical Correlation: Lysosomal Storage Diseases) Peroxisomes Oxidative digestion (e.g., fatty acids) Zellweger’s syndrome Cytoskeletal elements Various functions, including cell motility, Immotile cilia syndrome, Alzheimer’s cell adhesions, intracellular and disease, epidermolysis bullosa extracellular transport Maintenance of cellular skeleton Ribosomes Synthesis of protein by translating Ribosomal dysfunction in Alzheimer’s protein-coding sequence from disease; Diamond-Blackfan anemia mRNA Many antibiotics act selectively on bacterial ribosomes: e.g., tetracyclines, aminoglycosides (gentamicin, streptomycin) Glycogen Short-term storage of glucose in Several known glycogen-storage diseases, the form of branched polymer including major groups of hepatic-Found in liver, skeletal muscle, hypoglycemic and muscle-energy and adipose tissue pathophysiologies Lipiddroplets Storage of esterified forms of fatty acids Lipid storage diseases such as Gaucher’s as high-energy storage molecules and Niemann-Pick disease, liver cirrhosis aMyoclonic epilepsy and ragged red fibers syndrome.
+bMitochondrial myopathy, encephalopathy, lactic acidosis, and strokelike episodes syndrome.
+FIGURE 2.2 • Electron micrograph of microvilli on the apical surface of an absorptive cell.
+This electron micrograph shows the apical portion of absorptive cells with microvilli.
+By targeted delivery of lysosomal enzymes, a phagosome matures into a lysosome that digests its phagocytosed content.
+b.
+Nonbiologic materials such as inhaled carbon particles, inorganic dusts, and asbestos fbers, as well as cellular debris resulting from infammation, are internalized without involvement of antibodies and Fc receptors.
+A variety of molecules produced by the cell for export are initially delivered from the site of their formation to the Golgi apparatus.
+There are two general pathways of exocytosis:  In the constitutive pathway, substances designated for export are continuously delivered in transport vesicles to the plasma membrane.
+Proteins that leave the cell by this process are secreted immediately after their synthesis and exit from the Golgi apparatus, as seen in the secretion of
+
+FIGURE 2.11 • Receptor-mediated endocytosis.
+a.
+This diagram shows the steps in receptor-mediated endocytosis, a transport mechanism that allows selected molecules to enter the cell.
+These pathways are used for delivery of organelle-specific proteins, such as lysosomal structural proteins, into the appropriate organelles.
+The precise targeting of vesicles to the appropriate cellular compartment is initially controlled by docking proteins, and specificity is ensured by interactions between soluble NSF attachment receptor (SNARE) proteins.
+As discussed previously, newly formed vesicles that bud off from the donor membrane (such as cell membrane or Golgi cisternae) can fuse with a number of possible target membranes within the cell.
+Shortly after budding and shedding its clathrin coat, a vesicle must be targeted to the appropriate cellular compartment.
+A targeting mechanism can be likened to a taxi driver in a large city who successfully delivers a passenger to the proper street address.
+In the cell, the street address is recognized by Rab-GTPase bound to the membrane of the traveling vesicle.
+Rab-GTPase interacts with tethering proteins located on the target membrane.
+This initial interaction provides recognition of the vesicle and recruits the necessary number of tethering proteins to dock the incoming vesicle.
+After their initial post-translational modifcation, they are delivered in COP-II–coated vesicles to the Golgi apparatus.
+This pathway provides constant delivery of newly synthesized lysosomal enzymes, or hydrolases.
+A hydrolase is synthesized in the rER as an enzymatically inactive precursor called a prohydrolase.
+This heavily glycosylated protein then folds in a specific way so that a signal patch is formed and exposed on its surface.
+This recognition signal is created when specific amino acids are brought into close proximity by the three-dimensional folding of the protein.
+Early endosomes can be found in the more  peripheral cytoplasm, whereas late endosomes are often positioned near
+
+FIGURE 2.16 • Pathways for delivery of newly synthesized lysosomal enzymes.
+Lysosomal enzymes (such as lysosomal hydrolases) are synthesized and glycosylated within the rough endoplasmic reticulum (rER).
+The enzymes then fold in a specifc way so that a signal patch is formed, which allows for further modifcation by the addition of M-6-P, which allows the enzyme to be targeted to specifc proteins that possess M-6-P receptor activity.
+Proteins are frst found in endocytotic (coated) vesicles that deliver them to early endosomes, which are located in the peripheral part of cytoplasm.
+These pathways are responsible for a targeted delivery of newly synthesized lysosomal enzymes and structural lysosomal membrane proteins into the late endosomes.
+As mentioned previously, the intracellular trafficking leading to the delivery of many soluble lysosomal enzymes to late endosomes and lysosomes involves the M-6-P signal and its receptor.
+All membrane proteins destined for lysosomes (and late endosomes) are synthesized in the rER and transported to and sorted in the Golgi apparatus.
+However, they do not contain the M-6-P signals and must be targeted to lysosomes by a different mechanism.
+The targeting signal for integral membrane proteins is represented by a short cytoplasmic C-terminus domain, which is recognized by adaptin protein complexes and packaged into clathrin-coated vesicles.
+These proteins reach their destination by one of two pathways:  In the constitutive secretory pathway, limps exit the
+
+Golgi apparatus in coated vesicles and are delivered to the cell surface.
+Three different pathways deliver material for intracellular digestion in lysosomes.
+Depending on the nature of the digested material, different pathways deliver material for digestion within the lysosomes (Fig.
+2.21).
+In the digestion process, most of the digested material comes from endocytotic processes; however, the cell also uses lysosomes to digest its own obsolete parts, nonfunctional organelles, and unnecessary molecules.
+Three pathways for digestion exist:  Extracellular large particles such as bacteria, cell debris, and other foreign materials are engulfed in the process of phagocytosis.
+A phagosome, formed as the material is internalized within the cytoplasm, subsequently receives hydrolytic enzymes to become a late endosome, which matures into a lysosome.
+This diagram shows regulated and constitutive pathways for delivery of lysosomal specifc membrane proteins into early and late endosomes.
+The lysosomal membrane possesses highly glycosylated specifc membrane proteins that protect the membrane from digestion by lysosomal enzymes.
+These lysosome-specifc proteins are synthesized in the rough endoplasmic reticulum, transported to the Golgi apparatus, and reach their destination by two pathways.
+Blue arrows indicate the constitutive secretory pathway in which certain lysosomal membrane proteins exit the Golgi apparatus and are delivered to the cell surface.
+For example, in neurons, residual bodies are called age pig-
+
+FIGURE 2.21 • Pathways of delivery of materials for digestion in lysosomes.
+Most of the small extracellular particles are internalized by both receptor-mediated endocytosis and pinocytosis.
+These two endocytic patways are labeled with red arrows.
+Large extracellular particles such as bacteria and cellular debris are delivered for cellular digestion via the phagocytotic pathway (blue arrows).
+The cell also uses lysosomes to digest its own organelles and other intracellular proteins via the autophagic pathway (green arrows).
+Intracellular particles are isolated from the cytoplasmic matrix by the isolation membrane of the sER, transported to lysosomes, and subsequently degraded.
+ment or lipofuscin granules.
+Residual bodies are a normal feature of cell aging.
+The absence of certain lysosomal enzymes can cause the pathologic accumulation of undigested substrate in residual bodies.
+This can lead to several disorders collectively termed lysosomal storage diseases (see Folder 2.1).
+Autophagy represents the major cellular pathway in which a number of cytoplasmic proteins, organelles, and other cellular structures are degraded in the lysosomal compartment (Fig.
+2.22).
+This important process maintains a  well-controlled balance between anabolic and catabolic cell functions and permits the cell to eliminate unwanted or unnecessary organelles.
+Digested components of organelles are recycled and reused for normal cell growth and development.
+Many genetic disorders have been identifed in individuals who have mutations in a gene that encodes lysosomal pro-teins.
+These diseases are termed lysosomal storage diseases (LSDs) and are characterized by dysfunctional lysosomes.
+The defective protein in most cases is a hy-drolytic enzyme or its cofactor; less commonly, lysosomal membrane proteins or proteins that are involved in sorting, targeting, and transporting lysosomal proteins are defec-tive.
+The result is an accumulation in cells of the specifc products that lysosomal enzymes normally use as sub-strates in their reactions.
+These undigested, accumulated products disrupt the normal function of the cell and lead to its death.
+Currently, 49 disorders are known LSDs with a collec-tive incidence of about 1 in 7,000 live births.
+Some children have enlarged internal or-gans such as the liver and spleen (hepatosplenomegaly).
+The most common LSDs in children are Gaucher disease, Hurler syndrome (MPS I), Hunter syndrome (MPS II), and Pompe disease.
+Enzyme-replacement therapy, which requires the cellu-lar delivery of a manufactured recombinant enzyme, is avail-able for some LSDs such as cystinosis and Gaucher disease.
+Recently emerging strategies for the treatment of LSDs include pharmaco-logical chaperone therapy in which chaperone molecules are delivered to affected cells.
+In some cases, synthetic chaparones can assist in folding of mutated en-zymes to improve their stability and advance their lysoso-mal delivery.
+After targeted delivery of lysosomal enzymes autophagosome matures into a lysosome.
+The isolation membrane disintegrates within the hydrolytic compartment of a lysosome.
+Macroautophagy occurs in the liver during the first stages of starvation (Fig.
+2.23).
+ Microautophagy is also a nonspecific process in which cytoplasmic proteins are degraded in a slow, continuous process under normal physiologic conditions.
+In microautophagy, small cytoplasmic soluble proteins are internalized into the lysosomes by invagination of the lysosomal membrane.
+ Chaperone-mediated autophagy is the only selective process of protein degradation and requires assistance from specific cytosolic chaperones such as heat-shock chaperone protein called hsc73.
+This process is  activated during nutrient deprivation and requires the presence of targeting signals on the degraded proteins and a specific receptor on
+
+FIGURE 2.22 • Three autophagic pathways for degradation of cytoplasmic constituents.
+In macroautophagy, a portion of the cytoplasm or an entire organelle is surrounded by an intracellular membrane of the endoplasmic reticulum to form a double-membraned autophagosome vacuole.
+After fusion with a lysosome, the inner membrane and the contents of the vacuole are degraded.
+In microautophagy, cytoplasmic proteins are internalized into lysosomes by invagination of the lysosomal membrane.
+Chaperone-mediated autophagy to lysosomes is the most selective process for degradation of specifc cytoplasmic proteins.
+It requires assistance of proteins called chaperones.
+The chaperone protein—that is, hsc73—binds to the protein and helps transport it into the lysosomal lumen, where it is fnally degraded.
+the lysosomal membrane.
+Chaperone-mediated direct transport resembles the process of protein import to various other cellular organelles: hsc73 binds to the protein and assists in its transport through the lysosomal membrane into the lumen, where it is finally degraded.
+Chaperone-mediated autophagy is responsible for the degradation of approximately 30% of cytoplasmic proteins in organs such as the liver and kidney.
+In addition to the lysosomal pathway of protein degradation, cells have an ability to destroy proteins without involvement of lysosomes.
+Except for the few proteins that remain permanent residents of the rER membranes and those proteins secreted by the constitutive pathway, the newly synthesized proteins are normally delivered to the Golgi apparatus within minutes.
+A few diseases are characterized by an inability of the rER to export a mutated protein to Golgi.
+For example, in 1antitrypsin defciency, a single amino acid substitution renders the rER unable to export 1-antitrypsin (A1AT).
+This leads to decreased activity of A1AT in the blood and lungs and abnormal deposition of defective A1AT within the rER of liver hepatocytes, resulting in emphysema (chronic obstructive pulmonary disease) and impaired liver function.
+The sER is particularly well developed in the liver and contains a variety of detoxifying enzymes related to cytochrome P450 that are anchored directly into sER plasma membranes.
+They modify and detoxify hydrophobic compounds such as pesticides and carcinogens by chemically converting them into water-soluble conjugated products that can be eliminated from the body.
+The degree to which the liver is involved in detoxification at any given time may be estimated by the amount of sER present in liver cells.
+The sER is also involved in:  lipid and steroid metabolism,  glycogen metabolism, and  membrane formation and recycling.
+Because of these widely disparate functions, numerous other enzymes—including hydrolases, methylases, glucose-6phosphatase, ATPases, and lipid oxidases—are associated with the sER, depending on its functional role.
+The Golgi apparatus is well developed in secretory cells and does not stain with hematoxylin or eosin.
+The closest compartment to the rER represents the CGN, to which COP-II–coated transport vesicles originating from the rER fuse and deliver newly synthesized pro teins.
+Retrograde transport from CGN to rER, as well retrograde transport between Golgi cisternae, is mediated by COP-I–coated vesicles.
+Once proteins have been modifed within the CGN, the transport vesicles bud off dilated ends of this compartment, and proteins are trans ferred into medial-Golgi cisternae.
+The process continues; in the same fashion, proteins are translocated into the trans-Golgi cisternae and the sorting station for shuttling vesicles that deliver proteins to the following locations (see Fig.
+2.36).
+Many extracellular and membrane proteins are delivered to this site.
+This constitutive pathway most likely uses non–clathrin-coated vesicles.
+Proteins are then delivered to the apical cell surface.
+In liver hepatocytes, however, the process of protein sorting into the basolateral and apical domains is quite different.
+They are sorted in the TGN and delivered to specific organelles.
+However, TGN sorting mechanisms are never completely accurate.
+Enzymes destined for lysosomes using M-6-P markers (see page 37) are delivered into early or late endosomes as they develop into mature lysosomes.
+ Apical cytoplasm.
+Proteins that were aggregated or crystallized in the TGN as a result of changes in pH and Ca2 concentration are stored in large secretory vesicles.
+These vesicles undergo a maturation process in which secretory proteins are retained within the vesicle.
+All other nonsecretory proteins are recycled into the endosomal compartment or TGN in clathrin-coated vesicles
+
+FIGURE 2.36 • Summary of events in protein traffcking from the TGN.
+The tubulovesicular array of the TGN serves as the sorting station for transporting vesicles that deliver proteins to the following destinations: (1) apical plasma membrane (i.e., epithelial cells); (2) apical region of the cell cytoplasm where proteins are stored in secretory vesicles (i.e., secretory cells); (3) early or late endosomal compartment; (4) selected proteins containing lysosomal signals, which are targeted to lysosomes; (5) lateral plasma membrane (i.e., epithelial cells); (6) basal plasma membrane (i.e., epithelial cells); (7) proteins destined for apical, basal, and lateral surfaces of plasma membrane, which are delivered to the basal plasma membrane (i.e., in hepatocytes); (8) all proteins endocytosed and sorted in early endosomes; (9) apical plasma membrane from early endosomes; (10) lateral plasma membrane; and (11) basal plasma membrane.
+They may therefore be compared to mobile power generators as they migrate from one area of the cell to another to supply needed energy.
+Oxidative enzymes are particularly important in liver cells (hepatocytes), where they perform a variety of detoxification processes.
+Peroxisomes in hepatocytes are responsible for detoxification of ingested alcohol by converting it to acetaldehyde.
+The -oxidation of fatty acids is also a major function of peroxisomes.
+In some cells, peroxisomal fatty-acid oxidation may equal that of mitochondria.
+The proteins contained in the peroxisome lumen and membrane are synthesized on cytoplasmic ribosomes and imported into the peroxisome.
+A protein destined for peroxisomes must have a peroxisomal targeting signal attached to its carboxy-terminus.
+Although abundant in liver and kidney cells, peroxisomes are also found in most other cells.
+The number of peroxisomes present in a cell increases in response to diet, drugs, and hormonal stimulation.
+It stabilizes mi-In alcoholic liver cirrhosis, hepatocytes exhibit such inclusions crotubules, preventing them from depolymerizing (an action (arrows), which are known as Mallory bodies.
+is tissue specifc and consists of many different types of A prominent feature of alcoholic liver cirrhosis is the proteins.
+Several diseases are caused by defects in the presence of eosinophilic intracytoplasmic inclusions com-proper assembly of intermediate flaments.
+These defects posed predominantly of keratin intermediate flaments.
+have also been induced experimentally by mutations in in-These inclusions, called Mallory bodies, are visible in light termediate flament genes in laboratory animals.
+Changes microscopy within the hepatocyte cytoplasm (Fig.
+F.2.2.1).
+FIGURE 2.52 • Basal bodies and cilia.
+Liver and striated muscle cells, which usually contain large amounts of glycogen, may display unstained regions where glycogen is located.
+FIGURE 2.58 • Electron micrographs of a liver cell with glycogen inclusions.
+a.
+Low-magnifcation electron micrograph showing a portion of a hepatocyte with part of the nucleus (N, upper left).
+It is prominent in metabolically active cells such as neurons and liver cells.
+Activation of these cells may occur in normal wound healing and in repopulation of the seminiferous epithelium after intense acute exposure of the testis to X-irradiation or during regeneration of an organ, such as the liver, after removal of a major portion.
+If damage is too severe, even the reserve stem cells die, and there is no potential for regeneration.
+Regulation of the Cell Cycle
+
+Passage through the cell cycle is driven by proteins that are cyclically synthesized and degraded during each cycle.
+A number of cytoplasmic protein complexes regulate and control the cell cycle.
+An H&E–stained section showing a single layer of tall columnar epithelial cells lining the gallbladder.
+The free surface of the epithelial cells is exposed to the lumen of the gallbladder, and the basal surface is in apposition to the adjacent connective tissue.
+540.
+FIGURE 4.2  Loose and dense connective tissue.
+a.
+Mallory-Azan–stained specimen of a section through the epiglottis, showing the lower part of its stratified epithelium (Ep), subjacent loose connective tissue (LCT ), and dense connective tissue (DCT ) below.
+Loose connective tissue typically contains many cells of several types.
+Their nuclei vary in size and shape.
+The elongated nuclei most likely belong to fibroblasts.
+Because dense connective tissue contains thick collagen bundles, it stains more intensely with the blue dye.
+Also, note the relatively fewer nuclei.
+540.
+b.
+A Mallory-stained specimen of dense connective tissue, showing a region composed of numerous, densely packed collagen fibers.
+The few nuclei (N) that are present belong to fibroblasts.
+The combination of densely packed fibers and the paucity of cells characterizes dense connective tissue.
+Derivatives of the endoderm include:  alimentary canal epithelium (excluding the epithelium of the oral cavity and lower part of the anal canal, which are of ectodermal origin);  extramural digestive gland epithelium (e.g., the liver, pancreas, and gallbladder);  lining epithelium of the urinary bladder and most of the urethra; respiratory system epithelium; thyroid, parathyroid, and thymus gland epithelial components; parenchyma of the tonsils; lining epithelium of the tympanic cavity and auditory (Eustachian) tubes.
+Philadelphia: WB Saunders, 1998.) cranial and sensory ganglia and nerves adrenal medulla melanocytes pharyngeal arch cartilages head mesenchyme and connective tissue Schwann cells odontoblasts surface ectoderm epidermis, hair, nails, cutaneous, and mammary glands anterior pituitary gland enamel of theeth internal ear corneal epithelium and lens of eye neuroectoderm (neural tube) central nervous system retina pineal body posterior pituitary gland head mesoderm cranium (skull) connective tissue of head dentin paraxial mesoderm skeletal muscle of trunk and limbs except cranium muscles of head dermis of skin connective tissue intermediate mesoderm urogenital system including gonads, ducts and accessory glands lateral mesoderm connective tissue and muscle of viscera serous membranes of pleura, pericardium, and peritoneum blood and lymph cells cardiovascular and lymphatic systems spleen adrenal cortex endoderm respiratory tract (trachea, bronchi, lungs) GI tract (pharynx, esophagus, stomach, small and large intestines) urinary bladder and urachus thyroid gland tympanic cavity auditory tube tonsils parathyroid glands liver pancreas epithelial lining of: epithelial parts of: It is of clinical interest that, under certain conditions, abnor-mal differentiation may occur.
+Most of the tumors derive from the cells that originate from a single germ cell layer.
+However, if the tumor cells arise from the pluripotential stem cells, their mass may contain cells that differentiate and re-semble cells originating from all three germ layers.
+The result is formation of a tumor that contains a variety of mature tis-sues arranged in an unorganized fashion.
+Such masses are referred to as teratomas.
+Since pluripotential stem cells are primarily encountered in gonads, teratomas almost al-ways occur in the gonads.
+TABLE Types of Epithelium 5.1 Classification Some Typical Locations Major Function Simple squamous Vascular system (endothelium) Exchange, barrier in Body cavities (mesothelium) central nervous system Bowman’s capsule (kidney) Exchange and lubrication Respiratory spaces in lung Barrier Exchange Simple cuboidal Small ducts of exocrine glands Absorption, conduit Surface of ovary Barrier (germinal epithelium) Absorption and secretion Kidney tubules Thyroid follicles Simple columnar Small intestine and colon Absorption and secretion Stomach lining and gastric Secretion glands AbsorptionGallbladder Pseudostratified Trachea and bronchial tree Secretion, conduitDuctus deferens Efferent ductules of epididymis Absorption, conduit Stratified squamous Epidermis Barrier, protection Oral cavity and esophagus Vagina Stratified cuboidal Sweat gland ducts Large ducts of exocrine Barrier, conduit glands Anorectal junction Stratified columnar Largest ducts of exocrine Barrier, conduit glands Anorectal junction Transitional Renal calyces (urothelium) Ureters Barrier, distensible property Bladder Urethra tttttttt  FOLDER 5.1
+
+Clinical Correlation: Epithelial Metaplasia
+
+Epithelial metaplasia is a reversible conversion of one mature epithelial cell type to another mature epithelial cell type.
+Metaplasia is generally an adaptive response to stress, chronic inflammation, or other abnormal stimuli.
+The original cells are substituted by cells that are better suited to the new environment and more resistant to the effects of abnor-mal stimuli.
+Metaplasia results from reprogramming of ep-ithelial stem cells that changes the patterns of their gene expression.
+The most common epithelial metaplasia is columnar-to-squamous and occurs in the glandular ep-ithelium, where the columnar cells become replaced by the stratified squamous epithelium.
+For example, squamous metaplasia frequently occurs in the pseudostratified respi-ratory epithelium of the trachea and bronchi in response to prolonged exposure to cigarette smoke.
+Primary cilia function in secretory organs such as the kidneys, liver, or pancreas as sensors of fluid flow.
+They extend from the surface of epithelial cells lining secretory ducts into the extracellular lumen (Fig.
+5.11).
+These include cysts in the pancreas and liver that are accompanied by an enlargement and dilatation of the biliary tree system.
+During growth and elongation of the cilium, precursor molecules are delivered from the cell body to the most distal end of the elongating axoneme by intrafagellar transport (IFT).
+Since cilia have no molecular machinery for protein synthesis, the IFT is the only mechanism for delivering proteins required for cilia assembly and growth.
+In some ways, the IFT can be compared to the vertical lift assembly used at a construction site to move building materials and tools up and down a building.
+As the building increases in height, the track of the lift extends as well.
+TABLE Major Proteins Localized Within the Zonula Occludens Junction 5.3 Zona Occludens Protein Associated Protein Partners Function Occludin Occludin, ZO-1, ZO-2, ZO-3, Is present in most occluding junctions; maintains barrier Vap33, actin between apical and lateral cell surface Claudin Claudin, ZO-1, JAM Forms backbone of zonula occludens strands; forms and regulates aqueous channels used for paracellular diffusion JAM JAM, ZO-1, claudin Present in endothelial cells; mediates interactions between endothelial cells and monocyte adhesions ZO-1 ZO-2, ZO-3, occludin, claudin, Important link in transduction of signals from all JAM, cingulin, actin, ZONAB, transmembrane proteins; interacts with actin flaments; ASIP, AF-6 has tumor-suppressor actin ZO-2 ZO-1, occluding, cingulin, 4.1R Required in the epidermal growth factor–receptor signaling mechanism ZO-3 ZO-1, occludin, actin Interacts with ZO-1, occludin, and actin flaments of cell cytoskeleton AF-6 RAS, ZO-1 Small protein involved in molecular transport system and signal transduction Cingulin ZO-1, ZO-2, ZO-3, cingulin, Acidic, heat-stable protein that cross-links myosin II actin flaments into sedimentable complexes Symplekin CPSF-100 Dual-location protein: localized in zonula occludens and in the interchromatin particles of the karyoplasm ASIP/Par3 PKC Controls relocation of asymmetrically distributed proteins Rab3b GTPase Rab13 -PDE Rab8 G/C kinase, Sec4 Sec4 Rab8 GTPase required for polarized delivery of cargo vesicles to plasma membrane Sec6 Sec8 Participates in fusion of Golgi vesicle with the plasma membrane Sec8 Sec6 Inhibits basolateral translocation of LDLP receptors after formation of zonula occludens Members of the RAS oncogene family of proteins; control the assembly of protein complexes for docking of transport vesicles
+
+Observations of different kinds of epithelia reveal that the complexity and number of strands forming the zonulae  occludentes varies.
+These gap junctions play a crucial role in delivering nutrients to and removing metabolites from the avascular environment of the lens.
+A summary of the features of all of the junctions discussed in this chapter is found in Table 5.4.
+Morphologic Specializations of the Lateral Cell Surface
+
+Lateral cell surface folds (plicae) create interdigitating cytoplasmic processes of adjoining cells.
+The lateral surfaces of certain epithelial cells show a tortuous boundary as a result of infoldings or plicae along the border of each cell with its neighbor (Fig.
+5.24).
+These in-foldings increase the lateral surface area of the cell and are particularly prominent in epithelia that are engaged in fluid and electrolyte transport, such as the intestinal and
+
+FIGURE 5.23 • Atomic force microscopic (AFM) image of a gap junction.
+Sosinsky.) gallbladder epithelium.
+This secretory product is delivered in membrane-bounded vesicles to the apical surface of the cell.
+These epithelial cells are characteristic of stable cell populations in which relatively little mitotic activity occurs such as in the liver.
+However, loss of significant amounts of liver tissue through physical
+
+In two general locations, surface epithelium and its un-derlying connective tissue are regarded as a functional unit called a membrane.
+The two types of membrane are mucus membrane and serous membrane.
+The term membrane as used here should not be confused with the biologic membranes of cells, nor should the designations mucus and serous be confused with the nature of the gland secretion as discussed above.
+Gastroenterology 1974;67: 607–621.) trauma or acute toxic destruction is accommodated by active proliferation of undamaged liver cells.
+The liver tissue is essentially restored by the stimulated mitotic activity of healthy liver tissue.
+Epithelium consists of a diverse group of cell types, each of which possesses specific functional characteristics.
+The cells that make up a given epithelium are arranged in close apposition with one another and typically are located at what may be described as the free surfaces of the body.
+Such free surfaces include the exterior of the body, the outer surface of many internal organs, and the lining of body cavities, tubes, and ducts.
+Epithelium is classified on the basis of the arrangement of the cells that it contains and their shape.
+If the cells are present in a single layer, they constitute a simple epithelium.
+If they are present in multiple layers, they constitute a stratified epithelium.
+The shape of the cells is typically described as squamous, if the cell is wider than it is tall; cuboidal, if its height and width are approximately the same; or columnar, where the cell is taller than it is wide.
+Simple squamous epithelium, mesovarium, human, body.
+The mesothelial cells (MC) are recognized by their nuclei at this low
+
+H&E, x350; inset x875.
+magnification.
+Beneath the mesothelial cells is a thin layer of connective tissue (CT) and adipose cells (A).
+The inset reveals at higher magnification the
+
+This micrograph shows the surface epithelium of the mesovarnuclei (N) of the mesothelial cells.
+ium covered by mesothelium, a name given to the simple squamous epithelium that lines the internal cavities of the
+
+Simple squamous epithelium, mesentery, rat, silver impregnation, x350; inset x700.
+This is an intermediate magnification of a whole mount of a piece of mesentery.
+The mesentery was placed on the slide and prepared for microscopic examination.
+The microscope was focused at the surface of the mesentery.
+By this method, the boundaries of the surface mesothelial cells are delineated as black lines by the precipitated silver.
+Note that the cells are in close apposition to one another and that they have a polygonal shape.
+The inset reveals several mesothelial cells, each of which exhibits a nucleus (N) that has a round, or oval profile.
+Because of the squamous shape of the mesothelial cells, the nuclei are not spherical, but rather are disc-like.
+Simple cuboidal epithelium, liver, human, H&E, x450; inset x950.
+This micrograph reveals cords of hepatocytes (H), simple cuboidal cells that make up the liver parenchyma.
+The hepatic epithelial cell cords are mostly separated from one another by blood sinusoids (S).
+The inset shows a higher magnification of a hepatic cell and reveals an unusual feature in that several surfaces of these cells posses a groove representing the free surface of the cell.
+Where the groove of one cell faces a groove of the adjacent cell, a small canal-like structure, the canaliculus (C), is formed.
+Bile is secreted from the cell into the canaliculus.
+TABLE Types of Collagen, Composition, Location, and Function 6.2 Type Compositiona Location Functions I [ 1(I)]2 2(I) Connective tissue of skin, bone, tendon, Provides resistance to force, ligaments, dentin, sclera, fascia, and tension, and stretch organ capsules (accounts for 90% of body collagen) II [ 1(II)]3 Cartilage (hyaline and elastic), Provides resistance to notochord, and intervertebral disk intermittent pressure III [ 1(III)]3 Prominent in loose connective Forms reticular fibers, arranged tissue and organs (uterus, liver, spleen, as a loose meshwork of thin kidney, lung, etc.); smooth muscle; fibers, provides a supportive endoneurium; blood vessels; and scaffolding for the specialized fetal skin cells of various organs and blood vessels.
+IV [ 1(IV)]2 2(IV) or Basal laminae of epithelia, kidney Provides support and filtration 3(IV) 4(IV) 5(IV) or glomeruli, and lens capsule barrier [ 5(IV)]2 6(IV) V [ 1(V)]2 2(V) or Distributed uniformly throughout Localized at the surface of type I 1(V) 2(V) 3(V) connective tissue stroma; may be collagen fibrils along with type XII related to reticular network and XIV collagen to modulate biomechanical properties of the fibril VI [ 1(VI)]2 2(VI) or Forms part of the cartilage matrix Attaches the chondrocyte to the 1(VI) 2(VI) 3(VI) immediately surrounding the matrix; covalently bound to type I chondrocytes collagen fibrils VII [ 1(VII)]3 Present in anchoring fibrils of skin, Secures basal lamina to connective eye, uterus, and esophagus tissue fibers VIII [ 1(VIII)]2 2(VIII) Product of endothelial cells Facilitates movement of endothelial cells during angiogenesis IX 1(IX) 2(IX) 3(IX) Found in cartilage associated with Stabilizes network of cartilage type II collagen fibrils type II collagen fibers by interaction with proteoglycan molecules at their intersections X [ 1(X)]3 Produced by chondrocytes in the Contributes to the bone mineral-zone of hypertrophy of normal ization process by forming growth plate hexagonal lattices necessary to arrange types II, IX, and XI collagen within cartilage XI [ 1(XI)]2 2(XI) or Produced by chondrocytes; Regulates size of type II collagen 1(XI) 2(XI) 3(XI) associated with type II collagen fibrils, fibrils; it is essential for cohesive forms core of type I collagen fibrils properties of cartilage matrix XII [ 1(XII)]3 Isolated from skin and placenta; Localized at the surface of type I abundant in tissues in which collagen fibrils along with type V mechanical strain is high and XIV collagen to modulate biomechanical properties of the fibril XIII [ 1(XIII)]3 An unusual transmembrane collagen Associated with the basal lamina detected in bone, cartilage, intestine, along with type VII collagen skin, placenta, and striated muscles continued next page
+
+TABLE Types of Collagen, Composition, Location, and Function (Cont.)6.2 XIV [ 1(XIV)]3 Isolated from placenta; also Localized at the surface of type I detected in the bone marrow collagen fibrils along with type V and XII collagen to modulate biomechanical properties of the fibril; has a strong cell–cell binding property XV [ 1(XV)]3 Present in tissues derived from Involved in adhesion of basal lamina mesenchyme; expressed in heart to the underlying connective tissue and skeletal muscles XVI [ 1(XVI)]3 Broad tissue distribution; associated Contributes to structural with fibroblasts and arterial smooth integrity of connective tissue muscle cells, but not associated with type I collagen fibrils XVII [ 1(XVII)]3 Another unusual transmembrane collagen Interacts with integrins to stabilize found in epithelial cell membranes hemidesmosome structure XVIII [ 1(XVIII)]3 Found in epithelial and vascular Represents a basement membrane basement membrane heparan sulfate proteoglycan thought to inhibit endothelial cell proliferation and angiogenesis XIX [ 1(XIX)]3 Discovered from the sequence of Pronounced vascular and stromal human rhabdomyosarcoma cDNA; interaction suggests involvement in present in fibroblasts and liver angiogenesis XX [ 1(XX)]3 Discovered from chick embryonic Binds to the surface of other tissue; also in corneal epithelium, collagen fibrils sternal cartilage, and tendons XXI [ 1(XXI)]3 Found in human gingiva, heart and Plays a role in maintaining three-skeletal muscle, and other tissues dimensional architecture of dense containing type I collagen fibrils connective tissues XXII [α1(XXII)]3 Found in myotendinous junction, Belongs to FACIT family skeletal and heart muscle, articular Expressed at tissue junctions cartilage–synovial fluid junction, at In skin, influences epithelial-the border between hair follicle mesenchymal interactions during hair and dermis follicle morphogenesis and cycling XXIII [ 3(XXIII)]3 Discovered in metastatic tumor cells Transmembrane collagen Also expressed in heart, retina, Interacts with ECM proteins (collagen and metastatic prostate cancer cells XIII and XXV, fibronectin, heparin) Increased expression in patient with metastatic prostate cancer XXIV [ 1(XXIV)]3 Found co-expressed with type I Fibrillarlike collagen collagen in the developing bone Regarded as an ancient molecule that and eye regulates type I collagen fibrillogenesis in bone and eye during fetal development XXV [ 1(XXV)]3 A brain-specific transmembrane collagen Binds to fibrillized β-amyloid peptide Discovered in amyloid of amyloid plaques in Alzheimer’s plaques in brains of patients disease with Alzheimer’s disease Overexpressed in neurons aEach collagen molecule is composed of three polypeptide chains intertwined in a helical configuration.
+The Roman numerals in the parentheses in the Composition column indicate that the chains have a distinctive structure that differs from the chains with different numerals.
+Thus, collagen type I has two identical 1 chains and one 2 chain; collagen type II has three identical 1 chains.
+fibrillar collagen; FACITs; basement membrane–forming collagen; hexagonal network–forming collagen; transmembrane collagens; multiplexins Type Compositiona Location Functions
+
+Formation of mRNA in the nucleus Initiation of synthesis of pro–α chains with signal sequences by ribosomes Synthesis of pro–α chains on the rER Hydroxylation of proline and lysine residues (vitamin C required) and cleavage of signal sequence from pro-α-chain Glycosylation of specific hydroxylysyl residues in the rER Formation of procollagen triple helix molecules from a C terminus toward the N terminus in a zipper-like manner 1.
+2.
+3.
+4.
+5.
+6.
+Cells of the Mononuclear Phagocytotic System Name of Cell Location Macrophage (histiocyte) Connective tissue Perisinusoidal macrophage (Kupffer cell) Liver Alveolar macrophage Lungs Fetal placental antigen-presenting cell (Hofbauer cell) Placenta Macrophage Spleen, lymph nodes, bone marrow, and thymus Pleural and peritoneal macrophage Serous cavities Osteoclast Bone Microglia Central nervous system Langerhans’ cell Epidermis Fibroblast-derived macrophage Lamina propria of intestine, endometrium of uterus Dendritic cell Lymph nodes, spleen
+
+This triggers mast cell activation, which results in granule exocytosis (degranulation) and the release of granule content into the ECM.
+Mast cells can also be activated by the IgEindependent mechanism during complement protein activation.
+Two types of human mast cells have been identified based on morphologic and biochemical properties.
+Calcium may be delivered from the bone matrix to the blood if the circulating blood levels of calcium fall below a critical point (physiologic calcium concentration in the human ranges from 8.9 to 10.1 mg/dL).
+Chondrocytes in epiphyseal growth plates are regulated by insulinlike growth factor I (IGF-I), which is primarily pro-duced by the liver in response to GH.
+For its survival, the body needs to ensure a continuous delivery of energy despite highly variable supplies of nutrients from the external environment.
+To meet the body’s energy demands when nutrient supplies are low, adipose tissue efficiently stores excess energy.
+The body has a limited capacity to store carbohydrate and protein, therefore energy reserves are stored within lipid droplets of adipocytes in the form of triglycerides.
+Triglycerides represent a dynamic form of energy storage that is added to when food intake is greater than energy expenditure and is tapped when energy expenditure is greater than food intake.
+The energy stored in adipocytes can be rapidly released for use at other sites in the body.
+Triglycerides are the most concentrated form of metabolic energy storage available to humans.
+Because triglycerides lack water, they have about twice the energy density of carbohydrates and proteins.
+The energy density of triglycerides is approximately 37.7 kJ/g (9 cal/g), whereas the density of carbohydrates and proteins is 16.8 kJ/g (4 cal/g).
+In the event of food deprivation, triglycerides are an essential source of water and energy.
+Some animals can rely solely on metabolic water obtained from fatty-acid oxidation for maintenance of their water balance.
+For instance, the hump of a camel consists largely of adipose tissue and is a source of water and energy for this desert animal.
+Adipocytes perform other functions in addition to their role as fat-storage containers.
+AGE is synthesized in other tissues, including the liver; increased production of this peptide contributes to hypertension (elevation of blood pressure), which is a frequent complication of obesity.
+Blood’s many functions include:  delivery of nutrients and oxygen directly or indirectly to cells, transport of wastes and carbon dioxide away from cells, delivery of hormones and other regulatory substances to and from cells and tissues,  maintenance of homeostasis by acting as a buffer and participating in coagulation and thermoregulation, and  transport of humoral agents and cells of the immune system that protect the body from pathogenic agents, foreign proteins, and transformed cells (i.e., cancer cells).
+It is the smallest plasma protein (about 70 kilodaltons) and is made in the liver.
+(Antibodies are discussed in Chapter 14, Lymphatic System.)
+
+Nonimmune globulins are secreted by the liver.
+Fibrinogen, the largest plasma protein (340 kilodaltons), is made in the liver.
+In a series of cascade reactions with other coagulation factors, soluble fibrinogen is transformed into the insoluble protein fibrin (323 kilodaltons).
+During conversion of fibrinogen to fibrin, fibrinogen chains are broken to produce fibrin monomers that rapidly polymerize to form long fibers.
+They function only within the bloodstream to bind oxygen for delivery to the
+
+FIGURE 10.1  Blood smear: Preparation technique and overview photomicrograph.
+a.
+7.8 m 0.8 m 2.6 m
+
+The life span of erythrocytes is approximately 120 days, after which most (90%) of them are phagocytosed by macrophages in the spleen, bone marrow, and liver.
+Erythroblastosis fetalis occurs in Rh(D) newborns delivered by Rh(D ) mothers and results from an immune reaction of anti-D immunoglobulins passed across the placenta from the mother.
+They in-clude skin (skin infections), gingiva (swollen inflamed gums), lungs (pneumonia), lymph nodes (lymphoadenitis), gastrointestinal tract (enteritis, diarrhea), liver, and spleen.
+Another characteristic feature of CGD is the development of enlarged, tumorlike masses called granulomas.
+MBP, ECP, and EPO have a strong cytotoxic effect on protozoans and helminthic parasites; EDN causes nervous system dysfunction in parasitic organisms; histaminase neutralizes the  activity of histamine; and arylsulfatase neutralizes leukotrienes secreted by basophils and mast cells (see Chapter 6, Connective Tissue,  FOLDER 10.5 Clinical Correlation: Hemoglobin Breakdown and Jaundice
+
+If the conjugation of bilirubin or its excretion into bile by the liver cells is inhibited, or if blockage of the bile duct system occurs, bilirubin may reenter the blood, causing a yellow appearance of the sclera of the eye and the skin.
+This con-dition is called jaundice.
+Some jaundice is common in new-born infants (physiologic jaundice) because of ineffi-ciency of the bilirubin-conjugating system in the newborn liver.
+page 186).
+Specific granules also contain histaminase, arylsulfatase, collagenase, and cathepsins.
+ Azurophilic granules are lysosomes.
+They travel from the bone marrow to the body tissues, where they differentiate into the various phagocytes of the mononuclear phagocytotic system— that is, connective tissue macrophages, osteoclasts, alveolar macrophages, perisinusoidal macrophages in the liver (Kupffer cells), and macrophages of lymph nodes, spleen, and bone marrow among others (see Chapter 6, Connective Tissue).
+In the second, or hepatic phase, early in fetal development, hemopoietic centers appear in the liver (Fig.
+10.17).
+Blood cell formation in these sites is largely limited to erythroid cells although some leukopoiesis occurs in the liver.
+The liver is the major blood-forming organ in the fetus during the second trimester.
+FIGURE 10.17 • Hepatic stage of hemopoiesis.
+Photomicro -graph of the fetal liver stained with H&E shows active hemopoiesis.
+Although it is difficult to discern, these cells are located between developing liver cells and the wall of the vascular sinus.
+350.
+of stem cells is self-sustaining).
+Human HSCs have been isolated from umbilical cord blood, fetal liver, and fetal and adult bone marrow.
+In the adult, HSCs have the potential to repair tissues under pathologic conditions (e.g., is-chemic injury, organ failure).
+Essentially, three major organs involved in hemopoiesis can be sequentially identified: The yolk sac in the early developmental stages of the embryo; the liver during the second trimester of pregnancy; and the bone marrow during the third trimester.
+The spleen participates to a very limited degree during the second trimester of pregnancy.
+The macrophage system of the spleen, bone marrow, and liver phagocytoses and degrades the senescent erythrocytes.
+The heme and globin dissociate, and the globin is hydrolyzed to amino acids, which enter the metabolic pool for reuse.
+The iron on the heme is released, enters the iron-storage pool in the spleen in the form of hemosiderin or ferritin, and is stored for reuse in hemoglobin synthesis.
+The rest of the heme moiety of the hemoglobin molecule is partially degraded to bilirubin, bound to albumin, released into the bloodstream, and transported to the liver, where it is conjugated and excreted via the gallbladder as the bilirubin glucuronide of bile.
+Under stimulation by thrombopoietin, a 30-kilodalton glycoprotein hormone produced by liver and kidney, ploidy increases from 8n to 64n before chromosomal replication ceases.
+These factors are synthesized by many different cell types, including kidney cells (erythropoietin), liver hepatocytes (thrombopoietin), T lymphocytes (IL-3), endothelial cells (IL-6), adventitial cells in the bone marrow (IL-7), and macrophages (the CSFs that affect granulocyte and macrophage development).
+Blood FOR MATION OF B LOOD CE LLS (H E MOPOI ESIS) TABLE Hemopoietic Cytokines, Their Sources, and Target Cells 10.4 CytokineaSymbol Source Target Granulocyte-macrophage colony-stimulating factor GM-CSF T cells, endothelial cells, fibroblasts CMP, ErP, GMP, EoP, BaP, MKP, all granulocytes, erythrocytes Granulocyte colony-stimulating factor G-CSF Endothelial cells, monocytes ErP, GMP, EoP, BaP, MKP Monocyte colony-stimulating factor M-CSF Monocytes, macrophages, endothelial and adventitial cells GMP, MoP, monocytes, macrophages, osteoclasts Erythropoietin EPO Kidney, liver CMP, MEP, ErP Thrombopoietin TPO Bone marrow MKP, megakaryocytes Interferon-IFN-CD4T cells, NK cells B cells, T cells, NK cells, neutrophils, monocytes Interleukin 1 IL-1 Neutrophils, monocytes, macrophages, endothelial cells CD4T cells, B cells Interleukin 2 IL-2 CD4T cells T cells, B cells, NK cells Interleukin 3 IL-3 CD4T cells CMP, ErP, GMP, EoP, BaP, MKP, all granulocytes, erythroid cells Interleukin 4 IL-4 CD4T cells, mast cells B cells, T cells, mast cells Interleukin 5 IL-5 CD4T cells EoP, eosinophils, B cells Interleukin 6 IL-6 Endothelial cells, neutrophils, macrophages, T cells CMP, ErP, GMP, B cells, T cells, macrophages, hepatocytes Interleukin 7 IL-7 Adventitial cells of bone marrow Early pre-B, pre-T cells Interleukin 8 IL-8 Macrophages, endothelial cells T cells, neutrophils Interleukin 9 IL-9 CD4T cells CD4T cells, CMP, ErP Interleukin 10 IL-10 Macrophages, T cells T cells, B cells, NK cells Interleukin 11 IL-11 Macrophages CMP, ErP, GMP, T cells, B cells, macrophages, megakaryocytes aHemopoietic cytokines include colony-stimulating factors (CSFs), interleukins, and inhibitory factors.
+They are almost all glycoproteins with a basic polypeptide chain of about 20 kilodaltons.
+In addition, the myosin-containing myofilaments in smooth muscle are highly labile.
+This rapid delivery and removal of Ca2 is accomplished by the combined work of the sarcoplasmic reticulum and the transverse tubular system.
+The sarcoplasmic reticulum is arranged as a repeating series of networks around the myofibrils.
+Each network of the reticulum extends from one A–I junction to the next A–I junction within a sarcomere.
+The adjacent network of sarcoplasmic reticulum continues from the A–I junction to the next A–I junction of the neighboring sarcomere.
+Therefore, one network of sarcoplasmic reticulum surrounds the A band, and the adjacent network surrounds the I band (Fig.
+11.8).
+Where the two networks meet, at the junction between A and I bands, the sarcoplasmic reticulum forms a slightly more regular ringlike channel called the terminal cisterna.
+The terminal cisternae serve as reservoirs for Ca2.
+They are extremely labile and tend to be lost during tissue preparation.
+Special techniques can be used, however, to retain the structural integrity of the thick filaments and thus demonstrate them with the TEM.
+It is thought that the invaginations of the cell membrane and the underlying vesicles along with the sER function in a manner analogous to the T system of striated muscle to deliver Ca2 to the cytoplasm.
+After the contraction cycle commences, Ca2 is removed from the sarcoplasm by ATP-dependent calcium pumps and resequestered in the sER or delivered to the extracellular environment.
+They may contract in a wavelike manner, producing peristaltic movements such as those in the gastrointestinal tract and the male genital tract, or contraction may occur along the entire muscle, producing extrusive movements (e.g., those in the urinary bladder, gallbladder, and uterus).
+Contraction of smooth muscle modifies the diameter or shape of tubular or hollow viscera such as the blood vessels, gut, gallbladder, and urinary bladder.
+A major difference is that the sympathetic neurons deliver the agent directly to the effector, whereas the cells of the adrenal medulla deliver the agent indirectly through the bloodstream.
+Louis: CV Mosby, 1978.) blood vessels of visceral structures, blood vessels, sweat glands, and arrector muscles of hairs eye (iris) cephalic arterial ramus carotid periarterial plexus cardiopulmonary splanchnic nerves heart larynx trachea bronchi lungs diaphragm stomach pancreas spleen liver gallbladder bladder penis (clitoris) gonad inferior mesenteric ganglion superior mesenteric ganglion aorticorenal ganglion celiac ganglion abdominopelvic splanchnic nerves large intestine small intestine kidney suprarenal (adrenal) gland rectum internal anal sphincter presynaptic postsynaptic sympathetic fibers lacrimal gland nasal, palatine, and pharyngeal glands eye (iris, ciliary mm.) sacral parasympathetic outflow (via pelvic splanchnic nerves) parotid gland sublingual and submandibular glands heart larynx trachea bronchi lungs liver gallbladder left colic (splenic) flexure dividing sacral para-sympathetic supply from cranial supply large intestine small intestine rectum innervation via sacral outflow innervation via cranial outflow ciliary ganglion bladder penis (clitoris) stomach pancreas pterygopalatine ganglion otic ganglion submandibular ganglion cranial parasympathetic outflow (via 4 cranial nerves) III VII IX X S2 S3 S4
+
+FIGURE 12.25 • Schematic diagram showing the general arrangement of sympathetic and parasympathetic neurons of the ANS.
+The sympathetic outflow is shown on the right; the parasympathetic, on the left.
+The blood vessels are arranged so that blood delivered from the heart quickly reaches a network of narrow, thin-walled vessels—the blood capillaries—within or in proximity to the tissues in every part of the body.
+Arteries are the vessels that deliver blood to the capillaries.
+The smallest arteries, called arterioles, are functionally associated with networks of capillaries into which they deliver blood.
+Venous portal systems occur in vessels carrying blood to the liver, namely, the hepatic portal system (portal vein), and in vessels leading to the pituitary, the hypothalamic–hypophyseal portal system.
+Sudden cardiac arrest is a medical emergency; first-aid treatment such as cardiopulmonary resuscitation (CPR) and defibrillation (delivering a therapeutic dose of electrical energy to the heart) can improve the chances of survival.
+The atria receive blood from the large veins and deliver it to adjacent ventricles, a process that requires relatively low pressure.
+Fenestrated capillaries are typically found in endocrine glands and sites of fluid and metabolite absorption such as the gallbladder, kidney, and intestinal tract.
+Fenestrated capillaries in the gastrointestinal tract and gallbladder have fewer fenestrations and a thicker wall when no absorption is occurring.
+When absorption takes place, the walls thin, and the number of pinocytotic vesicles and fenestrations increases rapidly.
+Discontinuous capillaries (also called sinusoidal capillaries or sinusoids) are typically found in the liver, spleen, and bone marrow.
+They are larger in diameter and more irregularly shaped than other capillaries.
+Structural features of these capillaries vary from organ to organ and include specialized cells.
+Kupffer cells (stellate sinusoidal macrophages) and vitamin A–storing Ito cells (hepatic stellate cells) in the liver occur in association with the endothelial cells.
+The liver, kidney, cardiac muscle, and skeletal muscle have rich capillary networks.
+Examples of such veins include the superior and inferior vena cava and hepatic portal vein.
+The second signal, which is called the costimulatory signal, is delivered by the interaction of membrane molecules on T cells and molecules on the APC.
+The most important interactions are between the CD28 molecule expressed on the T-cell membrane and the B7 (CD86) molecule expressed on the APC membrane.
+Another pair of costimulatory signals is generated by the interaction of CD40 (on APC cells) with CD40L (CD154), on T cells.
+APCs include macrophages, perisinusoidal macrophages (Kupffer cells) of the liver, Langerhans’ cells in the epidermis, and dendritic cells of spleen and lymph nodes.
+The splenic vein in turn joins the drainage from the intestine in the hepatic portal vein.
+The heme portion of the molecule is broken down to bilirubin, which is transported to the liver via the portal system and there conjugated to glucuronic acid.
+Conjugated bilirubin is secreted into the bile, giving it a characteristic color.
+The removal and destruction of aging red blood cells then occurs in the bone marrow and liver.
+This page intentionally left blank.
+Although not a function of skin, this property is frequently used to deliver therapeutic agents.
+For example, nicotine, steroid hormones, and seasickness medications are frequently delivered through the skin in the form of small sticking plasters or patches.
+To reduce nicotine withdrawal symptoms during smoking cessation, nicotine patches are often used to provide a small constant dose of nicotine without the dangerous effects of tobacco smoke.
+Bilirubin is normally removed from the bloodstream by the liver and eliminated via the bile.
+A yellowish skin color as a result of abnormal accumu-lation of bilirubin reflects liver dysfunction and is evidenced as jaundice.
+PLATE 47 KEY B, bone C, cortex D, dermis DS, dermal sheath EP, epiphyseal plate Epon, eponychium HP, dermal papilla of hair follicle Hypon, hyponychium M, medulla N, nail or nail plate NM, nail matrix NR, nail root PC, Pacinian corpuscles RS, root sheath SL, stratum lucidum asterisks, cuticle of hair numbers: 1, external root sheath; 2, Henle’s layer; 3, Huxley’s layer; 4, cuticle of inner root sheath; 5, future cuticle of the hair
+
+Digestive System I: Oral Cavity and Associated Structures
+
+OVERVIEW OF THE DIGESTIVE SYSTEM / 526 ORAL CAVITY / 527 TONGUE / 529 TEETH AND SUPPORTING TISSUES / 534 Enamel / 536 Cementum / 539 Dentin / 539 Dental Pulp and Central Pulp Cavity (Pulp Chamber) / 543 Supporting Tissues of the Teeth / 544 SALIVARY GLANDS / 545 Secretory Gland Acini / 546 Salivary Ducts / 549 Major Salivary Glands / 550 Parotid Gland / 550 Submandibular Gland / 551 Sublingual Gland / 551 Saliva / 551 Folder 16.1 Clinical Correlation: The Genetic Basis of Taste / 533 Folder 16.2 Clinical Correlation: Classification of Permanent (Secondary) and Deciduous (Primary) Dentition / 534 Folder 16.3 Clinical Correlation: Dental Caries / 547 Folder 16.4 Clinical Correlation: Salivary Gland Tumors / 555
+
+The digestive system consists of the alimentary canal and its principal associated organs, namely, the tongue, teeth, salivary glands, pancreas, liver, and gallbladder.
+The lumen of the alimentary canal is physically and functionally external to the body.
+As it passes through the alimentary canal, food is broken down physically and chemically so that the degraded products can be absorbed into the body.
+The various segments of the alimentary canal are morphologically specialized for specific aspects of digestion and absorption.
+After preliminary maceration, moistening, and formation into a bolus by the actions of the structures of the oral cavity and salivary glands, food passes rapidly through the pharynx to the esophagus.
+Undigested food and other substances within the alimentary canal, such as mucus, bacteria, desquamated cells, and bile pigments, are excreted as feces.
+The alimentary mucosa is the surface across which most substances enter the body.
+The alimentary mucosa performs numerous functions in its role as an interface between the body and the environment.
+These functions include the following:  Secretion.
+The lining of the alimentary canal secretes, at specific sites, digestive enzymes, hydrochloric acid, mucin, and antibodies.
+ Absorption.
+The epithelium of the mucosa absorbs metabolic substrates (e.g., the breakdown products of digestion) as well as vitamins, water, electrolytes, recyclable materials such as bile components and cholesterol, and other substances essential to the functions of the body.
+ Barrier.
+The digestive system is considered in three chapters that deal, respectively, with the oral cavity and pharynx (this chapter); the esophagus and gastrointestinal tract (Chapter 17); and the liver, gallbladder, and pancreas (Chapter 18).
+The oral cavity consists of the mouth and its structures, which include the tongue, teeth and their supporting structures (periodontium), major and minor salivary glands, and tonsils.
+The oral cavity is divided into a vestibule and the oral cavity proper.
+The vestibule is the space between the lips, cheeks, and teeth.
+The oral cavity proper lies behind the teeth and is bounded by the hard and soft palates superiorly, the tongue and the floor of the mouth inferiorly, and the entrance to the oropharynx posteriorly.
+Each of the three major salivary glands are paired structures; they include the following:  Parotid gland, the largest of the three glands, located in the infratemporal region of the head.
+Its excretory duct, the parotid (Stensen’s) duct, opens at the parotid papilla, a small elevation on the mucosal surface of the cheek opposite the second upper molar tooth.
+ Submandibular gland, located in the submandibular triangle of the neck.
+Its excretory duct, the submandibular (Wharton’s) duct, opens at a small fleshy prominence (the sublingual caruncle) on each side of the lingual frenulum on the floor of the oral cavity.
+ Sublingual gland, lying inferior to the tongue within the sublingual folds at the floor of the oral cavity.
+It has a number of small excretory ducts; some enter the submandibular duct, and others enter individually into the oral cavity.
+The parotid and submandibular glands have relatively long ducts that extend from the secretory portion of the gland to the oral cavity.
+The sublingual ducts are relatively short.
+The minor salivary glands are located in the submucosa of the oral cavity.
+They empty directly into the cavity via short ducts and are named for their location (i.e., buccal, labial, lingual, and palatine).
+The extramural glands (liver and pancreas) empty into the duodenum.
+The secretory function of the mucosa provides lubrication and delivers digestive enzymes, hormones, and antibodies into the lumen of the alimentary tube.
+Secretion is carried out largely by glands distributed throughout the length of the digestive tube.
+ submucosal glands that either deliver their secretions directly to the lumen of mucosal glands or via ducts that pass through the mucosa to the luminal surface.
+ extramural glands that lie outside the digestive tract and deliver their secretions via ducts that pass through the wall of the intestine to enter the lumen.
+The liver and the pan creas are extramural digestive glands (see Chapter 18) that greatly increase the secretory capacity of the digestive sys tem.
+They deliver their secretions into the duodenum, the first part of the small intestine.
+The esophagus is a fixed muscular tube that delivers food and liquid from the pharynx to the stomach.
+The esophagus courses through the neck and mediastinum, where it is attached to adjacent structures by connective tissue.
+As it enters the abdominal cavity, it is free for a short distance, approximately 1 to 2 cm.
+The overall length of the esophagus is about 25 cm.
+On cross section (Fig.
+Because display a positive reaction for gastrin receptor mRNA, not the liver has extensive reserve stores of vitamin B12, the the parietal cells.
+Enteroendocrine cells are also found in the ducts of the pancreas, the liver, and the respiratory sys-tem, another endodermal derivative that originates by in-vagination of the epithelium of the embryonic foregut.
+583 TABLE Physiologic Actions of Gastrointestinal Hormones 17.1 Major Action Hormone Site of Synthesis Stimulates Inhibits Gastrin G cells in stomach Gastric acid secretion Ghrelin Gr cells in stomach GH secretion Appetite and perception of hunger Lipid metabolism Fat utilization in adipose tissue Cholecystokinin (CCK) I cells in duodenum and jejunum Gallbladder contraction Pancreatic enzyme secretion Pancreatic bicarbonate ion secretion Pancreatic growth Gastric emptying Secretin S cells in duodenum Pancreatic enzyme secretion Pancreatic bicarbonate ion secretion Pancreatic growth Gastric acid secretion Gastric inhibitory peptide (GIP) K cells in duodenum and jejunum Insulin release Gastric acid secretion Motilin Mo cells in duodenum and jejunum Gastric motility Intestinal motility Modified from Johnson LR, ed.
+Essential Medical Physiology.
+Philadelphia: Lippincott-Raven, 1998.
+As with other hollow, spheroidal organs (e.g., gallbladder, urinary bladder, and uterus), the smooth muscle of the muscularis externa of the stomach is somewhat more randomly oriented than the term layer implies.
+It is continuous with the parietal peritoneum of the abdominal cavity via the greater omentum and with visceral peritoneum of the liver at the lesser omen-tum.
+Otherwise, it exhibits no special features.
+Chyme from the stomach enters the duodenum, where enzymes from the pancreas and bile from the liver are also delivered to continue the solubilization and digestion process.
+Enzymes, particularly disaccharidases and dipeptidases, are also located in the glycocalyx of the microvilli of the enterocytes, the intestinal absorptive cells.
+These enzymes contribute to the digestive process by completing the breakdown of most sugars and proteins to monosaccharides and amino acids, which are then absorbed (Folder 17.4).
+Water and electrolytes that reach the small intestine with the chyme and pancreatic and hepatic secretions are also reabsorbed in the small intestine, particularly in the distal portion.
+Galactose, glucose, and fructose are absorbed directly into venous capillaries and conveyed to the liver by the vessels of the hepatic portal system.
+Carbohydrates are delivered to the alimentary canal as monosaccharides (e.g., glucose, fructose, and galactose), disaccharides (e.g., sucrose, lactose, and maltose), and polysaccharides (e.g., glycogen and starch).
+The three absorbed monosaccharides then pass through the basal membrane of the enterocyte, using GLUT2 glucose transporters, into the underlying capillaries of the portal circulation to reach their final destination in the liver.
+CCK and secretin increase pancreatic and gallbladder activity and inhibit gastric secretory function and motility.
+This highly alkaline secretion probably serves to protect the proximal small intestine by neutralizing the acid-containing chyme delivered to it.
+It also brings the intestinal contents close to the optimal pH for the pancreatic enzymes that are also delivered to the duodenum.
+FIGURE 17.24 • Diagram of immunoglobulin A (IgA) secretion and transport.
+The first portion, the duodenum, receives a partially digested bolus of food (chyme) from the stomach, as well as secretions from the stomach, pancreas, liver, and gallbladder that contain digestive enzymes, enzyme precursors, and other products that aid digestion and absorption.
+KEY EAS, external anal sphincter IAS, internal anal sphincter IG, intestinal glands LN, lymphatic nodules Lym, lymphocytes MM, muscularis mucosae SC, simple columnar epithelium ST, stratified epithelium StC, stratified cuboidal epithelium StCol, stratified columnar epithelium StS, stratified squamous epithelium StS(k), stratified squamous epithelium (keratinized) arrow, termination of muscularis mucosae diamonds, junctions between epithelial types
+
+Digestive System III: Liver, Gallbladder, and Pancreas
+
+LIVER / 628 Overview / 628 Liver Physiology / 629 Blood Supply to the Liver / 631 Structural Organization of the Liver / 632 Liver Lobules / 633 Blood Vessels of the Parenchyma / 636 Perisinusoidal Space (Space of Disse) / 636 Lymphatic Pathway / 638 Hepatocytes / 639 Biliary Tree / 641 GALLBLADDER / 643 PANCREAS / 647 Overview / 647 Exocrine Pancreas / 647 Duct System of the Exocrine Pancreas / 649 Endocrine Pancreas / 649 Functions of Pancreatic Hormones / 651 Regulation of Islet Activity / 653 Folder 18.1 Clinical Correlation: Lipoproteins / 630 Folder 18.2 Clinical Correlation: Congestive Heart Failure and Liver Necrosis / 635 Folder 18.3 Insulin Production and Alzheimer’s Disease / 655 Folder 18.4 Functional Considerations: Insulin Synthesis, an Example of Posttranslational Processing / 655
+
+The liver is the largest mass of glandular tissue in the body and the largest internal organ, weighing approximately 1,500 g and accounting for nearly 2.5% of adult body weight.
+It is located in the upper right and partially in the upper left quadrants of the abdominal cavity, protected by the ribcage.
+The liver is enclosed in a capsule of fibrous connective tissue (Glisson’s capsule); a serous covering (visceral peritoneum) surrounds the capsule, except where the liver adheres directly to the diaphragm or the other organs.
+The liver is anatomically divided by deep grooves into two large lobes (the right and left lobes) and two smaller lobes (the quadrate and caudate lobes; Fig.
+18.1).
+This anatomic division has only topographic importance because it relates lobes of the liver to other abdominal organs.
+Division into functional or surgical segments that correspond to the blood supply and bile drainage is more clinically important.
+In the embryo, the liver develops as an endodermal evagination from the wall of the foregut (specifically the site that will become the duodenum) to form the hepatic diverticulum.
+The diverticulum proliferates, giving rise to the hepatocytes, which become arranged in cellular (liver) cords,
+
+FIGURE 18.1 • Anatomic structure of the liver.
+This diagram shows the gross view of the diaphragmatic and visceral surfaces of the liver, with labeled anatomic landmarks found on both surfaces.
+The enlarged cross-sectional area of the liver (bottom) shows the general microscopic organization of the liver into lobules.
+Note the presence of hepatic portal triads at the periphery of each lobule, with the terminal hepatic venule (central vein) in the center of the lobule.
+thus forming the parenchyma of the liver.
+The original stalk of the hepatic diverticulum becomes the common bile duct.
+An outgrowth from the common bile duct forms the cystic diverticulum that gives rise to the gallbladder and cystic duct.
+Many circulating plasma proteins are produced and secreted by the liver.
+The liver plays an important role in the uptake, storage, and distribution of both nutrients and vitamins from the bloodstream.
+In addition, the liver degrades or conjugates numerous toxic substances and drugs, but it can be overwhelmed by such substances and damaged.
+The liver is also an exocrine organ; it produces a bile secretion that contains bile salts, phospholipids, and cholesterol.
+Finally, the liver performs important endocrine-like functions.
+The liver produces most of the body’s circulating plasma proteins.
+The circulating plasma proteins produced by the liver  include  albumins, which are involved in regulating plasma volume and tissue fluid balance by maintaining the plasma colloid osmotic pressure.
+ lipoproteins, in particular, VLDLs.
+The liver synthesizes most VLDLs, which participate in the transport of triglycerides from the liver to other organs.
+The liver also produces small amounts of other plasma lipoproteins, such as low-density lipoproteins (LDLs) and high-density lipoproteins (HDLs).
+LDLs transport cholesterol esters from the liver to other tissues.
+HDLs remove cholesterol from the peripheral tissues and transport it to the liver (see Folder 18.1).
+ glycoproteins, which include proteins involved in iron transport such as haptoglobin, transferrin, and hemopexin.
+The liver stores and converts several vitamins and iron.
+Several vitamins are taken up from the bloodstream and are then stored or biochemically modified by the liver.
+They include  vitamin A (retinol), an important vitamin in vision.
+The liver plays a major role in the uptake, storage, and maintenance of circulating levels of vitamin A.
+When the vitamin A levels in the blood decrease, the liver mobilizes its storage sites in the hepatic stellate cells (see page 637).
+Vitamin A is then released into the circulation in the form of retinol bound to retinolbinding protein (RBP).
+The liver also synthesizes RBP; RBP synthesis is regulated by plasma levels of vitamin A.
+Unlike vitamin A, vitamin D is not stored in the liver but is distributed to skeletal muscles and adipose tissue.
+The liver plays an important role in vitamin D metabolism by converting vitamin D3 to 25-hydroxycholecalciferol, the predominant form of circulating vitamin D.
+Further chapter 18 Digestive System III: Liver, Gallbladder, and Pancreas LIVE R 629
+
+Lipoproteins are multicomponent complexes of proteins and lipids that are involved in the transport of cholesterol and triglycerides in the blood.
+Lipoprotein precursors are produced in the liver.
+The lipid component is produced in the sER; the protein component is produced in the rER of the hepatocytes.
+VLDLs are denser and smaller than chylomicrons; they are synthesized predominately in the liver and to a lesser extent in the small intestine.
+VLDLs are rich in triglycerides.
+Their function is to transport most of the triglycerides from the liver to other organs.
+Liver VLDLs are associated with circulating apolipoprotein B-100, also synthesized in the liver, which aids in secretion of VLDLs.
+In congenital liver disease, such as abetalipoproteinemia, and to a lesser degree in acute and chronic disorders, the liver is unable to produce apolipoprotein B-100, leading to blockage in the secretion of VLDLs.
+In liver biopsy specimens from these individuals, large lipid droplets occupy most of the hepato-cyte cytoplasm.
+LDLs and HDLs are produced in the plasma; however, small amounts of these fractions are produced by the liver.
+LDLs are denser than VLDLs, and HDLs are denser than LDLs.
+The function of LDLs is to transport cholesterol es-ters from the liver to the peripheral organs.
+The HDLs are involved in the transport of cholesterol from the peripheral tissues to the liver.
+ vitamin K, which is important in hepatic synthesis of prothrombin and several other clotting factors.
+Vitamin K is transported to the liver with chylomicrons, where it is rapidly absorbed, partially used, and then partially secreted with the VLDL fraction.
+Vitamin K deficiency is associated with hypoprothrombinemia and bleeding disorders.
+In addition, the liver functions in the storage, meta bolism, and homeostasis of iron.
+It synthesizes almost all of the proteins involved in iron transport and metabolism, including transferrin, haptoglobin, and hemopexin.
+Haptoglobin binds to free hemoglobin in the plasma, from which the entire complex is removed by the liver to preserve iron.
+Iron overload (as in multiple blood transfusions) may lead to hemochromatosis, a form of liver damage characterized by excessive amounts of hemosiderin in hepatocytes.
+The liver degrades drugs and toxins.
+Hepatocytes are involved in degradation of drugs, toxins, and other proteins foreign to the body (xenobiotics).
+The liver converts these substances into more soluble forms.
+This process is performed by the hepatocytes in two phases:  Phase I (oxidation) includes hydroxylation (adding an OOH group) and carboxylation (adding a OCOOH group) to a foreign compound.
+This phase is performed in the hepatocyte smooth endoplasmic reticulum (sER) and mitochondria.
+It involves a series of biochemical reactions with proteins collectively named cytochrome P450.
+ Phase II (conjugation) includes conjugation with glucuronic acid, glycine, or taurine.
+The liver is involved in many other important metabolic pathways.
+The liver is important in carbohydrate metabolism as it maintains an adequate supply of nutrients for cell processes.
+In glucose metabolism, the liver phosphorylates absorbed glucose from the gastrointestinal tract to glucose-6phosphate.
+Depending on energy requirements, glucose-6-phosphate is either stored in the liver in the form of glycogen or used in the glycolytic pathways.
+In addition, the liver functions in lipid metabolism.
+The liver also produces ketone bodies that are used as a fuel by other organs (the liver cannot use them as an energy source).
+The involvement in cholesterol metabolism (synthesis and uptake from the blood) is also an important function of the liver.
+Cholesterol is used in the formation of bile salts, synthesis of VLDLs, and biosynthesis of organelles.
+The liver synthesizes most of the urea in the body from ammonium ions derived from protein and nucleic acid degradation.
+Finally, the liver is involved in the synthesis and conversion of nonessential amino acids.
+Bile production is an exocrine function of the liver.
+The liver is engaged in numerous metabolic conversions involving substrates delivered by blood from the digestive tract, pancreas, and spleen.
+Some of these products are involved in the production of bile, an exocrine secretion of the liver.
+Bile contains conjugated and degraded waste products that are returned to the intestine for disposal, as well as substances that bind to metabolites in the intestine to aid in absorption (Table 18.1).
+Bile is carried from the parenchyma of the liver by bile ducts that fuse to form the hepatic duct.
+The cystic duct then carries the bile into the gallbladder, where it is concentrated.
+Bile is returned, via the cystic duct, to the common bile duct, which delivers bile from the liver and gallbladder to the duodenum (see Fig.
+18.15).
+The endocrine-like functions of the liver are represented by its ability to modify the structure and function of many hormones.
+The liver modifes the action of hormones released by other organs.
+The liver’s endocrine-like actions involve  vitamin D, which is converted by the liver to 25hydroxycholecalciferol, the predominant form of circulating vitamin D (page 629).
+ thyroxine, a hormone secreted by the thyroid gland as tetraiodothyronine (T4), which is converted in the liver to the biologically active form, triiodothyronine (T3), by deiodination.
+The action of GH is modified by liver-produced growth hormone–releasing hormone (GHRH) and inhibited by somatostatin, which is secreted by enteroendocrine cells of the gastrointestinal tract.
+These hormones are degraded in many organs, but the liver and kidney are the most important sites of their degradation.
+Blood Supply to the Liver
+
+To appreciate the myriad functions of the liver introduced previously, one must first understand its unique blood supply and how blood is distributed to the hepatocytes.
+The liver has a dual blood supply consisting of a venous (portal) supply via the hepatic portal vein and an arterial supply via the hepatic artery.
+Both vessels enter the liver at a hilum or porta hepatis, the same site at which the common bile duct, carrying the bile secreted by the liver, and the lymphatic vessels leave the liver.
+Therefore, bile flows in a direction opposite to that of the blood.
+The liver receives the blood that initially supplied the intestines, pancreas, and spleen.
+The liver is unique among organs because it receives its major blood supply (about 75%) from the hepatic portal vein, which carries venous blood that is largely depleted of oxygen.
+631 TABLE Composition of Bile18.1 Component Function Water Serves as solute in which other components are carried Phospholipids (i.e., lecithin) and cholesterol Are metabolic substrates for other cells in the body; act as precursors of membrane components and steroids; largely reabsorbed in the gut and recycled Bile salts (also called bile acids): primary (secreted by liver): cholic acid, chenodeoxycholic acid;  secondary (converted by bacterial flora in the intestine): deoxycholic acid, lithocholic acid Act as emulsifying agents that aid in the digestion and absorption of lipids from the gut and help to keep the cholesterol and phospholipids of the bile in solution, largely recycled, going back and forth between the liver and gut Bile pigments, principally the glucuronide of the bilirubin produced in the spleen, bone marrow, and liver by the breakdown of hemoglobin Detoxify bilirubin, the end product of hemoglobin  degradation, and carry it to the gut for disposal Electrolytes: Na, K, Ca2, Mg2, Cl, and HCO3 Establish and maintain bile as an isotonic fluid; also largely reabsorbed in the gut
+
+Digestive System III: Liver, Gallbladder, and Pancreas  LIVER
+
+The blood delivered to the liver by the hepatic portal vein comes from the digestive tract and the major abdominal organs, such as the pancreas and spleen.
+The portal blood carried to the liver contains  nutrients and toxic materials absorbed in the intestine.
+Thus, the liver stands directly in the pathway of blood vessels that convey substances absorbed from the digestive tract.
+Although the liver is the first organ to receive metabolic substrates and nutrients, it is also the first exposed to toxic substances that have been absorbed.
+The hepatic artery, a branch of the celiac trunk, carries oxygenated blood to the liver, providing the remaining 25% of its blood supply.
+Because blood from the two sources mixes just before it perfuses the hepatocytes of the liver parenchyma, the liver cells are never exposed to fully oxygenated blood.
+Within the liver, the distributing branches of the portal vein and hepatic artery, which supply the sinusoidal capillaries (sinusoids) that bathe the hepatocytes, and the draining branches of the bile duct system, which lead to the common hepatic duct, course together in a relationship termed the portal triad.
+Although a convenient term, it is a misnomer because one or more vessels of the lymphatic drainage system of the liver always travel with the vein, artery, and bile duct (Fig.
+18.2).
+The sinusoids are in intimate contact with the hepatocytes and provide for the exchange of substances between the blood and liver cells.
+The sinusoids lead to a terminal hepatic venule (central vein) that in turn empties into the sublobular veins.
+Blood leaves the liver through the hepatic veins, which empty into the inferior vena cava.
+Structural Organization of the Liver
+
+As introduced previously, the structural components of the liver include  parenchyma, consisting of organized plates of hepatocytes, which in the adult are normally one cell thick and are separated by sinusoidal capillaries.
+In young individuals up to 6 years of age, the liver cells are arranged in plates two cells thick.
+ connective tissue stroma that is continuous with the fibrous capsule of Glisson.
+Blood vessels, nerves, lymphatic vessels, and bile ducts travel within the connective tissue stroma.
+With this information as background, one can now consider several ways to describe the organization of these structural elements to understand the major functions of the liver.
+periportal space (space of Mall) capillary terminal branch of hepatic artery terminal branch of portal vein portal canal
+
+FIGURE 18.2 • Blood supply to the liver: the portal triad.
+The portal triad is composed of the branches of the hepatic artery, portal vein, and bile duct.
+Blood from the terminal branches of the hepatic artery and portal vein enters the hepatic sinusoids.
+The mixture of venous and arterial blood is transported by the sinusoids toward the terminal hepatic venule (central vein).
+From here, blood drains into the sublobular veins, the tributaries of the hepatic vein.
+Note the small vessels and capillary network in the perivascular connective tissue surrounding each hepatic triad within the portal canal.
+Also note the periportal space of Mall, located between the portal canal and the outermost hepatocytes.
+From here, blind-ended lymphatic capillaries form larger lymphatic vessels that accompany branches of the hepatic artery.
+There are three ways to describe the structure of the liver in terms of a functional unit: the classic lobule, the portal lobule, and the liver acinus.
+The classic lobule is the traditional way to describe the organization of the liver parenchyma, and it is relatively easy to visualize.
+It is based on the distribution of the branches of the portal vein and hepatic artery within the organ and the pathway that blood from them follows as it ultimately perfuses the liver cells.
+The classic hepatic lobule is a roughly hexagonal mass of tissue.
+The classic lobule (Fig.
+At the center of the lobule is a relatively large venule, the terminal hepatic venule (central vein), into which the sinusoids drain.
+This connective tissue is ultimately continuous with the fibrous capsule of the liver.
+The portal canal is bordered by the outermost hepatocytes of the
+
+FIGURE 18.3 • Diagram of a classic liver lobule.
+A classic liver lobule can be schematically diagramed as a six-sided polyhedral prism with portal triads (hepatic artery, portal vein, and bile duct) at each of the corners.
+The blood vessels of the portal triads send distributing branches along the sides of the lobule, and these branches open into the hepatic sinusoids.
+The long axis of the lobule is traversed by the terminal hepatic venule (central vein), which receives blood from the hepatic sinusoids.
+Note that a wedge of the tissue has been removed from the lobule for better visualization of the terminal hepatic venule.
+Interconnecting sheets or plates of hepatocytes are disposed in a radial pattern from the terminal hepatic venule to the periphery of the lobule.
+lobule.
+At the edges of the portal canal, between the connective tissue stroma and the hepatocytes, is a small space called the periportal space (space of Mall).
+This space is thought to be one of the sites where lymph originates in the liver.
+In some species (e.g., the pig; Fig.
+18.4a), the classic lobule is easily recognized because the portal areas are connected by relatively thick layers of connective tissue.
+In humans, however, there is normally very little interlobular connective tissue, and it is necessary, when examining histologic sections of liver, to draw imaginary lines between portal areas surrounding a central vein to get some sense of the size of the classic lobule (Fig.
+18.4b).
+The portal lobule emphasizes the exocrine functions of the liver.
+The major exocrine function of the liver is bile secretion.
+Thus, the morphologic axis of the portal lobule is the interlobular bile duct of the portal triad of the classic lobule.
+These lines define a roughly triangular block of tissue that includes those portions of three classic lobules that secrete the bile that drains into its axial bile duct.
+This concept allows a description of hepatic parenchymal structure comparable to that of other exocrine glands.
+The liver acinus is the structural unit that provides the best correlation between blood perfusion, metabolic activity, and liver pathology.
+The liver acinus is lozenge shaped and represents the smallest functional unit of the hepatic parenchyma.
+The short axis of the acinus is defined by the terminal branches of the portal triad that lie along the border between two classic lobules.
+18.6) the liver acinus occupies parts of adjacent classic lobules.
+This concept allows a description of the exocrine secretory function of the liver comparable to that of the portal lobule.
+The hepatocytes in each liver acinus are described as being arranged in three concentric elliptical zones surrounding the short axis (see Fig.
+18.6).
+ Zone 1 is closest to the short axis and the blood supply from penetrating branches of the portal vein and hepatic artery.
+This zone corresponds to the periphery of the clas sic lobules.
+ Zone 3 is farthest from the short axis and closest to the ter minal hepatic vein (central vein).
+This zone corresponds to the most central part of the classic lobule that surrounds the terminal hepatic vein.
+ Zone 2 lies between zones 1 and 3 but has no sharp boundaries.
+The zonation is important in the description and interpretation of patterns of degeneration, regeneration, and specific toxic effects in the liver parenchyma relative to the degree or quality of vascular perfusion of the hepatic cells.
+As a result of the sinusoidal blood ﬂow, the oxygen gradient, metabolic activity of the hepatocytes, and distribution of hepatic enzymes vary chapter 18 Digestive System III: Liver, Gallbladder, and Pancreas LIVE R 633
+
+FIGURE 18.4 • Photomicrographs of pig and human livers.
+a.
+This photomicrograph shows a cross section of a pig liver lobule stained by the Mallory-Azan method to visualize connective tissue components.
+Note the relatively thick interlobular connective tissue (stained blue) surrounding the lobules.
+The terminal hepatic venule (central vein) is visible in the center of the lobule.
+65.
+b.
+Photomicrograph of a human liver from a routine H&E preparation.
+Note that in contrast to the pig liver, the lobules of the human liver lack connective tissue septa.
+The plates of hepatocytes of one lobule merge with those of adjacent lobules.
+The boundaries of a lobule can be approximated, however, by drawing a line (dashed line) from one portal canal to the next, thus circumscribing the lobule.
+65.
+across the three zones.
+The distribution of liver damage result-are the first to show ischemic necrosis (centrilobular necrosis) ing from ischemia and exposure to toxic substances can be ex-in situations of reduced perfusion and the first to show fat ac-plained using this zonal interpretation.
+cumulation.
+They are the last to respond to toxic substances
+
+Cells in zone 1 are the first to receive oxygen, nutrients, and bile stasis.
+Normal variations in enzyme activity, the and toxins from the sinusoidal blood and the first to show number and size of cytoplasmic organelles, and the size of cymorphologic changes after bile duct occlusion (bile stasis).
+toplasmic glycogen deposits are also seen between zones 1 These cells are also the last to die if circulation is impaired and 3.
+Cells in zone 2 have functional and morphologic char-and the first to regenerate.
+On the other hand, cells in zone 3 acteristics and responses intermediate to those of zones 1 and 3.
+FIGURE 18.5 • Comparison of the classic liver lobule, portal lobule, and liver acinus.
+The area indicated in blue shows the territory of each of the three units relating to liver organization and function.
+The classic lobule has the terminal hepatic venule (central vein) at the center of the lobule and the portal canals containing portal triads at the peripheral angles of the lobule.
+The portal lobule has a portal canal at the center of the lobule and terminal hepatic venules (central veins) at the peripheral angles of the lobule.
+The liver acinus has distributing vessels at the equator and terminal hepatic venules (central veins) at each pole.
+FIGURE 18.6 • The liver acinus.
+The liver acinus is a functional interpretation of liver organization.
+The terminal hepatic venules (central veins) in this interpretation are at the edges of the acinus instead of in the center, as in the classic lobule.
+The vessels of the portal canals, namely, terminal branches of the portal vein and hepatic artery that, along with the smallest bile ducts, make up the portal triad, are shown at the corners of the hexagon that outlines the cross-sectioned profile of the classic lobule.
+ FOLDER 18.2 Clinical Correlation: Congestive Heart Failure and Liver Necrosis
+
+Liver injury may be triggered by hemodynamic changes in the circulatory system.
+In congestive heart failure, the heart is unable to provide sufficient oxygenated blood to meet the metabolic requirements of many tissues and organs, including the liver, which is readily affected by hypoperfusion and hypoxia (low blood oxygen content).
+Zone 3 of the liver acinus is the first to be affected by this condition.
+Examination of a liver biopsy specimen from an individual with congestive heart failure shows a distinct pattern of liver necrosis.
+FIGURE F18.2.1 • Photomicrograph of centrilobular necrosis in human liver.
+This photomicrograph shows a routine H&E liver biopsy specimen from an individual with congestive heart failure.
+Pathologic changes (referred to as ischemic necrosis) are most severe in hepatocytes in zone 3.
+This zone surrounds the terminal hepatic venule (central vein).
+This type of necrosis is referred to as centrilobular necrosis.
+Note the presence of multiple round vacuoles, which indicates extensive lipid accumulation.
+No noticeable changes are seen in the periphery of the lobule, that is zone 1 and much of zone 2.
+320.
+Digestive System III: Liver, Gallbladder, and Pancreas  LIVER
+
+Blood Vessels of the Parenchyma
+
+The blood vessels that occupy the portal canals are called interlobular vessels.
+The central vein courses through the central axis of the classic liver lobule, becoming larger as it progresses through the lobule and empties into a sublobular vein.
+Several sublobular veins converge to form larger hepatic veins that empty into the inferior vena cava.
+The structure of the portal vein and its branches within the liver is typical of veins in general.
+The structure of the hepatic artery is like that of other arteries (i.e., it has a thick muscular wall).
+In addition to providing arterial blood directly to the sinusoids, the hepatic artery provides arterial blood to the connective tissue and other structures in the larger portal canals.
+The central vein is a thin-walled vessel receiving blood from the hepatic sinusoids.
+The central vein, so named because of its central position in the classic lobule, is actually the terminal venule of the system of hepatic veins and, thus, is more properly called the terminal hepatic venule.
+The sublobular
+
+FIGURE 18.7 • Diagram of the fow of blood and bile in the liver.
+This schematic diagram of a part of a classic lobule shows the components of the portal triads, hepatic sinuses, terminal hepatic venule (central vein), and associated plates of hepatocytes.
+Note that the direction of bile flow (green arrows) is opposite that of the blood flow.
+vein, the vessel that receives blood from the terminal hepatic venules, has a distinct layer of connective tissue fibers, both collagenous and elastic, just external to the endothelium.
+The sublobular veins and the hepatic veins, into which they drain, travel alone.
+There are no valves in hepatic veins.
+Hepatic sinusoids are lined with a thin discontinuous endothelium.
+Hepatic sinusoids differ from other sinusoids in that a second cell type, the stellate sinusoidal macrophage, or Kupffer cell (Fig.
+18.8 and Plate 66, page 658), is a regular part of the vessel lining.
+The presence of red cell fragments and iron in the form of ferritin in the cytoplasm of Kupffer cells suggests that they may be involved in the final breakdown of some damaged or senile red blood cells that reach the liver from the spleen.
+Some of the ferritin iron may be converted to hemosiderin granules and stored in the cells.
+Perisinusoidal Space (Space of Disse)
+
+The perisinusoidal space is the site of exchange of materials between blood and liver cells.
+Because of the large gaps in the endothelial layer and the absence of a continuous basal lamina, no
+
+FIGURE 18.8 • Electron micrograph of two hepatic sinusoids of the liver.
+One hepatic sinusoid (top) displays a stellate sinusoidal macrophage (Kupffer cell).
+Also present in the perisinusoidal space is a hepatic stellate cell (Ito cell) with a large lipid droplet and several smaller droplets.
+Its nucleus conforms to the curve of the lipid droplet.
+6,600.
+Proteins and lipoproteins synthesized by the hepatocyte are transferred into the blood in the perisinusoidal space; this pathway is for liver secretions other than bile.
+In the fetal liver, the space between blood vessels and hepatocytes contains islands of blood-forming cells.
+The hepatic stellate cells (Ito cells) store vitamin A; however, in pathologic conditions, they differentiate into myofibroblasts and synthesize collagen.
+The other cell type found in the perisinusoidal space is the hepatic stellate cell (commonly called an Ito cell).
+These cells of mesenchymal origin are the primary storage site for hepatic vitamin A in the form of retinyl esters within cytoplasmic lipid droplets.
+Vitamin A is released from the hepatic stellate cell as retinol (alcohol form) bound to retinol chapter 18 Digestive System III: Liver, Gallbladder, and Pancreas LIVE R 637 binding protein (RBP).
+It is then transported from the liver to the retina, where its stereoisomer 11-cis retinal binds to the protein opsin to form rhodopsin, the visual pigment of rods and cones of the retina.
+For many years, fish liver oils (e.g., cod liver oil) were medically and economically important nutritional sources of vitamin A.
+In certain pathologic conditions, such as chronic inﬂammation or liver cirrhosis, hepatic stellate cells lose their lipid and vitamin A storage capability and differentiate into cells with characteristics of myofibroblasts.
+These cells appear to play a significant role in hepatic fibrogenesis; they synthesize and deposit type I and type III collagen within the perisinusoidal space, resulting in liver fibrosis.
+An increased amount of perisinusoidal fibrous stroma is an early sign of liver response to toxic substances.
+The cytoplasm of hepatic stellate cells contains contractile elements, such as desmin and smooth muscle -actin filaments.
+In addition, hepatic stellate cells play a role in remodeling the extracellular matrix during recovery from liver injury.
+Hepatic lymph originates in the perisinusoidal space.
+The lymph moves in progressively larger vessels, in the same direction as the bile (i.e., from the level of the hepatocytes, toward the portal canals and eventually to the
+
+FIGURE 18.10 • Canals of Hering and the intrahepatic ductile.
+a.
+Arrows indicate regions where bile canaliculi are draining into canals of Hering.
+Note that the canal of Hering is partially lined by hepatocytes and partially by cholangiocytes.
+It drains into intrahepatic bile ductule surrounded by hepatocytes, in contrast to the interlobular bile duct, which is embedded in the connective tissue of the portal canal.
+The terminal branch of a portal vein (lower right) accompanied by a small bile ductule are evident.800.
+b.
+Electron micrograph showing an intrahepatic bile ductule.
+The ductule collects bile from the canals of Hering.
+It is close to the hepatocytes, but the actual connection between bile canaliculi and the intrahepatic ductule is not evident in this plane of section.
+The ductule is composed of cholangiocytes (CH) surrounded by a complete basal lamina (BL).
+chapter 18 Digestive System III: Liver, Gallbladder, and Pancreas LIVE R 639 hilum of the liver).
+About 80% of the hepatic lymph follows this pathway and drains into the thoracic duct, forming the major portion of the thoracic duct lymph.
+Hepatocytes make up the anastomosing cell plates of the liver lobule.
+Hepatocytes are large, polygonal cells measuring between 20 and 30 m in each dimension.
+They constitute about 80% of the cell population of the liver.
+Hepatocyte nuclei are large and spherical and occupy the center of the cell.
+Many cells in the adult liver are binucleate; most cells in the adult liver are tetraploid (i.e., they contain the 4d amount of DNA).
+In addition, liver cells are capable of considerable regeneration when liver substance is lost to hepatotoxic processes, disease, or surgery.
+The hepatocyte cytoplasm is generally acidophilic.
+Specific cytoplasmic components may be identified by routine and special staining procedures, including  basophilic regions that represent rough endoplasmic retic ulum (rER) and free ribosomes.
+ numerous mitochondria; as many as 800 to 1,000 mito enzyme histochemistry.
+ multiple small Golgi complexes seen in each cell after specific staining. large numbers of peroxisomes demonstrated by immunocytochemistry.
+ deposits of glycogen stained by means of the periodic acid–Schiff (PAS) procedure.
+The plasma membrane of two surfaces faces a neighbo ring hepatocyte and a bile canaliculus.
+Assuming that the cell is cuboidal, the remaining two surfaces, which cannot be seen in the diagram, would also face neighboring cells and bile canaliculi.
+The surfaces that face the perisinusoidal space correspond to the basal surface of other epithelial cells; the surfaces that face neighboring cells and bile canaliculi correspond to the late ral and apical surfaces, respectively, of other epithelial cells.
+FIGURE 18.11 • Schematic diagram of a plate of hepatocytes interposed between hepatic sinusoids.
+If it is assumed that the cell is cuboidal, two sides of each cell (shown) would face hepatic sinusoids, two sides of each cell (shown) would face bile canaliculi, and the additional two sides (not shown) would face bile canaliculi.
+Note the location and features of a hepatic stellate cell (Ito cell) filled with cytoplasmic vacuoles containing vitamin
+
+A.
+The sparse collagen fibers found in the perisinusoidal space (of Disse) are produced by the hepatic stellate cells (Ito cells).
+In certain pathologic conditions, these cells lose their storage vacuoles and differentiate into myofibroblasts that produce collagen fibers, leading to liver fibrosis.
+This micrograph shows a region of cytoplasm near a bile canaliculus (C).
+It includes a lysosome (L), mitochondria (M), and both sER and rER.
+Note the microvilli in the bile canaliculus.
+18,000.
+Peroxisomes are numerous in hepatocytes.
+Hepatocytes have as many as 200 to 300 peroxisomes per cell.
+They are relatively large and vary in diameter from 0.2 to 1.0 m (see Fig.
+18.12a).
+Peroxisomes are a major site of oxygen use and in this way perform a function similar to that of mitochondria.
+They contain a large amount of oxidase that generates toxic hydrogen peroxide, H2O2.
+The enzyme catalase, also residing within peroxisomes, degrades hydrogen peroxide to oxygen and water.
+These types of reactions are involved in many detoxification processes occurring in the liver (e.g., detoxification of alcohol).
+In fact, about one half of the ethanol that is ingested is converted to acetaldehyde by enzymes contained in liver peroxisomes.
+In humans, catalase and D-amino acid oxidase, as well as alcohol dehydrogenase, are found in peroxisomes.
+In addition, peroxisomes are also involved in breakdown of fatty acids ( oxidation) as well as gluconeogenesis and metabolism of purines.
+sER can be extensive in hepatocytes.
+The sER in hepatocytes may be extensive but varies with metabolic activity (see Fig.
+18.12b).
+The sER contains enzymes involved in degradation and conjugation of toxins and drugs as well as enzymes responsible for synthesizing cholesterol and the lipid portion of lipoproteins.
+Under conditions of hepatocyte challenged by drugs, toxins, or metabolic stimulants, the sER may become the predominant organelle in the cell.
+Heavy-metal preparations (Golgi stains) of thick sections of liver give an indication of the extent of the Golgi network.
+As many as 50 Golgi units, each consisting of three to five closely stacked cisternae, plus many large and small vesicles, are found in hepatocytes.
+These “units” are  actually branches of the tortuous Golgi apparatus seen in heavy-metal preparations.
+Elements of the Golgi apparatus concentrated near the bile canaliculus are believed to be associated with the exocrine secretion of bile.
+Lysosomes concentrated near the bile canaliculus correspond to the peribiliary dense bodies seen in histologic sections.
+Hepatocyte lysosomes are so heterogeneous that they can only be positively identified, even at the TEM level, by histochemical means.
+In addition to normal lysosomal enzymes, TEM reveals other components:
+
+Hepatocyte lysosomes may also be a normal storage site for iron (as a ferritin complex) and a site of iron accumulation in certain storage diseases.
+FIGURE 18.13 • Scanning electron micrograph of the luminal surface of the bile duct.
+Bile duct is lined by epithelial lining cells called cholangiocytes.
+Their apical surfaces exhibit numerous short microvili projecting into the lumen of the bile duct.
+Each cholangiocyte possesses a long primary cilium which sense changes in luminal flow of the bile.
+Note that all cilia are bent in the same direction of a bile flow.
+3,600.
+(Courtesy of Dr.
+Tetyana V.
+Masyuk.)
+
+The number of lysosomes increases in a variety of pathologic conditions, ranging from simple obstructive bile stasis to viral hepatitis and anemia.
+However, although the range of normal liver function—particularly the rate of bile secretion—is quite wide, no statistically significant morphologic changes take place in the Golgi apparatus or lysosomes of the peribiliary cytoplasm to correlate with the rate of bile secretion.
+The biliary tree is the three-dimensional system of channels of increasing diameter that bile flows through from the hepatocytes to the gallbladder and then to the intestine.
+In the adult human liver, there are more than 2 kilometers of interconnecting bile ductules and ducts of different sizes and shapes.
+These structures are not only passive conduits, but they are also capable of modifying bile flow and changing its composition in response to hormonal and neural stimulation.
+The biliary tree is lined by cholangiocytes which monitor bile flow and regulate its content.
+Cholangiocytes are epithelial cells that line the biliary tree.
+When examined in TEM, cholangiocytes are identified by their organelle-scant cytoplasm, presence of tight junctions between adjacent cells, and presence of complete basal lamina.
+Small bile ductules are lined by small cholangiocytes, mainly cuboidal in shape, but as the diameter of the bile duct increases, they become progressively larger and more columnar in shape.
+The bile canaliculus is a small canal formed by apposed grooves in the surface of adjacent hepatocytes.
+The smallest branches of the biliary tree are the bile canaliculi into which the hepatocytes secrete bile.
+They form a complete loop around four sides of the idealized six-sided hepatocytes (Fig.
+18.14 and Plate 66, page 658).
+They are approximately 0.5 m in luminal diameter and are isolated from the rest of the intercellular compartment by tight junctions, which are part of junctional complexes that also include zonulae adherentes and desmosomes.
+Microvilli of the two adjacent hepatocytes extend into the canalicular lumen.
+Adenosine triphosphatase (ATPase) and other alkaline phosphatases can be localized on the plasma membranes of the canaliculi, suggesting that bile secretion into this space is an active process.
+Bile flow is centrifugal, that is from the region of the terminal hepatic venule (central vein) toward the portal canal (a direction opposite to the blood flow).
+Near the portal canal but still within the lobule, bile canaliculi transform into the short canals of Hering.
+A characteristic feature of the canal of Hering is its lining made of two types of cells, hepatocytes and cholangiocytes.
+chapter 18 Digestive System III: Liver, Gallbladder, and Pancreas LIVE R 641
+
+FIGURE 18.14 • Photomicrograph of bile canaliculi.
+This high-magnification photomicrograph shows several one-cell-thick plates of hepatocytes separated by hepatic sinusoids.
+The plane of section in certain areas is parallel to the bile canaliculi.
+In this plane, the canaliculi reveal their arrangement on four sides of the hepatocytes (arrows).
+Arrowheads indicate those bile canaliculi that appear only in cross-sectional profile.
+1,240.
+The canal of Hering is a channel partially lined by hepatocytes and partially by cuboidal shaped cholangiocytes.
+Similar to other cholangiocytes, hepatocytes possess microvilli at their apical surface and tight junctions, and their basal domain is rested on basal lamina, as is the rest of the distal biliary epithelium.
+Functionally, as demonstrated by video-microscopy, the canal of Hering exhibits contractile activity that assists with unidirectional bile flow toward the portal canal.
+Because the canal of Hering represents the smallest and most proximal tributary of the biliary tree containing cholangiocytes, it often is involved in the same diseases that affect small bile ducts.
+Functional disturbance in contractile activity as well as injury or destruction of the canals of Hering may contribute to intrahepatic cholestasis (obstruction of the bile ﬂow).
+Canal of Hering serves as a reservoir of liver progenitor cells.
+Due to their location at the crucial interface between hepatocytes and cholangiocytes, it has been proposed that the hepatic stem cells’ niche is present either in the canals of Hering or in their vicinity.
+This hypothesis was supported by the appearance of liver cell precursors near the canals of Hering in most of pathologic conditions characterized by extensive damage to hepatocytes.
+These cells could migrate and differentiate into either hepatocytes or bile duct cells.
+Recently, the three-dimensional reconstruction of ductular reactions in liver necrosis suggests that small cholangiocytes lining the canals of Hering proliferate extensively and migrate into the parenchyma of the liver.
+In immunocytochemical staining, these cells express dual markers of both biliary and hepatocyte antigens and appear to be involved in the repair of liver tissue damaged by chronic pathologic processes.
+Therefore, it has been concluded that the canal of Hering consists of or harbors specific hepatic stem cells.
+Laboratory studies suggest that in the future, hepatic stem cells may ultimately have therapeutic use in the treatment of liver diseases.
+The bile ductule represents the part of the biliary tree that is lined entirely by cholangiocytes.
+The bile from the canal of Hering continues to flow into the intrahepatic bile ductule, which is lined entirely by cholangiocytes.
+Three-dimensional analysis of immunocytochemical-stained serial sections of the liver reveals that the canal of Hering often crosses the boundary of the lobule and becomes bile ductule in the periportal space (of Mall).
+The main distinction between the canal of Hering and the bile ductule is not its location within the lobule, but whether the structure is partially or completely lined by cholangiocytes.
+Intrahepatic bile ductules carry bile to hepatic ducts.
+The ductules have a diameter of about 1.0 to 1.5 m and carry bile to the interlobular bile ducts that form part of the portal triad (see Fig.
+18.10b).
+The columnar cells have well-developed microvilli, as do those of the extrahepatic bile ducts and gallbladder.
+As the bile ducts get larger, they gradually acquire a dense connective tissue investment containing numerous elastic fibers.
+Interlobular ducts join to form the right and left hepatic ducts, which in turn join at the hilum to form the common hepatic duct (Fig.
+18.15).
+In some individuals, the ducts of Luschka are located in the connective tissue between the liver and the gallbladder, near the neck of the gallbladder.
+These ducts connect with the cystic duct, not with the lumen of the gallbladder.
+They are histologically similar to the intrahepatic bile ducts and may be remnants of aberrant embryonic bile ducts.
+Extrahepatic bile ducts carry the bile to the gallbladder and duodenum.
+The common hepatic duct is about 3 cm long and is lined with tall columnar epithelial cells that closely resemble those of the gallbladder.
+All of the layers of the alimentary canal (see page 569) are represented in the duct, except the muscularis mucosae.
+The cystic duct connects the common hepatic duct to the gallbladder and carries bile both main of common sphincter of main pancreatic duct major duodenal hepatopancreatic papilla ampulla (of Vater) sphincter of hepatopancreatic ampulla (of Oddi)
+
+FIGURE 18.15 • Diagram showing the relationship of hepatic, pancreatic, and gallbladder ducts.
+The gallbladder is a blind pouch joined to a single cystic duct in which numerous mucosal folds form the spiral valve (of Heister).
+The cystic duct joins with the common hepatic duct, and together they form the common bile duct that leads into the duodenum.
+At the entry to the duodenum, the common bile duct is joined by the main pancreatic duct to form the hepatopancreatic ampulla (of Vater), and together they enter the second part of the duodenum.
+Sphincters can be found at the distal part of these ducts.
+The sphincters of the common bile duct (of Boyden), the main pancreatic duct, and the hepatopancreatic ampulla (of Oddi) control the flow of bile and pancreatic secretion into the duodenum.
+When the common bile duct sphincter contracts, bile cannot enter the duodenum; it backs up and flows into the gallbladder, where it is concentrated and stored.
+into and out of the gallbladder.
+Distal to the junction with the cystic duct, the fused duct is called the common bile duct and extends for about 7 cm to the wall of the duodenum at the ampulla of Vater.
+A thickening of the muscularis externa of the duodenum at the ampulla constitutes the sphincter of Oddi, which surrounds the openings of both the common bile duct and the pancreatic duct and acts as a valve to regulate the flow of bile and pancreatic juice into the duodenum.
+The adult human liver secretes, on average, about 1 L of bile a day.
+The bile fulfills two major functions.
+It is involved in the absorption of fat and is used by the liver as a vehicle for excretion of cholesterol, bilirubin, iron, and copper.
+The composition of bile and the specific functions of most of its components are listed in Table 18.1.
+As noted in the table, many components of the bile are recycled via the portal circulation.
+ About 90% of the bile salts, a component of bile, is reab sorbed by the gut and transported back to the liver in the portal blood.
+The bile salts are then reabsorbed and rese creted by hepatocytes.
+Hepatocytes also synthesize new bile salts to replace those that are lost.
+ Cholesterol and the phospholipid lecithin, as well as most of the electrolytes and water delivered to the gut with the bile, are also reabsorbed and recycled.
+Bilirubin glucuronide, the detoxified end product of hemoglobin breakdown, is not recycled.
+It is excreted with the feces and gives them their color.
+Failure to absorb bilirubin or failure to conjugate it or secrete glucuronide can produce jaundice.
+Bile fow from the liver is regulated by hormonal and neural control.
+The rate of blood flow to the liver and the concentration of bile salts in the blood exert regulatory effects on the bile flow.
+Bile flow is increased when hormones such as cholecystokinin (CCK), gastrin, and motilin are released by enteroendocrine cells during digestion.
+Steroid hormones (i.e., estrogen during pregnancy) decrease bile secretion from the liver.
+In addition, parasympathetic stimulation increases bile flow by prompting contraction of the gallbladder and relaxation of the sphincter of Oddi.
+Bile that leaves the liver via the common hepatic duct flows through the cystic duct to the gallbladder.
+Following stimulation, the gallbladder contracts steadily and delivers the bile to the duodenum via the common bile duct.
+The liver has both sympathetic and parasympathetic innervation.
+The liver (and gallbladder) receives nerves from both sympathetic and parasympathetic divisions of the autonomic nervous system.
+The nerves enter the liver at the porta hepatis and ramify through the liver in the portal canals along with the members of the portal triad.
+Sympathetic fbers innervate blood vessels, and increased stimulation in this system causes an increase of vascular resistance, decreased hepatic blood volume, and a rapid increase of serum levels of glucose.
+The gallbladder is a pear-shaped, distensible sac with a volume of about 50 mL in humans (see Fig.
+18.15).
+It is attached to the visceral surface of the liver.
+The gallbladder is a secondary derivative of the embryonic foregut, arising as an evagination of the primitive bile duct that connects the embryonic liver to the developing intestine.
+The gallbladder concentrates and stores bile.
+The gallbladder is a blind pouch that leads, via a neck, to the cystic duct.
+Through this duct it receives dilute bile from the chapter 18 Digestive System III: Liver, Gallbladder, and Pancreas GALLB LADDE R 643 hepatic duct.
+The gallbladder can store and remove about  Localized concentrations of mitochondria in the apical 90% of the water from the incoming bile, which results in an and basal cytoplasm increase of bile salts, cholesterol, and bilirubin concentrations  Complex lateral plications up to 10-fold.
+Hormones secreted by the enteroendocrine cells of the small intestine, in response to the presence of fat in the proximal duodenum, stimulate contractions of the smooth muscle of the gallbladder.
+Because of these contractions, concentrated bile is discharged into the common bile duct, which carries it to the duodenum.
+Mucosa of the gallbladder has several characteristic features.
+The empty or partially filled gallbladder has numerous deep mucosal folds (Fig.
+18.16).
+The mucosal surface consists of simple columnar epithelium (Fig.
+18.17).
+The tall epithelial cells exhibit the following features:  Numerous, but short and not well-developed apical microvilli  Apical junctional complexes that join adjacent cells and form a barrier between the lumen and the intercellular compartment
+
+These cells closely resemble the absorptive cells of the intestine.
+Mucin-secreting glands are sometimes present in the lamina propria in the normal human gallbladder, especially near the neck of the organ, but they are more commonly found in
+
+FIGURE 18.16 • Photomicrograph of the wall of the gallbladder.
+The mucosa of the gallbladder consists of a lining of simple columnar epithelial cells and a lamina propria of loose connective tissue, which typically exhibits numerous deep folds in the mucosa.
+Beneath this layer is a relatively thick layer, the muscularis externa.
+There is no muscularis mucosae or submucosa.
+The portion of the gallbladder not attached to the liver displays a typical serosa instead of an adventitia.
+175.
+FIGURE 18.17 • Electron micrographs of gallbladder epithelium.
+a.
+The tall columnar cells display features typical of absorptive cells, with microvilli on their apical surface, an apical junctional complex separating the lumen of the gallbladder from the lateral intercellular space, and numerous mitochondria in the apical portion of the cell.
+3,000.
+b.
+During active fluid transport, salt is pumped from the cytoplasm into the intercellular space, and water follows the salt.
+Both salt and water then diffuse into the cell from the lumen.
+As this process continues, the intercellular space becomes greatly distended (arrows).
+chapter 18 Digestive System III: Liver, Gallbladder, and Pancreas GALLB LADDE R 645 inflamed gallbladders.
+The wall of the gallbladder lacks a muscularis mucosae and submucosa.
+Despite its origin from a foregutderived tube, the gallbladder does not have a muscularis mucosae or submucosa.
+The layer of tissue where the gallbladder attaches to the liver surface is referred to as the adventitia.
+The unattached surface is covered by a serosa or visceral peritoneum consisting of a layer of mesothelium and a thin layer of loose connective tissue.
+Concentration of the bile requires the coupled transport of salt and water.
+The epithelial cells of the gallbladder actively transport both Na, Cl and HCO3  from the cytoplasm into the intercellular compartment of the epithelium.
+The epithelial cells of the gallbladder also express two types of aquaporins water channels (AQP1 and AQP8), integral membrane channel proteins that facilitate rapid passive movement of water (see Chapter 20, Folder 20.XX).
+The presence of water channels on apical and basolateral plasma membranes of the gallbladder epithelial cells suggests that they may be involved in both water absorption and secretion.
+Studies of fluid transport in the gallbladder first demonstrated the essential role of the intercellular compartment in transepithelial transport of an isotonic fluid from the lumen to the vasculature.
+Therefore, the final modification of bile is mainly the result of the active transport of Na , Cl, and HCO3 , and the passive, aquaporin-mediated transport of water across the plasma membrane of epithelial cells of the gallbladder.
+FIGURE 18.18 • Photomicrograph of the Rokitansky-Aschoff sinuses in the wall of the gallbladder.
+This photomicrograph shows deep invaginations of the mucosa extending into the muscularis externa.
+The main pancreatic duct (of Wirsung) traverses the length of the pancreas and enters the duodenum after joining with the common bile duct.
+The site of entry of the common bile duct and main pancreatic duct into the duodenum is typically marked by a major duodenal papilla visible on the inner surface of the duodenum.
+The pancreatic duct (of Wirsung) extends through the length of the gland and empties into the duodenum at the hepatopan creatic ampulla (of Vater), through which the common bile duct from the liver and gallbladder also enters the duodenum.
+The hepatopancreatic sphincter (of Oddi) surrounds the ampulla and not only regulates the flow of bile and pancreatic juice into the duodenum but also prevents reflux of intestinal contents into the pancreatic duct.
+Unlike the liver, in which the exocrine and secretory (endocrine) functions reside in the same cell, the dual functions of the pancreas are relegated to two structurally distinct components.
+chapter 18 Digestive System III: Liver, Gallbladder, and Pancreas PANCR EAS 647
+
+FIGURE 18.20 • Pancreatic acinus and its duct system.
+a.
+The pancreas secretes about 1 L of fluid per day, about equal to the initial volume of the hepatic bile secretion.
+Whereas bile is concentrated in the gallbladder, the entire volume of the pancreatic secretion is delivered to the duodenum.
+Although the acini secrete a small volume of protein-rich fluid, the intercalated duct cells secrete a large volume of fluid rich in sodium and bicarbonate.
+Their polygonal cells are arranged in short, chapter 18 Digestive System III: Liver, Gallbladder, and Pancreas PANCR EAS 649
+
+FIGURE 18.22 • Electron micrograph of the apical cytoplasm of several pancreatic acinar cells.
+Its principal effects are on the liver, skeletal muscle, and adipose tissue.
+chapter 18 Digestive System III: Liver, Gallbladder, and Pancreas PANCR EAS 651
+
+FIGURE 18.24 • Photomicrographs of islets of Langerhans.
+a.
+In this routine H&E preparation, it is difficult to identify specific islet cell types without special stains.
+At best, one can identify small cells (arrows) at the periphery of the islet that are probably A cells.
+360.
+b.
+This photo micrograph shows an islet of Langerhans stained with a special Grimelius silver stain that reacts with glucagonsecreting cells.
+The silver-impregnated A cells are arranged around the periphery of the islet.
+360.
+Glucagon stimulates release of glucose into the stimulates hepatic lipase.
+of glucose from metabolites of amino acids) and glycogenolysis (breakdown of glycogen) in the liver.
+Somatostatin is secreted by the D cells of the islets.
+Regulation of Islet Activity
+
+A blood glucose level above the normal 70 mg/100 mL (70 mg/dL) stimulates release of insulin from beta cells, leading to uptake and storage of glucose by liver and muscle.
+This neural control of insulin and glucagon may
+
+TABLE Minor Cell Types in Pancreatic Islets 18.3 Cell Type Secretion Location (in Addition to Islet) Actions PP cell (F cell)a Pancreatic polypeptide Stimulates gastric chief cells, inhibits bile secretion and intestinal motility, inhibits  pancreatic enzymes and HCO3 secretion D 1 cell Vasoactive intestinal peptide (VIP) Also in exocrine acini and duct epitheliumb Similar to those of glucagon (hyperglycemic and glycogenolytic); also affects secretory activity and motility in gut; stimulates pan-creatic exocrine secretion EC cella Secretin, motilin, substance P Also in exocrine acini and duct epitheliumb Secretin: acts locally to stimulate HCO3 secretion in pancreatic juice and pancreatic enzyme secretion Motilin: increases gastric and intestinal motility Substance P: has neurotransmitter properties Epsilon cell Ghrelin Epithelium lining the fundus of the stomachc Stimulate appetite aPP, protein polypeptide; EC, enterochromaffin cell.
+Digestive System III: Liver, Gallbladder, and Pancreas  PANCR EAS
+
+FIGURE 18.26 • Electron micrograph of pancreatic islet cells.
+The portion of the cell in the upper part of the illustration is an A cell.
+ FOLDER 18.3  FOLDER 18.4 Functional Considerations: Insulin Synthesis, an Example of Posttranslational Processing chapter 18 Digestive System III: Liver, Gallbladder, and Pancreas PANCR EAS 655 655 Recently, researchers identified expression of insulin and insulin growth factors (IGF I and IGF II) in nerve cells in several regions of the brain.
+signal sequence chain B chain A chain C H2N C peptide preproinsulin proinsulin insulin COOH S H2N H2N H2N COOH COOH COOH S S S S S chain B chain A chain C S S S S S S chain B chain A S S S S S S
+
+The liver is the largest mass of glandular tissue in the body and the largest internal organ.
+It is unique because it receives its major blood sup-ply from the hepatic portal vein, which carries venous blood from the small intestine, pancreas, and spleen.
+Thus the liver is directly in the pathway that conveys materials absorbed in the intestine.
+This gives the liver the first exposure to metabolic substrates and nutrients; it also makes the liver the first organ exposed to noxious and toxic substances absorbed from the intestine.
+One of the major roles of the liver is to degrade or conjugate toxic substances to render them harmless.
+It can, however, be seriously damaged by an excess of such substances.
+Each liver cell has both exocrine and endocrine functions.
+The exocrine secretion of the liver, called bile, contains conjugated and de-graded waste products that are delivered back to the intestine for disposal.
+It also contains substances that bind to metabolites in the intes-tine to aid absorption.
+A series of ducts of increasing diameter and complexity, beginning with bile canaliculi between individual hepatocytes and ending with the common bile duct, deliver bile from the liver and gallbladder to the duodenum.
+The endocrine secretions of the liver are released directly into the blood that supplies the liver cells; these secretions include albumin, nonimmune and  -globulins, prothrombin, and glycoproteins, including fibronectin.
+Functional units of the liver, described as lobules or acini, are made up of irregular interconnecting sheets of hepatocytes separated from one another by the blood sinusoids.
+Liver, human, H&E ×65; inset ×65.
+At the low magnification shown here, large numbers of hepatic cells appear to be uniformly disposed throughout the specimen.
+It is a connective tissue septum that carries the branches of the hepatic artery (HA) and portal vein (PV), bile ducts (BD), and lymphatic vessels and nerves.
+The artery and vein, along with the bile duct, are collectively referred to as a portal triad.
+The hepatic artery and the portal vein are easy to identify because they are found in relation to one another within the surrounding connective tis-
+
+Liver lobule, liver, human, H&E ×160.
+The terminal hepatic venules or central veins (CV) are the most distal radicals of the hepatic vein, and like the hepatic vein, they also travel alone.
+It is best to examine low-magnification views of the liver to define the boundaries of a lobule.
+A lobule is best identifed when it is cut in cross section.
+The central vein then appears as a circular profle, and the hepatic sue of the portal canal.
+The bile ducts are composed of a simple cuboidal or columnar epithelium, depending on the size of the duct.
+Multiple profiles of the blood vessels and bile ducts may be evident in the canal because of either branching or their passage out of the plane of section and then back in again.
+The vessel through which blood leaves the liver is the hepatic vein.
+It is readily identified because it travels alone (inset) and is surrounded by an appreciable amount of connective tissue (CT).
+If more than one profile of a vein is present within this connective tissue, but no arteries or bile ducts are present, the second vessel will also be a hepatic vein.
+Such is the case in the inset, where a profile of a small hepatic vein is seen just above the larger hepatic vein (HV).
+If the lobule has been cross-sectioned, the radial limit is set by the location of one or more of the portal canals as indicated by the bile ducts (BD) in this fgure.
+KEY BD, bile duct CT, connective tissue CV, central vein (terminal hepatic venule) HA, hepatic artery HV, hepatic vein L, lymphatic nodule PV, portal vein asterisks (bottom fgure), blood sinusoids dotted line (top fgure), approximates the limits of a lobule
+
+There are three ways of describing the liver parenchyma in terms of a functional unit, “classic” lobules, portal lobules, or acini.
+The classic lobule is a roughly hexagonal block of tissue that has at its center the terminal hepatic venule (central vein) and at its six corners the portal canals (portal triads) containing in each a branch of the portal vein, hepatic artery, and bile duct.
+The portal lobule is a triangular construct that emphasizes the exocrine secretory function.
+It has as its axis the bile duct of the portal triad of the classic lobule, and its outer margins are imaginary lines drawn between the central veins closest to that portal triad.
+The liver acinus provides the best correlation among blood perfusion, metabolic activity, and liver pathology.
+Central vein, liver, human, H&E ×500; inset ×800.
+These profiles represent the bile canaliculi (BC).
+Hepatic sinusoids, liver, rat, glutaraldehyde–osmium fxation, toluidine blue ×900.
+This figure shows a plastic-embedded liver specimen fixed by the method normally used for electron microscopy.
+Another feature of this specimen is the clear representation of the bile canaliculi (BC) between liver cells.
+KEY BC, bile canaliculus CV, central vein EN, endothelial cell F, fibroblast KC, Kupffer cell L, lipid droplet S, sinusoid arrows, glycogen asterisks, connective tissue of central vein curved arrows, opening of sinusoid into central vein
+
+The gallbladder concentrates and stores bile for delivery to the duodenum.
+The bile is concentrated by the active transport of salt from the bile and the passive movement of water in response to the salt transport.
+Gallbladder, human, H&E ×45.
+The gallbladder is a hollow, pear-shaped organ that concentrates and stores the bile.
+The full thickness of its wall is shown here.
+It is composed of a mucosa (Muc), muscularis (Mus), and adventitia (Adv) and, on its free surface (not shown), a serosa.
+The mucosa is considered at higher magni fication in figure below.
+Mucosa, gallbladder, human, H&E ×325.
+The mucosa consists of a tall simple columnar absorptive epithelium (Ep) resting on a lamina propria of loose irregular connective tissue (CT).
+The epithelium has characteristics that distinguish it from the absorptive epithelium of other organs, such as the intestines.
+Only one cell type, tall columnar cells, is present in the epithelial layer (see upper right figure).
+The nuclei are in the basal portion of the cell.
+The cells possess a thin apical striated bor-
+
+Mucosa, gallbladder, human, H&E ×550.
+The smaller of the two gland-like structures is composed of mucous cells (MC) and represents a section through a mucous gland.
+This specimen was taken from a site near the neck of the gallbladder where mucous glands are often present.
+This is the usual histologic appearance of the gallbladder unless, of course, steps are taken to fix and preserve it in a distended state.
+Occasionally, the section cuts through a recess in a fold, and the recess may then resemble a gland (arrows).
+The mucosa, however, does not possess glands, except in the neck region, where some mucous glands are present (see lower right figure).
+der.
+However, this is not always evident in routine H&E–stained sections.
+The cytoplasm stains rather uniformly with eosin.
+This is related to its absorptive function and is in contrast to the staining of cells that are engaged in the production of protein.
+Lastly, with respect to its absorptive function, the epithelial cells frequently exhibit distended intercellular spaces at their basal aspect (see upper right figure arrows).
+This is a feature associated with the transport of fluid across the epithelium and, as noted above, commonly seen in intestinal absorptive cells.
+Mucosa, gallbladder, human, H&E ×550.
+The lamina propria underlying the epithelium is usually very cellular.
+First, incoming odorant molecules are solubilized in the olfactory mucus, and then OBPs act as molecular carriers that transport odorants and deliver them to the olfactory receptors (ORs) located in the plasma membrane of the cilia.
+Incoming in inhaled air odorant molecules are solubilized in the olfactory mucus and bind to olfactory binding proteins, which deliver them to the olfactory receptors.
+The olfactory glands (Bowman’s glands), a characteristic feature of the mucosa, are branched tubuloalveolar serous glands that deliver their proteinaceous secretions via ducts onto the olfactory surface (see Fig.
+19.3 and Plate 69, page 688).
+Their ducts consist of a simple cuboidal epithelium and extend through the lamina propria to deliver their product, largely glycoproteins, on the epithelial surface.
+In addition, administration of cortisol to mothers with threatened premature delivery decreases neonatal mortality.
+At this stage, the affected portion of the lung on gross examination appears red (because of enlarged capillaries), firm (because of the lack of air spaces), and heavy (because of the presence of exudate within the alveoli); the term hepatization stems from the tissue’s resemblance to the liver.
+240.
+Inset.
+Part of an alveolus at a higher magnification.
+The duct elements extend from the secretory portion of the gland beginning in close proximity to the overlying epithelium (arrowhead) and pass directly through the epithelium to deliver their secretions at the surface.
+The ducts are very short, making it difficult to identify them.
+Like the lungs and liver, the kidneys retrieve essential materials and dispose of wastes.
+They conserve water, essential electrolytes, and metabolites, and they remove certain waste products of metabolism from the body.
+In the blood vitamin D3 is bound to vitamin D–binding protein and transported to the liver.
+The first transforma-tion occurs in the liver and involves hydroxylation of vitamin D3 to form 25-OH vitamin D3.
+ Hydroxylation of 25-OH vitamin D3, a steroid precursor produced in the liver, to hormonally active 1,25-(OH)2 vitamin D3.
+These ducts deliver urine from the pyramids to the minor calyx.
+The surface of the papilla containing the openings is designated the area cribrosa.
+(Courtesy of Dr.
+C.
+Craig Tisher.) b.
+Photomicrograph of an H&E–stained specimen of the papilla, showing the distal portion of the collecting ducts opening into the minor calyx.
+120.
+As in the intestinal and gallbladder epithelia, this process is driven by active transport of Na into the lateral intercellular space.
+Active transport of Na is followed by passive diffusion of Cl to maintain electrochemical neutrality.
+The accumulation of NaCl in the lateral intercellular spaces creates an osmotic gradient that draws water from the lumen into the intercellular compartment.
+This compartment distends as the amount of fluid in it increases; the lateral folds separate to allow this distension.
+ AQP-1, a small (30 kilodaltons) transmembrane protein that functions as a molecular water channel in the cell membrane of proximal convoluted tubules.
+Movement of water through these membrane channels does not require the high energy of Na/K-ATPase pumps.
+Immunocytochemical methods can be used to demonstrate the presence of these proteins.
+ FOLDER 20.5 Functional Considerations: Structure and Function of Aquaporin Water Channels
+
+Aquaporins (AQPs) are a recently recognized family of nodes, endothelial cells lining lymphatic sinuses, and on small, hydrophobic, transmembrane proteins that mediate the vascular endothelium of high endothelial venules as water transport in the kidney and other organs (i.e., liver, well as in the endothelial cells of intestinal lacteals.
+gallbladder).
+To date, 13 proteins have been characterized  AQP-2, present in the terminal portion of the distal con-and cloned.
+The molecular size of AQPs ranges from 26 to voluted tubules and in the epithelium of collecting34 kilodaltons.
+Each protein consists of six transmembrane tubules and ducts.
+AQP-2 is under the regulation of an-domains arranged to form a distinct pore.
+This chapter primarily describes the discrete endocrine glands that release their hormones for delivery to the bloodstream for transport to target cells and organs.
+In other chapters, the endocrine function of adipose tissue as well as individual cells within the gonads, liver, pancreas, kidney, and gastrointestinal system is discussed.
+TABLE Hormones of the Anterior Lobe of the Pituitary Gland 21.1 Hormone Composition MW (kDa) Major Functions Growth hormone (somatotropin, GH) Straight-chain protein (191 aa) 21,700 Stimulates liver and other organs to synthesize and secrete insulin-like growth factor I (IGF-I), which in turn stimulates division of progenitor cells located in growth plates and in skeletal  muscles, resulting in body growth Prolactin (PRL) Straight-chain protein (198 aa) 22,500 Promotes mammary gland development; initiates milk formation; stimulates and maintains secretion of casein, lactalbumin, lipids, and carbohydrates into the milk Adrenocorticotropic hormone (ACTH) Small polypeptide (39 aa) 4,000 Maintains structure and stimulates secretion of gluco-corticoids and gonadocorticoids by the zona fasciculata and zona reticularis of the adrenal cortex Follicle-stimulating hormone (FSH) 2-chain glycoproteina (, 92 aa; , 111 aa) 28,000 Stimulates follicular development in the ovary and spermato-genesis in the testis Luteinizing hormone (LH) 2-chain glycoproteina (, 92 aa; , 116 aa) 28,300 Regulates final maturation of ovarian follicle, ovulation, and corpus luteum formation; stimulates steroid secretion by follicle and corpus luteum; in males, essential for maintenance of and androgen secretion by the Leydig (interstitial) cells of the testis Thyrotropic hormone (TSH) 2-chain glycoproteina (, 92 aa; , 112 aa) 28,000 Stimulates growth of thyroid epithelial cells; stimulates production and release of thyroglobulin and thyroid hormones aThe chains of FSH, LH, and TSH are identical and encoded by a single gene; the chains are specific for each hormone.
+kDa, kilodaltons; aa, amino acids.
+Five functional cell types are identified in the pars distalis on the basis of immunocytochemical reactions.
+In diabetic patients, the resistance to insulin in muscles and the liver is mainly caused by signals origi-nating from adipose tissue (see Chapter 9).
+Synthetic analogs of oxytocin are often used in intravenous infusion pumps to initiate and strengthen uterine contractions during active labor and delivery.
+Thyreoglobulin internalized by megalin avoids the lysosomal pathway and endocytic vesicles are delivered to the basolateral membrane of follicular cells (see 5TE labeled pathway in Fig 21.16).
+In pathologic conditions of high TSH or TSH-like stimulation, megalin expression is increased and large amounts of thyroglobulin follow the transepithelial pathway.
+This pathway may reduce the extent of T4 and T3 release by diverting thyroglobulin away from the lysosomal pathway.
+Only the follicular cells are capable of producing T4, whereas most T3, which is five times more active than T4, is produced through conversion from T4 by organs such as the kidney, liver, and heart.
+TABLE Hormones of the Adrenal Glands 21.9 Hormone Composition Source Major Functions Adrenal cortex Mineralocorticoids (95% of mineralocorticoid activity in aldosterone) Steriod hormones (cholesterol derivatives) Parenchymal cells of the zona glomerulosa Aid in controlling electrolyte homeostasis (act on distal tubule of kidney to increase sodium reabsorption and decrease potassium reabsorp-tion); function in maintaining the osmotic  balance in the urine and in preventing serum acidosis Glucocorticoids (cortico -sterone, and cortisol; 95% of glucocorticoid activity in cortisol) Steriod hormones (cholesterol derivatives) Parenchymal cells of the zona fasciculata (and to a lesser extent of the zona reticularis) Promote normal metabolism, particularly carbohy-drate metabolism (increase rate of amino acid transport to live, promote removal of protein from skeletal muscle and its transport to liver, reduce rate of glucose metabolism by cells and stimulate glycogen synthesis by liver, stimulate mobilization of fats from storage deposits for energy use); provide resistance to stress; suppress inflammatory response and some allergic reactions Gonadocorticoids (dehydroepiandrosterone [DHEA] is a major sex steroid produced in both men and women) Steriod hormones (cholesterol derivatives) Parenchymal cells of the zona reticularis (and to a lesser extent of the zona fasciculata) Induce weak masculinizing effect; at normal serum levels usually their function is insignificant Adrenal medulla Norepinephrine and epinephrine (in human, 80% epinephrine) Catecholamines (amino acid derivatives) Chromaffin cells Sympathomimetic (produce effects similar to those induced by the sympathetic division of the autonomic nervous system)a; increase heart rate, increase blood pressure, reduce blood flow to viscera and skin; stimulate conversion of glycogen to glucose; increase sweating; induce dilation of bronchioles; increase rate of respiration; decrease digestion; decrease enzyme production by digestive system glands; decrease urine production a The catecholamines influence the activity of glandular epithelium, cardiac muscle, and smooth muscle located in the walls of blood vessels and viscera.
+Within this broad function, glucocorticoids may have different, even opposite effects in different tissues:  In the liver, glucocorticoids stimulate conversion of amino acids to glucose, stimulate the polymerization of glucose to glycogen, and promote the uptake of amino acids and fatty acids. In adipose tissue, glucocorticoids stimulate the break down of lipids to glycerol and free fatty acids. In other tissues, they reduce the rate of glucose use and promote the oxidation of fatty acids. In cells such as fibroblasts, they inhibit protein synthesis and even promote protein catabolism to provide amino acids for conversion to glucose in the liver.
+ FOLDER 21.6
+
+Functional Considerations: Biosynthesis of Adrenal Hormones
+
+Cholesterol is the basic precursor of several steroid hor-mones, namely, corticosteroids, sex hormones, bile acids, and vitamin D.
+About half of the cholesterol in the body comes from the diet and the other half derives from de novo biosynthesis.
+Cholesterol synthesis occurs in the cytoplasm and organelles from acetyl-CoA.
+Biosynthesis in the liver accounts for approximately 10%, and in the in-testines, approximately 15%, of the amount produced each day.
+Recently, it has become widely accepted that small amounts of PSA are also present in many nonprostatic tissues, including breast, ovary, salivary gland, and liver tissue, and in various tumors.
+The mucosal glands secrete directly into the urethra; the other two sets of glands deliver their secretions through ducts that open into the prostatic sinuses on the posterior wall of the urethra.
+All of the glands are made up of a pseudostratified columnar epithe-lium that secretes several components of the semen, including acid phosphatase, citric acid (a nutrient for sperm), and fibrinolysin (which keeps the semen liquified).
+In recent years, existing treatment protocols have been optimized to such an extent that success rates of pregnancy and delivery with IVF programs have reached greater than 30% per embryo transfer.
+Except for relatively rare rupturing of capillary walls, which is more common at delivery, fetal blood and maternal blood do not mix.
+During uncomplicated labor, mal placenta or placental fragments may cause massive the placenta separates from the uterine wall and is delivered postpartum bleeding and need to be manually removed.
+approximately 30 minutes after birth.
+Placenta increta and percreta are often treated by perform-
+
+One of the most severe complications of labor results ing a hysterectomy.
+from abnormal placentation (abnormal attachment of After physiologic delivery of the placenta, the endomethe placenta on uterine wall).
+If decidual tissue during im-trial glands and stroma of the decidua basalis regenerate.
+plantation is disrupted, the placenta invades deep into the Endometrial regeneration is completed by the end of the uterine wall.
+This may cause one of the three clinical condi-third week postpartum except at the placental site, where tions, known as placenta accreta, placenta increta, or pla-regeneration usually extends for another three weeks.
+Durcenta percreta.
+Classification depends on the severity and ing the first week after delivery, remnants of the decidua deepness of the placental attachment.
+Placenta accreta, are shed and constitute the red-brown uterine discharge accounting for approximately 75% of all cases, occurs known as lochia rubra.
+regulate maternal nutrient storage to the nutrient requirements of the fetus.
+It is also involved in transporting nutrients across the placental barrier from mother to the fetus.

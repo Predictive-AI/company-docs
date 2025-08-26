@@ -1,0 +1,1358 @@
+It is a nonoptical microscope that works in the same way as a fingertip, which touches and feels the skin of our face when we cannot see it.
+Such cells and their products include developing red blood cells (hemoglobin), developing muscle cells (the contractile proteins actin and myosin), nerve cells (neurofilaments), and keratinocytes of the skin (keratin).
+In addition, most enzymes of the mitochondrion are synthesized by free polysomes and transferred into that organelle.
+FIGURE 2.29 • Electron micrograph of COP-I– and COP-II–coated vesicles.
+a.
+This image shows COP-I–coated vesicles that initiate retrograde transport from the cis-Golgi network to the rER.
+In this image, taken with a quick-freeze deep-edge microscope, note the structure of the CGN and emerging vesicles.
+27,000.
+b.
+Image of COP-II–coated vesicles that are responsible for anterograde transport.
+Note that the surface coat of these vesicles is different from that of clathrin-coated vesicles.
+50,000.
+(Courtesy of Dr.
+John E.
+Heuser, Washington University School of Medicine.)
+
+Basophilia in these cells was formerly called ergastoplasm and is caused by the presence of large amounts of RNA.
+In this case, the ribosomes and polysomes are free in the cytoplasm (i.e., they are not attached to membranes of the endoplasmic reticulum).
+The large basophilic bodies of nerve cells, which are called Nissl bodies, consist of both rER and large numbers of free ribosomes (Fig.
+2.30).
+All ribosomes contain RNA; it is the phosphate groups of the RNA of the ribosomes, not the membranous component of the endoplasmic reticulum, that accounts for basophilic staining of the cytoplasm.
+FIGURE 2.30 • Electron micrograph of a nerve cell body showing the rER.
+This image shows rER profles as well as numerous free ribosomes located between the membranes of the rER.
+The latest are found in skin appendages such as hair and nails.
+Keratin filaments span the cytoplasm of epithelial cells and, via desmosomes, connect with keratin filaments in neighboring cells.
+Keratin subunits do not co-assemble with other classes of intermediate filaments; therefore, they form a distinct cell-specific and tissuespecific recognition system.
+ Class 3.
+This group contains four proteins: vimentin, the most widely distributed intermediate filament protein in the body, and vimentin-like proteins such as desmin, glial fbrillary acidic protein (GFAP), and peripherin.
+They represent a diverse family of cytoplasmic filaments found in many cell types.
+In contrast to keratins, class 3 proteins (with the exception of desmin) preferentially form homopolymeric filaments containing only one type of intermediate protein.
+Vimentin is the most abundant intermediate filament found in all mesoderm-derived cells, including fibroblasts (Fig.
+Chromosome analysis can be performed on periph-eral blood, bone marrow, tissues (such as skin or chorionic villi obtained from biopsies), and cells obtained from amni-otic fluid during amniocentesis.
+Studies of chromosomes begin with the extraction of whole chromosomes from the nuclei of dividing cells.
+These chromosomes are then placed on glass slides, hybridized with special fluorescence probes (FISH tech-nique), and examined under a microscope.
+A single fluo-rescent DNA probe produces a bright microscopic signal when the probe is hybridized to a specific part of a partic-ular chromosome.
+To obtain an image of all of the chromo-somes, a mixture of different probes is used to produce dif-ferent colors in each chromosome.
+Karyotypes labeled by this method allow cytogeneticists to perform a comprehen-sive analysis of changes in the number of chromosomes and chromosomal abnormalities such as additions or dele-tions.
+The paired chromosomes are numbered in the kary-otype, and the male sex is indicated by the presence of chromosomes X and Y (see Fig.
+F3.1.1a).
+ Rapidly renewing populations include blood cells, epithelial cells and dermal fibroblasts of the skin, and the epithelial cells and subepithelial fibroblasts of the mucosal lining of the alimentary tract.
+Phases and Checkpoints Within the Cell Cycle
+
+The cell cycle represents a self-regulated sequence of events that controls cell growth and cell division.
+For renewing cell populations and growing cell populations, including embryonic cells, and cells in tissue culture, the goal of the cell cycle is to produce two daughter cells, each containing chromosomes identical to those of the parental cell.
+The cell cycle incorporates two principal phases: the interphase, representing continuous growth of the cell, and the M phase (mitosis), characterized by the partition of the genome.
+Three other phases, G1 (gap1) phase, S (synthesis) phase, and G2 (gap2) phase, further subdivide interphase (Fig.
+3.10).
+Rapidly renewing populations of human cells progress through the full cell cycle in about 24 hours.
+Throughout the cycle, several internal quality-control mechanisms or checkpoints represented by biochemical pathways control transition between cell-cycle stages.
+The cell cycle stops at several checkpoints and can only proceed if certain conditions are met—for example, if the cell has reached a certain size.
+Checkpoints monitor and modulate the progression of cells through the cell cycle in response to intracellular or environmental signals.
+The G1 phase is usually the longest and the most variable phase of the cell cycle, and it begins at the end of M phase.
+During the G1 phase, the cell gathers nutrients and synthesizes RNA and proteins necessary for DNA synthesis and 912 h 7.510 h 3.54.5 h 1 h G1 GO GTD S G2 M G1 DNA-damage checkpoint G2 DNA-damage checkpoint S DNA-damage checkpoint unreplicated DNA checkpoint checkpoint checkpoint restriction checkpoint
+
+FIGURE 3.10 • Cell cycle and checkpoints.
+This diagram illustrates the cell cycle of rapidly dividing cells in relation to DNA synthesis.
+After mitosis, the cell is in interphase.
+G1 represents the period during which a gap occurs in DNA synthesis.
+S represents the period during which DNA synthesis occurs.
+G2 represents a second gap in DNA synthesis.
+GO represents the path of a cell that has stopped dividing; however, such a cell may reenter the cell cycle after an appropriate stimulus.
+The cell residing in GO may undergo terminal differentiation, GTD, and produce a population of permanent nondividing cells (e.g., mature fat cells).
+The average timing of each phase of the cell cycle is indicated on the diagram.
+Each phase contains several checkpoints that ensure that the system only proceeds to the next stage when the previous stage has been completed and no damage to the DNA is detected.
+chromosome replication.
+The cell’s progress through this phase is monitored by two checkpoints: (1) the restriction point, which is sensitive to the size of the cell, the state of the cell’s physiologic processes, and its interactions with extracellular matrix; and (2) the G1 DNA-damage checkpoint, which monitors the integrity of newly replicated DNA.
+For instance, if the DNA has irreparable damage, then the G1 DNA-damage checkpoint detects the high levels of tumor-suppressing protein p53 and it does not allow the cell to enter the S phase.
+The cell will then most likely undergo programmed cell death (apoptosis).
+The restriction point (or “point of no return”) is the most important checkpoint in the cell cycle.
+At this checkpoint, the cell self-evaluates its own replicative potential before deciding to either enter the S phase and the next round of cell division or to retire and leave the cell cycle.
+A cell that leaves the cycle in the G1 phase usually begins terminal differentiation by entering the GO phase (“O” stands for “outside” the cycle).
+Thus, the G1 phase may last for only a few hours (average 9 to 12 hours) in a rapidly dividing cell, or it may last a lifetime in a nondividing cell.
+This checkpoint is mediated by interactions between the retinoblastoma susceptibility protein (pRb) and a family of essential transcription factors (E2F) with target promoters.
+In normal cells, proper interaction between pRb and E2F turns off many genes and blocks cell-cycle progression.
+In the S phase, DNA is replicated.
+Initiation of DNA synthesis marks the beginning of the S phase, which is about 7.5 to 10 hours in duration.
+The DNA of the cell is doubled during the S phase, and new chromatids are formed that will become obvious at prophase or metaphase of the mitotic division.
+Chromosome replication is initiated at many different sites called replicons along the chromosomal DNA.
+Each replicon has a specifically assigned time frame for replication during S phase.
+Presence of the S DNA-damage checkpoint in this phase monitors quality of replicating DNA.
+In the G2 phase, the cell prepares for cell division.
+During this phase, the cell examines its replicated DNA in preparation for cell division.
+This is a period of cell growth and reorganization of cytoplasmic organelles before entering the mitotic cycle.
+Surface ectoderm gives rise to:  epidermis and its derivatives (hair, nails, sweat glands, sebaceous glands, and the parenchyma and ducts of the mammary glands),  cornea and lens epithelia of the eye,  enamel organ and enamel of the teeth,  components of the internal ear,  adenohypophysis (anterior lobe of pituitary gland), and  mucosa of the oral cavity and lower part of the anal canal.
+Philadelphia: WB Saunders, 1998.) cranial and sensory ganglia and nerves adrenal medulla melanocytes pharyngeal arch cartilages head mesenchyme and connective tissue Schwann cells odontoblasts surface ectoderm epidermis, hair, nails, cutaneous, and mammary glands anterior pituitary gland enamel of theeth internal ear corneal epithelium and lens of eye neuroectoderm (neural tube) central nervous system retina pineal body posterior pituitary gland head mesoderm cranium (skull) connective tissue of head dentin paraxial mesoderm skeletal muscle of trunk and limbs except cranium muscles of head dermis of skin connective tissue intermediate mesoderm urogenital system including gonads, ducts and accessory glands lateral mesoderm connective tissue and muscle of viscera serous membranes of pleura, pericardium, and peritoneum blood and lymph cells cardiovascular and lymphatic systems spleen adrenal cortex endoderm respiratory tract (trachea, bronchi, lungs) GI tract (pharynx, esophagus, stomach, small and large intestines) urinary bladder and urachus thyroid gland tympanic cavity auditory tube tonsils parathyroid glands liver pancreas epithelial lining of: epithelial parts of: It is of clinical interest that, under certain conditions, abnor-mal differentiation may occur.
+Most of the tumors derive from the cells that originate from a single germ cell layer.
+However, if the tumor cells arise from the pluripotential stem cells, their mass may contain cells that differentiate and re-semble cells originating from all three germ layers.
+The result is formation of a tumor that contains a variety of mature tis-sues arranged in an unorganized fashion.
+Such masses are referred to as teratomas.
+Since pluripotential stem cells are primarily encountered in gonads, teratomas almost al-ways occur in the gonads.
+Although the tissues fail to form functional structures, frequently organlike structures may be seen (i.e., teeth, hair, epidermis, bowel segments, and so forth).
+OVERVIEW OF EPITHELIAL STRUCTURE AND FUNCTION / 105 CLASSIFICATION OF EPITHELIUM / 106 CELL POLARITY / 107 THE APICAL DOMAIN AND ITS MODIFICATIONS / 109 Microvilli / 109 Stereocilia / 110 Cilia / 113 THE LATERAL DOMAIN AND ITS SPECIALIZATIONS IN CELL-TO-CELL ADHESION / 121 Occluding Junctions / 124 Anchoring Junctions / 127 Communicating Junctions / 131 Morphologic Specializations of the Lateral Cell Surface / 133 THE BASAL DOMAIN AND ITS SPECIALIZATIONS IN CELL-TO– EXTRACELLULAR MATRIX ADHESION / 134 Basement Membrane Structure and Function / 134 Cell-to–Extracellular Matrix Junctions / 144 Morphologic Modifications of the Basal Cell Surface / 146 GLANDS / 146 EPITHELIAL CELL RENEWAL / 150 Folder 5.1 Clinical Correlation: Epithelial Metaplasia / 109 Folder 5.2 Clinical Correlation: Primary Ciliary Dyskinesia / 120 Folder 5.3 Clinical Correlation: Junctional Complexes as a Target of Pathogenic Agents / 128 Folder 5.4 Functional Considerations: Basement Membrane and Basal Lamina Terminology / 138 Folder 5.5 Functional Considerations: Mucus and Serous Membranes / 150
+
+Epithelium covers body surfaces, lines body cavities, and constitutes glands.
+Thus, epidermis would be designated as stratified squamous keratinized epithelium because of the keratinized cells at the surface.
+Pseudostratified epithelium and transitional epithelium are special classifications of epithelium.
+Two special categories of epithelium are pseudostratified and transitional.
+A given epithelium may serve one or more functions, depending on the activity of the cell types that are present:  secretion, as in the columnar epithelium of the stomach and the gastric glands; absorption, as in the columnar epithelium of the intestines and proximal convoluted tubules in the kidney;  transportation, as in the transport of materials or cells along the surface of an epithelium by motile cilia or in the transport of materials across an epithelium to and from the connective tissue;  protection, as in the stratified squamous epithelium of the skin (epidermis) and the transitional epithelium of the urinary bladder; and  receptor function to receive and transduce external stimuli, as in the taste buds of the tongue, olfactory epithelium of the nasal mucosa, and the retina of the eye.
+Epithelia involved in secretion or absorption are typically simple or, in a few cases, pseudostratified.
+The height of the cells often reflects the level of secretory or absorptive activity.
+Simple squamous epithelia are compatible with a high rate of transepithelial transport.
+Stratification of the epithelium usually correlates with transepithelial impermeability.
+Finally, in some pseudostratified epithelia, basal cells are the stem cells that give rise to the mature  functional cells of the epithelium, thus balancing cell turnover.
+Epithelial cells exhibit distinct polarity.
+They have an apical domain, a lateral domain, and a basal domain.
+Specific biochemical characteristics are associated with each cell surface.
+These characteristics and the geometric arrangements of the cells in the epithelium determine the functional polarity of all three cell domains.
+The free or apical domain is always directed toward the exterior surface or the lumen of an enclosed cavity or tube.
+The lateral domain communicates with adjacent cells and is characterized by specialized attachment areas.
+The basal domain rests on the basal lamina anchoring the cell to underlying connective tissue.
+TABLE Types of Epithelium 5.1 Classification Some Typical Locations Major Function Simple squamous Vascular system (endothelium) Exchange, barrier in Body cavities (mesothelium) central nervous system Bowman’s capsule (kidney) Exchange and lubrication Respiratory spaces in lung Barrier Exchange Simple cuboidal Small ducts of exocrine glands Absorption, conduit Surface of ovary Barrier (germinal epithelium) Absorption and secretion Kidney tubules Thyroid follicles Simple columnar Small intestine and colon Absorption and secretion Stomach lining and gastric Secretion glands AbsorptionGallbladder Pseudostratified Trachea and bronchial tree Secretion, conduitDuctus deferens Efferent ductules of epididymis Absorption, conduit Stratified squamous Epidermis Barrier, protection Oral cavity and esophagus Vagina Stratified cuboidal Sweat gland ducts Large ducts of exocrine Barrier, conduit glands Anorectal junction Stratified columnar Largest ducts of exocrine Barrier, conduit glands Anorectal junction Transitional Renal calyces (urothelium) Ureters Barrier, distensible property Bladder Urethra tttttttt  FOLDER 5.1
+
+Clinical Correlation: Epithelial Metaplasia
+
+Epithelial metaplasia is a reversible conversion of one mature epithelial cell type to another mature epithelial cell type.
+Metaplasia is generally an adaptive response to stress, chronic inflammation, or other abnormal stimuli.
+The original cells are substituted by cells that are better suited to the new environment and more resistant to the effects of abnor-mal stimuli.
+Metaplasia results from reprogramming of ep-ithelial stem cells that changes the patterns of their gene expression.
+The most common epithelial metaplasia is columnar-to-squamous and occurs in the glandular ep-ithelium, where the columnar cells become replaced by the stratified squamous epithelium.
+For example, squamous metaplasia frequently occurs in the pseudostratified respi-ratory epithelium of the trachea and bronchi in response to prolonged exposure to cigarette smoke.
+This diagnostic electron micrograph obtained during biopsy of the nasal mucosa from a child undergoing evaluation for primary ciliary dyskinesia shows a normal appearance of basal bodies (BB) and cilia (C).
+It is an oblique section through the apical part of ciliated cells.
+Therefore, primary ciliary dyskinesia (immotile cilia syndrome) often results in situs inversus, a condition in which the position of the heart and abdominal organs are reversed.
+The first stage of ciliogenesis includes generation of centrioles.
+The first stage of ciliary apparatus formation (ciliogenesis) in differentiating cells involves a generation of multiple centrioles.
+This process occurs either in the centriolar pathway (by duplication of pairs of existing centrioles, see page 69 in Chapter 2) or more commonly in the acentriolar pathway in which centrioles are formed de novo without involvement of existing centrioles.
+Both pathways give rise to multiple procentrioles, the immediate precursors of centrioles.
+Procentrioles mature (elongate) to form centrioles, one for each cilium, and migrate to the apical surface of the cell.
+After perpendicularly aligning themselves and securing to the apical cell membrane by alar sheets (transitional fibers), centrioles assume the function of basal bodies.
+The next stage of ciliary apparatus formation involves formation of the remaining basal body– associated structures that include basal feet and striated rootlets.
+From each of the nine triplets that make up the basal body, a microtubule doublet grows upward by poly
+
+FOLDER 5.2 Clinical Correlation: Primary Ciliary Dyskinesia (Immotile Cilia Syndrome)
+
+Cilia are present in almost all organs and play a significant role in the human body.
+There is increasing evidence that cilial dysfunction is involved in many human disorders.
+Sev-eral hereditary disorders grouped under the general name of primary ciliary dyskinesia (PCD), also known as immotile cilia syndrome, affect the function of cilia.
+PCD represents a group of autosomal recessive hereditary disorders affecting 1 in 20,000 individuals at birth.
+The clinical features of PCD reflect the distribution of motile cilia.
+In such individuals, the FIGURE F5.2.1 • Electron micrograph of the cilium from an individual with primary cilary dyskinesia (PCD).
+Note the absence of dynein arms on microtubule doublets.
+180,000.
+In the stratified epithelial cells of the epidermis, for example, numerous maculae adherentes maintain adhesion between adjacent cells.
+This electron micrograph shows basal domain of an epithelial cell obtained from human skin.
+The specimen was prepared by low-temperature, high-pressure freezing, which retains more tissue components than does chemical fixation.
+Note that a separate lamina densa or lamina lucida is not seen in this preparation.
+Those containing 3(IV)4 (IV)5(IV) protomers occur mainly in the kidney and lungs, and those containing [5(IV)]26(IV) protomers are restricted to the skin, esophagus, and Bowman capsule in the kidney.
+Basal lamina self-assembly is initiated by the polymerization of laminins on the basal cell domain and interaction with the type IV collagen suprastructure.
+The constituents of the basal lamina come together in a process of self-assembly to form a sheetlike structure.
+This process is initiated by both type IV collagen and laminins.
+The primary sequence of these molecules contains information for their self-assembly (other molecules of the basal lamina are incapable of forming sheetlike structures by themselves).
+Studies using cell lines have shown that the first step in self-assembly of the basal lamina is calcium-dependent polymerization of laminin molecules on the basal cell surface domain (Fig.
+5.31).
+This process is aided by CAMs (integrins).
+At the same time, the type IV collagen suprastructure becomes associated with laminin polymers.
+These two structures are joined together primarily by entactin/nidogen bridges and are additionally secured by other proteins (perlecan, agrin, fibronectin, and so forth).
+The scaffold of type IV collagen and laminins provides the site for other basal lamina molecules to interact and form the fully functional basal lamina.
+FIGURE 5.30 • Formation of the type IV collagen suprastructure.
+Each type IV collagen molecule has three domains: an amino-terminus (7S domain), a middle collagenous helical domain, and a carboxy-terminus (NC1 domain).
+The NC1 domain initiates assembly of the type IV collagen protomer, which consists of three molecules.
+Protomer formation proceeds like a zipper from the NC1 domain toward the 7S domain, resulting in a fully assembled protomer.
+The next step in assembly is the dimerization of type IV collagen protomers.
+Two type IV collagen protomers become connected via their NC1 domains, and their two NC1 trimers join together to form an NC1 hexamer.
+Next, four dimers join together at their 7S domains to form tetramers connected by the 7S box.
+These tetramers interact to form the type IV collagen suprastructure via their interactions with the 7S domains of other tetramers and also by lateral associations between type IV collagen protomers.
+A layer of reticular fibers underlies the basal lamina.
+There is still lack of agreement about the extent to which the basal lamina seen with the EM corresponds to the structure described as the basement membrane in the light microscope.
+Some investigators contend that the basement membrane includes not only the basal lamina but also a secondary layer of small-unit fibrils of type III collagen (reticular fbers) that forms the reticular lamina.
+The reticular lamina, as such, belongs to the connective tissue and is not a product of the epithelium.
+The reticular lamina was once regarded as the component that reacted with silver, whereas the polysaccharides of the basal lamina and the ground substance associated with the reticular fibers were thought to be the components stained with the PAS reaction.
+However, convincing arguments can be made for the basal lamina reacting with both PAS and silver in several sites.
+Anchoring fibrils are critical to the function of the anchoring junctions; mutations in the collagen VII gene result in dystrophic epidermolysis bullosa, an inherited blistering skin disease in which the epithelium is detached below the basement membrane.
+ Fibrillin microfbrils are 10 to 12 nm in diameter and attach the lamina densa to elastic fibers.
+Fibrillin microfibrils are known to have elastic properties.
+A mutation in the fibrillin gene (FBN1) causes Marfan’s syndrome and other related connective tissue disorders.
+ Discrete projections of the lamina densa on its connective tissue side interact directly with the reticular lamina to form an additional binding site with type III collagen.
+An interwoven network of proteins provides the bases for a variety of basal lamina functions.
+This high-magnification electron micrograph of human skin shows the basal portion of human epithelial cells with underlying basal lamina.
+The electron-lucent space, the lamina lucida located just below the basal cell membrane, is occupied by anchoring filaments formed by the laminin-5 and type XVII collagen molecules.
+Anchoring filaments are responsible for attaching the basal cell membrane to the basal lamina.
+The looplike fibers originating from the basal lamina represent anchoring fibrils of type VII collagen that link the basal lamina with the reticular fibers (type III collagen) and with anchoring plaques located within the extracellular matrix.
+200,000.
+(Courtesy of Douglas R.
+Typically, it occurs in the cornea, the skin, and the mucosa of the oral cavity, esophagus, and vagina.
+Mutation of the genes encoding laminin-5 chains results in junctional epidermolysis bullosa, another hereditary blistering skin disease.
+ Type XVII collagen (BPAG2, BP 180), a transmembrane molecule (180 kilodaltons), that regulates expression and function of laminin-5.
+In experimental models, type XVII collagen inhibits migration of endothelial cells during angiogenesis and regulates keratinocyte migration in the skin (see Fig.
+5.36b).
+ CD151 (32 kilodaltons), a glycoprotein that participates in the clustering of integrin receptors to facilitate cellto–extracellular matrix interactions.
+Despite their similarity in names, the terms anchoring filaments and anchoring fibrils do not describe the same structure.
+Anchoring flaments are formed mainly by laminin-5 and type XVII collagen molecules.
+They attach the basal cell membrane of epithelial cells into the underlying basal lamina.
+Anchoring fbrils are formed by type VII collagen and attach the basal lamina to the underlying reticular fibers (see page 140).
+Morphologic Modifications of the Basal Cell Surface
+
+Many cells that transport fluid have infoldings at the basal cell surface.
+They significantly increase the surface area of the basal cell domain, allowing for more transport proteins and channels to be present.
+It also occurs in the apocrine glands of skin, ciliary (Moll’s) glands of the eyelid, and the ceruminous glands of the external auditory meatus.
+ Holocrine secretion.
+The secretory product accumulates within the maturing cell, which simultaneously undergoes programmed cell death.
+Both secretory products and cell debris are discharged into the lumen of the gland.
+This mechanism is found in sebaceous glands of skin and the tarsal (Meibomian) glands of the eyelid.
+Exocrine glands are classified as either unicellular or multicellular.
+Unicellular glands are the simplest in structure.
+In unicellular exocrine glands, the secretory component consists of single cells distributed among other nonsecretory cells.
+A typical example is the goblet cell, a mucus-secreting cell positioned among other columnar cells (Fig.
+5.38).
+chapter 5 Epithelial Tissue G LAN D S TABLE Classification of Multicellular Glands5.6 Classification Typical Location Features Simple tubular Large intestine: intestinal Secretory portion of the gland glands of the colon is a straight tube formed by the secretory cells (goblet cells) Simple coiled Skin: eccrine sweat gland Coiled tubular structure is tubular composed of the secretory portion located deep in the dermis Simple branched Stomach: mucus-secreting Branched tubular glands with tubular glands of the pylorus wide secretory portion are formed by the secretory cells and produce a viscous mucous secretion Simple acinar Urethra: paraurethral Simple acinar glands develop and periurethral glands as an outpouching of the transitional epithelium and are formed by a single layer of secretory cells Branched acinar Stomach: mucus-secreting Branched acinar glands with glands of cardia secretory portions are formed by mucus-secreting cells; the short, single-duct portion opens directly into the lumen Compound Duodenum: submucosal Compound tubular glands with tubular glands of Brunner coiled secretory portions are located deep in the submucosa of the duodenum Compound Pancreas: excretory portion Compound acinar glands with acinar alveolar-shaped secretory units are formed by pyramid-shaped serous-secreting cells Compound Submandibular salivary Compound tubuloacinar glands tubuloacinar gland, mammary gland, can have both mucous branched  lacrimal gland tubular and serous branched acinar secretory units; they have serous end-caps (demilunes) Simple GlandsCompound Glands hh
+
+FIGURE 5.41 • Serous-secreting compound gland.
+Similarly, the stratifed squamous epithelium of skin is replaced in most sites during a period of approximately 28 days.
+Cells in the basal layer of the epidermis, appropriately named the stratum basale (germinativum), undergo mitosis to provide for cell renewal.
+As these cells differentiate, they are pushed toward the surface by new cells in the basal layer.
+Ultimately, the cells become keratinized and slough off.
+In both of the above examples, a steady state is maintained within the epithelium, with new cells normally replacing ex-foliated cells at the same rate.
+In other epithelia, particularly in more complex glands, individual cells may live for a long time, and cell division is rare after the mature state is reached.
+Stratified epithelia have more than one layer and are typical of surfaces that are subject to frictional stress, such as skin, oral mucosa and esophagus, and vagina.
+Stratifed epithelia, skin, human, H&E ×450.
+the skin.
+The dashed line traces the duct within the epidermis.
+GENERAL STRUCTURE AND FUNCTION OF CONNECTIVE TISSUE / 158 EMBRYONIC CONNECTIVE TISSUE / 159 CONNECTIVE TISSUE PROPER / 160 CONNECTIVE TISSUE FIBERS / 161 Collagen Fibers and Fibrils / 161 Biosynthesis and Degradation of Collagen Fibers / 164 Reticular Fibers / 171 Elastic Fibers / 171 EXTRACELLULAR MATRIX / 173 CONNECTIVE TISSUE CELLS / 178 Fibroblasts and Myofibroblasts / 178 Macrophages / 181 Mast Cells / 182 Basophils / 187 Adipocytes / 187 Adult Stem Cells and Pericytes / 187 Lymphocytes, Plasma Cells, and Other Cells of the Immune System / 189 Folder 6.1 Clinical Correlation: Collagenopathies / 170 Folder 6.2 Clinical Correlation: Sun Exposure and Molecular Changes in Photoaged Skin / 173 Folder 6.3 Clinical Correlation: Role of Myofibroblasts in Wound Repair / 183 Folder 6.4 Functional Considerations: The Mononuclear Phagocytotic System / 185 Folder 6.5 Clinical Correlation: The Role of Mast Cells and Basophils in Allergic Reactions / 188
+
+Connective tissue comprises a diverse group of cells within a tissue-specific extracellular matrix.
+In general, connective tissue consists of cells and an extracellular matrix (ECM).
+ECM includes structural (fibers) and specialized proteins that constitute the ground substance.
+Similarly, skin contains a relatively thick layer of dense irregular connective tissue called the reticular layer (or deep layer) of the dermis.
+TABLE Types of Collagen, Composition, Location, and Function 6.2 Type Compositiona Location Functions I [ 1(I)]2 2(I) Connective tissue of skin, bone, tendon, Provides resistance to force, ligaments, dentin, sclera, fascia, and tension, and stretch organ capsules (accounts for 90% of body collagen) II [ 1(II)]3 Cartilage (hyaline and elastic), Provides resistance to notochord, and intervertebral disk intermittent pressure III [ 1(III)]3 Prominent in loose connective Forms reticular fibers, arranged tissue and organs (uterus, liver, spleen, as a loose meshwork of thin kidney, lung, etc.); smooth muscle; fibers, provides a supportive endoneurium; blood vessels; and scaffolding for the specialized fetal skin cells of various organs and blood vessels.
+IV [ 1(IV)]2 2(IV) or Basal laminae of epithelia, kidney Provides support and filtration 3(IV) 4(IV) 5(IV) or glomeruli, and lens capsule barrier [ 5(IV)]2 6(IV) V [ 1(V)]2 2(V) or Distributed uniformly throughout Localized at the surface of type I 1(V) 2(V) 3(V) connective tissue stroma; may be collagen fibrils along with type XII related to reticular network and XIV collagen to modulate biomechanical properties of the fibril VI [ 1(VI)]2 2(VI) or Forms part of the cartilage matrix Attaches the chondrocyte to the 1(VI) 2(VI) 3(VI) immediately surrounding the matrix; covalently bound to type I chondrocytes collagen fibrils VII [ 1(VII)]3 Present in anchoring fibrils of skin, Secures basal lamina to connective eye, uterus, and esophagus tissue fibers VIII [ 1(VIII)]2 2(VIII) Product of endothelial cells Facilitates movement of endothelial cells during angiogenesis IX 1(IX) 2(IX) 3(IX) Found in cartilage associated with Stabilizes network of cartilage type II collagen fibrils type II collagen fibers by interaction with proteoglycan molecules at their intersections X [ 1(X)]3 Produced by chondrocytes in the Contributes to the bone mineral-zone of hypertrophy of normal ization process by forming growth plate hexagonal lattices necessary to arrange types II, IX, and XI collagen within cartilage XI [ 1(XI)]2 2(XI) or Produced by chondrocytes; Regulates size of type II collagen 1(XI) 2(XI) 3(XI) associated with type II collagen fibrils, fibrils; it is essential for cohesive forms core of type I collagen fibrils properties of cartilage matrix XII [ 1(XII)]3 Isolated from skin and placenta; Localized at the surface of type I abundant in tissues in which collagen fibrils along with type V mechanical strain is high and XIV collagen to modulate biomechanical properties of the fibril XIII [ 1(XIII)]3 An unusual transmembrane collagen Associated with the basal lamina detected in bone, cartilage, intestine, along with type VII collagen skin, placenta, and striated muscles continued next page
+
+TABLE Types of Collagen, Composition, Location, and Function (Cont.)6.2 XIV [ 1(XIV)]3 Isolated from placenta; also Localized at the surface of type I detected in the bone marrow collagen fibrils along with type V and XII collagen to modulate biomechanical properties of the fibril; has a strong cell–cell binding property XV [ 1(XV)]3 Present in tissues derived from Involved in adhesion of basal lamina mesenchyme; expressed in heart to the underlying connective tissue and skeletal muscles XVI [ 1(XVI)]3 Broad tissue distribution; associated Contributes to structural with fibroblasts and arterial smooth integrity of connective tissue muscle cells, but not associated with type I collagen fibrils XVII [ 1(XVII)]3 Another unusual transmembrane collagen Interacts with integrins to stabilize found in epithelial cell membranes hemidesmosome structure XVIII [ 1(XVIII)]3 Found in epithelial and vascular Represents a basement membrane basement membrane heparan sulfate proteoglycan thought to inhibit endothelial cell proliferation and angiogenesis XIX [ 1(XIX)]3 Discovered from the sequence of Pronounced vascular and stromal human rhabdomyosarcoma cDNA; interaction suggests involvement in present in fibroblasts and liver angiogenesis XX [ 1(XX)]3 Discovered from chick embryonic Binds to the surface of other tissue; also in corneal epithelium, collagen fibrils sternal cartilage, and tendons XXI [ 1(XXI)]3 Found in human gingiva, heart and Plays a role in maintaining three-skeletal muscle, and other tissues dimensional architecture of dense containing type I collagen fibrils connective tissues XXII [α1(XXII)]3 Found in myotendinous junction, Belongs to FACIT family skeletal and heart muscle, articular Expressed at tissue junctions cartilage–synovial fluid junction, at In skin, influences epithelial-the border between hair follicle mesenchymal interactions during hair and dermis follicle morphogenesis and cycling XXIII [ 3(XXIII)]3 Discovered in metastatic tumor cells Transmembrane collagen Also expressed in heart, retina, Interacts with ECM proteins (collagen and metastatic prostate cancer cells XIII and XXV, fibronectin, heparin) Increased expression in patient with metastatic prostate cancer XXIV [ 1(XXIV)]3 Found co-expressed with type I Fibrillarlike collagen collagen in the developing bone Regarded as an ancient molecule that and eye regulates type I collagen fibrillogenesis in bone and eye during fetal development XXV [ 1(XXV)]3 A brain-specific transmembrane collagen Binds to fibrillized β-amyloid peptide Discovered in amyloid of amyloid plaques in Alzheimer’s plaques in brains of patients disease with Alzheimer’s disease Overexpressed in neurons aEach collagen molecule is composed of three polypeptide chains intertwined in a helical configuration.
+The Roman numerals in the parentheses in the Composition column indicate that the chains have a distinctive structure that differs from the chains with different numerals.
+Thus, collagen type I has two identical 1 chains and one 2 chain; collagen type II has three identical 1 chains.
+fibrillar collagen; FACITs; basement membrane–forming collagen; hexagonal network–forming collagen; transmembrane collagens; multiplexins Type Compositiona Location Functions
+
+Formation of mRNA in the nucleus Initiation of synthesis of pro–α chains with signal sequences by ribosomes Synthesis of pro–α chains on the rER Hydroxylation of proline and lysine residues (vitamin C required) and cleavage of signal sequence from pro-α-chain Glycosylation of specific hydroxylysyl residues in the rER Formation of procollagen triple helix molecules from a C terminus toward the N terminus in a zipper-like manner 1.
+2.
+3.
+4.
+5.
+6.
+These enzymes are synthesized and secreted into the ECM by a variety of connective tissue cells (fibroblasts, chondrocytes, monocytes, neutrophils, and macrophages), some epithelial cells (keratinocytes in the epidermis), and cancer cells.
+The MMPs include collagenases (which degrade type I, II, III, and X collagens); gelatinases (which degrade most types of denatured collagens, laminin, fibronectin, and elastin); stromelysins (which degrade proteoglycans, fibronectin, and denatured collagens); matrilysins (which degrade type IV collagen and proteoglycans); membrane-type MMPs (which are produced by  cancer cells and have a potent pericellular fibrinolytic activity); and macrophage metalloelastases (which degrade elastin, type IV collagen, and laminin).
+In general, triple-helical undenatured forms of collagen molecules are resistant to degradation by MMPs.
+In contrast, damaged or denatured collagen (gelatin) is degraded by many MMPs, with gelatinases playing the prominent role.
+MMP activity can be specifically inhibited by tissue inhibitors of metalloproteinases (TIMPs).
+The Most Common Collagenopathies in Humans Type of Collagen Disease Symptoms I Osteogenesis imperfecta Repeated fractures after minor trauma, brittle bones, abnormal teeth, thin skin, weak tendons, blue sclerae, progressive hearing loss II Kniest dysplasia; Short stature, restricted joint mobility, ocular changes Achondrogenesis, type 2 leading to blindness, wide metaphyses, and  joint abnormality seen in radiographs III Ehlers-Danlos type IV Hypermobility of joints of digits, pale thin skin, severe bruisability, early morbidity and mortality, resulting from rupture of vessels and internal organs IV Alport’s syndrome Hematuria resulting from structural changes in the glomerular basement membrane of the kidney, progressive hearing loss, and ocular lesions VII Kindler’s syndrome Severe blistering and scarring of the skin after minor trauma, resulting from absence of anchoring fibrils IX Multiple ephiphyseal dysplasia Skeletal deformations resulting from impaired (MED) endochondral ossification and dysplasia (MED), premature degenerative joint disease X Schmid metaphysal Skeletal deformations characterized by modifications chondrodysplasia of the vertebral bodies and chondrodysplasia metaphyses of the long bone XI Weissenbacher-Zweymuller Similar clinical features to type II collagenopathies syndrome Stickler’s syndrome  in addition to craniofacial and skeletal deformations, (includes also additional mutations   severe myopia, retinal detachment, and progressive of type II collagen gene) hearing loss XVII Generalized atrophic benign Blistering skin disease with mechanically induced epidermolysis bullosa (GABEB) dermal–epidermal separation, epidermolysis bullosa resulting from faulty hemidesmosomes, skin atrophy, nail dystrophy, and alopecia
+
+Reticular fibers provide a supporting framework for the cellular constituents of various tissues and organs.
+Reticular fbers and collagen type I fibers share a prominent feature.
+They both consist of collagen fibrils.
+Unlike collagen fibers, however, reticular fibers are composed of type III collagen.
+The individual fibrils that constitute a reticular fiber exhibit a 68-nm banding pattern (the same as the fibrils of type I collagen).
+The fibrils have a narrow diameter (about 20 nm), exhibit a branching pattern, and typically do not bundle to form thick fibers.
+In routinely stained H&E preparations, reticular fibers cannot be identified positively.
+Immunoﬂuorescence of a skin biopsy specimen from a person with this syndrome shows an absence of elastin-associated fibrillin microfibrils.
+One of the consequences of the disease is abnormal elastic tissue.
+ FOLDER 6.2 Clinical Correlation: Sun Exposure and Molecular Changes in Photoaged Skin
+
+Chronological aging of the skin is a complex process that is associated with functional and structural changes within the stratified squamous epithelium (epidermis) as well as the underlying connective tissue of the dermis.
+When these changes are intensified by prolonged exposure to solar or ultraviolet (UV) radiation, the process is referred to as photoaging.
+Chronic sun exposure ages the skin at an accelerated rate, especially in exposed areas of the body such as the face, neck, dorsal surface of the hands, and fore-arms.
+Clinical signs associated with photoaging include dyspigmentation, freckles, deep wrinkles, increased laxity, and increased risk for cutaneous cancers.
+The most prominent changes in the dermis of pho-toaged skin are associated with connective tissue fibers.
+Decreased production of type I and type III collagen fibers is observed in normal aged skin; however, these changes are more pronounced in sun-exposed regions.
+Sunlight exposure affects collagen biogenesis by altering the cross-linking that occurs between collagen molecules during fibrillogenesis (page 168).
+These alterations result in for-mation of collagen fibers with abnormal stability and decreased resistance to enzymatic degradation.
+The overall number of elastic fibers also decreases with age; however, in photoaged skin, the number of abnormally thick and nonfunctional elastic fibers increases.
+Recent studies of fbrillin microfbrils from photoaged skin reveal that the microfibrillar network is affected by solar radiation.
+Excessive sun exposure causes the fibrillin microfibrils to undergo extensive changes.
+They became sparse and trun-cated, leading to the formation of aberrant nonfunctional elastic fibers ECM that finally degenerate into homogenous and amorphous elastin-containing masses.
+Photoaging is also characterized by abnormal degrada-tion of the connective tissue matrix associated with accu-mulation of nonfunctional matrix components.
+Fibroblasts and neutrophils residing in radiation-damaged areas of the skin secrete matrix metalloproteinases (MMP-1 and -9), elastases, and other proteases (cathepsin G).
+These enzymes are modulated by tissue inhibitors of metallopro-teinases (TIMPs) that protect extracellular proteins from endogenous degradation.
+In photoaged skin, TIMP levels are significantly reduced, which further contributes to photodamage of the skin.
+The best strategies to prevent photodamage caused by solar and UV radiation is the use of physical and chemical sunscreens to prevent UV penetration into skin.
+Other methods are also used in treating damaged skin.
+These include reducing skin inflammatory reactions with anti-inflammatory medications, inhibiting activities of elastase and other MMPs to prevent degradation of ECM, and stim-ulating natural or applying synthetic inhibitors of MMPs activities to control destruction of connective tissue ECM.
+This scanning electron micrograph of the human dens irregular connective tissue from the dermis shows structure of elastic fiber (E) and illustrate it’s relative size in comparison to surrounding collagen fibrils (C).
+Note the presence of small fibrillin microfibrils (arrows) at the surface of elastic fiber 40,000.
+(Courtesy of Douglas
+
+R.
+Keene)
+
+All molecules found in the ECM share common domains, and the function of the ECM relies largely on the interactions between these molecules.
+Each connective tissue cell secretes a different ratio of ECM molecules that contribute to the formation of many different architectural arrangements; therefore, the ECM possesses specific mechanical and biochemical properties characteristic for the tissue in which it is present.
+Aggrecan confers on articular cartilage shock-Chondroitin 25 D-Glucuronic acid absorbing properties 6-sulfate N-acetylgalactosamine 6-sulfate Dermatan 35 L-Iduronic acid Skin, blood vessels, Dermatan sulfate proteogly-sulfate N-acetylgalactosamine heart valves cans have been implicated 4-sulfate in cardiovascular disease, tumorigenesis, infection, wound repair, fibrosis, and as a modulator in cell behavior Keratan 10 Galactose or galactose Bone, cartilage, cornea Keratan sulfate proteoglycans sulfate 6-sulfate N-acetylgluco-function in cellular recognition samine 6-sulfate of protein ligands, axonal guidance, cell motility, corneal transparency, and embryo implantation Heparan 15 Glucuronic acid Basal lamina, normal Facilitates interactions with sulfate or L-iduronic acid component of cell fibroblastic growth factor 2-sulfate N-sulfamyl-surface (FGF) and its receptor glucosamine or N-acetyl-glucosamine Heparin 40 Glucuronic acid Limited to granules of Functions as an anticoagulant, or L-iduronic acid mast cells and facilitates interactions with 2-sulfate N-sulfamyl-basophiles FGF and its receptor glucosamine or N-acetylglucosamine 6-sulfate Cartilage, bone, heart valves kDa, kilodaltons.
+because other macromolecules have difficulty diffusing through the dense hyaluronan network.
+Regulates the thickness of the fibril and interacts with transforming growth factor (TGF-) Versican 260 Associated with a link protein; Fibroblasts, skin, Possesses EGF-like domains contains main and 12–15 smooth muscle, on the core protein; chains of chondroitin sulfate brain, and mesangial participates in cell-to-cell and attached to core protein cells of the kidney cell-to-extracellular matrix interactions; binds to fibulin-1 Syndecan 33 Family of at least four different Embryonic epithelia, The extracellular domain types of transmembrane mesenchymal cells, binds collagens, heparin, proteoglycans, containing developing lymphatic tenascin, and fibronectin, varying amounts of both tissue cells, intracellular domain binds heparan sulfate and lymphocytes, and to cytoskeleton via actin chondroitin sulfate molecules plasma cells
+
+The myofibroblast displays properties of both fibrmyosinoblasts and smooth muscle cells.
+The myofbroblast is an elongated, spindly connective tissue cell not readily identifiable in routine H&E preparations.
+A clean surgical skin incision begins the healing process when a blood clot containing fibrin and blood cells fill the narrow space between the edges of the incision.
+Cells of the Mononuclear Phagocytotic System Name of Cell Location Macrophage (histiocyte) Connective tissue Perisinusoidal macrophage (Kupffer cell) Liver Alveolar macrophage Lungs Fetal placental antigen-presenting cell (Hofbauer cell) Placenta Macrophage Spleen, lymph nodes, bone marrow, and thymus Pleural and peritoneal macrophage Serous cavities Osteoclast Bone Microglia Central nervous system Langerhans’ cell Epidermis Fibroblast-derived macrophage Lamina propria of intestine, endometrium of uterus Dendritic cell Lymph nodes, spleen
+
+This triggers mast cell activation, which results in granule exocytosis (degranulation) and the release of granule content into the ECM.
+Mast cells can also be activated by the IgEindependent mechanism during complement protein activation.
+Two types of human mast cells have been identified based on morphologic and biochemical properties.
+Most mast cells in the connective tissue of the skin and intestinal submucosa and breast and axillary lymph nodes contain cytoplasmic granules with a latticelike internal structure.
+These cells contain granule-associated tryptase and chymase and are referred to as MCTC mast cells.
+Mast cells are especially numerous in the connective tissues of skin and mucous membranes, but are not present in the brain and spinal cord.
+Mast cells are distributed chiefly in the connective tissue of skin (MCTC mast cells) in the vicinity of small blood vessels, hair follicles, sebaceous glands, and sweat glands.
+Preformed mediators found inside mast cell granules are the following:  Histamine is a biogenic amine that increases the permeability of small blood vessels, causing edema in the surrounding tissue and a skin reaction demonstrated by an itching sensation.
+The release of mediators in the superficial layers of the skin can manifest as erythema (redness), swelling and itch-ing, or pain sensations.
+The symptoms of these reactions may in-clude redness, persistent swelling of the skin, nasal dis-charge, sneezing, and coughing, usually accompanied by an elevated white blood cell count.
+Elastic fbers, dermis, monkey, Welgert’s ×160.
+This shows the connective tissue of the skin, referred to as the dermis, stained to show the nature and distribution of the elastic fibers (E), which appear purple.
+The collagen fibers (C) have been stained by eosin, and the two fiber types are easily differentiated.
+The connective tissue at the top of the figure, close to the epithelium (the papillary layer of the dermis), contains thin elastic fibers (see upper left of figure) as well as less coarse collagen fibers.
+Overall, the elastic fibers of the dermis have a three-dimensional interlacing configuration, thus the variety of forms.
+The bottom surface of the specimen shows the epidermis (Ep) of the underside of the chin.
+A large portion of the developing tongue is seen in the upper half of the figure.
+panniculus, a little garment; adipatus, fatty] or hypodermis in the connective tissue under the skin.
+Since the thermal conductivity of adipose tissue is only about half that of skeletal muscle, the subcutaneous layer of connective tissue provides a significant thermal insulation against cold by reducing the rate of heat loss.
+Concentrations of adipose tissue are found in the connective tissue under the skin of the abdomen, buttocks, axilla, and thigh.
+Sex differences in the thickness of this fatty layer in the skin of different parts of the body account, in part, for the differences in body contour between females and males.
+Lipomas are usually found in subcutaneous tissues in middle-aged and elderly individuals.
+They are characterized as well-defined, soft, and painless masses of mature adipocytes usually found in the subcutaneous fascia of the back, thorax, and proximal parts of the upper and lower limbs.
+Treatment of lipomas usually involves a simple surgical excision.
+Malignant tumors of adipose tissue, called liposarco-mas, are rare.
+They are typically detected in older individu-als and are mainly found in the deep adipose tissues of the lower limbs, abdomen, and the shoulder area.
+In experimental animals, chapter 9 Adipose Tissue B ROWN AD I POSE TISS U E TABLE Summary of Adipose Tissue Features 9.2 Features White Adipose Tissue Brown Adipose Tissue Location Subcutaneous layer, mammary gland, Large amounts in newborn greater omentum, mesenteries, Remnants in adults at the retroperitoneal retroperitoneal space, visceral space, deep cervical and supraclavicular pericardium, orbits (eye sockets), regions of the neck, interscapular, bone marrow cavity paravertebral regions of the back, mediastinum Function Metabolic energy storage, insulation, Heat production (thermogenesis) cushioning, hormone production, source of metabolic water Adipocyte morphology Unilocular, spherical, flatten nucleus, Multilocular, spherical, round rim of cytoplasm eccentric nucleus Large diameter (15–150 m) Smaller diameter (10–25 m) Transcription factors “master PPAR-/RXR PRDM16/PGC-1 switch” in differentiation UCP-1 genes expression No Yes (unique to brown fat) Mitochondria Few, poorly developed Many, well developed Innervation Few sympathetic nerve fibers High density of sympathetic nerve fibers Vascularization Few blood vessels Highly vascularized tissue Response to environmental Decreased lipogenesis Increased lipogenesis stress (cold exposure) Increased lipoprotein lipase activity Decreased lipoprotein lipase activity Growth and differentiation Throughout entire life from Only during fetal period stromal-vascular cells Decreases in adult life (exception: individuals with pheochromocytoma and hibernoma)  FOLDER 9.3 Clinical Correlation: PET Scanning and Brown Adipose Tissue Interference
+
+Positron emission tomography, also called a “PET scan,” is a diagnostic tool that can locate malignant cells in the body.
+PET is based on the detection of high-energy gamma rays created when positrons (subatomic particles of antimatter), produced during decay of radioactive mate-rials, are encountered by electrons.
+The procedure re-quires the injection of a radioactive tracer, most commonly 18-fuorine-2-fuoro-2-deoxy-D-glucose (18F-FDG).
+This radioactive glucose isotope is used in PET imaging because malignant cells metabolize glucose at a greater rate than normal cells.
+After injection of the isotope, a de-tector scans the entire body and records radiation emitted by the 18F-FDG tracer as it becomes incorporated within the body’s cells.
+A computer reassembles the signals into images, which are, in effect, biological maps of 18F-FDG distribution in the body.
+Recently, due to greater diagnostic accuracy and improved biopsy methods, combined positron emission tomography and computed tomography (PET/CT) scanners are utilized more frequently.
+One drawback to PET imaging is that many normal tissues and benign lesions also show increased glucose metabolism and can thus be misinterpreted as malignant.
+For example, brown adipose tissue, with its increased glucose uptake me-diated by increased activity of glucose transporters, can be a potential source of false-positive interpretation of PET scans.
+Since brown adipose tissue is present in the neck, supraclavicular regions, and mediastinum (see page 260) it is commonly observed on PET scans, especially in underweight patients and during winter months, when brown adipose tis-sue is more predominant.
+This 18F-FDG uptake most likely represents activated brown adipose tissue during increased sympathetic nerve activity related to cold stress.
+A typical PET image of brown fat is usually bilateral and symmetric; however, in the mediastinum, the image may be asymmetric or focal and can mimic malignancy.
+ORIENTATION MICROGRAPH: Shown here is white adipose tissue from the hypo-dermis of skin.
+It consists of numerous adipocytes closely packed in lobules.
+Dense con-nective tissue (DICT) surrounds the adipose tissue.
+The other symptoms associated with anemia are shortness of breath, frequent headaches, difficulty concentrating, mental confusion, loss of sexual drive, dizziness, leg cramps, insomnia, and pale skin.
+They in-clude skin (skin infections), gingiva (swollen inflamed gums), lungs (pneumonia), lymph nodes (lymphoadenitis), gastrointestinal tract (enteritis, diarrhea), liver, and spleen.
+Another characteristic feature of CGD is the development of enlarged, tumorlike masses called granulomas.
+MBP, ECP, and EPO have a strong cytotoxic effect on protozoans and helminthic parasites; EDN causes nervous system dysfunction in parasitic organisms; histaminase neutralizes the  activity of histamine; and arylsulfatase neutralizes leukotrienes secreted by basophils and mast cells (see Chapter 6, Connective Tissue,  FOLDER 10.5 Clinical Correlation: Hemoglobin Breakdown and Jaundice
+
+If the conjugation of bilirubin or its excretion into bile by the liver cells is inhibited, or if blockage of the bile duct system occurs, bilirubin may reenter the blood, causing a yellow appearance of the sclera of the eye and the skin.
+This con-dition is called jaundice.
+These cells develop in the thymus and migrate into various epithelial tissues (e.g., skin, oral mucosa, intestine, and vagina).
+Their location within the skin and mucosa of internal organs allows them to function in the first line of defense against invading organisms.
+Smooth muscle is restricted to the viscera and vascular system, the arrector pili muscles of the skin, and the intrinsic muscles of the eye.
+It is also a component of the nipple, scrotum, skin (arrector pili muscle) and parts of the eye (iris).
+The sensory neuron originates in the skin within a receptor (here, a Pacinian corpuscle) and continues as a component of a spinal nerve, entering the spinal cord via the dorsal (posterior) root.
+Note the location of its cell body in the dorsal root ganglion (sensory ganglion).
+A segment of the spinal nerve is enlarged to show the relationship of the nerve fibers to the surrounding connective tissue (endoneurium, perineurium, and epineurium).
+Patients exhibit symptoms of as-cending muscle paralysis, loss of muscle coordination, and loss of cutaneous sensation.
+Multiple sclerosis (MS) is a disease that attacks myelin in the CNS.
+MS is also characterized by preferential damage to myelin, which becomes detached from the axon and is eventually destroyed.
+In addition, destruction of oligodendroglia, which are responsible for the synthesis and maintenance of myelin, occurs.
+MS is usually characterized by distinct episodes of neurologic deficits such as unilateral vision impairment, loss of cutaneous sensation, lack of muscle coordination and movement, and loss of bladder and bowel control.
+Many encapsulated endings are mechanoreceptors located in the skin and joint capsules (Krause’s end bulb, Ruffini’s corpuscles, Meissner’s corpuscles, and Pacinian corpuscles) and are described in Chapter 15, Integumentary System (page 501).
+The ECG is obtained by placing electrodes at different points on the skin at specific distances from the heart.
+Photomicrograph of arteriole and venule in the dermis.
+One arteriole is seen in longitudinal section, and another is seen in cross section.
+AV shunts are commonly found in the skin of the fingertips, nose, and lips and in the erectile tissue of the penis and clitoris.
+Closing an AV shunt in the skin causes blood to ﬂow through the capillary bed, enhancing heat loss.
+Opening an AV shunt in the skin reduces the blood ﬂow to the skin capillaries, conserving body heat.
+ The great saphenous vein represents a long subcutaneous vein of the lower limb that originates in the foot and
+
+FIGURE 13.25 • Schematic diagram and photomicrograph of a large vein.
+a.
+The cellular and extracellular components are labeled.
+They are especially numerous in the loose connective tissues under the epithelium of the skin and mucous membranes.
+The lymph nodes are interspersed along the superficial lymphatic vessels (associated with the skin and superficial fascia) and deep lymphatic vessels (associated with main arteries).
+It consists of (1) physical barriers (e.g., the skin and mucous membranes) that prevent foreign organisms from invading the tissues, (2) chemical defenses (e.g., low pH ) that destroy many invading microorganisms, (3) various secretory substances (e.g., thiocyanate in saliva, lysozymes,  interferons, fbronectin, and complement in serum) that neutralize foreign cells, and (4) phagocytic cells (e.g., macrophages, neutrophils, and monocytes) and natural killer (NK) cells.
+Lymphocytes, macrophages, dendritic cells, follicular dendritic cells, and other cells of the immune system reside in these meshworks and in the loose connective tissue of the body; Langerhans’ cells are found only in the middle layers of epidermis.
+At these sites, they carry out their mission of surveillance and defense.
+In the thymus, epithelioreticular cells form the structural meshwork within the tissue.
+Despite their name, these cells neither produce nor are related to reticular fibers.
+TABLE Most Common CD Markers Used in Clinical Practice 14.1 Marker Main Cellular Expression Function/Identity Molecular Weight (kDa) CD1 T cells in the midstage of development Interact with MHC I molecules Developmental markers for T cells and Langerhans’ cells of the skin 49 CD2 T cells Adhesion molecules Used as clinical markers for T cells 50 CD3 T cells Form complex with T-cell receptor (TCR) 100 CD4 Helper T cells, monocytes, macrophages Members of immunoglobulin superfamily Interact with MHC II molecules Bind viral protein gp120 of HIV-1 and HIV-2 56 CD5 T cells, some B cells Costimulatory molecules High levels in chronic lymphocytic leukemia 67 CD7 T cells Members of immunoglobulin superfamily Bind the PI-3 kinase Useful clinical markers for T-cell leukemia stem cells 40 CD8 Cytotoxic T cells Members of immunoglobulin superfamily Interact with MHC I molecules 34 CD9 B cells, T cells, monocytes, eosinophils, basophils, platelets, endothelial cells Facilitate aggregation of platelets, cell adhesion, and cell migration 24 CD10 Pre-B cells, pre-T cells Zinc metalloproteas Common markers for acute lymphoblastic leukemia 100 CD16a NK cells, granulocytes,  monocytes Clinical markers for NK cells Function as Fc receptors for aggregated IgG Mediate phagocytosis and antibody-dependent cell-mediated cytotoxicity 27 CD19 B cells, dendritic cells Coreceptors with CD21 Clinical markers for all stages of B-cell development 90 continued next page chapter 14 Lymphatic System CE LLS OF TH E LYM PHATIC SYSTE M CD20 B cells Form Ca2channels Markers for late stage of B-cell development 37 CD21 B cells, follicular dendritic cells Receptors for C3d complement protein and for Epstein-Barr virus 145 CD22 B cells B-lymphocyte cell adhesion molecules Mediate B-cell to T-cell adhesion 140 CD24 B cells, granulocytes, epithelial cells Expressed in late stage of B-cell differentiation 41 CD28 T cells T-cell costimulatory molecule interacts with CD80 (B7.1) and CD86 (B7.2); the costimulatory signal induces T-cell activation and IL-2 production 44 CD34 Hemopoietic stem cells (HSCs) Clinical markers for HSCs and ligand for CD62L Mediate attachment of stem cells to bone marrow extracellular matrix 120 CD35 T cells, B cells, monocytes, dendritic cells, granulocytes, erythrocytes Complement receptor 1 Promote phagocytosis of complement-coated particles Bind C3b and C4b complement protein 250 CD38 Activated T cells NAD glycohydrolase Used as markers for T-cell activation and proliferation 45 CD40 B cells, macrophages, dendritic cells Active in proliferating B cells Costimulatory molecules for CD40L (CD154) Facilitate cytokine production in macrophages and dendritic cells 48 CD40L Activated CD4T cells; known as CD154 Facilitate interaction between T and B cells Regulate B-cell function Costimulatory molecules for CD40 39 CD45 All human leukocytes Thyrosine phosphatase Leukocyte common antigen 220 CD56 NK cells Clinical markers for NK cells Isoforms of neural adhesion molecules (N-CAM) 135 CD62L Leukocytes Bind CD34 Represent L-selectins, leukocyte adhesion molecules that allow lymphocytes to roll along the endothelial surface 150 CD80 B cells, macrophages, dendritic cells, monocytes, macrophages APC costimulatory molecule interacts with CD28 45 CD86 Activated B cells, macrophages, monocytes, dendritic cells,  endothelial cells APC costimulatory molecule interacts with CD28 70 CD94 NK cells Clinical markers for NK cells 43 TABLE Most Common CD Markers Used in Clinical Practice (Cont.)14.1 Marker Main Cellular Expression Function/Identity Molecular Weight (kDa) APC, antigen-presenting cell; NK, natural killer.
+These cells develop in the thymus and migrate into various epithelial tissues (e.g., the skin, oral mucosa, intestines, and vagina).
+The rejection of transplanted skin from a heterologous donor is an example of cell-medi-ated immune response.
+They play important roles in delayed hypersensitivity reactions (allergic reactions) by downregulating responses to antigen that enter the body through the skin or mucosa.
+They are also important in the prevention of graft rejection.
+APCs include macrophages, perisinusoidal macrophages (Kupffer cells) of the liver, Langerhans’ cells in the epidermis, and dendritic cells of spleen and lymph nodes.
+They are most numerous beneath the epithelium of skin and mucous membranes.
+Inflamed lymph vessels may be visible as red streaks under the skin in the affected area of lymphatic drainage.
+Section though a superficial cortex oration on the overlying skin.
+KEY BV, blood vessels C, cortex Cap, capsule Ep, epithelioreticular cells HC, Hassall’s corpuscles L, lobule M, medulla T, trabeculae arrowheads, nuclei of type VI epithelioreticular cells of Hassall’s corpuscles arrows, Hassall’s corpuscles
+
+OVERVIEW OF THE INTEGUMENTARY SYSTEM / 488 LAYERS OF THE SKIN / 489 Epidermis / 489 Dermis / 491 CELLS OF THE EPIDERMIS / 493 Keratinocytes / 494 Melanocytes / 496 Langerhans’ Cells / 499 Merkel’s Cells / 500 STRUCTURES OF SKIN / 501 Nerve Supply / 501 Epidermal Skin Appendages / 503 Folder 15.1 Clinical Correlation: Cancers of Epidermal Origin / 492 Folder 15.2 Functional Considerations: Skin Color / 499 Folder 15.3 Functional Considerations: Hair Growth and Hair Characteristics / 504 Folder 15.4 Functional Considerations: The Role of Sebum / 505 Folder 15.5 Clinical Correlation: Sweating and Disease / 507 Folder 15.6 Clinical Correlation: Skin Repair / 512
+
+The skin (cutis, integument) and its derivatives constitute the integumentary system.
+The skin forms the external covering of the body and is its largest organ, constituting 15% to 20% of its total mass.
+The skin consists of two main layers:  The epidermis is composed of a keratinized stratified squamous epithelium that grows continuously but maintains its normal thickness by the process of desquamation.
+Epidermis is derived from ectoderm.
+ The dermis is composed of a dense connective tissue that imparts mechanical support, strength, and thickness to the skin.
+Dermis is derived from mesoderm.
+The hypodermis contains variable amounts of adipose tissue arranged into lobules separated by connective tissue septa.
+It lies deep to the dermis and is equivalent to the subcutaneous fascia described in gross anatomy.
+In well-nourished individuals and in individuals living in cold climates, the adipose tissue can be quite thick.
+The epidermal derivatives of the skin (epithelial skin appendages) include the following structures and integumentary products:
+
+The integumentary system performs essential functions related to its external surface location.
+Skin and its derivatives constitute a complex organ composed of many different cell types.
+The diversity of these cells and their ability to work together provide many functions that allow the individual to cope with the external environment.
+Major functions of the skin include the following:  It acts as a barrier that protects against physical, chemical, and biologic agents in the external environment (i.e., mechanical barrier, permeability barrier, ultraviolet barrier).
+In addition, certain lipid-soluble substances may be absorbed through the skin.
+Although not a function of skin, this property is frequently used to deliver therapeutic agents.
+For example, nicotine, steroid hormones, and seasickness medications are frequently delivered through the skin in the form of small sticking plasters or patches.
+To reduce nicotine withdrawal symptoms during smoking cessation, nicotine patches are often used to provide a small constant dose of nicotine without the dangerous effects of tobacco smoke.
+Skin is categorized as thick or thin, a reflection of thickness and location.
+The thickness of the skin varies over the surface of the body, from less than 1 mm to more than 5 mm.
+However, the skin is obviously both grossly and histologically different at two locations: The palms of the hands and the soles of the feet.
+These areas are subject to the most abrasion, are hairless, and have a much thicker epidermal layer than skin in any other location.
+This hairless skin is referred to as thick skin.
+Elsewhere, the skin possesses a much thinner epidermis and is called thin skin.
+It contains hair follicles in all but a few locations.
+The terms thick skin and thin skin, as used in histologic description, are misnomers and refer only to the thickness of the epidermal layer.
+Anatomically, the thickest skin is found on the upper portion of the back where the dermis is exceedingly thick.
+The epidermis of the upper back, however, is comparable to that of thin skin found elsewhere on the body.
+In contrast, in certain other sites such as the eyelid, the skin is extremely thin.
+The epidermis is composed of stratified squamous epithelium in which four distinct layers can be identified.
+In the case of thick skin, a fifth layer is observed (Figs.
+15.1 and 15.2).
+Beginning with the deepest layer, these are as follow:  the stratum basale, also called the stratum germina tivum because of the presence of mitotically active cells, the stem cells of the epidermis; the stratum spinosum, also called the spinous layer or prickle cell layer because of the characteristic light microscopic appearance of short processes extending from cell to cell; the stratum granulosum, which contains numerous in tensely staining granules; the stratum lucidum, which is limited to thick skin and considered a subdivision of the stratum corneum; and the stratum corneum, which is composed of keratinized cells.
+FIGURE 15.1 • Photomicrograph showing the layers of thin skin.
+This hematoxylin and eosin (H&E)–stained specimen from human skin shows the two chief layers of the skin—the epidermis (Epi) and dermis (Derm).
+The epidermis forms the surface; it consists of stratified squamous epithelium that is keratinized.
+The dermis consists of two layers: The papillary layer, which is the most superficial layer and is adjacent to the epidermis, and the more deeply positioned reticular layer.
+The boundary between these two layers is not conspicuous; the papillary layer is, however, more cellular than the reticular layer.
+However, the cellular fragmentation associated with normal apoptosis does not occur; instead, the cells become filled with filaments of the intracellular protein keratin and are later sloughed from the skin surface.
+The stratum basale provides for epidermal cell renewal.
+The stratum basale is represented by a single layer of cells that rests on the basal lamina (Plate 42, page 515).
+It contains the stem cells from which new cells, the keratinocytes, arise by mitotic division.
+For this reason, the stratum basale is also called the stratum germinativum.
+The cells are small and cuboidal to low columnar.
+They have less cytoplasm than the
+
+FIGURE 15.2 • Photomicrograph showing the layers of thick skin.
+This specimen obtained from the skin of the sole of the foot (human) shows epidermis (Epi) containing the extremely thick stratum corneum (SC).
+Remaining layers of the epidermis (except for the stratum lucidum, which is not present on this slide)—that is, the stratum basale (SB), the stratum spinosum (SS), and the stratum granulosum (SGr)—are clearly visible in this routine H&E preparation.
+The duct of a sweat gland (D) can be seen on the left as it traverses the dermis (Derm) and further spirals through the epidermis.
+At the sites where the ducts of the sweat gland enter the epidermis, note the epidermal downgrowths known as interpapillary pegs.
+The dermis contains papillae, protrusions of connective tissue that lie between the interpapillary pegs.
+Note also the greater cellularity of the papillary layer (PL) and that the collagen fibers of the reticular layer (RL) are thicker than those of the papillary layer.
+65.
+cells in the layer above; consequently, their nuclei are more closely spaced.
+The closely spaced nuclei, in combination with the basophilic cytoplasm of these cells, impart a noticeable basophilia to the stratum basale.
+The basal cells also contain various amounts of melanin (described later) in their cytoplasm that is transferred from neighboring melanocytes interspersed in this layer.
+Basal cells exhibit extensive cell junctions; they are connected to each other and to keratinocytes by desmosomes and to the underlying basal lamina by hemidesmosomes.
+As new keratinocytes arise in this layer by mitotic division, they move into the next layer, thus beginning their process of upward migration.
+This process terminates when the cell becomes a mature keratinized cell, which is eventually sloughed off at the skin surface.
+FIGURE 15.3 • Photomicrograph of the stratum spinosum and stratum basale.
+The epidermis of thin skin is shown here at higher magnification.
+The one-cell-deep layer at the base of the epidermis just above the connective tissue (CT ) of the dermis is the stratum basale (SB).
+The cells of this layer rest on the basement membrane.
+A layer referred to as the stratum spinosum (SS) is located just above the stratum basale.
+It consists of cells with spinous processes on their surfaces.
+The stratum granulosum is the most superficial layer of the nonkeratinized portion of the epidermis.
+This layer varies from one to three cells thick.
+Keratinocytes in this layer contain numerous keratohyalin granules, hence the name of the layer.
+These granules contain cystine-rich and histidine-rich proteins, which are the precursors of the protein  flaggrin, which aggregates the keratin flaments present within the cornified cells of the stratum corneum.
+Keratohyalin granules are irregular in shape and variable in size.
+Because of their  intense basophilic staining, they are readily seen in routine  histologic sections.
+The stratum corneum consists of anucleate squamous cells largely filled with keratin filaments.
+Usually, an abrupt transition occurs between the nucleated cells of the stratum granulosum and the flattened, desiccated, anucleate cells of the stratum corneum.
+The cells in the stratum corneum are the most differentiated cells in the skin.
+They lose their nucleus and cytoplasmic organelles and become filled almost entirely with keratin filaments.
+The thick plasma membrane of these cornified, keratinized cells is coated from the outside, in the deeper portion of this layer, with an extracellular layer of lipids that form the major constituent of the water barrier in the epidermis.
+The stratum corneum is the layer that varies most in thickness, being thickest in thick skin.
+The thickness of this layer constitutes the principal difference between the epidermis of thick and thin skin.
+This cornified layer will become even thicker at sites subjected to unusual amounts of friction, as in the formation of calluses on the palms of the hand and on the fingertips.
+The stratum lucidum, considered a subdivision of the stratum corneum by some histologists, is normally only well seen in thick skin.
+Attachment of epidermis to dermis is enhanced by an increased interface between the two tissues.
+The junction between the dermis and epidermis is seen in the light microscope as an uneven boundary except in the thinnest skin.
+Sections of skin cut perpendicular to the surface reveal numerous fingerlike connective tissue protrusions, dermal papillae, that project into the undersurface of the epidermis (see Figs.
+15.1 and 15.2).
+The papillae are complemented by what appear to be similar epidermal protrusions, called epidermal ridges or rete ridges, that project into the dermis.
+If the plane of section is parallel to the surface of the epidermis and passes at a level that includes the dermal papillae, however, the epidermal tissue appears as a continuous sheet of epithelium, containing circular islands of connective tissue within it.
+The islands are cross sections of true fingerlike dermal papillae that project into the epidermis.
+At sites where increased mechanical stress is placed on the skin, the epidermal ridges are much deeper (the epithelium is thicker), and the dermal papillae are much longer and more closely spaced, creating a more extensive interface between the dermis and epidermis.
+This phenomenon is particularly well demonstrated in histologic sections that show both palmar and dorsal surfaces of the hand, as in a section of a finger.
+True dermal ridges are present in thick skin in addition to dermal papillae.
+Dermal ridges tend to have a parallel arrangement, with the dermal papillae located between them.
+These ridges form a distinctive pattern that is genetically unique to each individual and is reflected in the appearance of epidermal grooves and ridges on the surface of the skin.
+These patterns are the basis of the science of dermatoglyphics, or fingerprint and footprint identification.
+The dermal ridges and papillae are most prominent in the thick skin of the palmar and plantar surfaces.
+Here, the basal surface of the epidermis greatly exceeds its free surface.
+The germinal layer is thus spread over a large area; assuming a near-constant rate of mitosis in the stratum germinativum, more cells per unit time enter the stratum corneum in thick skin than in thin skin.
+These additional cells are thought to account for the greater thickness of the cornified layer in thick skin.
+Hemidesmosomes strengthen the attachment of the epidermis to the underlying connective tissue.
+When studied with the transmission electron microscope (TEM), the basal surface of the basal epidermal cells exhibits a pattern of irregular cytoplasmic protrusions that increase the attachment surface between the epithelial cell and its subjacent basal lamina.
+A series of hemidesmosomes link the intermediate filaments of the cytoskeleton into the basal lamina.
+In addition, focal adhesions that anchor actin filaments into the basal lamina are also present.
+These specialized anchoring junctions are discussed on page 144.
+The dermis is composed of two layers: The papillary layer and the reticular layer.
+Examination of the full thickness of the dermis at the light microscope level reveals two structurally distinct layers.
+ The papillary layer, the more superficial layer,  consists of loose connective tissue immediately  beneath the epidermis (Plate 43, page 517).
+The collagen fibers located in this part of the dermis are not as thick as those in the deeper portion.
+I and type III collagen molecules.
+Similarly, the elastic fibers are threadlike and form an irregular network.
+The papillary
+
+Three major types of skin cancer originate from cells in the epidermis.
+In general, skin cancer is caused by unpro-tected, long-term exposure to the sun’s ultraviolet radiation.
+The most common type is the basal cell carcinoma, which microscopically, as its name implies, resembles cells from the stratum basale of the epidermis.
+Basal cell carcinoma is a slow-growing tumor that usually does not metastasize.
+Typically, the cancer cells arise from the follicular bulge of the outer root sheath of the hair follicle.
+Almost in all cases of basal cell carcinoma, the recommended treatment is surgical removal of the tumor.
+The second most common skin cancer is the squa-mous cell carcinoma with more than 200,000 cases each year.
+Individuals with this form of cancer usually develop a small painless nodule or patch that is surrounded by an area of inflammation.
+Squamous cell carcinoma is charac-terized by highly atypical cells at all levels of the epidermis (carcinoma in situ).
+Moh’s micrographic surgical procedure is being used for locally recurrent skin cancers.
+This proce-dure involves shaving away one-by-one thin layers of epi-dermis and examining them under a microscope for the presence of malignant cells.
+When the shaving is cancer free, the surgery is complete.
+This method preserves as many unaffected skin layers as possible while making cer-tain that all cancer cells are removed.
+Malignant melanoma is the most serious form of skin cancer if not recognized at an early stage and surgically removed.
+Individual melanoma cells, which originate from melanocytes, contain large nuclei with irregular contours and prominent eosinophilic nucleoli.
+These cells either aggregate in nests or are scattered through the entire thick-ness of the epidermis (Fig F15.1.1).
+They may reside only in the epidermis (melanoma in situ) or extend into the underly-ing papillary layer of the dermis.
+With time, the melanoma undergoes a radial growth phase.
+The melanocytes grow in all directions, upward in the epidermis, downward into the dermis, and peripherally in the epidermis.
+On the skin surface, it presents itself as an irregularly pigmented multicolor lesion, appearing black with parts brown to light brown, and a mixture of pink to red or shades of blue (Fig.
+F15.1.2).
+In time (approximately 1 to 2 years), melanocytes exhibit mitotic activity and form round nodules growing perpendicularly to the surface of the skin.
+This section of the skin shows a layer of the epidermis containing atypical (hyperplasic) cells loaded with dark-brown pigment granules containing melanin.
+These cells represent atypical melanocytes that normally should reside in the stratum basale of the epidermis.
+At this stage of disease, these abnormal melanocytes migrate to the upper layers of the epidermis (melanocytic hyperplasia).
+There are scattered small nests of atypical cells in the dermis.
+Note the accumulation of lymphocytes in the superficial dermis.
+320.
+continued next page
+
+FOLDER 15.1 Clinical Correlation: Cancers of Epidermal Origin (Cont.)
+
+FIGURE F15.1.2 • Photograph of the skin with malignant melanoma during radial growth phase.
+In this individual, malignant melanoma is represented by the relatively flat, irregularly pigmented multicolor lesion.
+At this early stage, melanocytes grow in all directions, upward in the epidermis, downward into the dermis, and peripherally in the epidermis.
+(Reproduced from Storm CA, Elder DE.
+The Skin.
+In: Rubin R, Strayer DS (eds): Rubin’s Pathology: Clinicopathologic Foundations of Medicine, 5th ed.
+Baltimore: Lippincott Williams & Wilkins, 2008.)
+
+The ABCD rule is helpful for remembering the signs and symptoms of melanoma (see Fig F15.1.2): shape of skin lesion•Border of the lesion is irregular•Color variations; melanomas usually have multiple colors of skin lesion; moles greater than 6 mm are more likely to be suspicious layer is relatively thin and includes the substance of the dermal papillae and dermal ridges.
+It contains blood vessels that serve but do not enter the epidermis.
+It also contains nerve processes that either terminate in the dermis or penetrate the basal lamina to enter the epithelial compartment.
+The collagen and elastic fibers are not randomly oriented but form regular lines of tension in the skin called Langer’s lines.
+Skin incisions made  parallel to Langer’s lines heal with the least scarring.
+In the skin of the areolae, penis, scrotum, and perineum, smooth muscle cells form a loose plexus in the deepest parts of the reticular layer.
+This arrangement accounts for the puckering of the skin at these sites, particularly in erectile organs.
+This layer
+
+Surgery is a choice of treatment for localized malignant melanoma of the skin.
+A multidisciplinary approach is used for advanced malignant melanoma, including surgery combined with chemotherapy or immunotherapy with adjuvant treatment.
+serves as a major energy storage site and also provides insulation.
+It is particularly thick in individuals who live in cold climates.
+This layer and its associated loose connective tissue constitute the hypodermis or subcutaneous fascia.
+Individual smooth muscle cells or small bundles of smooth muscle cells that originate in this layer form the arrector pili muscles that connect the deep part of hair follicles to the more superficial dermis.
+Contraction of these muscles in humans produces the erection of hairs and puckering of skin called “goose flesh.” In other animals, the erection of hairs serves in both thermal regulation and fright reactions.
+A thin layer of striated muscle, the panniculus carnosus, lies deep to the subcutaneous fascia in many animals.
+Although largely vestigial in humans, it remains well defined in the skin of the neck, face, and scalp, where it  constitutes the platysma muscle and the other muscles of facial expression.
+The cells of the epidermis consist of four different cell types:  Keratinocytes are highly specialized epithelial cells de signed to perform a very specific function: Separation of the organism from its external environment.
+ Melanocytes are the pigment-producing cells of the epi dermis.
+ Langerhans’ cells are involved in signaling in the im mune system. Merkel’s cells are associated with sensory nerve  endings.
+The keratinocyte is the predominate cell type of the epidermis.
+These cells originate in the stratum basale of the epidermis.
+On leaving this layer, keratinocytes assume two essential  activities:  They produce keratins (cytokeratins), major heteropoly meric structural proteins of the epidermis (see Table 2.3, page 64).
+Keratins form intermediate filaments; they con stitute almost 85% of fully differentiated keratinocytes.
+ They participate in the formation of the epidermal water barrier.
+The keratinocytes in the basal layer contain numerous free ribosomes, scattered 7to 9-nm intermediate (keratin) filaments, a small Golgi apparatus, mitochondria, and rough-surfaced endoplasmic reticulum (rER).
+Under normal condition, the process allows a controlled renewal of the epidermis by means of its pH gradient.
+Netherton syndrome, a rare genetic disorder associated with a defective SPINK5 gene, is characterized by decreased skin barrier function, generalized redness of the skin (erythroderma), and scaling.
+Lamellar bodies contribute to the formation of the inter-cellular epidermal water barrier.
+An epidermal water barrier is essential for mammalian “dry” epithelia and is responsible for maintaining body homeostasis.
+They are tubular or ovoid-shaped membrane-bound organelles that are unique to mammalian epidermis.
+Spinous and granular cells synthesize a heterogenous mixture of pro-barrier lipids and their respective lipid-processing enzymes such as glycosphingolipids, phospholipids, ceramides, acidic sphingomyelinase, and secretory phospholipase A2 (Fig.
+15.5); this mixture is assembled into lamellar bodies in the Golgi apparatus.
+In addition, lamellar bodies contain proteases (i.e., SC chymotryptic enzyme, cathepsin D, acid phosphatase, glycosidases, protease inhibitors).
+The contents of the granules are then secreted by exocytosis into the intercellular spaces between the stratum granulosum and stratum corneum.
+The organization of these intercellular lipid lamellae is responsible for the formation of the  epidermal water barrier (Fig.
+15.6).
+In addition to their major role in the formation of barrier homeostasis, lamellar bodies are also pH 4.5–5.3pH 6.8–7.5
+
+FIGURE 15.4 • Schematic diagram of keratinocytes in the epidermis.
+The keratinocytes in this figure reflect different stages in the life cycle of the cell as it passes from the basal layer to the skin surface, where it becomes desquamated.
+The basal cell begins to synthesize intermediate (keratin) filaments; these are grouped into bundles and are seen in the light microscope as tonofibrils.
+The cell enters the spinous layer, where the synthesis of intermediate filaments continues.
+In the upper part of the spinous layer, the cells begin to produce keratohyalin granules containing intermediate filament–associated proteins and glycolipid-containing lamellar bodies.
+Within the granular layer, the cell discharges lamellar bodies that contribute to formation of the water barrier of the epidermis; the remainder of the cell cytoplasm contains numerous keratohyalin granules that, in close association with tonofilaments, form the cell envelope.
+The surface cells are keratinized; they contain a thick cell envelope and bundles of tonofilaments in a specialized matrix.
+Desquamation of keratinized cells is controlled by pH that monitors KLK activity and its interaction with LEKTI.
+As the pH acidifies toward the skin surface, LEKTI and KLK dissociate, allowing proteinase to activate and search for other protein targets in the extracellular space.
+In the most superficial layers of keratinocytes, pH is low enough for active KLK molecules to digest desmosomal proteins.
+In concert with other proteinase activities, this action leads to a complete degradation of desmosomal junctions, resulting in the detachment of the most superficial layer of keratinocytes.
+rER, rough-surfaced endoplasmic reticulum.
+FIGURE 15.5 • Schematic diagram of the epidermal water barrier.
+The heterogeneous mixture of glycosphingolipids, phospholipids, and ceramides makes up the lamellae of the lamellar bodies.
+The lamellar bodies, produced within the Golgi apparatus, are secreted by exocytosis into the intercellular spaces between the stratum granulosum and stratum corneum, where they form the lipid envelope.
+involved in formation of the cornified envelope, desquamation of cornified cells, and antimicrobial  defenses in the skin.
+Experiments have shown that the epidermis of animals with induced essential fatty acid defciency (EFAD) is more permeable than normal to water.
+The membrane-coating granules also have fewer lamellae than normal.
+Destruction of the epidermal barrier over large areas, as in severe burns, can lead to life-threatening loss of ﬂuid from the body.
+Neural crest–derived melanocytes are scattered among the basal cells of the stratum basale.
+During embryonic life, melanocyte precursor cells migrate from the neural crest and enter the developing epidermis.
+A specific functional association is then established—the epidermal-melanin unit—in which one melanocyte maintains an association with a given number of keratinocytes.
+This ratio varies in different parts of the body.
+In adults, a pool of undifferentiated melanocyte stem cells resides in the area of the hair follicle called the follicular bulge.
+Differentiation of the melanocyte stem cell is regulated by the expression of the Pax3 gene that belongs to the paired box (PAX) family of transcription factors.
+Pax3 activates expression of the microphthalmia transcription factor (MITF), which is critical for the development and differentiation of melanocytes (melanogenesis).
+The epidermal melanocyte is a dendritic cell that is scattered among the basal cells of the stratum basale (Fig.
+15.7).
+They are called dendritic cells because the rounded cell body resides in the basal layer and extends long processes between the keratinocytes of the stratum spinosum.
+Neither the processes nor the cell body forms desmosomal attachments with neighboring keratinocytes.
+However, melanocytes that reside close to the basal lamina have structures that resemble hemidesmosomes.
+The ratio of melanocytes to keratinocytes or their precursors in the basal layer ranges from 1:4 to 1:10 in different parts of the body and is constant in all races.
+This process, which involves the phagocytosis of the tips of the melanocyte processes by keratinocytes, is a type of cytocrine
+
+FIGURE 15.7 • Diagram of the epidermis and electron micrograph of a melanocyte.
+a.
+This diagram shows a melanocyte interacting with several cells of the stratum basale and the stratum spinosum.
+The melanocyte has long dendritic processes that contain accumulated melanosomes and extend between the cells of the epidermis, which are also visible on the electron micrograph.
+The Langerhans’ cell is a dendritic cell often confused with a melanocyte but is actually part of the mononuclear phagocytotic system and functions as an antigen-presenting cell of the immune system in the initiation of cutaneous hypersensitivity reactions (contact allergic dermatitis).
+b.
+The melanocyte reveals several processes extending between neighboring keratinocytes.
+The small dark bodies are melanosomes.
+8,500.
+(Courtesy of Dr.
+Bryce L.
+Munger.)
+
+FIGURE 15.8 • Formation of melanin pigment and secretion of pigment granules into keratinocytes.
+Melanocytes produce membrane-bounded structures that originate in the Golgi apparatus as premelanosomes.
+a.
+In darker skin (on the right), the melanin is degraded slowly, and melanosomes remain discrete; in lighter skin (on the left), the melanin is degraded more rapidly d.
+through the process of macroautophagy.
+(Based on Weiss L, Greep RO.
+Histology.
+New York: McGraw-Hill, 1977.) tors, including major genetic determinants, several modifier genes, and environmental influences such as exposure to ultraviolet radiation and gender effects.
+The most signifi-cant is melanin content.
+Although the number of melanocytes is essentially the same in all races, the fate of the melanin that is produced by the melanocytes differs.
+For example, because of the lysosomal activity of the ker-atinocytes, melanin is degraded more rapidly in individuals with light skin than in individuals with dark skin.
+In contrast, dark skin may exhibit melanosomes throughout the epider-mis, including the stratum corneum.
+In addition, melanin pigment comprises two distinct forms.
+One form, eumelanin, is a brownish black pigment.
+The other form, pheomelanin, is a reddish yellow pigment.
+Each is genetically determined.
+Coloration is most appar-ent in hair because of the concentration of melanin pig-ment granules, but it is also reflected in skin coloration.
+Exposure to ultraviolet radiation, particularly the sun’s rays is called tanning.
+It increases the number of melanocytes and accelerates the rate of melanin produc-tion, thus protecting against further radiation effects.
+Response to ultraviolet radiation is genetically determined and is more pronounced in individuals with darker color of skin.
+Increased pigmentation of the skin may also result from hormonal imbalance—for example, in Addison’s disease.
+Lack of pigmentation occurs in a condition known as albinism.
+In this hereditary condition, premelanosomes are produced by melanocytes, but because of the absence of dihydroxyphenylalanine (DOPA) and the subsequent trans formation of DOPA into melanin fail to occur.
+Thus, there is no pigmentation in the skin or hair of these individuals.
+Therefore, the skin becomes lighter with increased age, and the incidence of skin cancer also increases.
+Melanocyte depletion caused by defective self-maintenance of melanocyte stem cells is also linked to hair graying, the most obvious sign of aging in humans.
+Individ-uals with a mutation in the Bcl2 gene may become prema-turely gray.
+Other normal factors that affect skin coloration include the presence of oxyhemoglobin in the dermal vascular bed, which imparts a red hue; the presence of carotenes, an ex-ogenous orange pigment taken up from foods and concen-trated in tissues containing fat; and the presence of certain endogenous pigments.
+The latter include degradation products of hemoglobin, iron-containing hemosiderin, and iron-free bilirubin, all of which impart color to the skin.
+Hemosiderin is a golden brown pigment, whereas bilirubin is a yellowish brown pigment.
+A yellowish skin color as a result of abnormal accumu-lation of bilirubin reflects liver dysfunction and is evidenced as jaundice.
+ FOLDER 15.2 Functional Considerations: Skin Color
+
+The color of an individual’s skin is caused by several fac-tyrosinase, the transformation of tyrosine into 3,4 secretion because a small amount of cytoplasm surrounding the melanosome is also phagocytosed.
+Taking into consideration the complexity of melanine biogenesis, protein trafficking, organelle movement, and cell-to-cell interactions within the epidermal-melanin unit, it is explainable that even minor changes in the cellular environment can affect melanosome structure and pigment donation process.
+Numerous intrinsic and extrinsic factors are also responsible for skin pigmentation, including age, ethnicity and gender differences, variable hormone levels and affinities of their receptors, genetic defects, ultraviolet radiation, climate and season changes, and chemical exposure to toxins and pollutants.
+Langerhans’ cells are antigen-presenting cells in the epidermis.
+Langerhans’ cells are dendritic-appearing, antigen-presenting cells in the epidermis.
+They originate from common lymphoid progenitor (CLP) cells in bone marrow, migrate via the bloodstream, and ultimately enter the epidermis where they differentiate into immunocompetent cells.
+Langerhans’ cells encounter and process antigens entering through the skin.
+Once antigen is phagocytized, processed, and  displayed on the surface of the Langerhans’ cell, the cell migrates from the epidermis to a regional lymph node where it interacts with T lymphocytes.
+Langerhans’ cells cannot be distinguished with certainty in routine H&E–stained paraffin sections.
+Like melanocytes, Langerhans’ cells do not form desmosomes with neighboring keratinocytes.
+Photomicrograph of the epidermis shows the distribution and dendritic nature of the Langerhans’ cells that were stained via immunostaining techniques with antibodies against CD1a surface antigen.
+300.
+(Reprinted with permission from Urmacher CD.
+In: Sternberg SS, ed.
+Histology for Pathologists.
+As an antigen-presenting cell, the Langerhans’ cell is involved in delayed-type hypersensitivity reactions (e.g., contact allergic dermatitis and other cell-mediated immune responses in the skin) through the uptake of antigen in the skin and its transport to the lymph nodes.
+Skin biopsy specimens from individuals with AIDS or AIDS-related complex reveal that Langerhans’ cells contain HIV in their cytoplasm.
+Merkel’s cells are epidermal cells that function in cutaneous sensation.
+Merkel’s cells are dendritic cells located in the stratum basale.
+They are most abundant in skin where sensory perception is acute such as the fingertips.
+Merkel’s cells are bound to adjoining keratinocytes by desmosomes and contain intermediate (keratin) filaments in their cytoplasm.
+The nucleus is lobed, and the cytoplasm is somewhat denser than that of melanocytes and Langerhans’ cells.
+The dermis (D) is in the lower part of the micrograph.
+14,450.
+(Courtesy of Dr.
+Bryce L.
+Munger.)
+
+Merkel cell carcinoma (MCC) is a rare but highly aggressive type of skin cancer that develops when Merkel cells undergo uncontrolled proliferation.
+It starts most often in areas of skin exposed to the sun, such as the head, neck, and upper and lower limbs.
+The skin is endowed with sensory receptors of various types that are peripheral terminals of sensory nerves (Fig.
+15.11).
+Free nerve endings are the most numerous neuronal receptors in the epidermis.
+Free nerve endings in the epidermis terminate in the stratum granulosum.
+The endings are “free” in that they lack a connective tissue or Schwann cell investment.
+Other nerve endings in the skin are enclosed in a connective tissue capsule.
+Encapsulated nerve endings include the following: tions applied on the skin surface.
+ Meissner’s corpuscles are responsible for sensitivity to light touch. Ruffni’s corpuscles that sensitive to skin stretch and torque.
+Pacinian corpuscles are deep pressure receptors for mechanical and vibratory pressure.
+Pacinian corpuscles are large ovoid structures found in the deeper dermis and hypodermis (especially in the fingertips), in connective tissue in general, and in association with joints, periosteum, and internal organs.
+Pacinian corpuscles usually have macroscopic dimensions, measuring more than 1 mm along their long axis.
+They are composed of a myelinated nerve ending surrounded by a capsule structure (see Figs.
+15.11 and 15.12a).
+The nerve enters the capsule at one pole with its myelin sheath intact.
+The myelin is retained for one or two nodes and is then lost.
+The unmyelinated portion of the axon extends toward the opposite pole from which it entered, and its length is covered by a series of tightly packed, flattened Schwann cell lamellae that form the inner core of the corpuscle.
+The remainder or bulk of the capsule, the outer core, is formed by a series of concentric lamellae; each lamella is separated
+
+Merkel’s cell free endings of afferent axon terminal disk of afferent axon terminal of afferent axon b terminal branches of afferent axon dermal papilla terminal branches of afferent axon spiral terminals of afferent axon
+
+FIGURE 15.11 • Diagram of the sensory receptors in skin.
+15.11 and 15.12b) are touch receptors that are particularly responsive to low-frequency stimuli in the papillary layer of hairless skin (e.g., the lips and the palmar and volar surfaces, particularly those of the fingers and toes).
+Generally, they are tapered cylinders that measure about 150 m along their long axis and are oriented perpendicular to the skin surface.
+Meissner’s corpuscles are present in the dermal papillae just beneath the epidermal basal lamina (Plate 46, page 523).
+Within these receptors, one or two unmyelinated endings of myelinated nerve fibers follow spiral paths in the corpuscle.
+The cellular component consists of flattened Schwann cells that form several irregular lamellae through which the axons course to the pole of the corpuscle.
+In H&E–stained slides of sagittal sections, this structure resembles a loose, twisted skein of wool.
+It is the Schwann cells that give this impression.
+Ruffini’s corpuscles respond to mechanical displacement of adjacent collagen fibers.
+Ruffni’s corpuscles are the simplest encapsulated mechanoreceptors.
+They have an elongated fusiform shape and
+
+FIGURE 15.12 • Pacinian and Meissner’s corpuscles in H&E preparations.
+a.
+In this photomicrograph, the concentric cellular lamellae of the Pacinian corpuscle are visible because of flat, fibroblastlike supportive cells.
+Although not evident within the tissue section, these cells are continuous with the endoneurium of the nerve fiber.
+The spaces between lamellae contain mostly fluid.
+The neural portion of the Pacinian corpuscle travels longitudinally through the center of the structure (arrow).
+Several nerves (N) are present adjacent to the corpuscle.
+85.
+b.
+Three Meissner’s corpuscles (MC) are shown residing within the dermal papillae.
+Note the direct proximity of the corpuscle to the undersurface of the epidermis.
+150.
+Inset.
+A higher magnification of a Meissner’s corpuscle.
+The nerve fiber terminates at the superficial pole of the corpuscle.
+Note that supporting cells are oriented approximately at right angles to the long axis of the corpuscle.
+320.
+measure 1 to 2 m in length (see Fig.
+15.11f ).
+Structurally, they consist of a thin connective tissue capsule that encloses a fluid-filled space.
+Collagen fibers from the surrounding connective tissue pass through the capsule.
+The neural element consists of a single myelinated fiber that enters the capsule, where it loses its myelin sheath and branches to form a dense arborization of fine axonal endings, each terminating in a small knoblike bulb.
+The axonal endings are dispersed and intertwined inside the capsule.
+The axonal endings respond to displacement of the collagen fibers induced by sustained or continuous mechanical stress, thus they respond to stretch and torque.
+Ruffini’s corpuscles functionally belong to the family of rapidly adapting receptors (phasic receptors) that generate short action potentials at the beginning and end of a stimulus.
+Skin appendages are derived from downgrowths of epidermal epithelium during development.
+They include the following:  Hair follicles and their product, hair  Sebaceous glands and their product, sebum  Eccrine sweat glands and their product, sweat taining a form of sweat with a high concentration of carbo hydrates, lipids, and proteins
+
+Both hairs and sweat glands play specific roles in the regulation of body temperature.
+Sebaceous glands secrete an oily substance that may have protective functions.
+Apocrine glands produce a serous secretion containing pheromones that act as a sex attractant in other animals and possibly in humans.
+The epithelium of the skin appendages (especially hair follicles) can serve as a source of new epithelial stem cells for skin wound repair.
+Each hair follicle represents an invagination of the epidermis in which a hair is formed.
+Hair distribution is influenced to a considerable degree by sex hormones;  FOLDER 15.3 Functional Considerations: Hair Growth and Hair Characteristics
+
+Unlike the renewal of the surface epidermis, hair growth is not continuous, but a cyclic process.
+A period of growth (anagen) in which a new hair develops is followed by a brief period in which growth stops (catagen).
+Catagen is followed by a long rest period (telogen) in which the follicle atrophies, and the hair is eventually lost.
+Epidermal stem cells found in the follicular bulge are capable of pro-viding stem cells that give rise to mature anagen follicles.
+During the hair growth cycle, mature anagen hairs period-ically undergo apoptosis and regress to the catagen stage.
+In this phase, entire follicles retract toward the epidermal layer.
+As the base of the  retracted follicle approximates the follicular bulge, the hair shaft is no longer supported by the nutrient-rich anagen bulb and eventually is ejected from the resting telogen follicle.
+This makes room for a new shaft that will grow during anagen regeneration.
+More than 80% of the hair present in the normal scalp is in the anagen phase.
+In catagen, the germinative zone is reduced to an epithelial strand still attached to a remnant of the dermal papilla.
+In the telogen phase, the atrophied follicle may contract to one half or less of its original length.
+The hair may remain attached to the follicle for several months during this stage and is called a club hair because of the shape of its proximal end.
+They contribute melanosomes to the developing hair cells in a manner analogous to that in the stratum germinativum of the epidermis.
+The dividing matrix cells in the germinative layer differentiate into the keratin-producing cells of the hair and the internal root sheath.
+The internal root sheath is a multilayered cellular covering that surrounds the deep part of the hair.
+The internal root sheath has three layers:  The cuticle consists of squamous cells whose outer free surface faces the hair shaft.
+ Huxley’s layer consists of a single or double layer of flat tened cells that form the middle plate of the internal root sheath.
+ Henle’s layer consists of an outer single layer of cuboidal cells.
+These cells are in direct contact with the outermost part of the hair follicle, which represents a downgrowth of the epidermis and is designated the external root sheath.
+A niche of epidermal stem cells that resides within the follicular bulge of the external root sheath provides stem cells for hair growth.
+Triglycerides contained in sebum are broken down to fatty acids by bacteria on the skin surface, and the free fatty acids liberated may be an irritant in the formation of acne lesions.
+FIGURE 15.13 • Hair follicle and other skin appendages.
+a.
+Diagram showing a hair follicle.
+Note the cell layers that form the hair shaft and the surrounding external and internal root sheaths.
+The sebaceous gland consists of the secretory portion and a short duct that empties into the infundibulum.
+Photomicrograph of H&E–stained section of thin skin from human scalp.
+The growing end of a hair follicle consists of an expanded hair bulb (HB) of epithelial cells that is invaginated by a papilla of connective tissue.
+The epithelial cells form the unspecialized matrix surrounding the papilla; as the cells leave the matrix, they form cell layers that differentiate into the shaft of the hair and the inner and outer root sheaths of the hair follicle (HF ).
+Note that several oblique and longitudinal sections of the hair follicles are embedded in the adipose tissue (AT ) of the hypodermis.
+Some of them reveal a section of the hair.
+Sebaceous glands (SG) are visible in conjunction with the upper part of the hair follicle.
+60.
+duct and gland from the wall of the follicular canal (see reside in this area indefinitely and undergo self-renewal or Fig 15.13).
+In this general region resides an aggregate of rela-differentiation into specific cell lineages.
+Under normal contively undifferentiated epithelial cells called the follicular ditions, ES cells are responsible for providing stem cells for bulge.
+Recent studies identified the follicular bulge as a the growth of hair follicles (the internal root sheath, cortex, niche of epidermal stem (ES) cells.
+The ES cells can and medulla) as well as sebaceous glands.
+The ES cells that  FOLDER 15.4
+
+Functional Considerations: The Role of Sebum normally reside in the follicular bulge do not contribute to the population of the basal stem cells of the epidermis.
+However, when the epidermis is injured or lost (such as in extensive skin burns and superficial skin wounds), the ES cells become reprogrammed, migrate toward the wound surface from their follicular niches, and participate in the initial resurfacing of the wound.
+Hairs are composed of keratinized cells that develop from hair follicles.
+Keratinization of the hair and internal root sheath occurs shortly after the cells leave the matrix in a region called the keratogenous zone.
+By the time the hair emerges from the follicle, it is entirely keratinized as hard keratin.
+The internal root sheath, consisting of soft keratin, does not emerge from the follicle with the hair but is broken down at about the isthmus level where sebaceous secretions enter the follicle.
+A thick basal lamina, called the glassy membrane, separates the hair follicle from the dermis.
+Surrounding the follicle is a dense irregular connective tissue sheath containing follicular bulge.
+Sebaceous glands secrete sebum that coats the hair and skin surface.
+Sebaceous glands develop as outgrowths of the external root sheath of the hair follicle, usually producing several glands per follicle (Fig.
+15.14 and Plate 45, page 521).
+The oily substance produced in the gland, sebum, is the product of holocrine secretion.
+The entire cell produces and becomes filled with the fatty product while it simultaneously undergoes programmed cell death (apoptosis) as the product fills the cell.
+Ultimately, both the secretory product and cell debris are discharged from the gland as sebum into the infundibulum of a hair follicle, which forms the pilosebaceous canal with the short duct of the sebaceous gland.
+New cells are produced by mitosis of the basal cells at the periphery of the gland, and the cells of the gland remain linked to one another by desmosomes.
+The basal lamina of these cells is continuous with that of the
+
+FIGURE 15.14 • Photomicrograph of a sebaceous gland.
+a.
+This micrograph shows the secretory lobules and their pilosebaceous canal of two sebaceous glands.
+The canal of the gland on the left is about to enter the hair follicle seen at the top of the micrograph.
+The canal of the sebaceous gland on the right has been sectioned in a manner that shows mostly the wall of the canal.
+60.
+b.
+The secretory component of the lobule in the lower box of Figure a is shown here at higher magnification.
+Note the light staining of the secretory cells due to the lack of staining of the sebum that they contain.
+These cells are actively producing sebum.
+The basal cells at the periphery of the lobule proliferate producing new sebum-producing cells.
+120.
+c.
+The secretory component of the lobule in the upper box of Figure a is shown here at higher magnification.
+The sebum-filled cells are now within the canal.
+Note their pyknotic nuclei, signifying the death of the cell.
+120.
+Although many neural and emotional factors can alter the composition of sweat, altered sweat composition can also be a sign of disease.
+For example, elevated sodium and chlo-ride levels in sweat can serve as an indicator of cystic fbro-sis.
+Individuals with cystic fibrosis have two to five times higher than normal amounts of sodium and chloride in their sweat.
+In this condition, after the water evaporates, crystals may be discerned on the skin, especially on the upper lip.
+These include urea crystals and are called urea frost.
+ FOLDER 15.5 Clinical Correlation: Sweating and Disease epidermis and the hair follicle.
+The process of sebum production from the time of basal cell mitosis to the secretion of the sebum takes about 8 days.
+The basal cells of the sebaceous gland contain smooth-surface endoplasmic reticulum (sER), rER, free ribosomes, mitochondria, glycogen, and a well-developed Golgi apparatus.
+As the cells move away from the basal layer and begin to produce the lipid secretory product, the amount of sER increases, reflecting the role of the sER in lipid synthesis and secretion.
+The cells gradually become filled with numerous lipid droplets separated by thin strands of cytoplasm.
+Sweat glands are classified on the bases of their structure and the nature of their secretion.
+Two types of sweat glands are recognized:  Eccrine sweat glands are distributed over the entire body surface except for the lips and part of the external genitalia. Apocrine sweat glands are limited to the axilla, areola, and nipple of the mammary gland; skin around the anus; and the external genitalia.
+Eccrine sweat glands are independent structures, not associated with the hair follicle that arises as a downgrowth from the fetal epidermis.
+Each eccrine gland is arranged as a blind-ended, simple, coiled tubular structure.
+It consists of two segments: A secretory segment located deep in the dermis or in the upper part of the hypodermis and a directly continuous, less coiled duct segment that leads to the epidermal surface (Fig.
+15.15 and Plate 44, page 519).
+Eccrine sweat glands play a major role in temperature regulation through the cooling that results from the evaporation of water from sweat on the body surface.
+This photomicrograph of a H&E–stained section of human skin shows profiles of both the secretory component and the duct of an eccrine sweat gland.
+release of a hypotonic sweat at the skin surface.
+This hypo-tonic watery solution is low in protein and contains varying amounts of sodium chloride, urea, uric acid, and ammonia.
+Thus, the eccrine sweat gland also serves, in part, as an excretory organ.
+Excessive sweating can lead to the loss of other electrolytes such as potassium and magnesium, as well as significant water loss.
+Normally, the body loses about 600 ml of water a day through evaporation from the lungs and skin.
+Under conditions of high ambient temperature, water loss can be increased in a regulated manner by an increased rate of sweating.
+This thermoregulatory sweating first occurs on the forehead and scalp, extends to the face and to the rest of the body, and occurs last on the palms and soles.
+Under conditions of emotional stress, however, the palms, soles, and axillae are the first surfaces to sweat.
+Control of thermoregulatory sweating is cholinergic, whereas emotional sweating may be stimulated by  adrenergic portions of the sympathetic division of the autonomic nervous system.
+The secretory segment of the eccrine sweat gland contains three cell types.
+As the duct passes upward through the dermis, it takes a gentle  spiral course until it reaches the epidermis, where it then continues in a tighter spiral to the surface.
+When the duct enters the epidermis, however, the duct cells end and the epidermal cells form the wall of the duct.
+The duct is composed of stratifed cuboidal epithelium, consisting of a basal cell layer and a luminal cell layer.
+Apocrine sweat glands develop from the same down-growths of epidermis that give rise to hair follicles.
+The connection to the follicle is retained, allowing the secretion of the gland to enter the follicle, typically at a level just above the entry of the sebaceous duct.
+From here, the secretion makes its way to the surface.
+Like eccrine glands, apocrine glands are coiled tubular glands.
+They are sometimes branched.
+The secretory portion of the gland is located deep in the dermis or, more commonly, in the upper region of the hypodermis.
+The secretory portion of apocrine glands has a wider lumen than that of eccrine glands and is composed of a single cell type.
+The secretory portion of apocrine glands differs in several respects from that of eccrine glands.
+The most obvious difference, readily noted in the light microscope, is its very wide lumen (Fig.
+15.17 and Plate 44, page 519).
+Unlike  eccrine glands, apocrine glands store their secretory product in the lumen.
+The secretory portion of the gland is composed of simple
+
+FIGURE 15.16 • Electron micrographs of an eccrine sweat gland.
+a.
+This section of adult skin from the area around the anus shows several apocrine (anal) sweat glands, which are easily identified by the large lumen of their secretory components.
+This apocrine sweat gland is close to a hair follicle (center of photomicrograph) and deep to the dense, irregular connective tissue of the dermis.
+45.
+Inset.
+Higher magnification of secretory component shows the cell types of the apocrine gland.
+The gland consists of a simple epithelium whose cells are either cuboidal or columnar and myoepithelial cells located in the basal portion of the epithelial cell layer.
+230.
+epithelium.
+Only one cell type is present, and the cytoplasm of the cell is eosinophilic.
+The apical part of the cell often exhibits a bleblike protrusion.
+It was once thought that this part of the cell pinched off and was discharged into the lumen as an apocrine secretion, thus the name of the gland.
+However, TEM studies confirm that the secretion is a merocrine type.
+The apical cytoplasm contains numerous small granules, the secretory component within the cell, which are discharged by exocytosis.
+Other features of the cell include numerous lysosomes and lipofuscin pigment granules.
+The latter represent secondary and tertiary lysosomes.
+Mitochondria are also numerous.
+During the refractory phase, after expulsion of the secretion, the Golgi apparatus enlarges in preparation for a new secretory phase.
+Myoepithelial cells are also present in the secretory portion of the gland and are situated between the secretory cells and the adjacent basal lamina.
+As in eccrine glands, contraction of the processes of myoid cells facilitates expulsion of the secretory product from the gland.
+The duct portion of apocrine glands is lined by stratified cuboidal epithelium and lacks myoepithelial cells.
+The duct of the apocrine gland is similar to that of the eccrine duct; it has a narrow lumen.
+However, it continues from the secretory portion of the gland in a relatively straight path to empty into the follicle canal.
+Because of its straight course, the probability of viewing both the duct and the secretory portion of an apocrine gland in the same histologic section is reduced.
+Also in contrast to the eccrine duct, resorption does not take place in the apocrine duct.
+The secretory product is not altered in its passage through the duct.
+The duct epithelium is stratified cuboidal, usually two but sometimes three cell layers thick.
+When secreted, the fluid is odorless; through bacterial action on the skin surface, it develops an acrid odor.
+The nail bed consists of epithelial cells that are continuous with the stratum basale and stratum spinosum of the epidermis (Fig.
+15.18 and Plate 47, page 525).
+The proximal part of the nail, the nail root, is buried in a fold of epidermis and covers the cells of the germinative zone, or matrix.
+The matrix contains a variety of cells, including stem cells, epithelial cells, melanocytes, Merkel’s cells, and Langerhans’ cells.
+The stem cells of the matrix regularly divide, migrate toward the root of the nail, and there differentiate and produce the keratin of the nail.
+Nail keratin is a hard keratin, like that of the hair cortex.
+Unlike the soft keratin of the epidermis, it does not desquamate.
+It consists of densely packed keratin filaments embedded in a matrix of amorphous keratin with a high sulfur content, which is responsible for the hardness of the nail.
+The process of hard keratin formation, as with the hair cortex, does not involve keratohyalin granules.
+In addition, a cornified cell envelope contains proteins similar to those found in the epidermis.
+FIGURE 15.18 • Photomicrograph of a sagittal section of distal phalanx with a nail.
+A nail is a keratinized plate located on the dorsal aspect of the distal phalanges.
+Under the free edge of the nail is a boundary layer, the hyponychium, which is continuous with the stratum corneum of the adjacent epidermis.
+The proximal end, the root of the nail, is overlapped by skin, the eponychium, which is also continuous with the stratum corneum of the adjacent epidermis.
+Deep to the nail is a layer of epithelium with underlying dermis.
+The proximal portion of this epithelium is referred to as the nail matrix.
+Note that even at this low magnification, the stratum lucidum is visible in the epidermis of the fingertip.
+10.
+The constant addition of new cells at the root and their keratinization account for nail growth.
+As the nail plate grows, it moves over the nail bed.
+On the microscopic level, the nail plate contains closely packed interdigitating corneocytes lacking nuclei and organelles.
+The edge of the skin fold covering the root of the nail is the eponychium, or cuticle.
+The cuticle is also composed of hard keratin; therefore, it does not desquamate.
+Because of its thinness, it tends to break off or, as with many individuals, it is trimmed and pushed back.
+A thickened epidermal layer, the hyponychium, secures the free edge of the nail plate at the fingertip.
+ FOLDER 15.6 Clinical Correlation: Skin Repair
+
+The process of wound healing of the skin is classically described as either a primary or secondary union.
+Healing by primary union (frst intention) occurs after surgical in-cisions in which wounds that are usually clean and unin-fected have their edges approximated by surgical sutures.
+The healing by secondary union (secondary intention) occurs in traumatic wounds with separated edges, which are characterized by more extensive loss of cells and tis-sues.
+Wound healing in such cases involves generating a large amount of granulation tissue, which represents a specialized type of tissue formed during the repair process.
+The repair of an incision or laceration of the skin requires stimulated growth of both the dermis and the epidermis.
+Repair of the epidermis involves the proliferation of the basal keratinocytes in the stratum basale in the undamaged site surrounding the wound (Fig.
+F15.6.1).
+Mitotic activity is markedly increased within the first 24 hours.
+Further proliferation and differentiation occur behind the migration front, leading to restoration of the mul-tilayered epidermis.
+As new cells ultimately keratinize and desquamate, the overlying scab is freed with the desqua-mating cells, which explains why a scab detaches from its periphery inward.
+In cases in which the full thickness of the epidermal layer is removed either by trauma or in surgery, the parts of hair follicles, the follicular bulge that contains niche of the epidernal stem cells, will produce cells that migrate over the exposed surface to reestablish a complete epithelial (epidermal) layer.
+Massive destruction of all of the epithelial structures of the skin, as in a third-degree burn or extensive full-thickness abrasion, prevents reepithelialization.
+Such wounds can be healed only by grafting epidermis to cover the wounded area.
+In the absence of a graft, the wound would, at best, reepithelialize slowly and imperfectly by ingrowth of cells from the margins of the wound.
+FIGURE F15.6.1 • Photomicrograph showing a late stage in the epidermal repair of a skin wound.
+The initial injury was caused by an incision through the full thickness of the skin and partially into the hypodermis, which contains adipose cells (A).
+The epidermis has re-formed beneath the scab.
+The asterisk marks an artifact where epithelium separated during specimen preparation.
+The scab, which contains numerous dead neutrophils in its inferior aspect, is close to the point of release.
+The dermis at this stage shows little change during the repair process but will ultimately reestablish itself to form a continuous layer.
+110.
+LLLL L*scabL*scabL*scabL *scabA A * scab
+
+This page intentionally left blank.
+The skin, or integument, consists of two main layers: the epidermis, composed of stratified squamous epithelium that is keratinized, and the dermis, composed of connective tissue.
+Under the dermis is a layer of loose connective tissue called the hypodermis, which is also generally referred to as the subcutaneous tissue or, by gross anatomists, as the superficial fascia.
+Typically, the hypodermis contains large amounts of adipose tissue, particularly in an adequately nourished individual.
+The epidermis gives rise to nails, hairs, sebaceous glands, and sweat glands.
+On the palms of the hands and soles of the feet, the epider-mis has an outer keratinized layer that is substantially thicker than that over the other parts of the body.
+Accordingly, the skin over the palms and soles is referred to as thick skin, in contrast to the skin over other parts of the body, which is referred to as thin skin.
+There are no hairs in thick skin.
+In addition, the interface between the epidermis and the dermis is more complex in thick skin than in thin skin.
+The fingerlike projections of the dermis into the base of the epidermis, the dermal papillae, are much longer and more closely spaced in thick skin.
+This provides greater resistance to frictional forces acting on this skin.
+Thick skin, human, H&E ×45.
+In this sample of thick skin, the epidermis (Ep) is at the top; the remainder of the field consists of dermis, in which a large number of sweat glands (SW) can be observed.
+Although the layers of the epidermis are examined more advantageously at higher magnification, it is easy to see, even at this relatively low magnification, that about half of the thickness of the epidermis consists of a distinctive surface layer that stains more lightly than the remainder of the epidermis.
+This is the keratinized layer.
+The dome-shaped surface contours represent a cross section through the minute ridges on the surface of thick skin that produce the characteristic fingerprints of an individual.
+In addition to sweat glands, the dermis displays blood vessels (BV) and adipose tissue (AT).
+The ducts of the sweat glands (D) extend from the glands to the epidermis.
+One of the ducts is shown as it enters the epidermis at the bottom of an epithelial ridge.
+It will pass through the epidermis in a spiral course to open onto the skin surface.
+Thin skin, human, H&E ×60.
+Often, as in this tissue sample, the hair follicles and the glands, both sebaceous and sweat, extend beyond the dermis (De) and into the hypodermis.
+A sample of thin skin is shown here to compare with the thick Note the blood vessels (BV) and adipose tissue (AT) in the hypodermis.
+skin in the above figure.
+In addition to sweat glands, thin skin contains hair follicles (HF) and their associated sebaceous glands (SGI).
+Each sebaceous gland opens into a hair follicle.
+Epidermis, skin, human, H&E ×320; inset ×640.
+The layers of the epidermis of thin skin are shown here at higher magnification.
+The cell layer that occupies the deepest location is the stratum basale (SB).
+This is one cell deep.
+Just above this is a layer several cells in thickness, the stratum spinosum (SS).
+It consists of cells that have spinous processes on their surface.
+In thick skin, a fifth layer, the stratum lucidum, is seen between the stratum granulosum and the stratum corneum.
+The pigment in the cells of the stratum basale is melanin; some of this pigment (P) is also present in connective tissue cells of the dermis.
+KEY AT, adipose tissue BV, blood vessels D, duct of sweat glands De, dermis Ep, epidermis HF, hair follicle P, pigment SB, stratum basale SC, stratum corneum SGl, sebaceous gland SGr, stratum granulosum SS, stratum spinosum SW, sweat gland arrowhead, granules in cell of stratum granulosum arrows, intercellular bridges
+
+The epidermis contains four distinctive cell types: keratinocytes, melanocytes, Langerhans’ cells, and Merkel’s cells.
+Keratinocytes are the most numerous of these cells; they are generated in the stratum basale and move toward the surface.
+As they do so, they produce the intracellular protein keratin and the special extracellular lipid that serves as a water barrier in the upper layers of the epidermis.
+Histologically, the keratinocytes are the cells that show spinous processes in the stratum spinosum.
+The other three cell types are not readily identified in H&E–stained paraffin sections.
+The product of the melanocyte is, however, evident in H&E sections, and this is considered in the first two figures of this plate.
+The skin contains a pigment, melanin, which protects the tissue against the harmful effects of ultraviolet light.
+It is formed by the melanocytes that then pass the pigment to the keratinocytes.
+More pigment is present in dark skin than in light skin; this can be seen by com-paring light skin (top figure) and dark skin (middle figure).
+The epidermis and a small amount of the dermis are shown in each figure.
+Whereas the deep part of the dark skin contains considerable pigment, the amount of pigment in light skin is insufficient to be noticeable at this magni-fication.
+Cells for producing the pigment are present in both skin types and in approximately equal numbers.
+The difference is due to more rapid digestion of the pigment by lysosomes of keratinocytes in light skin.
+After prolonged exposure to sunlight, pigment is also produced in sufficient amounts to be seen in light skin.
+Light skin, human, H&E ×300.
+Merkel’s cells may also appear as clear cells, thus mak-In routine H&E–stained paraffin sections of light skin, such ing it difficult to identify these three cell types with certainty.
+However, not all clear cells of the epidermis are melanocytes.
+For example, Langerhans’ cells
+
+Dark skin, human, H&E ×300.
+corneum.
+In light skin, the melanin is broken down before it leaves the upper part of the stratum spinosum.
+Thus, pigment is not seen in the upper
+
+In dark skin, most of the pigment is in the basal portion of the layers of the epidermis.
+epidermis, but it is also present in cells progressing toward the surface and within the nonnucleated cells of the keratinized layer.
+The arrows indicate the melanin pigment in keratinocytes of the stratum spinosum and in the stratum
+
+Dermis, skin, human, H&E and elastin stain ×200; inset ×450.
+This figure is included because it shows certain features of the dermis, the connective tissue layer of the skin.
+The dermis is divided into two layers: the papillary layer (PL) of loose connective tissue and the reticular layer (RL) of more dense connective tissue.
+The papillary layer is immediately under the epidermis.
+It includes the connective tissue papillae that project into the undersurface of the epidermis.
+The reticular layer is deep to the papillary layer.
+The boundary between these two layers is not demarcated by any specific structural feature except for the change in the histologic composition of the two layers.
+This specimen was stained with H&E and also with a procedure to display elastic fibers (EF).
+KEY CC, clear cells EF, elastic fibers PL, papillary layer RL, reticular layer arrows, middle figure pigment in different layers of epidermis; Lower figure delicate elastic fibers
+
+Skin possesses three types of glands: eccrine, apocrine and sebaceous.
+Eccrine sweat glands are distributed over the entire body surface except for the lips, glans penis, prepuce, clitoris, and labia minora.
+They are especially numerous in the thick skin of the hands and feet.
+Evaporation of the secreted sweat on the skin surface cools the body.
+Apocrine sweat glands are localized in the axilla, areolae, perineal and perianal area, prepuce, scrotum, mons pubis, and labia majora.
+The secretion is a clear, viscous product that becomes odife-rous through the action of resident microbes on the skin surface.
+ORIENTATION MICROGRAPH: The adjacent orientation micrograph of the skin of the axilla shows both the large, branched tubular apocrine glands (A) and the smaller, simple tubular eccrine glands (E) in the hypodermis (H).
+Also evident is a tangentially cut hair follicle (HF).
+The overlying dermis (D) consists of dense connec-tive tissue and includes part of a sebaceous gland (SG).
+AAEESGDHFHA A E E SG D HF H
+
+Apocrine sweat gland, skin, human, H&E, ×33.
+image are two sweat glands (SwG) also surrounded by dense connective tissue.
+Note the considerable difference in diameter and lumen size of the
+
+Low-power micrograph showing the secretory segment of an two types of glands.
+apocrine sweat gland.
+The sectioned profiles seen here represent several coiled branches of a single gland surrounded by dense connective tissue (DCT).
+In the upper part of this
+
+Apocrine sweat gland, skin, human, H&E, ×256.
+The epithelium (Ep) of the apocrine sweat gland from the boxed area to the left is simple columnar.
+The individual cells vary in height, and some show the bleb-like protrusions (B).
+At the base of the epithelium are the spindle-shaped myoepithelial cells.
+Eccrine sweat gland, skin, human, H&E, ×512.
+At this very high magnification, two cross-sectioned profiles of the secretory segment (SS) and one profile of the duct segment (DS) from the boxed area to the left are shown.
+When the tubule wall of the secretory segment is cut in a perpendicular plane, the simple columnar nature of the epithelium (Ep) is evident.
+KEY A, apocrine gland B, bleb-like protrusions CA, cross-sectioned array CB, circumferential band D, dermis DCT, dense connective tissue DS, duct segment E, eccrine gland EB, eosin band Ep, epithelium H, hypodermis HF, hair follicle MyC, linear profiles of myoepithelial cells MyN, myoepithelial cell nuclei SG, sebaceous gland SS, secretory segment SwG, sweat glands
+
+Normally, the body loses ~600 mL of water a day through evaporation from the lungs and skin.
+Under conditions of high ambient temperature, water loss is increased by an increased rate of sweating.
+This thermoregulatory sweating first occurs on the forehead and scalp, extends to the face and the rest of the body, and occurs last on the palms and soles.
+Emotional sweating, however, occurs first on the palms and soles and in the axillae.
+Sweating is under both nervous control through the autonomic nervous system and hormonal control.
+Sebaceous glands secrete sebum, an oily substance that coats the hair and skin surface.
+Sebaceous secretion is a holocrine secretion; the entire cell produces, and becomes filled with, the fatty secretory product while it simultaneously undergoes progressive disruption, fol-lowed by necrosis, as the product fills the cell.
+Both secretory product and cell debris are discharged into the pilosebaceous canal.
+Sweat gland, skin, human, H&E ×1000.
+This section through a sweat gland shows five profiles of the ductal portion (D) and two profiles of the secretory portion (SG).
+The larger secretory segment is through a region either just below or above where a U turn was made; therefore, it shows two luminal profiles.
+The lumina of both the ductal 520 and the secretory units are marked by asterisks.
+The glandular unit of the eccrine sweat gland contains two epithelial cell types and myoepithelial cells (M).
+Arrowheads show small cross sections of myoepithelial cell cytoplasm; large arrows show where more elongate profiles of myoepithelial cytoplasm are evident.
+The epithelial cells are of
+
+Sebaceous gland, skin, human, H&E ×160.
+Sebaceous glands develop from the epithelial cells of the hair follicle and discharge their secretion into the follicle, from where it reaches the skin surface.
+The sebaceous secretion is rich in lipid, and this is reflected in the cells of the sebaceous gland.
+A section of a sebaceous gland and its related hair folli cle is shown in this figure.
+At this level, the hair follicle consists of the ex-
+
+Sebaceous gland, skin, human, H&E ×320.
+The same sebaceous gland as in figure above is shown here at higher magnification.
+Numbers 1 to 4 show a series of cells filled with an increasingly greater amount of lipid and progressively closer to the opening of the gland into the hair follicle.
+The skin is endowed with numerous sensory receptors of various types.
+These are the peripheral terminals of sensory nerves whose cell bodies are in the dorsal root ganglia.
+The receptors in the skin are described as free nerve endings and encapsulated nerve endings.
+Free nerve endings are the most numerous.
+They subserve fine touch, heat, and cold and are found in the basal layers of the epidermis and as a network around the root sheath of hair follicles.
+Encapsulated nerve endings include Pacinian corpuscles (deep pressure), Meissner’s corpuscles (touch, especially in the lips and thick skin of fingers and toes), and Ruffini endings (sustained mechanical stress on the dermis).
+Skin, fngertip, human, H&E ×20.
+This specimen is a section of thick skin from the finger tip, showing the epidermis (Ep) and the dermis (De) and, under the skin, a portion of the hypodermis (Hy).
+The thickness of the epidermis is largely due to the thickness of the stratum corneum.
+This layer is more lightly stained than the deeper 522 portions of the epidermis.
+Note, even at this low magnification, the thick collagenous fibers in the reticular layer of the dermis.
+Sweat glands (SG) are present in the upper part of the hypodermis, and several sweat ducts (D) are seen passing through the epidermis.
+A feature of this specimen is that it depicts those sensory receptors that can be recognized in a routine low-power H&E–stained paraffin section.
+Meissner's corpuscle, skin, human, H&E ×190.
+This high-magnification micrograph shows portions of the upper left field of figure above in which two Meissner’s corpuscles (MC) are in direct proximity to the undersurface of the epidermis in adjacent dermal papillae.
+The section shows the long axis of the corpuscles.
+A Meissner’s corpuscle consists of an axon (sometimes two) taking a zigzag or flat spiral course
+
+They are Meissner’s corpuscles and Pacinian corpuscles (PC).
+Several nerve bundles (N) are seen in proximity to the Pacinian corpuscles.
+Meissner’s corpuscles are in the upper part of the dermis, in the dermal papillae immediately under the epidermis.
+These corpuscles are small and difficult to identify at this low magnification; however, their location is characteristic.
+Knowing where they are located is a major step in finding Meissner’s corpuscles in a tissue section; they are shown at higher magnification in figure below.
+Pacinian corpuscles are seen in the lower part of the hypodermis.
+These corpuscles are large, slightly oval structures, and even at low magnification, a layered or lamellated pattern can be discerned.
+Pacinian corpuscle, skin, human, H&E ×320.
+At this higher magnification, the concentric layers or lamellae of the Pacinian corpuscle can be seen to be due to flat cells.
+These are fibroblast-like cells, and although not evident within the tissue section, these cells are continuous with the perineurium of the nerve fiber.
+The space between the cellular lamellae contains mostly fluid.
+The neural portion of the Pacinian corpuscle travels longitudinally through the center of the corpuscle.
+In this specimen, the corpuscle has been cross-sectioned; an arrowhead points to the centrally located nerve fiber.
+from one pole of the corpuscle to the other.
+The nerve fiber terminates at the superficial pole of the corpuscle.
+Consequently, as seen here, the nerve fibers and supporting cells are oriented approximately at right angles to the long axis of the corpuscle.
+Meissner's corpuscle, skin, human, H&E ×550.
+seen) and its supporting cells is evident here, as is the fibrous capsule (FC) that surrounds the ending.
+At the even higher magnification of this figure, the close apposition of Meissner’s corpuscle to the undersurface of the epidermis is well demonstrated throughout the entire area of the dermal papilla.
+The flat spiral path of the neuron (not
+
+PLATE 46KEY D, ducts of sweat glands De, dermis Ep, epidermis FC, fibrous capsule Hy, hypodermis MC, Meissner’s corpuscles.
+N, nerve bundles PC, Pacinian corpuscles SG, sweat glands arrowhead, nerve fiber in center of Pacinian corpuscle
+
+Hairs are composed of keratinized cells that develop from hair follicles.
+Hairs are present over almost the entire body, being conspicuously absent only from the sides and palmar surfaces of the hands, from the sides and plantar surfaces of the feet, from the lips, and from the skin around the urogenital orifices.
+Coloration of the hair is due to the content and type of melanin that it contains.
+The skin appendages (adnexa), especially hair follicles and sweat glands, are particularly important in healing of skin wounds.
+They serve as the source of new epithelial cells when there is extensive loss of epidermis, as in deep abrasions and second-degree burns.
+Hair follicle, skin, human, H&E ×300; inset ×440.
+The growing end of a hair follicle consists of an expanded bulb of epithelial cells that is invaginated by a papilla (HP) of connective tissue.
+The epithelial cells surrounding the papilla at the very tip of the follicle are not yet specialized; they constitute the matrix, the region of the hair follicle where cell division occurs.
+As the cells leave the matrix, they form cell layers that will 524 become the shaft of the hair and the inner and outer root sheaths of the hair follicle.
+The cells that will develop into the shaft of the hair are seen just to the right of the expanded bulb.
+They constitute the cortex (C), medulla (M), and cuticle (asterisks) of the hair.
+The cells of the cortex become keratinized.
+This layer will come to constitute most of the hair shaft as a thick cylinder.
+The medulla forms the centrally located axis of the hair shaft; it does not always extend through the entire length of the hair and is absent from some hairs.
+The cuticle consists of overlapping cells that ultimately lose their nuclei and become filled with keratin.
+The cuticle covers the hair shaft like a layer of overlapping shingles.
+The root sheath (RS) has two parts: the outer root sheath, which is continuous with the epidermis of the skin, and the inner root sheath, which extends only as far as the level at which sebaceous glands enter the hair follicle.
+The inner root sheath is further divided into three layers: Henle’s layer, Huxley’s layer, and the cuticle of the inner root sheath.
+These layers are seen in the growing hair follicle and are shown at higher magnification in the inset with numbers 1 to 5: 1, cells of the outer root sheath; 2, Henle’s layer; 3, Huxley’s layer; 4, cuticle of the inner root sheath; and 5, future  cuticle of the hair.
+Many of the cells of the growing hair follicle contain pigment that contributes to the color of the hair.
+Most of this pigment is inside the cell (inset); however, in very dark hair some pigment is also extracellular.
+The connective tissue surrounding the hair follicle forms a distinct layer referred to as the sheath, or dermal sheath (DS), of the hair follicle.
+Nail, skin, human, H&E ×12.
+A nail is a keratinized plate located on the dorsal aspect of the distal phalanges.
+A section through a nail plate is shown here.
+The nail itself (N) is difficult to stain.
+Under the free edge of the nail is a boundary layer, the hyponychium (Hypon), which is continuous with the stratum corneum of the adjacent epidermis.
+The proximal end of the nail is overlapped by skin; here, the junctional region is called the eponychium (Epon) and is also continuous with the stratum corneum of the adjacent epidermis.
+Under the nail is a layer of epithelium, the proximal portion of which is referred to as the nail matrix (NM).
+The cells of the nail matrix function in the growth of the nail.
+Together, the epithelium under the nail and the underlying dermis (D) constitute the nail bed.
+The proximal portion of the nail, covered by the fold of the skin, is the root of the nail (NR).
+The relationship of the nail to other structures in the fingertip is also shown in this figure.
+Also seen to advantage in this section is the stratum lucidum (SL) in the epidermis of the thick skin of the fingertip.
+PLATE 47 KEY B, bone C, cortex D, dermis DS, dermal sheath EP, epiphyseal plate Epon, eponychium HP, dermal papilla of hair follicle Hypon, hyponychium M, medulla N, nail or nail plate NM, nail matrix NR, nail root PC, Pacinian corpuscles RS, root sheath SL, stratum lucidum asterisks, cuticle of hair numbers: 1, external root sheath; 2, Henle’s layer; 3, Huxley’s layer; 4, cuticle of inner root sheath; 5, future cuticle of the hair
+
+Digestive System I: Oral Cavity and Associated Structures
+
+OVERVIEW OF THE DIGESTIVE SYSTEM / 526 ORAL CAVITY / 527 TONGUE / 529 TEETH AND SUPPORTING TISSUES / 534 Enamel / 536 Cementum / 539 Dentin / 539 Dental Pulp and Central Pulp Cavity (Pulp Chamber) / 543 Supporting Tissues of the Teeth / 544 SALIVARY GLANDS / 545 Secretory Gland Acini / 546 Salivary Ducts / 549 Major Salivary Glands / 550 Parotid Gland / 550 Submandibular Gland / 551 Sublingual Gland / 551 Saliva / 551 Folder 16.1 Clinical Correlation: The Genetic Basis of Taste / 533 Folder 16.2 Clinical Correlation: Classification of Permanent (Secondary) and Deciduous (Primary) Dentition / 534 Folder 16.3 Clinical Correlation: Dental Caries / 547 Folder 16.4 Clinical Correlation: Salivary Gland Tumors / 555
+
+The digestive system consists of the alimentary canal and its principal associated organs, namely, the tongue, teeth, salivary glands, pancreas, liver, and gallbladder.
+The lumen of the alimentary canal is physically and functionally external to the body.
+As it passes through the alimentary canal, food is broken down physically and chemically so that the degraded products can be absorbed into the body.
+The various segments of the alimentary canal are morphologically specialized for specific aspects of digestion and absorption.
+After preliminary maceration, moistening, and formation into a bolus by the actions of the structures of the oral cavity and salivary glands, food passes rapidly through the pharynx to the esophagus.
+The keratinized epithelium of the masticatory mucosa resembles that of the skin but lacks a stratum lucidum.
+As in the skin, the depth and number of connective tissue papillae contribute to the relative immobility of the masticatory mucosa, thus protecting it from frictional and shearing stress.
+The epithelium of the vermilion border of the lip (the reddish portion between the moist inner surface and the facial skin) is keratinized.
+The nonkeratinized lining epithelium is thicker than keratinized epithelium.
+It consists of only three layers:  Stratum basale, a single layer of cells resting on the basal lamina  Stratum spinosum, which is several cells thick  Stratum superfciale, the most superficial layer of cells, also referred as the surface layer of the mucosa
+
+The cells of the mucosal epithelium are similar to those of the epidermis of the skin and include keratinocytes, Langerhans’ cells, melanocytes, and Merkel’s cells.
+The parotid gland is located subcutaneously, below and in front of the ear in the space between the ramus of the mandible and the styloid process of the temporal bone.
+The submandibular gland is located under the floor of the mouth, in the submandibular triangle of the neck.
+The sub-lingual gland is located in the floor of the mouth anterior to the submandibular gland.
+The minor salivary glands are located in the submucosa of different parts of the oral cavity.
+They include the lingual, labial, buccal, molar, and palatine glands.
+Each salivary gland arises from the developing oral cavity epithelium.
+Initially, the gland takes the form of a solid cord of cells that enters the mesenchyme.
+The proliferation of epithelial cells eventually produces highly branched epithelial cords with bulbous ends.
+Degeneration of the innermost
+
+FIGURE 16.19 • Odontoblast process of a young odontoblast.
+This electron micrograph shows a process of the odontoblast entering a dentinal tubule.
+The process extends into the predentin and, after passing the mineralization front (arrows), lies within the dentin.
+The collagen fibrils in the predentin are finer than the more mature, coarser fibrils of the mineralization front and beyond.
+34,000.
+FIGURE 16.20 • Schematic diagram of gingiva.
+This schematic diagram of gingiva corresponds to the rectangular area of the orientation diagram.
+The gingival epithelium is attached to the enamel of the tooth.
+Here, the junction between epithelium and connective tissue is smooth.
+Elsewhere, the gingival epithelium is deeply indented by connective tissue papillae, and the junction between the two is irregular.
+Here, the thin keratinized epithelium of face skin changes to the thick parakeratinized epithelium of the oral mucosa.
+At the mucocutaneous junction, the red portion of the lips, is characterized by deep pene-tration of connective tissue papillae into the base of the stratified squamous kera-tinized epithelium.
+ORIENTATION MICROGRAPH: An H&E–stained sagittal section through the upper lip in this low-power orientation photomicrograph to the right (×8) reveals the skin of the face, the red margin of the lip, and the transition to the oral mucosa (OM).
+The marked  rectangles indicate representative areas of each of these sites, shown at higher magnifications in upper, middle and lower rows of figures, on the adjacent plate.
+Note the change in thickness of the epithelium from the exterior or facial portion of the lip (the vertical surface on the right) to the interior surface of the oral cavity (the surface beginning with rectangle marked lower and continuing down the left surface of the lip) in this micrograph.
+lower OM skin middle top
+
+Keratinized epithelium, lip, human, H&E ×120.
+The keratinized epithelium (EP) of the face is relatively thin and has the general features of thin skin found in other sites.
+Associated with it are hair follicles (HF) and sebaceous glands (SGl).
+Red margin, lip, human, H&E ×120.
+The epithelium of the red margin of the lip is much thicker than that of the face.
+The stratum granulosum is still present; thus, the epithelium is keratinized.
+The feature that accounts for the coloration of the red margin is the deep penetration of the connective tissue papillae into the  epithelium (arrowheads).
+Mucocutaneous junction, lip, human, H&E ×120.
+The transition from the keratinized red margin to the fairly thick stratified squamous parakeratinized epithelium of the oral mucosa is evident in this figure.
+Note how the stratum granulosum suddenly ends.
+Mucocutaneous junction, lip, human, H&E ×380.
+Secretory IgA prevents the attachment and invasion of viruses and bacteria into the mucosa by either inhibiting their motility, causing microbial aggregation or masking pathogen adhesion sites on the epithelial surface.
+For example, sIgA binds to a glycoprotein on the viral envelope of HIV virus preventing its attachment, internalization, and subsequent replication in the cell.
+Baltimore: Lippincott Williams & Wilkins, 2008.) skin internal anal sphincter lymphatic nodules anal columns external anal sphincter transverse rectal folds ampulla of rectum mucosal folds rectum anal canal perianal skin colorectal zone anal transitional zone squamous zone anal sinuses
+
+FIGURE 17.31 • Drawing of the rectum and anal canal.
+This transition occurs in the area referred to as the anal transitional zone, which occupies the middle third of the anal canal between the colorectal zone and the squamous zone of the perianal skin.
+(inﬂammation of the appendix).
+It represents a transition between the simple columnar epithelium of the rectal mucosa and the stratified squamous epithelium of the perianal skin.
+The ATZ possesses a stratified columnar epithelium interposed between the simple columnar epithelium and the stratified squamous epithelium, which extends to the cutaneous zone of the anal canal (Fig.
+17.32 and Plate 64, page 626).
+ Squamous zone, which is found in the lower third of the anal canal.
+This zone is lined with stratified squamous epithelium that is continuous with that of the perineal skin.
+In the anal canal, anal glands extend into the submucosa and even into the muscularis externa.
+These branched, straight tubular glands secrete mucus onto the anal surface through ducts lined with stratified columnar epithelium.
+They often lead to the formation of pathologic fistulas (a false opening between the anal canal and the perianal skin).
+Large apocrine glands, the circumanal glands, are found in the skin surrounding the anal orifice.
+In some animals, the
+
+FIGURE 17.32 • Photomicrographs of the anal canal.
+a.
+This photomicrograph shows a longitudinal section through the wall of the anal canal.
+A small portion of the external anal sphincter is seen subcutaneously.
+10.
+b.
+This high magnification of the area indicated by the rectangle in a shows the area of the anal transitional zone.
+Note the abrupt transition between stratified cuboidal and simple columnar epithelium.
+The simple columnar epithelium of anal glands extends into the submucosa.
+KEY BV, blood vessel Cap, cap of lymphatic nodule GC, germinal center Cl, gland L, lumen LN, lymphatic nodule ME, muscularis externa Muc, mucosa S, serosa Subm, submucosa arrows, muscularis mucosae at base of glands
+
+At the anal canal, there is a transition from the simple columnar epithelium of the intestinal mucosa to the keratinized stratified squamous ep-ithelium of the skin.
+Between these two distinctly different epithelia there is a narrow region (anal transitional zone) where the epithelium is first stratified columnar (or stratified cuboidal) and then nonkeratinized stratified squamous.
+The simple columnar epithelium of the upper part of the anal canal contains numerous goblet cells, and as in the mucosa of the colon, this epithelium is continuous with skin in the squamous zone of the anal canal and is examined at higher magnification in bottom right figure.
+Between the two diamonds in the rectangular areas shown is epithelium of the lower part of the anal canal.
+Under the skin on the right is the subcutaneous part of the external anal sphincter muscle (EAS ).
+On the right is the stratified squamous epithelium of skin (StS(k)).
+The keratinized nature of the surface is apparent.
+On the other hand, the stratified squamous epithelium (StS ) below the level of the diamond is not keratinized, and nucleated cells can be seen all the way to the surface.
+Night blindness and multiple skin disorders are related to vitamin A deficiency.
+ vitamin D (cholecalciferol), an important vitamin in calcium and phosphate metabolism.
+Vitamin D is acquired from dietary vitamin D3 and is also produced in the skin during exposure to ultraviolet light by conversion of 7-dehydrocholesterol.
+The chambers are divided into three regions:  Nasal vestibule, which is a dilated space of the nasal cav ity just inside nostrils and lined by skin  Respiratory region, which is the largest part (inferior two-thirds) of the nasal cavities and lined by respiratory mucosa  Olfactory region, which is located at the apex (upper one- third) of each nasal cavity and lined by specialized olfac
+
+Vestibule of the Nasal Cavity
+
+The nasal vestibule forms a part of the external nose and communicates anteriorly with the external environment.
+It is lined with stratified squamous epithelium, a continuation of the skin of the face, and contains a variable number of vibrissae that entrap large particulate matter before it is carried in the air stream to the rest of the cavity.
+Sebaceous glands are also present, and their secretions assist in the entrapment of particulate matter.
+In the human body vitamin D is derived from two sources:  Skin, in which vitamin D3 (cholecalciferol) is rapidly produced by the action of ultraviolet light on the precur-sor 7-dehydrocholesterol.
+The skin is the major source of vitamin D3, especially in regions where food is not supple-mented with vitamin D.
+Typically, 30 minutes to 2 hours of sunlight exposure per day can provide enough vitamin D to fulfill daily body requirements for this vitamin.
+It is lined with pseudostratified columnar epithelium except at its distal end, where it is lined with stratified squamous epithelium continuous with that of the skin of the penis.
+Ducts of the bulbourethral glands (Cowper’s glands) and of the mucus-secreting urethral glands (glands of Littré) empty into the penile urethra.
+Adult hypothyroidism, formerly called myxedema (due to the puffy appearance of the skin) is char-acterized by mental and physical sluggishness.
+The edema that occurs in the severe stages of hypothyroidism is caused by the accumulation of large amounts of hyaluronan in the extracellular matrix of the connective tissue of the dermis.
+TABLE Hormones of the Adrenal Glands 21.9 Hormone Composition Source Major Functions Adrenal cortex Mineralocorticoids (95% of mineralocorticoid activity in aldosterone) Steriod hormones (cholesterol derivatives) Parenchymal cells of the zona glomerulosa Aid in controlling electrolyte homeostasis (act on distal tubule of kidney to increase sodium reabsorption and decrease potassium reabsorp-tion); function in maintaining the osmotic  balance in the urine and in preventing serum acidosis Glucocorticoids (cortico -sterone, and cortisol; 95% of glucocorticoid activity in cortisol) Steriod hormones (cholesterol derivatives) Parenchymal cells of the zona fasciculata (and to a lesser extent of the zona reticularis) Promote normal metabolism, particularly carbohy-drate metabolism (increase rate of amino acid transport to live, promote removal of protein from skeletal muscle and its transport to liver, reduce rate of glucose metabolism by cells and stimulate glycogen synthesis by liver, stimulate mobilization of fats from storage deposits for energy use); provide resistance to stress; suppress inflammatory response and some allergic reactions Gonadocorticoids (dehydroepiandrosterone [DHEA] is a major sex steroid produced in both men and women) Steriod hormones (cholesterol derivatives) Parenchymal cells of the zona reticularis (and to a lesser extent of the zona fasciculata) Induce weak masculinizing effect; at normal serum levels usually their function is insignificant Adrenal medulla Norepinephrine and epinephrine (in human, 80% epinephrine) Catecholamines (amino acid derivatives) Chromaffin cells Sympathomimetic (produce effects similar to those induced by the sympathetic division of the autonomic nervous system)a; increase heart rate, increase blood pressure, reduce blood flow to viscera and skin; stimulate conversion of glycogen to glucose; increase sweating; induce dilation of bronchioles; increase rate of respiration; decrease digestion; decrease enzyme production by digestive system glands; decrease urine production a The catecholamines influence the activity of glandular epithelium, cardiac muscle, and smooth muscle located in the walls of blood vessels and viscera.
+The  release of catecholamines also causes an increase in blood pressure, dilation of the coronary blood vessels, vasodilation of vessels supplying skeletal muscle, vasoconstriction of vessels conveying blood to the skin and gut, an increase in heart rate and output, and an increase in the rate and depth of breathing.
+Peripheral testosterone levels have the following effects:  Differentiation of the central nervous system (CNS) and the genital apparatus and genital excurrent duct system  Growth and maintenance of secondary sexual charac-teristics (such as the beard, male distribution of pubic hair, and low-pitched voice)  Growth and maintenance of the accessory sex glands (seminal vesicles and prostate and bulbourethral glands), genital excurrent duct system, and the external genitalia (mainly byproducts of testosterone conversion to DHT)  Anabolic and general metabolic processes, including skeletal growth, skeletal muscle growth, distribution of subcutaneous fat, and kidney function  Behavior, including libido The steroidogenic and spermatogenic activities of the testis are regulated by hormonal interaction among the hy-pothalamus, anterior lobe of the pituitary gland, and gonadal cells (i.e., Sertoli, spermatogenic, and Leydig cells).
+The skin of the penis is thin and loosely attached to the underlying loose connective tissue except at the glans penis, where it is very thin and tightly attached.
+The skin of the glans is so thin that blood within its large, muscular anastomosing veins that drain the corpus spongiosum may give it a bluish color.
+There is no adipose tissue in the subcutaneous tissue.
+In uncircumcised males, the glans is covered with a fold of skin, the prepuce, which resembles a mucous membrane on its inner aspect.
+Numerous sebaceous glands are present in the skin of the penis just proximal to the glans.
+The penis is innervated by somatic, sympathetic, and parasympathetic nerves.
+Mature preovulatory oocytes are collected from the Graafian follicles by either laparoscopic or ultrasound-guided percutaneous aspiration or transvaginal aspiration.
+Before insemination, the oocytes are preincubated in a specialized medium with serum complements for a time determined by their stage of maturity.
+The collected semen is placed in a special medium.
+The oocytes are then added to the medium containing the col-lected semen for fertilization.
+Twelve to 16 hours later, the oocytes are examined with the differential interference con-trast microscope to determine the presence of female and male pronuclei, the indication of successful fertilization (Fig.
+F23.2.1a).
+At this stage, the fertilized oocyte may be frozen for future IVF transfers.
+Generally, 80% of mature oocytes cultured in vitro are fertilized.
+At this point, the embryo is transferred to a special growth medium for 24 to 48 hours, where it is allowed to grow to the stage of four to six cells (Fig.
+F23.2.1b).
+Therefore, ovarian pain is referred over the cutaneous distribution of these spinal nerves.
+At ovulation, about 45% of women experience midcycle pain (“mittelschmerz”).
+ The mons pubis is the rounded prominence over the pubic symphysis formed by subcutaneous adipose tissue.
+ The labia majora are two large longitudinal folds of skin, homologous to the skin of the scrotum, that extend from the mons pubis and form the lateral boundaries of the urogenital cleft.
+They contain a thin layer of smooth muscle that resembles the dartos muscle of the scrotum and a large amount of subcutaneous adipose tissue.
+The outer surface, like that of the mons pubis, is covered with pubic hair.
+The inner surface is smooth and devoid of hair.
+Sebaceous and sweat glands are present on both surfaces (Fig.
+23.29).
+ The labia minora are paired, hairless folds of skin that border the vestibule and are homologous to the skin of the
+
+The examination of Pap smears is a valuable diagnostic tool in evaluating the vaginal and cervical mucosae (Fig.
+F23.5.1).
+The superficial epithelial cells are scraped from the mucosa, spread on a glass slide, fixed, and then stained with the Papanicolaou stain (a combination of hematoxylin, orange G, and eosin azure).
+An alkaline environment can favor the growth of infectious agents such as Staphylococci, Corynebacterium vaginale, Trichomonas vaginalis, and Candida albicans, causing an abnormal increase in vaginal transexudates and inflammation of the vaginal mucosa and vulvar skin known as vulvovaginitis.
+The skin over the glans is very thin, forms the prepuce of the clitoris, and contains numerous sensory nerve endings.
+ Vestibule.
+The vestibule is lined with stratified squamous epithelium.
+Note the continuity of the duct epithelium with the epithelium of the skin and the sebaceous gland epithelium.
+Numerous sensory nerve endings are present in the external genitalia:  Meissner’s corpuscles are particularly abundant in the skin over the mons pubis and labia majora.
+ Pacinian corpuscles are distributed in the deeper layers of the connective tissue and are found in the labia majora and in association with the erectile tissue.
+The sensory impulses from these nerve endings play an important role in the physiologic response during sexual arousal.
+ Free nerve endings are present in large numbers and are equally distributed in the skin of the external genitalia.
+The tubuloalveolar mammary glands, derived from modified sweat glands in the epidermis, lie in the subcutaneous tissue.
+Some of the fibrous bands, called suspensory or Cooper’s ligaments, connect with the dermis.
+Abundant adipose tissue is present in the dense connective tissue of the interlobular spaces.
+Each gland ends in a lactiferous duct that opens through a constricted orifice into the nipple.
+The epidermis of the adult nipple and areola is highly pigmented and somewhat wrinkled and has long dermal papillae invading into its deep surface (Fig.
+23.31).
+It is covered by keratinized stratified squamous epithelium.
+The pigmentation of the nipple increases at puberty, and the nipple becomes more prominent.
+During pregnancy, the areola becomes larger and the degree of pigmentation increases further.
+It is believed that Montgomery glands produce a lubricating and protective secretion that changes the skin’s pH and discourages  microbial growth.
+Numerous sensory nerve endings are present in the nipple; the areola contains fewer sensory nerve endings.
+As it approaches the tip of the nipple, it changes to a stratified squamous epithelium and becomes continuous with the epidermis.
+175.
+c.
+A higher magnification of the sebaceous gland from the rectangle in a.
+Note how the glandular epithelium is continuous with the epidermis (arrows), and the sebum is being secreted onto the epidermal surface.
+90.
+d.
+In difficult cases, ancillary techniques regions of men and women, targeting the stratified squa-such as in situ hybridization can help to confirm the diagnosis mous epithelium of the perineal skin or mucous mem-(Fig.
+F23.6.1).
+Recently, two vaccines (Cervarix and Garbranes.
+Most women will be infected by HPV in their dasil) have become available to protect women against the lifetime, but only a small percentage (5%–10%) will de-types of HPV that cause most cervical cancers.
+The nerves that supply the breast are anterior and lateral cutaneous branches from the second to sixth intercostal nerves.
+B, basal layer of vaginal epithelium BV, blood vessels CT, connective tissue Ep, epithelium L, lymphocytes LV, lymphatic vessel SMC, smooth muscle, cross section SML, smooth muscle, longitudinal section V, vein Va, valve in lymphatic vessel arrows, connective tissue islands in epithelium KEY
+
+The mammary glands are branched tubuloalveolar glands that develop from epidermis and come to lie in the subcutaneous tissue (superficial fascia).
+They begin to develop at puberty in the female but do not reach a fully functional state until after pregnancy.
+The glands also develop in the male at puberty; the development is limited, however, and the glands usually remain in a stabilized state.
+At birth, the iris is light blue in fair-skinned people because pigment is usually not present.
+Like other stratified epithelium, such as that of the skin, the cells proliferate from a basal layer and become squamous at the surface.
+The basal cells are low columnar with round, ovoid nuclei; the surface cells acquire a squamous or discoid shape, and their nuclei are flattened and pyknotic (see Fig.
+24.4b).
+Unlike the epidermis, which is also exposed to UV light, melanin is not present as a defense mechanism in corneal epithelium.
+The skin of the eyelids is loose and elastic to accommodate their movement.
+In addition to eccrine sweat glands, which discharge their secretions directly onto the skin, the eyelid contains four other major types of glands (see Fig.
+This schematic drawing of the eyelid shows the skin, associated skin appendages, muscles, tendons, connective tissue, and conjunctiva.
+Photomicrograph of a sagittal section of the eyelid stained with picric acid for better visualization of epithelial components of the skin and the numerous glands.
+In this preparation, muscle tissue (i.e., orbicularis oculi muscle) stains yellow, and the epithelial cells of skin, conjunctiva, and glandular epithelium are green.
+Thin skin with hair follicles, sweat glands, and sebaceous glands cover the auricle.
+The lateral part of the canal is lined by skin that contains hair follicles, sebaceous glands, and ceruminous glands but no eccrine sweat glands.
+The coiled tubular ceruminous glands closely resemble the apocrine glands found in the axillary  region.
+The cerumen lubricates the skin and coats the meatal hairs to impede the entry of foreign particles into the ear.
+The medial part of the canal located within the temporal bone has thinner skin and fewer hairs and glands.
+The layers of the tympanic membrane from outside to inside are  The skin of the external acoustic meatus  A core of radially and circularly arranged collagen fibers  The mucous membrane of the middle ear
+
+Sound waves cause the tympanic membrane to vibrate, and these vibrations are transmitted through the ossicular chain of three small bones that link the external ear to the internal ear.
+The cochlear  implant is an electronic device consisting of an external microphone, amplifier, and speech processor linked to a  receiver implanted under the skin of the mastoid region.

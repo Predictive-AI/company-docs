@@ -1,0 +1,1858 @@
+For example, enzymes and polypeptide hormones direct and regulate metabolism in the body, whereas contractile proteins in muscle permit movement.
+In bone, the protein collagen forms a framework for the deposition of calcium phosphate crystals, acting like the steel cables in reinforced concrete.
+SECONDARY STRUCTURE
+
+The polypeptide backbone does not assume a random three-dimensional structure but, instead, generally forms regular arrangements of amino acids that are located near each other in the linear sequence.
+These arrangements are termed the secondary structure of the polypeptide.
+The α-helix, β-sheet, and βbend (or, β-turn) are examples of secondary structures commonly encountered in proteins.
+Each is stabilized by hydrogen bonds between atoms of the peptide backbone.
+[Note: The collagen α-chain helix, another example of secondary structure, is discussed on p.
+45.]
+
+A.
+α-Helix
+
+Several different polypeptide helices are found in nature, but the α-helix is the most common.
+It is a rigid, right-handed spiral structure, consisting of a tightly packed, coiled polypeptide backbone core, with the side chains of the component L-amino acids extending outward from the central axis to avoid interfering sterically with each other (Fig.
+2.6).
+A very diverse group of proteins contains α-helices.
+26) found in muscles.
+1.
+Hydrogen bonds: An α-helix is stabilized by extensive hydrogen bonding between the peptide bond carbonyl oxygens and amide hydrogens that are part of the polypeptide backbone (see Fig.
+2.6).
+The hydrogen bonds extend up and are parallel to the spiral from the carbonyl oxygen of one peptide bond to the –NH group of a peptide linkage four residues ahead in the polypeptide.
+This insures that all but the first and last peptide bond components are linked to each other through intrachain hydrogen bonds.
+Hydrogen bonds are individually weak, but they collectively serve to stabilize the helix.
+2.
+Amino acids per turn: Each turn of an α-helix contains 3.6 amino acids.
+Thus, amino acids spaced three or four residues apart in the primary sequence are spatially close together when folded in the α-helix.
+3.
+Amino acids that disrupt an α-helix: The R group of an amino acid determines its propensity to be in an α-helix.
+Proline disrupts an α-helix because its rigid secondary amino group is not geometrically compatible with the right-handed spiral of the α-helix.
+Instead, it inserts a kink in the chain, which interferes with the smooth, helical structure.
+Glycine is also a “helix breaker” because its R group (a hydrogen) confers high flexibility.
+Additionally, amino acids with charged or bulky R groups (such as glutamate and tryptophan, respectively) and those with a branch at the β-carbon, the first carbon in the R group (for example, valine), have low α-helix propensity.
+B.
+β-Sheet
+
+The β-sheet is another form of secondary structure in which all of the peptide bond components are involved in hydrogen bonding (Fig.
+2.7A).
+[Note: β-sheets are not flat and have a right-handed curl (twist) when viewed along the polypeptide backbone.] 2.
+Comparing α-helices and β-sheets: In β-sheets, the β-strands are almost fully extended and the hydrogen bonds between the strands are perpendicular to the polypeptide backbone (see Fig.
+2.7A).
+In contrast, in α-helices, the polypeptide is coiled and the hydrogen bonds are parallel to the backbone (see Fig.
+2.6).
+The orientation of the R groups of the amino acid residues in both the αhelix and the β-sheet can result in formation of polar and nonpolar sides in these secondary structures, thereby making them amphipathic.
+C.
+β-Bends (reverse turns, β-turns) β-Bends reverse the direction of a polypeptide chain, helping it form a compact, globular shape.
+They are usually found on the surface of protein molecules and often include charged residues.
+[Note: β-Bends were given this name because they often connect successive strands of antiparallel βsheets.] β-Bends are generally composed of four amino acids, one of which may be proline, the amino acid that causes a kink in the polypeptide chain.
+Glycine, the amino acid with the smallest R group, is also frequently found in β-bends.
+β-Bends are stabilized by the formation of hydrogen bonds between the first and last residues in the bend.
+D.
+Nonrepetitive secondary structure
+
+Approximately one half of an average globular protein is organized into repetitive structures, such as the α-helix and β-sheet.
+The remainder of the polypeptide chain is described as having a loop or coil conformation.
+These nonrepetitive secondary structures are not random but rather simply have a less regular structure than those described above.
+[Note: The term “random coil” refers to the disordered structure obtained when proteins are denatured (see p.
+20).]
+
+E.
+Supersecondary structures (motifs)
+
+Globular proteins are constructed by combining secondary structural elements (that is, α-helices, β-sheets, and coils), producing specific geometric patterns, or motifs.
+These form primarily the core (interior) region of the molecule.
+They are connected by loop regions (for example, β-bends) at the surface of the protein.
+Supersecondary structures are usually produced by the close packing of side chains from adjacent secondary structural elements.
+For example, α-helices and β-sheets that are adjacent in the amino acid sequence are also usually (but not always) adjacent in the final, folded protein.
+Some of the more common motifs are illustrated in Figure 2.8.
+Motifs may be associated with particular functions.
+Proteins that bind to DNA contain a limited number of motifs.
+The helix–loop–helix motif is an example found in a number of proteins that function as transcription factors (see p.
+438).
+IV.
+TERTIARY STRUCTURE
+
+The primary structure of a polypeptide chain determines its tertiary structure.
+“Tertiary” refers both to the folding of domains (the basic units of structure and function; see A.
+below) and to the final arrangement of domains in the polypeptide.
+The tertiary structure of globular proteins in aqueous solution is compact, with a high density (close packing) of the atoms in the core of the molecule.
+Hydrophobic side chains are buried in the interior, whereas hydrophilic groups are generally found on the surface of the molecule.
+A.
+Domains
+
+Domains are the fundamental functional and three-dimensional structural units of polypeptides.
+Polypeptide chains that are >200 amino acids in length generally consist of two or more domains.
+The core of a domain is built from combinations of supersecondary structural elements (motifs).
+Folding of the peptide chain within a domain usually occurs independently of folding in other domains.
+Therefore, each domain has the characteristics of a small, compact globular protein that is structurally independent of the other domains in the polypeptide chain.
+B.
+Stabilizing interactions
+
+The unique three-dimensional structure of each polypeptide is determined by its amino acid sequence.
+Interactions between the amino acid side chains guide the folding of the polypeptide to form a compact structure.
+The following four types of interactions cooperate in stabilizing the tertiary structures of globular proteins.
+1.
+Disulfide bonds: A disulfide bond (–S–S–) is a covalent linkage formed from the sulfhydryl group (−SH) of each of two cysteine residues to produce a cystine residue (Fig.
+2.9).
+The two cysteines may be separated from each other by many amino acids in the primary sequence of a polypeptide or may even be located on two different polypeptides.
+The folding of the polypeptide(s) brings the cysteine residues into proximity and permits covalent bonding of their side chains.
+A disulfide bond contributes to the stability of the three-dimensional shape of the protein molecule and prevents it from becoming denatured in the extracellular environment.
+For example, many disulfide bonds are found in proteins such as immunoglobulins that are secreted by cells.
+[Note: Protein disulfide isomerase breaks and reforms disulfide bonds during folding.] 2.
+Hydrophobic interactions: Amino acids with nonpolar side chains tend to be located in the interior of the polypeptide molecule, where they associate with other hydrophobic amino acids (Fig.
+2.10).
+In contrast, amino acids with polar or charged side chains tend to be located on the surface of the molecule in contact with the polar solvent.
+[Note: Recall that proteins located in nonpolar (lipid) environments, such as a membrane, exhibit the reverse arrangement (see Fig.
+1.4, p.
+4).] In each case, a segregation of R groups occurs that is energetically most favorable.
+3.
+Hydrogen bonds: Amino acid side chains containing oxygen-or nitrogen-bound hydrogen, such as in the alcohol groups of serine and threonine, can form hydrogen bonds with electron-rich atoms, such as the oxygen of a carboxyl group or carbonyl group of a peptide bond (Fig.
+2.11; see also Fig.
+1.6, p.
+4).
+Formation of hydrogen bonds between polar groups on the surface of proteins and the aqueous solvent enhances the solubility of the protein.
+4.
+Ionic interactions: Negatively charged groups, such as the carboxylate group (−COO−) in the side chain of aspartate or glutamate, can interact with positively charged groups such as the amino group (−NH3+) in the side chain of lysine (see Fig.
+2.11).
+C.
+Myoglobin structure and function
+
+Myoglobin, a hemeprotein present in heart and skeletal muscle, functions both as an oxygen reservoir and as an oxygen carrier that increases the rate of oxygen transport within the muscle cell.
+[Note: Surprisingly, mouse myoglobin double knockouts (see p.
+502) have an apparently normal phenotype.] Myoglobin consists of a single polypeptide chain that is structurally similar to the individual polypeptide chains of the tetrameric hemoglobin molecule.
+This homology makes myoglobin a useful model for interpreting some of the more complex properties of hemoglobin.
+1.
+α-Helical content: Myoglobin is a compact molecule, with ~80% of its polypeptide chain folded into eight stretches of α-helix.
+These α-helical regions, labeled A to H in Figure 3.2A, are terminated either by the presence of proline, whose five-membered ring cannot be accommodated in an α-helix (see p.
+16) or by β-bends and loops stabilized by hydrogen bonds and ionic bonds (see p.
+19).
+[Note: Ionic bonds are also termed electrostatic interactions or salt bridges.] 2.
+Location of polar and nonpolar amino acid residues: The interior of the globular myoglobin molecule is composed almost entirely of nonpolar amino acids.
+They are packed closely together, forming a structure stabilized by hydrophobic interactions between these clustered residues (see p.
+19).
+In contrast, polar amino acids are located almost exclusively on the surface, where they can form hydrogen bonds, both with each other and with water.
+3.
+Binding of the heme group: The heme group of the myoglobin molecule sits in a crevice, which is lined with nonpolar amino acids.
+Notable exceptions are two histidine residues (see Fig.
+3.2B).
+One, the proximal histidine (F8), binds directly to the Fe2+ of heme.
+The second, or distal histidine (E7), does not directly interact with the heme group but helps stabilize the binding of O2 to Fe2+ .
+Thus, the protein, or globin, portion of myoglobin creates a special microenvironment for the heme that permits the reversible binding of one oxygen molecule (oxygenation).
+The simultaneous loss of electrons by Fe2+ (oxidation to the ferric [Fe3+] form) occurs only rarely.
+C.
+[Note: Myoglobin is designed to bind O2 released by hemoglobin at the low pO2 found in muscle.
+Myoglobin, in turn, releases O2 within the muscle cell in response to oxygen demand.] b.
+Hemoglobin: The oxygen-dissociation curve for hemoglobin is sigmoidal in shape (see Fig.
+3.6), indicating that the subunits cooperate in binding O2.
+Cooperative binding of O2 by the four subunits of hemoglobin means that the binding of an oxygen molecule at one subunit increases the oxygen affinity of the remaining subunits in the same hemoglobin tetramer (Fig.
+3.7).
+HbA synthesis starts in the bone marrow at about the eighth month of pregnancy and gradually replaces HbF.
+Figure 3.15 shows the relative production of each type of hemoglobin chain during fetal and postnatal life.
+[Note: HbF represents <2% of the hemoglobin in most adults and is concentrated in RBC known as F cells.] b.
+2,3-BPG binding to HbF: Under physiologic conditions, HbF has a higher oxygen affinity than does HbA as a result of HbF only weakly binding 2,3-BPG.
+[Note: The γ-globin chains of HbF lack some of the positively charged amino acids that are responsible for binding 2,3BPG in the β-globin chains.] Because 2,3-BPG serves to reduce the oxygen affinity of hemoglobin, the weaker interaction between 2,3BPG and HbF results in a higher oxygen affinity for HbF relative to HbA.
+In contrast, if both HbA and HbF are stripped of their 2,3-BPG, they then have a similar oxygen affinity.
+The higher oxygen affinity of HbF facilitates the transfer of O2 from the maternal circulation across the placenta to the RBC of the fetus.
+2.
+[Note: The lifetime of a RBC in sickle cell anemia is <20 days, compared with 120 days for normal RBC, hence, the anemia.] Other symptoms include acute chest syndrome, stroke, splenic and renal dysfunction, and bone changes due to marrow hyperplasia.
+Life expectancy is reduced.
+Heterozygotes, representing 1 in 12 African Americans, have one normal and one sickle cell gene.
+Skeletal changes as a result of extramedullary hematopoiesis also are seen.
+For example, the release of O2 from Hb is enhanced when the pH is lowered or the pCO2 is increased (the Bohr effect), such as in exercising muscle, and the oxygen-dissociation curve of Hb is shifted to the right.
+Collagen of bone occurs as fibers arranged at an angle to each other so as to resist mechanical shear from any direction.
+A.
+Types
+
+The collagen superfamily of proteins includes >25 collagen types as well as additional proteins that have collagen-like domains.
+The three polypeptide α chains are held together by interchain hydrogen bonds.
+Variations in the amino acid sequence of the α chains result in structural components that are about the same size (~1,000 amino acids long) but with slightly different properties.
+These α chains are combined to form the various types of collagen found in the tissues.
+For example, the most common collagen, type I, contains two chains called α1 and one chain called α2 (α12α2), whereas type II collagen contains three α1 chains (α13).
+The collagens can be organized into three groups, based on their location and functions in the body (Fig.
+4.2).
+1.
+Fibril-forming collagens: Types I, II, and III are the fibrillar collagens and have the rope-like structure described above for a typical collagen molecule.
+Biosynthesis
+
+The polypeptide precursors of the collagen molecule are synthesized in fibroblasts (or in the related osteoblasts of bone and chondroblasts of cartilage).
+They are enzymically modified and form the triple helix, which gets secreted into the ECM.
+After additional enzymic modification, the mature extracellular collagen fibrils aggregate and become cross-linked to form collagen fibers.
+1.
+Pro-α chain formation: Collagen is one of many proteins that normally function outside of cells.
+Like most proteins produced for export, the newly synthesized polypeptide precursors of α chains (prepro-α chains) contain a special amino acid sequence at their amino (N)-terminal ends.
+This sequence acts as a signal that, in the absence of additional signals, targets the polypeptide being synthesized for secretion from the cell.
+The signal sequence facilitates the binding of ribosomes to the rough endoplasmic reticulum (RER) and directs the passage of the prepro-α chain into the lumen of the RER.
+The signal sequence is rapidly cleaved in the lumen to yield a precursor of collagen called a pro-α chain (see Fig.
+4.7).
+2.
+Hydroxylation: The pro-α chains are processed by a number of enzymic steps within the lumen of the RER while the polypeptides are still being synthesized (see Fig.
+4.7).
+Proline and lysine residues found in the Y-position of the –Gly–X–Y– sequence can be hydroxylated to form hydroxyproline and hydroxylysine residues.
+These hydroxylation reactions require molecular oxygen, ferrous iron (Fe2+), and the reducing agent vitamin C (ascorbic acid, see p.
+381), without which the hydroxylating enzymes, prolyl hydroxylase and lysyl hydroxylase, are unable to function (see Fig.
+4.6).
+In the case of ascorbic acid deficiency (and, therefore, a lack of proline and lysine hydroxylation), interchain H-bond formation is impaired, as is formation of a stable triple helix.
+Additionally, collagen fibrils cannot be cross-linked (see 7.
+below), greatly decreasing the tensile strength of the assembled fiber.
+The resulting deficiency disease is known as scurvy.
+Osteogenesis imperfecta: This syndrome, known as “brittle bone disease,” is a genetic disorder of bone fragility characterized by bones that fracture easily, with minor or no trauma (Fig.
+4.11).
+Over 80% of cases of osteogenesis imperfecta (OI) are caused by dominant mutations to the genes that encode the α1 or α2 chains in type I collagen.
+The most common mutations cause the replacement of glycine (in –Gly–X–Y–) by amino acids with bulky side chains.
+The resultant structurally abnormal α chains prevent the formation of the required triple-helical conformation.
+Phenotypic severity ranges from mild to lethal.
+Type I OI, the most common form, is characterized by mild bone fragility, hearing loss, and blue sclerae.
+Elastic fibers composed of elastin and glycoprotein microfibrils are found in the lungs, the walls of large arteries, and elastic ligaments.
+They can be stretched to several times their normal length but recoil to their original shape when the stretching force is relaxed.
+A.
+Structure
+
+Elastin is an insoluble protein polymer generated from a precursor, tropoelastin, which is a soluble polypeptide composed of ~700 amino acids that are primarily small and nonpolar (for example, glycine, alanine, and valine).
+Elastin is also rich in proline and lysine but contains scant hydroxyproline and hydroxylysine.
+Tropoelastin is secreted by the cell into the ECM.
+There, it interacts with specific glycoprotein microfibrils, such as fibrillin, which function as a scaffold onto which tropoelastin is deposited.
+Some of the lysyl side chains of the tropoelastin polypeptides are oxidatively deaminated by lysyl oxidase, forming allysine residues.
+Three of the allysyl side chains plus one unaltered lysyl side chain from the same or neighboring polypeptides form a desmosine cross-link (Fig.
+4.12).
+This produces elastin, an extensively interconnected, rubbery network that can stretch and bend in any direction when stressed, giving connective tissue elasticity (Fig.
+4.13).
+Diseases of fibrillar collagen synthesis affect bones, joints, skin, and blood vessels.
+Imaging reveals a fracture of a bowed femur, secondary to minor trauma, and thin bones (see x-ray at right).
+Blue sclerae are also noted.
+At age 1 month, the infant had multiple fractures in various states of healing (right clavicle, right humerus, and right radius).
+A careful family history has ruled out nonaccidental trauma (child abuse) as a cause of the bone fractures.
+Which pairing of a defective (or deficient) molecule and the resulting pathology best fits this clinical description?
+A.
+Elastin and emphysema
+
+B.
+Fibrillin and Marfan disease
+
+C.
+Type I collagen and osteogenesis imperfecta
+
+D.
+Type V collagen and Ehlers-Danlos syndrome
+
+E.
+Vitamin C and scurvy
+
+Correct answer = C.
+The child most likely has osteogenesis imperfecta.
+Most cases arise from a defect in the genes encoding type I collagen.
+Bones in affected patients are thin, osteoporotic, often bowed, and extremely prone to fracture.
+The activities of many of these enzymes are routinely determined for diagnostic purposes in diseases of the heart, liver, skeletal muscle, and other tissues.
+[Note: Virtually all CK in the brain is the BB isoform, whereas it is MM in skeletal muscle.
+In cardiac muscle, about one third is MB with the rest as MM.] 2.
+Myocardial muscle is the only tissue that contains >5% of the total CK activity as the CK2 (MB) isoenzyme.
+Troponins T (TnT) and I (TnI) are regulatory proteins involved in muscle contractility.
+Tissues with the greatest ATP requirement (for example, the central nervous system, skeletal and heart muscle, and the liver) are most affected by defects in oxidative phosphorylation.
+GLUT-1 is abundant in RBC and the blood–brain barrier but is low in adult muscle, whereas GLUT-4 is abundant in muscle and adipose tissue.
+Skeletal PFK-2 is not covalently regulated.
+[Note: Fructose 2,6-bisphosphate is an inhibitor of fructose 1,6-bisphosphatase, an enzyme of gluconeogenesis (see p.
+121).
+The reciprocal actions of fructose 2,6-bisphosphate on glycolysis (activation) and gluconeogenesis (inhibition) insure that both pathways are not fully active at the same time, preventing a futile cycle of glucose oxidation to pyruvate followed by glucose resynthesis from pyruvate.] a.
+Lactate formation in muscle: In exercising skeletal muscle, NADH production (by glyceraldehyde 3-phosphate dehydrogenase and by the three NAD+-linked dehydrogenases of the TCA cycle, see p.
+113) exceeds the oxidative capacity of the ETC.
+This results in an elevated NADH/NAD+ ratio, favoring reduction of pyruvate to lactate by LDH.
+Therefore, during intense exercise, lactate accumulates in muscle, causing a drop in the intracellular pH, potentially resulting in cramps.
+For example, in the liver and heart, this ratio is lower than in exercising muscle.
+Heart muscle exclusively oxidizes lactate to carbon dioxide and water via the TCA cycle.
+3.
+Oxidative decarboxylation to acetyl CoA
+
+Oxidative decarboxylation of pyruvate by the PDHC is an important pathway in tissues with a high oxidative capacity such as cardiac muscle (Fig.
+8.24).
+PDHC irreversibly converts pyruvate, the end product of aerobic glycolysis, into acetyl CoA, a TCA cycle substrate (see p.
+109) and the carbon source for fatty acid synthesis (see p.
+183).
+B.
+Carboxylation to oxaloacetate
+
+Carboxylation of pyruvate to oxaloacetate by pyruvate carboxylase is a biotin-dependent reaction (see Fig.
+8.24).
+This irreversible reaction is important because it replenishes the TCA cycle intermediate and provides substrate for gluconeogenesis (see p.
+118).
+C.
+Reduction to ethanol (microorganisms)
+
+The reduction of pyruvate to ethanol occurs by the two reactions summarized in Figure 8.24.
+The decarboxylation of pyruvate to acetaldehyde by thiamine-requiring pyruvate decarboxylase occurs in yeast and certain other microorganisms but not in humans.
+VIII.
+CHAPTER SUMMARY
+
+Most pathways can be classified as either catabolic (degrade complex molecules to a few simple products with ATP production) or anabolic (synthesize complex end products from simple precursors with ATP hydrolysis).
+The rate of a metabolic pathway can respond to regulatory signals such as intracellular allosteric activators or inhibitors.
+Intercellular signaling provides for the integration of metabolism.
+GLUT-1 is abundant in RBC and the brain, GLUT-4 (which is insulin dependent) in muscle and adipose tissue, and GLUT-2 in the liver, kidneys, and pancreatic β cells.
+The oxidation of glucose to pyruvate (glycolysis, see Fig.
+8.25) occurs through an energy-investment phase in which phosphorylated intermediates are synthesized at the expense of ATP and an energy-generation phase in which ATP is produced by substrate-level phosphorylation.
+This occurs in cells such as RBC that lack mitochondria and in tissues such as exercising muscle, where production of NADH exceeds the oxidative capacity of the respiratory chain.
+Compared with the resting state, vigorously contracting skeletal muscle shows:
+
+A.
+decreased AMP/ATP ratio.
+B.
+decreased levels of fructose 2,6-bisphosphate.
+C.
+decreased NADH/NAD+ ratio.
+D.
+increased oxygen availability.
+E.
+increased reduction of pyruvate to lactate.
+Correct answer = E.
+Vigorously contracting skeletal muscle shows an increase in the reduction of pyruvate to lactate compared with resting muscle.
+The levels of reduced nicotinamide adenine dinucleotide (NADH) increase and exceed the oxidative capacity of the electron transport chain.
+Consequently, the levels of adenosine monophosphate (AMP) increase.
+The concentration of fructose 2,6-bisphosphate is not a key regulatory factor in skeletal muscle.
+.4.
+Glucose uptake by:
+
+A.
+Glucose uptake in the liver, brain, muscle, and adipose tissue is down a concentration gradient, and the diffusion is facilitated by tissue-specific glucose transporters (GLUT).
+In adipose and muscle tissues, insulin is required for glucose uptake.
+Moving glucose against a concentration gradient requires energy and is seen with the sodium-dependent glucose cotransporter 1 (SGLT1) of intestinal mucosal cells.
+.5.
+This is particularly important in skeletal muscle, where Ca2+ release during contraction stimulates the PDHC and, thus, energy production.
+[Note: Although covalent regulation by the kinase and phosphatase is primary, the PDHC is also subject to product (NADH and acetyl CoA) inhibition.] 4.
+Symptoms are variable and include neurodegeneration, muscle spasticity, and, in the neonatal-onset form, early death.
+The gene for the α subunit is X linked, and because both males and females may be affected, the deficiency is classified as X-linked dominant.
+Although there is no proven treatment for PDHC deficiency, dietary restriction of carbohydrate and supplementation with thiamine may reduce symptoms in select patients.
+OVERVIEW
+
+Some tissues, such as the brain, red blood cells (RBC), kidney medulla, lens and cornea of the eye, testes, and exercising muscle, require a continuous supply of glucose as a metabolic fuel.
+Lactate
+
+Lactate from anaerobic glycolysis is released into the blood by exercising skeletal muscle and by cells that lack mitochondria such as RBC.
+Muscle cells also contain PC but use the OAA product only for the replenishment (anaplerotic) purpose and do not synthesize glucose.
+[Note: Pyruvate carrier protein moves pyruvate from the cytosol into mitochondria.]
+
+PC is one of several carboxylases that require biotin.
+Others include acetyl CoA carboxylase (p.
+183), propionyl CoA carboxylase (p.
+194), and methylcrotonyl CoA carboxylase (p.
+266).
+2.
+Allosteric regulation: PC is allosterically activated by acetyl CoA.
+Elevated levels of acetyl CoA in mitochondria signal a metabolic state in which increased synthesis of OAA is required.
+Decreased insulin levels favor mobilization of amino acids from muscle protein to provide the carbon skeletons for gluconeogenesis.
+The ATP and NADH coenzymes required for gluconeogenesis are primarily provided by FA oxidation.
+C.
+CHAPTER SUMMARY
+
+Gluconeogenic precursors include glycerol released during triacylglycerol hydrolysis in adipose tissue, lactate released by cells that lack mitochondria and by exercising skeletal muscle, and α-keto acids (for example, αketoglutarate and pyruvate) derived from glucogenic amino acid metabolism (Fig.
+10.10).
+It occurs in the cytosol of muscle cells.
+E.
+It uses carbon skeletons provided by fatty acid degradation.
+Correct answer = B.
+Glucose is also essential as an energy source for exercising muscle, where it is the substrate for anaerobic glycolysis.
+Similarly, muscle glycogen is extensively degraded in exercising muscle to provide that tissue with an important energy source.
+When glycogen stores are depleted, specific tissues synthesize glucose de novo, using glycerol, lactate, pyruvate, and amino acids as carbon sources for gluconeogenesis (see Chapter 10).
+Figure 11.1 shows the reactions of glycogen synthesis and degradation as part of the essential pathways of energy metabolism.
+II.
+STRUCTURE AND FUNCTION
+
+The main stores of glycogen are found in skeletal muscle and liver, although most other cells store small amounts of glycogen for their own use.
+The function of muscle glycogen is to serve as a fuel reserve for the synthesis of ATP during muscle contraction.
+Amounts in liver and muscle
+
+Approximately 400 g of glycogen make up 1%–2% of the fresh weight of resting muscle, and ~100 g of glycogen make up to 10% of the fresh weight of a well-fed adult liver.
+11.8), the amount of glycogen in the liver and/or muscle can be significantly higher.
+[Note: In the body, muscle mass is greater than liver mass.
+Consequently, most of the body’s glycogen is found in skeletal muscle.]
+
+B.
+Structure
+
+Glycogen is a branched-chain polysaccharide made exclusively from α-Dglucose.
+The primary glycosidic bond is an α(1→4) linkage.
+After an average of 8–14 glucosyl residues, there is a branch containing an α(1→6) linkage (Fig.
+11.3).
+A single glycogen molecule can contain up to 55,000 glucosyl residues.
+These polymers of glucose exist as large, spherical, cytoplasmic granules (particles) that also contain most of the enzymes necessary for glycogen synthesis and degradation.
+C.
+Muscle glycogen is not affected by short periods of fasting (a few days) and is only moderately decreased in prolonged fasting (weeks).
+Muscle glycogen is synthesized to replenish muscle stores after they have been depleted following strenuous exercise.
+[Note: Glycogen synthesis and degradation go on continuously.
+The difference between the rates of these two processes determines the levels of stored glycogen during specific physiologic states.]
+
+III.
+SYNTHESIS (GLYCOGENESIS)
+
+Glycogen is synthesized from molecules of α-D-glucose.
+The process occurs in the cytosol and requires energy supplied by ATP (for the phosphorylation of glucose) and uridine triphosphate (UTP).
+A.
+Uridine diphosphate glucose synthesis α-D-Glucose attached to uridine diphosphate (UDP) is the source of all the glucosyl residues that are added to the growing glycogen molecule.
+UDP-glucose (Fig.
+11.4) is synthesized from glucose 1-phosphate and UTP by UDP–glucose pyrophosphorylase (Fig.
+11.5).
+Pyrophosphate (PPi), the second product of the reaction, is hydrolyzed to two inorganic phosphates (Pi) by pyrophosphatase.
+The hydrolysis is exergonic, insuring that the UDP–glucose pyrophosphorylase reaction proceeds in the direction of UDP-glucose production.
+[Note: Glucose 1-phosphate is generated from glucose 6-phosphate by phosphoglucomutase.
+Glucose 1,6-bisphosphate is an obligatory intermediate in this reversible reaction (Fig.
+11.6).]
+
+B.
+Primer requirement and synthesis
+
+Glycogen synthase makes the α(1→4) linkages in glycogen.
+This enzyme cannot initiate chain synthesis using free glucose as an acceptor of a molecule of glucose from UDP-glucose.
+Instead, it can only elongate already existing chains of glucose and, therefore, requires a primer.
+A fragment of glycogen can serve as a primer.
+In the absence of a fragment, the homodimeric protein glycogenin can serve as an acceptor of glucose from UDP-glucose (see Fig.
+11.5).
+The side-chain hydroxyl group of tyrosine-194 in the protein is the site at which the initial glucosyl unit is attached.
+Because the reaction is catalyzed by glycogenin itself via autoglucosylation, glycogenin is an enzyme.
+Glycogenin then catalyzes the transfer of at least four molecules of glucose from UDP-glucose, producing a short, α(1→4)-linked glucosyl chain.
+This short chain serves as a primer that is able to be elongated by glycogen synthase, which is recruited by glycogenin, as described in C.
+below.
+[Note: Glycogenin stays associated with and forms the core of a glycogen granule.]
+
+C.
+Elongation by glycogen synthase
+
+Elongation of a glycogen chain involves the transfer of glucose from UDP-glucose to the nonreducing end of the growing chain, forming a new glycosidic bond between the anomeric hydroxyl group of carbon 1 of the activated glucose and carbon 4 of the accepting glucosyl residue (see Fig.
+11.5).
+[Note: The nonreducing end of a carbohydrate chain is one in which the anomeric carbon of the terminal sugar is linked by a glycosidic bond to another molecule, making the terminal sugar nonreducing (see p.
+84).] The enzyme responsible for making the α(1→4) linkages in glycogen is glycogen synthase.
+[Note: The UDP released when the new α(1→4) glycosidic bond is made can be phosphorylated to UTP by nucleoside diphosphate kinase (UDP + ATP ⇄ UTP + ADP; see p.
+296).]
+
+D.
+DEGRADATION (GLYCOGENOLYSIS)
+
+The degradative pathway that mobilizes stored glycogen in liver and skeletal muscle is not a reversal of the synthetic reactions.
+Instead, a separate set of cytosolic enzymes is required.
+When glycogen is degraded, the primary product is glucose 1-phosphate, obtained by breaking α(1→4) glycosidic bonds.
+In addition, free glucose is released from each α(1→6)–linked glucosyl residue (branch point).
+A.
+Chain shortening
+
+Glycogen phosphorylase sequentially cleaves the α(1→4) glycosidic bonds between the glucosyl residues at the nonreducing ends of the glycogen chains by simple phosphorolysis (producing glucose 1-phosphate) until four glucosyl units remain on each chain at a branch point (Fig.
+11.7).
+The resulting structure is called a limit dextrin, and phosphorylase cannot degrade it any further (Fig.
+11.8).
+[Note: Phosphorylase requires pyridoxal phosphate (a derivative of vitamin B6; see p.
+382) as a coenzyme.]
+
+B.
+Branch removal
+
+Branches are removed by the two enzymic activities of a single bifunctional protein, the debranching enzyme (see Fig.
+11.8).
+First, oligoα(1→4)→α(1→4)-glucantransferase activity removes the outer three of the four glucosyl residues remaining at a branch.
+It next transfers them to the nonreducing end of another chain, lengthening it accordingly.
+Thus, an α(1→4) bond is broken and an α(1→4) bond is made, and the enzyme functions as a 4:4 transferase.
+Next, the remaining glucose residue attached in an α(1→6) linkage is removed hydrolytically by amylo-α(1→6)glucosidase activity, releasing free (nonphosphorylated) glucose.
+The glucosyl chain is now available again for degradation by glycogen phosphorylase until four glucosyl units in the next branch are reached.
+C.
+Glucose 1-phosphate isomerization to glucose 6phosphate
+
+Glucose 1-phosphate, produced by glycogen phosphorylase, is isomerized in the cytosol to glucose 6-phosphate by phosphoglucomutase (see Fig.
+11.6).
+[Note: Muscle lacks glucose 6-phosphatase.
+Instead, it enters glycolysis, providing energy needed for muscle contraction.]
+
+D.
+Lysosomal degradation
+
+A small amount (1%–3%) of glycogen is degraded by the lysosomal enzyme, acid α(1→4)-glucosidase (acid maltase).
+The purpose of this autophagic pathway is unknown.
+However, a deficiency of this enzyme causes accumulation of glycogen in vacuoles in the lysosomes, resulting in the serious GSD type II: Pompe disease (see Fig.
+11.8).
+[Note: Pompe disease is the only GSD that is a lysosomal storage disease.]
+
+Lysosomal storage diseases are genetic disorders characterized by the accumulation of abnormal amounts of carbohydrates or lipids primarily due to their decreased lysosomal degradation resulting from decreased activity or amount of lysosomal acid hydrolases.
+V.
+In skeletal muscle, glycogenolysis occurs during active exercise, and glycogenesis begins as soon as the muscle is again at rest.
+Regulation of synthesis and degradation is accomplished on two levels.
+First, glycogen synthase and glycogen phosphorylase are hormonally regulated (by covalent phosphorylation/dephosphorylation) to meet the needs of the body as a whole.
+Second, these same enzymes are allosterically regulated (by effector molecules) to meet the needs of a particular tissue.
+A.
+94) signals the need for glycogen to be degraded, either to elevate blood glucose levels or to provide energy for exercising muscle.
+1.
+Protein kinase A activation: Binding of glucagon or epinephrine to their specific hepatocyte GPCR, or of epinephrine to a specific myocyte GPCR, results in the G protein–mediated activation of adenylyl cyclase.
+This enzyme catalyzes the synthesis of cyclic adenosine monophosphate (cAMP), which activates cAMP-dependent protein kinase A (PKA).
+cAMP binds the two regulatory subunits of tetrameric PKA, releasing two individual catalytic subunits that are active (Fig.
+11.9; also see p.
+95).
+PKA then phosphorylates several enzymes of glycogen metabolism, affecting their activity.
+[Note: When cAMP is removed, the inactive tetramer reforms.] on next page.) catalytic subunit.
+2.
+Phosphorylase kinase activation: Phosphorylase kinase exists in two forms: an inactive “b” form and an active “a” form.
+Active PKA phosphorylates the inactive “b” form of phosphorylase kinase, producing the active “a” form (see Fig.
+11.9).
+3.
+Glycogen phosphorylase activation: Glycogen phosphorylase also exists in a dephosphorylated, inactive “b” form and a phosphorylated, active “a” form.
+Phosphorylase kinase a is the only enzyme that phosphorylates glycogen phosphorylase b to its active “a” form, which then begins glycogenolysis (see Fig.
+11.9).
+4.
+Signal amplification: The cascade of reactions described above activates glycogenolysis.
+Regulation in the well-fed state: In the well-fed state, glycogen synthase b in both liver and muscle is allosterically activated by glucose 6phosphate, which is present in elevated concentrations (Fig.
+11.12).
+In contrast, glycogen phosphorylase a is allosterically inhibited by glucose 6-phosphate, as well as by ATP, a high-energy signal.
+[Note: In liver, but not muscle, free glucose is also an allosteric inhibitor of glycogen phosphorylase a.] (A) and muscle (B).
+P = phosphate; AMP = adenosine monophosphate.
+2.
+Glycogenolysis activation by AMP: Muscle glycogen phosphorylase (myophosphorylase), but not the liver isozyme, is active in the presence of the high AMP concentrations that occur under extreme conditions of anoxia and ATP depletion.
+AMP binds to glycogen phosphorylase b, causing its activation without phosphorylation (see Fig.
+11.9).
+[Note: Recall that AMP also activates phosphofructokinase-1 of glycolysis (see p.
+99), allowing glucose from glycogenolysis to be oxidized.] 3.
+Glycogenolysis activation by calcium: Calcium (Ca2+) is released into the sarcoplasm in muscle cells (myocytes) in response to neural stimulation and in the liver in response to epinephrine binding to α1 adrenergic receptors.
+The Ca2+ binds to calmodulin (CaM), the most widely distributed member of a family of small, Ca2+-binding proteins.
+The binding of four molecules of Ca2+ to CaM triggers a conformational change such that the activated Ca2+–CaM complex binds to and activates protein molecules, often enzymes, that are inactive in the absence of this complex (Fig.
+11.13).
+Thus, CaM functions as an essential subunit of many complex proteins.
+One such protein is the tetrameric phosphorylase kinase, whose “b” form is activated by the binding of Ca2+ to its δ subunit (CaM) without the need for the kinase to be phosphorylated by PKA.
+[Note: Epinephrine at β-adrenergic receptors signals through a rise in cAMP, not Ca2+ (see p.
+131).] a.
+Muscle phosphorylase kinase activation: During muscle contraction, there is a rapid and urgent need for ATP.
+It is supplied by the degradation of muscle glycogen to glucose 6-phosphate, which enters glycolysis.
+Nerve impulses cause membrane depolarization, which promotes Ca2+ release from the sarcoplasmic reticulum into the sarcoplasm of myocytes.
+The Ca2+ binds the CaM subunit, and the complex activates muscle phosphorylase kinase b (see Fig.
+11.9).
+b.
+A particular enzyme may be defective in a single tissue, such as the liver (resulting in hypoglycemia) or muscle (causing muscle weakness), or the defect may be more generalized, affecting a variety of tissues, such as the heart and kidneys.
+CHAPTER SUMMARY
+
+The main stores of glycogen in the body are found in skeletal muscle, where they serve as a fuel reserve for the synthesis of ATP during muscle contraction, and in the liver, where they are used to maintain the blood glucose concentration, particularly during the early stages of a fast.
+Glycogen is a highly branched polymer of α-D-glucose.
+The primary glycosidic bond is an α(1→4) linkage.
+After about 8–14 glucosyl residues, there is a branch containing an α(1→6) linkage.
+Uridine diphosphate (UDP)-glucose, the building block of glycogen, is synthesized from glucose 1-phosphate and UTP by UDP–glucose pyrophosphorylase (Fig.
+11.14).
+Glucose from UDP-glucose is transferred to the nonreducing ends of glycogen chains by primer-requiring glycogen synthase, which makes the α(1→4) linkages.
+The primer is made by glycogenin.
+Branches are formed by amylo-α(1→4)→α(1→6)-transglycosylase (a 4:6 transferase), which transfers a set of six to eight glucosyl residues from the nonreducing end of the glycogen chain (breaking an α(1→4) linkage), and making an α(1→6) linkage to another residue in the chain.
+Pyridoxal phosphate–requiring glycogen phosphorylase cleaves the α(1→4) bonds between glucosyl residues at the nonreducing ends of the glycogen chains, producing glucose 1-phosphate.
+This sequential degradation continues until four glucosyl units remain before a branch point.
+The resulting structure is called a limit dextrin that is degraded by the bifunctional debranching enzyme.
+Oligo-α(1→4)→α(1→4)-glucantransferase (a 4:4 transferase) activity removes the outer three of the four glucosyl residues at a branch and transfers them to the nonreducing end of another chain, where they can be released as glucose 1-phosphate by glycogen phosphorylase.
+The remaining single glucose residue attached in an α(1→6) linkage is removed hydrolytically by the amylo-α(1→6) glucosidase activity of debranching enzyme, releasing free glucose.
+Glucose 1-phosphate is converted to glucose 6-phosphate by phosphoglucomutase.
+In muscle, glucose 6phosphate enters glycolysis.
+The rise in calcium in muscle during exercise and in liver in response to epinephrine activates phosphorylase kinase by binding to the enzyme’s calmodulin subunit.
+This allows the enzyme to activate glycogen phosphorylase, thereby causing glycogen degradation.
+AMP activates glycogen phosphorylase (myophosphorylase) in muscle.
+Choose the ONE best answer.
+For Questions 11.1–11.4, match the deficient enzyme to the clinical finding in selected glycogen storage diseases (GSD).
+1.1.
+Myophosphorylase (the muscle isozyme of glycogen phosphorylase) deficiency (or, McArdle disease) prevents glycogen degradation in muscle, depriving muscle of glycogen-derived glucose, resulting in decreased glycolysis and its anaerobic product, lactate.
+Correct answer = D.
+4:6 Transferase (branching enzyme) deficiency (or, Andersen disease), a defect in glycogen synthesis, results in glycogen with fewer branches and decreased solubility.
+Correct answer = B.
+Acid maltase [acid α(1→4)-glucosidase] deficiency (or, Pompe disease) prevents degradation of any glycogen brought into lysosomes.
+In contracting skeletal muscle, a sudden elevation of the sarcoplasmic calcium concentration will result in:
+
+A.
+activation of cyclic adenosine monophosphate (cAMP)-dependent protein kinase A.
+B.
+conversion of cAMP to AMP by phosphodiesterase.
+C.
+direct activation of glycogen synthase b.
+D.
+direct activation of phosphorylase kinase b.
+E.
+inactivation of phosphorylase kinase a by the action of protein phosphatase-1.
+Correct answer = D.
+Calcium (Ca2+) released from the sarcoplasmic reticulum during exercise binds to the calmodulin subunit of phosphorylase kinase, thereby allosterically activating the dephosphorylated “b” form of this enzyme.
+The other choices are not caused by an elevation of cytosolic Ca2+ .
+NO is the endothelium-derived relaxing factor that causes vasodilation by relaxing vascular smooth muscle.
+Nitric oxide and vascular endothelium NO is an important mediator in the control of vascular smooth muscle tone.
+NO is synthesized by eNOS in endothelial cells and diffuses to vascular smooth muscle, where it activates the cytosolic form of guanylyl cyclase (or, guanylate cyclase) to form cyclic guanosine monophosphate (cGMP).
+[Note: This reaction is analogous to the formation of cyclic adenosine monophosphate (cAMP) by adenylyl cyclase (see p.
+95).] The resultant rise in cGMP causes activation of protein kinase G, which phosphorylates Ca2+ channels, causing decreased entry of Ca2+ into smooth muscle cells.
+This decreases the Ca2+–CaM activation of myosin light-chain kinase, thereby decreasing smooth muscle contraction and favoring relaxation.
+Vasodilator nitrates, such as nitroglycerin, are metabolized to NO, which causes relaxation of vascular smooth muscle and, therefore, lowers blood pressure.
+Thus, NO can be envisioned as an endogenous nitrovasodilator.
+[Note: Under hypoxic conditions, nitrite (NO2−) can be reduced to NO, which binds to deoxyhemoglobin.
+NADPH is required for the synthesis of nitric oxide (NO), an important free radical gas that causes vasodilation by relaxing vascular smooth muscle, acts as a neurotransmitter, prevents platelet aggregation, and helps mediate macrophage bactericidal activity.
+NO is made from arginine and O2 by three different NADPH-dependent NO synthases (NOS).
+Monomer structure: A proteoglycan monomer found in cartilage consists of a core protein to which up to 100 linear chains of GAG are covalently attached.
+These chains, which may each be composed of up to 200 disaccharide units, extend out from the core protein and remain separated from each other because of charge repulsion.
+The resulting structure resembles a bottle brush (Fig.
+14.5).
+In cartilage proteoglycans, the species of GAG include chondroitin sulfate and keratan sulfate.
+[Note: Proteoglycans are grouped into gene families that encode core proteins with common structural features.
+The aggrecan family (aggrecan, versican, neurocan, and brevican), abundant in cartilage, is an example.] 2.
+GAG–protein linkage: This covalent linkage is most commonly through a trihexoside (galactose-galactose-xylose) and a serine residue in the protein.
+An O-glycosidic bond (see p.
+86) is formed between the xylose and the hydroxyl group of the serine (Fig.
+14.6).
+3.
+Aggregate formation: Many proteoglycan monomers can associate with one molecule of hyaluronic acid to form proteoglycan aggregates.
+The association is not covalent and occurs primarily through ionic interactions between the core protein and the hyaluronic acid.
+The association is stabilized by additional small proteins called link proteins (Fig.
+14.7).
+III.
+SYNTHESIS
+
+The heteropolysaccharide chains are elongated by the sequential addition of alternating acidic and amino sugars donated primarily by their uridine diphosphate (UDP) derivatives.
+The reactions are catalyzed by a family of specific glycosyltransferases.
+Because GAG are produced for export from the cell, their synthesis occurs primarily in the Golgi and not in the cytosol.
+A.
+Amino sugar synthesis
+
+Amino sugars are essential components of glycoconjugates such as proteoglycans, glycoproteins, and glycolipids.
+The synthetic pathway of amino sugars (hexosamines) is very active in connective tissues, where as much as 20% of glucose flows through this pathway.
+1.
+N-Acetylglucosamine and N-acetylgalactosamine: The monosaccharide fructose 6-phosphate is the precursor of N-acetylglucosamine (GlcNAc) and N-acetylgalactosamine (GalNAc).
+A hydroxyl group on the fructose is replaced by the amide nitrogen of a glutamine, and the glucosamine 6phosphate product gets acetylated, isomerized, and activated, producing the nucleotide sugar UDP-GlcNAc (Fig.
+14.8).
+UDP-GalNAc is generated by the epimerization of UDP-GlcNAc.
+It is these nucleotide sugar forms of the amino sugars that are used to elongate the carbohydrate chains.
+pyrophosphate.
+2.
+N-Acetylneuraminic acid: NANA, a nine-carbon, acidic monosaccharide (see Fig.
+17.15, p.
+209), is a member of the family of sialic acids, each of which is acylated at a different site.
+These compounds are usually found as terminal carbohydrate residues of oligosaccharide side chains of glycoproteins, of glycolipids, or, less frequently, of GAG.
+N-Acetylmannosamine 6-phosphate (derived from fructose 6-phosphate) and phosphoenolpyruvate (an intermediate in glycolysis; see p.
+102) are the immediate sources of the carbons and nitrogens for NANA synthesis (see Fig.
+14.8).
+Before NANA can be added to a growing oligosaccharide, it must be activated to cytidine monophosphate (CMP)NANA by reacting with cytidine triphosphate (CTP).
+CMP-NANA synthetase catalyzes the reaction.
+[Note: CMP-NANA is the only nucleotide sugar in human metabolism in which the carrier nucleotide is a monophosphate rather than a diphosphate.]
+
+B.
+Acidic sugar synthesis
+
+D-Glucuronic acid, whose structure is that of glucose with an oxidized carbon 6 (−CH2OH → −COOH), and its C-5 epimer, L-iduronic acid, are essential components of GAG.
+Glucuronic acid is also required for the detoxification of lipophilic compounds, such as bilirubin (see p.
+282), steroids (see p.
+240), and many drugs, including the statins (see p.
+224), because conjugation with glucuronate (glucuronidation) increases water solubility.
+In plants and mammals (other than guinea pigs and primates, including humans), glucuronic acid is a precursor of ascorbic acid (vitamin
+
+C) as shown in Figure 14.9.
+This uronic acid pathway also provides a mechanism by which dietary D-xylulose can enter the central metabolic pathways.
+1.
+Glucuronic acid: Glucuronic acid can be obtained in small amounts from the diet and from the lysosomal degradation of GAG.
+It also can be synthesized by the uronic acid pathway, in which glucose 1-phosphate reacts with uridine triphosphate (UTP) and is converted to UDP-glucose.
+Oxidation of UDP-glucose produces UDP-glucuronic acid, the form that supplies glucuronic acid for GAG synthesis and glucuronidation (Fig.
+14.10).
+The end product of glucuronic acid metabolism in humans is Dxylulose 5-phosphate, which can enter the pentose phosphate pathway and produce the glycolytic intermediates glyceraldehyde 3-phosphate and fructose 6-phosphate (see Fig.
+14.9; see also Fig.
+13.2, p.
+146).
+2.
+l-Iduronic acid: Synthesis of L-iduronic acid occurs after D-glucuronic acid has been incorporated into the carbohydrate chain.
+Uronosyl 5epimerase causes epimerization of the D-to the L-sugar.
+C.
+Core protein synthesis
+
+The core protein is made by ribosomes on the rough endoplasmic reticulum (RER), enters the RER lumen, and then moves to the Golgi, where it is glycosylated by membrane-bound glycosyltransferases.
+D.
+Carbohydrate chain synthesis
+
+Carbohydrate chain formation is initiated by synthesis of a short linker on the core protein on which carbohydrate chain synthesis will occur.
+The most common linker is a trihexoside formed by the transfer of a xylose from UDP-xylose to the hydroxyl group of a serine (or threonine) catalyzed by xylosyltransferase.
+Two galactose molecules are then added, completing the trihexoside.
+This is followed by sequential addition of alternating acidic and amino sugars (Fig.
+14.11) and epimerization of some D-glucuronyl to Liduronyl residues.
+E.
+Sulfate group addition
+
+Sulfation of a GAG occurs after the monosaccharide to be sulfated has been incorporated into the growing carbohydrate chain.
+The source of the sulfate is 3´-phosphoadenosyl-5´-phosphosulfate ([PAPS] a molecule of adenosine monophosphate with a sulfate group attached to the 5´-phosphate; see Fig.
+17.16, p.
+210).
+The sulfation reaction is catalyzed by sulfotransferases.
+Synthesis of the sulfated GAG chondroitin sulfate is shown in Figure 14.11.
+[Note: PAPS is also the sulfur donor in glycosphingolipid synthesis (see p.
+210).]
+
+A defect in the sulfation of the growing GAG chains results in one of several autosomal-recessive disorders, the chondrodystrophies, which affect the proper development and maintenance of the skeletal system.
+IV.
+DEGRADATION
+
+GAG are degraded in lysosomes, which contain hydrolytic enzymes that are most active at a pH of ~5.
+Therefore, as a group, these enzymes are called acid hydrolases.
+[Note: The low pH optimum is a protective mechanism that prevents the enzymes from destroying the cell should leakage occur into the cytosol where the pH is neutral.] The half-lives of GAG vary from minutes to months and are influenced by the type of GAG and its location in the body.
+A.
+GAG phagocytosis
+
+Because GAG are extracellular or cell-surface compounds, they must first be engulfed by invagination of the cell membrane (phagocytosis), forming a vesicle inside of which are the GAG to be degraded.
+This vesicle then fuses with a lysosome, forming a single digestive vesicle in which the GAG are efficiently degraded (see p.
+150 for a discussion of phagocytosis).
+B.
+Lysosomal degradation
+
+The lysosomal degradation of GAG requires a large number of acid hydrolases for complete digestion.
+First, the polysaccharide chains are cleaved by endoglycosidases, producing oligosaccharides.
+Further degradation of the oligosaccharides occurs sequentially from the nonreducing end (see p.
+127) of each chain, the last group (sulfate or sugar) added during synthesis being the first group removed (by sulfatases or exoglycosidases).
+Examples of some of these enzymes and the bonds they hydrolyze are shown in Figure 14.12.
+[Note: Endo-and exoglycosidases are also involved in the lysosomal degradation of glycoproteins (see p.
+170) and glycolipids (see p.
+210).
+Deficiencies in these enzymes result in the accumulation of partially degraded carbohydrates, causing tissue damage.] glucosamine; S = sulfate.
+Multiple sulfatase deficiency (Austin disease) is a rare lysosomal storage disease in which all sulfatases are nonfunctional because of a defect in the formation of formylglycine, an amino acid derivative required at the active site for enzymic activity to occur.
+V.
+MUCOPOLYSACCHARIDOSES
+
+The mucopolysaccharidoses are hereditary diseases (approximately 1:25,000 live births) caused by a deficiency of any one of the lysosomal hydrolases normally involved in the degradation of heparan sulfate and/or dermatan sulfate (see Fig.
+14.12).
+They are progressive disorders characterized by lysosomal accumulation of GAG in various tissues, causing a range of symptoms, such as skeletal and ECM deformities, and intellectual disability.
+All are autosomal-recessive disorders except Hunter syndrome, which is X linked.
+Children who are homozygous for any one of these diseases are apparently normal at birth and then gradually deteriorate.
+In severe deficiencies, death occurs in childhood.
+There currently is no cure.
+Incomplete lysosomal degradation of GAG results in the presence of oligosaccharides in the urine.
+Bone marrow and cord blood transplants, in which transplanted macrophages produce the enzymes that degrade GAG, have been used to treat Hurler and Hunter syndromes, with limited success.
+I-Cell disease is characterized by skeletal abnormalities, restricted joint movement, coarse (dysmorphic) facial features, and severe psychomotor impairment.
+[Note:
+
+Because I-cell disease has features in common with the mucopolysaccharidoses and sphingolipidoses (see p.
+These are hereditary disorders in which GAG accumulate in tissues, causing symptoms such as skeletal and ECM deformities and intellectual disability.
+Examples of these genetic diseases include Hunter (X-linked) and Hurler syndromes.
+Glycoproteins are proteins to which oligosaccharides (glycans) are covalently attached.
+They differ from the proteoglycans in that the length of the glycoprotein’s carbohydrate chain is relatively short (usually two to ten sugar residues long, although it can be longer), may be branched, and does not contain serial disaccharide units.
+An 8-month-old boy with coarse facial features, skeletal abnormalities, and delays in both growth and development is diagnosed with I-cell disease based on his presentation and on histologic and biochemical testing.
+I-Cell disease is characterized by:
+
+A.
+decreased production of cell surface O-linked glycoproteins.
+B.
+adults is ~78 g, of which >90% is triacylglycerol ([TAG], formerly called triglyceride [TG]), that consists of three fatty acids (FA) esterified to a glycerol backbone (see Fig.
+15.1).
+The remainder of the dietary lipids consists primarily of cholesterol, cholesteryl esters, phospholipids, and nonesterified (free) FA (FFA).
+Use by the tissues
+
+Most of the TAG contained in chylomicrons is broken down in the capillary beds of skeletal and cardiac muscle and adipose tissue.
+The TAG is degraded to FFA and glycerol by lipoprotein lipase (LPL).
+This enzyme is synthesized and secreted primarily by adipocytes and muscle cells.
+Secreted LPL is anchored to the luminal surface of endothelial cells in the capillaries of muscle and adipose tissues.
+[Note: Familial chylomicronemia (type I hyperlipoproteinemia) is a rare, autosomal-recessive disorder caused by a deficiency of LPL or its coenzyme apo C-II (see p.
+228).
+The result is fasting chylomicronemia and severe hypertriacylglycerolemia, which can cause pancreatitis.] 1.
+Fate of free fatty acids: The FFA derived from the hydrolysis of TAG may either directly enter adjacent muscle cells and adipocytes or be transported in the blood in association with serum albumin until they are taken up by cells.
+Chylomicrons are first released into the lymph and then enter the blood, where their lipid core is degraded by lipoprotein lipase (with apo C-II as the coenzyme) in the capillaries of muscle and adipose tissues.
+Thus, dietary lipids are made available to the peripheral tissues.
+Fat maldigestion or malabsorption causes steatorrhea (lipid in the feces).
+The triacylglycerol carried by chylomicrons is degraded by lipoprotein lipase, producing fatty acids that are taken up by muscle and adipose tissues and glycerol that is taken up by the liver.
+C.
+The triacylglycerols (TAG) in chylomicrons are degraded to fatty acids (FA) and glycerol by lipoprotein lipase on capillary endothelial surfaces in muscle and adipose tissue, thus providing a source of FA to these tissues for degradation or storage and providing glycerol for hepatic metabolism.
+FFA can be oxidized by many tissues, particularly liver and muscle, to provide energy and, in the liver, to provide the substrate for ketone body synthesis.
+Fatty acids are also structural components of membrane lipids, such as phospholipids and glycolipids (see p.
+201).
+Fatty acids attached to certain proteins enhance the ability of those proteins to associate with membranes (see p.
+206).
+Metformin lowers blood glucose by increasing AMPK-mediated glucose uptake by muscle.
+C.
+Eukaryotic fatty acid synthase
+
+The remaining series of reactions of fatty acid synthesis in eukaryotes is catalyzed by the multifunctional, homodimeric enzyme fatty acid synthase (FAS).
+The process involves the addition of two carbons from malonyl CoA to the carboxyl end of a series of acyl acceptors.
+Each FAS monomer is a multicatalytic polypeptide with six different enzymic domains plus a 4ʹphosphopantetheine-containing acyl carrier protein (ACP) domain.
+4ʹ-Phosphopantetheine, a derivative of pantothenic acid (vitamin B5, see p.
+385), carries acyl units on its terminal thiol (–SH) group and presents them to the catalytic domains of FAS during fatty acid synthesis.
+It also is a component of CoA.
+[Note: In prokaryotes, FAS is a multienzyme complex.] The reaction numbers in brackets below refer to Figure 16.9.
+adenine dinucleotide phosphate.
+1.
+An acetyl group is transferred from acetyl CoA to the –SH group of the ACP.
+Domain: Malonyl/acetyl CoA–ACP transacylase.
+2.
+Next, this two-carbon fragment is transferred to a temporary holding site, the –SH group of a cysteine residue on the condensing enzyme domain (see [4] below).
+3.
+The now-vacant ACP accepts a three-carbon malonyl group from malonyl CoA.
+Domain: Malonyl/acetyl CoA–ACP transacylase.
+4.
+The acetyl group on the cysteine residue condenses with the malonyl group on ACP as the CO2 originally added by ACC is released.
+The result is a four-carbon unit attached to the ACP domain.
+The loss of free energy from the decarboxylation drives the reaction.
+Domain: 3Ketoacyl–ACP synthase, also known as condensing enzyme.
+The next three reactions convert the 3-ketoacyl group to the corresponding saturated acyl group by a pair of NADPH-requiring reductions and a dehydration step.
+1.
+The keto group is reduced to an alcohol.
+Domain: 3-Ketoacyl–ACP reductase.
+2.
+A molecule of water is removed, creating a trans double bond between carbons 2 and 3 (the α-and β-carbons).
+Domain: 3-Hydroxyacyl–ACP dehydratase.
+3.
+The double bond is reduced.
+Domain: Enoyl–ACP reductase.
+This sequence of steps results in the production of a four-carbon group (butyryl) whose three terminal carbons are fully saturated and which remains attached to the ACP domain.
+The steps are repeated (indicated by an asterisk), beginning with the transfer of the butyryl unit from the ACP to the cysteine residue [2*], the attachment of a malonyl group to the ACP [3*], and the condensation of the two groups liberating CO2 [4*].
+The carbonyl group at the β-carbon (carbon 3, the third carbon from the sulfur) is then reduced [5*], dehydrated [6*], and reduced [7*], generating hexanoyl-ACP.
+This cycle of reactions is repeated five more times, each time incorporating a two-carbon unit (derived from malonyl CoA) into the growing fatty acid chain at the carboxyl end.
+When the fatty acid reaches a length of 16 carbons, the synthetic process is terminated with palmitoyl-S-ACP.
+They are transported to tissues such as muscle, enter cells, get activated to their CoA derivatives, and are oxidized for energy in mitochondria.
+[Note:
+
+Muscle tissue, although it does not synthesize fatty acids, contains the mitochondrial isozyme of ACC (ACC2), allowing regulation of βoxidation.
+It can also be synthesized from the amino acids lysine and methionine by an enzymatic pathway found in the liver and kidneys but not in skeletal or cardiac muscle.
+[Note: Skeletal muscle contains ~97% of all carnitine in the body.] d.
+Carnitine deficiencies: Such deficiencies result in decreased ability of tissues to use LCFA as a fuel.
+Primary carnitine deficiency is caused by defects in a membrane transporter that prevent uptake of carnitine by cardiac and skeletal muscle and the kidneys, causing carnitine to be excreted.
+Treatment includes carnitine supplementation.
+Secondary carnitine deficiency occurs primarily as a result of defects in fatty acid oxidation leading to the accumulation of acylcarnitines that are excreted in the urine, decreasing carnitine availability.
+CPT-II deficiency can affect the liver and cardiac and skeletal muscle.
+The most common (and least severe) form affects skeletal muscle.
+It presents as muscle weakness with myoglobinemia following prolonged exercise.
+Treatment includes avoidance of fasting and adopting a diet high in carbohydrates and low in fat but supplemented with medium-chain TAG.] 2.
+Shorter-chain fatty acid entry into mitochondria: Fatty acids ≤12 carbons can cross the inner mitochondrial membrane without the aid of carnitine or the CPT system.
+Once inside the mitochondria, they are activated to their CoA derivatives by matrix enzymes and are oxidized.
+[Note: Medium-chain fatty acids are plentiful in human milk.
+Because their oxidation is not dependent on CPT-I, malonyl CoA is not inhibitory.] 3.
+β-Oxidation reactions: The first cycle of β-oxidation is shown in Figure 16.17.
+It consists of a sequence of four reactions involving the β-carbon (carbon 3) that results in shortening the fatty acid by two carbons at the carboxylate end.
+The steps include an oxidation that produces FADH2, a hydration, a second oxidation that produces NADH, and a CoAdependent thiolytic cleavage that releases a molecule of acetyl CoA.
+Each step is catalyzed by enzymes with chain-length specificity.
+[Note: For LCFA, the last three steps are catalyzed by a trifunctional protein.] These four steps are repeated for saturated fatty acids of even-numbered carbon chains (n/2) − 1 times (where n is the number of carbons), each cycle producing one acetyl CoA plus one NADH and one FADH2.
+The final cycle produces two acetyl CoA.
+Ketone bodies are important sources of energy for the peripheral tissues because they 1) are soluble in aqueous solution and, therefore, do not need to be incorporated into lipoproteins or carried by albumin as do the other lipids; 2) are produced in the liver during periods when the amount of acetyl CoA present exceeds the oxidative capacity of the liver; and 3) are used in proportion to their concentration in the blood by extrahepatic tissues, such as skeletal and cardiac muscle, the intestinal mucosa, and the renal cortex.
+The glycerol backbone of the degraded TAG is carried by the blood to the liver, where it serves as a gluconeogenic precursor.
+Fatty acid degradation (β-oxidation) occurs in mitochondria.
+The carnitine shuttle is required to transport long-chain fatty acids from the cytosol to the mitochondrial matrix.
+A translocase and the enzymes carnitine palmitoyltransferases (CPT) I and II are required.
+CPT-I is inhibited by malonyl CoA, thereby preventing simultaneous synthesis and degradation of fatty acids.
+Mitochondrial fatty acid β-oxidation produces acetyl CoA, nicotinamide adenine dinucleotide (NADH), and flavin adenine dinucleotide (FADH2).
+The first step in β-oxidation is catalyzed by one of four acyl CoA dehydrogenases, each with chain-length specificity.
+Medium-chain fatty acyl CoA dehydrogenase (MCAD) deficiency causes a decrease in fatty acid oxidation (process stops once a medium-chain fatty acid is produced), resulting in hypoketonemia and severe hypoglycemia.
+Oxidation of fatty acids with an odd number of carbons proceeds two carbons at a time (producing acetyl CoA) until three-carbon propionyl CoA remains.
+This compound is carboxylated to methylmalonyl CoA (by biotin-and ATP-requiring propionyl CoA carboxylase), which is then converted to succinyl CoA (a gluconeogenic precursor) by vitamin B12-requiring methylmalonyl CoA mutase.
+A genetic error in the mutase or vitamin B12 deficiency causes methylmalonic acidemia and aciduria.
+β-Oxidation of unsaturated fatty acids requires additional enzymes.
+β-Oxidation of verylong-chain fatty acids and α-oxidation of branched-chain fatty acids occur in the peroxisome.
+Deficiencies result in X-linked adrenoleukodystrophy and Refsum disease, respectively.
+ω-Oxidation, normally a minor pathway, occurs in the SER.
+PHOSPHOLIPID STRUCTURE
+
+There are two classes of phospholipids: those that have glycerol (from glucose) as a backbone and those that have sphingosine (from serine and palmitate).
+Both classes are found as structural components of membranes, and both play a role in the generation of lipid signaling molecules.
+A.
+Glycerophospholipids
+
+Phospholipids that contain glycerol are called glycerophospholipids (or phosphoglycerides).
+Glycerophospholipids constitute the major class of phospholipids and are the predominant lipids in membranes.
+All contain (or are derivatives of) phosphatidic acid (PA), which is DAG with a phosphate group on carbon 3 (Fig.
+17.1B).
+PA is the simplest phosphoglyceride and is the precursor of the other members of this group.
+1.
+From phosphatidic acid and an alcohol: The phosphate group on PA can be esterified to a compound containing an alcohol group (see Fig.
+17.1).
+For example: 2.
+Cardiolipin: Two molecules of PA esterified through their phosphate groups to an additional molecule of glycerol form cardiolipin, or diphosphatidylglycerol (Fig.
+17.2).
+Cardiolipin is found in membranes in bacteria and eukaryotes.
+Phosphatidalcholine (abundant in heart muscle) is the other quantitatively significant ether lipid in mammals.
+Platelet-activating factor: A second example of an ether glycerophospholipid is platelet-activating factor (PAF), which has a saturated alkyl group in an ether link to carbon 1 and an acetyl residue (rather than a FA) at carbon 2 of the glycerol backbone (Fig.
+17.3B).
+PAF is synthesized and released by a variety of cell types.
+It binds to surface receptors, triggering potent thrombotic and acute inflammatory events.
+For example, PAF activates inflammatory cells and mediates hypersensitivity, acute inflammatory, and anaphylactic reactions.
+Sphingophospholipids: Sphingomyelin
+
+The backbone of sphingomyelin is the amino alcohol sphingosine, rather than glycerol (Fig.
+17.4).
+A long-chain-length FA (LCFA) is attached to the amino group of sphingosine through an amide linkage, producing a ceramide, which can also serve as a precursor of glycolipids (see p.
+209).
+The alcohol group at carbon 1 of sphingosine is esterified to phosphorylcholine, producing sphingomyelin, the only significant sphingophospholipid in humans.
+Sphingomyelin is an important constituent of the myelin sheath of nerve fibers.
+[Note: Barth syndrome, a rare X-linked disorder characterized by cardiomyopathy, muscle weakness, and neutropenia, is the result of defects in cardiolipin remodeling.] phosphatidylinositol 4,5-bisphosphate; R1 and R2 = fatty acids; X = an alcohol.
+B.
+Sphingomyelin
+
+Sphingomyelin is degraded by sphingomyelinase, a lysosomal enzyme that removes phosphorylcholine, leaving a ceramide.
+The ceramide is, in turn, cleaved by ceramidase into sphingosine and a free FA (Fig.
+17.12).
+[Note: The released ceramide and sphingosine regulate signal transduction pathways, in part by influencing the activity of protein kinase C and, thus, the phosphorylation of its protein substrates.
+They also promote apoptosis.] Niemann-Pick disease (types A and B) is an autosomal-recessive disorder caused by the inability to degrade sphingomyelin due to a deficiency of sphingomyelinase, a type of phospholipase C.
+A less severe variant (type B, which shows up to 10% of normal activity) with a later age of onset and a longer survival time causes little to no damage to neural tissue, but lungs, spleen, liver, and bone marrow are affected, resulting in a chronic form of the disease.
+Although Niemann-Pick disease occurs in all ethnic groups, type A occurs with greater frequency in the Ashkenazi Jewish population.
+type A.]
+
+V.
+GLYCOLIPID OVERVIEW
+
+Glycolipids are molecules that contain both carbohydrate and lipid components.
+Like the phospholipid sphingomyelin, glycolipids are derivatives of ceramides in which a LCFA is attached to the amino alcohol sphingosine.
+Therefore, they are more precisely called glycosphingolipids.
+[Note: Thus, ceramides are the precursors of both phosphorylated and glycosylated sphingolipids.] Like the phospholipids, glycosphingolipids are essential components of all membranes in the body, but they are found in greatest amounts in nerve tissue.
+Gaucher has also been treated by bone marrow transplantation (because macrophages are derived from hematopoietic stem cells) and by substrate reduction therapy through pharmacologic reduction of glucosylceramide, the substrate for the deficient enzyme.
+VIII.
+EICOSANOIDS: PROSTAGLANDINS, THROMBOXANES, AND LEUKOTRIENES
+
+Prostaglandins (PG), thromboxanes (TX), and leukotrienes (LT) are collectively known as eicosanoids to reflect their origin from ω-3 and ω-6 polyunsaturated FA with 20 carbons (eicosa = 20).
+They are extremely potent compounds that elicit a wide range of responses, both physiologic (inflammatory response) and pathologic (hypersensitivity).
+They insure gastric integrity and renal function, regulate smooth muscle contraction (the intestine and uterus are key sites) and blood vessel diameter, and maintain platelet homeostasis.
+It promotes platelet adhesion and aggregation and contraction of vascular smooth muscle, thereby promoting formation of blood clots (thrombi).
+Triacylglycerol degradation by lipoprotein lipase: LPL is an extracellular enzyme that is anchored to the capillary walls of most tissues but predominantly those of adipose tissue and cardiac and skeletal muscle.
+The FA are stored (in adipose) or used for energy (in muscle).
+Lipoprotein lipase expression: LPL is synthesized by adipose tissue and by cardiac and skeletal muscle.
+Expression of the tissue-specific isozymes is regulated by nutritional state and hormonal level.
+For example, in the fed state (elevated insulin levels), LPL synthesis is increased in adipose but decreased in muscle tissue.
+Fasting (decreased insulin) favors LPL synthesis in muscle.
+[Note: The highest concentration of LPL is in cardiac muscle, reflecting the use of FA to provide much of the energy needed for cardiac function.] 6.
+Chylomicron remnant formation: As the chylomicron circulates, and >90% of the TAG in its core is degraded by LPL, the particle decreases in size and increases in density.
+In addition, the C apolipoproteins (but not apo B or E) are returned to HDL.
+The FA that are released are stored (in adipose tissue) or used for energy (in muscle).
+[Note: Branched-chain amino acids (BCAA) are not metabolized by the liver but, instead, are sent from the liver to muscle via the blood.]
+
+E.
+Nonhepatic disease: Aminotransferases may be elevated in nonhepatic diseases such as those that cause damage to cardiac or skeletal muscle.
+Both are important in, but not exclusive to, skeletal muscle.
+The first uses glutamine synthetase to combine ammonia with glutamate to form glutamine, a nontoxic transport form of ammonia (Fig.
+19.13).
+The pyruvate is used to synthesize glucose, which can enter the blood and be used by muscle, a pathway called the glucose–alanine cycle.
+The glutamate product of ALT can be deaminated by GDH, generating ammonia.
+Glutamine: An important source of plasma glutamine is from the catabolism of BCAA in skeletal muscle.
+This is due both to the rapid removal of blood ammonia by the liver and to the fact that several tissues, particularly muscle, release amino acid nitrogen in the form of glutamine and alanine, rather than as free ammonia (see Fig.
+19.13).
+1.
+The ATP-requiring formation of glutamine from glutamate and ammonia by glutamine synthetase occurs primarily in skeletal muscle and the liver but is also important in the CNS, where it is the major mechanism for the removal of ammonia in the brain.
+Muscle-derived glutamine is metabolized in liver and kidney tissue to ammonia + a gluconeogenic precursor.
+E.
+The first step in the catabolism of most amino acids is their oxidative deamination.
+F.
+Glutamine, produced by the catabolism of branched-chain amino acids in muscle, is deaminated by glutaminase to ammonia + glutamate.
+The glutamate is deaminated by glutamate dehydrogenase to ammonia + αketoglutarate, which can be used for gluconeogenesis.
+Free amino acids are taken into enterocytes by several different sodium-linked transport systems.
+Healthy, well-fed individuals are in nitrogen balance, in which nitrogen input equals output.
+In contrast to other amino acids, they are catabolized primarily by the peripheral tissues (particularly muscle), rather than by the liver.
+Because these three amino acids have a similar route of degradation, it is convenient to describe them as a group (see Fig.
+20.11).
+1.
+Transamination: Transfer of the amino groups of all three BCAA to α ketoglutarate is catalyzed by a single, vitamin B6–requiring enzyme, branched-chain amino acid aminotransferase, that is expressed primarily in skeletal muscle.
+2.
+Oxidative decarboxylation: Removal of the carboxyl group of the α-keto acids derived from leucine, valine, and isoleucine is catalyzed by a single multienzyme complex, branched-chain α-keto acid dehydrogenase (BCKD) complex.
+This complex uses thiamine pyrophosphate, lipoic acid, oxidized flavin adenine dinucleotide (FAD), NAD+, and CoA as its coenzymes and produces NADH.
+[Note: This reaction is similar to the conversion of pyruvate to acetyl CoA by the pyruvate dehydrogenase (PDH) complex (see p.
+109) and α-ketoglutarate to succinyl CoA by the α-ketoglutarate dehydrogenase complex (see p.
+112).
+The dihydrolipoyl dehydrogenase (Enzyme 3, or E3) component is identical in all three complexes.] 3.
+Dehydrogenations: Oxidation of the products formed in the BCKD reaction produces α-β-unsaturated acyl CoA derivatives and FADH2.
+These reactions are analogous to the FAD-linked dehydrogenation in the β-oxidation of fatty acids (see p.
+192).
+[Note: BCAA catabolism also results in glutamine and alanine being synthesized and sent out into the blood from muscle (see p.
+253).]
+
+IV.
+FOLIC ACID AND AMINO ACID METABOLISM
+
+Some synthetic pathways require the addition of single-carbon groups that exist in a variety of oxidation states, including formyl, methenyl, methylene, and methyl.
+These single-carbon groups can be transferred from carrier compounds such as THF and SAM to specific structures that are being synthesized or modified.
+The “one-carbon pool” refers to the single-carbon units attached to this group of carriers.
+[Note: CO2, coming from bicarbonate (HCO3–), is carried by the vitamin biotin (see p.
+385), which is a prosthetic group for most carboxylation reactions but is not considered a member of the one-carbon pool.
+Defects in the ability to add or remove biotin from carboxylases result in multiple carboxylase deficiency.
+Treatment is supplementation with biotin.]
+
+A.
+Folic acid and one-carbon metabolism
+
+The active form of folic acid, THF, is produced from folate by dihydrofolate reductase in a two-step reaction requiring two nicotinamide adenine dinucleotide phosphate (NADPH).
+The one-carbon unit carried by THF is bound to N5 or N10 or to both N5 and N10 .
+Figure 20.12 shows the structures of the various members of the THF family and their interconversions and indicates the sources of the one-carbon units and the synthetic reactions in which the specific members participate.
+[Note: Folate deficiency presents as a megaloblastic anemia because of decreased availability of the purines and of the thymidine monophosphate needed for DNA synthesis (see p.
+303).]
+
+V.
+BIOSYNTHESIS OF NONESSENTIAL AMINO ACIDS
+
+Nonessential amino acids are synthesized from intermediates of metabolism or, as in the case of tyrosine and cysteine, from the essential amino acids phenylalanine and methionine, respectively.
+The synthetic reactions for the nonessential amino acids are described below and are summarized in Figure 20.15.
+[Note: Some amino acids found in proteins, such as hydroxyproline and hydroxylysine (see p.
+45), are produced by posttranslational modification (after incorporation into a protein) of their precursor (parent) amino acids.]
+
+A.
+Synthesis from α-keto acids
+
+Alanine, aspartate, and glutamate are synthesized by transfer of an amino group to the α-keto acids pyruvate, oxaloacetate, and α-ketoglutarate, respectively.
+These transamination reactions (Fig.
+20.13; also see p.
+250) are the most direct of the biosynthetic pathways.
+Glutamate is unusual in that it can also be synthesized by reversal of oxidative deamination, catalyzed by glutamate dehydrogenase, when ammonia levels are high (see p.
+252).
+B.
+Synthesis by amidation 1.
+Glutamine: This amino acid, which contains an amide linkage with ammonia at the γ-carboxyl, is formed from glutamate by glutamine synthetase (see Fig.
+19.18, p.
+256).
+The reaction is driven by the hydrolysis of ATP.
+In addition to producing glutamine for protein synthesis, the reaction also serves as a major mechanism for the transport of ammonia in a nontoxic form.
+(See p.
+256 for a discussion of ammonia metabolism.) 2.
+Asparagine: This amino acid, which contains an amide linkage with ammonia at the β-carboxyl, is formed from aspartate by asparagine synthetase, using glutamine as the amide donor.
+Like the synthesis of glutamine, the reaction requires ATP and has an equilibrium far in the direction of amide synthesis.
+C.
+Proline
+
+Glutamate via glutamate semialdehyde is converted to proline by cyclization and reduction reactions.
+[Note: The semialdehyde can also be transaminated to ornithine.]
+
+D.
+Serine, glycine, and cysteineThe pathways of synthesis for these amino acids are interconnected.
+1.
+Serine: This amino acid arises from 3-phosphoglycerate, a glycolytic intermediate (see Fig.
+8.18, p.
+101), which is first oxidized to 3phosphopyruvate and then transaminated to 3-phosphoserine.
+Serine is formed by hydrolysis of the phosphate ester.
+Serine can also be formed from glycine through transfer of a hydroxymethyl group by serine hydroxymethyltransferase using N5,N10-MTHF as the one-carbon donor (see Fig.
+20.6A).
+[Note: Selenocysteine (Sec), the 21st genetically encoded amino acid, is synthesized from serine and selenium (see p.
+407), while serine is attached to transfer RNA.
+Sec is found in ~25 human proteins including glutathione peroxidase (see p.
+148) and thioredoxin reductase (see p.
+297).] 2.
+Glycine: This amino acid is synthesized from serine by removal of a hydroxymethyl group, also by serine hydroxymethyltransferase (see Fig.
+20.6A).
+THF is the one-carbon acceptor.
+3.
+Cysteine: This amino acid is synthesized by two consecutive reactions in which Hcy combines with serine, forming cystathionine, which, in turn, is hydrolyzed to α-ketobutyrate and cysteine (see Fig.
+20.8).
+[Note: Hcy is derived from methionine, as described on p.
+264.
+Because methionine is an essential amino acid, cysteine synthesis requires adequate dietary intake of methionine.]
+
+E.
+Tyrosine
+
+Tyrosine is formed from phenylalanine by PAH (see p.
+263).
+The reaction requires molecular oxygen and the coenzyme tetrahydrobiopterin (BH4), which is synthesized from guanosine triphosphate.
+One atom of molecular oxygen becomes the hydroxyl group of tyrosine, and the other atom is reduced to water.
+During the reaction, BH4 is oxidized to dihydrobiopterin (BH2).
+BH4 is regenerated from BH2 by NADH-requiring dihydropteridine reductase.
+Tyrosine, like cysteine, is formed from an essential amino acid and is, therefore, nonessential only in the presence of adequate dietary phenylalanine.
+VI.
+AMINO ACID METABOLISM DISORDERS
+
+These single gene disorders, a subset of the inborn errors of metabolism, are caused by mutations that generally result in abnormal proteins, most often enzymes.
+The inherited defects may be expressed as a total loss of enzyme activity or, more frequently, as a partial deficiency in catalytic activity.
+Without treatment, the amino acid disorders almost invariably result in intellectual disability or other developmental abnormalities as a consequence of harmful accumulation of metabolites.
+Although >50 of these disorders have been described, many are rare, occurring in <1 per 250,000 in most populations (Fig.
+20.14).
+Collectively, however, they constitute a very significant portion of pediatric genetic diseases (Fig.
+20.15).
+boxes.
+Classification of amino acids is color coded: Red = glucogenic; brown = glucogenic and ketogenic; green = ketogenic.
+Compounds in BLUE ALL CAPS are the seven metabolites to which all amino acid metabolism converges.
+CoA = coenzyme A; NAD(H) = nicotinamide adenine dinucleotide.
+A.
+Phenylketonuria
+
+PKU is the most common clinically encountered inborn error of amino acid metabolism (incidence 1:15,000).
+It is caused by a deficiency of PAH (Fig.
+20.16).
+Biochemically, PKU is characterized by hyperphenylalaninemia.
+The disease is characterized by feeding problems, vomiting, ketoacidosis, changes in muscle tone, neurologic problems that can result in coma (primarily because of the rise in leucine), and a characteristic maple syrup–like odor of the urine because of the rise in isoleucine.
+If untreated, the disease is fatal.
+If treatment is delayed, intellectual disability results.
+1.
+Classification: MSUD includes a classic type and several variant forms.
+The classic, neonatal-onset form is the most common type of MSUD.
+Individuals homozygous for cystathionine β-synthase deficiency exhibit dislocation of the lens (ectopia lentis), skeletal anomalies (long limbs and fingers), intellectual disability, and an increased risk for developing thrombi (blood clots).
+20.23A), early onset of arthritis in the large joints, and deposition of black pigment (ochronosis) in cartilage and collagenous tissue (see Fig.
+20.23B).
+Symptoms include feeding problems, vomiting, ketoacidosis, changes in muscle tone, and a characteristic sweet smell of the urine.
+Branched-chain amino acids are catabolized primarily in skeletal muscle.
+0.6.
+In an individual with the dihydrolipoyl dehydrogenase (E3)-deficient form of maple syrup urine disease, why would lactic acidosis be an expected finding?
+The three α-keto acid dehydrogenase complexes (pyruvate dehydrogenase [PDH], α-ketoglutarate dehydrogenase, and branched-chain α-keto acid dehydrogenase [BCKD]) have dihydrolipoyl dehydrogenase (Enzyme 3, or E3) in common.
+In E3-deficient maple syrup urine disease, in addition to the branched-chain amino acids and their α-keto acid derivatives accumulating as a result of decreased activity of BCKD, lactate will also be increased because of decreased activity of PDH.
+0.7.
+In contrast to the vitamin B6–derived pyridoxal phosphate required in most enzymic reactions involving amino acids, what coenzyme is required by the aromatic amino acid hydroxylases?
+Tetrahydrobiopterin, made from guanosine triphosphate, is the required coenzyme.
+Amino Acids: Conversion to Specialized Products 21
+
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+OVERVIEW
+
+In addition to serving as building blocks for proteins, amino acids are precursors of many nitrogen-containing compounds that have important physiologic functions (Fig.
+21.1).
+Heme biosynthesis
+
+The major sites of heme biosynthesis are the liver, which synthesizes a number of heme proteins (particularly the CYP proteins), and the erythrocyte-producing cells of the bone marrow, which are active in Hb synthesis.
+Clinical manifestations: The porphyrias are classified as erythropoietic or hepatic, depending on whether the enzyme deficiency occurs in the erythropoietic cells of the bone marrow or in the liver.
+Creatine
+
+Creatine phosphate (also called phosphocreatine), the phosphorylated derivative of creatine found in muscle, is a high-energy compound that provides a small but rapidly mobilized reserve of high-energy phosphates that can be reversibly transferred to adenosine diphosphate (Fig.
+21.19) to maintain the intracellular level of ATP during the first few minutes of intense muscular contraction.
+[Note: The amount of creatine phosphate in the body is proportional to the muscle mass.] 1.
+The amount excreted is proportional to the total creatine phosphate content of the body and, therefore, can be used to estimate muscle mass.
+When muscle mass decreases for any reason (for example, from paralysis or muscular dystrophy), the creatinine content of the urine falls.
+The major sites of heme biosynthesis are the liver, which synthesizes a number of hemeproteins (particularly cytochrome P450 enzymes), and the erythrocyte-producing cells of the bone marrow, which are active in hemoglobin synthesis.
+Inhibitors of human purine synthesis are extremely toxic to tissues, especially to developing structures such as in a fetus, or to cell types that normally replicate rapidly, including those of bone marrow, skin, gastrointestinal (GI) tract, immune system, or hair follicles.
+Adenylate kinase is particularly active in the liver and in muscle, where the turnover of energy from ATP is high.
+Its function is to maintain equilibrium among the adenine nucleotides (AMP, ADP, and ATP).
+Nucleoside diphosphates and triphosphates are interconverted by nucleoside diphosphate kinase, an enzyme that, unlike the monophosphate kinases, has broad substrate specificity.
+G.
+Purine salvage pathway
+
+Purines that result from the normal turnover of cellular nucleic acids, or the small amount that is obtained from the diet and not degraded, can be converted to nucleoside triphosphates and used by the body.
+This is referred to as the salvage pathway for purines.
+[Note: The numbers in brackets refer to the corresponding numbered citations in the text.] BMT = bone marrow transplantation; ERT = enzyme replacement therapy; Pi = inorganic phosphate; H2O2 = hydrogen peroxide; NH3 = ammonia.
+[1] An amino group is removed from AMP to produce IMP by AMP (adenylate) deaminase or from adenosine to produce inosine (hypoxanthine-ribose) by adenosine deaminase.
+[2] IMP and GMP are converted into their respective nucleoside forms, inosine and guanosine, by the action of 5′-nucleotidase.
+[3] Purine nucleoside phosphorylase converts inosine and guanosine into their respective purine bases, hypoxanthine and guanine.
+[Note: A mutase interconverts ribose 1-and ribose 5-phosphate.] [4] Guanine is deaminated to form xanthine.
+[5] Hypoxanthine is oxidized by molybdenum-containing xanthine oxidase (XO) to xanthine, which is further oxidized by XO to uric acid, the final product of human purine degradation.
+Uric acid is excreted primarily in the urine.
+C.
+Diseases associated with purine degradation 1.
+Treatments include bone marrow transplantation, enzyme replacement therapy, and gene therapy (see p.
+501).
+This enzyme is highly regulated (for example, it is strongly inhibited by deoxyadenosine triphosphate [dATP], a compound that is overproduced in bone marrow cells in individuals with adenosine deaminase [ADA] deficiency).
+ADA deficiency causes severe combined immunodeficiency disease.
+The end product of purine degradation is uric acid, a compound of low solubility whose overproduction or undersecretion causes hyperuricemia that, if accompanied by the deposition of monosodium urate crystals in joints and soft tissues and an inflammatory response to those crystals, results in gout.
+The first step in pyrimidine synthesis, the production of carbamoyl phosphate by carbamoyl phosphate synthetase II, is the regulated step in this pathway (it is inhibited by uridine triphosphate [UTP] and activated by PRPP).
+The UTP produced by this pathway can be converted to cytidine triphosphate.
+Deoxyuridine monophosphate can be converted to deoxythymidine monophosphate by thymidylate synthase, an enzyme targeted by anticancer drugs such as 5-fluorouracil.
+The regeneration of tetrahydrofolate from dihydrofolate produced in the thymidylate synthase reaction requires dihydrofolate reductase, an enzyme targeted by the drug methotrexate.
+Pyrimidine degradation results in soluble products.
+guanosine, cytidine, thymidine, and inosine monophosphates; d = deoxy; PPi = pyrophosphate; PRPP = 5-phosphoribosyl-1-pyrophosphate.
+Choose the ONE best answer.
+2.1.
+OVERVIEW
+
+Four major tissues play a dominant role in fuel metabolism: liver, adipose, muscle, and brain.
+These tissues contain unique sets of enzymes, such that each tissue is specialized for the storage, use, or generation of specific fuels.
+These tissues do not function in isolation but rather form part of a network in which one tissue may provide substrates to another or process compounds produced by other tissues.
+Effects on carbohydrate metabolism: The effects of insulin on glucose metabolism promote its storage and are most prominent in three tissues: liver, muscle, and adipose.
+In liver and muscle, insulin increases glycogen synthesis.
+In muscle and adipose, insulin increases glucose uptake by increasing the number of glucose transporters (GLUT-4; see p.
+97) in the cell membrane.
+Mechanism
+
+Insulin binds to specific, high-affinity receptors in the cell membrane of most tissues, including liver, muscle, and adipose.
+This is the first step in a cascade of reactions ultimately leading to a diverse array of biologic actions (Fig.
+23.7).
+1.
+Membrane effects: Glucose transport in some tissues, such as muscle and adipose, increases in the presence of insulin (Fig.
+23.8).
+The most immediate response is an increase in glucose transport into adipocytes and skeletal and cardiac muscle cells that occurs within seconds of insulin binding to its membrane receptor.
+Effects on protein metabolism: Glucagon increases uptake by the liver of amino acids supplied by muscle, resulting in increased availability of carbon skeletons for gluconeogenesis.
+[Note: Glucagon receptors are not found on skeletal muscle.] Glucagon binding results in activation of adenylyl cyclase in the plasma membrane (Fig.
+23.12; also see p.
+94).
+This causes a rise in cyclic AMP (cAMP), which, in turn, activates cAMP-dependent protein kinase A and increases the phosphorylation of specific enzymes or other proteins.
+This cascade of increasing enzymic activities results in the phosphorylation-mediated activation or inhibition of key regulatory enzymes involved in carbohydrate and lipid metabolism.
+An example of such a cascade in glycogen degradation is shown in Figure 11.9 on p.
+131.
+It inhibits insulin secretion, thereby preventing GLUT-4–mediated uptake of glucose by muscle and adipose tissues.
+Epinephrine assumes a critical role in hypoglycemia when glucagon secretion is deficient, for example, in the late stages of type 1 diabetes mellitus (see p.
+340).
+The prevention or correction of hypoglycemia fails when the secretion of both glucagon and epinephrine is deficient.
+2.
+Insulin increases glucose uptake (by glucose transporters (GLUT-4) in muscle and adipose tissue) and the synthesis of glycogen, protein, and triacylglycerol: It is an anabolic hormone.
+These actions are mediated by binding to its membrane tyrosine kinase receptor.
+The glucose transporter (GLUT-4) in adipose (and muscle) tissue is dependent on insulin.
+The increase in insulin drives glucose uptake by tissues such as muscle and adipose that have insulin-dependent glucose transporters, resulting in hypoglycemia.
+During this absorptive period, virtually all tissues use glucose as a fuel, and the metabolic response of the body is dominated by alterations in the metabolism of liver, adipose tissue, skeletal muscle, and brain.
+In this chapter, an “organ map” is introduced that traces the movement of metabolites between tissues.
+The goal is to create an expanded and clinically useful vision of whole-body metabolism.
+II.
+REGULATORY MECHANISMS
+
+The flow of intermediates through metabolic pathways is controlled by four mechanisms: 1) the availability of substrates, 2) allosteric regulation of enzymes, 3) covalent modification of enzymes, and 4) induction-repression of enzyme synthesis, primarily through regulation of transcription.
+Although this scheme may at first seem redundant, each mechanism operates on a different timescale (Fig.
+24.1) and allows the body to adapt to a wide variety of physiologic situations.
+In the absorptive state, these regulatory mechanisms insure that available nutrients are captured as glycogen, TAG, and protein.
+A.
+Allosteric effectors
+
+Allosteric changes usually involve rate-determining reactions.
+Glycerol 3-phosphate, the backbone for TAG synthesis, is provided by glycolysis (see p.
+189).
+The liver packages these endogenous TAG into very-low-density lipoprotein (VLDL) particles that are secreted into the blood for use by extrahepatic tissues, particularly adipose and muscle tissues (see Fig.
+24.3, ).
+C.
+Amino acid metabolism 1.
+They pass through the liver essentially unchanged and are metabolized in muscle (see p.
+266).
+2.
+Increased protein synthesis: The body does not store protein for energy in the same way that it maintains glycogen or TAG reserves.
+In a 70-kg man, white adipose tissue (WAT) weighs ~14 kg, or about half as much as the total muscle mass.
+The FA are released from the lipoproteins by lipoprotein lipase (LPL), an extracellular enzyme attached to the endothelial cells of capillary walls in many tissues, particularly adipose and muscle (see p.
+228).
+RESTING SKELETAL MUSCLE
+
+Skeletal muscle accounts for ~40% of the body mass in individuals of healthy weight, and it can use glucose, amino acids, FA, and ketone bodies as fuel.
+In the well-fed state, muscle takes up glucose via GLUT-4 (for energy and glycogen synthesis) and amino acids (for energy and protein synthesis).
+In contrast to liver, there is no covalent regulation of PFK-2 in skeletal muscle.
+Skeletal muscle is unique in being able to respond to substantial changes in the demand for ATP that accompanies contraction.
+At rest, muscle accounts for ~25% of the oxygen (O2) consumption of the body, whereas during vigorous exercise, it is responsible for up to 90%.
+This underscores the fact that skeletal muscle, despite its potential for transient periods of anaerobic glycolysis, is an oxidative tissue.
+A.
+Carbohydrate metabolism 1.
+Increased glucose transport: The transient increase in plasma glucose and insulin after a carbohydrate-rich meal leads to an increase in glucose transport into muscle cells (myocytes) by GLUT-4 (see p.
+97 and Fig.
+However, FA are of secondary importance as a fuel for resting muscle during the well-fed state, in which glucose is the primary source of energy.
+C.
+Amino acid metabolism 1.
+Increased protein synthesis: An increase in amino acid uptake and protein synthesis occurs in the absorptive period after ingestion of a meal containing protein (see Fig.
+24.7, and ).
+This synthesis replaces protein degraded since the previous meal.
+2.
+Increased branched-chain amino acid uptake: Muscle is the principal site for degradation of the BCAA because it contains the required transaminase (see p.
+266).
+The dietary BCAA escape metabolism by the liver and are taken up by muscle, where they are used for protein synthesis (see Fig.
+24.7, ) and as energy sources.
+VI.
+This sets into motion an exchange of substrates among the liver, adipose tissue, skeletal muscle, and brain that is guided by two priorities: 1) the need to maintain adequate plasma levels of glucose to sustain energy metabolism in the brain, red blood cells, and other glucose-requiring tissues and 2) the need to mobilize FA from TAG in WAT for the synthesis and release of ketone bodies by the liver to supply energy to other tissues and spare body protein.
+In fasting, substrates are not provided by the diet but are available from the breakdown of stores and/or tissues, such as glycogenolysis with release of glucose from the liver, lipolysis with release of FA and glycerol from TAG in adipose tissue, and proteolysis with release of amino acids from muscle.
+Recognition that the changes in fasting are the reciprocal of those in the fed state is helpful in understanding the ebb and flow of metabolism.
+VIII.
+The carbon skeletons for gluconeogenesis are derived primarily from glucogenic amino acids and lactate from muscle and glycerol from adipose tissue.
+Gluconeogenesis, favored by activation of fructose 1,6-bisphosphatase (because of decreased availability of its inhibitor fructose 2,6-bisphosphate; see p.
+121) and by induction of PEPCK by glucagon (see p.
+Consequently, FA in circulating TAG of lipoproteins are less available to adipose tissue than to muscle.
+X.
+RESTING SKELETAL MUSCLE IN FASTING
+
+Resting muscle switches from glucose to FA as its major fuel source in fasting.
+[Note: By contrast, exercising muscle initially uses creatine phosphate and its glycogen stores.
+During intense exercise, glucose 6-phosphate from glycogenolysis is converted to lactate by anaerobic glycolysis (see p.
+118).
+The contraction-based rise in AMP activates AMPK that phosphorylates and inactivates the muscle isozyme of ACC, decreasing malonyl CoA and allowing FA oxidation (see p.
+183).]
+
+A.
+Carbohydrate metabolism p.
+Therefore, the glucose from hepatic gluconeogenesis is unavailable to muscle and adipose.
+B.
+Lipid metabolism
+
+Early in fasting, muscle uses FA from adipose tissue and ketone bodies from the liver as fuels (Fig.
+24.15, and ).
+In prolonged fasting, muscle decreases its use of ketone bodies (thus sparing them for the brain) and oxidizes FA almost exclusively.
+Protein metabolism
+
+During the first few days of fasting, there is a rapid breakdown of muscle protein (for example, glycolytic enzymes), providing amino acids that are used by the liver for gluconeogenesis (see Fig.
+24.15, ).
+Because muscle does not have glucagon receptors, muscle proteolysis is initiated by a fall in insulin and sustained by a rise in glucocorticoids.
+[Note: Alanine and glutamine are quantitatively the most important glucogenic amino acids released from muscle.
+They are produced by the catabolism of BCAA (see p.
+267).
+In the second week of fasting, the rate of muscle proteolysis decreases, paralleling a decline in the need for glucose as a fuel for the brain, which has begun using ketone bodies as a source of energy.
+XI.
+This reduces the need for protein catabolism for gluconeogenesis: Ketone bodies spare glucose and, thus, muscle protein.
+The glutamine released from the muscle’s metabolism of BCAA is taken up by the kidney and acted upon by renal glutaminase and glutamate dehydrogenase (see p.
+256), producing αketoglutarate, which can be used as a substrate for gluconeogenesis, plus ammonia (NH3).
+The NH3 picks up protons from ketone body dissociation and is excreted in the urine as ammonium (NH4+), thereby decreasing the acid load in the body (Fig.
+24.19).
+Therefore, in long-term fasting, there is a switch from nitrogen disposal in the form of urea to disposal in the form of NH4 .
+[Note: As ketone body concentration rises, enterocytes, typically consumers of glutamine, become consumers of ketone bodies.
+Adipose tissue increases TAG synthesis and storage, whereas muscle increases protein synthesis to replace protein degraded since the previous meal.
+This sets into motion an exchange of substrates among the liver, adipose tissue, skeletal muscle, and brain that is guided by two priorities: 1) the need to maintain adequate plasma levels of glucose to sustain energy metabolism of the brain and other glucose-requiring tissues and 2) the need to mobilize fatty acids (FA) from adipose tissue and release ketone bodies from liver to supply energy to other tissues.
+The muscle can also use FA as fuel as well as ketone bodies supplied by the liver.
+Muscle protein is degraded to supply amino acids for the liver to use in gluconeogenesis but decreases as ketone bodies increase.
+Metabolic changes
+
+The metabolic abnormalities of T1D result from a deficiency of insulin that profoundly affects metabolism in three tissues: liver, skeletal muscle, and white adipose (Fig.
+25.3).
+1.
+Hyperglycemia is caused by increased hepatic production of glucose via gluconeogenesis, combined with diminished peripheral utilization (muscle and adipose tissue have the insulin-regulated glucose transporter GLUT-4; see p.
+97).
+Because exercise promotes glucose uptake into muscle and decreases the need for exogenous insulin, patients are advised to check blood glucose levels before or after intensive exercise to prevent or abort hypoglycemia.
+3.
+Insulin resistance
+
+Insulin resistance is the decreased ability of target tissues, such as the liver, white adipose, and skeletal muscle, to respond properly to normal (or elevated) circulating concentrations of insulin.
+For example, insulin resistance is characterized by increased hepatic glucose production, decreased glucose uptake by muscle and adipose tissue, and increased adipose lipolysis with production of free fatty acids (FFA).
+1.
+Metabolic changes
+
+The abnormalities of glucose and TAG metabolism in T2D are the result of insulin resistance expressed primarily in liver, skeletal muscle, and white adipose tissue (Fig.
+25.11).
+1.
+Hyperglycemia: Hyperglycemia is caused by increased hepatic production of glucose, combined with diminished use of glucose by muscle and adipose tissues.
+Insulin resistance is the decreased ability of target tissues, such as liver, white adipose, and skeletal muscle, to respond properly to normal (or elevated) circulating concentrations of insulin.
+[Note: Exceptions are athletes who have large amounts of lean muscle mass.] Measuring the waist size with a tape measure is also used to screen for obesity, because this measurement reflects the amount of fat in the central abdominal area of the body.
+The presence of excess central fat is associated with an increased risk for morbidity and mortality, independent of the BMI.
+[Note: A waist size ≥40 in (men) and ≥35 in (women) is considered a risk factor.]
+
+A.
+Body mass index
+
+The BMI (defined as weight in kg/[height in m]2) provides a measure of relative weight, adjusted for height.
+This allows comparisons within and between populations.
+The healthy range for the BMI is between 18.5 and 24.9.
+Individuals with a BMI between 25 and 29.9 are considered overweight, those with a BMI ≥30 are defined as obese, and a BMI >40 is considered severely (morbidly) obese (Fig.
+26.1).
+These cutoffs are based on studies examining the relationship of BMI to premature death and are similar in men and women.
+Adiponectin reduces FFA levels in the blood (by increasing FA oxidation in muscles) and has been associated with improved lipid profiles, increased insulin sensitivity resulting in better glycemic control, and reduced inflammation in patients with diabetes.
+[Note: Adiponectin levels decrease as body weight increases, whereas leptin levels increase.] 2.
+Importance of portal circulation: With obesity, there is increased release of FFA and secretion of proinflammatory cytokines, such as interleukin 6 (IL-6) and tumor necrosis factor-α (TNF-α), from adipose tissue.
+By contrast, FFA from lower body subq adipose depots enter the general circulation, where they can be oxidized in muscle and, therefore, reach the liver in lower concentration.
+D.
+Adipocyte size and number
+
+As TAG are stored, adipocytes can expand to an average of two to three times their normal volume (Fig.
+26.3).
+However, the ability of fat cells to expand is limited.
+With prolonged overnutrition, preadipocytes within adipose tissue are stimulated to proliferate and differentiate into mature fat cells, increasing the number of adipocytes.
+Thus, most obesity is due to a combination of increased fat cell size (hypertrophy) and number (hyperplasia).
+Obese individuals can have up to five times the normal number of adipocytes.
+[Note: Like other tissues, the adipose tissue undergoes continuous remodeling.
+The estimated average lifespan of an adipocyte is 10 years.] If excess calories cannot be accommodated within adipose tissue, the excess FA “spill over” into other tissues, such as muscle and the liver.
+METABOLIC EFFECTS
+
+The primary metabolic effects of obesity include dyslipidemias, glucose intolerance, and insulin resistance expressed primarily in the liver, skeletal muscle, and adipose tissue.
+These metabolic abnormalities reflect molecular signals originating from the increased mass of adipocytes (see Fig.
+25.9, p.
+343, and Fig.
+26.7).
+[Note: About 30% of obese individuals do not show these metabolic abnormalities.]
+
+A.
+27.6).] RMR also can be estimated using equations that include sex and age (RMR reflects lean muscle mass, which is highest in men and the young) as well as height and weight.
+A commonly used rough estimate is 1 kcal/kg/hour for men and 0.9 kcal/kg/hour for women.
+[Note: A basal metabolic rate (BMR) can be determined if more stringent environmental conditions are used, but it is not routinely done.
+RMR is ~10% higher than the BMR.] In an adult, the 24-hour RMR, known as the resting energy expenditure (REE), is ~1,800 kcal for men (70 kg) and 1,300 kcal for women (50 kg).
+From 60%–75% of the TEE in sedentary individuals is attributable to the REE (Fig.
+27.7).
+People who exercise strenuously on a regular basis may benefit from extra protein to maintain muscle mass, and a daily intake of ~1 g/kg has been recommended for athletes.
+Women who are pregnant or lactating require up to 30 g/day in addition to their basal requirements.
+To support growth, infants should consume 2 g/kg/day.
+[Note: Disease states influence protein needs.
+It may mask muscle and fat loss.
+Therefore, chronic malnutrition is reflected in the level of serum albumin.
+Typical symptoms include arrested growth, extreme muscle wasting and depletion of subcutaneous fat (emaciation), weakness, and anemia (Fig.
+27.22).
+Individuals with marasmus do not show the edema observed in kwashiorkor.
+[Note: Refeeding severely malnourished individuals can result in hypophosphatemia (see p.
+400), because any available phosphate is used to phosphorylate carbohydrate intermediates.
+Milk is frequently given because it is rich in phosphate.]
+
+Cachexia, a wasting disorder characterized by loss of appetite and muscle atrophy (with or without increased lipolysis) that cannot be reversed by conventional nutritional support, is seen with a number of chronic diseases, such as cancer and chronic pulmonary and renal disease.
+It is associated with decreased treatment tolerance and response and decreased survival time.
+VIII.
+NUTRITION TOOLS
+
+A set of tools has been developed that gives consumers information about what (and how much) they should eat as well as the nutritional content of the foods they do eat.
+Additional tools allow medical professionals to assess whether or not the nutritional needs of an individual are being met.
+A.
+MyPlate
+
+MyPlate was designed by the U.S.
+Department of Agriculture (USDA) to graphically illustrate its recommendations as to what food groups and how much of each should be consumed daily.
+In MyPlate, the relative amounts of each of five food groups (vegetables, grains, protein, fruit, and dairy) are represented by the relative size of their section on the plate (Fig.
+27.23).
+The number of servings depends on variables that include age and sex.
+[Note: MyPlate replaced MyPyramid in 2011.]
+
+B.
+Nutrition facts label
+
+Most types of packaged goods are required to have a Nutrition Facts label, or “food label” (Fig.
+27.24), that includes the size of a single serving, the Cal it provides, and the number of servings per container.
+In addition, a percent daily value (%DV) is shown for most nutrients listed.
+[Note: The %DV is based on a 2,000-Cal diet for healthy adults.] 1.
+Percent daily value: The %DV compares the amount of a given nutrient in a single serving of a product to the recommended daily intake for that nutrient.
+For example, the %DV for the micronutrients listed, as well as for total carbohydrates and fiber, are based on their recommended minimum daily intake.
+Thus, if the label lists 20% for calcium, one serving provides 20% of the minimum recommended amount of calcium needed each day.
+In contrast, the %DV for saturated fat, cholesterol, and sodium are based on their recommended maximum daily intake, and the %DV reflects what percentage of this maximum a serving provides.
+There is no %DV for protein because the recommended intake depends on body weight (see p.
+367).
+[Note: “Sugars” represents mono-and disaccharides.
+The remainder of the carbohydrate (total carbohydrate – [fiber + sugars]) is the oligo-and polysaccharides.] 2.
+Proposed revisions: In 2014, the USDA proposed the following changes to the Nutrition Facts label for implementation by 2018: Added sugars, vitamin D, and potassium are to be included; vitamins A and C, total fat, and Cal from fat are to be removed; and serving size is to be adjusted to reflect the amounts people are now consuming.
+Additionally, design changes to highlight key parts of the label were proposed (Fig.
+27.25).
+[Note: The proposed addition/removal of certain micronutrients is based on newer data on the risk for underingestion.]
+
+C.
+Nutrition assessment
+
+Nutrition assessment evaluates nutritional status based on clinical information.
+It includes (but is not limited to) dietary history, anthropometric measures, and laboratory data.
+[Note: Assessment findings may result in medical nutrition therapy, which is the treatment of medical conditions through changes in diet (for example, replacement of long-chain TAG with medium-chain TAG in malabsorption disorders) and/or the method of intake (for example, enteral [tube] or parenteral [IV] feeding).] 1.
+Dietary history: This is a record of food intake over a period of time.
+For a food diary, the specific types and exact amounts of food eaten are recorded in “real time” (as soon as possible after eating) for a period of 3–7 days.
+Retrospective approaches include a food frequency questionnaire (for example, what fruits were eaten and how often they were eaten in a typical day, week, or month) and a 24-hour recall of the specific foods and the amounts eaten in the last 24 hours.
+2.
+Anthropometric measures: These are physical measures of the body.
+They include (but are not limited to) weight, height, body mass index (an indicator of obesity, see p.
+In aging, lean muscle mass decreases and fat increases, resulting in decreased RMR.
+[Note: Drug–nutrient interactions can occur at any life stage but are more common as the number of medications increases as in aging.]
+
+Monoamine oxidase inhibitors (MAOI), used to treat depression (see p.
+[Note: These macrocytic anemias are commonly called megaloblastic because a deficiency of either vitamin (or both) causes accumulation of large, immature RBC precursors, known as megaloblasts, in the bone marrow and the blood (Fig.
+28.4).
+Hypersegmented neutrophils are also seen.] 1.
+Folate and anemia: Inadequate serum levels of folate can be caused by increased demand (for example, pregnancy and lactation; see p.
+Folate trap hypothesis
+
+The effects of cobalamin deficiency are most pronounced in rapidly dividing cells, such as the erythropoietic tissue of bone marrow and the mucosal cells of the intestine.
+Such tissues need both the N5,N10-methylene and N10-formyl forms of THF for the synthesis of nucleotides required for DNA replication (see pp.
+292 and 303).
+However, in vitamin B12 deficiency, the utilization of the N5-methyl form of THF in the B12 dependent methylation of Hcy to methionine is impaired.
+Because the methylated form cannot be converted directly to other forms of THF, folate is trapped in the N5-methyl form, which accumulates.
+The levels of the other forms decrease.
+Thus, cobalamin deficiency leads to a deficiency of the THF forms needed in purine and TMP synthesis, resulting in the symptoms of megaloblastic anemia.
+D.
+Clinical indications for cobalamin
+
+In contrast to other water-soluble vitamins, significant amounts (2–5 mg) of vitamin B12 are stored in the body.
+Deficiency
+
+Ascorbic acid deficiency results in scurvy, a disease characterized by sore and spongy gums, loose teeth, fragile blood vessels, hemorrhage, swollen joints, bone changes, and fatigue (Fig.
+28.9).
+Many of the deficiency symptoms can be explained by the decreased hydroxylation of collagen, resulting in defective connective tissue.
+A microcytic anemia caused by decreased absorption of iron may also be seen.
+B.
+Chronic disease prevention
+
+Vitamin C is one of a group of nutrients that includes vitamin E (see p.
+395) and β-carotene (see p.
+386), which are known as antioxidants.
+TPP is also required by branched-chain α-keto acid dehydrogenase of muscle (see p.
+266).
+Some individuals with alcoholism develop Wernicke-Korsakoff syndrome, a thiamine-deficiency state characterized by mental confusion, gait ataxia, nystagmus (a to-and-fro motion of the eyeballs), and ophthalmoplegia (weakness of eye muscles) with Wernicke encephalopathy as well as memory problems and hallucinations with Korsakoff dementia.
+The syndrome is treatable with thiamine supplementation, but recovery of memory is typically incomplete.
+VII.
+NIACIN (VITAMIN B3)
+
+Niacin, or nicotinic acid, is a substituted pyridine derivative.
+The biologically active coenzyme forms are nicotinamide adenine dinucleotide (NAD+) and its phosphorylated derivative, nicotinamide adenine dinucleotide phosphate (NADP+), as shown in Figure 28.13.
+Nicotinamide, a derivative of nicotinic acid that contains an amide instead of a carboxyl group, also occurs in the diet.
+Nicotinamide is readily deaminated in the body and, therefore, is nutritionally equivalent to nicotinic acid.
+NAD+ and NADP+ serve as coenzymes in oxidation–reduction reactions in which the coenzyme undergoes reduction of the pyridine ring by accepting two electrons from a hydride ion, as shown in Figure 28.14.
+The reduced forms of NAD+ and NADP+ are NADH and NADPH, respectively.
+[Note: A metabolite of tryptophan, quinolinate, can be converted to NAD(P).
+In comparison, 60 mg of tryptophan = 1 mg of niacin.] to NADH.
+[Note: The hydride ion consists of a hydrogen (H) atom plus an electron.] = phosphate.
+A.
+[Note: Vitamin A promotes bone growth.
+In excess, however, it is associated with decreased bone mineral density and increased risk of fractures.] 2.
+It performs this function by 1) increasing uptake of Ca2+ by the intestine, 2) minimizing loss of Ca2+ by the kidney by increasing reabsorption, and 3) stimulating resorption (demineralization) of bone when blood Ca2+ is low (see Fig.
+28.23).
+1.
+Effect on the intestine: Calcitriol stimulates intestinal absorption of Ca2+ by first entering the intestinal cell and binding to a cytosolic receptor.
+The 1,25-diOH-D3–receptor complex then moves to the nucleus where it selectively interacts with response elements on the DNA.
+As a result, Ca2+ uptake is enhanced by increased expression of the calcium-binding protein calbindin.
+Effect on bone: Bone is composed of collagen and crystals of Ca5(PO4)3OH (hydroxylapatite).
+When blood Ca2+ is low, 1,25-diOH-D3 stimulates bone resorption by a process that is enhanced by PTH.
+The result is an increase in serum Ca2+ .
+Therefore, bone is an important reservoir of Ca2+ that can be mobilized to maintain serum levels.
+Nutritional rickets: Vitamin D deficiency causes a net demineralization of bone, resulting in rickets in children and osteomalacia in adults (Fig.
+28.25).
+Rickets is characterized by the continued formation of the collagen matrix of bone, but incomplete mineralization results in soft, pliable bones.
+In osteomalacia, demineralization of preexisting bones increases their susceptibility to fracture.
+Insufficient exposure to daylight and/or deficiencies in vitamin D consumption occur predominantly in infants and the elderly.
+The low blood Ca2+ causes a rise in PTH and associated bone demineralization with release of Ca2+ and PO43− .
+Supplementation with vitamin D is an effective therapy.
+However, supplementation must be accompanied by PO43− reduction therapy to prevent further bone loss and precipitation of calcium phosphate crystals.
+3.
+Enhanced Ca2+ absorption and bone resorption results in hypercalcemia, which can lead to deposition of calcium salts in soft tissue (metastatic calcification).
+For example, osteocalcin and matrix Gla protein of bone and proteins C and S (involved in limiting the formation of blood clots) also undergo γcarboxylation.
+Deficiency can also affect bone health.
+2.
+Deficiency in the newborn: Because newborns have sterile intestines, they initially lack the bacteria that synthesize vitamin K.
+Because human milk provides only about one fifth of the daily requirement for vitamin K, it is recommended that all newborns receive a single intramuscular dose of vitamin K as prophylaxis against hemorrhagic disease of the newborn.
+D.
+Toxicity
+
+Prolonged administration of large doses of menadione can produce hemolytic anemia and jaundice in the infant, because of toxic effects on the RBC membrane.
+Therefore, it is no longer used to treat vitamin K deficiency.
+No UL for the natural form has been set.
+XIV.
+VITAMIN E
+
+The E vitamins consist of eight naturally occurring tocopherols, of which αtocopherol is the most active (Fig.
+28.28).
+Vitamin E functions as an antioxidant in prevention of nonenzymic oxidations (for example, oxidation of LDL (see p.
+232) and peroxidation of polyunsaturated FA by O2 and free radicals).
+[Note: Vitamin C regenerates active vitamin E.]
+
+A.
+They function in a number of processes including formation of bones and teeth, fluid balance, nerve conduction, muscle contraction, signaling, and catalysis.
+[Note: Several minerals are essential enzyme cofactors.] Like the organic vitamins (see Chapter 28), minerals are micronutrients required in mg or µg amounts.
+Those required by adults in the largest amounts (>100 mg/day) are referred to as the macrominerals.
+Minerals required in amounts between 1 and 100 mg/day are the microminerals (trace minerals).
+Ultratrace minerals are required in amounts <1 mg/day (Fig.
+29.1).
+[Note: The classification of specific minerals into these categories can vary among sources.] Mineral concentrations in the body are influenced by their rates of absorption and excretion.
+II.
+MACROMINERALS
+
+The macrominerals include calcium (Ca2+), phosphorus ([P] as inorganic phosphate [Pi, or PO43−]), magnesium (Mg2+), sodium (Na+), chloride (Cl−), and potassium (K+).
+[Note: The free ionic forms are electrolytes.]
+
+A.
+Calcium and phosphorus
+
+These macrominerals are considered together because they are components of hydroxylapatite (Ca5[PO4]3OH), which makes up bones and teeth.
+1.
+Calcium: Ca2+ is the most abundant mineral in the body, with ~98% being found in bones.
+The remainder is involved in a number of processes such as signaling, muscle contraction, and blood clotting.
+Ca2+ binds to a variety of proteins including calmodulin (see p.
+133), phospholipase A2 (see p.
+213), and protein kinase C (see p.
+205) and alters their activity.
+[Note: Calbindin is a vitamin D–induced intracellular Ca2+-binding protein involved in Ca2+ absorption in the intestine (see p.
+392).] Dairy products, many green vegetables (for example, broccoli, but not spinach), and fortified orange juice are good dietary sources.
+Although dietary deficiency syndromes are unknown, average Ca2+ intake in the United States is insufficient for optimal bone health.
+Toxicity is seen only with supplements (tolerable upper limit [UL] = 2,500 mg/day for adults).
+It can lead to bone demineralization (resorption).
+[Note: The hormonal regulation of serum Ca2+ levels was presented in the vitamin D section of Chapter 28 and is reviewed in 3.
+below.]
+
+Bone mass increases from infancy through the early reproductive years and then shows an age-related loss in both men and women that increases the risk for fracture.
+This loss is greatest in postmenopausal Caucasian women.
+Some studies have shown that supplementation with Ca2+ and vitamin D decreases this risk.
+2.
+Phosphorus: Free phosphate (Pi) is the most abundant intracellular anion.
+However, 85% of the body’s phosphorus is in the form of inorganic hydroxylapatite, with most of the remainder in intracellular organic compounds such as phospholipids, nucleic acids, ATP, and creatine phosphate.
+Phosphate is supplied as ATP for kinases and as Pi for phosphorylases (for example, glycogen phosphorylase, see p.
+128).
+[Note: Its addition (by kinases) or removal (by phosphatases) is an important means of covalent regulation of enzymes (see Chapter 24).] Phosphorus is widely distributed in food (milk is a good source), and dietary deficiency is rare.
+Hypophosphatemia can be caused by refeeding carbohydrates to malnourished patients (refeeding syndrome, see p.
+Muscle weakness is a common symptom.
+Hyperphosphatemia is caused primarily by decreased PTH levels.
+The excess Pi can combine with Ca2+ and form crystals that deposit in soft tissue (metastatic calcification).
+[Note: The Ca2+/Pi ratio is important for bone formation (the ratio is ~2/1 in bone), and some experts are concerned that replacement of Ca2+-rich milk by Ca2+-poor, Pi-rich soft drinks can affect bone health.] 3.
+Hormonal regulation: Serum levels of Ca2+ and Pi are primarily controlled by calcitriol (1,25-dihydroxycholecalciferol, the active form of vitamin D) and PTH, both of which respond to a decrease in serum Ca2+ .
+Calcitriol, produced by the kidneys, increases serum Ca2+ and Pi by increasing bone resorption and intestinal absorption and renal reabsorption of Ca2+ and Pi (Fig.
+29.2).
+PTH (from the parathyroid glands) increases serum Ca2+ by increasing bone resorption, increasing renal reabsorption of Ca2+ , and activating the renal 1-hydroxylase that produces calcitriol from calcidiol (see p.
+390) (Fig.
+29.3).
+[Note: High serum Pi increases PTH and decreases calcitriol.] A third hormone, calcitonin (from the C cells of the thyroid gland), responds to elevated serum Ca2+ levels by promoting bone mineralization and increasing renal excretion of Ca2+ (and Pi).
+B.
+Magnesium
+
+About 60% of the body’s Mg2+ is in bone, but it accounts for just 1% of the bone mass.
+The mineral is required by a variety of enzymatic reactions, including phosphorylation by kinases (Mg2+ binds the ATP cosubstrate) and phosphodiester bond formation by DNA and RNA polymerases.
+Mg2+ is widely distributed in foods, but the average intake in the United States is below the recommended level.
+Hypomagnesemia can result from decreased absorption or increased excretion of Mg2+ .
+Symptoms include hyperexcitability of skeletal muscles and nerves and cardiac arrhythmias.
+With hypermagnesemia, hypotension is seen.
+[Note: Magnesium sulfate is used in the treatment of preeclampsia, a hypertensive disorder of pregnancy.]
+
+C.
+Sodium, chloride, and potassium
+
+These macrominerals are considered together because they play important roles in several physiologic processes.
+[Note: Chronic hyponatremia increases Ca2+ excretion and can result in osteoporosis (low bone mass).] 2.
+Potassium: In contrast to Na+, K+ is primarily an intracellular electrolyte.
+[Note: The concentration differential of Na+ and K+ across the cell membrane is maintained by the Na+/K+ ATPase (Fig.
+29.4).] In contrast to Na+ and Cl−, K+ (like Mg2+) is underingested in Western diets because its primary sources, fruits and vegetables, are underingested.
+[Note: Increasing dietary K+ decreases BP by increasing Na+ excretion.] There is a narrow range for normal serum K+ levels, and even modest changes (up or down, resulting in hyper-or hypokalemia) can result in cardiac arrhythmias and skeletal muscle weakness.
+[Note: Hypokalemia can result from the inappropriate use of laxatives to lose weight.] No UL for K+ has been established.
+III.
+MICROMINERALS (TRACE MINERALS)
+
+The trace minerals include copper (Cu), iron (Fe), manganese (Mn), and zinc (Zn).
+They are required by adults in amounts between 1 and 100 mg/day.
+A.
+Copper
+
+Cu is a key component of several enzymes that play critical functions in the body (Fig.
+29.5).
+Deficiency of which mineral can cause bone pain, tetany (intermittent muscle spasms), paresthesia (a “pins and needles” sensation), and an increased tendency to bleed?
+9.7.
+Deficiency of which mineral can result in goiter and a decreased metabolic rate?
+Correct answers = L, B, I, K, M, A, D.
+Hypernatremia (elevation of serum sodium) can lead to water retention that can cause hypertension in salt-sensitive populations (for example, African Americans).
+Chloride is the major extracellular anion.
+[Note: Sodium is the major extracellular cation, potassium is the major intracellular cation, and phosphate is the major intracellular anion.
+The concentration differential across the membrane is maintained by active transport.] Carbohydrate metabolism involves the generation of phosphorylated intermediates.
+Refeeding severely malnourished individuals traps phosphate and results in hypophosphatemia.
+Muscle weakness is a common symptom.
+Selenocysteine, an amino acid formed from serine and selenium, is found in proteins (selenoproteins) such as glutathione peroxidase, deiodinases, and thioredoxin reductase.
+Zinc fingers are a type of structural motif found in proteins (for example, transcription factors) that bind to DNA.
+Severe deficiency of zinc as a result of mutations to its intestinal transporter can result in acrodermatitis enteropathica, which is characterized by dermatitis, diarrhea, and alopecia.
+Calcium is required for bone mineralization, muscle contraction, nerve conduction, and blood clotting.
+Its deficiency will affect all of these processes.
+Increased bone resorption
+
+B.
+Parathyroid hormone (PTH) increases bone resorption (demineralization) resulting in the release of calcium and phosphate.
+By convention, the bases located along the resulting deoxyribose-phosphate backbone are always written in sequence from the 5′-end of the chain to the 3′-end.
+For example, the sequence of bases in the DNA shown in Figure 30.2D (5′-TACG-3′) is read “thymine, adenine, cytosine, guanine.” Phosphodiester linkages between nucleotides can be hydrolyzed enzymatically by a family of nucleases, deoxyribonucleases for DNA and ribonucleases for RNA, or cleaved hydrolytically by chemicals.
+[Note: Only RNA is cleaved by alkali.]
+
+B.
+Double helix
+
+In the double helix, the two chains are coiled around a common axis called the helical axis.
+The chains are paired in an antiparallel manner (that is, the 5′-end of one strand is paired with the 3′-end of the other strand), as shown in Figure 30.3.
+In the DNA helix, the hydrophilic deoxyribose-phosphate backbone of each chain is on the outside of the molecule, whereas the hydrophobic bases are stacked inside.
+The overall structure resembles a twisted ladder.
+The spatial relationship between the two strands in the helix creates a major (wide) groove and a minor (narrow) groove.
+These grooves provide access for the binding of regulatory proteins to their specific recognition sequences along the DNA chain.
+[Note: Certain anticancer drugs, such as dactinomycin (actinomycin D), exert their cytotoxic effect by intercalating into the narrow groove of the DNA double helix, thereby interfering with DNA (and RNA) synthesis.] 1.
+Base-pairing: The bases of one strand of DNA are paired with the bases of the second strand, so that an adenine (A) is always paired with a thymine (T), and a cytosine (C) is always paired with a guanine (G).
+[Note: The base pairs are perpendicular to the helical axis (see Fig.
+30.3).] Therefore, one polynucleotide chain of the DNA double helix is always the complement of the other.
+Given the sequence of bases on one chain, the sequence of bases on the complementary chain can be determined (Fig.
+30.4).
+[Note: The specific base-pairing in DNA leads to the Chargaff rule, which states that in any sample of dsDNA, the amount of A equals the amount of T, the amount of G equals the amount of C, and the total amount of purines (A + G) equals the total amount of pyrimidines (T + C).] The base pairs are held together by hydrogen bonds: two between A and T and three between G and C (Fig.
+30.5).
+These hydrogen bonds, plus the hydrophobic interactions between the stacked bases, stabilize the structure of the double helix.
+2.
+DNA strand separation: The two strands of the double helix separate when hydrogen bonds between the paired bases are disrupted.
+Disruption can occur in the laboratory if the pH of the DNA solution is altered so that the nucleotide bases ionize, or if the solution is heated.
+[Note: Covalent phosphodiester bonds are not broken by such treatment.] When DNA is heated, the temperature at which one half of the helical structure is lost is defined as the melting temperature (Tm).
+The loss of helical structure in DNA, called denaturation, can be monitored by measuring its absorbance at 260 nm.
+[Note: ssDNA has a higher relative absorbance at this wavelength than does dsDNA.] Because there are three hydrogen bonds between G and C but only two between A and T, DNA that contains high concentrations of A and T denatures at a lower temperature than does G-and C-rich DNA (Fig.
+30.6).
+Under appropriate conditions, complementary DNA strands can reform the double helix by the process called renaturation (or, reannealing).
+[Note: Separation of the two strands over short regions occurs during both DNA and RNA synthesis.] 3.
+Structural forms: There are three major structural forms of DNA: the B form (described by Watson and Crick in 1953), the A form, and the Z form.
+The B form is a right-handed helix with 10 base pairs (bp) per 360° turn (or twist) of the helix, and with the planes of the bases perpendicular to the helical axis.
+Chromosomal DNA is thought to consist primarily of B-DNA (Fig.
+30.7 shows a space-filling model of B-DNA).
+The A form is produced by moderately dehydrating the B form.
+It is also a right-handed helix, but there are 11 bp per turn, and the planes of the base pairs are tilted 20° away from the perpendicular to the helical axis.
+The conformation found in DNA–RNA hybrids (see p.
+418) or RNA–RNA double-stranded regions is probably very close to the A form.
+Z-DNA is a left-handed helix that contains 12 bp per turn (see Fig.
+30.7).
+[Note: The deoxyribose-phosphate backbone zigzags, hence, the name Z-DNA.] Stretches of Z-DNA can occur naturally in regions of DNA that have a sequence of alternating purines and pyrimidines (for example, poly GC).
+Transitions between the B and Z helical forms of DNA may play a role in regulating gene expression.
+C.
+Abnormal base removal: In BER, abnormal bases, such as uracil, which can occur in DNA by either deamination of cytosine or improper use of dUTP instead of dTTP during DNA synthesis, are recognized by specific DNA glycosylases that hydrolytically cleave them from the deoxyribosephosphate backbone of the strand.
+This leaves an apyrimidinic site, or apurinic if a purine was removed, both referred to as AP sites.
+2.
+AP site recognition and repair: Specific AP endonucleases recognize that a base is missing and initiate the process of excision and gap filling by making an endonucleolytic cut just to the 5′-side of the AP site.
+A deoxyribose phosphate lyase removes the single, base-free, sugar phosphate residue.
+DNA pol I and DNA ligase complete the repair process.
+D.
+Double-strand break repair
+
+Ionizing radiation, chemotherapeutic agents such as doxorubicin, and oxidative free radicals (see p.
+148) can cause double-strand breaks in DNA that can be lethal to the cell.
+[Note: Such breaks also occur naturally during genetic recombination.] dsDNA breaks cannot be corrected by the previously described strategy of excising the damage on one strand and using the undamaged strand as a template for replacing the missing nucleotide(s).
+Instead, they are repaired by one of two systems.
+The first is nonhomologous end joining (NHEJ), in which a group of proteins mediates the recognition, processing, and ligation of the ends of two DNA fragments.
+However, some DNA is lost in the process.
+Consequently, NHEJ is error prone and mutagenic.
+Defects in NHEJ are associated with a predisposition to cancer and immunodeficiency syndromes.
+The second repair system, homologous recombination (HR), uses the enzymes that normally perform genetic recombination between homologous chromosomes during meiosis.
+This system is much less error prone (“error-free”) than NHEJ because any DNA that was lost is replaced using homologous DNA as a template.
+HR occurs in late S and G2 of the cell cycle, whereas NHEJ can occur anytime.
+For example, the mRNA for tropomyosin (TM), an actin filament–binding protein of the cytoskeleton (and of the contractile apparatus in muscle cells), undergoes extensive tissue-specific alternative splicing with production of multiple isoforms of the TM protein.
+VI.
+CHAPTER SUMMARY
+
+Three major types of RNA participate in the process of protein synthesis: ribosomal RNA (rRNA), transfer RNA (tRNA), and messenger RNA (mRNA), as shown in Figure 31.20.
+They are unbranched polymers of nucleotides but differ from DNA by containing ribose instead of deoxyribose and uracil instead of thymine.
+rRNA is a component of the ribosomes.
+tRNA serves as an adaptor molecule that carries a specific amino acid to the site of protein synthesis.
+mRNA (coding RNA) carries genetic information from DNA for use in protein synthesis.
+The process of RNA synthesis is called transcription, and the substrates are ribonucleoside triphosphates.
+The enzyme that synthesizes RNA is RNA polymerase (RNA pol).
+In prokaryotic cells, the core enzyme has five subunits (2 α, 1 β, 1 β′, and 1 Ω) and possesses 5′→3′ polymerase activity needed for transcription.
+The core enzyme requires an additional subunit, sigma (σ) factor, to recognize the nucleotide sequence (promoter region) at the beginning of the DNA to be transcribed.
+This region contains consensus sequences that are highly conserved and include the −10 Pribnow box and the −35 sequence.
+Another protein, rho (ρ), is required for termination of transcription of some genes.
+There are three distinct types of RNA pol in the nucleus of eukaryotic cells.
+RNA pol I synthesizes the precursor of rRNA in the nucleolus.
+In the nucleoplasm, RNA pol II synthesizes the precursors for mRNA and some noncoding RNA, and RNA pol III synthesizes the precursors of tRNA and 5S rRNA.
+In both prokaryotes and eukaryotes, RNA pol does not require a primer.
+Proofreading involves the polymerase backtracking and cleaving the transcript.
+Core promoters for genes transcribed by RNA pol II contain cis-acting consensus sequences, such as the TATA (Hogness) box, which serve as binding sites for transacting general transcription factors.
+Upstream of these are proximal regulatory elements, such as the CAAT and GC boxes, and distal regulatory elements, such as enhancers.
+Genetic analysis shows that the patient’s gene for the muscle protein dystrophin contains a mutation in its promoter region.
+Of the choices listed, which would be the most likely effect of this mutation?
+A.
+Initiation of dystrophin transcription will be defective.
+B.
+Termination of dystrophin transcription will be defective.
+C.
+Capping of dystrophin messenger RNA will be defective.
+D.
+Splicing of dystrophin messenger RNA will be defective.
+E.
+Tailing of dystrophin messenger RNA will be defective.
+Correct answer = A.
+Mutations in the promoter typically prevent formation of the RNA polymerase II transcription initiation complex, resulting in a decrease in the initiation of messenger RNA (mRNA) synthesis.
+A deficiency of dystrophin mRNA will result in a deficiency in the production of the dystrophin protein.
+Capping, splicing, and tailing defects are not a consequence of promoter mutations.
+They can, however, result in mRNA with decreased stability (capping and tailing defects) or an mRNA in which exons have been skipped (lost) or introns retained (splicing defects).
+1.3.
+A mutation to this sequence in eukaryotic messenger RNA (mRNA) will affect the process by which the 3′-end polyadenylate (poly-A) tail is added to the mRNA.
+A.
+AAUAAA
+
+B.
+CAAT
+
+C.
+CCA
+
+D.
+GU… A…AG
+
+E.
+TATAAA
+
+Correct answer = A.
+An endonuclease cleaves mRNA just downstream of this polyadenylation signal, creating a new 3′-end to which polyadenylate polymerase adds the poly-A tail using ATP as the substrate in a template-independent process.
+CAAT and TATAAA are sequences found in promoters for RNA polymerase II.
+CCA is added to the 3′-end of pre-transfer RNA by nucleotidyltransferase.
+GU…A…AG denotes an intron in eukaryotic premRNA.
+1.4.
+This protein factor identifies the promoter of protein-coding genes in eukaryotes.
+A.
+Pribnow box
+
+B.
+Rho
+
+C.
+Sigma
+
+D.
+TFIID E.
+U1
+
+Correct answer = D.
+The general transcription factor TFIID recognizes and binds core promoter elements such as the TATA-like box in eukaryotic protein-coding genes.
+These genes are transcribed by RNA polymerase II.
+The
+
+Pribnow box is a cis-acting element in prokaryotic promoters.
+Rho is involved in the termination of prokaryotic transcription.
+Sigma is the subunit of prokaryotic RNA polymerase that recognizes and binds the prokaryotic promoter.
+U1 is a ribonucleoprotein involved in splicing of eukaryotic premRNA.
+1.5.
+What is the sequence (conventionally written) of the RNA product of the DNA template sequence, GATCTAC, also conventionally written?
+Correct answer = 5′-GUAGAUC-3′.
+Nucleic acid sequences are conventionally written 5′ to 3′.
+The template strand (5′-GATCTAC-3′) is used as 3′CATCTAG-5′.
+The RNA product is complementary to the template strand (and identical to the coding strand), with U replacing T.
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+OVERVIEW
+
+Genetic information, stored in the chromosomes and transmitted to daughter cells through DNA replication, is expressed through transcription to RNA and, in the case of messenger RNA (mRNA), subsequent translation into proteins (polypeptides) as shown in Figure 32.1.
+[Note: The proteome is the complete set of proteins expressed in a cell.] The process of protein synthesis is called translation because the “language” of the nucleotide sequence on the mRNA is translated into the language of an amino acid sequence.
+Translation requires a genetic code, through which the information contained in the nucleotide sequence is expressed to produce a specific amino acid sequence.
+Any alteration in the nucleotide sequence may result in an incorrect amino acid being inserted into the protein, potentially causing disease or even death of the organism.
+Newly made immature (nascent) proteins undergo a number of processes to achieve their functional form.
+They must fold properly, and misfolding can result in aggregation or degradation of the protein.
+Many proteins are covalently modified to alter their activities.
+Lastly, proteins are targeted to their final intra-or extracellular destinations by signals present in the proteins themselves.
+II.
+THE GENETIC CODE
+
+The genetic code is a “dictionary” that identifies the correspondence between a sequence of nucleotide bases and a sequence of amino acids.
+Each individual “word” in the code is composed of three nucleotide bases.
+These genetic words are called codons.
+A.
+Codons
+
+Codons are presented in the mRNA language of adenine (A), guanine (G), cytosine (C), and uracil (U).
+Their nucleotide sequences are always written from the 5′-end to the 3′-end.
+The four nucleotide bases are used to produce the three-base codons.
+Therefore, 64 different combinations of bases exist, taken three at a time (a triplet code), as shown in the table in Figure 32.2.
+many common amino acids are shown as examples.
+1.
+How to translate a codon: This table can be used to translate any codon and, thus, to determine which amino acids are coded for by an mRNA sequence.
+For example, the codon AUG codes for methionine ([Met] see Fig.
+32.2).
+[Note: AUG is the initiation (start) codon for translation.] Sixty-one of the 64 codons code for the 20 standard amino acids (see p.
+1).
+2.
+Termination codons: Three of the codons, UAA, UAG, and UGA, do not code for amino acids but, rather, are termination (also called stop, or nonsense) codons.
+[Note: In myotonic dystrophy, a muscle disorder, gene silencing is the result of splicing alterations due to triplet expansion.] c.
+Frameshift mutations: If one or two nucleotides are either deleted from or added to the coding region of an mRNA, a frameshift mutation occurs, altering the reading frame.
+This can result in a product with a radically different amino acid sequence or a truncated product due to the eventual creation of a termination codon (Fig.
+32.5).
+If three nucleotides are added, a new amino acid is added to the peptide.
+If three are deleted, an amino acid is lost.
+Loss of three nucleotides maintains the reading frame but can result in serious pathology.
+[Note: BJ had not eaten for ~8 hours prior to the blood draw.]
+
+Diagnosis: MI, the irreversible necrosis (death) of heart muscle secondary to ischemia (decreased blood supply), is caused by the occlusion (blockage) of a blood vessel most commonly by a blood clot (thrombus).
+BJ subsequently is determined to have heterozygous familial hypercholesterolemia (FH), also known as type IIa hyperlipidemia.
+Heart muscle normally uses aerobic metabolism to meet its energy needs.
+However, in hypoxia, anaerobic glycolysis is increased.
+What allosteric activator of glycolysis is responsible for this effect?
+With hypoxia, what will be the end product of glycolysis?
+TQ4.
+One of the reasons for encouraging smoking cessation and exercise for BJ is that these changes raise the level of HDL, and elevated HDL reduces the risk for CHD.
+How does a rise in HDL reduce the risk for CHD?
+Case 2: Severe Fasting Hypoglycemia
+
+Patient Presentation: JS is a 4-month-old boy whose mother is concerned about the “twitching” movements he makes just before feedings.
+JS was prescribed calcium supplements because chronic acidosis can cause bone demineralization, resulting in osteopenia.
+Vitamin D (1,25-diOH-D3) was also prescribed because vitamin D:
+
+A.
+binds Gq protein–coupled membrane receptors and causes a rise in inositol trisphosphate with release of calcium from intracellular stores.
+B.
+cannot be synthesized by humans and, therefore, must be supplied in the diet.
+C.
+is a fat-soluble vitamin that increases intestinal absorption of calcium.
+D.
+is the coenzyme-prosthetic group for calbindin, a calcium transporter in the intestine.
+RQ3.
+The hepatomegaly and renomegaly seen in JS are primarily the result of an increase in the amount of glycogen stored in these organs.
+What is the basis for glycogen accumulation in these organs?
+A.
+Glycolysis is downregulated, which pushes glucose to glycogenesis.
+B.
+Increased oxidation of fatty acids spares glucose for glycogenesis.
+C.
+Glucose 6-phosphate is an allosteric activator of glycogen synthase b.
+D.
+Case 4: Hypoglycemia, Hyperketonemia, and Liver Dysfunction
+
+Patient Presentation: AK, a 59-year-old male with slurred speech, ataxia (loss of skeletal muscle coordination), and abdominal pain, was dropped off at the Emergency Department (ED).
+Focused History: AK is known to the ED staff from previous visits.
+Gangliosides are derived from ceramides, lipids with a sphingosine backbone.
+Prostaglandins of the 2 series (such as PGI2) are derived from the 20 carbon polyunsaturated fatty acid arachidonic acid.
+Sphingomyelin is a sphingophospholipid derived from ceramide.
+Vitamin D is derived from an intermediate in the biosynthetic pathway for the sterol cholesterol.
+RQ2.Answer = A.
+Statins inhibit hydroxymethylglutaryl coenzyme A (HMG CoA) reductase, thereby preventing the nicotinamide adenine dinucleotide phosphate (NADPH)-dependent reduction of HMG CoA to mevalonate and decreasing cholesterol biosynthesis (see figure below).
+The decrease in cholesterol content caused by statins results in movement of the sterol regulatory element–binding protein-2 (SREBP-2) in complex with SREBP cleavage– activating protein (SCAP) from the endoplasmic reticular membrane to the Golgi membrane.
+SREBP-2 is cleaved, generating a transcription factor that moves to the nucleus and binds to the sterol regulatory element upstream of the genes for HMG CoA reductase and the low-density lipoprotein (LDL) receptor, increasing their expression.
+Humans are unable to degrade the steroid nucleus to CO2 +
+
+H2O.
+The FA gets esterified to the glycerol backbone, resulting in an increase in TAG that gets sent out of the liver as components of very-low-density lipoproteins (VLDL).
+Case 3: Answers to Thought Questions
+
+TQ1.Hypoinsulinemia results in hyperglycemia because insulin is required for the uptake of blood glucose by muscle and adipose tissue.
+[Note: The BUN value also reflects dehydration.] Muscle proteolysis and amino acid catabolism are occurring as a result of the fall in insulin.
+(Recall that skeletal muscle does not express the glucagon receptor.) Amino acid catabolism produces ammonia (NH3), which is converted to urea by the hepatic urea cycle and sent into the blood.
+Degradation of branched-chain amino acids in skeletal muscle results in the release of large amounts of glutamine (Gln) into the blood.
+She also thinks she is getting the flu because her muscles and joints ache (myalgia and arthralgia, respectively), and she has had a headache for the last few days.
+Upon questioning, KL reports that she and her husband took a camping trip through New England last month.
+NE bound to receptors on smooth muscle cells causes vasoconstriction and, thus, raises blood pressure.
+Case 5: Sun Sensitivity with Xeroderma Pigmentosum
+
+Answer = D.
+Pyrimidine dimers are the characteristic DNA lesions caused by ultraviolet (UV) radiation.
+Their repair involves the excision of an oligonucleotide containing the dimer and replacement of that oligonucleotide, a process known as nucleotide excision repair (NER).
+(See figure at right for a representation of the process in prokaryotes.) DNA repair systems are found in prokaryotes and eukaryotes.
+Nothing is error free, but the homologous recombination (HR) method of double-strand break repair is much less prone to error than is the nonhomologous end joining (NHEJ) method because any DNA that was lost is replaced.
+Mismatched-base repair (MMR) involves identification and repair of the newly synthesized (daughter) strand.
+In prokaryotes, the extent of strand methylation is used to discriminate between the strands.
+Base excision repair (BER), the mechanism by which uracil is removed from DNA, utilizes a glycosylase to remove the base, creating an apyrimidinic or apurinic (AP) site.
+The sugar-phosphate is then removed by the actions of an endo-and exonuclease.
+Answer = A.
+All replication requires an RNA primer because DNA polymerases (pol) cannot initiate DNA synthesis.
+The chromatin of eukaryotes gets decondensed (relaxed) for replication.
+Relaxation can be accomplished, for example, by acetylation via histone acetyltransferases.
+Prokaryotes have more than one DNA pol.
+For example, pol III extends the RNA primer with DNA, and pol I removes the primer and replaces it with DNA.
+Replication is initiated at specific locations (one in prokaryotes, many in eukaryotes) that are recognized by proteins (for example, DnaA in prokaryotes).
+Deoxynucleoside monophosphates (dNMP) are joined by a phosphodiester bond that links the 3′hydroxyl group of the last dNMP added with the 5′-phosphate group of the incoming nucleotide, thereby forming a 3′→5′-phosphodiester bond as pyrophosphate is released.
+Proofreading occurs during replication in the S (synthesis of DNA) phase of the cell cycle and involves the 3′→5′ exonuclease activity possessed by some DNA pol (see figure below).
+Because repair can occur independently of replication, it can be performed outside of the S phase.
+Case 6: Dark Urine and Yellow Sclerae with
+
+Answer = B.
+Glutathione in its reduced form (G-SH) is an important antioxidant.
+The selenium-containing enzyme glutathione peroxidase reduces hydrogen peroxide (H2O2, a reactive oxygen species) to water as glutathionine is oxidized (G-S-S-G).
+Reduced nicotinamide adenine dinucleotide phosphate (NADPH)requiring glutathionine reductase regenerates G-SH from G-S-S-G (see Figure A).
+The NADPH is supplied by the oxidative reactions of the pentose phosphate pathway (see Figure B), which is regulated by the availability of NADPH at the glucose 6-phosphate dehydrogenase (G6PD)-catalyzed step (the first step).
+[Note: The degree of the hyperammonemia is usually less severe than that seen in the neonatal onset forms.] The shift in the ratio results, in part, in skeletal muscle proteolysis, and the amino acids that are released get degraded.
+Degradation involves transamination by pyridoxal phosphate–requiring aminotransferases that generate the α-keto acid derivative of the amino acid + glutamate.
+The glutamate undergoes oxidative deamination to α-ketoglutarate and ammonia (NH3) by glutamate dehydrogenase (GDH; see figure at right).
+Ala is generated in skeletal muscle from the catabolism of the branched-chain amino acids (BCAA).

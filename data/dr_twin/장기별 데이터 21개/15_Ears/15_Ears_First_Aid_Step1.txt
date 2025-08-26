@@ -1,0 +1,2442 @@
+Do not spend time learning details of organic chemistry, mechanisms, or physical chemistry.
+Detailed chemical structures are infrequently tested; however, many structures have been included here to help students learn reactions and the important enzymes involved.
+Familiarity with the biochemical techniques that have medical relevance—such as ELISA, immunoelectrophoresis, Southern blotting, and PCR—is useful.
+Review the related biochemistry when studying pharmacology or genetic diseases as a way to reinforce and integrate the material.
+H1 histone (linker) Supercoiled structure Heterochromatin Euchromatin Metaphase chromosome Nucleosome (H2A, H2B, H3, H4) 2 DNA DNA double-helix
+
+DNA exists in the condensed, chromatin form to fit into the nucleus.
+DNA loops twice around a histone octamer to form a nucleosome (“beads on a string”).
+H1 binds to the nucleosome and to “linker DNA,” thereby stabilizing the chromatin fiber.
+Phosphate groups give DNA a ⊝ charge.
+Lysine and arginine give histones a ⊕ charge.
+In mitosis, DNA condenses to form chromosomes.
+DNA and histone synthesis occurs during S phase.
+Mitochondria have their own DNA, which is circular and does not utilize histones.
+Heterochromatin Condensed, appears darker on EM (labeled H HeteroChromatin = Highly Condensed.
+in A ; Nu, nucleolus).
+Sterically inaccessible, Barr bodies (inactive X chromosomes) may be thus transcriptionally inactive.
+• methylation, visible on the periphery of nucleus.
+• acetylation.
+Histone methylation Usually causes reversible transcriptional Histone Methylation Mostly Makes DNA Mute.
+suppression, but can also cause activation depending on location of methyl groups.
+Histone acetylation Removal of histone’s ⊕ charge  relaxed DNA Histone Acetylation makes DNA Active.
+coiling  transcription.
+Histone deacetylation Removal of acetyl groups  tightened DNA coiling • transcription.
+Nucleotides NucleoSide = base + (deoxy)ribose (Sugar).
+NucleoTide = base + (deoxy)ribose + phosphaTe; linked by 3′-5′ phosphodiester bond.
+PURines (A,G)—2 rings.
+PYrimidines (C,U,T)—1 ring.
+Deamination reactions: Cytosine  uracil Adenine  hypoxanthine Guanine  xanthine 5-methylcytosine  thymine
+
+Uracil found in RNA; thymine in DNA.
+Methylation of uracil makes thymine.
+Purine (A, G) Pyrimidine (C, U, T) 5′ end of incoming nucleotide bears the triphosphate (energy source for the bond).
+Triphosphate bond is target of 3′ hydroxyl attack.
+PURe As Gold.
+CUT the PY (pie).
+Thymine has a methyl.
+C-G bond (3 H bonds) stronger than A-T bond (2 H bonds).
+ C-G content  melting temperature of DNA.
+“C-G bonds are like Crazy Glue.” purr until they GAG): Glycine Aspartate Glutamine
+
+De novo pyrimidine Various immunosuppressive, antineoplastic, and antibiotic drugs function by interfering with and purine synthesis nucleotide synthesis: (de novo requires aspartate, Glutamine + CO2 glycine, glutamine, and THF)
+
+Lefunomide 6-MP,
+
+Mycophenolate,(impaired in
+
+Pyrimidine synthesis:
+
+Leflunomide: inhibits dihydroorotate dehydrogenase 5-fluorouracil (5-FU) and its prodrug capecitabine: form 5-F-dUMP, which inhibits thymidylate synthase ( dTMP)
+
+Purine synthesis: 6-mercaptopurine (6-MP) and its prodrug azathioprine: inhibit de novo purine synthesis
+
+Mycophenolate and ribavirin: inhibit inosine monophosphate dehydrogenase
+
+Purine and pyrimidine synthesis: • Hydroxyurea: inhibits ribonucleotide reductase
+
+AMP GMP • Methotrexate (MTX), trimethoprim (TMP), and pyrimethamine: inhibit dihydrofolate reductase (• deoxythymidine monophosphate [dTMP]) in humans, bacteria, and protozoa, 5-FU,
+
+MTX, TMP, pyrimethamine
+
+ADA, adenosine deaminase; APRT, adenine phosphoribosyltransferase; HGPRT, hypoxanthine guanine phosphoribosyltransferase; XO, xanthine oxidase.
+Defective purine salvage due to absent HGPRT, which converts hypoxanthine to IMP and guanine to GMP.
+Results in excess uric acid production and de novo purine synthesis.
+X-linked recessive.
+Findings: intellectual disability, self-mutilation, aggression, hyperuricemia (orange “sand” [sodium urate crystals] in diaper), gout, dystonia, macrocytosis.
+Treatment: allopurinol or febuxostat (2nd line).
+HGPRT: Hyperuricemia Gout Pissed off (aggression, self-mutilation) Retardation (intellectual disability) DysTonia
+
+Unambiguous Each codon specifies only 1 amino acid.
+Commaless, Read from a fixed starting point as a continuous Exceptions: some viruses.
+nonoverlapping sequence of bases.
+Universal Genetic code is conserved throughout Exception in humans: mitochondria.
+evolution.
+DNA replication Eukaryotic DNA replication is more complex than in prokaryotes but uses many enzymes analogous to those listed below.
+In both prokaryotes and eukaryotes, DNA replication is semiconservative, involves continuous and discontinuous (Okazaki fragment) synthesis, and occurs in the 5′  3′ direction.
+B Y-shaped region along DNA template where leading and lagging strands are synthesized.
+C Unwinds DNA template at replication fork.
+Helicase Halves DNA.
+Deficient in Bloom syndrome (BLM gene mutation).
+Single-stranded Prevent strands from reannealing.
+binding proteins
+
+F Makes an RNA primer on which DNA polymerase III can initiate replication.
+H Prokaryotes only.
+Degrades RNA primer; Same functions as DNA polymerase III, also replaces it with DNA.
+excises RNA primer with 5′  3′ exonuclease.
+I Catalyzes the formation of a phosphodiester Joins Okazaki fragments.
+bond within a strand of double-stranded DNA.
+Ligase Links DNA.
+Mutations in DNA Severity of damage: silent << missense < nonsense < frameshift.
+Types of single nucleotide (point) mutations: • Transition—purine to purine (eg, A to G) or pyrimidine to pyrimidine (eg, C to T).
+Transversion—purine to pyrimidine (eg, A to T) or pyrimidine to purine (eg, C to G).
+Single nucleotide substitutions
+
+Silent mutation Nucleotide substitution codes for same (synonymous) amino acid; often base change in 3rd position of codon (tRNA wobble).
+Missense mutation Nucleotide substitution results in changed amino acid (called conservative if new amino acid has similar chemical structure).
+Examples include sickle cell disease (substitution of glutamic acid with valine).
+Nonsense mutation Nucleotide substitution results in early stop codon (UGA, UAA, UAG).
+Usually results in nonfunctional protein.
+Stop the nonsense!
+Other mutations
+
+Frameshift mutation Deletion or insertion of a number of nucleotides not divisible by 3 • misreading of all nucleotides downstream.
+Protein may be shorter or longer, and its function may be disrupted or altered.
+Examples include Duchenne muscular dystrophy, Tay-Sachs disease.
+Splice site mutation Retained intron in mRNA • protein with impaired or altered function.
+Examples include rare causes of cancers, dementia, epilepsy, some types of β-thalassemia, Gaucher disease, Marfan syndrome.
+Lac operon Classic example of a genetic response to an environmental change.
+Glucose is the preferred metabolic substrate in E coli, but when glucose is absent and lactose is available, the lac operon is activated to switch to lactose metabolism.
+Mechanism of shift:
+
+Low glucose  adenylate cyclase activity  generation of cAMP from ATP  activation of catabolite activator protein (CAP) • transcription.
+High lactose  unbinds repressor protein from repressor/operator site • transcription.
+Binds CAP site,
+
+Lacl LacZ LacY LacACAP site Promoter Operator Repressor protein Lacoperon Bindsoperator, blockstranscription organization of a eukaryotic gene Exon Intron Exon Intron Exon
+
+Regulation of gene expression
+
+Silencer DNA locus where regulatory proteins (“repressors”) bind, decreasing expression of a gene on the same chromosome.
+Initial transcript is called heterogeneous nuclear RNA (hnRNA).
+hnRNA is then modified and becomes mRNA.
+The following processes occur in the nucleus:
+
+Capping of 5′ end (addition of 7-methylguanosine cap)
+
+Polyadenylation of 3′ end (≈ 200 As)
+
+Splicing out of introns
+
+Capped, tailed, and spliced transcript is called mRNA.
+mRNA is transported out of nucleus to be translated in cytosol.
+mRNA quality control occurs at cytoplasmic processing bodies (P-bodies), which contain exonucleases, decapping enzymes, and microRNAs; mRNAs may be degraded or stored in P-bodies for future translation.
+Poly-A polymerase does not require a template.
+AAUAAA = polyadenylation signal.
+Eukaryotes RNA polymerase I makes rRNA, the most common (rampant) type; present only in nucleolus.
+RNA polymerase II makes mRNA (massive), microRNA (miRNA), and small nuclear RNA (snRNA).
+RNA polymerase III makes 5S rRNA, tRNA (tiny).
+No proofreading function, but can initiate chains.
+RNA polymerase II opens DNA at promoter site.
+I, II, and III are numbered in the same order that their products are used in protein synthesis: rRNA, mRNA, then tRNA.
+α-amanitin, found in Amanita phalloides (death cap mushrooms), inhibits RNA polymerase II.
+Causes severe hepatotoxicity if ingested.
+Actinomycin D, also called dactinomycin, inhibits RNA polymerase in both prokaryotes and eukaryotes.
+Prokaryotes 1 RNA polymerase (multisubunit complex) Rifampin inhibits DNA-dependent RNA makes all 3 kinds of RNA.
+polymerase in prokaryotes.
+Splicing of pre-mRNA Part of process by which precursor mRNA (pre-mRNA) is transformed into mature mRNA.
+Primary transcript combines with small nuclear ribonucleoproteins (snRNPs) and other proteins to form spliceosome.
+RNA polymerases P P OOH 3˜OH 3˜Cleavage at 5˜splice site; lariat-shaped (loop) intermediate is generated.
+Cleavage at 3˜splice site; lariat is released to precisely remove intron and join 2 exons.
+Exon 1 Exon 2 Spliceosome+P UGAAG3˜Exon 1 Mature mRNA Exon 2 P UGAAG
+
+Structure 75–90 nucleotides, 2º structure, cloverleaf form, anticodon end is opposite 3′ aminoacyl end.
+All tRNAs, both eukaryotic and prokaryotic, have CCA at 3′ end along with a high percentage of chemically modified bases.
+The amino acid is covalently bound to the 3′ end of the tRNA.
+CCA Can Carry Amino acids.
+T-arm: contains the TΨC (ribothymidine, pseudouridine, cytidine) sequence necessary for tRNAribosome binding.
+T-arm Tethers tRNA molecule to ribosome.
+D-arm: contains Dihydrouridine residues necessary for tRNA recognition by the correct aminoacyltRNA synthetase.
+D-arm allows Detection of the tRNA by aminoacyl-tRNA synthetase.
+Attachment site: the 5′-CCA-3′ is the amino acid acceptor site.
+Charging Aminoacyl-tRNA synthetase (uses ATP; 1 unique enzyme per respective amino acid) and binding of charged tRNA to the codon are responsible for the accuracy of amino acid selection.
+Aminoacyl-tRNA synthetase matches an amino acid to the tRNA by scrutinizing the amino acid before and after it binds to tRNA.
+If an incorrect amino acid is attached, the bond is hydrolyzed.
+A mischarged tRNA reads the usual codon but inserts the wrong amino acid.
+3.
+eIFs released when the mRNA and the ribosomal 60S subunit assemble with the complex.
+Requires GTP.
+Aminoacyl-tRNA binds to A site (except for initiator methionine, which binds the P site), requires an elongation factor and GTP.
+rRNA (“ribozyme”) catalyzes peptide bond formation, transfers growing polypeptide to amino acid in A site.
+Ribosome advances 3 nucleotides toward 3′ end of mRNA, moving peptidyl tRNA to P site (translocation).
+ATP—tRNA Activation (charging).
+GTP—tRNA Gripping and Going places (translocation).
+Think of “going APE”: A site = incoming Aminoacyl-tRNA.
+P site = accommodates growing Peptide.
+E site = holds Empty tRNA as it Exits.
+Termination Eukaryotic release factors (eRFs) recognize the stop codon and halt translation • completed polypeptide is released from ribosome.
+Requires GTP.
+Trimming Removal of Nor C-terminal propeptides from zymogen to generate mature protein (eg, trypsinogen to trypsin).
+Covalent alterations Phosphorylation, glycosylation, hydroxylation, methylation, acetylation, and ubiquitination.
+Chaperone protein Intracellular protein involved in facilitating and maintaining protein folding.
+In yeast, heat shock proteins (eg, HSP60) are expressed at high temperatures to prevent protein denaturing/misfolding.
+Cell cycle phases Checkpoints control transitions between phases of cell cycle.
+This process is regulated by cyclins, cyclin-dependent kinases (CDKs), and tumor suppressors.
+M phase (shortest phase of cell cycle) includes mitosis (prophase, prometaphase, metaphase, anaphase, telophase) and cytokinesis (cytoplasm splits in two).
+G1 and G0 are of variable duration.
+GO G1Growth DNASynthesis INTERPHASERb, p53 modulate Grestriction point G2 M CytokinesisS Mitosis
+
+Site of synthesis of secretory (exported) proteins and of N-linked oligosaccharide addition to lysosomal and other proteins.
+Hypotonia, seizures, hepatomegaly, early death.
+Refsum disease—autosomal recessive disorder of α-oxidation  phytanic acid not metabolized to pristanic acid.
+Drugs that act on microtubules (Microtubules Get Constructed Very Poorly):
+
+Paclitaxel (anticancer) Negative end Near Nucleus.
+Positive end Points to Periphery.
+REaDY?
+AttacK!
+Cilia structure 9 doublet + 2 singlet arrangement of microtubules
+
+A .
+Basal body (base of cilium below cell membrane) consists of 9 microtubule triplets
+
+B with no central microtubules.
+Axonemal dynein—ATPase that links peripheral 9 doublets and causes bending of cilium by differential sliding of doublets.
+Gap junctions enable coordinated ciliary movement.
+Can cause bronchiectasis, recurrent sinusitis, chronic ear infections, conductive hearing loss, and situs inversus (eg, dextrocardia on CXR C ).
+Manifestations include:
+
+Multiple fractures and bone deformities after minimal trauma (eg, during birth)
+
+B due to the translucent connective tissue over choroidal veins
+
+Some forms have tooth abnormalities, including opalescent teeth that wear easily due to lack of dentin (dentinogenesis imperfecta)
+
+May be confused with child abuse.
+Treat with bisphosphonates to  fracture risk.
+Marfan syndrome—autosomal dominant (with variable expression) connective tissue disorder affecting skeleton, heart, and eyes.
+FBN1 gene mutation on chromosome 15 (fifteen) results in defective fibrillin, a glycoprotein that forms a sheath around elastin.
+Anticipation Increased severity or earlier onset of disease in Trinucleotide repeat diseases (eg, Huntington succeeding generations.
+disease).
+Presence of genetically distinct cell lines in the same individual.
+Somatic mosaicism—mutation arises from mitotic errors after fertilization and propagates through multiple tissues or organs.
+Gonadal mosaicism—mutation only in egg or sperm cells.
+If parents and relatives do not have the disease, suspect gonadal (or germline) mosaicism.
+McCune-Albright syndrome—due to Gs-protein activating mutation.
+COMPlICATIONS Recurrent pulmonary infections (eg, S aureus [infancy and early childhood], P aeruginosa [adulthood], allergic bronchopulmonary aspergillosis [ABPA]), chronic bronchitis and bronchiectasis  reticulonodular pattern on CXR, opacification of sinuses.
+TREATMENT Multifactorial: chest physiotherapy, albuterol, aerosolized dornase alfa (DNase), and hypertonic saline facilitate mucus clearance.
+Azithromycin used as anti-inflammatory agent.
+Ibuprofen slows disease progression.
+Onset before 5 years of age.
+Dilated cardiomyopathy is common cause of death.
+Gowers sign—patient uses upper extremities to help stand up.
+Classically seen in Duchenne muscular dystrophy, but also seen in other muscular dystrophies and inflammatory myopathies (eg, polymyositis).
+Females with Turner syndrome (45,XO) are more likely to have an X-linked recessive disorder.
+Duchenne = deleted dystrophin.
+Dystrophin gene (DMD) is the largest protein-coding human gene  chance of spontaneous mutation.
+Symptoms of Rett syndrome usually appear between ages 1–4 and are characterized by regression (Retturn) in motor, verbal, and cognitive abilities; ataxia; seizures; growth failure; and stereotyped hand-wringing.
+Myotonic dystrophy (CTG)n AD Cataracts, Toupee (early balding in men), Gonadal atrophy in men, reduced fertility in women
+
+Fragile X syndrome (CGG)n XD Chin (protruding), Giant Gonads
+
+Findings: intellectual disability, flat facies, prominent epicanthal folds, single palmar crease, incurved 5th finger, gap between 1st 2 toes, duodenal atresia, Hirschsprung disease, congenital heart disease (eg, ASD), Brushfield spots.
+Associated with early-onset Alzheimer disease (chromosome 21 codes for amyloid precursor protein),  risk of AML/ALL.
+95% of cases due to meiotic nondisjunction ( with advanced maternal age; from 1:1500 in women < 20 to 1:25 in women > 45 years old).
+4% of cases due to unbalanced Robertsonian translocation, most typically between chromosomes 14 and 21.
+Only 1% of cases are due to postfertilization mitotic error.
+Incidence 1:700.
+Drinking age (21).
+Most common viable chromosomal disorder and most common cause of genetic intellectual disability.
+The 5 A’s of Down syndrome:
+
+Findings: severe intellectual disability, rocker-bottom feet, microphthalmia, microcephaly, cleft liP/Palate, holoProsencephaly, Polydactyly, cutis aPlasia, congenital heart (Pump) disease, Polycystic kidney disease, omphalocele.
+Death usually occurs by age 1.
+Incidence 1:15,000.
+Puberty (13).
+Defect in fusion of prechordal mesoderm  midline defects.
+Occurs when the long arms of 2 acrocentric chromosomes (chromosomes with centromeres near their ends) fuse at the centromere and the 2 short arms are lost.
+Balanced translocations normally do not cause any abnormal phenotype.
+Unbalanced translocations can result in miscarriage, stillbirth, and chromosomal imbalance (eg, Down syndrome, Patau syndrome).
+Cri-du-chat syndrome Cri du chat = cry of the cat.
+B12 stored in liver for ~ 3–4 years.
+DEFICIENCY Night blindness (nyctalopia); dry, scaly skin (xerosis cutis); corneal squamous metaplasia • Bitot spots (keratin debris; foamy appearance on conjunctiva
+
+A ); corneal degeneration (keratomalacia); immunosuppression.
+EXCESS Acute toxicity—nausea, vomiting, vertigo, and Isotretinoin is teratogenic.
+blurred vision.
+DEFICIENCY Impaired glucose breakdown  ATP depletion worsened by glucose infusion; highly aerobic tissues (eg, brain, heart) are affected first.
+In alcoholic or malnourished patients, give thiamine before dextrose to  risk of precipitating Wernicke encephalopathy.
+Diagnosis made by  in RBC transketolase activity following vitamin B1 administration.
+chronic alcohol consumption; presents with confabulation, personality changes, memory loss (permanent).
+Wernicke-Korsakoff syndrome—damage to medial dorsal nucleus of thalamus, mammillary bodies.
+Presentation is combination of Wernicke encephalopathy and Korsakoff syndrome.
+Symptoms: fructose appears in blood and urine.
+Disorders of fructose metabolism cause milder symptoms than analogous disorders of galactose metabolism.
+Hereditary deficiency of aldolase B.
+Autosomal recessive.
+Fructose-1-phosphate accumulates, causing a  in available phosphate, which results in inhibition of glycogenolysis and gluconeogenesis.
+Symptoms present following consumption of fruit, juice, or honey.
+Urine dipstick will be ⊝ (tests for glucose only); reducing sugar can be detected in the urine (nonspecific test for inborn errors of carbohydrate metabolism).
+Symptoms: hypoglycemia, jaundice, cirrhosis, vomiting.
+Treatment:  intake of fructose, sucrose (glucose + fructose), and sorbitol (metabolized to fructose).
+Disorders of galactose metabolism
+
+Hereditary deficiency of galactokinase.
+Galactitol accumulates if galactose is present in diet.
+Fructose is to Aldolase B as Galactose is to
+
+UridylTransferase (FAB GUT).
+The more serious defects lead to PO43− depletion.
+Sorbitol An alternative method of trapping glucose in the cell is to convert it to its alcohol counterpart, sorbitol, via aldose reductase.
+Findings in infant: microcephaly, intellectual disability, growth retardation, congenital heart defects.
+Autosomal recessive.
+Incidence ≈ 1:10,000.
+Screening occurs 2–3 days after birth (normal at birth because of maternal enzyme during fetal life).
+Phenyl ketones—phenylacetate, phenyllactate, and phenylpyruvate.
+Disorder of aromatic amino acid metabolism  musty body odor.
+PKU patients must avoid the artificial sweetener aspartame, which contains phenylalanine.
+Autosomal recessive.
+Presentation: vomiting, poor feeding, urine smells like maple syrup/burnt sugar.
+Causes severe CNS defects, intellectual disability, death.
+I Love Vermont maple syrup from maple trees (with B1ranches).
+Blocked degradation of branched amino acids (Isoleucine, Leucine, Valine) due to • branched-chain α-ketoacid dehydrogenase (B1).
+Findings: bluish-black connective tissue, ear cartilage, and sclerae (ochronosis); urine turns black on prolonged exposure to air.
+HeXosaminidase A (“TAy-SaX”) GM2 ganglioside AR Fabry disease B Early: triad of episodic peripheral neuropathy, angiokeratomas B , hypohidrosis.
+“I hate to disappoint you, but my rubber lips are immune to your charms.” —Batman & Robin “The fully engaged heart is the antibody for the infection of violence.”
+
+Learning the components of the immune system and their roles in host defense at the cellular level is essential for both the understanding of disease pathophysiology and clinical practice.
+B , involutes by age 3 years.
+seen in some immunodeficiencies (eg, SCID, DiGeorge syndrome).
+Thymoma—neoplasm of thymus.
+Associated with myasthenia gravis, superior vena cava syndrome, pure red cell aplasia, Good syndrome.
+Released into secretions (tears, saliva, mucus) and breast milk.
+Picks up secretory component from epithelial cells, which protects the Fc portion from luminal proteases.
+IgD Unclear function.
+Found on surface of many B cells and in serum.
+IgE Binds mast cells and basophils; cross-links when exposed to allergen, mediating immediate (type I) hypersensitivity through release of inflammatory mediators such as histamine.
+C3b also helps clear immune complexes.
+Inhibitors—decay-accelerating factor (DAF, aka CD55) and C1 esterase inhibitor help prevent complement activation on self cells (eg, RBCs).
+Spontaneous and microbial surfaces Amplifes generation of C3b called C2a but is now referred to as C2b.
+Allergic/ Type I hypersensitivity Within minutes Allergies: urticaria, anaphylactic reaction against plasma to 2-3 hr (due to pruritus reaction proteins in transfused release of preformed Anaphylaxis: blood inflammatory wheezing, IgA-deficient individuals mediators in hypotension, should receive blood degranulating mast respiratory arrest,
+
+Donor plasma proteins, Host mast cell
+
+Acute Type II hypersensitivity During transfusion Fever, hypotension, hemolytic reaction or within 24 hr tachypnea, transfusion Typically causes (due to preformed tachycardia, reaction intravascular hemolysis antibodies) flank pain,
+
+Donor RBC with A and/ Host anti-A, anti-B IgG, incompatibility) (intravascular), jaundice (extravascular)
+
+Febrile Cytokines created by Within 1-6 hr (due Fever, headaches, nonhemolytic donor WBCs accumulate to preformed chills, flushing transfusion during storage of blood cytokines) More common in reaction products children Donor WBC releases
+
+Reactions prevented by leukoreduction of blood products
+
+Respiratory distress, noncardiogenic pulmonary edema
+
+Generally self limited and clinically silent Mild fever, hyperbilirubinemia Donor RBC with Host IgG foreign antigens
+
+Antinuclear (ANA) Nonspecific screening antibody, often associated with SLE
+
+Anticardiolipin, lupus anticoagulant SLE, antiphospholipid syndrome
+
+Anti-dsDNA, anti-Smith SLE
+
+Antisynthetase (eg, anti-Jo-1), anti-SRP, anti-Polymyositis, dermatomyositis helicase (anti-Mi-2)
+
+IgA anti-endomysial, IgA anti-tissue Celiac disease transglutaminase, IgA and IgG deamidated gliadin peptide
+
+Anti-glutamic acid decarboxylase, islet cell Type 1 diabetes mellitus cytoplasmic antibodies
+
+Antiparietal cell, anti-intrinsic factor Pernicious anemia
+
+Ataxia-telangiectasia A Defects in ATM gene  failure to detect DNA damage  failure to halt progression of cell cycle mutations accumulate; autosomal recessive Triad: cerebellar defects (Ataxia), spider Angiomas (telangiectasia A ), IgA deficiency  sensitivity to radiation (limit x-ray exposure) AFP  IgA, IgG, and IgE Lymphopenia, cerebellar atrophy  risk of lymphoma and leukemia Hyper-IgM syndrome Most commonly due to defective CD40L on Th cells  class switching defect; X-linked recessive Severe pyogenic infections early in life; opportunistic infection with Pneumocystis, Cryptosporidium, CMV Normal or  IgM  IgG, IgA, IgE Failure to make germinal centers
+
+Defect in lysosomal trafficking PLAIN: Progressive Giant granules (
+
+B , arrows) in regulator gene (LYST) neurodegeneration, granulocytes and platelets.
+Microtubule dysfunction in Lymphohistiocytosis, Pancytopenia phagosome-lysosome fusion; Albinism (partial), recurrent Mild coagulation defects autosomal recessive pyogenic Infections,
+
+Bacteria Sepsis Encapsulated (Please SHINE my SKiS): Pseudomonas aeruginosa, Streptococcus pneumoniae, Haemophilus Influenzae type b, Neisseria meningitidis, Escherichia coli, Salmonella, Klebsiella pneumoniae, Group B Streptococcus
+
+Some Bacteria Encapsulated Produce No species with early Serious granules: complement Staphylococcus, deficiencies Burkholderia cepacia, Neisseria with late Pseudomonas complement (C5– aeruginosa, Nocardia, C9) deficiencies Serratia
+
+Viruses CMV, EBV, JC Enteroviral N/A N/A virus, VZV, chronic encephalitis, infection with poliovirus respiratory/GI viruses (live vaccine
+
+Fungi/parasites Candida (local), PCP, GI giardiasis (no IgA) Candida (systemic), N/A Cryptococcus Aspergillus, Mucor
+
+Note: B-cell deficiencies tend to produce recurrent bacterial infections, whereas T-cell deficiencies produce more fungal and viral infections.
+Hyperacute A Within minutes Pre-existing recipient antibodies react to donor antigen (type II hypersensitivity reaction), activate complement Widespread thrombosis of graft vessels (arrows within glomerulus A ) ischemia/necrosis Graft must be removed Acute B Weeks to months Cellular: CD8+ T cells and/ or CD4+ T cells activated against donor MHCs (type IV hypersensitivity reaction) Humoral: similar to hyperacute, except antibodies develop after transplant Vasculitis of graft vessels with dense interstitial lymphocytic infiltrate B Prevent/reverse with immunosuppressants Chronic C Months to years CD4+ T cells respond to recipient APCs presenting donor peptides, including allogeneic MHC Both cellular and humoral components (type II and IV hypersensitivity reactions) Recipient T cells react and secrete cytokines proliferation of vascular smooth muscle, parenchymal atrophy, interstitial fibrosis Dominated by arteriosclerosis C Organ-specific examples: Chronic allograft nephropathy Bronchiolitis obliterans Accelerated atherosclerosis (heart) Vanishing bile duct syndrome Graft-versus-host disease Varies Grafted immunocompetent T cells proliferate in the Maculopapular rash, jaundice, diarrhea, hepatosplenomegaly reject host cells with “foreign”
+
+For immunocompromised patients, irradiate blood products prior to transfusion to prevent GVHD
+
+Immunosuppressants Agents that block lymphocyte activation and proliferation.
+Are opsonized, and then cleared by spleen.
+Partial oxidation of hemoglobin causes greenish or brownish color without clearing around growth on blood agar A .
+Include the following organisms: -hemolytic bacteria Gram ⊕ cocci.
+Complete lysis of RBCs  pale/clear area surrounding colony on blood agar A .
+Include the following organisms:
+
+Gram ⊕, β-hemolytic, catalase ⊕, coagulase ⊕ cocci in clusters A .
+Protein A (virulence factor) binds Fc-IgG, inhibiting complement activation and phagocytosis.
+Commonly colonizes the nares, ears, axilla, and groin.
+Infects prosthetic devices (eg, hip implant, heart valve) and IV catheters by producing adherent biofilms.
+Staphylococcus Gram ⊕, catalase ⊕, coagulase ⊝, urease ⊕ cocci in clusters.
+Novobiocin resistant.
+S sanguinis makes dextrans that bind to fibrin-platelet aggregates on damaged heart valves, causing subacute bacterial endocarditis.
+Viridans group strep live in the mouth, because they are not afraid of-the-chin (op-to-chin resistant).
+Think, “there is lots of blood in the heart” (endocarditis).
+Gram ⊕ cocci in chains A .
+Group A strep cause:
+
+Pyogenic—pharyngitis, cellulitis, impetigo (“honey-crusted” lesions), erysipelas
+
+Toxigenic—scarlet fever, toxic shock–like syndrome, necrotizing fasciitis
+
+Immunologic—rheumatic fever, glomerulonephritis
+
+Bacitracin sensitive, β-hemolytic, pyrrolidonyl arylamidase (PYR) ⊕.
+Hyaluronic acid capsule and M protein inhibit phagocytosis.
+Antibodies to M protein enhance host defenses against S pyogenes but can give rise to rheumatic fever.
+Colonies show a halo of projections, sometimes referred to as “medusa head” appearance.
+Cord factor creates a “serpentine cord” appearance in virulent M tuberculosis strains; activates macrophages (promoting granuloma formation) and induces release of TNF-α.
+Sulfatides (surface glycolipids) inhibit phagolysosomal fusion.
+Healing by fbrosis Progressive primary tuberculosis Calcifcation (AIDS, malnutrition) (PPD false positives from BCG vaccination.
+PSEUDOMONAS is associated with: Pneumonia, Sepsis, Ecthyma gangrenosum, UTIs, Diabetes, Osteomyelitis, Mucoid polysaccharide capsule, Otitis externa (swimmer’s ear), Nosocomial infections (eg, catheters, equipment), Addicts (drug abusers), Skin infections (eg, hot tub folliculitis, wound infection in burn victims).
+Mucoid polysaccharide capsule may contribute to chronic pneumonia in cystic fibrosis patients due to biofilm formation.
+Produces PEEP: Phospholipase C (degrades cell membranes); Endotoxin (fever, shock); Exotoxin A (inactivates EF-2); Pigments: pyoverdine and pyocyanin (blue-green pigment A ; also generates reactive oxygen species).
+Corneal ulcers/keratitis in contact lens wearers/ minor eye trauma.
+Cytoplasmic inclusions (reticulate bodies) seen on Giemsa or fluorescent antibody– stained smear.
+Treatment: azithromycin (favored because one-time treatment) or doxycycline.
+Add ceftriaxone for possible concomitant gonorrhea.
+Rickettsial diseases and vector-borne illnesses Treatment: doxycycline.
+Rickettsia rickettsii, vector is tick.
+Despite its name, disease occurs primarily in the South Atlantic states, especially North Carolina.
+Rash typically starts at wrists A and ankles and then spreads to trunk, palms, and soles.
+Classic triad—headache, fever, rash (vasculitis).
+Occurs frequently in those <30 years old; outbreaks in military recruits, prisons, colleges.
+X-ray looks worse than patient.
+High titer of cold agglutinins (IgM), which can agglutinate RBCs.
+Mississippi and Ohio Macrophage filled River Valleys with Histoplasma (smaller than RBC)
+
+Eastern and Central Broad-based budding US, Great Lakes of Blastomyces (same size as RBC)
+
+Southwestern US, Spherule (much larger California than RBC) filled with endospores of Coccidioides
+
+Latin America Budding yeast of Paracoccidioides with “captain’s wheel” formation (much larger than RBC)
+
+Palatal/tongue ulcers, splenomegaly, pancytopenia
+
+Disseminates to bone/ skin (may mimic SCC)
+
+Disseminates to skin/ bone
+
+Similar to blastomycosis, males > females Histo hides (within macrophages)
+
+Associated with bird or bat droppings (eg, spelunking)
+
+Associated with dust exposure in endemic areas (eg, archeological excavations, earthquakes)
+
+Paracoccidio parasails with the captain’s wheel all the way to Latin America alba = white.
+Dimorphic; forms pseudohyphae and budding yeasts at 20°C A , germ tubes at 37°C B .
+Highlighted with India ink (clear halo G ) and mucicarmine (red inner capsule H ).
+Toxoplasma Immunocompetent: gondii mononucleosis-like symptoms, ⊝ heterophile antibody test Reactivation in AIDS  brain abscesses usually seen as multiple ring-enhancing lesions on MRI
+
+A Congenital toxoplasmosis: classic triad of chorioretinitis, hydrocephalus, and intracranial calcifications
+
+Cysts in meat (most Serology, biopsy Sulfadiazine + common); oocysts (tachyzoite)
+
+Plasmodium P vivax/ovale P falciparum P malariae A B Malaria—fever, headache, anemia, splenomegaly P vivax/ovale—48-hr cycle (tertian; includes fever on first day and third day, thus fevers are actually 48 hr apart); dormant form (hypnozoite) in liver P falciparum—severe; irregular fever patterns; parasitized RBCs occlude capillaries in brain (cerebral malaria), kidneys, lungs P malariae—72-hr cycle (quartan) Anopheles mosquito Blood smear: trophozoite ring form within RBC A , schizont containing merozoites; red granules (Schüffner stippling) B throughout RBC cytoplasm seen with P vivax/ovale Chloroquine (for sensitive species); if resistant, use mefloquine or atovaquone/ proguanil If life-threatening, use intravenous quinidine or artesunate (test for G6PD deficiency) For P vivax/ovale, add primaquine for hypnozoite (test for G6PD deficiency) Babesia C Babesiosis—fever and hemolytic anemia; predominantly in northeastern United States; asplenia  risk of severe disease Ixodes tick (also vector for Borrelia burgdorferi and Anaplasma spp) Blood smear: ring form C1 , “Maltese cross” C2 ; PCR Atovaquone + azithromycin
+
+Intestinal tapeworm Ingestion of larvae encysted in Praziquantel undercooked pork
+
+Cysticercosis, Ingestion of eggs in food Praziquantel; albendazole for neurocysticercosis (cystic contaminated with human neurocysticercosis CNS lesions, seizures)
+
+D (“eggshell Ingestion of eggs in food Albendazole calcification”) in liver E ; cyst contaminated with dog feces rupture can cause anaphylaxis Sheep are an intermediate host
+
+Liver and spleen enlargement (S mansoni, egg with lateral spine
+
+A ), fibrosis, inflammation, portal hypertension
+
+Chronic infection with S haematobium (egg with terminal spine
+
+B ) can lead to squamous cell carcinoma of the bladder (painless hematuria) and pulmonary hypertension Snails are intermediate host; Praziquantel cercariae penetrate skin of humans in contact with contaminated fresh water (eg, swimming or bathing)
+
+Associated with cholangiocarcinoma
+
+Sarcoptes scabiei Mites burrow into stratum corneum and Common in children, crowded populations cause scabies—pruritus (worse at night) and (jails, nursing homes); transmission through serpiginous burrows (lines) often between skin-to-skin contact (most common) or via fingers and toes
+
+A .
+fomites.
+Treatment: permethrin cream, washing/drying all clothing/bedding, treat close contacts.
+Exceptions include herpesviruses, which acquire envelopes from nuclear membrane.
+Naked (nonenveloped) viruses include Papillomavirus, Adenovirus, Parvovirus, Polyomavirus, Calicivirus, Picornavirus, Reovirus, and Hepevirus.
+Purified nucleic acids of most dsDNA viruses (except poxviruses and HBV) and ⊕ strand ssRNA (≈ mRNA) viruses are infectious.
+Naked nucleic acids of ⊝ strand ssRNA and dsRNA viruses are not infectious.
+They require polymerases contained in the complete virion.
+DNA = PAPP; RNA = CPR and hepevirus.
+Give PAPP smears and CPR to a naked hippie (hepevirus).
+Enveloped DNA viruses Have Helpful Protection (Herpesvirus, Hepadnavirus, Poxvirus).
+Some general rules—all DNA viruses: DNA viruses All replicate in the nucleus (except poxvirus).
+“Pox is out of the box (nucleus).”
+
+Papillomavirus No DS and circular HPV–warts (serotypes 1, 2, 6, 11), CIN, cervical cancer (most commonly 16, 18) (PML) in HIV BK virus—transplant patients, commonly targets kidney JC: Junky Cerebrum; BK: Bad Kidney
+
+Parvovirus No SS and linear  B19 virus—aplastic crises in sickle cell disease, (smallest DNA virus) “slapped cheek” rash in children (erythema infectiosum, or fifth disease); infects RBC precursors and endothelial cells  RBC destruction • hydrops fetalis and death in fetus, pure RBC aplasia and rheumatoid arthritis–like symptoms in adults
+
+Herpesviruses Enveloped, DS, and linear viruses
+
+Herpes Respiratory Gingivostomatitis, keratoconjunctivitis A , Most commonly latent in trigeminal simplex secretions, saliva herpes labialis (cold sores)
+
+B , herpetic ganglia virus-1 whitlow on finger, temporal lobe encephalitis, Most common cause of sporadic esophagitis, erythema multiforme encephalitis, can present as altered mental status, seizures, and/or aphasia
+
+Herpes Sexual contact, Herpes genitalis
+
+C , neonatal herpes Most commonly latent in sacral simplex perinatal ganglia virus-2 Viral meningitis more common with HSV-2 than with HSV-1
+
+Varicella-Respiratory Varicella-zoster (chickenpox D , shingles E ), Latent in dorsal root or trigeminal Zoster virus secretions, encephalitis, pneumonia ganglia; CN V1 branch (HHV-3) contact with fluid Most common complication of shingles is post-involvement can cause herpes
+
+Epstein-Barr Respiratory virus (HHV-4) secretions, saliva; aka “kissing disease,” (common in teens, young adults)
+
+Mononucleosis—fever, hepatosplenomegaly F , pharyngitis, and lymphadenopathy (especially posterior cervical nodes); avoid contact sports until resolution due to risk of splenic rupture
+
+Associated with lymphomas (eg, endemic Burkitt lymphoma), nasopharyngeal carcinoma (especially Asian adults), lymphoproliferative disease in transplant patients Infects B cells through CD21, “Must be 21 to drink Beer in a Barr” ⊕ Monospot test—heterophile antibodies detected by agglutination of sheep or horse RBCs
+
+Use of amoxicillin in mononucleosis can cause characteristic maculopapular rash HSV identification Viral culture for skin/genitalia.
+CSF PCR for herpes encephalitis.
+Tzanck test—a smear of an opened skin vesicle to detect multinucleated giant cells A commonly seen in HSV-1, HSV-2, and VZV infection.
+Intranuclear eosinophilic Cowdry A inclusions also seen with HSV-1, HSV-2, VZV.
+HIV CD4, CXCR4, CCR5
+
+Rhinovirus ICAM-1 (I came to see the rhino) RNA viruses All replicate in the cytoplasm (except retrovirus and influenza virus).
+“Retro flu is outta cyt (sight).”
+
+SS, single-stranded; DS, double-stranded; ⊕, positive sense; ⊝, negative sense; a= arbovirus, arthropod borne (mosquitoes, ticks).
+Influenza viruses Orthomyxoviruses.
+Enveloped, ⊝ ssRNA viruses with 8-segment genome.
+Reformulated vaccine (“the flu shot”) contains viral strains most likely to appear during the flu season, due to the virus’ rapid genetic change.
+Killed viral vaccine is most frequently used.
+Congenital rubella findings include “blueberry muffin” appearance due to dermal extramedullary hematopoiesis.
+Paramyxoviruses Paramyxoviruses cause disease in children.
+Virus binds CD4 as well as a coreceptor, either CCR5 on macrophages (early infection) or CXCR4 on T cells (late infection).
+Radiographs are insensitive early but can be useful in chronic osteomyelitis ( A , left).
+Have you dined (vudine) with my nuclear (nucleosides) family?
+Major topics such as inflammation and neoplasia appear frequently in questions across different organ systems, and such topics are definitely high yield.
+For example, the concepts of cell injury and inflammation are key to understanding the inflammatory response that follows myocardial infarction, a very common subject of board questions.
+Similarly, a familiarity with the early cellular changes that culminate in the development of neoplasias—for example, esophageal or colon cancer—is critical.
+Finally, make sure you recognize the major tumor-associated genes and are comfortable with key cancer concepts such as tumor staging and metastasis.
+Apoptosis ATP-dependent programmed cell death.
+Intrinsic and extrinsic pathways; both pathways activate caspases (cytosolic proteases)  cellular breakdown including cell shrinkage, chromatin condensation, membrane blebbing, and formation of apoptotic bodies, which are then phagocytosed.
+Characterized by deeply eosinophilic cytoplasm and basophilic nucleus, pyknosis, and karyorrhexis.
+Cell membrane typically remains intact without significant inflammation (unlike necrosis).
+DNA laddering (fragments in multiples of 180 bp) is a sensitive indicator of apoptosis.
+Executioner caspases Cytoplasmic bleb Apoptotic body Ligands for macrophage cell receptors Macrophage Cytotoxic T cell Perforin Granzyme B FasL TNF-αTNFRFas Misfolded proteins Hypoxia p53 activation BAX/BAK Cytochrome C Bcl-2 Initiator caspases Initiator caspases Nuclear fragmentation (mitochondrial) pathway (death receptor) pathway DNA damage Radiation, ROS, toxins Cytoskeletal dispersion
+
+Necrosis Exogenous injury  plasma membrane damage  cell undergoes enzymatic degradation and protein denaturation, intracellular components leak  local inflammatory reaction (unlike apoptosis).
+Pale infarct Occurs in solid organs with a single (endarterial) blood supply (eg, heart, kidney B ).
+Free radical injury Free radicals damage cells via membrane lipid peroxidation, protein modification, DNA breakage.
+Initiated via radiation exposure (eg, cancer therapy), metabolism of drugs (phase I), redox reactions, nitric oxide (eg, inflammation), transition metals, WBC (eg, neutrophils, macrophages) oxidative burst.
+Free radicals can be eliminated by scavenging enzymes (eg, catalase, superoxide dismutase, glutathione peroxidase), spontaneous decay, antioxidants (eg, vitamins A, C, E), and certain metal carrier proteins (eg, transferrin, ceruloplasmin).
+Examples:
+
+Oxygen toxicity: retinopathy of prematurity (abnormal vascularization), bronchopulmonary dysplasia, reperfusion injury after thrombolytic therapy
+
+Drug/chemical toxicity: acetaminophen overdose (hepatotoxicity), carbon tetrachloride (converted by cytochrome P-450 into CCl3 free radical  fatty liver [cell injury • apolipoprotein synthesis  fatty change], centrilobular necrosis)
+
+Metal storage diseases: hemochromatosis (iron) and Wilson disease (copper)
+
+Types of calcification Calcium deposits appear deeply basophilic (arrow in A ) on H&E stain.
+Lipofuscin A yellow-brown “wear and tear” pigment A associated with normal aging.
+Composed of polymers of lipids and phospholipids complexed with protein.
+May be derived through lipid peroxidation of polyunsaturated lipids of subcellular membranes.
+Autopsy of elderly person will reveal deposits in heart, colon, liver, kidney, eye, and other organs.
+Fever Pyrogens (eg, LPS) induce macrophages to release IL-1 and TNF  COX activity in perivascular cells of hypothalamus • PGE2  temperature set point Acute inflammation Transient and early response to injury or infection.
+Characterized by neutrophils in tissue A , often with associated edema.
+Rapid onset (seconds to minutes) and short duration (minutes to days).
+extravasation
+
+GlyCAM-1, CD34
+
+L-selectin CD11/18 integrins  (LFA-1, Mac-1) VLA-4 integrin
+
+Chronic inflammation Prolonged inflammation characterized by mononuclear infiltration (macrophages, lymphocytes, plasma cells), which leads to simultaneous tissue destruction and repair (including angiogenesis and fibrosis).
+May be preceded by acute inflammation.
+Loss of uniformity in cell size and shape (pleomorphism); loss of tissue orientation; nuclear changes (eg,  nuclear:cytoplasmic ratio) A .
+Carcinoma in situ/ Irreversible severe dysplasia that involves the entire thickness of epithelium but does not preinvasive penetrate the intact basement membrane A .
+Cells have invaded basement membrane using collagenases and hydrolases (metalloproteinases).
+Cell-cell contacts lost by inactivation of E-cadherin.
+Psammoma bodies Laminated, concentric spherules with dystrophic calcification A , PSaMMOMa bodies are seen in:
+
+Papillary carcinoma of thyroid
+
+Cachexia Weight loss, muscle atrophy, and fatigue that occur in chronic disease (eg, cancer, AIDS, heart failure, COPD).
+Mediated by TNF-α, IFN-γ, IL-1, and IL-6.
+Learn their classic and distinguishing toxicities as well as major drug-drug interactions.
+Reviewing associated biochemistry, physiology, and microbiology concepts can be useful while studying pharmacology.
+amount of drug in the body
+
+Low Intravascular Large/charged molecules; plasma protein bound Medium ECF Small hydrophilic molecules High All tissues including Small lipophilic molecules, especially if bound fat to tissue protein
+
+Clearance (CL) The volume of plasma cleared of drug per unit time.
+Clearance may be impaired with defects in cardiac, hepatic, or renal function.
+rate of elimination of drug
+
+Half-life (t1/2) The time required to change the amount of drug in the body by 1⁄2 during elimination.
+In first-order kinetics, a drug infused at a constant rate takes 4–5 half-lives to reach steady state.
+It takes 3.3 half-lives to reach 90% of the steady-state level.
+t1/2 = 0.7 × Vd in first-order elimination CL
+
+Drug metabolism Geriatric patients lose phase I first.
+Patients who are slow acetylators have  side effects from certain drugs because of  rate of metabolism (eg, isoniazid).
+Elimination of drugs
+
+Weak bases Examples: TCAs, amphetamines.
+Trapped in acidic environments.
+Treat overdose with ammonium chloride to acidify urine.
+TCA toxicity is generally treated with sodium bicarbonate to overcome the sodium channel-blocking activity of TCAs, but not for accelerating drug elimination.
+pKa pH at which drugs (weak acid or base) are 50% ionized and 50% nonionized.
+The pKa represents the strength of the weak acid or base.
+Efficacy Maximal effect a drug can produce.
+Represented by the y-value (Vmax).
+ y-value =  Vmax =  efficacy.
+Unrelated to potency (ie, efficacious drugs can have high or low potency).
+Partial agonists have less efficacy than full agonists.
+Potency Amount of drug needed for a given effect.
+Represented by the x-value (EC50).
+Left shifting = • EC50 =  potency =  drug needed.
+Unrelated to efficacy (ie, potent drugs can have high or low efficacy).
+0.1 1.0 10 100 1000 0.1 1.0 10 100 1000 0.1 1.0 10 100 1000 Agonist dose Agonist dose Agonist dose
+
+Therapeutic index Measurement of drug safety.
+TD50   median toxic dose
+
+Therapeutic window—dosage range that can safely and effectively treat disease.
+% of patients responding
+
+TITE: Therapeutic Index = TD50 / ED50.
+Safer drugs have higher TI values.
+Drugs with lower TI values frequently require monitoring (eg, Warfarin, Theophylline, Digoxin, Antiepileptic drugs, Lithium; Warning!
+These Drugs Are Lethal!).
+LD50 (lethal median dose) often replaces TD50 in animal studies.
+q • vascular smooth muscle contraction,  pupillary dilator muscle contraction (mydriasis),  intestinal and bladder sphincter muscle contraction i • sympathetic (adrenergic) outflow,  insulin release,  lipolysis,  platelet aggregation,  aqueous humor production s • heart rate,  contractility (one heart),  renin release,  lipolysis s Vasodilation, bronchodilation (two lungs),  lipolysis,  insulin release, glycogenolysis,  uterine tone (tocolysis),  aqueous humor production, β3 s lipolysis,  thermogenesis in skeletal muscle,  bladder relaxation Cholinergic (accommodation),  insulin release, endothelium-mediated vasodilation Dopamine
+
+D1 s Relaxes renal vascular smooth muscle, activates direct pathway of striatum D2 i Modulates transmitter release, especially in brain, inhibits indirect “After qisses (kisses), you get a qiq (kick) out of siq (sick) sqs (super qinky sex).”
+
+H1, ˜1, V1,
+
+Protein HAVe 1M&M.
+M1, M3 kinase C Lipids ° 1, ° 2, ° 3, D1, Receptor
+
+Gs ATP H2, V2
+
+M2, ˜2, D2 inhibit themselves.
+Autonomic drugs Release of norepinephrine from a sympathetic nerve ending is modulated by NE itself, acting on presynaptic α2-autoreceptors • negative feedback.
+Quality improvement and patient safety topics were introduced a few years ago on the exam and represent trends in health system science.
+Medical ethics questions often require application of principles.
+Typically, you are presented with a patient scenario and then asked how you would respond.
+Clinical trial Experimental study involving humans.
+Compares therapeutic benefits of ≥2 treatments, or of treatment and placebo.
+Study quality improves when study is randomized, controlled, and double-blinded (ie, neither patient nor doctor knows whether the patient is in the treatment or control group).
+Triple-blind refers to the additional blinding of the researchers analyzing the data.
+Four phases (“Does the drug SWIM?”).
+Evaluation of Sensitivity and specificity are fixed properties Disease diagnostic tests of a test.
+PPV and NPV vary depending on disease prevalence in population being tested.
+SN-N-OUT = highly SeNsitive test, when Negative, rules OUT disease
+
+SP-P-IN = highly SPecific test, when Positive, rules IN disease
+
+PPV varies directly with pretest probability (baseline risk, such as prevalence of disease):
+
+NPV varies inversely with prevalence or pretest
+
+Quantifying risk Definitions and formulas are based on the classic 2 × 2 or contingency table.
+Berkson bias—cases and/ or controls selected from hospitals are less healthy and have different exposures than general population
+
+Attrition bias—participants lost to follow up have a different prognosis than those who complete the study Randomization
+
+Ensure the choice of the right comparison/reference group
+
+Recall bias Awareness of disorder alters Patients with disease recall Decrease time from exposure recall by subjects; common in exposure after learning of to follow-up retrospective studies similar cases
+
+Measurement bias Information is gathered in a Using a faulty automatic Use objective, standardized, systemically distorted manner sphygmomanometer to and previously tested methods measure BP of data collection that are Hawthorne effect—participants planned ahead of time change behavior upon Use placebo group awareness of being observed
+
+Procedure bias Subjects in different groups are Patients in treatment group not treated the same spend more time in highly specialized hospital units
+
+Blinding (masking) and use of placebo reduce influence of participants and researchers on procedures and interpretation of outcomes as neither are aware of group assignments
+
+Confounding bias Factor related to both exposure and outcome (but not on causal path) distorts effect of exposure on outcome (vs effect modification, in which the exposure leads to different outcomes in subgroups stratified by the factor)
+
+An uncontrolled study shows an association between drinking coffee and lung cancer.
+However, coffee drinkers also smoke more, which can account for the association Multiple/repeated studies
+
+Crossover studies (subjects act as their own controls)
+
+Matching (patients with similar characteristics in both treatment and control groups)
+
+Lead-time bias Early detection is confused Early detection makes it seem Measure “back-end” survival with  survival like survival has increased, (adjust survival according to but the disease’s natural the severity of disease at the history has not changed time of diagnosis)
+
+Length-time bias Screening test detects diseases A slowly progressive cancer A randomized controlled trial with long latency period, is more likely detected by a assigning subjects to the while those with shorter screening test than a rapidly screening program or to no latency period become progressive cancer screening symptomatic earlier
+
+Mode = most common value.
+Least affected by outliers.
+Measures of Standard deviation = how much variability σ = SD; n = sample size.
+dispersion exists in a set of values, around the mean of Variance = (SD)2.
+these values.
+SE = σ/√n.
+Standard error = an estimate of how much SE  as n .
+variability exists in a (theoretical) set of sample means around the true population mean.
+Normal distribution Gaussian, also called bell-shaped.
+Mean = median = mode.
+Exceptions to informed consent (WIPE it away):
+
+Waiver—patient explicitly waives the right of informed consent
+
+Therapeutic Privilege—withholding information when disclosure would severely harm the patient or undermine informed decision-making capacity
+
+Consent for minors A minor is generally any person < 18 years old.
+Parental consent laws in relation to healthcare vary by state.
+Components (think GIEMSA):
+
+Decision is consistent with patient’s values and Goals
+
+Patient is Informed (knows and understands)
+
+Decision is not a result of altered Mental status (eg, delirium, psychosis, intoxication), Mood disorder
+
+Patient is ≥ 18 years of Age or otherwise legally emancipated
+
+Advance directives Instructions given by a patient in anticipation of the need for a medical decision.
+Details vary per state law.
+Oral advance directive Incapacitated patient’s prior oral statements commonly used as guide.
+Problems arise from variance in interpretation.
+If patient was informed, directive was specific, patient made a choice, and decision was repeated over time to multiple people, then the oral directive is more valid.
+Medicare is available to patients ≥ 65 years old, < 65 with certain disabilities, and those with end-stage renal disease.
+Medicaid is joint federal and state health assistance for people with limited income and/ or resources.
+MedicarE is for Elderly.
+MedicaiD is for Destitute.
+fear of censure.
+Facilitates error identification.
+Human factors design Forcing functions (those that prevent undesirable actions [eg, connecting feeding syringe to IV tubing]) are the most effective.
+Standardization improves process reliability (eg, clinical pathways, guidelines, checklists).
+Simplification reduces wasteful activities (eg, consolidating electronic medical records).
+Deficient designs hinder workflow and lead to staff workarounds that bypass safety features (eg, patient ID barcodes affixed to computers due to unreadable wristbands).
+PDSA cycle Process improvement model to test changes in real clinical setting.
+Impact on patients:
+
+Swiss cheese model Focuses on systems and conditions rather than an individual’s error.
+The risk of a threat becoming a reality is mitigated by differing layers and types of defenses.
+As you progress through each Organ System, refer back to information in the previous subsections to organize these basic science subsections into a “vertically integrated” framework for learning.
+Below is some general advice for studying the organ systems by these subsections.
+Relevant embryology is included in each organ system subsection.
+Review what you have already learned and what you wish you had learned.
+Many questions require two or more steps.
+The first step is to identify a structure on anatomic cross section, electron micrograph, or photomicrograph.
+The second step may require an understanding of the clinical significance of the structure.
+When studying, stress clinically important material.
+For example, be familiar with gross anatomy and radiologic anatomy related to specific diseases (eg, Pancoast tumor, Horner syndrome), traumatic injuries (eg, fractures, sensory and motor nerve deficits), procedures (eg, lumbar puncture), and common surgeries (eg, cholecystectomy).
+Focus on learning basic anatomy at key levels in the body (eg, sagittal brain MRI; axial CT of the midthorax, abdomen, and pelvis).
+Learn to apply basic physiologic relationships in a variety of ways (eg, the Fick equation, clearance equations).
+You are seldom asked to perform complex calculations.
+Hormones are the focus of many questions, so learn their sites of production and action as well as their regulatory mechanisms.
+Thus, it is worthwhile to review the physiologic changes that are found with common pathologies of the major organ systems (eg, heart, lungs, kidneys, GI tract) and endocrine glands.
+Questions dealing with this discipline are difficult to prepare for because of the sheer volume of material involved.
+Review the basic principles and hallmark characteristics of the key diseases.
+Delve into the signs, symptoms, and pathophysiology of major diseases that have a high prevalence in the United States (eg, alcoholism, diabetes, hypertension, heart failure, ischemic heart disease, infectious disease).
+Be prepared to think one step beyond the simple diagnosis to treatment or complications.
+The examination includes a number of color photomicrographs and photographs of gross specimens that are presented in the setting of a brief clinical history.
+However, read the question and the choices carefully before looking at the illustration, because the history will help you identify the pathologic process.
+Flip through an illustrated pathology textbook, color atlases, and appropriate Web sites in order to look at the pictures in the days before the exam.
+Pay attention to potential clues such as age, sex, ethnicity, occupation, recent activities and exposures, and specialized lab tests.
+Preparation for questions on pharmacology is straightforward.
+Learning all the key drugs and their characteristics (eg, mechanisms, clinical use, and important side effects) is high yield.
+Focus on understanding the prototype drugs in each class.
+Avoid memorizing obscure derivatives.
+Learn the “classic” and distinguishing toxicities of the major drugs.
+Do not bother with drug dosages or trade names.
+Reviewing associated biochemistry, physiology, and microbiology can be useful while studying pharmacology.
+“As for me, except for an occasional heart attack, I feel as young as I ever did.” “Hearts will never be practical until they are made unbreakable.” —The Wizard of Oz “As the arteries grow hard, the heart grows soft.” —H.
+L.
+Mencken “Nobody has ever measured, not even poets, how much the heart can hold.” “Only from the heart can you touch the sky.” “It is not the size of the man but the size of his heart that matters.”
+
+The cardiovascular system is one of the highest yield areas for the boards and, for some students, may be the most challenging.
+Focusing on understanding the mechanisms instead of memorizing the details can make a big difference, especially for this topic.
+Pathophysiology of atherosclerosis and heart failure, MOA of drugs (particular physiology interactions) and their adverse effects, ECGs of heart blocks, the cardiac cycle, and the Starling curve are some of the more high-yield topics.
+Differentiating between systolic and diastolic dysfunction is also very important.
+Heart murmurs and maneuvers that affect these murmurs have also been high yield and may be asked in a multimedia format.
+Septation of the chambers
+
+Septum primum grows toward endocardial cushions, narrowing foramen primum.
+Foramen secundum forms in septum primum (foramen primum regresses).
+Septum secundum develops on the right side of septum primum, as foramen secundum maintains right-to-left shunt.
+Septum secundum expands and covers most of foramen secundum.
+The residual foramen is the foramen ovale.
+Remaining portion of septum primum forms the one-way valve of the foramen ovale.
+6.
+Septum primum closes against septum secundum, sealing the foramen ovale soon after birth because of  LA pressure and  RA pressure.
+7.
+Septum secundum and septum primum fuse during infancy/early childhood, forming the atrial septum.
+Patent foramen ovale—caused by failure of septum primum and septum secundum to fuse after birth; most are left untreated.
+Can lead to paradoxical emboli (venous thromboemboli entering the systemic arterial circulation) as can occur in ASD.
+Muscular interventricular septum forms.
+Opening is called interventricular foramen.
+Ductus arteriosus Ligamentum arteriosum Near the left recurrent laryngeal nerve
+
+Allantois  urachus Median umbilical ligament Urachus is part of allantoic duct between bladder and umbilicus
+
+Blood in umbilical vein has a Po2 of ≈ 30 mm Hg and is ≈ 80% saturated with O2.
+Umbilical arteries have low O2 saturation.
+of the highly Oxygenated blood reaching the heart via the IVC is directed through the foramen Ovale into the left atrium.
+Anatomy of the heart
+
+LA is the most posterior part of the heart A ; enlargement of the LA (eg, in mitral stenosis) can lead to compression of the esophagus (dysphagia) and/or the left recurrent laryngeal nerve, a branch of the vagus nerve, causing hoarseness (Ortner syndrome).
+RV is the most anterior part of the heart and most commonly injured in trauma.
+Infarct may cause nodal dysfunction (bradycardia or heart block).
+Coronary blood flow peaks in early diastole.
+volume, venous tone TPR TPRCardiac output/venous return Cardiac output/venous return Vascularfunction curve Cardiac function curve ↓↓↓↓↓↓volume, venous tone inotropy inotropy Mean systemic pressure Normal
+
+Intersection of curves = operating point of heart (ie, venous return and CO are equal, as circulatory system is a closed system).
+Changes often occur in tandem, and may be reinforcing (eg, exercise  inotropy and  TPR to maximize CO) or compensatory (eg, HF  inotropy  fluid retention to  preload to maintain CO).
+Phases—left ventricle: valve opening; period of highest O2 consumption
+
+Heart sounds:
+
+S1—mitral and tricuspid valve closure.
+Loudest at mitral area.
+Best heard at apex with patient in left lateral decubitus position.
+Best heard at apex with patient in left lateral decubitus position.
+High atrial pressure.
+Associated with ventricular noncompliance (eg, hypertrophy).
+Fixed splitting Heard in ASD.
+ASD  left-to-right shunt  RA and RV volumes  flow through pulmonic valve  delayed pulmonic valve S1 A2P2 closure (independent of respiration).
+I closure (eg, aortic stenosis, left bundle branch S1 P2A2 block).
+Normal order of semilunar valve closure is reversed so that P2 sound occurs before delayed A2 sound.
+On inspiration, P2 closes later and moves closer to A2, “paradoxically” eliminating the split.
+On expiration, the split can be heard (opposite to physiologic splitting).
+Auscultation of the heart (eg, physiologic murmur) Aortic valve sclerosis Where to listen: APT M 111234567777777 Left sternal border: Aortic regurgitation Pulmonic regurgitation cardiomyopathy PA M T
+
+Aortic area: Systolic murmur
+
+Pulmonic area:
+
+Tricuspid area:
+
+Mitral area (apex):
+
+Crescendo-decrescendo systolic ejection murmur and soft S2 (ejection click may be present).
+LV >> aortic pressure during systole.
+Loudest at heart base; radiates to carotids.
+“Pulsus parvus et tardus”—pulses are weak with a delayed peak.
+Can lead to Syncope, Angina, and Dyspnea on exertion (SAD).
+Most commonly due to age-related calcification in older patients (> 60 years old) or in younger patients with early-onset calcification of bicuspid aortic valve.
+Holosystolic, high-pitched “blowing murmur.” Mitral—loudest at apex and radiates toward axilla.
+MR is often due to ischemic heart disease (post-MI), MVP, LV dilatation.
+Tricuspid—loudest at tricuspid area.
+TR commonly caused by RV dilatation.
+Rheumatic fever and infective endocarditis can cause either MR or TR.
+Late systolic crescendo murmur with midsystolic click (MC) due to sudden tensing of chordae tendineae as mitral leaflets prolapse into the LA (Chordae cause Crescendo with Click).
+Most frequent valvular lesion.
+Best heard over apex.
+Loudest just before S2.
+Usually benign.
+Can predispose to infective endocarditis.
+Can be caused by myxomatous degeneration (1° or 2° to connective tissue disease such as Marfan or Ehlers-Danlos syndrome), rheumatic fever (particularly in developing countries), chordae rupture.
+High-pitched “blowing” early diastolic decrescendo murmur.
+Best heard at base (aortic root dilation) or left sternal border (valvular disease).
+Long diastolic murmur, hyperdynamic pulse, and head bobbing when severe and chronic.
+Wide pulse pressure.
+Causes include Bicuspid aortic valve, Endocarditis, Aortic root dilation, Rheumatic fever (BEAR).
+Progresses to left HF.
+Follows opening snap (OS; due to abrupt halt in leaflet motion in diastole, after rapid opening due to fusion at leaflet tips).
+Delayed rumbling mid-to-late diastolic murmur ( interval between S2 and OS correlates with  severity).
+LA >> LV pressure during diastole.
+Often a late (and highly specific) sequela of rheumatic fever.
+Best heard at left infraclavicular area.
+Loudest at S2.
+Irregularly irregular heartbeat.
+Occasionally seen after binge drinking (“holiday heart syndrome”).
+Can lead to thromboembolic events, particularly stroke.
+Treatment: anticoagulation, rate and rhythm control and/or cardioversion.
+First-degree The PR interval is prolonged (> 200 msec).
+Benign and AV block asymptomatic.
+No treatment required.
+<<PR1PR2PR3P wave, absent QRS =PR1PR2P wave, absent QRS
+
+Baroreceptors and chemoreceptors Receptors: • Aortic arch transmits via vagus nerve to solitary nucleus of medulla (responds to changes in BP).
+Left Due to failure of the aorticopulmonary septum to ventricle spiral (“egg on a string” appearance on CXR).
+Most common cause of early childhood cyanosis.
+Pulmonary infundibular stenosis (most important determinant for prognosis) Right ventricular hypertrophy (RVH)— boot-shaped heart on CXR
+
+Pulmonary stenosis forces right-to-left flow across VSD  RVH, “tet spells” (often caused by crying, fever, and exercise due to exacerbation of RV outflow obstruction).
+PROVe.
+Squatting:  SVR,  right-to-left shunt, improves cyanosis.
+Associated with 22q11 syndromes.
+lEFT-TO-RIGHT SHuNTS Acyanotic at presentation; cyanosis may occur Right-to-Left shunts: eaRLy cyanosis.
+years later.
+Frequency: VSD > ASD > PDA.
+Left-to-Right shunts: “LateR” cyanosis.
+Coarctation of the aorta
+
+Aortic narrowing F near insertion of ductus arteriosus (“juxtaductal”).
+Associated with bicuspid aortic valve, other heart defects, and Turner syndrome.
+Hypertension in upper extremities and weak, delayed pulse in lower extremities (brachial-femoral delay).
+With age, intercostal arteries enlarge due to collateral circulation; arteries erode ribs  notched appearance on CXR.
+Remaining 10% mostly 2° to renal/renovascular diseases such as fibromuscular dysplasia (characteristic “string of beads” appearance of renal artery A , usually seen in women of child-bearing age) and atherosclerotic renal artery stenosis or to 1° hyperaldosteronism.
+Hypertensive urgency—severe (≥ 180/≥ 120 mm Hg) hypertension without acute end-organ damage.
+Common in elderly (arcus senilis D ), but appears earlier in life with hypercholesterolemia.
+Arteriosclerosis Hardening of arteries, with arterial wall thickening and loss of elasticity.
+Arteriolosclerosis Common.
+Affects small arteries and arterioles.
+Longitudinal intimal tear forming a false lumen.
+Associated with hypertension, bicuspid aortic valve, inherited connective tissue disorders (eg, Marfan syndrome).
+Can present with tearing, sudden-onset chest pain radiating to the back +/− markedly unequal BP in arms.
+CXR can show mediastinal widening.
+Can result in organ ischemia, aortic rupture, death.
+Two types:
+
+Stanford type A (proximal): involves Ascending aorta (red arrow in
+
+A ).
+May extend to aortic arch or descending aorta (blue arrow in
+
+A ).
+0–24 hr Dark mottling Early coagulative necrosis Ventricular arrhythmia, HF,  cell content released into cardiogenic shock blood; edema, hemorrhage, wavy fibers  hypercontraction of
+
+Dark mottling; stripes) pale with tetrazolium stain
+
+Tissue surrounding infarct pericarditis shows acute inflammation with neutrophils 3–14 days Macrophages, then granulation Free wall rupture  tamponade; tissue at margins papillary muscle rupture due to macrophage-mediated
+
+LV pseudoaneurysm (risk of rupture) 2 weeks to several Contracted scar complete Dressler syndrome, HF, months arrhythmias, true ventricular aneurysm (risk of mural thrombus)
+
+Multiples of upper limit of normal return to normal after 48 hours.
+Large MIs lead to greater elevations in troponin I and CK-MB.
+Exact curves vary with testing procedure.
+ECG changes can include ST elevation (STEMI, transmural infarct), ST depression (NSTEMI, subendocardial infarct), hyperacute (peaked) T waves, T-wave inversion, new left bundle branch block, and pathologic Q waves or poor R wave progression (evolving or old transmural infarct).
+Ventricular 3–14 days: free wall rupture contained by adherent pericardium or scar tissue B ;  CO, risk of pseudoaneurysm arrhythmia, embolus from mural thrombus.
+Heart failure Clinical syndrome of cardiac pump dysfunction  congestion and low perfusion.
+Symptoms include dyspnea, orthopnea, fatigue; signs include S3 heart sound, rales, jugular venous distention (JVD), pitting edema
+
+A .
+Systolic dysfunction—reduced EF,  EDV;  contractility often 2° to ischemia/MI or dilated cardiomyopathy.
+Diastolic dysfunction—preserved EF, normal EDV; • compliance ( EDP) often 2° to myocardial hypertrophy.
+Right HF most often results from left HF.
+Right heart failure
+
+Shock Inadequate organ perfusion and delivery of nutrients necessary for normal tissue and cellular function.
+Initially may be reversible but life threatening if not treated promptly.
+Compression of the heart by fluid (eg, blood, effusions [arrows in A ] in pericardial space)  CO.
+Equilibration of diastolic pressures in all 4 chambers.
+Findings: Beck triad (hypotension, distended neck veins, distant heart sounds),  HR, pulsus paradoxus.
+ECG shows low-voltage QRS and electrical alternans B (due to “swinging” movement of heart in large effusion).
+Pulsus paradoxus— in amplitude of systolic BP by > 10 mm Hg during inspiration.
+Myocarditis Inflammation of myocardium  global enlargement of heart and dilation of all chambers.
+Major cause of SCD in adults < 40 years old.
+Presentation highly variable, can include dyspnea, chest pain, fever, arrhythmias (persistent tachycardia out of proportion to fever is characteristic).
+Parasitic (eg, Trypanosoma cruzi, Toxoplasma gondii)
+
+Bacterial (eg, Borrelia burgdorferi, Mycoplasma pneumoniae, Corynebacterium diphtheriae)
+
+Toxins (eg, carbon monoxide, black widow venom)
+
+Drugs (eg, doxorubicin, cocaine)
+
+Autoimmune (eg, Kawasaki disease, sarcoidosis, SLE, polymyositis/dermatomyositis)
+
+Complications include sudden death, arrhythmias, heart block, dilated cardiomyopathy, HF, mural thrombus with systemic emboli.
+Buerger disease Heavy smokers, males < 40 years old.
+Kawasaki disease Asian children < 4 years old.
+CRASH and burn on a Kawasaki.
+Innumerable renal microaneurysms F and spasms on arteriogram (string of pearls appearance).
+Treatment: corticosteroids, cyclophosphamide.
+Cardiac tumors Most common heart tumor is a metastasis (eg, melanoma).
+May auscultate early diastolic “tumor plop” sound.
+Histology: gelatinous material, myxoma cells immersed in glycosaminoglycans.
+Adults make myxed drinks.
+Calcium channel Amlodipine, clevidipine, nicardipine, nifedipine, nimodipine (dihydropyridines, act on vascular blockers smooth muscle); diltiazem, verapamil (non-dihydropyridines, act on heart).
+Heart—verapamil > diltiazem > amlodipine = nifedipine (verapamil = ventricle).
+ClINICAl uSE Dihydropyridines (except nimodipine): hypertension, angina (including vasospastic type), Raynaud phenomenon.
+Does not affect heart rate or blood pressure.
+ClINICAl uSE Angina refractory to other medical therapies.
+AdvERSE EFFECTS Constipation, dizziness, headache, nausea.
+MECHANISM A neprilysin inhibitor; prevents degradation of natriuretic peptides, angiotensin II, and substance P  vasodilation,  ECF volume.
+ClINICAl uSE Used in combination with valsartan (an ARB) to treat HFrEF.
+AdvERSE EFFECTS Hypotension, hyperkalemia, cough, dizziness; contraindicated with ACE inhibitors due to angioedema.
+Factors predisposing to toxicity: renal failure ( excretion), hypokalemia (permissive for digoxin binding at K+-binding site on Na+/K+ ATPase), drugs that displace digoxin from tissue-binding sites, and  clearance (eg, verapamil, amiodarone, quinidine).
+IC is Contraindicated in structural and ischemic heart disease.
+Antiarrhythmics— Metoprolol, propranolol, esmolol, atenolol, timolol, carvedilol.
+MECHANISM Decrease SA and AV nodal activity by  cAMP,  Ca2+ currents.
+Suppress abnormal pacemakers by  slope of phase 4.
+AV node particularly sensitive— PR interval.
+Esmolol very short acting.
+ClINICAl uSE SVT, ventricular rate control for atrial fibrillation and atrial flutter.
+“If you skew the endocrine system, you lose the pathways to self.” “We have learned that there is an endocrinology of elation and despair, a chemistry of mystical insight, and, in relation to the autonomic nervous system, a meteorology and even .
+.
+.
+Therefore, study the endocrine system first by learning the glands, their hormones, and their regulation, and then by integrating disease manifestations with diagnosis and management.
+Take time to learn the multisystem connections.
+Connected to tongue by thyroglossal duct, which normally disappears but may persist as cysts or the pyramidal lobe of thyroid.
+Foramen cecum is normal remnant of thyroglossal duct.
+Stimulates linear growth and muscle mass through IGF-1 (somatomedin C) secretion by liver.
+T3 binds nuclear receptor with greater affinity than T4.
+• β1 receptors in heart  CO, HR, SV, contractility; β-blockers alleviate adrenergic symptoms in thyrotoxicosis
+
+Basal metabolic rate  (via Na+/K+-ATPase activity  O2 consumption, RR, body temperature)
+
+Blood sugar (• glycogenolysis, gluconeogenesis) regUlAtion TRH ⊕ TSH release • ⊕ follicular cells.
+(Obese people have  leptin due to  adipose tissue but also appear resistant to leptin’s anorexigenic effect.) Sleep deprivation or starvation • leptin production.
+Leptin keeps you thin.
+Acts on ventromedial area of hypothalamus (satiety center) to  appetite.
+Findings Large tongue with deep furrows, deep voice,  GH in children  gigantism ( linear bone large hands and feet, coarsening of facial growth).
+HF most common cause of death.
+metAbolic Cold intolerance,  sweating, weight gain Heat intolerance,  sweating, weight loss ( basal metabolic rate • calorigenesis), ( synthesis of Na+-K+ ATPase  basal hyponatremia ( free water clearance) metabolic rate • calorigenesis) sKin/hAir Dry, cool skin (due to  blood flow); coarse, Warm, moist skin (due to vasodilation); fine hair; brittle hair; diffuse alopecia; brittle nails; onycholysis ( A ); pretibial myxedema in Graves puffy facies and generalized nonpitting edema disease (myxedema) due to  GAGs in interstitial spaces  osmotic pressure • water retention
+
+Other causes Iodine deficiency (with goiter E ), goitrogens (eg, amiodarone, lithium), Wolff-Chaikoff effect (thyroid gland downregulation in response to • iodide).
+Empty-appearing nuclei with central clearing (“Orphan Annie” eyes) A , psamMoma bodies, nuclear grooves (Papi and Moma adopted OrphanAnnie).
+ risk with RET/PTC rearrangements and BRAF mutations, childhood irradiation.
+Metyrapone stimulation test ( conversion of 11-deoxycortisol to cortisol) Indeterminate cortisol results ↓AM or random cortisol, or ACTH stimulation test with ↓ peak cortisol Measure random serum ACTH Check AM or random cortisol, or ACTH stimulation test ↓/−/↑ACTH ↓↓11-deoxycortisol ↑↑ACTH ↑↑11-deoxycortisol ↑↑ACTH ↓11-deoxycortisol ↓ ACTH ↑ ACTH 2°/3° adrenal Normal response 1° adrenal 2°/3° adrenal 1° adrenal insu˜ciency to ↓ cortisol insu˜ciency insu˜ciency insu˜ciency
+
+Most common tumor of the adrenal medulla in children, usually < 4 years old.
+Originates from Neural crest cells.
+Occurs anywhere along the sympathetic chain.
+Most common presentation is abdominal distension and a firm, irregular mass that can cross the midline (vs Wilms tumor, which is smooth and unilateral).
+Neuroendocrine cells secrete 5-HT → recurrent diarrhea, wheezing, right-sided valvular heart disease (eg, tricuspid regurgitation, pulmonic stenosis), niacin deficiency (pellagra).
+AdVerse eFFects Similar to glucocorticoids; also edema, exacerbation of heart failure, hyperpigmentation.
+TIPS can precipitate hepatic encephalopathy due to  clearance of ammonia from shunting.
+Pectinate line Also called dentate line.
+Formed where endoderm (hindgut) meets ectoderm.
+Above pectinate line: internal hemorrhoids, adenocarcinoma.
+Internal hemorrhoids receive visceral innervation and are therefore not painful.
+Below pectinate line: external hemorrhoids, anal fissures, squamous cell carcinoma.
+External hemorrhoids receive somatic innervation (inferior rectal branch of pudendal nerve) and are therefore painful if thrombosed.
+Anal fissure—tear in anal mucosa below Pectinate line.
+Kupffer cells (specialized macrophages) located in sinusoids (black arrows in B ; yellow arrows show hepatic venule) clear bacteria and damaged or senescent RBCs.
+Nearly half of all submandibular gland neoplasms and most sublingual and minor salivary gland tumors are malignant.
+Typically present as painless mass/swelling.
+Facial paralysis or pain suggests malignant involvement.
+Pleomorphic adenoma (benign mixed tumor)—most common salivary gland tumor A .
+Composed of chondromyxoid stroma and epithelium and recurs if incompletely excised or ruptured intraoperatively.
+May undergo malignant transformation.
+Mucoepidermoid carcinoma—most common malignant tumor, has mucinous and squamous components.
+Early aggressive local spread with node/liver metastases.
+Often presents late, with weight loss, abdominal pain, early satiety, and in some cases acanthosis nigricans or Leser-Trélat sign.
+Can cause hematochezia/ melena (less common), RLQ pain, intussusception, volvulus, or obstruction near terminal ileum.
+Contrast with omphalomesenteric cyst = cystic dilation of vitelline duct.
+Diagnosis: 99mTc-pertechnetate scan (aka Meckel scan) for uptake by heterotopic gastric mucosa.
+The rule of 2’s: 2 times as likely in males.
+2 inches long.
+2 feet from the ileocecal valve.
+2% of population.
+Commonly presents in first 2 years of life.
+Ileus Intestinal hypomotility without obstruction  constipation and  flatus; distended/tympanic abdomen with  bowel sounds.
+Associated with abdominal surgeries, opiates, hypokalemia, sepsis.
+Treatment: bowel rest, electrolyte correction, cholinergic drugs (stimulate intestinal motility).
+Diagnosis Iron deficiency anemia in males (especially > 50 years old) and postmenopausal females raises suspicion.
+Screening:
+
+Low risk: screen at age 50 with colonoscopy (polyp seen in A ); alternatives include flexible  sigmoidoscopy, fecal occult blood testing (FOBT), fecal immunochemical testing (FIT),  FIT-fecal DNA, CT colonography
+
+Patients with a first-degree relative who has colon cancer: screen at age 40 with colonoscopy, or 10 years prior to the relative's presentation
+
+Patients with IBD: distinct screening protocol “Apple core” lesion seen on barium enema x-ray B .
+CEA tumor marker: good for monitoring recurrence, should not be used for screening.
+ePiDemiology Most patients are > 50 years old.
+~ 25% have a family history.
+Presentation Rectosigmoid > ascending > descending.
+Right side (cecal, ascending) associated with occult bleeding; left side (rectosigmoid) associated with hematochezia and obstruction (narrower lumen).
+Ascending—exophytic mass, iron deficiency anemia, weight loss.
+Descending—infiltrating mass, partial obstruction, colicky pain, hematochezia.
+Can present with S bovis (gallolyticus) bacteremia/endocarditis or as an episode of diverticulitis.
+risK FaCtors Adenomatous and serrated polyps, familial cancer syndromes, IBD, tobacco use, diet of processed meat with low fiber.
+Sclerosis around central vein (arrows in C ) may be seen in early disease.
+May cause nutmeg liver (mottled appearance).
+level:
+
+Hyperbilirubinemia 2° to  production Hemolysis or  clearance (impaired hepatic uptake, Obstruction conjugation, excretion).
+Tumor
+
+Hereditary All autosomal recessive.
+hyperbilirubinemias
+
+Gilbert syndrome Mildly  UDP-glucuronosyltransferase conjugation and impaired bilirubin uptake.
+Asymptomatic or mild jaundice usually with stress, illness, or fasting.
+ unconjugated bilirubin without overt hemolysis.
+Relatively common, benign condition.
+Iron accumulates, especially in liver, pancreas, skin, heart, pituitary, joints.
+Very aggressive tumor arising from pancreatic ducts (disorganized glandular structure with cellular infiltration A ); often metastatic at presentation, with average survival ~ 1 year after diagnosis.
+Contraindicated in women of childbearing potential (abortifacient).
+Be comfortable interpreting blood smears.
+When reviewing oncologic drugs, focus on mechanisms and adverse effects rather than details of clinical uses, which may be lower yield.
+Please note that solid tumors are covered in their respective organ system chapters.
+Early administration of vitamin K overcomes neonatal deficiency/coagulopathy.
+Factor VII (seven)—shortest half-life.
+Warfarin,
+
+Factor II (two)—longest (tallest) half-life.
+factors VIIa, IXa, Xa, XIa, XIIa.
+Heparin enhances the activity of antithrombin.
+Principal targets of antithrombin: thrombin and factor Xa.
+Antithrombin ProteinCpathway pathway Heparin-like molecule (enhances ATIII activity) Thrombin-thrombomodulin complex (endothelial cells) Antithrombin III Protein C Requires protein S Activated protein C Inhibits thrombin (and VIIa, IXa, Xa, XIa, XIIa) Cleaves and inactivates Va, VIIIa resistant to inhibition by activated protein C.
+tPA is used clinically as a thrombolytic.
+Liver disease, ESRD, pyruvate Smaller and more uniform (“burr cells”) kinase deficiency projections than acanthocytes
+
+Bone marrow infiltration (eg, RBC “sheds a tear” because it’s (“teardrop cells”) myelofibrosis) mechanically squeezed out of its home in the bone marrow
+
+MAHAs (eg, DIC, TTP/HUS, Fragmented RBCs (eg, “helmet” cells) HELLP syndrome), mechanical hemolysis (eg, heart valve prosthesis)
+
+G6PD deficiency Due to removal of Heinz bodies by cells”) splenic macrophages
+
+Hereditary elliptocytosis Caused by mutation in genes encoding RBC membrane proteins (eg, spectrin)
+
+Hereditary spherocytosis, Small, spherical cells without autoimmune hemolytic anemia central pallor
+
+HbC disease, Asplenia,  “HALT,” said the hunter to his Liver disease, Thalassemia target
+
+Sickle cell anemia Sickling occurs with low O2 conditions (eg, high altitude, acidosis)
+
+Sideroblastic anemias (eg, lead Perinuclear mitochondria with (eg, in ringed poisoning, myelodysplastic excess iron (forming ring in sideroblasts) syndromes, alcoholism) ringed sideroblasts) Require Prussian blue stain to be visualized
+
+Functional hyposplenia (eg, sickle Basophilic nuclear remnants (do cell disease), asplenia not contain iron) Usually removed by splenic macrophages
+
+Sideroblastic anemias, thalassemias Basophilic ribosomal precipitates (do not contain iron)
+
+G6PD deficiency Denatured and precipitated hemoglobin (contain iron) Phagocytic removal of Heinz bodies  bite cells Requires supravital stain (eg, crystal violet) to be visualized
+
+Reticulocyte index Also called corrected reticulocyte count.
+Used to correct falsely elevated reticulocyte count in anemia.
+Peripheral blood smear: basophilic stippling of RBCs.
+Some acquired variants may be normocytic or macrocytic.
+Treatment: pyridoxine (B6, cofactor for ALA synthase).
+Interpretation of iron studies  = 1° disturbance.
+Anemia 2° to insufficient intake may take several years to develop due to liver’s ability to store B12 (as opposed to folate deficiency).
+Spherocytes and agglutinated RBCs A on peripheral blood smear.
+Warm AIHA treatment: steroids, rituximab, splenectomy (if refractory).
+Cold AIHA treatment: cold avoidance, rituximab.
+Ferrochelatase and Protoporphyrin, ALA ALA dehydratase (blood)
+
+Microcytic anemia (basophilic stippling in peripheral smear A , ringed sideroblasts in bone marrow), GI and kidney disease.
+Children—exposure to lead paint  mental deterioration.
+> 55 years; more common in men except for nodular sclerosing type.
+Associated with EBV.
+Peripheral blood smear shows Rouleaux formation B (RBCs stacked like poker chips).
+Urinalysis shows Ig light chains (Bence Jones proteinuria) with ⊖ urine dipstick.
+LMWHs undergo renal clearance (vs hepatic clearance of unfractionated heparin) and are contraindicated in renal insufficiency.
+Not easily reversible.
+clInIcal USe Early MI, early ischemic stroke, direct thrombolysis of severe PE.
+adVeRSe eFFectS Bleeding.
+Contraindicated in patients with active bleeding, history of intracranial bleeding, recent surgery, known bleeding diatheses, or severe hypertension.
+“Heartceptin” damages the heart.
+Dabrafenib, vemurafenib mechanISm Recombinant uricase that catalyzes metabolism of uric acid to allantoin.
+clInIcal USe Prevention and treatment of tumor lysis syndrome.
+Bleomycin, Busulfan
+
+Nonspecific common toxicities of nearly all cytotoxic chemotherapies include myelosuppression (neutropenia, anemia, thrombocytopenia), GI toxicity (nausea, vomiting, mucositis), alopecia.
+Musculoskeletal, Skin, and Connective Tissue “Rigid, the skeleton of habit alone upholds the human frame.” “Beauty may be skin deep, but ugly goes clear to the bone.” “The function of muscle is to pull and not to push, except in the case of the genitals and the tongue.” “To thrive in life you need three bones.
+Supraspinatus (suprascapular nerve)— abducts arm initially (before the action of the deltoid); most common rotator cuff injury (trauma or degeneration and impingement • tendinopathy or tear [arrow in
+
+A ]), assessed by “empty/full can” test nerves)—internally rotates and adducts arm Innervated primarily by C5-C6.
+MUSCULOSKELETAL, SKIN, AND CONNECTIVE TISSUE ` anatomy and physiology SECTION III 447
+
+Axillary (C5-C6) Fractured surgical neck of humerus Flattened deltoid Anterior dislocation of humerus Loss of arm abduction at shoulder (> 15°) Loss of sensation over deltoid and lateral arm
+
+Musculocutaneous Upper trunk compression  biceps (C5-6) reflex (C5-C7) Weakness of forearm flexion and supination Loss of sensation over lateral forearm
+
+Radial (C5-T1) Compression of axilla, eg, due to crutches or Wrist drop: loss of elbow, wrist, and finger sleeping with arm over chair (“Saturday night extension palsy”)  grip strength (wrist extension necessary for
+
+Midshaft fracture of humerus maximal action of flexors) Repetitive pronation/supination of forearm, eg, Loss of sensation over posterior arm/forearm and due to screwdriver use (“finger drop”) dorsal hand
+
+Median (C5-T1) Supracondylar fracture of humerus  proximal “Ape hand” and “Pope’s blessing” lesion of the nerve Loss of wrist flexion, flexion of lateral fingers, Carpal tunnel syndrome and wrist laceration thumb opposition, lumbricals of index and  distal lesion of the nerve middle fingers
+
+Loss of sensation over thenar eminence and dorsal and palmar aspects of lateral 31⁄2 fingers with proximal lesion
+
+Ulnar (C8-T1) Fracture of medial epicondyle of humerus “funny bone” (proximal lesion) Fractured hook of hamate (distal lesion) from fall on outstretched hand
+
+Radial deviation of wrist upon flexion (proximal lesion)
+
+Loss of wrist flexion, flexion of medial fingers, abduction and adduction of fingers (interossei), actions of medial 2 lumbrical muscles
+
+Loss of sensation over medial 11/2 fingers including hypothenar eminence
+
+Humerus fractures, proximally to distally, follow the ARM (Axillary • Radial • Median)
+
+MUSCULOSKELETAL, SKIN, AND CONNECTIVE TISSUE ` anatomy and physiology SECTION III 448
+
+Erb palsy (“waiter’s tip”) Klumpke palsy (claw hand) Wrist drop Winged scapula Deltoid paralysis “Saturday night palsy” (wrist drop) Di⁄culty fexing elbow, variable sensory loss Decreased thumb function, “Pope’s blessing”
+
+Intrinsic muscles of hand, claw hand
+
+Erb palsy (“waiter’s Traction or tear Infants—lateral Deltoid, Abduction (arm tip”) of upper trunk: traction on neck supraspinatus hangs by side) C5-C6 roots during delivery medially rotated) Biceps brachii Flexion, supination Herb gets DIBs (arm extended and on tips pronated)
+
+Klumpke palsy Traction or tear Infants—upward Intrinsic hand Total claw hand: of lower trunk: force on arm muscles: lumbricals normally C8-T1 roots during delivery lumbricals, flex MCP joints and
+
+Adults—trauma interossei, extend DIP and PIP (eg, grabbing a thenar, joints tree branch to hypothenar break a fall)
+
+Thoracic outlet Compression Cervical rib Same as Klumpke Atrophy of intrinsic syndrome of lower trunk (arrows in
+
+A , palsy hand muscles; and subclavian Pancoast tumor ischemia, pain, vessels, most and edema commonly due to vascular within the compression scalene triangle
+
+Winged scapula Lesion of long Axillary node Serratus anterior Inability to anchor thoracic nerve, dissection after scapula to thoracic roots C5-C7 mastectomy, cage  cannot (“wings of stab wounds abduct arm heaven”) above horizontal position
+
+MUSCULOSKELETAL, SKIN, AND CONNECTIVE TISSUE ` anatomy and physiology SECTION III 449
+
+Wrist region Scaphoid, Lunate, Triquetrum, Pisiform, A Hamate, Capitate, Trapezoid, Trapezium A.
+Actions of hip muscles
+
+MUSCULOSKELETAL, SKIN, AND CONNECTIVE TISSUE ` anatomy and physiology SECTION III 452
+
+Obturator (L2-L4) Sensory—medial thigh Motor—obturator externus, adductor longus, adductor brevis, gracilis, pectineus, adductor magnus Pelvic surgery  thigh sensation (medial) and adduction Femoral (L2-L4) Sensory—anterior thigh, medial leg Motor—quadriceps, iliacus, pectineus, sartorius Pelvic fracture  leg extension ( patellar reflex)
+
+MUSCULOSKELETAL, SKIN, AND CONNECTIVE TISSUE ` anatomy and physiology SECTION III 453
+
+Superficial peroneal nerve:
+
+Sensory—dorsum of foot (except webspace between hallux and 2nd digit) and brevis Deep peroneal nerve:
+
+Motor—tibialis anterior Sensory—sole of foot Motor—biceps femoris (long head), triceps surae, plantaris, popliteus, flexor muscles of foot
+
+Motor—gluteus medius, gluteus minimus, tensor fascia latae Trauma or compression of lateral aspect of leg, fibular neck fracture
+
+Knee trauma, Baker cyst (proximal lesion); tarsal tunnel syndrome (distal lesion)
+
+Iatrogenic injury during intramuscular injection to superomedial gluteal region (prevent by choosing superolateral quadrant, preferably anterolateral region) PED = Peroneal Everts and Dorsiflexes; if injured, foot dropPED
+
+Loss of sensation on dorsum of foot
+
+Foot drop—inverted and plantarflexed at rest, loss of eversion and dorsiflexion; “steppage gait”
+
+TIP = Tibial Inverts and Plantarflexes; if injured, can’t stand on TIPtoes
+
+Inability to curl toes and loss of sensation on sole; in proximal lesions, foot everted at rest with loss of inversion and plantar flexion
+
+Trendelenburg sign/gait— pelvis tilts because weight-bearing leg cannot maintain alignment of pelvis through hip abduction
+
+Lesion is contralateral to the side of the hip that drops, ipsilateral to extremity on which the patient stands
+
+MUSCULOSKELETAL, SKIN, AND CONNECTIVE TISSUE ` anatomy and physiology SECTION III 454
+
+Knee exam Lateral femoral condyle to anterior tibia: ACL.
+Medial femoral condyle to posterior tibia: PCL.
+LAMP.
+Always Tears First.
+Commonly presents between 5–7 years with disease insidious onset of hip pain that may cause child to limp.
+More common in males (4:1 ratio).
+Initial x-ray often normal.
+Osgood-Schlatter Also called traction apophysitis.
+Overuse injury caused by repetitive strain and chronic avulsion of disease the secondary ossification center of proximal tibial tubercle.
+Occurs in adolescents after growth spurt.
+Common in running and jumping athletes.
+Presents with progressive anterior knee pain.
+One time screening recommended in women ≥ 65 years old.
+Prophylaxis: regular weight-bearing exercise and adequate Ca2+ and vitamin D intake throughout adulthood.
+ blood flow from • arteriovenous shunts may cause high-output heart failure.
+ risk of osteosarcoma.
+Hat size can be increased due to skull thickening A ; hearing loss is common due to auditory foramen narrowing.
+Stages of Paget disease: activity Treatment: bisphosphonates.
+Aggressive with early metastases, but responsive to chemotherapy.
+11 + 22 = 33 (Patrick Ewing’s jersey number).
+Tophus formation C (often on external ear, olecranon bursa, or Achilles tendon).
+Occurs in patients > 50 years old; Pseudogout both sexes affected equally.
+In an anti-SSA ⊕ pregnant woman,  risk of newborn developing neonatal lupus  congenital heart block, periorbital/diffuse rash, transaminitis, and cytopenias at birth.
+RASH OR PAIN: Rash (malar
+
+A or discoid B ) Arthritis (nonerosive) Serositis (eg, pleuritis, pericarditis) Hematologic disorders (eg, cytopenias) Oral/nasopharyngeal ulcers (usually painless) Renal disease Photosensitivity Antinuclear antibodies Immunologic disorder (anti-dsDNA, anti-Sm, antiphospholipid) Neurologic disorders (eg, seizures, psychosis)
+
+Lupus patients die with Redness In their Cheeks.
+Mixed connective Features of SLE, systemic sclerosis, and/or tissue disease polymyositis.
+Associated with anti-U1 RNP antibodies (speckled ANA).
+More common in women > 50 years old; associated with giant cell (temporal) arteritis.
+Findings  ESR,  CRP, normal CK.
+tREatmEnt Rapid response to low-dose corticosteroids.
+2 major types:
+
+Diffuse scleroderma—widespread skin involvement, rapid progression, early visceral involvement.
+Linear pattern at epidermal-dermal junction D .
+Waxy, pink, pearly nodules, commonly with telangiectasias, rolled borders A , central crusting or ulceration.
+BCCs also appear as nonhealing ulcers with infiltrating growth B or as a scaling plaque (superficial BCC) C .
+Basal cell tumors have “palisading” (aligned) nuclei D .
+Keratoacanthoma Seen in middle-aged and elderly individuals.
+Rapidly growing, resembles squamous cell carcinoma.
+Presents as dome-shaped nodule with keratin-filled center.
+Grows rapidly (4-6 weeks) and may spontaneously regress
+
+E .
+Melanoma Common tumor with significant risk of metastasis.
+S-100 tumor marker.
+Toxic doses cause respiratory alkalosis early, but transitions to mixed metabolic acidosis-respiratory alkalosis.
+Treatment of overdose: NaHCO3.
+More severe than Chiari I, usually presents early in life.
+oligodendrocyte can myelinate many axons “Fried egg” appearance histologically.
+(∼ 30).
+Predominant type of glial cell in white Injured in multiple sclerosis, progressive matter.
+multifocal leukoencephalopathy (PML), leukodystrophies.
+HipLeg HipTrunk NeckHeadShoulderArmElbow RingLittle MiddleIndexThumb ForearmWrist Toes Ankle KneeShoulder FingersFingers ElbowWristHandLittleRingMiddleIndexThumbNeckBrow Lips TongueJaw Swallowing Eyelid & eyeball TrunkEye Nose Face Upper lip Lower lipTeeth, gums Foot Toes TongueIntra-abdominalPharynx Genitals
+
+Homunculus Topographic representation of motor and sensory areas in the cerebral cortex.
+Distorted appearance is due to certain body regions being more richly innervated and thus having  cortical representation.
+Inferior colliculi—auditory.
+Your eyes are above your ears, and the superior colliculus (visual) is above the inferior colliculus (auditory).
+Normally disappear within 1st year of life.
+These primitive reflexes are inhibited by a mature/ developing frontal lobe.
+They may reemerge in adults following frontal lobe lesions  loss of inhibition of these reflexes.
+Moro reflex “Hang on for life” reflex—abduct/extend arms when startled, and then draw together
+
+Rooting reflex Movement of head toward one side if cheek or mouth is stroked (nipple seeking)
+
+Sucking reflex Sucking response when roof of mouth is touched
+
+Palmar reflex Curling of fingers if palm is stroked
+
+Plantar reflex Dorsiflexion of large toe and fanning of other toes with plantar stimulation Babinski sign—presence of this reflex in an adult, which may signify a UMN lesion
+
+Galant reflex Stroking along one side of the spine while newborn is in ventral suspension (face down) causes lateral flexion of lower body toward stimulated side
+
+C2 Posterior half of skull
+
+C3 High turtleneck shirt Diaphragm and gallbladder pain referred to the right shoulder via phrenic nerve C3, 4, 5 keeps the diaphragm alive
+
+T4 At the nipple T4 at the teat pore
+
+T7 At the xiphoid process 7 letters in xiphoid
+
+T10 At the umbilicus (belly butten) Point of referred pain in early appendicitis
+
+L1 At the Inguinal Ligament
+
+L4 Includes the kneecaps Down on ALL 4’s
+
+S2, S3, S4 Sensation of penile and anal zones S2, 3, 4 keep the penis off the floor
+
+Irreversible neuronal injury begins after 5 minutes of hypoxia.
+Diffuse axonal injury Caused by traumatic shearing forces during rapid acceleration and/or deceleration of the brain (eg, motor vehicle accident).
+Patient appears frustrated, insight intact.
+Broca = Broken Boca (boca = mouth in Spanish).
+Wernicke (receptive) Wernicke area in superior temporal gyrus of temporal lobe.
+Patients do not have insight.
+Wernicke is a Word salad and makes no sense.
+Conduction Can be caused by damage to arCuate fasciculus.
+Global Broca and Wernicke areas affected.
+Transcortical motor Affects frontal lobe around Broca area, but Broca area is spared.
+Transcortical sensory Affects temporal lobe around Wernicke area, but Wernicke area is spared.
+Transcortical mixed Broca and Wernicke areas and arcuate fasciculus remain intact; surrounding watershed areas affected.
+Associated with the following altered proteins:
+
+ApoE-2:  risk of sporadic form
+
+ApoE-4:  risk of sporadic form • APP, presenilin-1, presenilin-2: familial forms (10%) with earlier onset
+
+Widespread cortical atrophy (normal cortex B ; cortex in Alzheimer disease C ), especially hippocampus (arrows in B and C ).
+Narrowing of gyri and widening of sulci.
+Senile plaques D in gray matter: extracellular β-amyloid core; may cause amyloid angiopathy  intracranial hemorrhage; Aβ (amyloid-β) synthesized by cleaving amyloid precursor protein (APP).
+Early changes in Frontotemporal lobe degeneration
+
+F .
+personality and behavior (behavioral variant), Inclusions of hyperphosphorylated tau (round or aphasia (primary progressive aphasia).
+Pick bodies
+
+G ) or ubiquitinated TDP-43.
+May have associated movement disorders.
+Lewy body dementia Visual hallucinations (“haLewycinations”), Intracellular Lewy bodies A primarily in cortex.
+dementia with fluctuating cognition/ alertness, REM sleep behavior disorder, and parkinsonism.
+Called Lewy body dementia if apart, otherwise considered dementia 2° to
+
+Parkinson disease.
+Also called pseudotumor cerebri.
+ ICP with no obvious findings on imaging.
+Risk factors include female sex, Tetracyclines, Obesity, vitamin A excess, Danazol (female TOAD).
+B  seizures/epilepsy; intellectual disability; episcleral hemangioma  IOP • early-onset glaucoma.
+Also called encephalotrigeminal angiomatosis.
+SSTURGGE-Weber: Sporadic, port-wine Stain, Tram track calcifications (opposing gyri), Unilateral, intellectual disability (Retardation), Glaucoma, GNAQ gene, Epilepsy.
+Tuberous sclerosis AD, variable expression.
+Mutation in tumor suppressor genes TSC1 on chromosome 9 (hamartin), TSC2 on chromosome 16 (tuberin).
+Early herniation compression), contralateral hemiparesis.
+Late herniation  coma, Kernohan phenomenon (misleading contralateral blown pupil and ipsilateral hemiparesis due to contralateral compression against Kernohan notch).
+Presents in Friedreich is Fratastic (frataxin): he’s your favorite frat brother, always staggering and falling but has a sweet, big heart.
+B .
+Ataxic GAAit.
+Spared, due to bilateral UMN innervation Affected other symPtoms None Incomplete eye closure (dry eyes, corneal ulceration), hyperacusis, loss of taste sensation to anterior tongue
+
+Face area of motor cortex
+
+Outer ear Visible portion of ear (pinna), includes auditory canal and tympanic membrane.
+Transfers sound waves via vibration of tympanic membrane.
+Middle ear Air-filled space with three bones called the ossicles (malleus, incus, stapes).
+Ossicles conduct and amplify sound from tympanic membrane to inner ear.
+Inner ear Snail-shaped, fluid-filled cochlea.
+Contains basilar membrane that vibrates 2° to sound waves.
+Vibration transduced via specialized hair cells  auditory nerve signaling • brain stem.
+Each frequency leads to vibration at specific location on basilar membrane (tonotopy):
+
+Low frequency heard at apex near helicotrema (wide and flexible).
+High frequency heard best at base of cochlea (thin and rigid).
+Weber test Tuning fork on vertex of skull Rinne test Tuning fork in front of ear (air conduction, AC), Tuning fork on mastoid process (bone conduction, BC) No localization BC > AC Localizes to una˜ected ear ˜ transmission of all sound AC > BCAC > BC Localizes to a˜ected ear ˜ transmission of background noise
+
+Types of hearing loss
+
+Cholesteatoma Overgrowth of desquamated keratin debris within the middle ear space  ( A , arrows); may erode ossicles, mastoid air cells  conductive hearing  loss.
+Often presents with painless otorrhea.
+Primary—cause unclear.
+Retinal vein occlusion Blockage of central or branch retinal vein due to compression from nearby arterial atherosclerosis.
+Retinal hemorrhage and venous engorgement (“blood and thunder appearance”; arrows in A ), edema in affected area.
+Mydriasis Dilation, sympathetic: 1st neuron: hypothalamus to ciliospinal center of Budge (C8–T2) 2nd neuron: exit at T1 to superior cervical ganglion (travels along cervical sympathetic chain near lung apex, subclavian vessels) 3rd neuron: plexus along internal carotid, through cavernous sinus; enters orbit as long ciliary nerve to pupillary dilator muscles.
+Associated with optic neuritis, early multiple sclerosis.
+Sympathetic denervation of face : PAM is horny (Horner).
+(CN III) Trochlear n.
+(CN IV) Ophthalmic n.
+(CN V1) Optic chiasma (CN II) Maxillary n.
+Lesion in MLF = internuclear ophthalmoplegia (INO), a conjugate horizontal gaze palsy.
+Lack of communication such that when CN VI nucleus activates ipsilateral lateral rectus, contralateral CN III nucleus does not stimulate medial rectus to contract.
+With progressive disease, l-DOPA can lead to “onoff” phenomenon with improved mobility during “on” periods, then impaired motor function during “off” periods when patient responds poorly to l-DOPA or medication wears off.
+Selegiline, rasagiline meChAnism Selectively inhibit MAO-B (metabolize dopamine) • dopamine availability.
+β-blockers Timolol, betaxolol, carteolol  aqueous humor synthesis No pupillary or vision changes α-agonists Epinephrine (α1),  aqueous humor synthesis via Mydriasis (α1); do not use in apraclonidine, vasoconstriction (epinephrine) closed-angle glaucoma brimonidine (α2)  aqueous humor synthesis Blurry vision, ocular (apraclonidine, brimonidine) hyperemia, foreign body sensation, ocular allergic reactions, ocular pruritus
+
+Diuretics Acetazolamide  aqueous humor synthesis No pupillary or vision changes via inhibition of carbonic anhydrase
+
+Prostaglandins Bimatoprost, latanoprost  outflow of aqueous humor via Darkens color of iris (PGF2α)  resistance of flow through (browning), eyelash growth uveoscleral pathway
+
+Cholinomimetics (M3) Direct: pilocarpine, carbachol  outflow of aqueous humor via Miosis (contraction of pupillary Indirect: physostigmine, contraction of ciliary muscle sphincter muscles) and echothiophate and opening of trabecular cyclospasm (contraction of meshwork ciliary muscle) Use pilocarpine in acute angle closure glaucoma—very effective at opening meshwork into canal of Schlemm “Words of comfort, skillfully administered, are the oldest therapy known to man.” “All men should strive to learn before they die what they are running from, and to, and why.” “The sorrow which has no vent in tears may make other organs weep.” “It’s no use going back to yesterday, because I was a different person then.” —Lewis Carroll, Alice in Wonderland
+
+This chapter encompasses overlapping areas in psychiatry, psychology, sociology, and psychopharmacology.
+High-yield topics include schizophrenia, mood disorders, eating disorders, personality disorders, somatic symptom disorders, substance abuse, and antipsychotic agents.
+Know the DSM-5 criteria for diagnosing common psychiatric disorders.
+Operant conditioning Learning in which a particular action is elicited because it produces a punishment or reward.
+Usually elicits voluntary responses.
+Mature adults wear a SASH.
+Lack of basic trust
+
+Reactive attachment disorder (infant withdrawn/unresponsive to comfort)
+
+Disinhibited social engagement (child indiscriminately attaches to strangers)
+
+Child neglect Failure to provide a child with adequate food, shelter, supervision, education, and/or affection.
+Most common form of child maltreatment.
+Signs: poor hygiene, malnutrition, withdrawal, impaired social/emotional development, failure to thrive.
+As with child abuse, suspected child neglect must be reported to local child protective services.
+Onset before age 12.
+≥ 6 months of limited attention span and/or poor impulse control.
+Characterized by hyperactivity, impulsivity, and/or inattention in ≥ 2 settings (eg, school, home, places of worship).
+Normal intelligence, but commonly coexists with difficulties in school.
+Often persists into adulthood.
+Commonly coexists with oppositional defiant disorder.
+Treatment: stimulants (eg, methylphenidate) +/– behavioral therapy; alternatives include atomoxetine, guanfacine, clonidine.
+Conduct disorder Repetitive, pervasive behavior violating societal norms or the basic rights of others (eg, aggression toward people and animals, destruction of property, theft).
+After age 18, often reclassified as antisocial personality disorder.
+Treatment: psychotherapy (eg, cognitive behavioral therapy [CBT]).
+Intellectual disability Global cognitive deficits (vs specific learning disorder) that affect reasoning, memory, abstract thinking, judgment, language, learning.
+Adaptive functioning is impaired, leading to major difficulties with education, employment, communication, socialization, independence.
+Treatment: psychotherapy, occupational therapy, special education.
+Oppositional defiant Enduring pattern of anger and irritability with argumentative, vindictive, and defiant behavior disorder toward authority figures.
+Treatment: psychotherapy (eg, CBT).
+Selective mutism Onset before age 5.
+Anxiety disorder lasting ≥ 1 month involving refraining from speech in certain situations despite speaking in other, usually more comfortable situations.
+Development (eg, speech and language) not typically impaired.
+Interferes with social, academic, and occupational tasks.
+Commonly coexists with social anxiety disorder.
+Treatment: behavioral, family, and play therapy; SSRIs.
+Tourette syndrome Onset before age 18.
+Sudden, Sudden, recurrent, nonrhythmic, stereotyped motor and vocal tics that persist for > 1 year.
+Coprolalia (involuntary obscene speech) found in some patients.
+Associated with OCD and ADHD.
+Treatment: psychoeducation, behavioral therapy.
+For intractable and distressing tics, high-potency antipsychotics (eg, haloperidol, fluphenazine), tetrabenazine, α2-agonists (eg, guanfacine, clonidine), or atypical antipsychotics.
+Orientation Patients’ ability to know the date and time, where they are, and who they are (order of loss: time  place  person).
+Orientation protocols (eg, keeping a clock or calendar nearby),  sleep disturbances, and  cognitive stimulation to manage symptoms.
+Antipsychotics as needed.
+Avoid unnecessary restraints and drugs that may worsen delirium (eg, anticholinergics, benzodiazepines, opioids).
+Psychosis Distorted perception of reality characterized by delusions, hallucinations, and/or disorganized thought/speech.
+Can occur in patients with medical illness, psychiatric illness, or both.
+Delusions False, fixed, idiosyncratic beliefs that persist despite evidence to the contrary and are not typical of a patient’s culture or religion (eg, a patient who believes that others are reading his thoughts).
+Types include erotomanic, grandiose, jealous, persecutory, somatic, mixed, and unspecified.
+Disorganized thought Speech may be incoherent (“word salad”), tangential, or derailed (“loose associations”).
+Hallucinations Perceptions in the absence of external stimuli (eg, seeing a light that is not actually present).
+Contrast with misperceptions (eg, illusions) of real external stimuli.
+Types include:
+
+Auditory—more commonly due to psychiatric illness (eg, schizophrenia) than medical illness.
+Visual—more commonly due to medical illness (eg, drug intoxication, delirium) than psychiatric illness.
+Tactile—common in alcohol withdrawal and stimulant use (eg, “cocaine crawlies,” a type of delusional parasitosis).
+Hallucinations, often auditory 3.
+4.
+5.
+Requires ≥ 1 month of active symptoms over the past 6 months; onset ≥ 6 months prior to diagnosis.
+Associated with altered dopaminergic activity,  serotonergic activity, and  dendritic branching.
+Presents earlier in men (late teens to early 20s) than in women (late 20s to early 30s).
+ suicide risk.
+Heavy cannabis use in adolescence is associated with  incidence and worsened course of psychotic, mood, and anxiety disorders.
+Treatment: atypical antipsychotics (eg, risperidone) are first line.
+Negative symptoms often persist after treatment, despite resolution of positive symptoms.
+Brief psychotic disorder—≥ 1 positive symptom(s) lasting < 1 month, usually stress-related.
+Schizophreniform disorder—≥ 2 symptoms lasting 1–6 months.
+Schizoaffective Shares symptoms with both schizophrenia and mood disorders (major depressive or bipolar disorder disorder).
+To differentiate from a mood disorder with psychotic features, patient must have > 2 weeks of psychotic symptoms without a manic or depressive episode.
+Delusional disorder ≥ 1 delusion(s) lasting  > 1 month, but without a mood disorder or other psychotic symptoms.
+Daily functioning, including socialization, may be impacted by the pathological, fixed belief but is otherwise unaffected.
+Can be shared by individuals in close relationships (folie à deux).
+Schizotypal personality Cluster A personality disorder that also falls on the schizophrenia spectrum.
+May include brief disorder psychotic episodes (eg, delusions) that are less frequent and severe than in schizophrenia.
+Mood disorder Characterized by an abnormal range of moods or internal emotional states and loss of control over them.
+Severity of moods causes distress and impairment in social and occupational functioning.
+Includes major depressive, bipolar, dysthymic, and cyclothymic disorders.
+Episodic superimposed psychotic features (delusions, hallucinations, disorganized speech/behavior) may be present.
+Manic episode Distinct period of abnormally and persistently elevated, expansive, or irritable mood and  activity or energy lasting ≥ 1 week.
+Diagnosis requires hospitalization or marked functional impairment with ≥ 3 of the following (manics DIG FAST):
+
+Distractibility • Flight of ideas—racing thoughts
+
+Impulsivity/Indiscretion—seeks pleasure •  goal-directed Activity/psychomotor without regard to consequences (hedonistic) Agitation
+
+Hypomanic episode Similar to a manic episode except mood disturbance is not severe enough to cause marked impairment in social and/or occupational functioning or to necessitate hospitalization.
+Abnormally  activity or energy usually present.
+No psychotic features.
+Lasts ≥ 4 consecutive days.
+length of time).
+Bipolar II—a hypomanic and a depressive episode (no history of manic episodes).
+Patient’s mood and functioning usually normalize between episodes.
+Use of antidepressants can destabilize mood.
+High suicide risk.
+Treatment: mood stabilizers (eg, lithium, valproic acid, carbamazepine, lamotrigine), atypical antipsychotics.
+Cyclothymic disorder—milder form of bipolar disorder fluctuating between mild depressive and hypomanic symptoms.
+Must last ≥ 2 years with symptoms present at least half of the time, with any remission lasting ≤ 2 months.
+Recurrent episodes lasting ≥ 2 weeks characterized by ≥ 5 of 9 diagnostic symptoms (must include depressed mood or anhedonia) (DIGS SPACE):
+
+Guilt or feelings of worthlessness
+
+Screen for previous manic or hypomanic episodes to rule out bipolar disorder.
+Treatment: CBT and SSRIs are first line.
+Also SNRIs, mirtazapine, bupropion, electroconvulsive therapy (ECT).
+Persistent depressive Often milder than MDD; ≥ 2 depressive symptoms lasting ≥ 2 years (≥ 1 year in children), with any disorder (dysthymia) remission lasting ≤ 2 months.
+MDD with seasonal Formerly called seasonal affective disorder.
+Major depressive episodes occurring only during a pattern particular season (usually winter) in ≥ 2 consecutive years and in most years across a lifetime.
+Atypical symptoms common.
+Depression with atypical features
+
+Characterized by mood reactivity (transient improvement in response to a positive event), hypersomnia, hyperphagia, leaden paralysis (heavy feeling in arms and legs), long-standing interpersonal rejection sensitivity.
+Most common subtype of depression.
+Treatment: CBT and SSRIs are first line.
+MAO inhibitors (MAOIs) are effective but not first line because of their risk profile.
+MDD with peripartum 10–15% incidence rate.
+Formerly called postpartum depression.
+Meets MDD criteria with onset no onset later than 1 year after delivery.
+Treatment: CBT and SSRIs are first line.
+Postpartum psychosis 0.1–0.2% incidence rate.
+Characterized by mood-congruent delusions, hallucinations, and thoughts of harming the baby or self.
+Risk factors include first pregnancy, family history, bipolar disorder, psychotic disorder, recent medication change.
+Treatment: hospitalization and initiation of atypical antipsychotic; if insufficient, ECT may be used.
+Grief The five stages of grief per the Kübler-Ross model are denial, anger, bargaining, depression, and acceptance (may occur in any order).
+Other normal grief symptoms include shock, guilt, sadness, anxiety, yearning, and somatic symptoms that usually occur in waves.
+Simple hallucinations of the deceased person are common (eg, hearing the deceased speaking).
+Any thoughts of dying are limited to joining the deceased (vs complicated grief).
+Duration varies widely; usually resolves within 6–12 months.
+Persistent complex bereavement disorder involves obsessive preoccupation with the deceased and causes functional impairment, lasting at least 12 months (6 months in children).
+Can also meet criteria for major depressive episode.
+SAD PERSONS are more likely to complete suicide.
+Most common method in US is firearms; access to guns  risk of suicide completion.
+Women try more often; men complete more often.
+Other risk factors include recent psychiatric hospitalization and family history of completed suicide.
+Anxiety disorders Inappropriate experiences of fear/worry and their physical manifestations incongruent with the magnitude of the stressors.
+Phobias Severe, persistent (≥ 6 months) fear or anxiety due to presence or anticipation of a specific object or situation.
+Person often recognizes fear is excessive.
+Treatment: CBT with exposure therapy.
+Social anxiety disorder—exaggerated fear of embarrassment in social situations (eg, public speaking, using public restrooms).
+Treatment: CBT, SSRIs, venlafaxine.
+For performance type (eg, anxiety restricted to public speaking), use β-blockers or benzodiazepines as needed.
+Agoraphobia—irrational fear/anxiety while facing or anticipating ≥ 2 specific situations (eg, open/ closed spaces, lines, crowds, public transport).
+If severe, patients may refuse to leave their homes.
+Associated with panic disorder.
+Treatment: CBT, SSRIs.
+Trichotillomania Compulsively pulling out one’s hair.
+Causes significant distress and persists despite attempts to stop.
+Presents with areas of thinning hair or baldness on any area of the body, most commonly the scalp
+
+A .
+Incidence highest in childhood but spans all ages.
+Treatment: psychotherapy.
+Adjustment disorder Emotional or behavioral symptoms (eg, anxiety, outbursts) that occur within 3 months of an identifiable psychosocial stressor (eg, divorce, illness) lasting < 6 months once the stressor has ended.
+If symptoms persist > 6 months after stressor ends, it is GAD.
+Symptoms do not meet criteria for MDD.
+Treatment: CBT is first line; antidepressants and anxiolytics may be considered.
+Schizoid Voluntary social withdrawal (Aloof), limited emotional expression, content with social isolation (vs avoidant).
+Factitious disorders Symptoms are intentional, motivation is unconscious.
+Patient consciously creates physical and/or psychological symptoms in order to assume “sick role” and to get medical attention and sympathy (1° [internal] gain).
+Enuresis Nighttime urinary incontinence ≥ 2 times/week for ≥ 3 months in person > 5 years old.
+First-line treatment: behavioral modification (eg, scheduled voids, nighttime fluid restriction) and positive reinforcement.
+For refractory cases: bedwetting alarm, oral desmopressin (ADH analog; preferred over imipramine due to fewer side effects).
+Narcolepsy Excessive daytime sleepiness (despite awakening well-rested) with recurrent episodes of rapid-onset, overwhelming sleepiness ≥ 3 times/week for the last 3 months.
+Due to • orexin (hypocretin) production in lateral hypothalamus and dysregulated sleep-wake cycles.
+Associated with:
+
+Hypnagogic (just before going to sleep) or hypnopompic (just before awakening; get pomped up in the morning) hallucinations.
+Nocturnal and narcoleptic sleep episodes that start with REM sleep (sleep paralysis).
+Stages of change in overcoming addiction
+
+Maladaptive pattern of substance use involving ≥ 2 of the following in the past year:
+
+Intense, distracting cravings
+
+Using more, or longer, than intended
+
+Persistent desire but inability to cut down
+
+Time-consuming substance acquisition, use, or recovery
+
+Impaired functioning at work, school, or home > 1 episode of use involving danger (eg, unsafe sex, driving while impaired)
+
+Continued use despite awareness of harm 1.
+2.
+Contemplation—acknowledging problem, but unwilling to change 3.
+4.
+5.
+6.
+Months to years: Tardive dyskinesia (chorea, especially orofacial).
+Treatment: atypical antipsychotics (eg, clozapine), valbenazine, deutetrabenazine.
+Metanephros—permanent; first appears in 5th week of gestation; nephrogenesis continues through weeks 32–36 of gestation.
+Oligohydramnios  compression of developing fetus  limb deformities, facial anomalies (eg, low-set ears and retrognathia A , flattened nose), compression of chest and lack of amniotic fluid aspiration into fetal lungs  pulmonary hypoplasia (cause of death).
+Glomerular filtration Inulin clearance can be used to calculate GFR 14 rate because it is freely filtered and is neither reabsorbed nor secreted.
+12
+
+Creatinine clearance is an approximate measure of GFR.
+clearance.
+Filtered load (mg/min) = GFR (mL/min) RPF is best estimated with PAH clearance.
+Glucose clearance Glucose at a normal plasma level (range 60–120 mg/dL) is completely reabsorbed in proximal convoluted tubule (PCT) by Na+/glucose cotransport.
+Early PCT—contains brush border.
+Reabsorbs all glucose and amino acids and most HCO3–, Na+, Cl–, PO43–, K+, H2O, and uric acid.
+Isotonic absorption.
+Early DCT—reabsorbs Na+, Cl−.
+Impermeable to H2O.
+Makes urine fully dilute (hypotonic).
+PTH—• Ca2+/Na+ exchange •• Ca2+ reabsorption.
+5–10% Na+ reabsorbed.
+Collecting tubule—reabsorbs Na+ in exchange for secreting K+ and H+ (regulated by aldosterone).
+Aldosterone—acts on mineralocorticoid receptor • mRNA • protein synthesis.
+In principal cells: • apical K+ conductance, • Na+/K+ pump, • epithelial Na+ channel (ENaC) activity • lumen negativity • K+ secretion.
+In ˜-intercalated cells: lumen negativity •• H+ ATPase activity •• H+ secretion •• HCO3−/Cl− exchanger activity.
+ADH—acts at V2 receptor • insertion of aquaporin H2O channels on apical side.
+3–5% Na+ reabsorbed.
+Renal tubular defects Order: Fanconi’s BaGeLS Gitelman syndrome Bartter syndrome Liddle syndrome, SAME
+
+Syndrome of Apparent Mineralocorticoid Excess
+
+Treatment: K+-sparing diuretics (• mineralocorticoid effects) or corticosteroids (exogenous corticosteroid • endogenous cortisol production • mineralocorticoid receptor activation) 0% 25% 50% 75% 100% % Distance along PCT length PAH Creatinine Inulin clearance = GFR Urea Cl−Glucose Amino acids HCO3 – K+ Osmolarity, Na+ 1.90 1.85 when solute is reabsorbed less quickly 1.80
+
+Tubular inulin  in concentration (but not amount) along the PCT as a result of water reabsorption.
+Cl− reabsorption occurs at a slower rate than Na+ in early PCT and then matches the rate of Na+ reabsorption more distally.
+Thus, its relative concentration  before it plateaus.
+If measured Pco2 > predicted Pco2  concomitant respiratory acidosis; if measured Pco2 < predicted Pco2 • concomitant respiratory alkalosis:
+
+Pco2 = 1.5 [HCO3–] + 8 ± 2
+
+Acidosis and alkalosis Check arterial pH pH < 7.35 Pco2 > 44 mm Hg HCO3 – < 20 mEq/L Acidemia Respiratory acidosis Metabolic acidosis Hypoventilation Airway obstruction Acute lung disease  Chronic lung disease  Opioids, sedatives Weakening of respiratory muscles •Anion gap MUDPILES: Normal anion gap Check anion gap Methanol (formic acid) Uremia Diabetic ketoacidosis Propylene glycol Iron tablets or INH Lactic acidosis Ethylene glycol (oxalic acid) Salicylates (late) HARDASS:= Na+ – (CI + HCO3 )– _
+
+Anxiety/panic attack  Hypoxemia (eg, high altitude)  Salicylates (early) Tumor  Pulmonary embolism pH > 7.45 6.97.0 7.17.2 7.37.4 7.57.6 7.77.8 7.9
+
+Renal tubular Disorder of the renal tubules that causes normal anion gap (hyperchloremic) metabolic acidosis.
+Key finding: granular casts (often muddy brown in appearance) A .
+3 stages: 1.
+2.
+Maintenance phase—oliguric; lasts 1–3 weeks; risk of hyperkalemia, metabolic acidosis, uremia 3.
+Renal cell carcinoma Polygonal clear cells A filled with accumulated lipids and carbohydrate.
+Often golden-yellow
+
+B due to • lipid content.
+Most common in men 50–70 years old, • incidence with smoking and obesity.
+Associated with paraneoplastic syndromes, eg, PTHrP, Ectopic EPO, ACTH, Renin (“PEAR”-aneoplastic).
+Clear cell (most common subtype) associated with gene deletion on chromosome 3 (sporadic, or inherited as von Hippel-Lindau syndrome).
+RCC = 3 letters = chromosome 3.
+Benign epithelial cell tumor arising from collecting ducts (arrows in A point to well-circumscribed mass with central scar).
+Large eosinophilic cells with abundant mitochondria without perinuclear clearing
+
+B (vs chromophobe renal cell carcinoma).
+Presents with painless hematuria, flank pain, abdominal mass.
+Most common renal malignancy of early childhood (ages 2–4).
+Contains embryonic glomerular structures.
+Presents with large, palpable, unilateral flank mass A and/or hematuria and possible HTN.
+“Loss of function” mutations of tumor suppressor genes WT1 or WT2 on chromosome 11.
+May be a part of several syndromes:
+
+WAGR complex—Wilms tumor, Aniridia (absence of iris), Genitourinary malformations, mental Retardation/intellectual disability (WT1 deletion)
+
+Denys-Drash syndrome—Wilms tumor, Diffuse mesangial sclerosis (early-onset nephrotic syndrome), Dysgenesis of gonads (male pseudohermaphroditism), WT1 mutation
+
+Beckwith-Wiedemann syndrome—Wilms tumor, macroglossia, organomegaly, hemihyperplasia (WT2 mutation), omphalocele
+
+Urothelial carcinoma Also called transitional cell carcinoma.
+Loop earrings hurt your ears.
+Thiazide diuretics Hydrochlorothiazide, chlorthalidone, metolazone.
+mEChANism Inhibit NaCl reabsorption in early DCT  diluting capacity of nephron.
+• Ca2+ excretion.
+CLiNiCAL UsE Hypertension, HF, idiopathic hypercalciuria, nephrogenic diabetes insipidus, osteoporosis.
+ADVERsE EFFECts Hypokalemic metabolic alkalosis, hyponatremia, hyperGlycemia, hyperLipidemia, hyperUricemia, hyperCalcemia.
+Sulfa allergy.
+HyperGLUC.
+Potassium-sparing Spironolactone, Eplerenone, Amiloride, Keep your SEAT diuretics Triamterene.
+mEChANism Spironolactone and eplerenone are competitive aldosterone receptor antagonists in cortical collecting tubule.
+Triamterene and amiloride block Na+ channels at the same part of the tubule.
+Newborns of mothers who consumed alcohol during any stage of pregnancy have  incidence of congenital abnormalities, including preand postnatal developmental retardation, microcephaly, facial abnormalities A (eg, smooth philtrum, thin vermillion border, small palpebral fissures), limb dislocation, heart defects.
+Heart-lung fistulas and holoprosencephaly in most severe form.
+Monozygotic (“identical”) twins arise from 1 fertilized egg (1 egg + 1 sperm) that splits in early pregnancy.
+The timing of cleavage determines chorionicity (number of chorions) and amnionicity (number of amnions) (SCAB):
+
+Cleavage 0–4 days: Separate chorion and amnion
+
+Cleavage 4–8 days: shared Chorion
+
+Cleavage 8–12 days: shared Amnion
+
+Cleavage 13+ days: shared Body (conjoined) 2 eggs, 1 egg, 1 sperm 2 sperm
+
+Placenta 1º site of nutrient and gas exchange between mother and fetus.
+Decidua basalis Derived from endometrium.
+• Maxilla, zygoMatic  Mandible,
+
+Malleus and incus, sphenoMandibular ligament
+
+Reichert cartilage: Stapes, Styloid process, leSSer horn of hyoid, Stylohyoid ligament Muscles of Mastication (temporalis, Masseter, lateral and Medial pterygoids), Mylohyoid, anterior belly of digastric, tensor tympani, anterior 2/3 of tongue, tensor veli palatini
+
+Muscles of facial expression, Stapedius, Stylohyoid, platySma, posterior belly of digastric
+
+CN V3 chew Pierre Robin sequence— micrognathia, glossoptosis, cleft palate, airway obstruction
+
+CN VII (facial • craniofacial expression) abnormalities (eg, smile zygomatic bone and mandibular hypoplasia), hearing loss, airway compromise 3rd pharyngeal Greater horn of hyoid Stylopharyngeus (think CN IX (styloarch of stylopharyngeus pharyngeus) innervated by swallow stylishly glossopharyngeal nerve) 4th and 6th Arytenoids, Cricoid, pharyngeal Corniculate, arches Cuneiform, Thyroid (used to sing and ACCCT) 4th arch: most pharyngeal 4th arch: CN Arches 3 and 4 form constrictors; cricothyroid, X (superior posterior 1/3 of tongue levator veli palatini laryngeal branch) Arch 5 makes no 6th arch: all intrinsic simply swallow major developmental muscles of larynx except 6th arch: CN contributions cricothyroid X (recurrent/ inferior laryngeal branch) speak aSensory and motor nerves are not pharyngeal arch derivatives.
+1st pharyngeal pouch Middle ear cavity, eustachian 1st pouch contributes to Ear, tonsils, bottom-to-top: tube, mastoid air cells endoderm-lined structures 1 (ear) of ear 2 (tonsils) 3 dorsal (bottom for inferior 2nd pharyngeal pouch Epithelial lining of palatine 3rd pharyngeal pouch Dorsal wings • inferior 3rd pouch contributes to 3 parathyroids structures (thymus, left and (C) cells of thyroid
+
+Cleft lip and cleft Distinct, multifactorial etiologies, but often occur together.
+ fertility and early miscarriage/pregnancy loss.
+Treat with septoplasty.
+Meiosis I is arrested in prOphase I for years until Ovulation (1° oocytes).
+Meiosis II is arrested in metaphase II until fertilization (2° oocytes).
+“An egg met a sperm.” If fertilization does not occur within 1 day, the 2° oocyte degenerates.
+Oogonium 1° oocyte 2° oocyte Ovum Diploid Diploid Haploid Haploid (2N, 2C) (2N, 4C) (1N, 2C) (1N, 1C)
+
+N = ploidy C = # of chromatids
+
+Menstrual cycle Follicular phase can vary in length.
+Luteal phase is 14 days.
+Ovulation day + 14 days = menstruation.
+Follicular growth is fastest during 2nd week of the follicular phase.
+Used to detect pregnancy because it appears early in urine (see above).
+Apgar score is based on Appearance, Pulse, Grimace,
+
+Activity, and Respiration.
+Apgar scores < 7 may require further evaluation.
+Average age at onset is 51 years (earlier in smokers).
+Usually preceded by 4–5 years of abnormal menstrual cycles.
+FUNCTION Testosterone:
+
+Differentiation of epididymis, vas deferens, seminal vesicles (internal genitalia, except prostate)
+
+Growth spurt: penis, seminal vesicles, sperm, muscle, RBCs
+
+Deepening of voice
+
+Closing of epiphyseal plates (via estrogen converted from testosterone)
+
+Libido DHT:
+
+Early—differentiation of penis, scrotum, prostate
+
+Late—prostate growth, balding, sebaceous gland activity
+
+Testosterone is converted to DHT by 5α-reductase, which is inhibited by finasteride.
+Earliest detectable secondary sexual characteristic is breast bud development in girls, testicular enlargement in boys.
+Coarsening of pubic Coarse hair across pubis, Coarse hair across pubis and Flat-appearing chest with (pubarche) hair
+
+Breast enlarges, raised adult size (thelarche), mound forms areola, mound on mound Adult breast contour, areola fattens
+
+Pre-pubertal ~ 811.5 years ~ 11.5–13 years ~ 13–15 years Usually > 15 years
+
+Precocious puberty Appearance of 2° sexual characteristics (eg, adrenarche, thelarche, menarche) before age 8 years in girls and 9 years in boys.
+ sex hormone exposure or production  linear growth, somatic and skeletal maturation (eg, premature closure of epiphyseal plates  short stature).
+Types include:
+
+Central precocious puberty ( GnRH secretion): idiopathic (most common; early activation of hypothalamic-pituitary gonadal axis), CNS tumors.
+May be associated with severe acne, learning disability, autism spectrum disorders.
+Female, 45,XO.
+Associated with hCG-mediated sequelae: early preeclampsia (before 20 weeks), theca-lutein cysts, hyperemesis gravidarum, hyperthyroidism.
+Treatment: dilation and curettage and methotrexate.
+Monitor hCG.
+Rare; can develop during or after pregnancy in mother or baby.
+Malignancy of trophoblastic tissue
+
+A (cytotrophoblasts, syncytiotrophoblasts); no chorionic villi present.
+ frequency of bilateral/ multiple theca-lutein cysts.
+Presents with abnormal • hCG, shortness of breath, hemoptysis.
+Prognosis: Cervical (best prognosis, diagnosed < 45 years old) > Endometrial (middleaged, about 55 years old) > Ovarian (worst prognosis, > 65 years).
+CEOs often go from best to worst as they get older.
+Bartholin cyst and Due to blockage of Bartholin gland duct causing accumulation of gland fluid.
+May lead to abscess abscess 2° to obstruction and inflammation A .
+Usually in reproductive-age females.
+Risk factors: multiple partners, early coitarche.
+Usually in reproductive-age females.
+Non-HPV vulvar carcinoma—usually from long-standing lichen sclerosus.
+Females > 70 years old.
+Imperforate hymen Incomplete degeneration of the central portion of the hymen.
+Accumulation of vaginal mucus at birth  self-resolving bulge in introitus.
+Typically asymptomatic (detected with Pap smear) or presents as abnormal vaginal bleeding (often postcoital).
+Risk factors: multiple sexual partners, HPV, smoking, early coitarche, DES exposure, immunocompromise (eg, HIV, transplant).
+Invasive carcinoma Often squamous cell carcinoma.
+Pap smear can detect cervical dysplasia before it progresses to invasive carcinoma.
+In ovary, appears  as endometrioma (blood-filled “chocolate cysts” [oval structures above and below asterisks in A ]).
+Axillary lymph node metastasis most important prognostic factor in early-stage disease.
+Invasive ductal Firm, fibrous, “rock-hard” mass with sharp margins and small, glandular, duct-like cells in desmoplastic stroma.
+Bowenoid papulosis (carcinoma in situ of unclear malignant potential, presenting as reddish papules).
+Associated with uncircumcised males and HPV.
+Most cases resolve spontaneously; otherwise, orchiopexy performed before 2 years of age.
+Commonly presents in males 12–18 years old.
+May occur after an inciting event (eg, trauma) or spontaneously.
+Most spontaneously resolve within 1 year.
+Germ cell tumors account for ∼ 95% of all testicular tumors.
+Arise from germ cells that produce sperm.
+Most often occur in young men.
+Risk factors: cryptorchidism, Klinefelter syndrome.
+Can present as a mixed germ cell tumor.
+Do not transilluminate.
+Usually not biopsied (risk of seeding scrotum), removed via radical orchiectomy.
+Sex cord stromal tumors develop from embryonic sex cord (develops into Sertoli and Leydig cells of seminiferous tubules, theca and granulosa cells of follicle) derivatives.
+5% of all testicular tumors.
+Mostly benign.
+Rare in boys < 10 years old.
+Prostatitis Characterized by dysuria, frequency, urgency, low back pain.
+Common in men > 50 years old.
+Characterized by smooth, elastic, firm nodular enlargement (hyperplasia not hypertrophy) of periurethral (lateral and middle) lobes, which compress the urethra into a vertical slit.
+Not premalignant.
+Often presents with  frequency of urination, nocturia, difficulty starting and stopping urine stream, dysuria.
+ADVERSE EFFECTS  risk of endometrial cancer (when given without progesterone), bleeding in postmenopausal women, clear cell adenocarcinoma of vagina in females exposed to DES in utero,  risk of thrombi.
+Contraindications—ER ⊕ breast cancer, history of DVTs, tobacco use in women > 35 years old.
+Clear mucus and debris from lungs (mucociliary escalator).
+Alveolar macrophages clear debris and participate in immune response.
+Instead of a middle lobe, left lung has a space occupied by the heart A .
+80 Myoglobin is monomeric and thus does 70 not show positive cooperativity; curve lacks 60 sigmoidal appearance.
+Shifting ODC to the right  Hb affinity for O2 (facilitates unloading of O2 to tissue)  P50 (higher Po2 required to maintain 50% saturation).
+Shifting ODC to the left  O2 unloading compensatory erythrocytosis.
+Fetal Hb (2 α and 2 γ subunits) has higher affinity for O2 than adult Hb (due to  affinity for 2,3-BPG)  dissociation curve is shifted left, driving diffusion of O2 across the placenta from mother to fetus.
+Cyanide vs carbon Both inhibit aerobic metabolism via inhibition of complex IV (cytochrome c oxidase)  hypoxia monoxide poisoning that does not fully correct with supplemental O2 and  anaerobic metabolism.
+Gas equilibrates early along the length of the capillary.
+Mediastinal pathology Normal mediastinum contains heart, thymus, lymph nodes, esophagus, and aorta.
+Types:
+
+Poor breathing mechanics (extrapulmonary, normal DLCO, normal A-a gradient):
+
+Poor muscular effort—polio, myasthenia gravis, Guillain-Barré syndrome
+
+Poor structural apparatus—scoliosis, morbid obesity
+
+Interstitial lung diseases (pulmonary,  DLCO,  A-a gradient):
+
+Pneumoconioses (eg, coal workers’ pneumoconiosis, silicosis, asbestosis)
+
+Sarcoidosis: bilateral hilar lymphadenopathy, noncaseating granulomas;  ACE and Ca2+
+
+Idiopathic pulmonary fibrosis (repeated cycles of lung injury and wound healing with  collagen deposition, “honeycomb” lung appearance [red arrows in A ], traction bronchiectasis [blue arrow in A ] and digital clubbing).
+Reversible in early stages if stimulus is avoided.
+Silica and coal are from the base (earth), but affect the roof (upper lobes).
+Asbestosis Associated with shipbuilding, roofing, plumbing.
+“Ivory white,” calcified, supradiaphragmatic A and pleural B plaques are pathognomonic of asbestosis.
+Risk of bronchogenic carcinoma > risk of mesothelioma.
+Milkyappearing fluid;  triglycerides.
+Exudate  protein content (> 2.9 g/dL), cloudy (cellular).
+Transudate  protein content (< 2.5 g/dL), clear (hypocellular).
+Due to  hydrostatic pressure (eg, HF, Na+ retention) or  oncotic pressure (eg, nephrotic syndrome, cirrhosis).
+Pneumothorax Accumulation of air in pleural space A .
+Dyspnea, uneven chest expansion.
+Chest pain,  tactile fremitus, hyperresonance, and diminished breath sounds, all on the affected side.
+Primary spontaneous Due to rupture of apical subpleural bleb or cysts.
+Occurs most frequently in tall, thin, young males pneumothorax and smokers.
+Keratin pearls D and intercellular bridges.
+Large cell carcinoma Peripheral Highly anaplastic undifferentiated tumor; poor prognosis.
+Less responsive to chemotherapy; removed surgically.
+Strong association with smoking.
+Pleomorphic giant cells E .
+Localized collection of pus within parenchyma
+
+A .
+Caused by aspiration of oropharyngeal contents (especially in patients predisposed to loss of consciousness [eg, alcoholics, epileptics]) or bronchial obstruction (eg, cancer).
+B often seen on CXR; presence suggests cavitation.
+Due to anaerobes (eg, Bacteroides, Fusobacterium, Peptostreptococcus) or S aureus.
+Treatment: antibiotics, drainage, or surgery.
+Anti-IL-5 monoclonal Prevents eosinophil differentiation, maturation, therapy activation, and survival mediated by IL-5 Early response: Late response: stimulation.
+For maintenance therapy in severe eosinophilic asthma.
+Mepolizumab, reslizumab—against IL-5.
+Benralizumab—against IL-5 receptor α.
+“Study without thought is vain: thought without study is dangerous.” “It is better, of course, to know useless things than to know nothing.” “For every complex problem there is an answer that is clear, simple, and wrong.” —H.
+L.
+Mencken
+
+The following tables represent a collection of high-yield associations between diseases and their clinical findings, treatments, and key associations.
+They can be quickly reviewed in the days before the exam.
+Gout, intellectual disability, self-mutilating behavior in a Lesch-Nyhan syndrome (HGPRT deficiency, X-linked 37 boy recessive)
+
+Arachnodactyly, lens dislocation (upward and temporal), Marfan syndrome (fibrillin defect) 52 aortic dissection, hyperflexible joints
+
+Calf pseudohypertrophy Muscular dystrophy (most commonly Duchenne, due to 61 X-linked recessive frameshift mutation of dystrophin gene)
+
+Child uses arms to stand up from squat Duchenne muscular dystrophy (Gowers sign) 61
+
+Slow, progressive muscle weakness in boys Becker muscular dystrophy (X-linked non-frameshift 61 deletions in dystrophin; less severe than Duchenne)
+
+Infant with cleft lip/palate, microcephaly or Patau syndrome (trisomy 13) 63 holoprosencephaly, polydactyly, cutis aplasia
+
+Infant with microcephaly, rocker-bottom feet, clenched Edwards syndrome (trisomy 18) 63 hands, and structural heart defect
+
+Dilated cardiomyopathy, edema, alcoholism or Wet beriberi (thiamine [vitamin B1] deficiency) 66 malnutrition
+
+Dermatitis, dementia, diarrhea Pellagra (niacin [vitamin B3] deficiency) 67
+
+Swollen gums, mucosal bleeding, poor wound healing, Scurvy (vitamin C deficiency: can’t hydroxylate proline/ 69 petechiae lysine for collagen synthesis)
+
+Chronic exercise intolerance with myalgia, fatigue, McArdle disease (skeletal muscle glycogen phosphorylase 87 painful cramps, myoglobinuria deficiency)
+
+Infant with hypoglycemia, hepatomegaly Cori disease (debranching enzyme deficiency) or Von 87 Gierke disease (glucose-6-phosphatase deficiency, more severe)
+
+Myopathy (infantile hypertrophic cardiomyopathy), Pompe disease (lysosomal α-1,4-glucosidase deficiency) 88 (sphingomyelin accumulation), central retinal artery occlusion
+
+Hepatosplenomegaly, pancytopenia, osteoporosis, Gaucher disease (glucocerebrosidase [β-glucosidase] avascular necrosis of femoral head, bone crises deficiency)
+
+Male child, recurrent infections, no mature B cells Bruton disease (X-linked agammaglobulinemia)
+
+Recurrent cold (noninflamed) abscesses, eczema, high Hyper-IgE syndrome (Job syndrome: neutrophil 116 serum IgE,  eosinophils chemotaxis abnormality) “Strawberry tongue” Scarlet fever 136, Kawasaki disease 314
+
+Abdominal pain, diarrhea, leukocytosis, recent antibiotic Clostridium difficile infection
+
+Back pain, fever, night sweats Pott disease (vertebral TB)
+
+Adrenal hemorrhage, hypotension, DIC Waterhouse-Friderichsen syndrome (meningococcemia) 142, 349
+
+Large rash with bull’s-eye appearance Erythema migrans from Ixodes tick bite (Lyme disease: 146 Borrelia)
+
+Ulcerated genital lesion Nonpainful, indurated: chancre (1° syphilis, Treponema 147, pallidum) 184 Painful, with exudate: chancroid (Haemophilus ducreyi)
+
+Smooth, moist, painless, wart-like white lesions on Condylomata lata (2° syphilis) 147 genitals
+
+Fever, chills, headache, myalgia following antibiotic Jarisch-Herxheimer reaction (rapid lysis of spirochetes 148 treatment for syphilis results in endotoxin-like release)
+
+Dog or cat bite resulting in infection Pasteurella multocida (cellulitis at inoculation site) 149 Rash on palms and soles Coxsackie A, 2° syphilis, Rocky Mountain spotted fever 150 Black eschar on face of patient with diabetic ketoacidosis Mucor or Rhizopus fungal infection 153
+
+Chorioretinitis, hydrocephalus, intracranial calcifications Congenital toxoplasmosis 156
+
+Child with fever later develops red rash on face that Erythema infectiosum/fifth disease (“slapped cheeks” 164 spreads to body appearance, caused by parvovirus B19)
+
+Fever, cough, conjunctivitis, coryza, diffuse rash Measles 170
+
+Small, irregular red spots on buccal/lingual mucosa with Koplik spots (measles [rubeola] virus) 170 blue-white centers
+
+Bounding pulses, wide pulse pressure, diastolic heart Aortic regurgitation 291 murmur, head bobbing
+
+Continuous “machine-like” heart murmur PDA (close with indomethacin; keep open with PGE
+
+Chest pain on exertion Angina (stable: with moderate exertion; unstable: with 304 Chest pain, pericardial effusion/friction rub, persistent Dressler syndrome (autoimmune-mediated post-MI
+
+Chest pain with ST depressions on ECG Angina (⊝ troponins) or NSTEMI (⊕ troponins) 307 fever following MI fibrinous pericarditis, 2 weeks to several months after acute episode)
+
+Painful, raised red lesions on pads of fingers/toes Osler nodes (infective endocarditis, immune complex
+
+Painless erythematous lesions on palms and soles Janeway lesions (infective endocarditis, septic emboli/ 311 microabscesses)
+
+Retinal hemorrhages with pale centers Roth spots (bacterial endocarditis)
+
+Distant heart sounds, distended neck veins, hypotension Beck triad of cardiac tamponade
+
+Cervical lymphadenopathy, desquamating rash, coronary Kawasaki disease (mucocutaneous lymph node syndrome, 314 aneurysms, red conjunctivae and tongue, hand-foot treat with IVIG and aspirin) changes
+
+Palpable purpura on buttocks/legs, joint pain, abdominal Immunoglobulin A vasculitis (Henoch-Schönlein 315 pain (child), hematuria purpura, affects skin and kidneys)
+
+Telangiectasias, recurrent epistaxis, skin discoloration, Hereditary hemorrhagic telangiectasia (Osler-Weber-316 arteriovenous malformations, GI bleeding, hematuria Rendu syndrome)
+
+Skin hyperpigmentation, hypotension, fatigue 1° adrenocortical insufficiency  ACTH, • α-MSH (eg, 349 Addison disease)
+
+Cutaneous flushing, diarrhea, bronchospasm Carcinoid syndrome (right-sided cardiac valvular lesions, 352 • 5-HIAA)
+
+Cold intolerance, weight gain, brittle hair Hypothyroidism 341
+
+Cutaneous/dermal edema due to deposition of Myxedema (caused by hypothyroidism, Graves disease 340 mucopolysaccharides in connective tissue [pretibial])
+
+No lactation postpartum, absent menstruation, cold Sheehan syndrome (postpartum hemorrhage leading to 339 intolerance pituitary infarction)
+
+Deep, labored breathing/hyperventilation Diabetic ketoacidosis (Kussmaul respirations) 347 Pancreatic, pituitary, parathyroid tumors MEN 1 (autosomal dominant) 351
+
+Thyroid tumors, pheochromocytoma, MEN 2B (autosomal dominant RET mutation) 351 ganglioneuromatosis, Marfanoid habitus
+
+Thyroid and parathyroid tumors, pheochromocytoma MEN 2A (autosomal dominant RET mutation) 351 Jaundice, palpable distended non-tender gallbladder Courvoisier sign (distal malignant obstruction of biliary 398 tree)
+
+Vomiting blood following gastroesophageal lacerations Mallory-Weiss syndrome (alcoholic and bulimic patients) 377 Dysphagia (esophageal webs), glossitis, iron deficiency Plummer-Vinson syndrome (may progress to esophageal 377 anemia squamous cell carcinoma)
+
+Enlarged, hard left supraclavicular node Virchow node (abdominal metastasis) 379
+
+Arthralgias, adenopathy, cardiac and neurological Whipple disease (Tropheryma whipplei) symptoms, diarrhea
+
+Severe RLQ pain with palpation of LLQ Rovsing sign (acute appendicitis)
+
+Severe RLQ pain with deep tenderness McBurney sign (acute appendicitis)
+
+Hamartomatous GI polyps, hyperpigmented macules on Peutz-Jeghers syndrome (inherited, benign polyposis can 387 mouth, feet, hands, genitalia cause bowel obstruction;  cancer risk, mainly GI)
+
+Multiple colon polyps, osteomas/soft tissue tumors, Gardner syndrome (subtype of FAP)
+
+Abdominal pain, ascites, hepatomegaly Budd-Chiari syndrome (posthepatic venous thrombosis) 392
+
+Hyperphagia, hypersexuality, hyperorality Klüver-Bucy syndrome (bilateral amygdala lesion)
+
+Resting tremor, athetosis, chorea Basal ganglia lesion “Worst headache of my life” Subarachnoid hemorrhage
+
+Resting tremor, rigidity, akinesia, postural instability, Parkinson disease (loss of dopaminergic neurons in
+
+Chorea, dementia, caudate degeneration Huntington disease (autosomal dominant CAG repeat 520 expansion)
+
+Nystagmus, intention tremor, scanning speech, bilateral Multiple sclerosis 523 internuclear ophthalmoplegia
+
+Café-au-lait spots, Lisch nodules (iris hamartoma), Neurofibromatosis type I 525 cutaneous neurofibromas, pheochromocytomas, optic gliomas
+
+Vascular birthmark (port-wine stain) of the face Nevus flammeus (benign, but associated with Sturge-525 Weber syndrome)
+
+Renal cell carcinoma (bilateral), hemangioblastomas, von Hippel-Lindau disease (dominant tumor suppressor 525 angiomatosis, pheochromocytoma gene mutation)
+
+Hyperreflexia, hypertonia, Babinski sign present UMN damage 529
+
+Hyporeflexia, hypotonia, atrophy, fasciculations LMN damage 529
+
+Spastic weakness, sensory loss, bowel/bladder dysfunction Spinal cord lesion 530
+
+Unilateral facial drooping involving forehead LMN facial nerve (CN VII) palsy; UMN lesions spare the 532 forehead
+
+Episodic vertigo, tinnitus, hearing loss Ménière disease 534
+
+Ptosis, miosis, anhidrosis Horner syndrome (sympathetic chain lesion) 540
+
+Conjugate horizontal gaze palsy, horizontal diplopia Internuclear ophthalmoplegia (damage to MLF; may be 543 unilateral or bilateral)
+
+Polyuria, renal tubular acidosis type II, growth failure, Fanconi syndrome (multiple combined dysfunction of the 586 electrolyte imbalances, hypophosphatemic rickets proximal convoluted tubule)
+
+Athlete with polycythemia 2° to erythropoietin injection
+
+Periorbital and/or peripheral edema, proteinuria (> 3.5g/ Nephrotic syndrome day), hypoalbuminemia, hypercholesterolemia
+
+Hereditary nephritis, sensorineural hearing loss,  Alport syndrome (mutation in collagen IV) retinopathy, lens dislocation
+
+Streak ovaries, congenital heart disease, horseshoe kidney, Turner syndrome (45,XO) 638 cystic hygroma at birth, short stature, webbed neck, lymphedema
+
+Red, itchy, swollen rash of nipple/areola Paget disease of the breast (sign of underlying neoplasm) 650
+
+Fibrous plaques in tunica albuginea of penis with Peyronie disease (connective tissue disorder) 651 abnormal curvature
+
+Hypoxemia, polycythemia, hypercapnia Chronic bronchitis (hyperplasia of mucous cells, “blue
+
+Pink complexion, dyspnea, hyperventilation Emphysema (“pink puffer,” centriacinar [smoking] or
+
+Bilateral hilar adenopathy, uveitis Sarcoidosis (noncaseating granulomas)  AFP in amniotic fluid/maternal serum Down syndrome, Edwards syndrome 63
+
+Large granules in phagocytes, immunodeficiency Chédiak-Higashi disease (congenital failure of 117 phagolysosome formation)
+
+Recurrent infections, eczema, thrombocytopenia Wiskott-Aldrich syndrome 117
+
+Optochin sensitivity Sensitive: S pneumoniae; resistant: viridans streptococci 134 (S mutans, S sanguis)
+
+Novobiocin response Sensitive: S epidermidis; resistant: S saprophyticus 134 Bacitracin response Sensitive: S pyogenes (group A); resistant: S agalactiae 134 (group B)
+
+Branching gram ⊕ rods with sulfur granules Actinomyces israelii 139
+
+Hilar lymphadenopathy, peripheral granulomatous lesion Ghon complex (1° TB: Mycobacterium bacilli) 140 in middle or lower lung lobes (can calcify)
+
+Cardiomegaly with apical atrophy Chagas disease (Trypanosoma cruzi) 158
+
+Enlarged cells with intranuclear inclusion bodies “Owl eye” appearance of CMV 165
+
+Eosinophilic globule in liver Councilman body (viral hepatitis, yellow fever), represents 168 hepatocyte undergoing apoptosis
+
+Eosinophilic inclusion bodies in cytoplasm of Negri bodies of rabies
+
+Ring-enhancing brain lesion on CT/MRI in AIDS Toxoplasma gondii, CNS lymphoma
+
+Psammoma bodies Meningiomas, papillary thyroid carcinoma, 211 mesothelioma, papillary serous carcinoma of the
+
+Sheets of medium-sized lymphoid cells with scattered Burkitt lymphoma (t[8:14] c-myc activation, associated 430 pale, tingible body–laden macrophages (“starry sky” with EBV; “starry sky” made up of malignant cells) histology) • Monoclonal gammopathy of undetermined significance (MGUS consequence of aging)
+
+Stacks of RBCs Rouleaux formation (high ESR, multiple myeloma) 423 Azurophilic peroxidase ⊕ granular inclusions in Auer rods (AML, especially the promyelocytic [M3] type) 432 granulocytes and myeloblasts “Brown” tumor of bone Hyperparathyroidism or osteitis fibrosa cystica (deposited 464 hemosiderin from hemorrhage gives brown color) “Soap bubble” in femur or tibia on x-ray Giant cell tumor of bone (generally benign) 464
+
+Raised periosteum (creating a “Codman triangle”) Aggressive bone lesion (eg, osteosarcoma, Ewing 465 sarcoma, osteomyelitis) “Onion skin” periosteal reaction Ewing sarcoma (malignant small blue cell tumor) 465 Anti-IgG antibodies Rheumatoid arthritis (systemic inflammation, joint 466 pannus, boutonniere and swan neck deformities)
+
+Rhomboid crystals, ⊕ birefringent Pseudogout (calcium pyrophosphate dihydrate crystals) 467 Needle-shaped, ⊝ birefringent crystals Gout (monosodium urate crystals) 467  uric acid levels Gout, Lesch-Nyhan syndrome, tumor lysis syndrome, 467 loop and thiazide diuretics “Bamboo spine” on x-ray Ankylosing spondylitis (chronic inflammatory arthritis: 469 HLA-B27)
+
+Antinuclear antibodies (ANAs: anti-Smith and anti-SLE (type III hypersensitivity) 470 dsDNA)
+
+Anti-histone antibodies Drug-induced SLE (eg, hydralazine, isoniazid, 250 phenytoin, procainamide)
+
+Bloody or yellow tap on lumbar puncture Xanthochromia (due to subarachnoid hemorrhage) 513 Eosinophilic cytoplasmic inclusion in neuron Lewy body (Parkinson disease and Lewy body dementia) 520 Extracellular amyloid deposition in gray matter of brain Senile plaques (Alzheimer disease)
+
+Depigmentation of neurons in substantia nigra Parkinson disease (basal ganglia disorder: rigidity, resting 520 tremor, bradykinesia)
+
+Silver-staining spherical aggregation of tau proteins in Pick bodies (Pick disease: progressive dementia, changes 520 neurons in personality)
+
+Streptococcus pneumoniae Penicillin/cephalosporin (systemic infection, pneumonia), 187, vancomycin (meningitis) 190
+
+Staphylococcus aureus MSSA: nafcillin, oxacillin, dicloxacillin 188, (antistaphylococcal penicillins); MRSA: vancomycin, 190, daptomycin, linezolid, ceftaroline 195
+
+Enterococci Vancomycin, aminopenicillins/cephalosporins 189, 190
+
+Rickettsia rickettsii Doxycycline, chloramphenicol 192
+
+Clostridium difficile Oral metronidazole; if refractory, oral vancomycin 190, 195
+
+Mycobacterium tuberculosis RIPE (rifampin, isoniazid, pyrazinamide, ethambutol) 196
+
+Influenza Oseltamivir, zanamivir 201
+
+CMV Ganciclovir, foscarnet, cidofovir 202
+
+Patent ductus arteriosus Close with indomethacin; keep open with PGE analogs 282 Stable angina Sublingual nitroglycerin 304
+
+Kawasaki disease IVIG, aspirin 314
+
+Granulomatosis with polyangiitis (Wegener) Cyclophosphamide, corticosteroids 315
+
+Arrhythmia in damaged cardiac tissue Class IB antiarrhythmic (lidocaine, mexiletine) 322 Prolactinoma Cabergoline/bromocriptine (dopamine agonists) 330 Diabetes insipidus Desmopressin (central); hydrochlorothiazide, 338 indomethacin, amiloride (nephrogenic)
+
+SIADH Fluid restriction, IV hypertonic saline, conivaptan/ 338 tolvaptan, demeclocycline
+
+Diabetic ketoacidosis Fluids, insulin, K+ 347
+
+Diabetes mellitus type 2 Dietary intervention, oral hypoglycemics, and insulin (if 347 refractory)
+
+Pheochromocytoma α-antagonists (eg, phenoxybenzamine)
+
+Crohn disease Corticosteroids, infliximab, azathioprine
+
+Ulcerative colitis 5-ASA preparations (eg, mesalamine), 6-mercaptopurine, 382 infliximab, colectomy
+
+Acute promyelocytic leukemia (M3) All-trans retinoic acid, arsenic trioxide
+
+Drug of choice for anticoagulation in pregnancy or renal Low-molecular-weight heparin
+
+Long-term anticoagulation Warfarin, dabigatran, rivaroxaban and apixaban 436, 437
+
+Warfarin reversal Fresh frozen plasma (acute), vitamin K (non-acute) 436
+
+Osteoporosis Calcium/vitamin D supplementation (prophylaxis); 462 bisphosphonates, PTH analogs, SERMs, calcitonin, denosumab (treatment)
+
+Chronic gout Xanthine oxidase inhibitors (eg, allopurinol, febuxostat); 467 pegloticase; probenecid
+
+Acute gout attack NSAIDs, colchicine, glucocorticoids 467
+
+Migraine Abortive therapies (eg, sumatriptan, NSAIDs); prophylaxis 518 (eg, propranolol, topiramate, CCBs, amitriptyline)
+
+Multiple sclerosis Disease-modifying therapies (eg, β-interferon, 523 natalizumab); for acute flares, use IV steroids
+
+Tonic-clonic seizures Levetiracetam, phenytoin, valproate, carbamazepine 544
+
+Anorexia Nutrition, psychotherapy, SSRIs 567
+
+Alcoholism Disulfiram, acamprosate, naltrexone, supportive care 571 ADHD Methylphenidate, amphetamines, CBT, atomoxetine, guanfacine, clonidine
+
+Bipolar disorder Mood stabilizers (eg, lithium, valproic acid, carbamazepine), atypical antipsychotics
+
+Generalized anxiety disorder SSRIs, SNRIs (first line); buspirone (second line)
+
+Benign prostatic hyperplasia α1-antagonists, 5α-reductase inhibitors, PDE-5 inhibitors 654
+
+Infertility Leuprolide, GnRH (pulsatile), clomiphene
+
+Prostate adenocarcinoma/uterine fibroids Leuprolide, GnRH (continuous)
+
+Erectile dysfunction Sildenafil, tadalafil, vardenafil 686
+
+Pulmonary arterial hypertension (idiopathic) Sildenafil, bosentan, epoprostenol 686
+
+Mitochondrial inheritance Disease occurs in both males and females, inherited 59 through females only
+
+Intellectual disability Down syndrome, fragile X syndrome 62, 63
+
+Vitamin deficiency (USA) Folate (pregnant women are at high risk; body stores only 68 3to 4-month supply; prevents neural tube defects)
+
+Bacterial meningitis (newborns and kids) Group B streptococcus/E coli/Listeria monocytogenes 180 (newborns), S pneumoniae/N meningitidis (kids/teens)
+
+HLA-DR3 Diabetes mellitus type 1, SLE, Graves disease, Hashimoto 100 thyroiditis (also associated with HLA-DR5), Addison disease
+
+HLA-DR4 Diabetes mellitus type 1, rheumatoid arthritis, Addison 100 disease
+
+Bacteria associated with gastritis, peptic ulcer disease, and H pylori 146 gastric malignancies (eg, adenocarcinoma, MALToma)
+
+Infection 2° to blood transfusion Hepatitis C
+
+Food poisoning (exotoxin mediated) S aureus, B cereus
+
+Osteomyelitis with IV drug use Pseudomonas, Candida, S aureus
+
+UTI E coli, Staphylococcus saprophyticus (young women) 181 Sexually transmitted disease C trachomatis (usually coinfected with N gonorrhoeae)
+
+Nosocomial pneumonia S aureus, Pseudomonas, other enteric gram ⊝ rods
+
+Pelvic inflammatory disease C trachomatis, N gonorrhoeae
+
+Infections in chronic granulomatous disease S aureus, E coli, Aspergillus (catalase ⊕)
+
+Metastases to bone Prostate, breast > kidney, thyroid, lung
+
+Metastases to brain Lung > breast > melanoma, colon, kidney
+
+Metastases to liver Colon >> stomach > pancreas 223
+
+S3 heart sound  ventricular filling pressure (eg, mitral regurgitation, 287 HF), common in dilated ventricles
+
+S4 heart sound Stiff/hypertrophic ventricle (aortic stenosis, restrictive 287 cardiomyopathy)
+
+Constrictive pericarditis TB (developing world); idiopathic, viral illness (developed 287 world)
+
+Holosystolic murmur VSD, tricuspid regurgitation, mitral regurgitation 291
+
+Heart murmur, congenital Mitral valve prolapse 291
+
+Chronic arrhythmia Atrial fibrillation (associated with high risk of emboli) 295 Cyanosis (early; less common) Tetralogy of Fallot, transposition of great vessels, truncus 298 arteriosus, total anomalous pulmonary venous return, tricuspid atresia
+
+Late cyanotic shunt (uncorrected left to right becomes Eisenmenger syndrome (caused by ASD, VSD, PDA; 299 right to left) results in pulmonary hypertension/polycythemia)
+
+Hypertension, 2° Renal artery stenosis, chronic kidney disease (eg, 300 polycystic kidney disease, diabetic nephropathy),
+
+Aortic aneurysm, thoracic Marfan syndrome (idiopathic cystic medial degeneration) 302 Aortic aneurysm, abdominal Atherosclerosis, smoking is major risk factor 302
+
+Aortic aneurysm, ascending or arch 3° syphilis (syphilitic aortitis), vasa vasorum destruction 303 Sites of atherosclerosis Abdominal aorta > coronary artery > popliteal artery
+
+Right heart failure due to a pulmonary cause Cor pulmonale
+
+Heart valve in bacterial endocarditis Mitral > aortic (rheumatic fever), tricuspid (IV drug abuse) 310 Endocarditis presentation associated with bacterium S aureus (acute, IVDA, tricuspid valve), viridans 310 streptococci (subacute, dental procedure), S bovis (colon cancer), culture negative (Coxiella, Bartonella, HACEK)
+
+Temporal arteritis Risk of ipsilateral blindness due to occlusion of
+
+Recurrent inflammation/thrombosis of small/medium Buerger disease (strongly associated with tobacco) 314 vessels in extremities
+
+Cardiac 1° tumor (kids) Rhabdomyoma, often seen in tuberous sclerosis
+
+Cardiac tumor (adults) Metastasis, myxoma (90% in left atrium; “ball valve”)
+
+Congenital adrenal hyperplasia, hypotension 21-hydroxylase deficiency 1° hyperparathyroidism Adenomas, hyperplasia, carcinoma 345 2° hyperparathyroidism Hypocalcemia of chronic kidney disease 345 • Paraneoplastic (due to ACTH secretion by tumors)
+
+Tumor of the adrenal medulla (kids) Neuroblastoma (malignant) 350
+
+Tumor of the adrenal medulla (adults) Pheochromocytoma (usually benign) 350
+
+Refractory peptic ulcers and high gastrin levels Zollinger-Ellison syndrome (gastrinoma of duodenum or 351, pancreas), associated with MEN1 352
+
+Acute gastric ulcer associated with CNS injury Cushing ulcer ( intracranial pressure stimulates vagal 379 gastric H+ secretion)
+
+Acute gastric ulcer associated with severe burns Curling ulcer (greatly reduced plasma volume results in 379 sloughing of gastric mucosa)
+
+Bilateral ovarian metastases from gastric carcinoma Krukenberg tumor (mucin-secreting signet ring cells) 379 Chronic atrophic gastritis (autoimmune) Predisposition to gastric carcinoma (can also cause 379 pernicious anemia)
+
+Alternating areas of transmural inflammation and normal Skip lesions (Crohn disease) 382 colon
+
+Site of diverticula Sigmoid colon 383
+
+Hepatocellular carcinoma Cirrhotic liver (associated with hepatitis B and C, alcoholism, and hemochromatosis) 1° liver cancer Hepatocellular carcinoma (chronic hepatitis, cirrhosis, 392 hemochromatosis, α1-antitrypsin deficiency, Wilson disease)
+
+Congenital conjugated hyperbilirubinemia (black liver) Dubin-Johnson syndrome (inability of hepatocytes to
+
+Hemochromatosis Multiple blood transfusions or hereditary HFE mutation 395 (can result in heart failure, “bronze diabetes,” and  risk of hepatocellular carcinoma)
+
+Pancreatitis (acute) Gallstones, alcohol
+
+Pancreatitis (chronic) Alcohol (adults), cystic fibrosis (kids)
+
+Bleeding disorder with GpIb deficiency Bernard-Soulier syndrome (defect in platelet adhesion to 427 von Willebrand factor)
+
+DIC Severe sepsis, obstetric complications, cancer, burns, 428 trauma, major surgery, acute pancreatitis, APL
+
+Malignancy associated with noninfectious fever Hodgkin lymphoma 429
+
+Type of Hodgkin lymphoma Nodular sclerosis (vs mixed cellularity, lymphocytic 429 predominance, lymphocytic depletion) t(14;18) Follicular lymphomas (BCL-2 activation, anti-apoptotic 430 oncogene) t(8;14) Burkitt lymphoma (c-myc fusion, transcription factor 430 oncogene)
+
+Type of non-Hodgkin lymphoma Diffuse large B-cell lymphoma 430
+
+Age ranges for patient with ALL/CLL/AML/CML ALL: child, CLL: adult > 60, AML: adult ∼ 65, CML: 432, adult 45–85 433
+
+Malignancy (kids) Leukemia, brain tumors 432, 526 t(9;22) Philadelphia chromosome, CML (BCR-ABL oncogene, 434 tyrosine kinase activation), more rarely associated with ALL
+
+Vertebral compression fracture Osteoporosis (type I: postmenopausal woman; type II: 462 elderly man or woman)
+
+HLA-B27 Psoriatic arthritis, ankylosing spondylitis, IBD-associated 469 arthritis, reactive arthritis (formerly Reiter syndrome)
+
+Tumor of infancy Strawberry hemangioma (grows rapidly and regresses
+
+Actinic (solar) keratosis Precursor to squamous cell carcinoma
+
+Atrophy of the mammillary bodies Wernicke encephalopathy (thiamine deficiency causing ataxia, ophthalmoplegia, and confusion) “Some books are to be tasted, others to be swallowed, and some few to be chewed and digested.” “Always read something that will make you look good if you die in the middle of it.” —P.J.
+For each recommended resource, we list (where applicable) the Title, the First Author (or editor), the Current Publisher, the Copyright Year, the Number of Pages, the Approximate List Price, the Format of the resource, and the Number of Test Questions.
+Finally, each recommended resource receives a Rating.
+Within each section, resources are arranged first by Rating and then alphabetically by the first author within each Rating group.
+For a complete list of resources, including summaries that describe their overall style and utility, go to www.firstaidteam.com/bonus
+
+A letter rating scale with six different grades reflects the detailed student evaluations for Rated Resources.
+Each rated resource receives a rating as follows:
+
+The Rating is meant to reflect the overall usefulness of the resource in helping medical students prepare for the USMLE Step 1.
+This is based on a number of factors, including:
+
+The cost
+
+The readability of the text or usability of the app
+
+The appropriateness and accuracy of the material
+
+The quality and number of sample questions
+
+The quality of written answers to sample questions
+
+The quality and appropriateness of the illustrations (eg, graphs, diagrams, photographs)
+
+The length of the text (longer is not necessarily better)
+
+The quality and number of other resources available in the same discipline
+
+The importance of the discipline for the USMLE Step 1
+
+Please note that ratings do not reflect the quality of the resources for purposes other than reviewing for the USMLE Step 1.
+Many books with lower ratings are well written and informative but are not ideal for boards preparation.
+We have not listed or commented on general textbooks available in the basic sciences.
+Evaluations are based on the cumulative results of formal and informal surveys of thousands of medical students at many medical schools across the country.
+The ratings represent a consensus opinion, but there may have been a broad range of opinion or limited student feedback on any particular resource.
+Please note that the data listed are subject to change in that:
+
+Publishers’ prices change frequently.
+Bookstores often charge an additional markup.
+New editions come out frequently, and the quality of updating varies.
+The same book may be reissued through another publisher.
+We actively encourage medical students and faculty to submit their opinions and ratings of these basic science review materials so that we may update our database.
+(See p.
+xvii, How to Contribute.) In addition, we ask that publishers and authors submit for evaluation review copies of basic science review books, including new editions and books not included in our database.
+We also solicit reviews of new books or suggestions for alternate modes of study that may be useful in preparing for the examination, such as flash cards, computer software, commercial review courses, apps, and websites.
+Disclaimer/Conflict of Interest Statement
+
+No material in this book, including the ratings, reflects the opinion or influence of the publisher.
+All errors and omissions will gladly be corrected if brought to the attention of the authors through our blog at www.firstaidteam.com.
+Please note that USMLE-Rx and the entire First Aid for the USMLE series are publications by certain authors of this book; the following ratings are based solely on recommendations from the student authors of this book as well as data from the student survey and feedback forms.
+UWorld Qbank UWorld www.uworld.com Test/2400 q $249–$749 A NBME Practice Exams National Board of Medical Examiners www.nbme.org/students/sas/
+
+Comprehensive.html
+
+AMBOSS Amboss www.amboss.com Test/3500
+
+USMLE-Rx Qmax USMLE-Rx www.usmle-rx.com Test/2300
+
+Qbank Kaplan www.kaptest.com Test/2100
+
+BoardVitals www.boardvitals.com Test/1750 q $59–$179 B Kaplan USMLE Step 1 Qbook Kaplan Kaplan, 2017, 468 pages Test/850 q $50 B
+
+Pastest www.pastest.com Test/2100
+
+Review www.truelearn.com Test/2200
+
+Anki www.ankisrs.net Flash www.boardsbeyond.com Review/
+
+Physeo www.physeo.com Review $30–$150
+
+SketchyMedical www.sketchymedical.com Review $99–$369
+
+Fighter www.cramfighter.com Study www.usmle-rx.com Review/Test $69–$299
+
+Facts www.usmle-rx.com Flash
+
+Medbullets www.medbullets.com Review/
+
+Pathology www.medicalschoolpathology.com Review Free www.onlinemeded.org Review Free www.osmosis.org
+
+Mastery builtbyhlt.com/medical/usmle-step- 1-mastery Test/1400 q $2–$10 B+ WebPath: The Internet Pathology Laboratory webpath.med.utah.edu Review/ Test/1300 q Free B Blue Histology www.lab.anhb.uwa.edu.au/mb140 Review/Test Free
+
+B Digital Anatomist Project: Interactive Atlases University of Washington da.si.washington.edu/da.html Review Free
+
+Dr.
+Najeeb Lectures www.drnajeeblectures.com Review $99
+
+B Firecracker Firecracker Inc.
+firecracker.lww.com Review/ Test/2800 q $39–$660 B
+
+KISSPrep www.kissprep.com Review $99–$135 www.lecturio.com Review/
+
+Inc.
+Norton & Company, 2016, 384 pages Cases $62 B Pretest: Microbiology Kettering McGraw-Hill, 2013, 480 pages Test/500 q $38 B Case Files: Microbiology Toy McGraw-Hill, 2014, 416 pages Cases $36 B Lange Microbiology and Infectious Diseases Flash Cards, 3e Somers McGraw-Hill Education, 2017, 358 pages Flash cards $46 B– Lippincott Illustrated Reviews: Microbiology Cornelissen Lippincott Williams & Wilkins, 2019, 448 pages Review/Test/ Few q $73
+
+A+ Pathoma: Fundamentals of Pathology Sattar Pathoma, 2019, 218 pages Review/ Lecture $85–$120 A– Rapid Review: Pathology Goljan Elsevier, 2018, 864 pages Review/ Test/500 q $65 A– Robbins and Cotran Review of Pathology Klatt Elsevier, 2014, 504 pages Test/1100 q $55 A– Crash Course: Pathology Xiu Elsevier, 2019, 438 pages Review $40 B High-Yield Histopathology Dudek Lippincott Williams & Wilkins, 2017, 320 pages Review $36 B Pathophysiology of Disease: Introduction to Clinical Medicine Hammer McGraw-Hill, 2018, 832 pages Text $90 B Haematology at a Glance Mehta Blackwell Science, 2014, 136 pages Review $49 B Pocket Companion to Robbins and Cotran Pathologic Basis of Disease Mitchell Elsevier, 2016, 896 pages Review $40 B BRS Pathology Schneider Lippincott Williams & Wilkins, 2013, 480 pages Review/ Test/450 q $54
+
+B+ Crash Course: Pharmacology Battista Elsevier, 2019, 336 pages Review $40 B+ Master the Boards USMLE Step 1 Pharmacology Flashcards Fischer Kaplan, 2015, 200 flash cards Flash cards $55 B+ BRS Pharmacology Rosenfeld Lippincott Williams & Wilkins, 2019, 384 pages Review/ Test/200 q $55 B Lange Pharmacology Flash Cards Baron McGraw-Hill, 2017, 266 flash cards Flash cards $39 B Pharmacology Flash Cards Brenner Elsevier, 2017, 230 flash cards Flash cards $45 B Katzung & Trevor’s Pharmacology: Examination and Board Review Trevor McGraw-Hill, 2018, 592 pages Review/ Test/800 q $54 B Lippincott Illustrated Reviews: Pharmacology Whalen Lippincott Williams & Wilkins, 2018, 576 pages Review/ Test/380 q $75
+
+A– BRS Physiology Costanzo Lippincott Williams & Wilkins, 2018, 304 pages Review/ Test/350 q $54 A– Pathophysiology of Heart Disease Lilly Lippincott Williams & Williams, 2015, 480 pages Review $57 A– PreTest Physiology Metting McGraw-Hill, 2013, 528 pages Test/500 q $38 A– Color Atlas of Physiology Silbernagl Thieme, 2015, 472 pages Review $50 B+ BRS Physiology Cases and Problems Costanzo Lippincott Williams & Wilkins, 2012, 368 pages Cases $58 B+ Physiology Costanzo Saunders, 2017, 528 pages Text $60 B+ Vander’s Renal Physiology Eaton McGraw-Hill, 2018, 224 pages Text $49 B+ Acid-Base, Fluids, and Electrolytes Made Ridiculously Simple Preston MedMaster, 2017, 166 pages Review $24 B+ Pulmonary Pathophysiology: The Essentials West Lippincott Williams & Wilkins, 2017, 264 pages Review/ Test/75 q $57 B Rapid Review: Physiology Brown Elsevier, 2011, 384 pages Test/350 q $39 B Endocrine Physiology Molina McGraw-Hill, 2018, 320 pages Review $59 B– Netter’s Physiology Flash Cards Mulroney Saunders, 2015, 450 flash cards Flash cards $40 calcinosis, Raynaud phenomenon, esophageal dysfunction, sclerosis, and telangiectasias [syndrome] left, liver
+
+LA left atrial, left atrium
+
+LM lateral meniscus, left main coronary artery, light microscopy
+
+LT labile toxin, leukotriene
+
+LV left ventricle, left ventricular
+
+MAC membrane attack complex, minimum alveolar concentration
+
+MAP mean arterial pressure, mitogen-activated protein
+
+Med cond* medial condyle MELAS mitochondrial encephalopathy, lactic acidosis, and stroke-syndrome like episodes
+
+MGUS monoclonal gammopathy of undetermined significance MHC major histocompatibility complex
+
+MIRL membrane inhibitor of reactive lysis
+
+MMR measles, mumps, rubella [vaccine]
+
+MR medial rectus [muscle], mitral regurgitation
+
+NPH neutral protamine Hagedorn, normal pressure hydrocephalus 1,25-OH D3 calcitriol (active form of vitamin D) 25-OH D3 storage form of vitamin D
+
+OVLT organum vasculosum of the lamina terminalis
+
+P-450 cytochrome P-450 family of enzymes
+
+PA posteroanterior, pulmonary artery
+
+Pao2 partial pressure of oxygen in arterial blood
+
+Pao2 partial pressure of oxygen in alveolar blood
+
+PAP Papanicolaou [smear], prostatic acid phosphatase
+
+PC platelet count, pyruvate carboxylase
+
+Pco2 partial pressure of carbon dioxide
+
+PCP phencyclidine hydrochloride, Pneumocystis jirovecii pneumonia
+
+PDA patent ductus arteriosus, posterior descending artery
+
+Pi plasma interstitial osmotic pressure, inorganic phosphate PICA posterior inferior cerebellar artery
+
+PIP2 phosphatidylinositol 4,5-bisphosphate
+
+PIP3 phosphatidylinositol 3,4,5-bisphosphate
+
+Po2 partial pressure of oxygen
+
+PV plasma volume, venous pressure
+
+R correlation coefficient, right, R variable [group]
+
+R3 Registration, Ranking, & Results [system]
+
+RANK-L receptor activator of nuclear factor-κ B ligand
+
+RR relative risk, respiratory rate
+
+RV residual volume, right ventricle, right ventricular
+
+SE standard error [of the mean]
+
+SIADH syndrome of inappropriate [secretion of] antidiuretic hormone
+
+SV splenic vein, stroke volume
+
+TCA tricarboxylic acid [cycle], tricyclic antidepressant
+
+V1, V2 vasopressin receptors
+
+Vd volume of distribution
+
+V(D)J variable, (diversity), joining gene segments rearranged to form Ig genes
+
+VH variable region, heavy chain [antibody]
+
+VL variable region, light chain [antibody]
+
+VPL ventral posterior nucleus, lateral
+
+VPM ventral posterior nucleus, medial
+
+VPN vancomycin, polymyxin, nystatin [media] V˙ /Q˙ ventilation/perfusion [ratio]
+
+XR X-linked recessive XX/XY normal complement of sex chromosomes for female/male ZDV zidovudine [formerly AZT]

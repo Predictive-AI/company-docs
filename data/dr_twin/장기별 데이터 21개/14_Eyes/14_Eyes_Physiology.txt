@@ -1,0 +1,852 @@
+With the exception of mature human red blood cells and cells within the lens of the eye, all cells within the human body contain a nucleus.
+The cell is therefore effectively divided into two compartments: the nucleus and the cytoplasm.
+In all epithelial cells except the choroid plexus and retinal pigment epithelium, the Na+,K+-ATPase channel is located in the basolateral membrane of the cell.
+Numerous K+selective channels are in epithelial cells and may be located in either membrane domain.
+Through the establishment of these chemical and voltage gradients, the transport of other ions and solutes can be driven (e.g., Na+-glucose symporter, Na+-H+ antiporter, 1Na+,1K+,2Cl− symporter, 1Na+-3HCO3 − symporter).
+The direction of transepithelial transport (reabsorption or secretion) depends simply on which membrane domain the transporters are located.
+Because of the dependence on the Na+,K+-ATPase, epithelial transport requires the expenditure of energy.
+Other ATP-dependent transporters, such as the H+-ATPase, H+,K+-ATPase, and a host of ABC transporters—such as P-glycoprotein (PGP) and multidrug resistance-associated protein 2 (MRP2), which transport xenobiotics (drugs), and cystic fibrosis transmembrane conductance regulator (CFTR), which transports Cl−—are involved in epithelial transport.
+In rod cells in the eye, absorption of light by rhodopsin activates the G protein transducin, which via the αt subunit activates cGMP phosphodiesterase.
+Activation of this phosphodiesterase lowers the concentration of cGMP and thereby closes a cGMP-activated cation channel.
+The ensuing change in cation channel activity alters the membrane voltage.
+The exquisite sensitivity of rods to light—rods can detect a single photon of light—is due to the abundance of rhodopsin in rods and amplification of the signal (a photon of light) by the G protein–cGMP phosphodiesterase–cGMP channel signaling pathway (see for more details).
+Heterotrimeric G proteins also regulate phospholipases, a family of enzymes that modulate a variety of signaling pathways.
+Ligands that activate receptors that are coupled to the αq subunit stimulate phospholipase C, an enzyme that converts phosphatidylinositol 4,5-biphosphate to inositol 1,4,5-triphosphate (InsP3) and diacylglycerol.
+InsP3 is a second messenger that diffuses to the endoplasmic reticulum, where it activates a ligand-activated Ca++ channel to release Ca++ into the cytosol, whereas diacylglycerol activates protein kinase C, which phosphorylates effector proteins.
+Certainvirusesandtoxinscanbeconveyedbyaxonaltransportalongperipheralnerves.Forexample,herpeszoster,thevirusofchickenpox,invadesdorsalrootganglioncells.Thevirusmaybeharboredbytheseneuronsformanyyears.However,eventuallythevirusmaybecomeactivebecauseofachangeinimmunestatus.Thevirusmaythenbetransportedalongthesensoryaxonstotheskin,causingshingles,averypainfuldisease.Anotherexampleistheaxonaltransportoftetanustoxin.Clostridium tetani bacteriamaygrowinadirtywound,andifthepersonhadnotbeenvaccinatedagainsttetanustoxin,thetoxincanbetransportedretrogradelyintheaxonsofmotorneurons.Thetoxincanescapeintotheextracellularspaceofthespinalcordventralhornandblockthesynapticreceptorsforinhibitoryaminoacids.Thisprocesscanresultintetanicconvulsions.
+Mostneuronsintheadultnervoussystemarepostmitoticcells(althoughsomestemcellsmayalsoremainincertainsitesinthebrain).Manyglialprecursorcellsarepresentintheadultbrain,andtheycanstilldivideanddifferentiate.Thusthecellularelementsthatgiverisetomostintrinsicbraintumorsintheadultbrainaretheglialcells.Forexample,braintumorscanbederivedfromastrocytes(whichvaryinmalignancyfromtheslowlygrowingastrocytomatotherapidlyfatalglioblastomamultiforme),fromoligodendroglia(oligodendroglioma),orfromependymalcells(ependymoma).Meningealcellscanalsogiverisetoslowlygrowingtumors(meningiomas)thatcompressbraintissue,ascanSchwanncells(e.g.,acousticschwannomas,whicharetumorsformedbySchwanncellsoftheeighthcranialnerve).Inthebrainofinfants,neuronsthatarestilldividingcansometimesgiverisetoneuroblastomas(e.g.,oftheroofofthefourthventricle)orretinoblastomas(intheeye).
+The Peripheral Nervous System
+
+The PNS provides an interface between the environment and the CNS, both for sensory information flowing to the CNS and for motor commands issued from the CNS.
+These action potentials contain information about the sensory stimulus that is conveyed to the CNS via the primary afferent.
+Information is conveyed through neural circuits by action potentials in the axons of neurons and by synaptic transmission between axons and the dendrites and somas of other neurons or between axons and effector cells.
+6.
+Central pathways are usually named by their origin and termination or for the type of information conveyed.
+9.
+Chemical substances are distributed along the axons by fast or slow axonal transport.
+The direction of axonal transport may be anterograde or retrograde.
+10.
+When the ratio of rm to ra is high, less current is lost across the plasma membrane per unit of axonal length, the axon can function better as a cable, and the distance that a signal can be conveyed electrotonically without significant decrement is longer.
+A useful analogy is to think of the axon as a garden hose with holes poked in it.
+Neurons with such short axons exist; for example, in the retina of the eye, the distance from one neuron to the next is so small that electrotonic (passive) conduction is sufficient.
+However, in most cases, axons are many times longer than their length constant.
+5.13C, the ion channel of a retinal photoreceptor cell (so-called because it responds to light) is open in the dark and closed when a photon is absorbed by pigment on an internal disc membrane.
+In this case, an influx of current occurs in the dark; the current ceases when light is applied.
+When the current stops, the photoreceptor hyperpolarizes.
+(Because capture of the photon is distant from the ion channel that it influences, this process must involve an intracellular “second messenger” mechanism.)
+
+The nature of the receptor also can vary.
+For example, the visual pathway includes photoreceptors, neurons in the retina, the lateral geniculate nucleus of the thalamus, and the visual areas of the cerebral cortex (see ).
+The normal means of activating the visual pathway is light striking the retina.
+However, mechanical stimulation (e.g., pressure on the eyeball) or electrical stimulation of neurons in the visual pathway also produce a visual sensation.
+In the visual system, points on the retina are represented by neuronal arrays that form retinotopic maps (see
+
+Intensity may be encoded in a number of ways.
+Electrical coupling of neurons has been demonstrated for most brain regions, including the inferior olive, cerebellum, spinal cord, neocortex, thalamus, hippocampus, olfactory bulb, retina, and striatum.
+They are likewise present in the lower brainstem, cerebellum, and retina in significant numbers.
+Interestingly, glycine also has another synaptic function.
+At excitatory NMDA-type glutamate receptors, glycine must also be bound for the ion channel to open.
+In particular, other sensory systems have their receptors localized to a single organ, where they are present at high density (e.g., the eye for the visual system).
+In contrast, somatosensory receptors are distributed throughout the body (and head).
+Subdivisions of the Somatosensory System
+
+The somatosensory system receives three broad categories of information based on the distribution of its receptors.
+The idea is that the quality (i.e., modality) of a particular sensation results from the fact that it is conveyed to the CNS by a specific set of afferents that have a distinct set of targets in the nervous system.
+Alterations in activity in these afferents will therefore change only quantitative aspects of the sensation.
+Proprioceptive information is also conveyed via the trigeminal nerve; however, in this unique case the cell bodies of the first-order fibers are located within the CNS in the mesencephalic portion of the trigeminal nucleus.
+For example, from the body, fine discriminatory touch information is conveyed by the dorsal column–medial lemniscus pathway, whereas pain, temperature, and crude touch information is conveyed by the anterolateral system.
+Proprioceptive information is transmitted by yet another route that partially overlaps with the dorsal column–medial lemniscal pathway.
+Note, however, that this functional segregation is not absolute, so, for example, there can be some recovery of discriminative touch ability after a lesion of the dorsal columns.
+The anterolateral system will be discussed in the section on pain because it is the critical pathway for that information.
+Here, the central pathways
+
+CHAPTER 7 The Somatosensory System for discriminatory touch and proprioception are considered in detail.
+This pathway is shown in its entirety in
+
+Fig.
+7.1A.
+Thus at least some of the information carried by the dorsal column pathway is also conveyed by additional ascending pathways.
+Conversely, cortical lesions can result in a central pain state that resembles thalamic pain (see “
+
+Effects of Interruption of the Spinotha lamic Tract and Lesions of the Thalamus on Somatosensory
+
+The sensations of pain and temperature are related and often grouped together because they are mediated by overlapping sets of receptors and are conveyed by the same types of fibers in the PNS and the same pathways in the CNS.
+One consequence of these labeled lines is that pain sensations in particular are not due to stronger activation of touch pathways, as might naively be thought.
+This difference is borne out experimentally because if SA afferents, for example, are stimulated more and more frequently, the sensation of tactile pressure becomes stronger but not painful.
+The axons that carry painful and thermal sensations are members of the relatively slowly conducting Aδ and C classes.
+However, not all Aδ and C axons carry pain and temperature information; some respond to light touch in a manner similar to what was described for low-threshold mechanoreceptors.
+Pain and temperature information originating from the face and head is conveyed along analogous ascending central pathways, as is such information from the body.
+However, the fact is that somatosensory axons are found throughout the body at low densities, making purification of the proteins difficult (e.g., compare with the retina, in which photoreceptors are packed at high density onto a small surface).
+Complicating matters, the generator potential can be modified by a host of voltage-gated channels, both excitatory (e.g., Na+ and Ca++ channels) and inhibitory (K+ channels).
+Visual cues result from scanning targets with the eyes.
+Thus sensory information is often received as a result of activity in the motor system.
+The visual system detects electromagnetic waves between 400 and 750 nm long as visible light, which enters the eye and impinges on photoreceptors in a specialized sensory epithelium, the retina.
+The photoreceptors, rods and cones, can distinguish two aspects of light: its brightness (or luminance) and its wavelength (or color).
+Rods have high sensitivity for detecting low light intensities but do not provide well-defined visual images, nor do they contribute to color vision.
+Rods operate best under conditions of reduced lighting (scotopic vision).
+Cones, in contrast, are not as sensitive to light as rods are and thus operate best under daylight conditions (photopic vision).
+Cones are responsible for high visual acuity and color vision.
+The retina is an outgrowth of the thalamus.
+Thus information processing within the retina is performed by retinal neurons, and the output signals are carried to the brain by the axons of retinal ganglion cells in the optic nerves.
+Posterior to the optic chiasm, the axons of retinal ganglion cells form the optic tracts and synapse in nuclei of the brain.
+The main visual pathway in humans targets the lateral geniculate nucleus (LGN) of the thalamus and this nucleus, through the visual radiations, projects the visual information to the visual cortex.
+Other visual pathways project to the superior colliculus, pretectum, and hypothalamus, structures that participate in orientation of the eyes, control of pupil size, and circadian rhythms, respectively.
+Structure of the Eye
+
+The wall of the eye is composed of three concentric layers (
+
+Fig.
+8.1 ).
+The outer layer, or the fibrous coat, includes the transparent cornea, with its epithelium, and the opaque sclera.
+The choroid is rich in blood vessels that support the outer layers of the retina, and it also contains pigment.
+The innermost layer of the eye, the retina, is embryologically derived from the diencephalon and therefore is part of the central nervous system (CNS).
+The functional part of the retina covers the entire posterior aspect of the eye except for the optic nerve head, or optic disc, which is where the optic nerve axons leave the retina.
+Because there are no receptors at this location, it is often referred to as the anatomical “blind spot” (see
+
+Fig.
+8.1
+
+A number of functions of the eyes are under muscular control.
+Externally attached extraocular muscles aim the eyes toward an appropriate visual target (see ).
+8.1 Illustrationofaviewofahorizontalsectionoftherighteye.(RedrawnfromWallGL.The Vertebrate Eye and Its Adaptive Radiation.
+BloomfieldHills,MI:CranbrookInstituteofScience;1942.)IrisPosterior chamber Anterior chamber Limbus Sclera Choroid Retina Optic disc Fovea Vitreous humor Optic nerve Temporal retina Nasal retina Ciliary body Zonule fibers Nodal point Lens Aqueous humor Cornea (cranial nerve [CN] III), the trochlear nerve (CN IV), and the abducens nerve (CN VI).
+Several muscles are also found within the eye (intraocular muscles).
+The muscles in the ciliary body control lens shape and thereby the focus of images on the retina.
+The pupillary dilator and sphincter muscles in the iris control the amount of light entering the eye, in a way similar to that of the diaphragm of a camera.
+The dilator is activated by the sympathetic nervous system, whereas the sphincter and ciliary muscles are controlled by the parasympathetic nervous system (through the oculomotor nerve; see
+
+Light enters the eye through the cornea and passes through a series of transparent fluids and structures that are collectively called the dioptric media.
+These fluids and structures consist of the cornea, aqueous humor, lens, and vitreous humor (see
+
+Fig.
+8.1 ).
+The aqueous humor (located in the anterior and posterior chambers) and the vitreous humor (located in the space behind the lens) help maintain the shape of the eye.
+Although the geometrical optic axis of the human eye passes through the nodal point of the lens and reaches the retina at a point between the fovea and the optic disc (see
+
+Fig.
+8.1 ), the eyes are oriented by the oculomotor system to a point, called the fixation point, on the visual target.
+Light from the fixation point passes through the nodal point of the lens and is focused on the fovea.
+Light from the remainder of the visual target falls on the retina surrounding the fovea.
+Normally, light from a visual target is focused sharply on the retina by the cornea and lens, which bend or refract the light.
+The cornea is the major refractive element of the eye, with a refractive power of 43 diopters (D).
+However, unlike the cornea, the lens can change shape and vary its refractive power between 13 and 26 D.
+Thus the lens is responsible for adjusting the optical focus of the eye.
+Suspensory ligaments (or zonule fibers) attach to the wall of the eye at the ciliary body (see
+
+Fig.
+8.1 ) and hold the lens in place.
+In this way, the lens allows the eye to focus on, or accommodate to, either near or distant objects.
+For instance, when light from a distant visual target enters a normal eye (one with a relaxed ciliary muscle), the target image is in focus on the retina.
+However, if the eye is directed at a nearby visual target, the light is initially focused behind the retina (i.e., the image at the retina is blurred) until accommodation aA diopter is a unit of measurement of optical power that is equal to the reciprocal of the focal length measured in meters.
+Thus it is a unit of reciprocal length, and a 2-D lens would bring parallel rays of light into focus at a distance of 0.5 m.
+CHAPTER 8 The Special Senses occurs; that is, until the ciliary muscle contracts, causing the lens to become more spherical, the increased convexity causes the lens to refract the light waves more strongly, bringing the image into focus on the retina.
+Proper imaging of light on the retina depends not only on the lens and cornea but also on the iris, which adjusts the amount of light that can enter the eye through the pupil.
+In this regard, the pupil is analogous to the aperture in a camera, which also controls the depth of field of the image and the amount of spherical aberration produced by the lens.
+When the pupil is constricted, the depth of field is increased, and the light is directed through the central part of the lens, where spherical aberration is minimal.
+Pupillary constriction occurs reflexively when the eye accommodates for near vision or adapts to bright light, or both.
+Thus when a person reads or does other fine visual work, the quality of the image is improved by adequate light.
+Layers of the Retina
+
+The 10 layers of the retina are shown in
+
+Fig.
+8.2 .
+The outermost portion is the pigmented epithelium (layer 1), which is just inside the choroid.
+Defectsinfocuscanalsobecausedbyadiscrepancybetweenthesizeoftheeyeandtherefractivepowerofthedioptricmedia.Forexample,inmyopia (near-sightedness),theimagesofdistantobjectsarefocusedinfrontoftheretina.Concavelensescorrectthisproblem.Conversely,inhypermetropia (far-sightedness),theimagesofdistantobjectsarefocusedbehindtheretina;thisproblemcanbecorrectedwithconvexlenses.Inastigmatism, anasymmetryexistsintheradiiofcurvatureofdifferentmeridiansofthecorneaorlens(orsometimesoftheretina).Astigmatismcanoftenbecorrectedwithlensesthatpossesscomplementaryradiiofcurvature.
+•Fig.
+8.2 Layers of the Retina.
+Lightimpingingontheretinawouldbecomingfromthetopofthefigure,andwouldpassthroughallthesuperficiallayerstoreachthephotoreceptorrodsandcones.9 Nerve fiber layer Axons at surface of retina passing via optic nerve, chiasm and tract to lateral geniculate body Ganglion cell Bipolar cell Amacrine cell Horizontal cell Rod Cone Choroid Pigment cells Müller cell (supporting glial cell) 8 Ganglion cell layer 7 Inner plexiform layer 5 Outer plexiform layer 6 Inner nuclear layer 4 Outer nuclear layer 2 Photoreceptor layer 1 Pigment epithelium 3 Outer limiting membrane 10 Inner limiting membrane Inner segment Outer segment tentacle-like processes that extend into the photoreceptor layer (layer 2) and surround the outer segments of the rods and cones.
+These processes prevent transverse scatter of light between photoreceptors.
+In addition, they serve a mechanical function in maintaining contact between layers 1 and 2 so that the pigmented epithelium can (1) provide nutrients and remove waste from the photoreceptors; (2) phagocytose the ends of the outer segments of the rods, which are continuously shed; and (3) reconvert metabolized visual pigment into a form that can be reused after it is transported back to the photoreceptors.
+Retinal glial cells, known as Müller cells, play an important role in maintaining the internal geometry of the retina.
+Müller cells are oriented radially, parallel to the light path through the retina.
+The outer ends of Müller cells form tight junctions with the inner segments of the photoreceptors, and these numerous connections have the appearance of a continuous layer, the outer limiting membrane (layer 3 of the retina).
+Thejunctionbetweenlayers1and2oftheretinainadultsrepresentsthesurfaceofcontactbetweentheanteriorandposteriorwallsoftheembryonicopticcupduringdevelopmentandisstructurallyweak.Retinaldetachmentisseparationatthissurfaceandcancauselossofvisionbecauseofdisplacementoftheretinafromthefocalplaneoftheeye.Itcanalsoleadtothedeathofphotoreceptorcells,whicharemaintainedbythebloodsupplyofthechoroid(thephotoreceptorlayeritselfisavascular).Deteriorationofthepigmentedepitheliumcanalsoresultinmaculardegeneration,acriticallossofhigh-acuitycentralandcolorvisionthatdoesnotaffectperipheralvision.
+The outer plexiform layer (layer 5) contains synapses between the photoreceptors and retinal interneurons, including bipolar cells and horizontal cells, whose cell bodies are found in the inner nuclear layer (layer 6).
+This layer also contains the cell bodies of other retinal interneurons (the amacrine and interplexiform cells) and the Müller cells.
+The inner plexiform layer (layer 7) contains synapses between the retinal neurons of the inner nuclear layer, including the bipolar and amacrine cells, and the ganglion cells, whose cell bodies lie in the ganglion cell layer (layer 8).
+As previously mentioned, the ganglion cells are the output cells of the retina; it is their axons that transmit visual information to the brain.
+These axons form the optic fiber layer (layer 9), pass along the inner surface of the retina while avoiding the fovea, and enter the optic disc, where they leave the eye as the optic nerve.
+The portions of the ganglion cell axons that are in the optic fiber layer remain unmyelinated, but they become myelinated after they reach the optic disc.
+The lack of myelin where the
+
+Folding of membrane •Fig.
+8.3 Rods and Cones.
+Thedrawingsatthebottom showthegeneralfeaturesofarodandacone.Theinsets showtheoutersegments.
+axons cross the retina helps permit light to pass through the inner retina with minimal distortion.
+The innermost layer of the retina is the inner limiting membrane (layer 10) formed by the end-feet of Müller cells.
+Structure of Photoreceptors: Rods and Cones
+
+Each rod or cone photoreceptor cell is composed of a cell body (in layer 4), an inner and an outer segment that extend into layer 2, and a set of synaptic terminals that synapse in layer 5 onto other retinal cells (Fig.
+8.3 ).
+8.4 Graph of a Plot of the Density of Cones and Rods as a Function of Retinal Eccentricity From the Fovea.
+Notethatconedensitypeaksatthefovea,roddensitypeaksatabout20degreeseccentricity,andnophotoreceptorsarefoundattheopticdisc,wheretheganglioncellaxonsleavetoformtheopticnerve.(DatafromCornsweetTN.Visual Perception.
+NewYork:AcademicPress;1970.) epithelium.
+This process determines the rod-like shape of the outer segments of rods.
+In cones, the visual pigment is inserted randomly into the membranous folds of the outer segment, and shedding, comparable to that seen in rods, does not take place.
+Regional Variations in the Retina
+
+The macula lutea is the area of central vision and is characterized by a slight thickening and a pale color.
+The fovea, which is a depression in the macula lutea, is the region of the retina with the very highest visual resolution and, as noted previously, the light from the fixation point is focused on the fovea.
+(A major function of eye movements is to bring objects of interest into view on the fovea.) The retinal layers in the foveal region are unusual because several of them appear to be pushed aside into the surrounding macula.
+Consequently, light can reach the foveal photoreceptors without having to pass through the inner layers of the retina, and both image distortion and light loss are minimized.
+The fovea has cones with unusually long and thin outer segments, which allows for high packing density.
+In fact, cone density is maximal in the fovea, providing for high visual resolution, as well as high quality of the image (
+
+Fig.
+8.4
+
+The optic disc, where ganglion cell axons leave the retina, lacks photoreceptors and therefore lacks photosensitivity.
+Thus it is a so-called blind spot in the visual surface of the retina (see
+
+Figs.
+8.4 8.9 ).
+A person is normally unaware of the blind spot because the corresponding part of the visual field can be seen by the contralateral eye and because of the psychological process in which incomplete visual images tend to be completed perceptually.
+Asmentioned,theaxonsofretinalganglioncellscrosstheretinaintheopticfiberlayer(layer9)toentertheopticnerveattheopticdisc.Theseaxonsintheopticfiberlayerpassaroundthemaculaandfovea,asdothebloodvesselsthatsupplytheinnerlayersoftheretina.Theopticdisccanbevisualizedonphysicalexaminationwithanophthalmoscope.
+To be detected by the retina, light energy must be absorbed.
+This is the job primarily of the rods and cones (a small class of ganglion cells are also photosensitive) and is accomplished by visual pigment molecules located in their outer segments.
+For both rods and cones, the pigment molecule consists of a chromophore, 11-cis retinal, bound to an opsin protein.
+Three variants of visual pigment, resulting from the binding of different opsins to retinal, are found in cones (in most species, each cone expresses one of the three cone pigments).
+The cone pigments absorb best at 419 nm (blue), at 533 nm (green), and at 564 nm (red).
+However, the absorption spectrum of these visual pigments is broad so that they overlap considerably (
+
+Fig.
+8.5).
+•Fig.
+8.5 The Spectral Sensitivity of the Three Types of Cone Pigments and of the Rod Pigment (Rhodopsin) in the Human Retina.
+The absorption of a photon by a visual pigment molecule leads to the isomerization of 11-cis retinal to all-trans retinal, release of the bond with the opsin, and conversion of retinal to retinol.
+These changes trigger a second messenger cascade that leads to a change in the electrical activity of the rod or cone (discussed later in this section).
+The separation of all-trans retinal from opsin also causes both the loss of its ability to absorb light and bleaching (i.e., the visual pigment loses its color).
+In both rods and cones, regeneration of the visual pigment molecule is a multistep process: the all-trans retinal is transported to the retinal pigmented cell layer, where it is reduced to retinol, isomerized, and esterified back to 11-cis retinal.
+It is then transported back to the photoreceptor layer, taken up by outer segments, and recombined with opsin to regenerate the visual pigment molecule, which can again absorb light.
+There is evidence that cones also use a second pathway to regenerate visual pigment.
+This pathway is much more rapid and involves transport of the retinal molecule to and from the Müller cells (see
+
+Fig.
+8.2 ) rather than the pigmented epithelial cells.
+The potential importance of this more rapid pathway is discussed in the section “
+
+Ultimately, the transduction process triggered by absorption of photons causes the photoreceptor to hyperpolarize.
+To understand this action and its consequences fully, it is necessary to know the baseline state of the photoreceptor in the dark (i.e., before it absorbs a photon).
+Adaptation refers to the ability of the retina to adjust its sensitivity according to ambient light.
+This ability allows the retina to operate efficiently over a wide range of lighting conditions, and it reflects a switching between the use of the cone and rod systems for brightand low-light conditions, respectively.
+CHAPTER 8 The Special Senses •Fig.
+8.6 A, Drawingofarodwiththeflowofcurrentinthedark.WiththeassistanceoftheNa+,K+pump,therodiskeptdepolarized.B, SequenceofthesecondmessengereventsthatfollowtheabsorptionoflightthroughthereductionofcGMP.BecausecGMPmaintainsopenNa+channelsinthedark,theresultsoflightabsorptionaretheclosingoftheNa+channelsandhyperpolarizationoftherod.cGMP,cyclicguanosinemonophosphate;GC,guanylatecyclase;GTP,guanosinetriphosphate;PDE,phosphodiesterase;Rh,rhodopsin;T,transducin.Passive Na+ influx Na+ current Rh T + + + – PDE GC GMP Light Disc A B cGMP GTP Hyperpolarization Membrane Membrane Na+ Na+ Ca++ K+ Active Na+ efflux
+
+Rhodopsincontainsachromophorecalledretinal, whichisthealdehydeofretinol, orvitaminA.Retinolisderivedfromcarotenoids,suchasβ-carotene,theorangepigmentfoundincarrots.Likeothervitamins,retinolcannotbesynthesizedbyhumans;instead,itisderivedfromfoodsources.IndividualswithaseverevitaminAdeficiencysufferfrom“nightblindness,”aconditioninwhichvisionisdefectiveinlow-lightsituations.
+Theextraordinarysensitivityofrods,whichcansignalthecaptureofasinglephoton,isenhancedbyanamplificationmechanisminwhichphotoactivationofonlyonerhodopsinmoleculecanactivatehundredsoftransducinmolecules.Inaddition,eachphosphodiesterasemoleculehydrolyzesthousandsofcGMPmoleculespersecond.Similareventsoccurincones,butthemembranehyperpolarizationoccursmuchmorequicklythaninrodsandrequiresthousandsofphotons.
+As described previously, absorption of a photon causes 11-cis retinal to be converted to all-trans retinal, which then splits from the opsin (bleaching).
+The visual pigments in rods and cones are bleached at a similar rate; however, regeneration of the visual pigment occurs much more rapidly in cones than in rods.
+This difference is, at least in part, due to the cones’ ability to utilize a second pathway for regeneration (see previous section).
+This more rapid regeneration of visual pigment prevents cones from becoming unresponsive in bright light conditions.
+In contrast, the slowness of the regeneration of rhodopsin molecules means that at light levels not much above those found in evening hours, essentially all of the rhodopsin molecules are bleached.
+Thus in bright-light conditions, only the cone system is functioning, and the retina is said to be light-adapted.
+When entering a darkened movie theater, a person can observe evidence of the existing light adaptation (decreased light sensitivity in association with the reduced amount of rhodopsin) in the inability to see the empty seats (or much else).
+The gradual return of the ability to see the seats while the person remains in the theater reflects the slow regeneration of rhodopsin and recovery of function of the rod system, a process known as dark adaptation.
+This process refers to the gradual increase in light sensitivity of the retina when in low-light conditions.
+Rods adapt to darkness slowly as their rhodopsin levels are restored, and, indeed, it may take more than 30 minutes for the retina to become fully dark-adapted.
+In contrast, cones adapt rapidly to darkness, but their adapted threshold is relatively high, and so they do not function when the ambient light level is low.
+Thus within 10 minutes in a dark room, rod vision is more sensitive than cone vision and becomes the main system for seeing.
+In sum, in the dark-adapted state, primarily rod vision is operative, and thus visual acuity is low and colors are not distinguished (this is called scotopic vision).
+However, when light levels are higher (e.g., when the movie is projected) and cone function resumes (this is called photopic vision), visual acuity and color vision are restored.
+There is an intermediate range of light levels at which rod and cones are both functional (mesopic vision).
+The visual pigments in the cone outer segments contain different opsins.
+As a result of these differences, the three types of cones absorb light best at different wavelengths.
+Although the cone pigments have maximum efficiency closer to violet, green, and yellow wavelengths, they are referred to as blue, green, and red pigments, respectively (see
+
+Fig.
+8.5).
+The differences in the cone absorption spectra underlie humans’ ability to see colors, as opposed to only shades of gray.
+According to the trichromacy theory, the differences in absorption efficiency of the cone visual pigments are presumed to account for color vision because a suitable mixture of three colors can produce any other color.
+However, a neural mechanism must also exist for the analysis of color brightness because the amount of light absorbed by a visual pigment, as well as the subsequent response of the cell, depends on both the wavelength and the intensity of the light (see
+
+Fig.
+8.5 ).
+Two or three of the cone pigments may absorb a particular wavelength of light, but the amount absorbed by each differs according to its efficiency at that wavelength.
+If the intensity of the light is increased (or decreased), all will absorb more (or less), but the ratio of absorption among them will remain constant.
+Consequently, there must be a neural mechanism to compare the absorption of light of different wavelengths by the different types of cones for the visual system to distinguish different colors.
+At least two different kinds of cones are required for color vision.
+The presence of three kinds decreases the ambiguity in distinguishing colors when all three absorb light, and it ensures that at least two types of cones will absorb most wavelengths of visible light.
+The opponent process theory is based on observations that certain pairs of colors seem to activate opposing neural processes.
+Green and red are opposed, as are yellow and blue, as well as black and white.
+Neurons with these characteristics are present both in the retina and at higher levels of the visual pathway and seem to serve to increase the ability to see the contrast between opposing colors.
+A diagram of the basic circuitry of the retina is shown in
+
+Fig.
+8.7 .
+Several features of this circuitry are noteworthy.
+Input to the retina is provided by light striking the photoreceptors.
+The output is carried by axons of the retinal ganglion cells to the brain.
+Information is processed within the retina by the interneurons.
+The most direct pathway through the retina is from a photoreceptor to a bipolar cell and then to a ganglion cell (see
+
+Fig.
+8.7).
+More indirect pathways that provide for intraretinal signal processing involve photoreceptors, bipolar cells, amacrine cells, and ganglion cells, as well as horizontal cells to provide lateral interactions between adjacent pathways.
+Observationsoncolorblindnessareconsistentwiththetrichromacytheory.Incolorblindness,ageneticdefect(sex-linkedrecessive),oneormoreconemechanismsarelost.Peoplewithnormalcolorvisionaretrichromatsbecausetheyhavethreeconemechanisms.Individualswholackoneoftheconemechanismsarecalleddichromats.Whenthelong-wavelengthconemechanismisabsent,theresultingconditioniscalledprotanopia;absenceofthemedium-wavelengthsystemcausesdeuteranopia;andabsenceoftheshort-wavelengthsystemcausestritanopia.Monochromatslacktwoormoreconemechanisms.
+Rod and cone pathways have several important functional differences in their phototransduction mechanisms and their retinal circuitry.
+As described previously, rods have more visual pigment and a better signal amplification system than cones do, and there are many more rods than cones.
+Thus rods function better in dim light (scotopic vision), and loss of rod function results in night blindness.
+In addition, all rods contain the same visual pigment, so they cannot signal color differences.
+Furthermore, many rods converge onto individual bipolar cells and the results are very large receptive fields and low spatial resolution.
+Finally, in bright light, most rhodopsin is bleached, so that rods no longer function under photopic conditions.
+Cones have a higher threshold to light and thus are not activated in dim light after dark adaptation.
+However, they operate very well in daylight.
+They provide high-resolution vision because only a few cones converge onto individual bipolar cells in cone pathways.
+Moreover, no convergence occurs in the fovea, where the cones make one-to-one connections to bipolar cells.
+As a result of the reduced convergence, cone pathways have very small receptive fields and can resolve stimuli that originate from sources very close to each other.
+Cones also respond to sequential stimuli with good temporal resolution.
+Finally, cones have three
+
+CHAPTER 8 The Special Senses •Fig.
+8.7 Basic Retinal Circuitry.
+Thearrow attheleftindicatesthedirectionoflightthroughtheretina.Photoreceptors(R)synapseonthedendritesofbipolarcells(B)andhorizontalcells(H)intheouterplexiformlayer.Thehorizontalcellsmakereciprocalsynapticconnectionswithphotoreceptorcellsandareelectricallycoupledtootherhorizontalcells.Bipolarcellsreachsynapseonthedendritesofganglioncells(G)andontheprocessesofamacrinecells(A)intheinnerplexiformlayer.Amacrinecellsconnectwithganglioncellsandotheramacrinecells.
+different visual pigments and therefore provide for color vision.
+Loss of cone function results in functional blindness; rod vision is not sufficient for normal visual requirements.
+The receptive field of an individual photoreceptor is circular.
+The receptive fields of photoreceptors and retinal interneurons determine the receptive fields of the retinal ganglion cells onto which their activity converges.
+The characteristics of the receptive fields of retinal ganglion cells constitute an important step in visual information processing because all the information about visual events that is conveyed to the brain is contained in ganglion cell activity.
+The bipolar cell, which receives input from a photoreceptor, can have either of two types of receptive fields, as shown in
+
+Fig.
+8.8.
+Both are described as having a center-surround organization in which the light that strikes the central region of the receptive field either excites or inhibits the cell, whereas the light that strikes a region that surrounds the central portion has the converse effect.
+The receptive field with a centrally located excitatory region surrounded by an inhibitory annulus is called an on-center, off-surround receptive field (see
+
+Fig.
+8.8A ).
+Bipolar cells with such a receptive field are described as “on” bipolar cells.
+The other type of receptive field has an off-center, on-surround arrangement, which characterizes “off” bipolar cells (see
+
+Fig.
+8.9 Relationshipsamongavisualtarget(long arrow, top),imagesontheretinasofthetwoeyes(middle), andprojectionsoftheganglioncellscarryingvisualinformationabouttheseimages(bottom).
+Thetargetimageissolargethatitextendsintothemonocularsegmentsoftheeyes,whereonesideofitisseenbyonlytheipsilateraleye.Notehowtheaxonsaresortedinthechiasmsothatallinformationabouttheleftvisualfieldofbotheyesisconveyedtotherightsideofthebrainandallinformationabout therightvisualfieldisconveyedtotheleftside.
+continued object movement within the field will not be signaled.
+P cells respond differently to different wavelengths of light.
+Because there are blue, green, and red cones, many combinations of color properties are possible, but in fact P cells have been shown to have opposing responses only to red and green or only to blue and yellow (a combination of red and green).
+These mechanisms can greatly reduce the ambiguity of color detection caused by the overlap in cone color sensitivity and may provide a substrate for the opponency process observations.
+M cells, on the other hand, respond with phasic bursts of action potentials to the redistribution of light, such as would be caused by the movement of an object within their large receptive fields.
+M cells are not sensitive to differences in wavelength but are more sensitive to luminance than P cells are.
+Thus the output of the retina consists primarily of ganglion cell axons from (1) sustained, linear P cells with small receptive fields that convey information about color, form, and fine details and (2) phasic, nonlinear M cells with larger receptive fields that convey information about illumination and movement.
+Both exist in on-center and off-center varieties (
+
+Fig.
+8.8
+
+The Visual Pathway
+
+Retinal ganglion cells transmit information to the brain by way of the optic nerve, optic chiasm, and optic tract.
+Fig.
+8.9 shows the relationships among a visual target, the retinal images of the target in the two eyes, and the projections of retinal ganglion cells to the two hemispheres of the brain.
+The eyes and the optic nerves, chiasm, and tract are viewed from above.
+The visual target, an arrow, is in the visual fields of both eyes (see
+
+Fig.
+8.9 ) and, in this case, is so long that it extends into the monocular segments of each retina (i.e., one end of the target can be seen by only one eye and the other end by only the other eye).
+The shaded circle at the center of the target represents the fixation point.
+The image of the target on the retinas is reversed by the lens system.
+The left
+
+CHAPTER 8 The Special Senses half of the visual target is imaged on the nasal retina of the left eye and the temporal retina of the right eye.
+Thus the left visual field is seen by the left nasal retina and the right temporal retina.
+Similarly, the right half of the visual target is imaged on and seen by the left temporal retina and the right nasal retina.
+The lens system also causes an inversion in the vertical axis, with the upper visual field imaged on the lower retina and vice versa.
+The axons of retinal ganglion cells may or may not cross in the optic chiasm, depending on the location of the ganglion cell in the retina (see
+
+Fig.
+8.9 ).
+Axons from the temporal portion of each retina pass through the optic nerve, the lateral side of the optic chiasm, and the ipsilateral optic tract and terminate ipsilaterally in the brain.
+Axons from the nasal portion of each retina pass through the optic nerve, cross to the opposite side in the optic chiasm, and then pass through the contralateral optic tract to end in the contralateral side of the brain.
+Retinal ganglion cell axons can synapse in several parts of the brain, but the main target for vision is the lateral geniculate nucleus (LGN) of the thalamus.
+There is a point-to-point projection from the retina to the LGN.
+The LGN thus has a retinotopic map.
+Cells that represent a particular retinal location are aligned along projection lines that can be drawn across the layers of the LGN.
+The projection from each eye is distributed to three of the layers of the LGN, one of the magnocellular layers (layers 1 and 2 receive M cell input) and two of the parvocellular layers (layers 3 to 6 receive P cell input).
+Color-coded ganglion cells project to groups of cells between the major layers, the intralaminar zones.
+Thus the properties of LGN neurons are very similar to those of retinal ganglion cells.
+The visual radiation fibers carrying information derived from the lower half of the appropriate hemiretinas (and therefore the contralateral upper visual field) project to the lingual gyrus, which lies
+
+Fig.
+8.9 ).Forexample,atinylesionintheretinawouldresultinablindspot(scotoma) inthateye,whereasasimilarlesioninthestriatecortexwouldproducecorrespondingscotomasinbotheyes.Interruptionoftheopticnerveononesideproducesblindnessinthateye.Damagetotheopticnervefibersastheycrossintheopticchiasmresultsinlossofvisioninbothtemporalfieldsofvision;thisconditionisknownasbitemporal hemianopsia andoccursbecausethecrossingfibersoriginatefromganglioncellsinthenasalhalvesofeachretina.Alesionoftheentireoptictract,LGN,visualradiation,orvisualcortexononesidecauseshomonymous hemianopsia, whichislossofvisionintheentirecontralateralvisualfield.Partiallesionsresultinpartialvisualfielddefects.Forexample,alesioninthelingualgyruscausesanupperhomonymous quadrantanopsia, whichinthiscaseislossofvisioninthecontralateral,uppervisualfield.
+on the medial surface of the occipital lobe, just below the calcarine sulcus.
+Axons in the visual radiation that represent the contralateral lower visual field project to the adjacent cuneus gyrus, which lies just above the calcarine sulcus.
+Together, the portions of these two gyri that line and border the calcarine sulcus constitute the primary visual cortex (or Brodmann area 17;
+
+Fig.
+8.10
+
+Like the LGN, the striate cortex contains a retinotopic map.
+The representation of the macula occupies the most posterior and largest part of both gyri, and progressively more peripheral areas of the retina are projected to more anterior parts of these gyri.
+Overall, there is an orderly mapping of retinal loci across the surface of the striate cortex (see
+
+Fig.
+8.10
+
+The geniculostriate pathway ends chiefly in layer 4 of the striate cortex (
+
+Fig.
+8.11 ), whereas the projection from the intralaminar LGN terminates in so-called blobs in layers 2 and 3.
+Similarly, axons that represent one eye or the other terminate within layer 4C in alternate adjacent patches that define ocular dominance columns.
+Cortical neurons in such a column respond preferentially to input from one eye.
+Near the border between two ocular dominance columns, neurons respond about equally to input from the two eyes.
+The receptive fields of neurons in the striate cortex, aside from the monocular cells in layer 4C, are more complex than those of LGN neurons.
+Neurons in other layers may be binocular and respond to stimulation of both eyes, although the input from one eye often dominates (see ).
+8.10 Theleftvisualfieldisrelayed(viatheLGNandvisualradiation)totheprimaryvisualcortexoftherighthemisphere,asapoint-to-pointretinotopicmap.Therepresentationofeachpartofvisualspaceisproportionaltothenumberofafferentaxonswithreceptivefieldsinthatpartofspace.Asaresult,theareaofmacularrepresentation(neartheoccipitalpole)islargerthanthatfortherestofthebinocularandmonocularfields.Notethatthelowerhalfofthefieldisrepresentedinthecuneusgyrusabovethecalcarinesulcusandtheupperhalfofthefieldinthelingualgyrusbelowthesulcus.(RedrawnfromPurvesD,etal[eds].Neuroscience.
+3rded.Sunderland,MA:Sinauer;2004.) •Fig.
+8.13
+
+As already discussed, color vision may depend on the presence in the retina of three different types of cones, as well as neurons in the visual pathway that show spectral opposition.
+Retinal ganglion cells, LGN neurons, and some P cells display spectral opponent properties.
+A andB representon-centerandoff-centerinput,respectively,fromtheretina.Ifthreeon-centercells(A) withadjacentreceptivefieldsconvergedontoonecorticalneuron(E), thatneuron,asimplecell,wouldrespondbesttoalongbarstimulusataspecificlocationandorientation(C).
+Forthreeoff-centerinputs(B), theresultingreceptivefieldisshowninD.
+The relationships between the ocular dominance and orientation columns and the cortical color blobs are shown in
+
+Fig.
+The M pathway originates with M cells and functions in motion detection and control of eye movement.
+Cortical structures in the M pathway include layers 4B and 4Cα of the striate cortex and areas MT (medial temporal) and
+
+I Cortical blobs, concerned with color Stimulus duration Orientation columns I C C •Fig.
+8.13 A, Thereceptivefieldandresponsesofadouble-opponent(R+G−/R−G+)neuroninablobofthestriatecortexasitrespondstovariouscombinationsofredandgreenbars.Thebest“on”responseistoaredbarflankedbytwogreenbars.B, Diagramofthecolumnararrangementofthevisualcortex.OculardominancecolumnsareindicatedbyI(foripsilateral)andC(forcontralateral).Orientationcolumnsareindicatedbythesmallercolumnsmarkedwithshortbarsatvaryingangles.ThecorticalblobscontainneuronslikethatinA andhavespectralopponent-receptivefields.
+•Fig.
+8.14 DistributionofPandMcellinfluencesondifferentareasofthevisualcortex.IT,inferotemporalarea;MST,medialsuperiortemporalarea;MT,medialtemporalarea;V1,striatecortex;V2andV4,higherordervisualareas.MT7 V4 MST Visual cortex Laminae 3-6 Laminae 1,2 Dorsal LGNM-cell pathway P-cell pathway IT V2 V1
+
+MST (medial superior temporal) on the lateral aspect of the temporal lobe, as well as Brodmann area 7a of the parietal lobe (see
+
+Fig.
+8.14
+
+Both P and M pathways contribute to depth perception or stereopsis, which is dependent on slight differences in the retinal images formed in the two eyes.
+Interestingly, the anatomy of the visual pathways indicates that depth perception must be a cortical function because it depends on convergent input from the two eyes and the left/right eye inputs are parallel but segregated in the LGN and in Layer 4 of striate cortex.
+The separation of M and P pathways from the retina through the thalamus and all the cortical regions raises the issue of how all the parts are combined to account for the clear, coherent images of events, objects, and persons that humans perceive.
+AlesioninareaMTorMSTcaninterferewithmotiondetectionandeyemovements.
+CHAPTER 8 The Special Senses •Fig.
+8.15 Twopuretonesareshownbythesolid anddashed lines.
+Frequencyisdeterminedfromthewavelengthasindicated.Amplitudeisthepeak-to-peakchangeinsoundpressure.Thetwotoneshavethesamefrequencyandamplitudebutdifferinphase.
+The superior colliculus of the midbrain is a layered structure that is important for certain types of eye movements (see ).
+The three most superficial layers are involved exclusively in visual processing, whereas the deeper layers receive multimodal input from the somatosensory and auditory systems, as well as the visual system, particularly from cortical areas involved in eye movement.
+Another retinal projection is to the pretectum, which bilaterally activates parasympathetic preganglionic neurons in the Edinger-Westphal nucleus that cause pupillary constriction in the pupillary light reflex.
+The pretectal areas are also interconnected through the posterior commissure, and thus the reflex causes both ipsilateral (direct) and contra-lateral (consensual) pupillary constriction when a light is shown in one eye.
+The visual pathways also include connections to nuclei that serve functions other than vision.
+For example, a retinal projection to the suprachiasmatic nucleus of the hypothalamus controls circadian rhythmicity (see
+
+The Auditory and Vestibular Systems
+
+The peripheral parts of the auditory and vestibular systems share components of the bony and membranous labyrinths, use hair cells as mechanical transducers, and transmit information to the CNS through the vestibulocochlear nerve (CN VIII).
+Control of eye movement by the vestibular system is discussed in
+
+Sound is produced by compression and decompression waves in air or in other elastic media, such as water.
+Sound frequency is measured in cycles per second, or hertz (Hz).
+Hair cells, like retinal photoreceptors, release an excitatory neurotransmitter (probably glutamate) when depolarized.
+Signals from the vestibular system allow the body to make adjustments in posture that maintain balance and trigger head and eye movements to stabilize the visual image on the retina.
+The following description of the vestibular system emphasizes the sensory aspects of vestibular function, and it introduces the central vestibular pathways.
+Philadelphia:UniversityofPennsylvaniaPress;1966.)
+
+Irritationofthevestibularlabyrinth,asinMeniere’s disease, canresultinrhythmicconjugatedeviationsoftheeyes,followedbyquickreturnsaccades.Thisconditionisknownasnystagmus (see
+
+Chapter9).Theseeye movementsareaccompaniedbyasenseofvertigo andoftennausea.
+Thebraininterpretsadifferenceintheinputfromthetwosidesofthevestibularsystemasheadmotion.Irritation(ordestruction)ofonelabyrinthproducesanasymmetryofinputthatresultsinabnormaleyemovementandassociatedpsychologicaleffects.
+direction.
+Instead, they are oriented in relation to a ridge, called the striola, along the otolith organ (see
+
+Fig.
+8.25 ).
+In the utricle, the hair cells on either side of the striola are polarized toward the striola, whereas in the saccule they are polarized away from the striola.
+Because the striola in each otolith organ is curved, there are hair cells with all orientations in the plane of the organ (
+
+Fig.
+8.28 ).
+In any particular orientation of the head, the cilia of the hair cells are bent to varying extents according to their orientation in relation to the gravitational vector.
+This results in a particular pattern of input from the otolith organs to the CNS.
+When the head is tilted to a new position, the orientation of the otolithic membranes in relation to the gravitational vector changes, and so the cilia of the hair cells are bent in a new way.
+This change in the bending of the cilia of the hair cells changes the pattern of input from the otolith organs to the CNS and creates the sensation of movement, as well as possibly triggering various reflexes.
+Therefore, it is not surprising that the vestibular nuclei exert powerful control over eye movements (the vestibule-ocular reflex).
+Because each glomerulus is specialized by being the target of afferent fibers for a unique combination of odor qualities, this appears to be a way of enhancing stimulus contrast, much the way horizontal cells do in the retina.
+In addition, it provides a mechanism for adaptation to continuous stimulation.
+• Fig.
+Light enters the eye through the cornea and lens and is focused on the retina, which lines the back of the eye.
+The cornea is the most powerful refractive surface, but the lens has a variable power that allows images of near objects to be focused on the retina.
+The iris regulates depth of field and the amount of illumination that enters the eye.
+2.
+The outer segments of the photoreceptor cells transduce light.
+Photoreceptors synapse on retinal bipolar cells, which in turn synapse on other interneurons and on ganglion cells.
+The optic disc, where the optic nerve leaves the retina, contains no photoreceptors and is therefore a blind spot.
+The portion of the retina with the highest degree of spatial resolution is the fovea and the surrounding macula.
+3.
+Rod photoreceptors have high sensitivity, do not discriminate among colors, and function best under low light levels.
+Cone photoreceptors have lower sensitivity but higher spatial resolution.
+Color vision relies on the three types of cones that have different spectral sensitivities.
+4.
+Bipolar cells and many ganglion cells have concentric receptive fields with an on-center/off-surround or off-center/on-surround organization.
+Horizontal cells mediate this center-surround antagonism.
+The axons of ganglion cells in the temporal retina project to the brain ipsilaterally; those in the nasal retina cross in the optic chiasm.
+Because the lens inverts the image that falls on the retina, each side of the visual field is projected to the contralateral side of the brain for both eyes.
+In the lateral geniculate nucleus (LGN) of the thalamus, the input from each eye terminates in separate layers, and the M ganglion cells (sensitive to movement) and P ganglion cells (sensitive to detail and color) project to separate layers as well.
+6.
+The LGN projects to primary visual (striate) cortex via the visual radiation and terminates largely in layer 4, where there is an orderly retinotopic map.
+Within the map, information from each eye maps to alternating adjacent points to create ocular dominance columns that extend vertically in the cortex.
+M cells influence regions of the middle temporal and parietal cortex, which function in motion detection and the control of eye movements.
+8.
+A pure tone is characterized in terms of its amplitude, frequency, and phase.
+Natural sounds are combinations of pure tones.
+Sound pressure is measured in decibels (dB), in relation to a reference level.
+9.
+Activation of the vestibular afferent fibers is detected by the brain as head acceleration or position change and is relayed via the vestibular nuclei to pathways that mediate compensatory eye movements, neck movements, and adjustments to posture.
+18.
+Taste buds contain chemoreceptor cells arranged around a taste pore.
+Taste buds are located on several kinds of papillae on the tongue and in the pharynx and larynx.
+Five types of taste-receptor cells detect the five elementary qualities of taste: salty, sweet, sour, bitter, and umami.
+How do the vestibuloocular and optokinetic reflexes act to stabilize gaze?
+How do they complement each other?
+18.
+What are the roles of saccades and smooth pursuit movements in visual tracking?
+19.
+What is nystagmus, and what types of sensory stimulation can drive nystagmus in a normal individual?
+20.
+What is the somatotopic organization of the different CNS regions involved in motor control.
+ovements are the major way in which humans interact with the world.
+Most activities— including running, reaching, eating, talking, writing, and reading—ultimately involve motor acts.
+Eye movements are discussed at the end of the chapter because of their importance and the specialized circuits involved in their generation.
+For finely controlled muscles, such as the eye muscles, an α motor neuron may supply only a few muscle fibers.
+As the size principle is usually obeyed, this assumption generally appears to hold; however, there can be exceptions, and in these cases, the descending motor pathways presumably must provide differing levels of synaptic drive to the different-sized motor neurons.
+Brainstem circuits are also critically involved in the control of eye movement; these circuits are discussed in a separate section at the end of the chapter.
+Several reflex mechanisms are evoked when the head is moved or the neck is bent.
+There are three types of postural reflexes: vestibular reflexes, tonic neck reflexes, and righting reflexes.
+The sensory receptors responsible for these reflexes include the vestibular apparatus (see ), which is stimulated by head movement, and stretch receptors in the neck.
+The vestibular reflexes constitute one class of postural reflex.
+Rotation of the head activates sensory receptors of the semicircular canals (see ).
+In addition to generating eye movement, the sensory input to the vestibular nuclei results in postural adjustments.
+The resulting changes in hair cell activity can produce eye movement and postural adjustment.
+For example, when a quadruped, such as a cat, tilts the head and body forward (without bending the neck and consequently without evoking the tonic neck reflexes), the result is extension of the forelimbs and flexion of the hind limbs.
+This vestibular action tends to restore the body toward its original orientation.
+Conversely, if the quadruped tilts the head and body backward (without bending the neck), the forelimbs flex and the hind limbs extend.
+Otolithic organs also contribute to the vestibular placing reaction.
+If an animal, such as a cat, is dropped, stimulation of the utricles leads to extension of the forelimbs in preparation for landing.
+The tonic neck reflexes are another type of positional reflex.
+A andB, Lateralandmedialviewsofahemisphere,showingthemajorcorticalmotorareas.FEF,frontaleyefield.Theinset inB showsthewallsofthecingulatesulcus,whichcontainthecingulatemotorareas.NumbersinparenthesesareBrodmannareanumbersforthecingulatemotorareas(CMAs).C, Diagramshowinginterconnectionsofthemotorareas.PMA,premotorarea;SMA,supplementarymotorarea.
+First, consider what is necessary to generate a voluntary movement.
+For example, to make a reaching movement with your arm, you must first identify the target (or goal) and locate it in external space.
+Next, a limb trajectory must be determined on the basis of an internal representation of your arm and, in particular, your hand in relation to the target.
+Finally, a set of forces necessary to generate the desired trajectory must be computed.
+This process is often thought of as a series of transformations between coordinate systems.
+For example, the location of a visually identified target is measured in a retinotopic space, but its location is perceived in an external or world space (i.e., the position of a nonmoving target is perceived as stable, even when the eye, and thus the target’s image on the retina, changes).
+There are also cortical regions in other lobes whose activity is related specifically to eye movement (see the section
+
+Somatotopic Organization of Cortical Motor Areas
+
+The primary motor cortex (or just motor cortex) can be defined as the region of cortex from which movements are elicited with the least amount of electrical stimulation.
+It is essentially congruent with the Brodmann cytoarchitectonic area 4 (see
+
+Fig.
+10.3).
+In humans it is located on the parts of the precentral gyrus that form the rostral wall of the central sulcus and the caudal half of the apex of the gyrus.
+On the basis of initial mapping studies, which were done with surface stimulation, the motor cortex was described as having a topographic organization that parallels that of the somatosensory cortex.
+Both somatosensory information and visual information are conveyed to the motor areas from the posterior parietal cortex.
+Eye movement has a number of features that distinguish it from other motor behavior.
+In comparison with the movement that limbs, with their multiple joints and muscles, can perform, eye movement is relatively simple.
+For example, each eye is controlled by only three agonistantagonist muscle pairs: the medial and lateral recti, the superior and inferior recti, and the superior and inferior oblique muscles.
+These muscles allow the eye to rotate about three axes.
+Assuming that the head is in an upright position, the axes are the vertical axis, a horizontal axis that runs left to right, and the torsional axis (which is directed along the axis of sight).
+Furthermore, eye movement appears to be separable into a few distinct types, with each type being controlled by its own specialized circuitry.
+Thus eye movement offers a number of advantages as a model system for studying motor control.
+Moreover, deficits in eye movement provide important clinical clues to the diagnosis of neurological problems.
+We first review the different eye movement types and then discuss the neural circuitry underlying their generation.
+Types of Eye Movement
+
+Eye movement probably first evolved to hold the image of the external world still.
+(In contrast, limb movements evolved to generate changes in the position of the limb with regard to the external world.) The reason is that visual acuity degrades rapidly when there is eye movement in relation to the external world (i.e., the visual scene slips across the retina).
+A major cause of such slippage is movement of the head.
+The vestibuloocular reflex (VOR) is one of the main mechanisms by which head movement is compensated in order to maintain stability of the visual scene on the retina.
+To maintain a stable visual scene on the retina, the VOR produces movements of the eyes that are equal and opposite the movement of the head.
+This reflex is initiated by stimulation of the receptors (hair cells) in the vestibular system (see ).
+Recall that the vestibular organs are sensitive to head acceleration, not visual cues, and thus the VOR occurs in both the light and dark.
+Functionally, it is what is called an open-loop system in that it generates an output (eye movement) in response to a stimulus (head acceleration), but its immediate behavior is not regulated by feedback about the success or failure of its output.
+It is worth noting, however, that in the light at least, any failure by the VOR to match eye and head rotation results in what is called retinal slip (i.e., slip of the visual image across the retina), and this error signal can be fed back to the VOR circuits by other neuronal pathways and over time can lead to adjustments in the strength of the VOR to eliminate the error.
+The output of the VOR, however, must be a change in eye position in the orbit.
+Thus the problem to be solved by the nervous system is to translate the acceleration signals sensed by the vestibular organs into correct positional signals for the eyes.
+Mathematically, this can be thought of as a double integration.
+The first integration occurs in the vestibular receptor apparatus because although the hair cells respond to head acceleration, the signals in the vestibular afferent fibers are proportional to head velocity (at least for most stimuli that are encountered physiologically).
+The second integration, from velocity to position, occurs in the CNS in circuits described later.
+The head can move in six different ways, often referred to as six degrees of freedom: three translational and three rotational.
+To compensate for these different types of movement, there are both translational and angular VORs, as well as separate subsystems for handling movement about different directions (e.g., rotation about a vertical or a horizontal axis).
+The optokinetic reflex (OKR) is a second mechanism by which the CNS stabilizes the visual scene on the retina, and it often works in conjunction with the VOR.
+Whereas the VOR is activated only by head motion, the OKR is activated by movement of the visual scene, whether caused by motion of the scene itself or by head motion.
+Specifically, the sensory stimulus for this reflex is slip of the visual scene on the retina as detected by motion-sensitive retinal ganglion cells.
+An example of the former occurs when you are sitting in a train and a train on the adjacent track begins moving: Your eyes rotate to keep the image of the neighboring car stable.
+This often leads to a sensation that you are moving (this is not entirely surprising because OKR circuits feed into the same circuits as used by the vestibular system).
+The OKR can work in conjunction with the VOR to stabilize the visual image and is particularly important for maintaining a stable image when head movements are slow because the VOR works poorly in these conditions.
+In animals whose eyes have a fovea, it becomes particularly advantageous to be able to move the eye in relation to the world (i.e., the main visual scene) so that objects of importance can be focused onto the fovea and scrutinized with this high-resolution part of the retina.
+Two classes of eye movement underlie this ability: saccadic and smooth pursuit.
+Very rapid discrete movements that bring a particular region of the visual world onto the fovea are called saccades.
+For example, to read this sentence, you are making a series of saccades to bring successive words onto your fovea to be read.
+However, even in animals that lack a fovea, the eyes make saccades, and thus saccades may also be used to rapidly scan the visual environment.
+Saccades are extremely rapid eye movements.
+In humans, eye velocity during a saccade can reach 800 degrees/second, in comparison with movement velocity of less than 10 degrees/second generated in response to typical VOR and
+
+CHAPTER 9 Organization of Motor Function
+
+OKR stimuli (velocities of up to ≈120 degrees/second can be produced by OKR stimuli in humans; however, they are still much slower than the maximal saccade velocities).
+Saccades can be made voluntarily or reflexively.
+You can see the effect of this suppression by moving your finger back and forth in front of this text while tracking it with your eyes.
+Your finger will be in focus, but the words on this page will be part of the background scene and will become illegible as they slip along your retina.
+When there is a prolonged OKR or VOR stimulus (e.g., if you keep turning in one direction), these reflexes will initially counterrotate the eyes in an attempt to maintain a stable image on the retina, as described earlier.
+However, with a prolonged stimulus, the eyes will reach their mechanical limit, no further compensation will be possible, and the image will begin to slip on the retina.
+To avoid this situation, a fast saccade-like movement of the eyes occurs in the opposite direction, essentially resetting the eyes to begin viewing the visual scene again.
+Then the slow OKR-or VOR-induced counterrotation will start anew.
+This alternation of slow and fast movement in opposite directions is nystagmus and can be recorded on a nystagmogram (
+
+Fig.
+9.26 ).
+Thus nystagmus can be defined as oscillatory or rhythmic movements of the eye in which there is a fast phase and a slow phase.
+The nystagmus is named according to the direction of the fast phase because the fast phase is more easily observed.
+In addition to being induced physiologically by VOR or OKR stimuli, nystagmus can result from damage to the vestibular circuits, either in the periphery (e.g., cranial nerve •Fig.
+9.26 Nystagmogram Showing Eye Movements That Occur During Nystagmus.
+Theplotshowsaleftnystagmusbecausethefastphaseisdirectedtowardtheleft(downwardonthegraph).
+VIII) or centrally (e.g., vestibular nuclei), and can be an informative diagnostic symptom.
+Conjugate eye movement is movement of both eyes in the same direction and in an equal amount.
+Such coordination allows a target to be maintained on both foveae during eye movement and is necessary to maintain binocular vision without diplopia (double vision).
+However, when objects are close (<30 m), maintaining a target on both foveae requires non-identical movements of the two eyes.
+Such disjunctive, or vergence, movements are also necessary for fixation of both eyes on objects that are approaching or receding.
+Stimuli that trigger vergence movements are diplopia and blurry images.
+Motor Neurons of the Extraocular Muscles
+
+Three cranial nerve nuclei supply the extraocular muscles: oculomotor, trochlear, and abducens nuclei.
+These motor neurons form some of the smallest motor units (1 : 10 nerve-to-muscle ratio), which is consistent with the very fine control needed for precise eye movement.
+An important point regarding motor neurons innervating the extraocular muscles is that most have spontaneous activity when the eye is in the primary position (looking straight ahead), and their firing rate is correlated with eye position and velocity.
+Circuits Underlying the Vestibuloocular Reflex
+
+The VOR acts to counter head motion by causing rotation of the eyes in the opposite direction.
+There are separate circuits for rotational and translational movement of the head.
+The sensors for the former are the semicircular canals, and the sensors for the latter are the otoliths (the utricle and saccule).
+The circuits for the angular VOR are more straightforward (but still complex), and this section focuses on these pathways to illustrate how this reflex works; however, the basic scheme is the same: Vestibular afferent fibers go to vestibular nuclei, the vestibular nuclei in turn project to the various oculomotor nuclei, and motor neurons in the oculomotor nuclei give rise to axons that innervate the extraocular muscles.
+What varies are the specific vestibular and oculomotor nuclei that are involved.
+With regard to the angular VOR pathways, the pathway for generating horizontal eye movement originates in the horizontal canals, and the analogous one for vertical movement originates in the anterior and posterior canals.
+Fig.
+9.27A shows the basic circuit for the horizontal VOR.
+Note that only the major central circuits originating in the left horizontal canal and vestibular nuclei are shown; however, mirror image pathways arise from the right canal and vestibular nuclei.
+9.27 Circuits Underlying the Horizontal Vestibuloocular Reflex (VOR).
+Excitation of the motor neurons leads to contraction of the right lateral rectus muscle and rotation of the right eye to the right, whereas excitation of the internuclear neurons of the right abducens nucleus leads to excitation of the medial rectus motor neurons in the left oculomotor nucleus, thus causing the left eye to rotate to the right as well.
+Consequently, these muscles relax, thereby facilitating rotation of the eyes to the right.
+Thus the eye is being pulled by the increased tension of one set of muscles and “pushed” by the release of tension in the antagonist set of muscles.
+Note again that the mirror image pathways originating from the right canal have been left out of
+
+Fig.
+9.27 for clarity, but the changes in activity through them with leftward head rotation would be exactly the opposite, and thus they would function synergistically with those that are shown.
+As an exercise, work out the resulting changes in activity through these circuits.
+The exact role of these cerebellar circuits in generating the VOR is much debated, but they are critical inasmuch as damage to them leads to abnormal eye movement, such as spontaneous nystagmus, and other symptoms of vestibular dysfunction.
+Circuits Underlying the Optokinetic Reflex
+
+The stimulus eliciting the OKR is visual (retinal slip), and so photoreceptors are the start of the reflex arc.
+Direction-selective, motion-sensitive retinal ganglion cells are a major afferent source carrying visual information to these nuclei.
+In addition, input comes from primary and higher order visual cortical areas in the occipital and temporal lobes.
+These latter afferent sources are particularly important in primates and humans.
+Cells of the NOT and AON have large receptive fields, and their responses are selective for the direction and speed of movement of the visual scene.
+Of interest is that the preferred directions of movement of the NOT/AON cells correspond closely to motion caused by rotation about axes perpendicular to the semicircular canals, thereby facilitating coordination of the VOR and OKR to produce stable retinal images.
+The efferent connections of these nuclei are numerous and complex and not fully understood.
+There are polysynaptic pathways to the oculomotor and abducens nuclei and monosynaptic input to the vestibular nuclei, which allow interaction with the VOR.
+There are projections to various precerebellar nuclei, including the inferior olivary nucleus and basilar pontine nuclei.
+These pathways then loop through the flocculus and back to the vestibular nuclei.
+In sum, via several pathways operating in parallel, activity ultimately arrives at the various oculomotor nuclei whose motor neurons are activated, and proper counterrotation of the eyes results.
+Saccades are generated in response to activity in the superior colliculus or the cerebral cortex (frontal eye fields and
+
+ClinicaltestingoflabyrinthinefunctionisdoneeitherbyrotatingthepatientinaBáránychairtoactivatethelabyrinthsinbothearsorbyintroducingcoldorwarmwaterintotheexternalauditorycanalofoneear(caloric test).
+WhenapersonisrotatedinaBáránychair,nystagmusdevelopsduringtherotation.Thedirectionofthefastphaseofthenystagmusisinthesamedirectionastherotation.Whentherotationofthechairishalted,nystagmusintheoppositedirectiondevelops(postrotatorynystagmus)becausestoppingarotationhasthesameeffectasacceleratingintheoppositedirection.
+When a saccade is to be made, activity from the frontal eye fields or the superior colliculus, or both, leads to inhibition of the omnipause cells and excitation of the burst cells on the contralateral side.
+The initial bursts of these neurons allow strong contraction of the appropriate extraocular muscles, which overcomes the viscosity of the extraocular muscle and enables rapid movement to occur.
+Smooth pursuit involves tracking a moving target with the eyes (Fig.
+9.29 ).
+Visual information about target velocity is processed in a series of cortical areas, including the visual cortex in the occipital lobe, several temporal lobe areas, and the frontal eye fields.
+In the past, the frontal eye fields were thought to be related only to control of saccades, but more recent evidence has shown that there are distinct regions within the frontal eye fields dedicated to either saccade production or smooth pursuit.
+Indeed, there may be two distinct cortical networks, each specialized for one of these types of eye movement.
+In some cortical visual areas and the frontal eye fields, there are neurons whose activity is related to the disparity of the image on the two retinas or to the variation of the image during vergence movements.
+The cerebellum also appears to play a role in vergence movements because cerebellar lesions impair this type of eye movement.
+Note that lesions of the medial longitudinal fasciculus that result in a loss of the VOR do not compromise vergence.
+•Fig.
+9.28 Horizontal Saccade Pathways.
+A, Circuitdiagramofthemajorpathways.EBN,excitatoryburstneuron;FEF,frontaleyefield;IBN,inhibitoryburstneuron;LBN,longleadburstneuron;OPN,omnipauseneuron;PPRF,paramedianpontinereticularformation.B, Firingpatternsofsomeoftheneuronsinvolvedinmakingsaccades.Excitationofburstneuronsoftherighthorizontalgazecentercausesabducensmotorneuronsontherightandmedialrectusmotorneuronsonthelefttobeactivated.Theascendingpathwaytotheoculomotornucleusisthroughthemediallongitudinalfasciculus.Thelefthorizontalgazecenterissimultaneouslyinhibited.
+CHAPTER 9 Organization of Motor Function •Fig.
+9.29 Smooth Pursuit Pathways.
+Thestimulusforsmoothpursuiteyemovementisamovingvisualtarget.Thiscausesactivitytoflowthroughthecircuitrydiagramedinthefigureandleadstomaintenanceofthefoveaonthetarget.FEF,frontaleyefield;LGN,lateralgeniculatenucleus;MSTandMT,higherordervisualassociationareas;MVN,medialvestibularnucleus;NRTP,nucleusreticularistegmentipontis;SEF,supplementaryeyefield;V1,primaryvisualcortex.Retina LGN V1 MT MST Pontine nuclei FEF SEF NRTP Flocculus paraflocculus Vermis MVN y-group Fastigial nucleus Oculomotor nuclei Cortical areas involved in processing object motion Brainstem and cerebellar areas involved in transforming sensory-related signal into motor command Motor commands to eye muscles 1.
+The frontal eye fields are important for eye movement and help initiate voluntary saccades.
+18.
+It also influences muscle tone and posture, as well as eye movement and balance.
+21.
+Some types of eye movement help stabilize the view of the visual world.
+This is critical because visual acuity drops dramatically when the visual world moves, or slips, across the retina.
+Vestibuloocular and optokinetic movements help stabilize the visual world on the retina by compensating for movement of the head or external world (or both).
+Smooth pursuit movements allow tracking of a visual target so that it remains centered on the foveae.
+Eccles JC, Ito M, Szentagothai J.
+Saccades act to move a specific part of the visual scene to the fovea, the retinal area of highest acuity, for detailed inspection.
+30.
+There are specialized circuits and areas in the brainstem for control of vertical and horizontal eye movements.
+These areas are used both by the cortex (when voluntary eye movements are made) and by the sensory input that initiates reflexive eye movement.
+Shepherd GM.
+n earlier chapters, the interaction of the nervous system with the body and the outside world was discussed in terms of the transduction and analysis of sensory events, the organization of motor function, and relatively simple central processes that link them, such as reflexes (e.g., the stretch reflex and the vestibuloocular reflex).
+The nervous system has other capabilities, so-called integrative or higher functions, that are less directly tied to specific sensory modalities or motor behavior.
+3rded.Sunderland,MA:Sinauer;2004.) in the frontal lobe, as is the frontal eye field.
+These areas are crucial for planning and executing motor behavior.
+Broca’s area, essential for the generation of speech, is located in the inferior frontal gyrus of the dominant hemisphere for human language (almost always the left hemisphere, as explained later).
+In addition, the more anterior prefrontal cortex in plays a major role in personality and emotional behavior.
+Bilateral lesions of the prefrontal cortex may be produced either by disease or by a surgical frontal lobotomy.
+Such lesions produce deficits in attention, difficulty in planning and problem solving, and inappropriate social behavior.
+Aggressive behavior is also lessened and the motivational-affective component of pain is reduced although pain sensation remains.
+Frontal lobotomies are rarely performed today because modern drug therapies provide more focal and effective management for mental illness and chronic pain.
+The parietal lobe contains the somatosensory cortex (see ) and the adjacent parietal association cortex.
+Connections to the frontal eye fields affect direction of gaze, and projections to the midbrain assists in the control of convergent eye
+
+Twoareasimportantforplanningandexecutingmotortasksaretheparietal cortex andthefrontal cortex, theformerbecauseitintegratessensoryinformationneededtodefinethecontextofatask(see ).Mirrorneuronshavebeenfoundinboththeinferior parietal andtheinferior frontal cortices of macaques.
+movements, pupillary constriction, and accommodation, all of which occur when the eyes adjust for near vision.
+The temporal lobe has many different functions, including the processing and perception of sounds and vestibular information and higher order visual processing (see ).
+For example, the infratemporal cortex, on its inferior surface, is involved in the recognition of faces.
+In addition, Meyer’s loop, which forms part of the optic pathway, passes through the temporal lobe.
+As a result, temporal lobe lesions can damage vision in upper part of the visual field.
+Similarly, a portion of Wernicke’s area, essential for the understanding of language, lies in the posterior region of the temporal lobe.
+The limbic system dominates the medial temporal lobe (see
+
+Fig.
+10.5 Electroencephalographictracingsduringdrowsiness;stages1,2,and4ofslow-wave(non–rapideyemovement[non-REM])sleep;andREMsleep.(ModifiedfromShepherdGM.Neurobiology.
+London:OxfordUniversityPress;1983.) by cortical pyramidal cells have a similar orientation and can therefore summate to produce a field potential that can be detected.
+The need for summation also explains why EEG signals reflect primarily synaptic potentials rather than action potentials: electrical events must overlap in time in order to sum, and synaptic potentials have much longer durations than do action potentials.
+The sign of an EEG wave can be positive or negative, but its direction alone does not indicate whether pyramidal cells are being excited or inhibited.
+When a normal awake adult is relaxed with the eyes closed, the dominant frequencies of the EEG recorded over the parietal and occipital lobes are about 8 to 12 Hz, the alpha rhythm.
+If the subject is asked to open the eyes, the wave becomes less synchronized, and the dominant frequency increases to 13 to 30 Hz, which is called the beta rhythm.
+The delta (0.5 to 2 Hz) and theta (3 to 7 Hz) rhythms are observed during sleep (see the following discussion;
+
+Fig.
+10.5 ).
+Also, brief EEG waves do exist and, because of their shape, are sometimes referred to as spikes, but this does not imply that they are associated with action potentials.
+An EEG change that can be elicited by a stimulus is called a cortical evoked potential.
+A cortical evoked potential is best recorded from the part of the skull located over the cortical area being activated.
+In relaxed individuals with their eyes closed, the EEG is dominated by alpha waves (see
+
+Fig.
+10.5 ).
+A person falling asleep passes sequentially through four stages of slow-wave sleep (called stages 1 through 4) over a period of 30 to 45 minutes (see
+
+Fig.
+10.5 ).
+In stage 1, alpha waves are interspersed with lower frequency waves called theta waves.
+In stage 2, the waves slow further, but the slow-wave activity is interrupted by sleep spindles, which are bursts of activity at 12 to 14 Hz, and by large K complexes (large, slow potentials).
+Stage 3 sleep is associated with delta waves and with occasional sleep spindles.
+Stage 4 is characterized by delta waves without spindles.
+About every 90 minutes, slow-wave sleep changes to a different form of sleep, called rapid eye movement (REM) sleep.
+In REM sleep, the EEG again becomes desynchronized.
+The low-voltage, fast activity of REM sleep resembles that seen in the EEG from an aroused subject (see
+
+Fig.
+10.5 , bottom trace).
+Because of the similarity of the EEG to that of an awake individual and the difficulty awaking the person, the term paradoxical sleep characterizes this type of sleep.
+Muscle tone is completely lost, but phasic contractions occur in a number of muscles, most notably the eye muscles.
+The resulting rapid eye movements are basis of the name for this type of sleep.
+Many autonomic changes also take place.
+Temperature regulation is lost, and meiosis occurs.
+Penile erection may occur during this type of sleep.
+Thesleep-wakecyclehasanendogenousperiodicityofabout25hours,butitnormallybecomesentrainedtotheday-nightcycle.Thesourceofcircadianperiodicityappearstobethesuprachiasmaticnucleusofthehypothalamus.Thisnucleusreceivesprojectionsfromtheretina,anditsneuronsseemtoformabiologicalclockthatadaptstothelight-darkcycle.However,theentrainmentcanbedisruptedwhenthesubjectisisolatedfromtheenvironmentorchangestimezones(jetlag).Destructionofthesuprachiasmaticnucleusdisruptsanumberofbiologicalrhythms,includingthesleep-wakecycle.
+The proportion of slow-wave (non-REM) sleep to REM sleep varies with age.
+Newborns spend about half of their sleep time in REM sleep, whereas elderly people have little REM sleep.
+About 20% to 25% of the sleep of young adults is REM sleep.
+The mechanism of sleep is incompletely understood.
+An animal with an intact optic chiasm and corpus callosum and with the left eye closed learns a visual discrimination task (see
+
+Fig.
+10.7A).
+The information is transmitted to both hemispheres through bilateral connections made by the optic chiasm or through the corpus callosum, or both.
+When the animal is tested with the left eye open and the right eye closed (see
+
+Fig.
+10.7 Role of the Corpus Callosum in the Interhemispheric Transfer of Visual Information When Learning Involves One Eye.A, Discrimination depends on distinguishing between a cross and a circle.
+B, Discrimination is between triangles oriented with the apex up or down.
+C, Discrimination is between vertical and horizontal bars.
+•Fig.
+10.8 Illustration of Tests in a Patient With a Transected Corpus Callosum.
+For example, it is possible to alter some connections formed in the visual pathways during their development by preventing one eye from providing input, but only during a specific critical period early in development.
+In such visually deprived animals, the visual connections become abnormal (
+
+Fig.
+10.10 ), and restoration of normal visual input after the critical period does not undo the abnormality, nor does it restore functional vision from the deprived eye.
+In contrast, similar visual deprivation later in life does not result in abnormal connections.
+The plastic changes seen in such experiments may reflect a competition for synaptic connections, whereby the less functional connections are pruned away.
+Theoculardominancecolumnsaredemonstratedbyautoradiographyafterinjectionofaradioactivetracerintooneeye.Thetraceristransportedtothelateralgeniculatenucleusandthentransneurallytransportedtothestriatecortex.Thecortexislabeledinbandsthatalternatewithunlabeledbandswhoseinputisfromtheuninjectedeye.A, Normalpattern.B, Changedpatterninananimalraisedwithmonocularvisualdeprivation.Theinjectionwasmadeintothenondeprivedeye,andtheoculardominancecolumnsforthiseyewereclearlyexpanded.Otherexperimentsshowedthattheoculardominancecolumnsforthedeprivedeyecontracted.(A, FromHubelDH,WieselTN.Proc R Soc Lond B.
+Itwastraditionalpolicytodelaycorrectivesurgeryforachildbornwithacongenitalcataractuntilthechildwasolderandmoreabletocopewiththestressofsurgery.However,ifthecorrectionisdeferreduntilafterthe“criticalperiod,”fullrecoveryoffunctionisunlikely.Similarly,childrenbornwithamblyopia, aconditioncharacterizedbystrabismus(crosseye)becauseofrelativeweaknessofoneoftheextraocularmuscles,tendtousetheunaffectedeyeinpreference.Inbothcases,earlysurgeryisnowcommonpracticesothatthecorticalcircuitrycanbecorrectlysculptedbybalancedinputfromthetwoeyes.
+Such remapping can also occur after surgical amputation of the second and third digits of the hand.
+Before surgery, each of the digits was represented in discrete and somatotopically organized areas of the postcentral gyrus (SI cortex).
+After surgery, the area that represented the amputated digits is now mapped with an enlarged representation of the adjacent digits (
+
+Fig.
+10.11 ).
+Conversely, individuals born with syndactyly (fusion of two or more digits of the hand) have a single or mostly overlapping representation of these digits in the SI cortex.
+After corrective surgery, the independent digits come to have distinctive representations.
+Even more remarkable is that monkeys that were trained on a sensory discrimination task requiring repeated daily use of their fingertips showed cortical differences after training.
+Not only were the SI cortical territories of their fingertips larger than before training but also the number of cortically recorded receptive fields on the fingertips was likewise increased.
+•Fig.
+What are the respective actions of the parasympathetic and sympathetic innervation of the eye, and what symptoms arise when the parasympathetic or sympathetic innervation is lost?
+3.
+The ciliary ganglion innervates the pupillary sphincter and ciliary muscles in the eye.
+Activation of sympathetic innervation of the eye, via thoracic white rami and sympathetic trunk ganglia, dilates the pupil, which occurs during emotional excitement and also in response to painful stimulation.
+Thissyndromeischaracterizedbythetriadofmiosis(abnormalpupillaryconstriction),ptosis(causedbyparalysisofthesuperiortarsalmuscle),andanhydrosis(lossofsweating)ontheface.Enophthalmos (retractionoftheeyeintotheorbit)alsooccursinsomeanimals(rats,cats,anddogs,amongothers),butinhumansnotrueenophthalmosoccurs;however,thereisanapparentenophthalmos,anillusioncreatedbypartialclosureoftheeyelidfromtheptosis.Horner’ssyndromecanbeproducedbyalesionthat(1)destroysthesympatheticpreganglionicneuronsintheupperthoracicspinalcord,(2)interruptsthecervicalsympatheticchain,or(3)damagesthelowerbrainstemintheregionofthereticularformation,throughwhichpathwaysdescendtothespinalcordtoactivatesympatheticpreganglionicneurons.Inthelastcase,thereisalsoalossofsweatingonthesideofthebodyipsilateraltothelesion.
+In the pupillary light reflex, light that strikes the retina is processed by retinal circuits that excite W-type retinal ganglion cells (see
+
+Chapter 8).
+These cells respond to diffuse illumination.
+The reflex results in contraction of the pupillary sphincter muscles in both eyes, even when light is shone into only one eye.
+The accommodation response, which is important for focusing on near objects, involves pupillary constriction, increasing the curvature of the lens, and convergence of the eyes.
+This response is triggered by information from M cells of the retina that is transmitted to the striate cortex through the geniculostriate visual pathway (see ).
+The specific stimuli that trigger accommodation are thought to be a blurred retinal image and disparity of the image between the two eyes.
+Theexactmechanismiscontroversial.Oneexplanationrestsonthefactthatsomeoptictractfibersprojecttothepretectalareainthemidbrain.Thesefiberscanbedamagedinsyphiliticmeningitis,possiblybythepresenceofspirochetesinthesubarachnoidspace.NotethatthepretectalareaprojectstotheEdinger-Westphalnucleus,alsointhemidbrain,whosecellsoriginatetheparasympatheticinnervationoftheeye,whichcontrolsthepupillarysphinctermuscle.Althoughinputtotheolivarypretectalnucleusisinterrupted,theoptictractfibersprojectingtothelateralgeniculatenucleusarenotdestroyed,andthusvisionismaintained,asispupillaryconstrictionduringaccommodation.
+Cutaneous temperature information is conveyed by thermosensitive primary afferents that synapse in the dorsal horn of the spinal cord onto neurons that project up to and excite the parabrachial nucleus in the caudal midbrain.
+Information from visceral afferents is relayed by the solitary nucleus to the parabrachial nucleus as well.
+These signals are conveyed by the afferents of the vagus nerve to the solitary nucleus in the medulla.
+Themusculardystrophiesconstituteagroupofgeneticallydetermineddegenerativedisorders.Duchenne’s muscular dystrophy (describedbyG.B.Duchennein1861)isthemostcommonofthemusculardystrophiesandaffects1per3500boys(3to5yearsofage).Severemusclewastingoccurs,andmostaffectedpatientsarewheelchairboundbytheageof12;manydieofrespiratoryfailureinadulthood(30to40yearsofage).Duchenne’smusculardystrophyisanX-linkedrecessivediseasethathasbeenlinkedtoadefectinthedystrophingenethatleadstoadeficiencyofthedystrophinproteininskeletalmuscle,brain,retina,andsmoothmuscle.Dystrophin isalarge(427-kDa)proteinthatispresentinlowabundance(0.025%)inskeletalmuscle.Itislocalizedontheintracellularsurfaceofthesarcolemmainassociationwithseveralintegralmembraneglycoproteins(formingadystrophin-glycoproteincomplex;
+
+Fig.12.5 ).Thisdystrophin-glycoproteincomplexprovidesastructurallinkbetweenthesubsarcolemmalcytoskeletonofthemusclecellandtheextracellularmatrixandappearstostabilizethesarcolemmaandhencepreventcontraction-inducedinjury(rupture).Thedystrophin-glycoproteincomplexmayalsoserveasascaffoldforcellsignalingcascades.Theenzymenitricoxidesynthaseispresentinthedystrophin-glycoproteincomplex.
+If the supply of ATP is exhausted, as occurs with death, the cycle stops abnormalityisseeninmusclesofthelegs,arms,andeyelid,andtheresponseisworsenedincoldweather.Brody’sdiseasecanbeeitherautosomalrecessiveorautosomaldominantandmayinvolvemutationsinuptothreegenes;however,itisrare(affecting1per10,000,000births).ItappearstoresultfromdecreasedactivityoftheSERCA1Ca++ pumpfoundinfast-twitchskeletalmuscle(seethesection ”).ThedecreasedactivityofSERCA1hasbeenassociatedwithmutationsinthegenethatencodesSERCA1,althoughanotheraccessoryfactormaycontributetothedecreasedSRCa++ uptakeinthefast-twitchskeletalmuscleofindividualswithBrody’sdisease.
+A, Musclesvaryintermsofthespeedofcontraction.G,gastrocnemiusmuscleoftheleg;LR,lateralrectusmuscleoftheeye;S,soleusmuscleoftheleg.B, ThespeedofshorteningiscorrelatedwithmyosinATPaseactivity.N-SOL,normalsoleusmuscle(slowtwitch);N-EDL,normalextensordigitorumlongusmuscle(fasttwitch);S-EDL,self-innervatedextensordigitorumlongusmuscle(EDLmotornervetransectedandresutured);S-SOL,self-innervatedsoleusmuscle(soleusmotornervetransectedandresutured);X-EDL,cross-innervatedextensordigitorumlongusmuscle(EDLinnervatedbysoleusmotornerve);X-SOL,cross-innervatedSOLmuscle(soleusinnervatedbyEDLmotornerve).(A, FromMontcastleV[ed].Medical Physiology.
+12thed.St.Louis:Mosby;1974.B, FromBárányM,CloseRI.J Physiol.
+12.14A , the lateral rectus of the eye contracts very quickly in response to an action potential, reaching peak tension within 8 msec, and then relaxes quickly, which results in a short duration of contraction.
+Examples of multiunit smooth muscle include the vas deferens of the male genital tract and the iris of the eye.
+1992;72:2063.)100 80 60 40 20 0 Venous pressure (mm Hg) Walking (3 km/hr) Walking (6 km/hr) Running (10 km/hr) Standing
+
+Someofthedrugsusedtotreatchronichypertensioninterferewiththereflexadaptationtostanding.Similarly,astronautsexposedtoweightlessnesslosetheiradaptationstogravityafterafewdaysinspace,andtheyexperiencepronounceddifficultieswhentheyfirstreturntoearth.Whensuchastronautsandotherindividualswithimpairedreflexadaptationsstand,theirbloodpressuremaydropsubstantially.Thisresponseiscalledorthostatic hypotension, whichmaycauselightheadednessorfainting.
+Loose tissues, such as the subcutaneous tissue around the eyes or in the scrotum, are more prone than firm tissues, as in a muscle, or encapsulated structures, as in a kidney, to collect larger quantities of interstitial fluid.
+Pinocytosis.
+Thus when the retina is stimulated by light, uptake of glucose is enhanced in the visual cortex.
+The apnea usually lasts less than 10 seconds, and it occurs in the lighter stages of slow-wave and rapid eye movement (REM) sleep.
+In sleep apnea syndromes, the duration of apnea is abnormally prolonged, and it changes PaO2 and PaCO2.
+There are two major categories of sleep apnea (
+
+Fig.
+25.8 ).
+The first, obstructive sleep apnea (OSA), is the most common of the sleep apnea syndromes, and it occurs when the upper airway (generally the hypopharynx) closes during inspiration.
+Although the process is similar to what happens during snoring, it is more severe, inasmuch as it obstructs the airway and causes cessation of airflow.
+The second sleep apnea syndrome is central sleep apnea.
+However, mucosal tissues (i.e., those of the respiratory, gastrointestinal, and urinary systems, as well as the eyes, nose, throat, and mouth) must constantly discriminate between what is harmful and what is not, and although inflammation is protective, it usually disrupts the normal physiologic processes and is not desirable unless absolutely necessary.
+30.3 ParticipationofsecretinandHCO3−secretioninaclassicnegative-feedbackloopthatrespondstoafallinluminalpHintheduodenum.˜ pH in duodenum S cells Ductular bicarbonate secretion Secretin release ˜°°° •Fig.
+30.21 ), a coordinated sequence of contraction occurring above the intestinal contents and relaxation below that permits the contents to be conveyed over considerable distances.
+Role of the Gallbladder
+
+Finally, bile enters the ducts and is conveyed toward the intestine.
+AQPs are also expressed in many other organs in the body, including the lung, eye, skin, secretory glands, and brain, where they play key physiological roles.
+38.2 Physiologicalresponse–drivenandendocrineaxis–drivennegativefeedbackloops.Endocrine gland Pituitary gland Releasing hormone Peripheral endocrine gland Hormone Hormone Negative feedback Negative feedback Circulating component (e.g., blood glucose) Tropic hormone Physiological effects Physiological effects Hypothalamic neuroendocrine neurons Target organ(s) Target organs ENDOCRINE AXIS–DRIVEN NEGATIVE FEEDBACK PHYSIOLOGICAL RESPONSE–DRIVEN NEGATIVE FEEDBACK
+
+Neural input is generated from specialized light-sensitive retinal cells that are distinct from rods and cones and from signals to the SCN via the retinohypothalamic tract.
+Under constant conditions of light or dark, however, the SCN clock becomes “free running” and slightly drifts away from a 24-hour cycle each day.
+Cells with no or very few mitochondria (e.g., erythrocytes, lens cells of the eye) are absolutely dependent on glucose for energy.
+Theendotheliumofthemicrovasculatureofthekidneyandretina,aswellastheendotheliumofthevasanervosumoftheautonomicnervoussystem,areparticularlysensitivetohyperglycemia.Chronicallyhighbloodglucoseresultsinpathologicallyhighintracellularlevelsofglucoseintheseendothelialcells,resultinginalteredproteinandlipidstructure,oxidativestress,andalteredsignalingpathways.Theseinsults,collectivelyreferredtoasglucotoxicity, causepathologicalchangesinintracellularandmembranecomponentsaswellasinsecretedmoleculesthateithersignaland/ormakeuptheextracellularmatrix.Indeed,glucotoxicityistherootcauseofthenephropathy, retinopathy, and peripheral neuropathy thatoccurinpoorlycontrolleddiabetesmellitus.Thereforewhole-bodymetabolismduringallmetabolicphasesmustmeetthechallengeofminimizingthemagnitudeanddurationoftheriseinbloodglucoseassociatedwithingestionofamealandmustmaintainbloodglucosebelowasafemaximalthresholdof100mg/dLduringallothertimes.Fastingbloodglucosebetween100and124mg/dLisindicativeofimpaired glucose tolerance, andvaluesat125mg/dLandaboveareevidenceofdiabetes mellitus.
+The long-term complications of poorly controlled diabetes are due to excess intracellular glucose (glucotoxicity), especially in the retina, kidney, and peripheral nerves.
+The secretory granules are conveyed through a “fast” (i.e., millimeters per hour) adenosine triphosphate (ATP)-dependent axonal transport mechanism down the infundibular stalk to axonal termini in the pars nervosa.
+The releasing hormones enter a primary plexus of fenestrated capillaries and are then conveyed to a second capillary plexus located in the pars distalis by the hypothalamohypophyseal portal vessels (a portal vessel is defined as a vessel that begins and ends in capillaries without going through the heart).
+TheprimaryclinicalstatefoundinGravesdiseaseisthyrotoxicosis—thestateofexcessivethyroidhormoneinbloodandtissues.Apatientwiththyrotoxicosispresentsoneofthemoststrikingpicturesinclinicalmedicine.Thelargeincreaseinmetabolicrateismanifestedasweightlossdespiteincreasedfoodintake.Excessheatproductioncausesdiscomfortinwarmenvironments,sweating,andgreaterintakeofwater.Theincreaseinadrenergicactivityproducesarapidheartrate,hyperkinesis,tremor,nervousness,andawide-eyedstare.Weaknessiscausedbyalossofmusclemassaswellasimpairedmusclefunction.Othersymptomsincludealabileemotionalstate,breathlessnessduringexercise,anddifficultyswallowingorbreathingbecauseofcompressionoftheesophagusortracheabytheenlargedthyroidgland.Themostcommoncardiovascularsignissinustachycardia.There
+
+Perhaps the most clinically important actions of thyroid hormone are those on cardiovascular physiology.
+The speed and force of myocardial contractions are enhanced (positive chronotropic and inotropic effects, respectively), and the diastolic relaxation isincreasedcardiacoutputassociatedwithawidenedpulsepressuresecondarytoapositiveinotropiceffectcoupledwithdecreasedsystemicvascularresistance.AmajorclinicalsigninGravesdiseaseisexophthalmos (abnormalprotrusionoftheeyeball)andperiorbital edema.
+Fig.42.12 ]).Affectedindividualshavesevereintellectualdisability,shortstaturewithincompleteskeletaldevelopment,coarsefacialfeatures,andaprotrudingtongue.Themostcommoncauseofhypothyroidisminchildrenworldwideisiodidedeficiency.Historically,iodidedeficiencywasviewedasamajorcauseofhypothyroidismincertainmountainousregionsofSouthAmerica,Africa,andAsia,butrecentevidencesuggeststhattheproblemisevenmorewidespread.Thistragicformofendemic hypothyroidism canbepreventedbypublichealthprogramsthataddiodidetotablesaltorprovideyearlyinjectionsofaslowlyabsorbediodidepreparation.Congenital defects arealesscommoncauseofneonatal/childhypothyroidism.Inmostcasesthethyroidglandsimplydoesnotdevelop(thyroid gland dysgenesis).
+Lessfrequentcausesofchildhood •Fig.
+Theclinicalpictureofhypothyroidisminadultsisinmanyrespectstheexactoppositeofthatseeninhyperthyroidism.Thelower-than-normalmetabolicrateleadstoweightgainwithoutanappreciableincreaseincaloricintake.Thedecreasedthermogenesislowersbodytemperatureandcausesintolerancetocold,decreasedsweating,anddryskin.Adrenergicactivityisdecreased,andthereforebradycardiamayoccur.Movement,speech,andthoughtareallslowed,andlethargy,sleepiness,andloweringoftheuppereyelids(ptosis)occur.Accumulationofnegativelychargedmucopolysaccharidesinconnectivetissuesattractssodiumandfluid.Theresultingnonpittingmyxedema producespuffyfeatures,anenlargedtongue,hoarseness,jointstiffness,effusionsinthepleural,pericardial,andperitonealspaces,andpressureonperipheralandcranialnervesentrappedbyexcessgroundsubstance.Constipation,lossofhair,menstrualdysfunction,andanemiaareothersigns.Inadultslackingthyroidhormone,positronemissiontomographydemonstratesageneralizedreductionincerebralbloodflowandglucosemetabolism.Thisabnormalitymayexplainthepsychomotorimpairmentanddepressedaffectofhypothyroidindividuals.
+TheTRfamilybelongstothenuclearhormonereceptorsuperfamilyoftranscriptionfactors(seealso ).Inhumanstherearetwothyroidhormonereceptorgenes,THRA andTHRB, locatedonchromosomes17and3,respectively,thatencodethenuclearthyroidhormonereceptors.THRAencodesTRα, whichisalternativelysplicedtoformtwomainisoforms.TRα1isabonafideTR,whereastheotherisoformdoesnotbindT3.THRBencodesTRβ1 andTRβ2, whicharehigh-affinityreceptorsforT3.ThetissuedistributionofTRα1andTRβ1iswidespread.TRα1isstronglyexpressedincardiacandskeletalmuscle.TRα1istheprimarymediatorofthyroidhormoneactionontheheart.Incontrast,TRβ1isexpressedmainlyinbrain,liver,andkidney.TRβ2expressionisrestrictedtothepituitaryandcriticalareasofthehypothalamus,aswellasthecochleaandretina.T3actingviaTRβ2isresponsibleforinhibitingexpressionoftheprepro-TRHgeneintheparaventricularneuronsofthehypothalamusandtheβ subunitTSHgeneinpituitarythyrotropes.Thusthenegative-feedbackeffectsofthyroidhormoneonbothTRHandTSHsecretionarelargelymediatedbyTRβ2.
+•Fig.
+Cortisol increases the tendency for insomnia and decreases rapid eye movement (REM) sleep.
+People who are deficient in corticosteroids tend to be depressed, apathetic, and irritable.
+Effects of Cortisol During Fetal Development
+
+Cortisol is required for normal development of the CNS, retina, skin, GI tract, and lungs.
+The secretory cells produce a protein-rich mucus that is conveyed along the oviduct to the uterus by the cilia.
+OralcontraceptiveshavebeenmarketedintheUnitedStatessincetheearly1960s.Thedosesofsteroidsusedtodayaresignificantlylowerthanthoseused35yearsago.Properlyused,oralcontraceptiveshavealowfailurerate.Manyformsoforalcontraceptivesaremarketedtoday.Thetrendovertheyearshasbeentodecreasethedosageofsteroidsusedbecausethesideeffectsaredosedependent.Alloralsteroidalcontraceptivescontaineitheracombinationofanestrogenandaprogestinoraprogestinalone.Oralcontraceptivesworkthroughmultiplemechanisms.MostblocktheLHsurgethattriggersovulation.However,somepills(e.g.,progestin-onlyminipill)donotpreventLHsurges.Fertilityisalsoblockedbychangingthenatureofcervicalmucus,alteringendometrialdevelopment,orregulatingfallopiantubemotility.BecausethesecontraceptivessuppressFSH,theyimpairearlyfolliculardevelopment.

@@ -1,0 +1,1447 @@
+Accumulation of these insoluble fibrous protein aggregates, called amyloids, has been implicated in neurodegenerative disorders such as Parkinson disease and Alzheimer disease (AD).
+The dominant component of the amyloid plaque that accumulates in AD is amyloid β (Aβ), an extracellular peptide containing 40–42 amino acid residues.
+X-ray crystallography and infrared spectroscopy demonstrate a characteristic βpleated sheet secondary structure in nonbranching fibrils.
+This peptide, when aggregated in a β-pleated sheet conformation, is neurotoxic and is the central pathogenic event leading to the cognitive impairment characteristic of the disease.
+The Aβ that is deposited in the brain in AD is derived by enzymic cleavages (by secretases) from the larger amyloid precursor protein, a single transmembrane protein expressed on the cell surface in the brain and other tissues (Fig.
+2.13).
+The Aβ peptides aggregate, generating the amyloid that is found in the brain parenchyma and around blood vessels.
+Most cases of AD are not genetically based, although at least 5% of cases are familial.
+A second biologic factor involved in the development of AD is the accumulation of neurofibrillary tangles inside neurons.
+A key component of these tangled fibers is an abnormal form (hyperphosphorylated and insoluble) of the tau (τ) protein, which, in its healthy version, helps in the assembly of the microtubular structure.
+It is highly resistant to proteolytic degradation and tends to form insoluble aggregates of fibrils, similar to the amyloid found in some other diseases of the brain.
+A noninfectious form of PrPC (C = cellular), encoded by the same gene as the infectious agent, is present in normal mammalian brains on the surface of neurons and glial cells.
+Thus, PrPC is a host protein.
+No primary structure differences or alternate posttranslational modifications have been found between the normal and the infectious forms of the protein.
+The key to becoming infectious apparently lies in changes in the three-dimensional conformation of PrPC.
+In AD, normal proteins, after abnormal chemical processing, take on a unique conformational state that leads to the formation of neurotoxic amyloid β peptide (Aβ) assemblies consisting of β-pleated sheets.
+It is associated with the deposition of neurotoxic amyloid β peptide aggregates.
+E.
+It is an environmentally produced disease not influenced by the genetics of the individual.
+F.
+It is caused by the infectious β-sheet form of a host-cell protein.
+Correct answer = D.
+Alzheimer disease (AD) is associated with long, fibrillar protein assemblies consisting of β-pleated sheets found in the brain and elsewhere.
+The disease is associated with abnormal processing of a normal protein.
+The accumulated altered protein occurs in a β-pleated sheet conformation that is neurotoxic.
+The amyloid β that is deposited in the brain in AD is derived by proteolytic cleavages from the larger amyloid precursor protein, a single transmembrane protein expressed on the cell surface in the brain and other tissues.
+Most cases of AD are sporadic, although at least 5% of cases are familial.
+Prion diseases, such as Creutzfeldt-Jakob, are caused by the infectious β-sheet form (PrPSc) of a host-cell protein (PrPC).
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+OVERVIEW
+
+The previous chapter described the types of secondary and tertiary structures that are the bricks and mortar of protein architecture.
+By arranging these fundamental structural elements in different combinations, widely diverse proteins can be constructed that are capable of various specialized functions.
+This chapter examines the relationship between structure and function for the clinically important globular hemeproteins.
+Fibrous structural proteins are discussed in Chapter 4.
+II.
+GLOBULAR HEMEPROTEINS
+
+Hemeproteins are a group of specialized proteins that contain heme as a tightly bound prosthetic group.
+(See p.
+54 for a discussion of prosthetic groups.) The role of the heme group is dictated by the environment created by the three-dimensional structure of the protein.
+For example, the heme group of a cytochrome functions as an electron carrier that is alternately oxidized and reduced (see p.
+75).
+In contrast, the heme group of the enzyme catalase is part of the active site of the enzyme that catalyzes the breakdown of hydrogen peroxide (see p.
+148).
+In hemoglobin and myoglobin, the two most abundant hemeproteins in humans, the heme group serves to reversibly bind oxygen (O2).
+A.
+Heme structure
+
+Heme is a complex of protoporphyrin IX and ferrous iron (Fe2+), as shown in Figure 3.1.
+The iron is held in the center of the heme molecule by bonds to the four nitrogens of the porphyrin ring.
+The heme Fe2+ can form two additional bonds, one on each side of the planar porphyrin ring.
+In myoglobin and hemoglobin, one of these positions is coordinated to the side chain of a histidine residue of the globin molecule, whereas the other position is available to bind O2 (Fig.
+3.2).
+(See pp.
+278 and 282, respectively, for a discussion of heme synthesis and degradation.)
+
+B.
+[Note: Virtually all CK in the brain is the BB isoform, whereas it is MM in skeletal muscle.
+Tissues with the greatest ATP requirement (for example, the central nervous system, skeletal and heart muscle, and the liver) are most affected by defects in oxidative phosphorylation.
+Mutations in mtDNA are responsible for several diseases, including some cases of mitochondrial myopathies, and Leber hereditary optic neuropathy, a disease in which bilateral loss of central vision occurs as a result of neuroretinal degeneration, including damage to the optic nerve.
+[Note: mtDNA is maternally inherited because mitochondria from the sperm cell do not enter the fertilized egg.]
+
+D.
+Mitochondria and apoptosis
+
+The process of apoptosis (programmed cell death) may be initiated through the intrinsic (mitochondrial-mediated) pathway by the formation of pores in the outer mitochondrial membrane.
+These pores allow cytochrome c to leave the intermembrane space and enter the cytosol.
+There, cytochrome c, in association with proapoptotic factors, activates a family of proteolytic enzymes (the caspases), causing cleavage of key proteins and resulting in the morphologic and biochemical changes characteristic of apoptosis.
+VII.
+CHAPTER SUMMARY
+
+The change in free energy (∆G) occurring during a reaction predicts the direction in which that reaction will spontaneously proceed.
+If ∆G is negative (that is, the product has a lower free energy than the substrate), then the reaction is spontaneous as written.
+If ∆G is positive, then the reaction is not spontaneous.
+If ∆G = 0, then the reaction is in equilibrium.
+The ∆G of the forward reaction is equal in magnitude but opposite in sign to that of the back reaction.
+The ∆G are additive in any sequence of consecutive reactions, as are the standard free energy changes (∆G0).
+Therefore, reactions or processes that have a large, positive ∆G are made possible by coupling with those that have a large, negative ∆G such as ATP hydrolysis.
+The reduced coenzymes nicotinamide adenine dinucleotide (NADH) and flavin adenine dinucleotide (FADH2) each donate a pair of electrons to a specialized set of electron carriers, consisting of flavin mononucleotide (FMN), iron-sulfur centers, coenzyme Q, and a series of heme-containing cytochromes, collectively called the electron transport chain.
+This pathway is present in the inner mitochondrial membrane (impermeable to most substances) and is the final common pathway by which electrons derived from different fuels of the body flow to oxygen (O2), which has a large, positive reduction potential (E0), reducing it to water.
+The terminal cytochrome, cytochrome c oxidase, is the only cytochrome able to bind O2.
+Electron transport results in the pumping of protons (H+) across the inner mitochondrial membrane from the matrix to the intermembrane space, 10 H+ per NADH oxidized.
+This process creates electrical and pH gradients across the inner mitochondrial membrane.
+After H+ have been transferred to the cytosolic side of the membrane, they reenter the matrix by passing through the Fo H+ channel in ATP synthase (Complex V), dissipating the pH and electrical gradients and causing conformational changes in the F1 β subunits of the synthase that result in the synthesis of ATP from ADP + inorganic phosphate.
+Electron transport and phosphorylation are tightly coupled in oxidative phosphorylation ([OXPHOS] Fig.
+6.18).
+Inhibition of one process inhibits the other.
+These processes can be uncoupled by uncoupling protein-1 of the inner mitochondrial membrane of brown adipocytes and by synthetic compounds such as 2,4-dinitrophenol and aspirin, all of which dissipate the H+ gradient.
+In uncoupled mitochondria, the energy produced by electron transport is released as heat rather than being used to synthesize ATP.
+Mutations in mitochondrial DNA, which is maternally inherited, are responsible for some cases of mitochondrial diseases such as Leber hereditary optic neuropathy.
+The release of cytochrome c into the cytoplasm and subsequent activation of proteolytic caspases results in apoptotic cell death.
+Choose the ONE best answer.
+.1.
+2,4-Dinitrophenol (DNP), an uncoupler of oxidative phosphorylation, was used as a weight-loss agent in the 1930s.
+Reports of fatal overdoses led to its discontinuation in 1939.
+Which of the following would most likely be true concerning individuals taking 2,4-DNP?
+A.
+ATP levels in the mitochondria are greater than normal.
+B.
+Body temperature is elevated as a result of hypermetabolism.
+C.
+Cyanide has no effect on electron flow.
+D.
+The proton gradient across the inner mitochondrial membrane is greater than normal.
+E.
+The rate of electron transport is abnormally low.
+Correct answer = B.
+When phosphorylation is uncoupled from electron flow, a decrease in the proton gradient across the inner mitochondrial membrane and, therefore, impaired ATP synthesis are expected.
+In an attempt to compensate for this defect in energy capture, metabolism and electron flow to oxygen are increased.
+Regulatory signals that inform an individual cell of the metabolic state of the body as a whole include hormones, neurotransmitters, and the availability of nutrients.
+These, in turn, influence signals generated within the cell (Fig.
+8.5).
+A.
+Intracellular communication
+
+The rate of a metabolic pathway can respond to regulatory signals that arise from within the cell.
+For example, the rate may be influenced by the availability of substrates, product inhibition, or alterations in the levels of allosteric activators or inhibitors.
+These intracellular signals typically elicit rapid responses and are important for the moment-to-moment regulation of metabolism.
+B.
+Intercellular communication
+
+The ability to respond to intercellular signals is essential for the development and survival of organisms.
+Signaling between cells provides for long-range integration of metabolism and usually results in a response, such as a change in gene expression, that is slower than is seen with intracellular signals.
+Communication between cells can be mediated, for example, by surface-to-surface contact and, in some tissues, by formation of gap junctions, allowing direct communication between the cytoplasms of adjacent cells.
+However, for energy metabolism, the most important route of communication is chemical signaling between cells by blood-borne hormones or by neurotransmitters.
+C.
+Second messenger systems
+
+Hormones and neurotransmitters can be thought of as signals and their receptors as signal detectors.
+Receptors respond to a bound ligand by initiating a series of reactions that ultimately result in specific intracellular responses.
+Second messenger molecules, so named because they intervene between the original extracellular messenger (the neurotransmitter or hormone) and the ultimate intracellular effect, are part of the cascade of events that converts (transduces) ligand binding into a response.
+Two of the most widely recognized second messenger systems are the calcium/phosphatidylinositol system (see p.
+205) and the adenylyl cyclase (adenylate cyclase) system, which is particularly important in regulating the pathways of intermediary metabolism.
+The chemical signals are most often hormones or neurotransmitters, each of which binds to a unique type of GPCR.
+Therefore, tissues that respond to more than one signal must have several different GPCR, each of which can be linked to AC.
+1.
+Guanosine triphosphate–dependent regulatory proteins: The effect of the activated, occupied GPCR on second messenger formation is indirect, mediated by specialized trimeric proteins (α, β, and γ subunits) of the cell membrane.
+These proteins, referred to as G proteins because the α subunit binds guanosine di-or triphosphates (GDP or GTP), form a link in the chain of communication between the receptor and AC.
+In the inactive form of a G protein, the α subunit is bound to GDP (Fig.
+8.7).
+Ligand binding causes a conformational change in the receptor, triggering replacement of this GDP with GTP.
+The GTP-bound form of the α subunit dissociates from the βγ subunits and moves to AC, affecting enzyme activity.
+Many molecules of active Gα protein are formed by one activated receptor.
+[Note: The ability of a hormone or neurotransmitter to stimulate or inhibit AC depends on the type of Gα protein that is linked to the receptor.
+One type, designated Gs, stimulates AC (see Fig.
+8.7), whereas another type, designated Gi, inhibits the enzyme (not shown).] The actions of the Gα–GTP complex are short-lived because Gα has an inherent GTPase activity, resulting in the rapid hydrolysis of GTP to GDP.
+This causes inactivation of Gα, its dissociation from AC, and its reassociation with the βγ dimer.
+Toxins from Vibrio cholerae (cholera) and Bordetella pertussis (whooping cough) cause inappropriate activation of AC through covalent modification (ADP-ribosylation) of different G proteins.
+With cholera, the GTPase activity of Gαs is inhibited in intestinal cells.
+Therefore, the effects of neurotransmitter-or hormone-mediated increases of cAMP are rapidly terminated if the extracellular signal is removed.
+[Note: cAMP phosphodiesterase is inhibited by caffeine, a methylxanthine derivative.]
+
+III.
+GLYCOLYSIS OVERVIEW
+
+The glycolytic pathway is used by all tissues for the oxidation of glucose to provide energy (as ATP) and intermediates for other metabolic pathways.
+Glycolysis is at the hub of carbohydrate metabolism because virtually all sugars, whether arising from the diet or from catabolic reactions in the body, can ultimately be converted to glucose (Fig.
+8.9A).
+Pyruvate is the end product of glycolysis in cells with mitochondria and an adequate supply of O2.
+This series of ten reactions is called aerobic glycolysis because O2 is required to reoxidize the NADH formed during the oxidation of glyceraldehyde 3-phosphate (Fig.
+8.9B).
+Aerobic glycolysis sets the stage for the oxidative decarboxylation of pyruvate to acetyl CoA, a major fuel of the TCA cycle.
+Alternatively, pyruvate is reduced to lactate as NADH is oxidized to NAD+ (Fig.
+8.9C).
+This conversion of glucose to lactate is called anaerobic glycolysis because it can occur without the participation of O2.
+For example, GLUT-3 is the primary isoform in neurons.
+GLUT-1 is abundant in RBC and the blood–brain barrier but is low in adult muscle, whereas GLUT-4 is abundant in muscle and adipose tissue.
+[Note: The choroid plexus, part of the blood–brain barrier, also contains GLUT-1.]
+
+V.
+GLYCOLYSIS REACTIONS
+
+The conversion of glucose to pyruvate occurs in two stages (Fig.
+8.11).
+The first five reactions of glycolysis correspond to an energy-investment phase in which the phosphorylated forms of intermediates are synthesized at the expense of ATP.
+The subsequent reactions of glycolysis constitute an energy-generation phase in which a net of two molecules of ATP are formed by substrate-level phosphorylation (see p.
+102) per glucose molecule metabolized.
+A.
+Glucose phosphorylation
+
+Phosphorylated sugar molecules do not readily penetrate cell membranes because there are no specific transmembrane carriers for these compounds and because they are too polar to diffuse through the lipid core of membranes.
+Therefore, the irreversible phosphorylation of glucose (Fig.
+8.12) effectively traps the sugar as cytosolic glucose 6-phosphate and commits it to further metabolism in the cell.
+Mammals have four isozymes (I–IV) of the enzyme hexokinase that catalyze the phosphorylation of glucose to glucose 6-phosphate.
+1.
+Hexokinases I–III: In most tissues, glucose phosphorylation is catalyzed by one of these isozymes of hexokinase, which is one of three regulatory enzymes of glycolysis (along with phosphofructokinase and pyruvate kinase).
+They are inhibited by the reaction product glucose 6-phosphate, which accumulates when further metabolism of this hexose phosphate is reduced.
+Hexokinases I–III have a low Michaelis constant (Km) and, therefore, a high affinity (see p.
+59) for glucose.
+This permits the efficient phosphorylation and subsequent metabolism of glucose even when tissue concentrations of glucose are low (Fig.
+8.13).
+However, because these isozymes have a low maximal velocity ([Vmax] see p.
+57) for glucose, they do not sequester (trap) cellular phosphate in the form of phosphorylated glucose or phosphorylate more glucose than the cell can use.
+[Note: These isozymes have broad substrate specificity and are able to phosphorylate several hexoses in addition to glucose.] 2.
+[Note: Hexokinase IV also serves as a glucose sensor in hypothalamic neurons, playing a key role in the adrenergic response to hypoglycemia (see p.
+The primary route of this communication is chemical signaling (for example, by hormones or neurotransmitters).
+Second messenger molecules transduce a chemical signal (hormone or neurotransmitter binding) to appropriate intracellular responders.
+GLUT-1 is abundant in RBC and the brain, GLUT-4 (which is insulin dependent) in muscle and adipose tissue, and GLUT-2 in the liver, kidneys, and pancreatic β cells.
+The oxidation of glucose to pyruvate (glycolysis, see Fig.
+8.25) occurs through an energy-investment phase in which phosphorylated intermediates are synthesized at the expense of ATP and an energy-generation phase in which ATP is produced by substrate-level phosphorylation.
+brain cells is through energy-requiring (active) transport.
+B.
+Glucose uptake in the liver, brain, muscle, and adipose tissue is down a concentration gradient, and the diffusion is facilitated by tissue-specific glucose transporters (GLUT).
+54).]
+
+Deficiencies of thiamine or niacin can cause serious central nervous system problems.
+This is because brain cells are unable to produce sufficient ATP (via the TCA cycle) if the PDHC is inactive.
+Wernicke-Korsakoff, an encephalopathy-psychosis syndrome due to thiamine deficiency, may be seen with alcohol abuse (see p.
+383).
+3.
+Regulation: Covalent modifications by the two regulatory enzymes of the PDHC alternately activate and inactivate E1.
+PDH kinase phosphorylates and inactivates E1, whereas PDH phosphatase dephosphorylates and activates E1 (Fig.
+9.3).
+The kinase itself is allosterically activated by ATP, acetyl CoA, and NADH.
+Therefore, in the presence of these high-energy products, the PDHC is turned off.
+[Note: It is actually the rise in the ATP/ADP (adenosine diphosphate), NADH/NAD+, or acetyl CoA/CoA ratios that affects enzymic activity.] Pyruvate is a potent inhibitor of PDH kinase.
+Therefore, if pyruvate concentrations are elevated, E1 will be maximally active.
+Calcium (Ca2+) is a strong activator of PDH phosphatase, stimulating E1 activity.
+This creates particular problems for the brain, which relies on the TCA cycle for most of its energy and is particularly sensitive to acidosis.
+Symptoms are variable and include neurodegeneration, muscle spasticity, and, in the neonatal-onset form, early death.
+The gene for the α subunit is X linked, and because both males and females may be affected, the deficiency is classified as X-linked dominant.
+Although there is no proven treatment for PDHC deficiency, dietary restriction of carbohydrate and supplementation with thiamine may reduce symptoms in select patients.
+Leigh syndrome (subacute necrotizing encephalomyelopathy) is a rare, progressive, neurodegenerative disorder caused by defects in mitochondrial ATP production, primarily as a result of mutations in genes that encode proteins of the PDHC, the ETC, or ATP synthase.
+As with PDHC deficiency, this particularly affects the brain, causing neurologic disturbances and death.
+B.
+Citrate synthesis
+
+The irreversible condensation of acetyl CoA and OAA to form citrate (a tricarboxylic acid) is catalyzed by citrate synthase, the initiating enzyme of the TCA cycle (Fig.
+9.4).
+This aldol condensation has a highly negative change in standard free energy ([∆G0] see p.
+70), which strongly favors citrate formation.
+The enzyme is inhibited by citrate (product inhibition).
+Substrate availability is another means of regulation for citrate synthase.
+The binding of OAA greatly increases the enzyme’s affinity for acetyl CoA.
+[Note: Citrate, in addition to being an intermediate in the TCA cycle, is a source of acetyl CoA for the cytosolic synthesis of fatty acids (see p.
+183) and cholesterol (see p.
+220).
+Citrate also inhibits phosphofructokinase-1 (PFK-1), the rate-limiting enzyme of glycolysis (see p.
+99), and activates acetyl CoA carboxylase (the rate-limiting enzyme of fatty acid synthesis, see p.
+183).]
+
+C.
+Citrate isomerization
+
+Citrate is isomerized to isocitrate through hydroxyl group migration catalyzed by aconitase (aconitate hydratase), an iron-sulfur protein (see Fig.
+9.4).
+[Note: Aconitase is inhibited by fluoroacetate, a plant toxin that is used as a pesticide.
+Fluoroacetate is converted to fluoroacetyl CoA that condenses with OAA to form fluorocitrate, a potent inhibitor of aconitase.]
+
+D.
+Oxidative decarboxylation of isocitrate
+
+Isocitrate dehydrogenase catalyzes the irreversible oxidative decarboxylation of isocitrate to α-ketoglutarate, yielding the first of three NADH molecules produced by the cycle and the first release of CO2 (see
+
+Fig.
+9.4).
+This is one of the rate-limiting steps of the TCA cycle.
+The enzyme is allosterically activated by ADP (a low-energy signal) and Ca2+ and is inhibited by ATP and NADH, levels of which are elevated when the cell has abundant energy stores.
+E.
+Oxidative decarboxylation of α-ketoglutarate
+
+The irreversible conversion of α-ketoglutarate to succinyl CoA is catalyzed by the α-ketoglutarate dehydrogenase complex, a protein aggregate of multiple copies of three enzymes (Fig.
+9.5).
+The mechanism of this oxidative decarboxylation is very similar to that used for the conversion of pyruvate to acetyl CoA by the PDHC.
+The reaction releases the second CO2 and produces the second NADH of the cycle.
+The coenzymes required are TPP, lipoic acid, FAD, NAD+, and CoA.
+Each functions as part of the catalytic mechanism in a way analogous to that described for the PDHC (see p.
+110).
+The large negative ∆G0 of the reaction favors formation of succinyl CoA, a high-energy thioester similar to acetyl CoA.
+The αketoglutarate dehydrogenase complex is inhibited by its products, NADH and succinyl CoA, and activated by Ca2+ .
+However, it is not regulated by phosphorylation/dephosphorylation reactions as described for the PDHC.
+[Note: α-Ketoglutarate is also produced by the oxidative deamination (see p.
+252) and transamination of the amino acid glutamate (see p.
+250).]
+
+F.
+Succinyl coenzyme A cleavage
+
+Succinate thiokinase (also called succinyl CoA synthetase, named for the reverse reaction) cleaves the high-energy thioester bond of succinyl CoA (see Fig.
+9.5).
+This reaction is coupled to phosphorylation of guanosine diphosphate (GDP) to guanosine triphosphate (GTP).
+GTP and ATP are energetically interconvertible by the nucleoside diphosphate kinase reaction:
+
+The generation of GTP by succinate thiokinase is another example of substrate-level phosphorylation (see p.
+102).
+[Note: Succinyl CoA is also produced from propionyl CoA derived from the metabolism of fatty acids with an odd number of carbon atoms (see p.
+193) and from the metabolism of several amino acids (see pp.
+265–266).
+It can be converted to pyruvate for gluconeogenesis (see p.
+118) or used in heme synthesis (see p.
+278).]
+
+G.
+Succinate oxidation
+
+Succinate is oxidized to fumarate by succinate dehydrogenase, as its coenzyme FAD is reduced to FADH2 (see Fig.
+9.5).
+Succinate dehydrogenase is the only enzyme of the TCA cycle that is embedded in the inner mitochondrial membrane.
+As such, it functions as Complex II of the ETC (see p.
+75).
+[Note: FAD, rather than NAD+, is the electron acceptor because the reducing power of succinate is not sufficient to reduce NAD+.]
+
+H.
+Fumarate hydration
+
+Fumarate is hydrated to malate in a freely reversible reaction catalyzed by fumarase (fumarate hydratase, see Fig.
+9.5).
+[Note: Fumarate is also produced by the urea cycle (see p.
+255), in purine synthesis (see Fig.
+22.7 on p.
+294), and during catabolism of the amino acids phenylalanine and tyrosine (see p.
+263).]
+
+I.
+Malate oxidation
+
+Malate is oxidized to OAA by malate dehydrogenase (Fig.
+9.6).
+This reaction produces the third and final NADH of the cycle.
+The ∆G0 of the reaction is positive, but the reaction is driven in the direction of OAA by the highly exergonic citrate synthase reaction.
+[Note: OAA is also produced by the transamination of the amino acid aspartic acid (see p.
+250).]
+
+III.
+ENERGY PRODUCED BY THE CYCLE
+
+Four pairs of electrons are transferred during one turn of the TCA cycle: three pairs reducing three NAD+ to NADH and one pair reducing FAD to FADH2.
+Oxidation of one NADH by the ETC leads to formation of three ATP, whereas oxidation of FADH2 produces two ATP (see p.
+77).
+The total yield of ATP from the oxidation of one acetyl CoA is shown in Figure 9.7.
+Figure 9.8 summarizes the reactions of the TCA cycle.
+[Note: The cycle does not involve the net consumption or production of intermediates.
+Two carbons entering as acetyl CoA are balanced by two CO2 exiting.] dinucleotides; GDP and GTP = guanosine di-and triphosphates; Pi = inorganic phosphate.
+IV.
+CYCLE REGULATION
+
+In contrast to glycolysis, which is regulated primarily by PFK-1, the TCA cycle is controlled by the regulation of several enzymes (see Fig.
+9.8).
+The most important of these regulated enzymes are those that catalyze reactions with highly negative ∆G0: citrate synthase, isocitrate dehydrogenase, and the αketoglutarate dehydrogenase complex.
+Reducing equivalents needed for oxidative phosphorylation are generated by the PDHC and the TCA cycle, and both processes are upregulated in response to a decrease in the ATP/ADP ratio.
+V.
+CHAPTER SUMMARY
+
+Pyruvate is oxidatively decarboxylated by the pyruvate dehydrogenase complex (PDHC), producing acetyl coenzyme A (CoA), which is the major fuel for the tricarboxylic acid (TCA) cycle (Fig.
+9.9).
+The multienzyme PDHC requires five coenzymes: thiamine pyrophosphate, lipoic acid, flavin adenine dinucleotide (FAD), nicotinamide adenine dinucleotide (NAD+), and CoA.
+The PDHC is regulated by covalent modification of E1 (pyruvate decarboxylase) by PDH kinase and PDH phosphatase: Phosphorylation inhibits E1.
+PDH kinase is allosterically activated by ATP, acetyl CoA, and NADH and inhibited by pyruvate.
+The phosphatase is activated by calcium (Ca2+).
+The brain is particularly affected in this X-linked dominant disorder.
+Arsenic poisoning causes inactivation of the PDHC by binding to lipoic acid.
+In the TCA cycle, citrate is synthesized from oxaloacetate (OAA) and acetyl CoA by citrate synthase, which is inhibited by product.
+Citrate is isomerized to isocitrate by aconitase (aconitate hydratase).
+Isocitrate is oxidatively decarboxylated by isocitrate dehydrogenase to α-ketoglutarate, producing carbon dioxide (CO2) and NADH.
+The enzyme is inhibited by ATP and NADH and activated by adenosine diphosphate (ADP) and Ca2+ .
+α-Ketoglutarate is oxidatively decarboxylated to succinyl CoA by the α-ketoglutarate dehydrogenase complex, producing CO2 and NADH.
+The enzyme is very similar to the PDHC and uses the same coenzymes.
+The α-ketoglutarate dehydrogenase complex is activated by Ca2+ and inhibited by NADH and succinyl CoA but is not covalently regulated.
+Succinyl CoA is cleaved by succinate thiokinase (also called succinyl CoA synthetase), producing succinate and guanosine triphosphate (GTP).
+This is an example of substrate-level phosphorylation.
+Succinate is oxidized to fumarate by succinate dehydrogenase, producing FADH2.
+Fumarate is hydrated to malate by fumarase (fumarate hydratase), and malate is oxidized to OAA by malate dehydrogenase, producing NADH.
+Three NADH and one FADH2 are produced by one round of the TCA cycle.
+The generation of acetyl CoA by the oxidation of pyruvate via the PDHC also produces an NADH.
+Oxidation of the NADH and FADH2 by the ETC yields 14 ATP.
+The terminal phosphate of the GTP produced by substrate-level phosphorylation in the TCA cycle can be transferred to ADP by nucleoside diphosphate kinase, yielding another ATP.
+Therefore, a total of 15 ATP are produced from the complete mitochondrial oxidation of pyruvate to CO2.
+NAD(H) = nicotinamide adenine dinucleotide; FAD(H2) = flavin adenine dinucleotide; GDP and GTP = guanosine di-and triphosphates; ADP = adenosine diphosphate; Pi = inorganic phosphate.
+Choose the ONE best answer.
+.1.
+The conversion of pyruvate to acetyl coenzyme A and carbon dioxide:
+
+A.
+involves the participation of lipoic acid.
+B.
+is activated when pyruvate decarboxylase of the pyruvate dehydrogenase complex (PDHC) is phosphorylated by PDH kinase in the presence of ATP.
+C.
+is reversible.
+D.
+occurs in the cytosol.
+E.
+requires the coenzyme biotin.
+Correct answer = A.
+Lipoic acid is an intermediate acceptor of the acetyl group formed in the reaction.
+[Note: Lipoic acid linked to a lysine residue in E2 functions as a “swinging arm” that allows interaction with E1 and E3.] The PDHC catalyzes an irreversible reaction that is inhibited when the decarboxylase component (E1) is phosphorylated.
+The PDHC is located in the mitochondrial matrix.
+Biotin is utilized by carboxylases, not decarboxylases.
+.2.
+Which one of the following conditions decreases the oxidation of acetyl coenzyme A by the citric acid cycle?
+A.
+A high availability of calcium
+
+B.
+A high acetyl CoA/CoA ratio
+
+C.
+A low ATP/ADP ratio
+
+D.
+A low NAD+/NADH ratio
+
+Correct answer = D.
+A low NAD+/NADH (oxidized to reduced nicotinamide adenine dinucleotide) ratio limits the rates of the NAD+-requiring dehydrogenases.
+High availability of calcium and substrate (acetyl coenzyme
+
+A) and a low ATP/ADP (adenosine tri-to diphosphate) ratio stimulate the cycle.
+.3.
+The following is the sum of three steps in the citric acid cycle.
+A + B + FAD + H2O → C + FADH2 + NADH
+
+Choose the lettered answer that corresponds to the missing “A,” “B,” and “C” in the equation.
+Correct answer = B.
+Succinate + NAD+ + FAD + H2O → oxaloacetate + NADH + FADH2.
+.4.
+A 1-month-old male shows neurologic problems and lactic acidosis.
+OVERVIEW
+
+Some tissues, such as the brain, red blood cells (RBC), kidney medulla, lens and cornea of the eye, testes, and exercising muscle, require a continuous supply of glucose as a metabolic fuel.
+Glucose is the greatly preferred energy source for the brain and the required energy source for cells with few or no mitochondria such as mature red blood cells.
+[Note: Humans express three aldolase isozymes (the products of three different genes): aldolase A in most tissues; aldolase B in the liver, kidneys, and small intestine; and aldolase C in the brain.
+All cleave fructose 1,6-bisphosphate produced during glycolysis to DHAP and glyceraldehyde 3-phosphate (see p.
+101), but only aldolase B cleaves fructose 1-phosphate.] DHAP can be used in glycolysis or gluconeogenesis, whereas glyceraldehyde can be metabolized by a number of pathways, as illustrated in Figure 12.3.
+C.
+Kinetics
+
+The rate of fructose metabolism is more rapid than that of glucose because triose production from fructose 1-phosphate bypasses phosphofructokinase-1, the major rate-limiting step in glycolysis (see p.
+99).
+D.
+Some of the pathologic alterations associated with diabetes can be partly attributed to this osmotic stress, including cataract formation, peripheral neuropathy, and microvascular problems leading to nephropathy and retinopathy (see p.
+345).
+[Note: Use of NADPH in the aldose reductase reaction decreases the generation of reduced glutathione, an important antioxidant (see p.
+148), and may be related to diabetic complications.]
+
+III.
+GALACTOSE METABOLISM
+
+The major dietary source of galactose is lactose (galactosyl β-1,4-glucose) obtained from milk and milk products.
+[Note: The digestion of lactose by βgalactosidase (lactase) of the intestinal mucosal cell membrane was discussed on p.
+87.] Some galactose can also be obtained by lysosomal degradation of glycoproteins and glycolipids.
+The resulting osmotic events cause cell swelling and may contribute to the cataract formation, peripheral neuropathy, nephropathy, and retinopathy seen in diabetes.
+The major dietary source of galactose is lactose.
+This causes liver damage, brain damage, and cataracts.
+Treatment requires removal of galactose (and lactose) from the diet.
+For UDP-galactose to enter the mainstream of glucose metabolism, it must first be isomerized to UDP-glucose by UDP-hexose 4-epimerase.
+This enzyme can also be used to produce UDP-galactose from UDP-glucose when the former is required for glycoprotein and glycolipid synthesis.
+Lactose is a disaccharide of galactose and glucose.
+Milk and other dairy products are the dietary sources of lactose.
+Deficiency of galactose 1-phosphate uridylyltransferase also results in cataracts but is characterized by liver damage and neurologic effects.
+Fructokinase deficiency is a benign condition.
+Aldolase B deficiency is severe, with effects on several tissues.
+Cataracts are not typically seen.
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+OVERVIEW
+
+The pentose phosphate pathway (or, hexose monophosphate shunt) occurs in the cytosol.
+It includes an irreversible oxidative phase, followed by a series of reversible sugar–phosphate interconversions (Fig.
+13.1).
+In the oxidative phase, carbon 1 of a glucose 6-phosphate molecule is released as carbon dioxide (CO2), and one pentose sugar-phosphate plus two reduced nicotinamide adenine dinucleotide phosphates (NADPH) are produced.
+The rate and direction of the reversible reactions are determined by the supply of and demand for intermediates of the pathway.
+The pentose phosphate pathway provides a major portion of the body’s NADPH, which functions as a biochemical reductant.
+It also produces ribose 5-phosphate, required for nucleotide biosynthesis (see p.
+293), and provides a mechanism for the conversion of pentose sugars to triose and hexose intermediates of glycolysis.
+No ATP is directly consumed or produced in the pathway.
+II.
+IRREVERSIBLE OXIDATIVE REACTIONS
+
+The oxidative portion of the pentose phosphate pathway consists of three irreversible reactions that lead to the formation of ribulose 5-phosphate, CO2, and two molecules of NADPH for each molecule of glucose 6-phosphate oxidized (Fig.
+13.2).
+It also acts as a neurotransmitter, prevents platelet aggregation, and plays an essential role in macrophage function.
+It has a very short half-life in tissues (3–10 seconds) because it reacts with O2 and and is converted into nitrates and nitrites including peroxynitrite (O=NOO−), a reactive nitrogen species (RNS).
+[Note: NO is a free radical gas that is often confused with nitrous oxide (N2O), the “laughing gas” that is used as an anesthetic and is chemically stable.] 1.
+Nitric oxide synthase Arginine, O2, and NADPH are substrates for cytosolic NO synthase ([NOS], Fig.
+13.9).
+Flavin mononucleotide (FMN), FAD, heme, and tetrahydrobiopterin (see p.
+268) are coenzymes, and NO and citrulline are products of the reaction.
+Three NOS isozymes, each the product of a different gene, have been identified.
+Two are constitutive (synthesized at a constant rate), calcium (Ca2+)–calmodulin (CaM)-dependent enzymes (see p.
+133).
+They are found primarily in endothelium (eNOS) and neural tissue (nNOS) and constantly produce very low levels of NO for vasodilation and neurotransmission.
+It is also characterized as a neurotransmitter in the central and peripheral nervous systems.
+V.
+G6PD DEFICIENCY
+
+G6PD deficiency is a hereditary condition characterized by hemolytic anemia caused by the inability to detoxify oxidizing agents.
+G6PD deficiency is the most common disease-producing enzyme abnormality in humans, affecting >400 million individuals worldwide.
+This deficiency has the highest prevalence in the Middle East, tropical Africa and Asia, and parts of the Mediterranean.
+G6PD deficiency is X linked and is, in fact, a family of deficiencies caused by a number of different mutations in the gene encoding G6PD.
+Only some of the resulting protein variants cause clinical symptoms.
+NADPH is required for the synthesis of nitric oxide (NO), an important free radical gas that causes vasodilation by relaxing vascular smooth muscle, acts as a neurotransmitter, prevents platelet aggregation, and helps mediate macrophage bactericidal activity.
+NO is made from arginine and O2 by three different NADPH-dependent NO synthases (NOS).
+The endothelial (eNOS) and neuronal (nNOS) isozymes constantly produce very low levels of NO for vasodilation and neurotransmission, respectively.
+The aggrecan family (aggrecan, versican, neurocan, and brevican), abundant in cartilage, is an example.] 2.
+GAG–protein linkage: This covalent linkage is most commonly through a trihexoside (galactose-galactose-xylose) and a serine residue in the protein.
+An O-glycosidic bond (see p.
+86) is formed between the xylose and the hydroxyl group of the serine (Fig.
+14.6).
+3.
+Aggregate formation: Many proteoglycan monomers can associate with one molecule of hyaluronic acid to form proteoglycan aggregates.
+The association is not covalent and occurs primarily through ionic interactions between the core protein and the hyaluronic acid.
+The association is stabilized by additional small proteins called link proteins (Fig.
+14.7).
+III.
+SYNTHESIS
+
+The heteropolysaccharide chains are elongated by the sequential addition of alternating acidic and amino sugars donated primarily by their uridine diphosphate (UDP) derivatives.
+The reactions are catalyzed by a family of specific glycosyltransferases.
+Because GAG are produced for export from the cell, their synthesis occurs primarily in the Golgi and not in the cytosol.
+A.
+Amino sugar synthesis
+
+Amino sugars are essential components of glycoconjugates such as proteoglycans, glycoproteins, and glycolipids.
+The synthetic pathway of amino sugars (hexosamines) is very active in connective tissues, where as much as 20% of glucose flows through this pathway.
+1.
+N-Acetylglucosamine and N-acetylgalactosamine: The monosaccharide fructose 6-phosphate is the precursor of N-acetylglucosamine (GlcNAc) and N-acetylgalactosamine (GalNAc).
+A hydroxyl group on the fructose is replaced by the amide nitrogen of a glutamine, and the glucosamine 6phosphate product gets acetylated, isomerized, and activated, producing the nucleotide sugar UDP-GlcNAc (Fig.
+14.8).
+UDP-GalNAc is generated by the epimerization of UDP-GlcNAc.
+It is these nucleotide sugar forms of the amino sugars that are used to elongate the carbohydrate chains.
+pyrophosphate.
+2.
+N-Acetylneuraminic acid: NANA, a nine-carbon, acidic monosaccharide (see Fig.
+17.15, p.
+209), is a member of the family of sialic acids, each of which is acylated at a different site.
+These compounds are usually found as terminal carbohydrate residues of oligosaccharide side chains of glycoproteins, of glycolipids, or, less frequently, of GAG.
+N-Acetylmannosamine 6-phosphate (derived from fructose 6-phosphate) and phosphoenolpyruvate (an intermediate in glycolysis; see p.
+102) are the immediate sources of the carbons and nitrogens for NANA synthesis (see Fig.
+14.8).
+Before NANA can be added to a growing oligosaccharide, it must be activated to cytidine monophosphate (CMP)NANA by reacting with cytidine triphosphate (CTP).
+CMP-NANA synthetase catalyzes the reaction.
+[Note: CMP-NANA is the only nucleotide sugar in human metabolism in which the carrier nucleotide is a monophosphate rather than a diphosphate.]
+
+B.
+Acidic sugar synthesis
+
+D-Glucuronic acid, whose structure is that of glucose with an oxidized carbon 6 (−CH2OH → −COOH), and its C-5 epimer, L-iduronic acid, are essential components of GAG.
+Glucuronic acid is also required for the detoxification of lipophilic compounds, such as bilirubin (see p.
+282), steroids (see p.
+240), and many drugs, including the statins (see p.
+224), because conjugation with glucuronate (glucuronidation) increases water solubility.
+In plants and mammals (other than guinea pigs and primates, including humans), glucuronic acid is a precursor of ascorbic acid (vitamin
+
+C) as shown in Figure 14.9.
+This uronic acid pathway also provides a mechanism by which dietary D-xylulose can enter the central metabolic pathways.
+1.
+Glucuronic acid: Glucuronic acid can be obtained in small amounts from the diet and from the lysosomal degradation of GAG.
+It also can be synthesized by the uronic acid pathway, in which glucose 1-phosphate reacts with uridine triphosphate (UTP) and is converted to UDP-glucose.
+Oxidation of UDP-glucose produces UDP-glucuronic acid, the form that supplies glucuronic acid for GAG synthesis and glucuronidation (Fig.
+14.10).
+The end product of glucuronic acid metabolism in humans is Dxylulose 5-phosphate, which can enter the pentose phosphate pathway and produce the glycolytic intermediates glyceraldehyde 3-phosphate and fructose 6-phosphate (see Fig.
+14.9; see also Fig.
+13.2, p.
+146).
+2.
+l-Iduronic acid: Synthesis of L-iduronic acid occurs after D-glucuronic acid has been incorporated into the carbohydrate chain.
+Uronosyl 5epimerase causes epimerization of the D-to the L-sugar.
+C.
+Core protein synthesis
+
+The core protein is made by ribosomes on the rough endoplasmic reticulum (RER), enters the RER lumen, and then moves to the Golgi, where it is glycosylated by membrane-bound glycosyltransferases.
+D.
+Carbohydrate chain synthesis
+
+Carbohydrate chain formation is initiated by synthesis of a short linker on the core protein on which carbohydrate chain synthesis will occur.
+The most common linker is a trihexoside formed by the transfer of a xylose from UDP-xylose to the hydroxyl group of a serine (or threonine) catalyzed by xylosyltransferase.
+Two galactose molecules are then added, completing the trihexoside.
+This is followed by sequential addition of alternating acidic and amino sugars (Fig.
+14.11) and epimerization of some D-glucuronyl to Liduronyl residues.
+E.
+Sulfate group addition
+
+Sulfation of a GAG occurs after the monosaccharide to be sulfated has been incorporated into the growing carbohydrate chain.
+The source of the sulfate is 3´-phosphoadenosyl-5´-phosphosulfate ([PAPS] a molecule of adenosine monophosphate with a sulfate group attached to the 5´-phosphate; see Fig.
+17.16, p.
+210).
+The sulfation reaction is catalyzed by sulfotransferases.
+Synthesis of the sulfated GAG chondroitin sulfate is shown in Figure 14.11.
+[Note: PAPS is also the sulfur donor in glycosphingolipid synthesis (see p.
+Enzyme replacement therapy is available for both syndromes but does not prevent neurologic damage.
+VI.
+GLYCOPROTEIN OVERVIEW
+
+Glycoproteins are proteins to which oligosaccharides (glycans) are covalently attached.
+[Note: Glycosylation is the most common posttranslational modification of proteins.] They differ from the proteoglycans in several important ways.
+Glycoproteins contain highly variable amounts of carbohydrate but typically less than that of proteoglycans.
+For example, the glycoprotein immunoglobulin G (IgG) contains <4% of its mass as carbohydrate, whereas the proteoglycan aggrecan contains >80%.
+In humans, fatty acids with an even number of carbon atoms (16, 18, or 20) predominate, with longer fatty acids (>22 carbons) being found in the brain.
+The carbon atoms are numbered, beginning with the carbonyl carbon as carbon 1.
+The brain has additional elongation capabilities, allowing it to produce the very-long-chain fatty acids ([VLCFA] over 22 carbons) that are required for synthesis of brain lipids.
+F.
+Chain desaturation
+
+Enzymes (fatty acyl CoA desaturases) also present in the SER are responsible for desaturating LCFA (that is, adding cis double bonds).
+The desaturation reactions require oxygen (O2), NADH, cytochrome b5, and its flavin adenine dinucleotide (FAD)-linked reductase.
+The fatty acid and the
+
+NADH get oxidized as the O2 gets reduced to H2O.
+The first double bond is typically inserted between carbons 9 and 10, producing primarily oleic acid, 18:1(9), and small amounts of palmitoleic acid, 16:1(9).
+A variety of polyunsaturated fatty acids can be made through additional desaturation combined with elongation.
+Humans have carbon 9, 6, 5, and 4 desaturases but lack the ability to introduce double bonds from carbon 10 to the ω end of the chain.
+This is the basis for the nutritional essentiality of the polyunsaturated ω-6 linoleic acid and ω-3 linolenic acid.
+G.
+Storage as triacylglycerol components
+
+Mono-, di-, and triacylglycerols consist of one, two, or three molecules of fatty acid esterified to a molecule of glycerol.
+Fatty acids are esterified through their carboxyl groups, resulting in a loss of negative charge and formation of neutral fat.
+[Note: An acylglycerol that is solid at room temperature is called a fat.
+If liquid, it is an oil.] 1.
+Arrangement: The three fatty acids esterified to a glycerol molecule to form a TAG are usually not of the same type.
+The fatty acid on carbon 1 is typically saturated, that on carbon 2 is typically unsaturated, and that on carbon 3 can be either.
+Recall that the presence of the unsaturated fatty acid(s) decrease(s) the Tm of the lipid.
+An example of a TAG molecule is shown in Figure 16.12.
+2.
+The brain does not use fatty acids for energy to any appreciable extent, but the reasons are less clear.
+[Note: Over 50% of the fatty acids released from adipose TAG are reesterified to glycerol 3phosphate.
+WAT does not express glycerol kinase, and the glycerol 3phosphate is produced by glyceroneogenesis, an incomplete version of gluconeogenesis: pyruvate to OAA via pyruvate carboxylase and OAA to phosphoenolpyruvate (PEP) via phosphoenolpyruvate carboxykinase.
+The PEP is converted (by reactions common to glycolysis and gluconeogenesis) to DHAP, which is reduced to glycerol 3-phosphate.
+Either type results in metabolic acidosis and neurologic manifestations.] 7.
+Unsaturated fatty acid β-oxidation: The oxidation of unsaturated fatty acids generates intermediates that cannot serve as substrates for 2,3-enoyl CoA hydratase (see Fig.
+16.17).
+Consequently, additional enzymes are required.
+Oxidation of a double bond at an odd-numbered carbon, such as 18:1(9) (oleic acid), requires one additional enzyme, 3,2-enoyl CoA isomerase, which converts the 3-cis derivative obtained after three rounds of β-oxidation to the 2-trans derivative required by the hydratase.
+Oxidation of a double bond at an even-numbered carbon, such as 18:2(9,12) (linoleic acid), requires an NADPH-dependent 2,4-dienoyl CoA reductase in addition to the isomerase.
+[Note: Because unsaturated fatty acids are less reduced than saturated fatty acids, fewer reducing equivalents are produced by their oxidation.] 8.
+Peroxisomal β-oxidation: VLCFA ≥22 carbons in length undergo a preliminary β-oxidation in peroxisomes, because peroxisomes and not mitochondria are the primary site of the synthetase that activates fatty acids of this length.
+The shortened fatty acid (linked to carnitine) diffuses to a mitochondrion for further oxidation.
+In contrast to mitochondrial βoxidation, the initial dehydrogenation in peroxisomes is catalyzed by a FAD-containing acyl CoA oxidase.
+The FADH2 produced is oxidized by O2, which is reduced to hydrogen peroxide (H2O2).
+Therefore, no ATP is generated from this step.
+The H2O2 is reduced to H2O by catalase (see p.
+148).
+The symptoms are primarily neurologic, and the treatment involves dietary restriction to halt disease progression.
+[Note: ω-Oxidation (at the methyl terminus) also is known and generates dicarboxylic acids.
+Normally a minor pathway of the SER, its upregulation is seen with conditions such as MCAD deficiency that limit fatty acid β-oxidation.]
+
+V.
+Even the brain can use ketone bodies to help meet its energy needs if the blood levels rise sufficiently.
+Thus, ketone bodies spare glucose, which is particularly important during prolonged periods of fasting (see p.
+332).
+[Note: Disorders of fatty acid oxidation present with the general picture of hypoketosis (because of decreased availability of acetyl CoA) and hypoglycemia (because of increased reliance on glucose for energy).] carbon dioxide.
+A.
+Extrahepatic tissues, including the brain but excluding cells lacking mitochondria (for example, RBC), efficiently oxidize acetoacetate and 3-hydroxybutyrate in this manner.
+Unlike fatty acids, ketone bodies are utilized by the brain and, therefore, are important fuels during a fast.
+[Note: The myelin sheath is a layered, membranous structure that insulates and protects neuronal axons of the central nervous system (CNS).]
+
+III.
+PHOSPHOLIPID SYNTHESIS
+
+Glycerophospholipid synthesis involves either the donation of PA from cytidine diphosphate (CDP)-DAG to an alcohol or the donation of the phosphomonoester of the alcohol from CDP-alcohol to DAG (Fig.
+17.5).
+In both cases, the CDP-bound structure is considered an activated intermediate, and cytidine monophosphate (CMP) is released as a side product.
+Therefore, a key concept in glycerophospholipid synthesis is activation, of either DAG or the alcohol to be added, by linkage with CDP.
+[Note: This is similar in principle to the activation of sugars by their attachment to uridine diphosphate (UDP) (see p.
+126).] The FA esterified to the glycerol alcohol groups can vary widely, contributing to the heterogeneity of this group of compounds, with saturated FA typically found at carbon 1 and unsaturated ones at carbon 2.
+Most phospholipids are synthesized in the smooth endoplasmic reticulum (SER).
+[Note: Choline is also used for the synthesis of acetylcholine, a neurotransmitter.] b.
+The cleavage of PIP2 by phospholipase C occurs in response to the binding of various neurotransmitters, hormones, and growth factors to G protein–coupled receptors (GPCR), such as the α1 adrenergic receptor, on the cell membrane and activation of the Gq α-subunit (Fig.
+17.8).
+The products of this cleavage, inositol 1,4,5-trisphosphate (IP3) and DAG, mediate the mobilization of intracellular calcium and the activation of protein kinase
+
+C, which act synergistically to evoke specific cellular responses.
+Signal transduction across the membrane is, thus, accomplished.
+2.
+Role in membrane protein anchoring: Specific proteins can be covalently attached through a carbohydrate bridge to membrane-bound PI (Fig.
+17.9).
+For example, lipoprotein lipase, an enzyme that degrades triacylglycerol in lipoprotein particles (see p.
+[Note: Sphingomyelin of the myelin sheath contains predominantly longer-chain FA such as lignoceric acid and nervonic acid, whereas gray matter of the brain has sphingomyelin that contains primarily stearic acid.]
+
+IV.
+Infants with this lysosomal storage disease experience rapid and progressive neurodegeneration as a result of deposition of sphingomyelin in the CNS, and they die in early childhood.
+[Note: Members of a group of galacto-or glucocerebrosides may also differ from each other in the type of FA attached to the sphingosine.] As their name implies, cerebrosides are found predominantly in the brain and peripheral nerves, with high concentrations in the myelin sheath.
+Ceramide oligosaccharides (or globosides) are produced by attaching additional monosaccharides to a glucocerebroside, for example, ceramide-glucose-galactose (also known as lactosylceramide).
+The additional monosaccharides can include substituted sugars such as N-acetylgalactosamine.
+B.
+Acidic glycosphingolipids
+
+Acidic glycosphingolipids are negatively charged at physiologic pH.
+The negative charge is provided by N-acetylneuraminic acid ([NANA], a sialic acid, as shown in Fig.
+17.15) in gangliosides or by sulfate groups in sulfatides.
+1.
+Gangliosides: These are the most complex glycosphingolipids and are found primarily in the ganglion cells of the CNS, particularly at the nerve endings.
+They are derivatives of ceramide oligosaccharides and contain one or more molecules of NANA (from CMP-NANA).
+The notation for these compounds is G (for ganglioside) plus a subscript M, D, T, or Q to indicate whether there is one (mono), two (di), three (tri), or four (quatro) molecules of NANA in the ganglioside, respectively.
+Additional numbers and letters in the subscript designate the monomeric sequence of the carbohydrate attached to the ceramide.
+(See Fig.
+17.15 for the structure of GM2.) Gangliosides are of medical interest because several lipid storage disorders involve the accumulation of NANA-containing glycosphingolipids in cells (see Fig.
+17.20, p.
+212).
+2.
+Sulfatides: These sulfoglycosphingolipids are sulfated galactocerebrosides that are negatively charged at physiologic pH.
+Sulfatides are found predominantly in the brain and kidneys.
+VII.
+GLYCOSPHINGOLIPID SYNTHESIS AND DEGRADATION
+
+Synthesis of glycosphingolipids occurs primarily in the Golgi by sequential addition of glycosyl monomers transferred from UDP-sugar donors to the acceptor molecule.
+The mechanism is similar to that used in glycoprotein synthesis (see p.
+166).
+A.
+Enzymes involved in synthesis
+
+The enzymes involved in the synthesis of glycosphingolipids are glycosyltransferases that are specific for the type and location of the glycosidic bond formed.
+[Note: These enzymes can recognize both glycosphingolipids and glycoproteins as substrates.]
+
+B.
+Sulfate group addition
+
+A sulfate group from the sulfate carrier 3ʹ-phosphoadenosine-5ʹphosphosulfate ([PAPS], Fig.
+17.16) is added by a sulfotransferase to the 3ʹ-hydroxyl group of the galactose in a galactocerebroside, forming the sulfatide galactocerebroside 3-sulfate (Fig.
+17.17).
+[Note: PAPS is also the sulfur donor in glycosaminoglycan synthesis (see p.
+The result of a specific acid hydrolase deficiency may be seen dramatically in nerve tissue, where neurologic deterioration can lead to early death.
+Figure 17.20 provides an outline of the pathway of sphingolipid degradation and descriptions of some sphingolipidoses.
+[Note: Some sphingolipidoses can also result from defects in lysosomal activator proteins (for example, the saposins) that facilitate access of the hydrolases to short carbohydrate chains as degradation proceeds.] 1.
+Common properties: A specific lysosomal hydrolytic enzyme is deficient in the classic form of each disorder.
+Therefore, usually, only a single sphingolipid (the substrate for the deficient enzyme) accumulates in the involved organs in each disease.
+[Note: The rate of biosynthesis of the accumulating lipid is normal.] The disorders are progressive and, although many are fatal in childhood, extensive phenotypic variability is seen leading to the designation of different clinical types, such as types A and B in Niemann-Pick disease.
+Genetic variability is also seen because a given disorder can be caused by any one of a variety of mutations within a single gene.
+The sphingolipidoses are autosomal-recessive disorders, except for Fabry disease, which is X linked.
+The incidence of the sphingolipidoses is low in most populations, except for Gaucher and Tay-Sachs diseases, which, like Niemann-Pick disease, show a high frequency in the Ashkenazi Jewish population.
+[Note: Tay-Sachs also has a high frequency in Irish American, French Canadian, and Louisiana Cajun populations.] 2.
+Gaucher disease, in which macrophages become engorged with glucocerebroside, and Fabry disease, in which globosides accumulate in the vascular endothelial lysosomes of the brain, heart, kidneys, and skin, are treated by recombinant human enzyme replacement therapy, but the monetary cost is extremely high.
+Cer = ceramide; Gal = galactose; Glc = glucose; GalNAc = Nacetylgalactosamine; NANA = N-acetylneuraminic acid; CNS = central nervous system.
+= sulfate; ERT = enzyme replacement therapy.
+known as prostacyclin.
+Thromboxanes are designated by TX and leukotrienes by LT.]
+
+A.
+Prostaglandin and thromboxane synthesis
+
+Arachidonic acid, an ω-6 FA containing 20 carbons and four double bonds (an eicosatetraenoic FA), is the immediate precursor of the predominant type of human PG (series 2 or those with two double bonds, as shown in Fig.
+17.22).
+It is derived by the elongation and desaturation of the essential FA linoleic acid, also an ω-6 FA.
+Arachidonic acid is incorporated into membrane phospholipids (typically PI) at carbon 2, from which it is released by phospholipase A2 (Fig.
+17.23) in response to a variety of signals, such as a rise in calcium.
+[Note: Series 1 PG contain one double bond and are derived from an ω-6 eicosatrienoic FA, dihomo-γ-linolenic acid, whereas series 3 PG contain three double bonds and are derived from eicosapentaenoic acid (EPA), an ω-3 FA.
+See p.
+363.] activities (cyclooxygenase and peroxidase) of PGH2 synthase (prostaglandin endoperoxide synthase).
+G-SH = reduced glutathione; G-S-S-G = oxidized glutathione; PG = prostaglandin.
+1.
+Prostaglandin H2 synthase: The first step in PG and TX synthesis is the oxidative cyclization of free arachidonic acid to yield PGH2 by PGH2 synthase (or, prostaglandin endoperoxide synthase).
+This enzyme is an ER membrane-bound protein that has two catalytic activities: fatty acid cyclooxygenase (COX), which requires two molecules of O2, and peroxidase, which requires reduced glutathione (see p.
+148).
+PGH2 is converted to a variety of PG and TX, as shown in Figure 17.23, by cell-specific synthases.
+[Note: PG contain a five-carbon ring, whereas TX contain a heterocyclic six-membered oxane ring (see Fig.
+17.21).] Two isozymes of PGH2 synthase, usually denoted as COX-1 and COX-2, are known.
+This compound is degraded by phospholipase C in response to the binding of various neurotransmitters, hormones, and growth factors to membrane G protein– coupled receptors.
+The products of this degradation, inositol 1,4,5trisphosphate (IP3) and DAG, mediate the mobilization of intracellular calcium and the activation of protein kinase C, which act synergistically to evoke cellular responses.
+Specific proteins can be covalently attached via a carbohydrate bridge to membrane-bound PI, forming a glycosyl phosphatidylinositol (GPI) anchor.
+A deficiency in GPI synthesis in hematopoietic cells results in the hemolytic disease paroxysmal nocturnal hemoglobinuria.
+Glycosphingolipids are found predominantly in cell membranes of the brain and peripheral nervous tissue, with high concentrations in the myelin sheath.
+384) dermatologic and neurologic symptoms.]
+
+IV.
+NITROGEN REMOVAL FROM AMINO ACIDS
+
+The presence of the α-amino group keeps amino acids safely locked away from oxidative breakdown.
+Removing the α-amino group is essential for producing energy from any amino acid and is an obligatory step in the catabolism of all amino acids.
+Once removed, this nitrogen can be incorporated into other compounds or excreted as urea, with the carbon skeletons being metabolized.
+This section describes transamination and oxidative deamination, reactions that ultimately provide ammonia and aspartate, the two sources of urea nitrogen (see p.
+253).
+A.
+Transamination: Funneling amino groups to glutamate
+
+The first step in the catabolism of most amino acids is the transfer of their α-amino group to α-ketoglutarate (Fig.
+19.7), producing an α-keto acid (derived from the original amino acid) and glutamate.
+α-Ketoglutarate plays a pivotal role in amino acid metabolism by accepting the amino groups from most amino acids, thereby becoming glutamate.
+Glutamate produced by transamination can be oxidatively deaminated (see B.
+below) or used as an amino group donor in the synthesis of nonessential amino acids.
+This transfer of amino groups from one carbon skeleton to another is catalyzed by a family of enzymes called aminotransferases (also called transaminases).
+These enzymes are found in the cytosol and mitochondria of cells throughout the body.
+All amino acids, with the exception of lysine and threonine, participate in transamination at some point in their catabolism.
+[Note: These two amino acids lose their α-amino groups by deamination (see pp.
+265–266).] 1.
+Substrate specificity: Each aminotransferase is specific for one or, at most, a few amino group donors.
+Aminotransferases are named after the specific amino group donor, because the acceptor of the amino group is almost always α-ketoglutarate.
+Two important aminotransferase reactions are catalyzed by alanine aminotransferase (ALT) and aspartate aminotransferase (AST), as shown in Figure 19.8.
+a.
+Alanine aminotransferase: ALT is present in many tissues.
+The enzyme catalyzes the transfer of the amino group of alanine to α-ketoglutarate, resulting in the formation of pyruvate and glutamate.
+The reaction is readily reversible.
+However, during amino acid catabolism, this enzyme (like most aminotransferases) functions in the direction of glutamate synthesis.
+[Note: In effect, glutamate acts as a collector of nitrogen from most amino acids.] b.
+Aspartate aminotransferase: AST is an exception to the rule that aminotransferases funnel amino groups to form glutamate.
+During amino acid catabolism, AST primarily transfers amino groups from glutamate to oxaloacetate, forming aspartate, which is used as a source of nitrogen in the urea cycle (see p.
+255).
+Like other transaminations, the AST reaction is reversible.
+2.
+Mechanism: All aminotransferases require the coenzyme pyridoxal phosphate (a derivative of vitamin B6; see p.
+382), which is covalently linked to the ε-amino group of a specific lysine residue at the active site of the enzyme.
+Aminotransferases act by transferring the amino group of an amino acid to the pyridoxal part of the coenzyme to generate pyridoxamine phosphate.
+The pyridoxamine form of the coenzyme then reacts with an α-keto acid to form an amino acid, at the same time regenerating the original aldehyde form of the coenzyme.
+Figure 19.9 shows these two component reactions for the transamination catalyzed by AST.
+3.
+However, the blood ammonia level must be kept very low, because even slightly elevated concentrations (hyperammonemia) are toxic to the central nervous system (CNS).
+Amines: Amines obtained from the diet and monoamines that serve as hormones or neurotransmitters give rise to ammonia by the action of monoamine oxidase (see p.
+286).
+4.
+Purines and pyrimidines: In the catabolism of purines and pyrimidines, amino groups attached to the ring atoms are released as ammonia (see Fig.
+22.15 on p.
+300).
+B.
+The ATP-requiring formation of glutamine from glutamate and ammonia by glutamine synthetase occurs primarily in skeletal muscle and the liver but is also important in the CNS, where it is the major mechanism for the removal of ammonia in the brain.
+Such hyperammonemia is a medical emergency, because ammonia has a direct neurotoxic effect on the CNS.
+For example, elevated concentrations of ammonia in the blood cause the symptoms of ammonia intoxication, which include tremors, slurring of speech, somnolence (drowsiness), vomiting, cerebral edema, and blurring of vision.
+At high concentrations, ammonia can cause coma and death.
+There are two major types of hyperammonemia.
+1.
+[Note: The hyperammonemia seen with arginase deficiency is less severe because arginine contains two waste nitrogens and can be excreted in the urine.] Historically, urea cycle defects had high morbidity (neurologic manifestations) and mortality.
+Treatment included restriction of dietary protein in the presence of sufficient calories to prevent protein catabolism.
+Administration of compounds that bind covalently to nonessential amino acids, producing nitrogen-containing molecules that are excreted in the urine, has improved survival.
+For example, phenylbutyrate given orally is converted to phenylacetate.
+This condenses with glutamine to form phenylacetylglutamine, which is excreted (Fig.
+19.20).
+VII.
+CHAPTER SUMMARY
+
+Nitrogen enters the body in a variety of compounds present in food, the most important being amino acids contained in dietary protein.
+Nitrogen leaves the body as urea, ammonia, and other products derived from amino acid metabolism (Fig.
+19.21).
+The two major causes of hyperammonemia (with its neurologic effects) are acquired liver disease and congenital deficiencies of urea cycle enzymes such as X-linked ornithine transcarbamylase.
+Choose the ONE best answer.
+9.1.
+In this transamination reaction (right), which of the following are the products X and Y?
+A.
+Alanine, α-ketoglutarate
+
+B.
+Aspartate, α-ketoglutarate
+
+C.
+Glutamate, alanine
+
+D.
+Pyruvate, aspartate
+
+Correct answer = B.
+Transamination reactions always have an amino acid and an α-keto acid as substrates.
+The products of the reaction are also an amino acid (corresponding to the α-keto substrate) and an α-keto acid (corresponding to the amino acid substrate).
+Three amino acid α-keto acid pairs commonly encountered in metabolism are alanine/pyruvate, aspartate/oxaloacetate, and glutamate/α-ketoglutarate.
+In this question, glutamate is deaminated to form αketoglutarate, and oxaloacetate is aminated to form aspartate.
+9.2.
+Which one of the following statements about amino acids and their metabolism is correct?
+A.
+Free amino acids are taken into the enterocytes by a single proton-linked transport system.
+B.
+In healthy, well-fed individuals, the input to the amino acid pool exceeds the output.
+C.
+[Note: Deficiency in the dehydrogenase specific for isovaleryl CoA causes neurologic problems and is associated with a “sweaty feet” odor in body fluids.] 4.
+End products: The catabolism of isoleucine ultimately yields acetyl CoA and succinyl CoA, rendering it both ketogenic and glucogenic.
+Valine yields succinyl CoA and is glucogenic.
+Leucine is ketogenic, being metabolized to acetoacetate and acetyl CoA.
+In addition, NADH and FADH2 are produced in the decarboxylation and dehydrogenation reactions, respectively.
+BH4 is also required for tyrosine hydroxylase and tryptophan hydroxylase, which catalyze reactions leading to the synthesis of neurotransmitters, such as serotonin and the catecholamines.
+Simply restricting dietary phenylalanine does not reverse the central nervous system effects due to deficiencies in neurotransmitters.
+Central nervous system effects: Severe intellectual disability, developmental delay, microcephaly, and seizures are characteristic findings in untreated PKU.
+The earlier treatment is started, the more completely neurologic damage can be prevented.
+Individuals who are appropriately treated can have normal intelligence.
+These BCAA and their corresponding α-keto acids accumulate in the blood, causing a toxic effect that interferes with brain functions.
+The disease is characterized by feeding problems, vomiting, ketoacidosis, changes in muscle tone, neurologic problems that can result in coma (primarily because of the rise in leucine), and a characteristic maple syrup–like odor of the urine because of the rise in isoleucine.
+If untreated, the disease is fatal.
+If treatment is delayed, intellectual disability results.
+1.
+Classification: MSUD includes a classic type and several variant forms.
+The classic, neonatal-onset form is the most common type of MSUD.
+[Note: Elevated leucine is the cause of the neurologic damage in MSUD, and its level is carefully monitored.] Early diagnosis and lifelong dietary treatment are essential if the child with MSUD is to develop normally.
+[Note: BCAA are an important energy source in times of metabolic need, and individuals with MSUD are at risk of decompensation during periods of increased protein catabolism.]
+
+C.
+Albinism
+
+Albinism refers to a group of conditions in which a defect in tyrosine metabolism results in a deficiency in the production of melanin.
+If untreated, the disease leads to neurologic problems that result in death.
+Treatment involves controlling BCAA intake.
+Other important genetic diseases associated with amino acid metabolism include albinism, homocystinuria, methylmalonic acidemia, alkaptonuria, histidinemia, tyrosinemia, and cystathioninuria.
+Choose the ONE best answer.
+For Questions 20.1–20.3, match the deficient enzyme with the associated clinical sign or laboratory finding in urine.
+0.1.
+Cystathionine β-synthase 0.2.
+Homogentisic acid oxidase 0.3.
+Tyrosinase
+
+Correct answers = F, A, D.
+A deficiency in cystathionine β-synthase of methionine degradation results in a rise in homocysteine.
+A deficiency in homogentisic acid oxidase of tyrosine degradation results in a rise in homogentisic acid, which forms a black pigment that is deposited in connective tissue (ochronosis).
+These molecules include porphyrins, neurotransmitters, hormones, purines, and pyrimidines.
+[Note: See p.
+151 for the synthesis of nitric oxide from arginine.]
+
+II.
+PORPHYRIN METABOLISM
+
+Porphyrins are cyclic compounds that readily bind metal ions, usually ferrous (Fe2+) or ferric (Fe3+) iron.
+The most prevalent metalloporphyrin in humans is heme, which consists of one Fe2+ coordinated in the center of the tetrapyrrole ring of protoporphyrin IX (see p.
+279).
+Heme is the prosthetic group for hemoglobin (Hb), myoglobin, the cytochromes, the cytochrome P450 (CYP) monooxygenase system, catalase, nitric oxide synthase, and peroxidase.
+These hemeproteins are rapidly synthesized and degraded.
+In general, individuals with an enzyme defect prior to the synthesis of the tetrapyrroles manifest abdominal and neuropsychiatric signs, whereas those with enzyme defects leading to the accumulation of tetrapyrrole intermediates show photosensitivity (that is, their skin itches and burns [pruritus] when exposed to sunlight).
+[Note: Photosensitivity is a result of the oxidation of colorless porphyrinogens to colored porphyrins, which are photosensitizing molecules thought to participate in the formation of superoxide radicals from oxygen.
+These radicals can oxidatively damage membranes and cause the release of destructive enzymes from lysosomes.] a.
+Acute hepatic porphyrias: Acute hepatic porphyrias (ALA dehydratase–deficiency porphyria, acute intermittent porphyria, hereditary coproporphyria, and variegate porphyria) are characterized by acute attacks of gastrointestinal (GI), neuropsychiatric, and motor symptoms that may be accompanied by photosensitivity (Fig.
+21.8).
+Porphyrias leading to accumulation of ALA and PBG, such as acute intermittent porphyria, cause abdominal pain and neuropsychiatric disturbances, ranging from anxiety to delirium.
+[Note: Certain anionic drugs, such as salicylates and sulfonamides, can displace bilirubin from albumin, permitting bilirubin to enter the central nervous system (CNS).
+This causes the potential for neural damage in infants (see p.
+285).] Bilirubin dissociates from the carrier albumin molecule, enters a hepatocyte via facilitated diffusion, and binds to intracellular proteins, particularly the protein ligandin.
+3.
+Bilirubin diglucuronide formation: In the hepatocyte, bilirubin solubility is increased by the sequential addition of two molecules of glucuronic acid in a process called conjugation.
+The reactions are catalyzed by microsomal bilirubin UDP-glucuronosyltransferase (bilirubin UGT) using uridine diphosphate (UDP)-glucuronic acid as the glucuronate donor.
+The bilirubin diglucuronide product is referred to as conjugated bilirubin (CB).
+[Note: Varying degrees of deficiency of bilirubin UGT result in Crigler-Najjar I and II and Gilbert syndrome, with Crigler-Najjar I being the most severe.] 4.
+[Note: Because of solubility differences, only UCB crosses the blood–brain barrier, and only CB appears in urine.] 3.
+Bilirubin measurement: Bilirubin is commonly measured by the van den Bergh reaction, in which diazotized sulfanilic acid reacts with bilirubin to form red azodipyrroles that are measured colorimetrically.
+In aqueous solution, the water-soluble CB reacts rapidly with the reagent (within 1 minute) and is said to be direct reacting.
+The UCB, which is much less soluble in aqueous solution, reacts more slowly.
+However, when the reaction is carried out in methanol, both CB and UCB are soluble and react with the reagent, providing the total bilirubin value.
+The indirect-reacting bilirubin, which corresponds to the UCB, is obtained by subtracting the direct-reacting bilirubin from the total bilirubin.
+Dopamine and NE are synthesized in the brain and function as neurotransmitters.
+Parkinson disease, a neurodegenerative movement disorder, is due to insufficient dopamine production as a result of the idiopathic loss of dopamine-producing cells in the brain.
+Administration of L-DOPA (levodopa) is the most common treatment, because dopamine cannot cross the blood–brain barrier.
+3.
+Degradation: The catecholamines are inactivated by oxidative deamination catalyzed by monoamine oxidase (MAO) and by Omethylation catalyzed by catechol-O-methyltransferase (COMT) using SAM as the methyl donor (Fig.
+21.16).
+The reactions can occur in either order.
+The aldehyde products of the MAO reaction are oxidized to the corresponding acids.
+The products of these reactions are excreted in the urine as vanillylmandelic acid (VMA) from epinephrine and NE and homovanillic acid (HVA) from dopamine.
+In the neuron, this enzyme oxidatively deaminates and inactivates any excess neurotransmitter molecules (NE, dopamine, or serotonin) that may leak out of synaptic vesicles when the neuron is at rest.
+MAO inhibitors (MAOI) may irreversibly or reversibly inactivate the enzyme, permitting neurotransmitter molecules to escape degradation and, therefore, both to accumulate within the presynaptic neuron and to leak into the synaptic space.
+This causes activation of NE and serotonin receptors and may be responsible for the antidepressant action of MAOI.
+[Note: The interaction of MAOI with tyraminecontaining foods is discussed on p.
+373.]
+
+B.
+Histamine
+
+Histamine is a chemical messenger that mediates a wide range of cellular responses, including allergic and inflammatory reactions and gastric acid secretion.
+A powerful vasodilator, histamine is formed by decarboxylation of histidine in a reaction requiring PLP (Fig.
+21.17).
+It is secreted by mast cells as a result of allergic reactions or trauma.
+Histamine has no clinical applications, but agents that interfere with the action of histamine have important therapeutic applications.
+C.
+Serotonin
+
+Serotonin, also called 5-hydroxytryptamine (5-HT), is synthesized and/or stored at several sites in the body (Fig.
+21.18).
+The largest amount by far is found in the intestinal mucosa.
+Smaller amounts occur in the CNS, where it functions as a neurotransmitter, and in platelets (see online Chapter 35).
+Serotonin is synthesized from tryptophan, which is hydroxylated in a BH4 requiring reaction analogous to that catalyzed by phenylalanine hydroxylase.
+The product, 5-hydroxytryptophan, is decarboxylated to 5HT.
+Enzymic defects early in the pathway cause abdominal pain and neuropsychiatric symptoms, whereas later defects cause photosensitivity.
+[Note: Salvage is particularly important in the brain.] 1.
+purine base salvage to nucleotides: Two enzymes are involved: adenine phosphoribosyltransferase (APRT) and X-linked hypoxanthine– guanine phosphoribosyltransferase (HGPRT).
+Both use PRPP as the source of the ribose 5-phosphate group (Fig.
+22.10).
+The release of pyrophosphate and its subsequent hydrolysis by pyrophosphatase makes these reactions irreversible.
+[Note: Adenosine is the only purine nucleoside to be salvaged.
+It is phosphorylated to AMP by adenosine kinase.] deficiencies of HGPRT are known.
+As the amount of functional enzyme increases, the severity of the symptoms decreases.] IMP, GMP, and AMP = inosine, guanosine, and adenosine monophosphates; PRPP = 5-phosphoribosyl1-pyrophosphate; PPi = pyrophosphate.
+2.
+Lesch-Nyhan syndrome: This is a rare, X-linked recessive disorder associated with a virtually complete deficiency of HGPRT.
+The deficiency results in an inability to salvage hypoxanthine or guanine, from which excessive amounts of uric acid, the end product of purine degradation, are then produced (see p.
+298).
+In addition, the lack of this salvage pathway causes increased PRPP levels and decreased IMP and GMP levels.
+As a result, GPAT (the regulated step in purine synthesis) has excess substrate and decreased inhibitors available, and de novo purine synthesis is increased.
+The combination of decreased purine reutilization and increased purine synthesis results in increased degradation of purines and the production of large amounts of uric acid, making HGPRT deficiency an inherited cause of hyperuricemia.
+OVERVIEW
+
+Four major tissues play a dominant role in fuel metabolism: liver, adipose, muscle, and brain.
+These tissues contain unique sets of enzymes, such that each tissue is specialized for the storage, use, or generation of specific fuels.
+These tissues do not function in isolation but rather form part of a network in which one tissue may provide substrates to another or process compounds produced by other tissues.
+HYPOGLYCEMIA
+
+Hypoglycemia is characterized by 1) central nervous system (CNS) symptoms, including confusion, aberrant behavior, or coma; 2) a simultaneous blood glucose level ≤50 mg/dl; and 3) symptoms being resolved within minutes following glucose administration (Fig.
+23.13).
+Transient hypoglycemia can cause cerebral dysfunction, whereas severe, prolonged hypoglycemia causes brain damage.
+Therefore, it is not surprising that the body has multiple overlapping mechanisms to prevent or correct hypoglycemia.
+Adrenergic (neurogenic, autonomic) symptoms, such as anxiety, palpitation, tremor, and sweating, are mediated by catecholamine release (primarily epinephrine) regulated by the hypothalamus in response to hypoglycemia.
+The second category of hypoglycemic symptoms is neuroglycopenic.
+The impaired delivery of glucose to the brain (neuroglycopenia) results in impairment of brain function, causing headache, confusion, slurred speech, seizures, coma, and death.
+Neuroglycopenic symptoms often result from a gradual decline in blood glucose, often to levels <50 mg/dl.
+The slow decline in glucose deprives the CNS of fuel but fails to trigger an adequate adrenergic response.
+B.
+Fasting hypoglycemia, which tends to produce neuroglycopenic symptoms, may result from a reduction in the rate of glucose production by hepatic glycogenolysis or gluconeogenesis.
+Hypoglycemia is characterized by low blood glucose accompanied by adrenergic and neuroglycopenic symptoms that are rapidly resolved by the administration of glucose.
+Brain
+
+C.
+A patient is diagnosed with an insulinoma, a rare neuroendocrine tumor, the cells of which are derived primarily from pancreatic β cells.
+During this absorptive period, virtually all tissues use glucose as a fuel, and the metabolic response of the body is dominated by alterations in the metabolism of liver, adipose tissue, skeletal muscle, and brain.
+In this chapter, an “organ map” is introduced that traces the movement of metabolites between tissues.
+The goal is to create an expanded and clinically useful vision of whole-body metabolism.
+II.
+REGULATORY MECHANISMS
+
+The flow of intermediates through metabolic pathways is controlled by four mechanisms: 1) the availability of substrates, 2) allosteric regulation of enzymes, 3) covalent modification of enzymes, and 4) induction-repression of enzyme synthesis, primarily through regulation of transcription.
+Although this scheme may at first seem redundant, each mechanism operates on a different timescale (Fig.
+24.1) and allows the body to adapt to a wide variety of physiologic situations.
+In the absorptive state, these regulatory mechanisms insure that available nutrients are captured as glycogen, TAG, and protein.
+A.
+Allosteric effectors
+
+Allosteric changes usually involve rate-determining reactions.
+BRAIN
+
+Although contributing only 2% of the adult weight, the brain accounts for a consistent 20% of the basal O2 consumption of the body at rest.
+Because the brain is vital to the proper functioning of all organs of the body, special priority is given to its fuel needs.
+To provide energy, substrates must be able to cross the endothelial cells that line the blood vessels in the brain (the blood–brain barrier [BBB]).
+In the fed state, the brain exclusively uses glucose as a fuel (GLUT-1 of the BBB is insulin independent), completely oxidizing ~140 g/day to carbon dioxide and water.
+Because the brain contains no significant stores of glycogen, it is completely dependent on the availability of blood glucose (Fig.
+24.8, ).
+[Note: If blood glucose levels fall to <50 mg/dl (normal fasted blood glucose is 70–99 mg/dl), cerebral function is impaired (see p.
+315).] The brain also lacks significant stores of TAG, and the FA circulating in the blood make little contribution to energy production for reasons that are unclear.
+The intertissue exchanges characteristic of the absorptive period are summarized in Figure 24.9.
+VII.
+OVERVIEW OF THE FASTED STATE
+
+Fasting begins if no food is ingested after the absorptive period.
+It may result from an inability to obtain food, the desire to lose weight rapidly, or clinical situations in which an individual cannot eat (for example, because of trauma, surgery, cancer, or burns).
+This sets into motion an exchange of substrates among the liver, adipose tissue, skeletal muscle, and brain that is guided by two priorities: 1) the need to maintain adequate plasma levels of glucose to sustain energy metabolism in the brain, red blood cells, and other glucose-requiring tissues and 2) the need to mobilize FA from TAG in WAT for the synthesis and release of ketone bodies by the liver to supply energy to other tissues and spare body protein.
+Carbohydrate metabolism
+
+The liver first uses glycogen degradation and then gluconeogenesis to maintain blood glucose levels to sustain energy metabolism of the brain and other glucose-requiring tissues in the fasted state.
+[Note: Ketogenesis releases CoA, insuring its availability for continued FA oxidation.] The availability of circulating water-soluble ketone bodies is important in fasting because they can be used for fuel by most tissues, including the brain, once their blood level is high enough.
+In prolonged fasting, muscle decreases its use of ketone bodies (thus sparing them for the brain) and oxidizes FA almost exclusively.
+In the second week of fasting, the rate of muscle proteolysis decreases, paralleling a decline in the need for glucose as a fuel for the brain, which has begun using ketone bodies as a source of energy.
+XI.
+BRAIN IN FASTING
+
+During the early days of fasting, the brain continues to use only glucose as a fuel (Fig.
+24.16, ).
+24.12) reach significantly elevated levels and replace glucose as the primary fuel for the brain (see Figs.
+24.16, and 24.17).
+In the fed state, the brain uses glucose exclusively as a fuel.
+This sets into motion an exchange of substrates among the liver, adipose tissue, skeletal muscle, and brain that is guided by two priorities: 1) the need to maintain adequate plasma levels of glucose to sustain energy metabolism of the brain and other glucose-requiring tissues and 2) the need to mobilize fatty acids (FA) from adipose tissue and release ketone bodies from liver to supply energy to other tissues.
+The brain can use both glucose and ketone bodies as fuels.
+For a 70-kg man, in which one of the periods listed below do ketone bodies supply the major portion of the caloric needs of brain?
+A.
+Absorptive period
+
+B.
+Overnight fast
+
+C.
+Three-day fast
+
+D.
+Four-week fast
+
+E.
+Five-month fast
+
+Correct answer = D.
+Ketone bodies, made from the acetyl coenzyme A product of fatty acid oxidation, increase in the blood in fasting but must reach a critical level to cross the blood–brain barrier.
+Typically, this occurs in the second to third week of a fast.
+Fat stores in a 70-kg (~154-lb) man would not be able to supply his energy needs for 5 months.
+24.5.
+The diagram below shows inputs to and outputs from pyruvate, a central molecule in energy metabolism.
+Which letter on the diagram represents a reaction that requires biotin and is activated by acetyl coenzyme A?
+Correct answer = C.
+Pyruvate carboxylase, a mitochondrial enzyme of gluconeogenesis, requires biotin (and ATP) and is allosterically activated by acetyl coenzyme A from fatty acid oxidation.
+None of the other choices meets these criteria.
+A = pyruvate kinase; B = pyruvate dehydrogenase complex; D = aspartate aminotransferase; E = alanine aminotransferase; F = lactate dehydrogenase.
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+Nonetheless, patients on intensive therapy show a ≥50% reduction in the long-term microvascular complications of diabetes (that is, retinopathy, nephropathy, and neuropathy) compared with patients receiving standard care.
+However, as the disease progresses, T1D patients show diabetic autonomic neuropathy and impaired ability to secrete epinephrine in response to hypoglycemia.
+The combined deficiency of glucagon and epinephrine secretion creates a symptom-free condition sometimes called “hypoglycemia unawareness.” Thus, patients with long-standing T1D are particularly vulnerable to hypoglycemia.
+Hypoglycemia can also be caused by strenuous exercise.
+Contraindications for tight control: Children are not put on a program of tight control of blood glucose before age 8 years because of the risk that episodes of hypoglycemia may adversely affect brain development.
+The long-standing elevation of blood glucose is associated with the chronic vascular complications of diabetes including cardiovascular disease (CVD) and stroke (macrovascular complications) as well as retinopathy, nephropathy, and neuropathy (microvascular).
+The long-standing elevation of blood glucose is associated with the chronic complications of diabetes including cardiovascular disease and stroke (macrovascular) as well as retinopathy, nephropathy, and neuropathy (microvascular).
+Choose the ONE best answer.
+5.1.
+Three patients being evaluated for gestational diabetes are given an oral glucose tolerance test.
+Based on the data shown below, which patient is prediabetic?
+A.
+Patient #1 B.
+Patient #2 C.
+Patient #3
+
+D.
+None
+
+Correct answer = B.
+However, the mechanism underlying this imbalance involves a complex interaction of biochemical, neurologic, environmental, and psychologic factors.
+It acts on the brain to regulate food intake and energy expenditure.
+When we consume more calories than we need, body fat increases, and leptin production by adipocytes increases.
+The body adapts by increasing energy use (increasing activity) and decreasing appetite (an anorexigenic effect).
+When body fat decreases, the opposite effects occur.
+Unfortunately, most obese individuals are leptin resistant, and the leptin system may be better at preventing weight loss than preventing weight gain.
+[Note: Leptin’s effects are mediated through binding to receptors in the arcuate nucleus of the hypothalamus.] 2.
+Like leptin, insulin acts on hypothalamic neurons to dampen appetite.
+Within the hypothalamus, neuropeptides (such as orexigenic neuropeptide Y [NPY] and anorexigenic α-melanocyte–stimulating hormone [α-MSH]) and neurotransmitters (such as anorexigenic serotonin and dopamine) are important in regulating hunger and satiety.
+Long-term and short-term signals interact, insofar as leptin increases secretion of α-MSH and decreases secretion of NPY.
+Thus, there are many complex regulatory loops that control the size and number of meals in relationship to the status of body fat stores.
+[Note: α-MSH, a cleavage product of proopiomelanocortin, binds to the melanocortin-4 receptor (MC4R).
+These diverse signals prompt release of hypothalamic peptides (such as neuropeptide Y and α-melanocyte– stimulating hormone) and activate outgoing, efferent neural signals.
+Obesity is correlated with an increased risk of death and is also a risk factor for a number of chronic conditions.
+Weight reduction is achieved best with negative energy balance, that is, by decreasing caloric intake and increasing physical activity.
+Virtually all diets that limit particular groups of foods or macronutrients lead to short-term weight loss.
+Long-term maintenance of weight loss is difficult to achieve.
+Modest reduction in food intake occurs with pharmacologic treatment.
+Surgical procedures, such as gastric bypass, designed to limit food intake are an option for the severely obese patient who has not responded to other treatments.
+Choose the ONE best answer.
+For Questions 26.1 and 26.2, use the following scenario.
+[Note: DHA is included in infant formulas to promote brain development.] Linoleic and α-linolenic acids are essential fatty acids (EFA) required for membrane fluidity and synthesis of eicosanoids (see p.
+213).
+The RDA for carbohydrate is set at 130 g/day for adults and children, based on the amount of glucose used by carbohydrate-dependent tissues, such as the brain and erythrocytes.
+However, this level of intake is usually exceeded.
+Adults should consume 45%–65% of their total calories from carbohydrates.
+It is now recommended that added sugars represent no more than 10% of total energy intake because of concerns that they may displace nutrient-rich foods from the diet.
+[Note: Added sugars are associated with increased body weight and type 2 diabetes.]
+
+D.
+Simple sugars and disease
+
+There is no direct evidence that the consumption of simple sugars naturally present in food is harmful.
+Contrary to folklore, diets high in sucrose do not lead to diabetes or hypoglycemia.
+Also contrary to popular belief, carbohydrates are not inherently fattening.
+They yield 4 kcal/g (the same as protein and less than one half that of fat; see Fig.
+27.5) and result in fat synthesis only when consumed in excess of the body’s energy needs.
+However, there is an association between sucrose consumption and dental caries, particularly in the absence of fluoride treatment (see p.
+405).
+VII.
+DIETARY PROTEIN
+
+The AMDR for protein is 10%–35%.
+Dietary protein provides the essential amino acids (see Fig.
+20.2, p.
+262).
+Nine of the 20 amino acids needed for the synthesis of body proteins are essential (that is, they cannot be synthesized in humans).
+A.
+Protein quality
+
+The quality of a dietary protein is a measure of its ability to provide the essential amino acids (EAA) required for tissue maintenance.
+Most government agencies have adopted the Protein Digestibility–Corrected Amino Acid Score (PDCAAS) as the standard by which to evaluate protein quality.
+PDCAAS is based on the profile of EAA after correcting for the digestibility of the protein.
+The highest possible score under these guidelines is 1.00.
+This amino acid score provides a method to balance intakes of poorer-quality proteins with high-quality dietary proteins.
+1.
+Proteins from animal sources: Proteins from animal sources (meat, poultry, milk, and fish) have a high quality because they contain all the EAA in proportions similar to those required for synthesis of human tissue proteins (Fig.
+27.19), and they are more readily digested.
+[Note: Gelatin prepared from animal collagen is an exception.
+It has a low biologic value as a result of deficiencies in several EAA.] 2.
+Proteins from plant sources: Plant proteins have a lower quality than do animal proteins.
+However, proteins from different plant sources may be combined in such a way that the result is equivalent in nutritional value to animal protein.
+When the intake of carbohydrates is low, amino acids are deaminated to provide carbon skeletons for the synthesis of glucose that is needed as a fuel by the central nervous system.
+If carbohydrate intake is <130 g/day, substantial amounts of protein are metabolized to provide precursors for gluconeogenesis.
+Therefore, carbohydrate is considered to be “protein-sparing,” because it allows amino acids to be used for repair and maintenance of tissue protein rather than for gluconeogenesis.
+D.
+When cobalamin is deficient, unusual (branched) FA accumulate and become incorporated into cell membranes, including those of the central nervous system (CNS).
+This may account for some of the neurologic manifestations of vitamin B12 deficiency.
+[Note: Folic acid (as N5-methyl THF) is also required in the remethylation of
+
+Hcy.
+Therefore, deficiency of B12 or folate results in elevated Hcy levels.]
+
+A.
+Structure and coenzyme forms
+
+Cobalamin contains a corrin ring system that resembles the porphyrin ring of heme (see p.
+279), but differs in that two of the pyrrole rings are linked directly rather than through a methene bridge.
+Cobalt (see p.
+407) is held in the center of the corrin ring by four coordination bonds with the nitrogens of the pyrrole groups.
+The remaining coordination bonds of the cobalt are with the nitrogen of 5,6-dimethylbenzimidazole and with cyanide in commercial preparations of the vitamin in the form of cyanocobalamin (Fig.
+28.6).
+The physiologic coenzyme forms of cobalamin are 5′deoxyadenosylcobalamin and methylcobalamin, in which cyanide is replaced with 5′-deoxyadenosine or a methyl group, respectively (see Fig.
+28.6).
+B.
+Distribution
+
+Vitamin B12 is synthesized only by microorganisms, and it is not present in plants.
+Animals obtain the vitamin preformed from their intestinal microbiota (see p.
+371) or by eating foods derived from other animals.
+[Note: Patients who have had a partial or total gastrectomy become IF deficient and, therefore, B12 deficient.] Individuals with cobalamin deficiency are usually anemic (folate recycling is impaired), and they show neuropsychiatric symptoms as the disease develops.
+The CNS effects are irreversible.
+Pernicious anemia requires lifelong treatment with either high-dose oral B12 or intramuscular injection of cyanocobalamin.
+[Note: Supplementation works even in the absence of IF because ~1% of B12 uptake is by IF-independent diffusion.]
+
+Folic acid supplementation can partially reverse the hematologic abnormalities of B12 deficiency and, therefore, can mask a cobalamin deficiency.
+Thus, to prevent the later CNS effects of B12 deficiency, therapy for megaloblastic anemia is initiated with both vitamin B12 and folic acid until the cause of the anemia can be determined.
+IV.
+ASCORBIC ACID (VITAMIN C)
+
+The active form of vitamin C is ascorbic acid (Fig.
+28.8).
+Its main function is as a reducing agent.
+Vitamin C is a coenzyme in hydroxylation reactions (for example, hydroxylation of prolyl and lysyl residues in collagen; see p.
+47), where its role is to keep the iron (Fe) of hydroxylases in the reduced, ferrous (Fe+2) form.
+Thus, vitamin C is required for the maintenance of normal connective tissue as well as for wound healing.
+Vitamin C also facilitates the absorption of dietary nonheme iron from the intestine by reduction of the ferric form (Fe+3) to Fe+2 (see p.
+403).
+A.
+Neurologic symptoms (sensory neuropathy) occur at intakes above 500 mg/day, an amount nearly 400 times the recommended dietary allowance (RDA) and over 5 times the tolerable upper limit (UL).
+(See Chapter 27 for a discussion of RDA and UL.) Substantial improvement, but not complete recovery, occurs when the vitamin is discontinued.
+VI.
+THIAMINE (VITAMIN B1)
+
+Thiamine pyrophosphate (TPP) is the biologically active form of the vitamin, formed by the transfer of a pyrophosphate group from ATP to thiamine (Fig.
+28.11).
+TPP serves as a coenzyme in the formation or degradation of α-ketols by transketolase (Fig.
+28.12A) and in the oxidative decarboxylation of α-keto acids (Fig.
+28.12B).
+A.
+Clinical indications for thiamine
+
+The oxidative decarboxylation of pyruvate and α-ketoglutarate, which plays a key role in energy metabolism of most cells, is particularly important in tissues of the CNS.
+In thiamine deficiency, the activity of these two dehydrogenase-catalyzed reactions is decreased, resulting in decreased production of ATP and, therefore, impaired cellular function.
+Adult beriberi is classified as dry (characterized by peripheral neuropathy, especially in the legs) or wet (characterized by edema because of dilated cardiomyopathy).
+2.
+Wernicke-Korsakoff syndrome: In the United States, thiamine deficiency, which is seen primarily in association with chronic alcoholism, is due to dietary insufficiency or impaired intestinal absorption of the vitamin.
+This process activates the G protein transducin, triggering a nerve impulse that is transmitted by the optic nerve to the brain.
+Early signs of chronic hypervitaminosis A are reflected in the skin, which becomes dry and pruritic (because of decreased keratin synthesis); in the liver, which becomes enlarged and can become cirrhotic; and in the CNS, where a rise in intracranial pressure may mimic the symptoms of a brain tumor.
+For example, they maintain water balance, osmotic equilibrium, acid–base balance (pH), and the electrical gradients across cell membranes (membrane potential) that are essential for the functioning of neurons and myocytes.
+[Note: These processes are discussed in Lippincott’s Illustrated Reviews: Physiology.] 1.
+Sodium and chloride: Na+ and Cl− are primarily extracellular electrolytes.
+They are readily absorbed from foods containing salt (NaCl), much of which comes from processed foods.
+Ingestion of Na+ stimulates thirst centers in the brain and secretion of antidiuretic hormone from the pituitary, leading to water retention.
+Hyper-and hyponatremia: Hypernatremia, typically caused by excess water loss, and hyponatremia, typically caused by decreased ability to excrete water, can result in severe brain damage.
+Progressive neurologic degeneration and connective tissue disorders are seen, as are changes to hair.
+Parenteral administration of Cu has been used as a treatment with varying success.
+[Note: The mildest form of Menkes syndrome is called occipital horn syndrome.] 2.
+Cu accumulates in the liver; leaks into the blood; and is deposited in the brain, eyes, kidneys, and skin.
+Hepatic dysfunction and neurologic and psychiatric symptoms are seen.
+In target tissues (for example, the liver and developing brain), T4 is converted to T3 (the more active form) by Se-containing deiodinases.
+Cutaneous and neurologic effects may also be seen (UL = 400 µg in adults).
+C.
+Molybdenum
+
+Mo functions as a cofactor for a small number of mammalian oxidases (Fig.
+29.17).
+Legumes are important dietary sources.
+No dietary deficiency syndromes are known.
+Mo has low toxicity in humans (UL = 2 mg/day in adults).
+Cobalt (Co), an ultratrace mineral, is a component of vitamin B12 (cobalamin, see p.
+379), which is required as methylcobalamin in the remethylation of homocysteine to methionine (see p.
+264) or adenosylcobalamin in the isomerization of methylmalonyl coenzyme A (CoA) to succinyl CoA (see p.
+194).
+No Recommended Dietary Allowance or Daily Reference Intake (see p.
+358) has been established for Co.
+V.
+CHAPTER SUMMARY
+
+The minerals are summarized in Figure 29.18 on p.
+408.
+For Questions 29.1–29.7, match the mineral to the most appropriate description.
+A.
+Calcium
+
+B.
+Chloride
+
+C.
+Copper
+
+D.
+Iodine
+
+E.
+Iron
+
+F.
+Magnesium
+
+G.
+Manganese
+
+H.
+Molybdenum
+
+I.
+Phosphorus
+
+J.
+Potassium
+
+K.
+Selenium
+
+L.
+Sodium
+
+M.
+Zinc 9.1.
+Elevated levels of which mineral may result in hypertension in certain populations?
+9.2.
+Which mineral is the major extracellular anion?
+9.3.
+A decrease of which mineral is seen in refeeding syndrome and with overuse of aluminum-containing antacids?
+9.4.
+Some copper leaks into the blood and is deposited in the brain, eyes, kidney, and skin.
+This results in liver and kidney damage, neurologic effects, and corneal changes caused by the excess copper.
+Administration of the metal chelator penicillamine is the treatment.
+For example, expansion of the CAG codon in exon 1 of the gene for huntingtin protein leads to the insertion of many extra glutamine residues in the protein, causing the neurodegenerative disorder Huntington disease (Fig.
+32.4).
+The additional glutamines result in an abnormally long protein that is cleaved, producing toxic fragments that aggregate in neurons.
+If the trinucleotide repeat expansion occurs in an untranslated region (UTR) of a gene, the result can be a decrease in the amount of protein produced, as seen in fragile X syndrome and myotonic dystrophy.
+Over 20 triplet expansion diseases are known.
+[Note: In fragile X syndrome, the most common cause of intellectual disability in males, the expansion results in gene silencing through DNA hypermethylation (see p.
+476).] b.
+Splice site mutations: Mutations at splice sites (see p.
+443) can alter the way in which introns are removed from pre-mRNA molecules, producing aberrant proteins.
+Early diagnosis and treatment are essential in preventing severe neurologic damage in affected individuals.]
+
+VII.
+POLYMERASE CHAIN REACTION
+
+PCR is an in vitro method for amplifying a selected DNA sequence that does not rely on the biologic (in vivo) cloning method described on p.
+483.
+PCR permits the synthesis of millions of copies of a specific nucleotide sequence in a few hours.
+It can amplify the sequence, even when the targeted sequence makes up less than one part in a million of the total initial sample.
+The method can be used to amplify DNA sequences from any source, including viral, bacterial, plant, or animal.
+The steps in PCR are summarized in Figures 34.20 and 34.21.
+A.
+Procedure
+
+PCR uses DNA pol to repetitively amplify targeted portions of genomic or cDNA.
+Each cycle of amplification doubles the amount of DNA in the sample, leading to an exponential increase (2n, where n = cycle number) in DNA with repeated cycles of amplification.
+The amplified DNA products can then be separated by gel electrophoresis, detected by Southern blotting and hybridization, and sequenced.
+1.
+Constructing primer: It is not necessary to know the nucleotide sequence of the target DNA in the PCR method.
+However, it is necessary to know the nucleotide sequence of short segments on each side of the target DNA.
+These stretches, called flanking sequences, bracket the DNA sequence of interest.
+The nucleotide sequences of the flanking regions are used to construct two, single-stranded oligonucleotides, usually 20– 35 nucleotides long, which are complementary to the respective flanking sequences.
+The 3′-hydroxyl end of each oligonucleotide points toward the target sequence (see Fig.
+34.20).
+These synthetic oligonucleotides function as primers in PCR.
+2.
+Denaturing DNA: The target DNA to be amplified is heated to ~95°C to separate the dsDNA into single strands.
+3.
+Annealing primers: The separated strands are cooled to ~50°C and the two primers (one for each strand) anneal to a complementary sequence on the ssDNA.
+4.
+Extending primers: DNA pol and dNTP (in excess) are added to the mixture (~72°C) to initiate the synthesis of two new strands complementary to the original DNA strands.
+DNA pol adds nucleotides to the 3′-hydroxyl end of the primer, and strand growth extends in the 5′→3′ direction across the target DNA, making complementary copies of the target.
+[Note: PCR products can be several thousand base pairs long.] At the completion of one cycle of replication, the reaction mixture is heated again to separate the strands (of which there are now four).
+Each strand binds a complementary primer, and the step of primer extension is repeated.
+By using a heat-stable DNA pol (for example, Taq from the bacterium Thermus aquaticus that normally lives at high temperatures), the polymerase is not denatured and, therefore, does not have to be added at each successive cycle.
+However, Taq lacks proofreading activity.
+Typically, 20–30 cycles are run during this process, amplifying the DNA by a million-fold (220) to a billion-fold (230).
+[Note: Each extension product includes a sequence at its 5′-end that is complementary to the primer (see Fig.
+34.20).
+Thus, each newly synthesized strand can act as a template for the successive cycles (see Fig.
+34.21).
+This leads to an exponential increase in the amount of target DNA with each cycle, hence, the name “polymerase chain reaction.”] Probes can be made during PCR by adding labeled nucleotides to the last few cycles.
+B.
+Advantages
+
+The major advantages of PCR over biologic cloning as a mechanism for amplifying a specific DNA sequence are sensitivity and speed.
+DNA sequences present in only trace amounts can be amplified to become the predominant sequence.
+PCR is so sensitive that DNA sequences present in an individual cell can be amplified and studied.
+Isolating and amplifying a specific DNA sequence by PCR is faster and less technically difficult than traditional cloning methods using recombinant DNA techniques.
+C.
+Current guidelines for the treatment of patients with acute ischemic stroke (a stroke caused by a blood clot obstructing a vessel that supplies blood to the brain) include the recommendation that tissue plasminogen activator (TPA) be used shortly after the onset of symptoms.
+The basis of the recommendation for TPA is that it activates:
+
+A.
+antithrombin III.
+B.
+the activated protein C complex.
+C.
+the receptor for von Willebrand factor.
+D.
+the serine protease that degrades fibrin.
+E.
+thrombomodulin.
+Correct answer = D.
+TPA converts plasminogen to plasmin.
+Long-Term Treatment: Diabetes increases the risk for macrovascular complications (such as coronary artery disease and stroke) and microvascular complications (such as retinopathy, nephropathy, and neuropathy).
+Ongoing monitoring for these complications will be continued.
+Prognosis: Diabetes is the seventh leading cause of death by disease in the United States.
+Individuals with diabetes have a reduced life expectancy relative to those without diabetes.
+The FA produced by lipolysis are taken up by the brain and oxidized for energy.
+TQ1.
+Thiamine (vitamin B1) deficiency is common and can have serious consequences such as Wernicke-Korsakoff syndrome with its neurologic effects.
+Thiamine pyrophosphate (TPP), the coenzyme form, is required for the dehydrogenase-mediated oxidation of α-keto acids (such as pyruvate) as well as the transfer of two-carbon ketol groups by transketolase in the reversible sugar interconversions in the pentose phosphate pathway.
+Alcohol is known to modulate the levels of serotonin in the central nervous system, where the monoamine functions as a neurotransmitter.
+Which of the following statements about serotonin is correct?
+Serotonin is:
+
+A.
+associated with anxiety and depression.
+B.
+degraded via methylation by monoamine oxidase, which also degrades the catecholamines.
+C.
+Neuroglycopenia (impaired delivery of glucose to the brain) results in impairment of brain function that can lead to seizures, coma, and death.
+Neuroglycopenic symptoms develop if the hyperglycemia persists.
+TQ2.Detergents are amphipathic molecules (that is, they have both hydrophilic [polar] and hydrophobic [nonpolar] regions).
+Detergents solubilize membranes, thereby disrupting membrane structure.
+If the problem were the translocase needed to move the glucose 6-phosphate substrate into the ER, rather than the phosphatase, disruption of the ER membrane would allow the substrate access to the phosphatase.
+FA are not readily catabolized for energy by the brain.
+However, folate has no effect on the neurologic damage caused by B12 deficiency.
+Over time, then, the neurologic effects can become severe and irreversible.
+Thus, folate can mask a deficiency of B12 and prevent treatment until the neuropathy is apparent.
+III.
+NE functions as a neurotransmitter and a hormone.
+B.
+They are initiated by autophosphorylation of select tyrosine residues in their receptors.
+C.
+Case 9: Elevated Ammonia
+
+Patient Presentation: RL is a 40-hour-old male with signs of cerebral edema.
+He also displayed tachypneic (rapid) breathing and neurologic posturing.
+At age 38 hours, he had a seizure.
+The degree of neurologic impairment is related to the degree and extent of the hyperammonemia.
+Case-Related Questions: Choose the ONE best answer.
+Q1.
+Based on the findings, which enzyme of the urea cycle is most likely to be deficient in this patient?
+A.
+Arginase
+
+B.
+Argininosuccinate lyase
+
+C.
+Argininosuccinate synthetase
+
+D.
+Carbamoyl phosphate synthetase I
+
+E.
+Ornithine transcarbamoylase Q2.
+Why is Arg supplementation helpful in this case?
+Q3.
+In individuals with partial (milder) deficiency of urea cycle enzymes, the level of which one of the following would be expected to be decreased during periods of physiologic stress?
+A.
+Alanine
+
+B.
+Ammonia
+
+C.
+Glutamine
+
+D.
+NE released from the sympathetic nervous system functions as a neurotransmitter that acts on postsynaptic neurons and causes, for example, increased heart rate.
+Although the exact mechanisms are not completely understood, it is known that the metabolism of large amounts of NH3 to Gln (in the astrocytes of the brain) results in osmotic effects that cause the brain to swell.
+Additionally, the rise in Gln decreases the availability of glutamate, an excitatory neurotransmitter.]
+
+Case 10: Swollen, Painful Calf with Deep Venous Thrombosis
+
+Answer = D.
+Thrombin, a serine protease, is activated by the prothrombinase complex of factor (F)Xa + FVa.
+Once formed, activated thrombin (FIIa) proteolytically activates components of the extrinsic (FVII) and intrinsic (FXI, FVIII) pathways, generating FXa.
+Thrombin can also activate FV, FI, and FXIII of the common pathway (see figure below).
+Hemophilia A is caused by a deficiency in FVIII.
+FIX deficiency results in hemophilia B.

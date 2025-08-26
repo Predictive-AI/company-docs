@@ -1,0 +1,241 @@
+Because lactose (milk sugar) is made by lactating (milk-producing) mammary glands, milk and other dairy products are the dietary sources of lactose.
+Lactose is synthesized in the Golgi by lactose synthase (UDP-galactose:glucose galactosyltransferase), which transfers galactose from UDP-galactose to glucose, releasing UDP (Fig.
+12.7).
+This enzyme is composed of two proteins, A and B.
+Protein A is a β-D-galactosyltransferase and is found in a number of body tissues.
+In tissues other than the lactating mammary gland, this enzyme transfers galactose from UDP-galactose to N-acetyl-D-glucosamine, forming the same β(1→4) linkage found in lactose, and producing N-acetyllactosamine, a component of the structurally important N-linked glycoproteins (see p.
+167).
+In contrast, protein B is found only in lactating mammary glands.
+Lactose is synthesized by lactose synthase from UDP-galactose and glucose in the lactating mammary gland.
+The enzyme has two subunits, protein A (which is a galactosyltransferase found in most cells where it synthesizes N-acetyllactosamine) and protein B (α-lactalbumin, which is found only in lactating mammary glands, and whose synthesis is stimulated by the peptide hormone prolactin).
+When both subunits are present, the transferase produces lactose.
+Choose the ONE best answer.
+2.1.
+A nursing female with classic galactosemia is on a galactose-free diet.
+She is able to produce lactose in breast milk because:
+
+A.
+galactose can be produced from fructose by isomerization.
+B.
+galactose can be produced from a glucose metabolite by epimerization.
+C.
+hexokinase can efficiently phosphorylate galactose to galactose 1phosphate.
+D.
+the enzyme affected in galactosemia is activated by a hormone produced in the mammary gland.
+Correct answer = B.
+Uridine diphosphate (UDP)-glucose is converted to UDPgalactose by UDP-hexose 4-epimerase, thereby providing the appropriate form of galactose for lactose synthesis.
+Isomerization of fructose to galactose does not occur in the human body.
+Galactose is not converted to galactose 1phosphate by hexokinase.
+A galactose-free diet provides no galactose.
+Galactosemia is the result of an enzyme (galactose 1-phosphate uridylyltransferase) deficiency.
+2.2.
+A 5-month-old boy is brought to his physician because of vomiting, night sweats, and tremors.
+History revealed that these symptoms began after fruit juices were introduced to his diet as he was being weaned off breast milk.
+The physical examination was remarkable for hepatomegaly.
+Tests on the baby’s urine were positive for reducing sugar but negative for glucose.
+The infant most likely suffers from a deficiency of:
+
+A.
+aldolase B.
+B.
+fructokinase.
+C.
+galactokinase.
+D.
+β-galactosidase.
+Correct answer = A.
+The symptoms suggest hereditary fructose intolerance, a deficiency in aldolase B.
+Lactose synthesis is essential in the production of milk by mammary glands.
+In lactose synthesis:
+
+A.
+galactose from galactose 1-phosphate is transferred to glucose by galactosyltransferase (protein A), generating lactose.
+B.
+protein A is used exclusively in lactose synthesis.
+C.
+α-lactalbumin (protein B) regulates the specificity of protein A by decreasing its affinity for glucose.
+D.
+protein B expression is stimulated by prolactin.
+Correct answer = D.
+This portion of the pathway is particularly important in the liver, lactating mammary glands, and adipose tissue for the NADPH-dependent biosynthesis of fatty acids (see p.
+NADPH is a source of reducing equivalents in reductive biosynthesis, such as the production of fatty acids in liver, adipose tissue, and the mammary gland; cholesterol in the liver; and steroid hormones in the placenta, ovaries, testes, and adrenal cortex.
+In adults, de novo fatty acid synthesis occurs primarily in the liver and lactating mammary glands and, to a lesser extent, in adipose tissue.
+This cytosolic process is endergonic (see p.
+70) and reductive.
+It incorporates carbons from acetyl coenzyme A (CoA) into the growing fatty acid chain, using ATP and reduced nicotinamide adenine dinucleotide phosphate (NADPH).
+[Note: Dietary TAG also supply fatty acids.
+See p.
+321 for a discussion of the metabolism of dietary nutrients in the well-fed state.]
+
+A.
+Cytosolic acetyl CoA production
+
+The first step in fatty acid synthesis is the transfer of acetate units from mitochondrial acetyl CoA to the cytosol.
+Mitochondrial acetyl CoA is produced by the oxidation of pyruvate (see p.
+109) and by the catabolism of certain amino acids (see p.
+266).
+However, the CoA portion of acetyl CoA cannot cross the inner mitochondrial membrane, and only the acetyl portion enters the cytosol.
+It does so as part of citrate produced by the condensation of acetyl CoA with oxaloacetate (OAA) by citrate synthase (Fig.
+16.6).
+[Note: The transport of citrate to the cytosol occurs when the mitochondrial citrate concentration is high.
+This is observed when isocitrate dehydrogenase of the tricarboxylic acid (TCA) cycle is inhibited by the presence of large amounts of ATP, causing citrate and isocitrate to accumulate (see p.
+112).
+Therefore, cytosolic citrate may be viewed as a high-energy signal.
+Because a large amount of ATP is needed for fatty acid synthesis, the increase in both ATP and citrate enhances this pathway.] In the cytosol, citrate is cleaved to OAA and acetyl CoA by ATP citrate lyase.
+B.
+Acetyl CoA carboxylation to malonyl CoA
+
+The energy for the carbon-to-carbon condensations in fatty acid synthesis is supplied by the carboxylation and then decarboxylation of acyl groups in the cytosol.
+The carboxylation of acetyl CoA to malonyl CoA is catalyzed by acetyl CoA carboxylase (ACC ) (Fig.
+16.7).
+ACC transfers carbon dioxide (CO2) from bicarbonate ( ) in an ATP-requiring reaction.
+The coenzyme is biotin (vitamin B7), which is covalently bound to a lysyl residue of the carboxylase (see Fig.
+28.16, p.
+385).
+ACC carboxylates the bound biotin, which transfers the activated carboxyl group to acetyl CoA.
+acetylCoAcarboxylase.
+diphosphate.
+1.
+Acetyl CoA carboxylase short-term regulation: This carboxylation is both the rate-limiting and the regulated step in fatty acid synthesis (see Fig.
+16.7).
+The inactive form of ACC is a protomer (complex of ≥2 polypeptides).
+The enzyme is allosterically activated by citrate, which causes protomers to polymerize, and allosterically inactivated by palmitoyl CoA (the end product of the pathway), which causes depolymerization.
+A second mechanism of short-term regulation is by reversible phosphorylation.
+Adenosine monophosphate–activated protein kinase (AMPK) phosphorylates and inactivates ACC.
+AMPK itself is activated allosterically by AMP and covalently by phosphorylation via several kinases.
+At least one of these AMPK kinases is activated by cyclic AMP (cAMP)–dependent protein kinase A (PKA).
+[Note: Shorter-length fatty acids are produced in the lactating mammary gland.] Palmitoyl thioesterase, the final catalytic activity of FAS, cleaves the thioester bond, releasing a fully saturated molecule of palmitate (16:0).
+[Note: All the carbons in palmitic acid have passed through malonyl CoA except the two donated by the original acetyl CoA (the first acyl acceptor), which are found at the methyl (ω) end of the fatty acid.
+This underscores the rate-limiting nature of the ACC reaction.]
+
+D.
+Reductant sources
+
+The synthesis of one palmitate requires 14 NADPH, a reductant (reducing agent).
+The pentose phosphate pathway (see p.
+145) is a major supplier of the NADPH.
+Two NADPH are produced for each molecule of glucose 6phosphate that enters this pathway.
+The cytosolic conversion of malate to pyruvate, in which malate is oxidized and decarboxylated by cytosolic malic enzyme (NADP+-dependent malate dehydrogenase), also produces cytosolic NADPH (and CO2), as shown in Figure 16.10.
+[Note: Malate can arise from the reduction of OAA by cytosolic NADH-dependent malate dehydrogenase (see Fig.
+16.10).
+One source of the cytosolic NADH required for this reaction is glycolysis (see p.
+101).
+OAA, in turn, can arise from citrate cleavage by ATP citrate lyase.] A summary of the interrelationship between glucose metabolism and palmitate synthesis is shown in Figure 16.11.
+tricarboxylic acid; PC = pyruvate carboxylase; PDH = pyruvate dehydrogenase.
+E.
+Further elongation
+
+Although palmitate, a 16-carbon, fully saturated LCFA (16:0), is the primary end product of FAS activity, it can be further elongated by the addition of two-carbon units to the carboxylate end primarily in the smooth endoplasmic reticulum (SER).
+Elongation requires a system of separate enzymes rather than a multifunctional enzyme.
+Malonyl CoA is the two-carbon donor, and NADPH supplies the electrons.
+Essentially all cells except mature erythrocytes can synthesize phospholipids, whereas TAG synthesis occurs essentially only in the liver, adipose tissue, lactating mammary glands, and intestinal mucosal cells.
+B.
+Phosphatidylcholine and phosphatidylethanolamine
+
+The neutral phospholipids PC and PE are the most abundant phospholipids in most eukaryotic cells.
+The primary route of their synthesis uses choline and ethanolamine obtained either from the diet or from the turnover of the body’s phospholipids.
+[Note: Postmenopausal women produce estrogen at extragonadal sites such as the breast.
+Aromatase inhibitors are used in the treatment of estrogen-responsive breast cancer in these women.]
+
+C.
+[Note: An example of an exception to this rule is that newborns can take up maternal antibodies in breast milk.] Therefore, proteins must be hydrolyzed to yield di-and tripeptides as well as individual amino acids, which can be absorbed.
+For example, the AI for young infants, for whom human milk is the recommended sole source of food for the first 6 months, is based on the estimated daily mean nutrient intake supplied by human milk for healthy, full-term infants who are exclusively breast-fed.
+4.
+Tolerable upper intake level: The highest average daily nutrient intake level that is likely to pose no risk of adverse health effects to almost all individuals in the general population is the Tolerable Upper Intake Level (UL, or TUL).
+As intake increases above the UL, the potential risk of adverse effects may increase.
+The UL is useful because of the increased availability of fortified foods and the increased use of dietary supplements.
+For some nutrients, there may be insufficient data on which to develop a UL.
+B.
+Using the dietary reference intakes
+
+Most nutrients have a set of DRI (Fig.
+27.3).
+It usually occurs in developing countries in children younger than age 1 year when breast milk is supplemented or replaced with watery gruels of native cereals that are usually deficient in both protein and calories.
+Infants: Ideal infant nutrition is based on human breast milk because it provides calories and most micronutrients in amounts appropriate for the human infant.
+Carbohydrates, protein, and fat are present in a 7:3:1 ratio.
+About 90% of the microbiota (the population of microbes) in the breast-fed infant’s intestine is represented by one type, Bifidobacterium infantis, which expresses all the enzymes needed to degrade these complex sugars.
+The sugars, in turn, act as prebiotics that support the growth of B.
+infantis, a probiotic (helpful bacteria).] Breast milk is low in vitamin D, however, and exclusively breast-fed babies require vitamin D supplementation.
+[Note: 1 µg vitamin D = 40 international units (IU).] Because breast milk is a poor source of vitamin D, supplementation is recommended for breastfed babies.
+E.
+Clinical indications for vitamin D 1.
+Deficiency
+
+Newborns have low reserves of vitamin E, but breast milk (and formulas) contain the vitamin.
+Very-low-birth-weight infants may be given supplements to prevent the hemolysis and retinopathy associated with vitamin E deficiency.
+When observed in adults, deficiency is usually associated with defective lipid absorption or transport.
+[Note: Abetalipoproteinemia, caused by a defect in the formation of chylomicrons (and VLDL), results in vitamin E deficiency (see p.
+231).]
+
+C.
+Clinical indications for vitamin E
+
+Vitamin E is not recommended for the prevention of chronic disease, such as CVD or cancer.
+Clinical trials using vitamin E supplementation have been uniformly disappointing.
+The parents report that the baby is still being breastfed and takes no supplements.
+Radiologic studies confirm the suspicion of rickets caused by vitamin D deficiency.
+Which one of the following statements concerning vitamin D is correct?
+A.
+A deficiency results in an increased secretion of calbindin.
+B.
+Note that breast milk is low in vitamin D, and the lack of supplementation increases the risk of a deficiency.
+Vitamin D deficiency results in decreased synthesis of calbindin.
+[Note: Mutations to the proteins BRCA1 or BRCA2 (breast cancer 1 or 2), which are involved in HR, increase the risk for developing breast and ovarian cancer.]
+
+VII.
+CHAPTER SUMMARY
+
+DNA is a polymer of deoxynucleoside monophosphates covalently linked by 3′→5′-phosphodiester bonds (Fig.
+30.32).
+The resulting long, unbranched chain has polarity, with both a 5′-end (free phosphate) and a 3′end (free hydroxyl).
+The sequence of nucleotides is read 5′→3′.
+DNA exists as a double-stranded molecule, in which the two chains are paired in an antiparallel manner and wind around each other, forming a double helix.
+Adenine pairs with thymine, and cytosine pairs with guanine.
+Each strand of the double helix serves as a template for constructing a complementary daughter strand (semiconservative replication).
+DNA replication occurs in the S phase of the cell cycle and begins at an origin of replication.
+As the two strands unwind and separate, synthesis occurs at two replication forks that move away from the origin in opposite directions (bidirectionally).
+Helicase unwinds the double helix.
+As the two strands of the double helix are separated, positive supercoils are produced in the region of DNA ahead of the replication fork and negative supercoils behind the fork.
+DNA topoisomerases types I and II remove supercoils.
+DNA polymerases (pols) synthesize new DNA strands only in the 5′→3′ direction.
+Therefore, one of the newly synthesized stretches of nucleotide chains must grow in the 5′→3′ direction toward the replication fork (leading strand) and one in the 5′→3′ direction away from the replication fork (lagging strand).
+DNA pols require a primer, a short stretch of RNA synthesized by primase.
+Leading-strand synthesis needs only one RNA primer (continuous synthesis), whereas the lagging strand needs many (discontinuous synthesis involving Okazaki fragments).
+In Escherichia coli (E.
+coli), DNA chain elongation is catalyzed by DNA pol III, using 5′-deoxyribonucleoside triphosphates as substrates.
+The enzyme proofreads the newly synthesized DNA, removing terminal mismatched nucleotides with its 3′→5′ exonuclease activity.
+RNA primers are removed by DNA pol I, using its 5′→3′ exonuclease activity.
+This enzyme fills the gaps with DNA, proofreading as it synthesizes.
+The final phosphodiester linkage is catalyzed by DNA ligase.
+There are at least five high-fidelity eukaryotic DNA pols.
+Pol α is a multisubunit enzyme, one subunit of which is a primase.
+Pol α 5′→3′ polymerase activity adds a short piece of DNA to the RNA primer.
+Pol ε completes DNA synthesis on the leading strand, whereas pol δ elongates each lagging strand fragment.
+Pol β is involved with DNA repair, and pol γ replicates mitochondrial DNA.
+Pols ε, δ, and γ use 3′→5′ exonuclease activity to proofread.
+Nucleoside analogs containing modified sugars can be used to block DNA chain growth.
+They are useful in anticancer and antiviral chemotherapy.
+Patients with estrogen receptor–positive (hormone responsive) breast cancer may be treated with the drug tamoxifen, which binds the estrogen nuclear receptor without activating it.
+Which of the following is the most logical outcome of tamoxifen use?
+A.
+Increased growth of estrogen receptor–positive breast cancer cells
+
+C.
+Increased production of cyclic adenosine monophosphate
+
+D.
+Tamoxifen, then, blocks the growth-promoting effects of these genes and results in growth inhibition of estrogen-dependent breast cancer cells.
+Acetylation increases transcription by relaxing the nucleosome.
+They can also be used to subclassify cancers, such as breast cancer, to optimize treatment.
+[Note: Microarrays involving proteins and the antibodies or other proteins that recognize them are being used to identify biomarkers to aid in the diagnosis, prognosis, and treatment of disease based on a patient’s protein expression profile.
+Protein (and DNA) microarrays are important tools in the development of personalized (precision) medicine in which the treatment and/or prevention strategies consider the genetic, environmental, and lifestyle variations among individuals.]
+
+B.
+Protein analysis
+
+The kinds and amounts of proteins in cells do not always directly correspond to the amounts of mRNA present.
+Some mRNA are translated more efficiently than others, and some proteins undergo posttranslational modification.
+When analyzing the abundance and interactions of a large number of proteins, automated methods involving a variety of techniques, such as mass spectrometry and two-dimensional electrophoresis, are used.
+When investigating one, or a limited number of proteins, labeled antibodies (Ab) are used to detect and quantify specific proteins and to determine posttranslational modifications.
+1.
+Enzyme-linked immunosorbent assays: These assays (known as ELISA) are performed in the wells of a microtiter dish.

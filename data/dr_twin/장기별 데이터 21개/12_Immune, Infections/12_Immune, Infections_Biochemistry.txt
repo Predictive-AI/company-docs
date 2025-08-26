@@ -1,0 +1,680 @@
+This peptide, when aggregated in a β-pleated sheet conformation, is neurotoxic and is the central pathogenic event leading to the cognitive impairment characteristic of the disease.
+The infective agent is, thus, an altered version of a normal protein, which acts as a template for converting the normal protein to the pathogenic conformation.
+The TSE are invariably fatal, and no treatment is currently available that can alter this outcome.
+VII.
+CHAPTER SUMMARY
+
+Central to understanding protein structure is the concept of the native conformation (Fig.
+2.15), which is the functional, fully folded protein structure (for example, an active enzyme or structural protein).
+The unique three-dimensional structure of the native conformation is determined by its primary structure, that is, its amino acid sequence.
+Interactions between the amino acid side chains guide the folding of the polypeptide chain to form secondary, tertiary, and (sometimes) quaternary structures, which cooperate in stabilizing the native conformation of the protein.
+In addition, a specialized group of proteins named chaperones is required for the proper folding of many species of proteins.
+Protein denaturation results in the unfolding and disorganization of the protein’s structure, which are not accompanied by hydrolysis of peptide bonds.
+Denaturation may be reversible or, more commonly, irreversible.
+Disease can occur when an apparently normal protein assumes a conformation that is cytotoxic, as in the case of Alzheimer disease (AD) and the transmissible spongiform encephalopathies (TSE), including Creutzfeldt-Jakob disease.
+In TSE, the infective agent is an altered version of a normal prion protein that acts as a template for converting normal protein to the pathogenic conformation.
+Choose the ONE best answer.
+.1.
+Which one of the following statements concerning protein structure is correct?
+A.
+Proteins consisting of one polypeptide have quaternary structure that is stabilized by covalent bonds.
+B.
+The peptide bonds that link amino acids in a protein most commonly occur in the cis configuration.
+C.
+The formation of a disulfide bond in a protein requires the participating cysteine residues to be adjacent in the primary structure.
+D.
+The denaturation of proteins leads to irreversible loss of secondary structural elements such as the α-helix.
+E.
+The primary driving force for protein folding is the hydrophobic effect.
+Correct answer = E.
+The hydrophobic effect, or the tendency of nonpolar entities to associate in a polar environment, is the primary driving force of protein folding.
+Quaternary structure requires more than one polypeptide, and, when present, it is stabilized primarily by noncovalent bonds.
+The peptide bond is almost always trans.
+The two cysteine residues participating in disulfide bond formation may be a great distance apart in the amino acid sequence of a polypeptide (or on two separate polypeptides) but are brought into close proximity by the three-dimensional folding of the polypeptide.
+Denaturation may be reversible or irreversible.
+.2.
+A particular point mutation results in disruption of the α-helical structure in a segment of the mutant protein.
+The most likely change in the primary structure of the mutant protein is:
+
+A.
+glutamate to aspartate.
+B.
+lysine to arginine.
+C.
+methionine to proline.
+D.
+valine to alanine.
+Correct answer = C.
+Proline, because of its secondary amino group, is incompatible with an α-helix.
+Glutamate, aspartate, lysine, and arginine are charged amino acids, and valine is a branched amino acid.
+Charged and branched (bulky) amino acids may disrupt an α-helix.
+[Note: The flexibility of glycine’s R group can also disrupt an α-helix.] .3.
+In comparing the α-helix to the β-sheet, which statement is correct only for the β-sheet?
+A.
+Extensive hydrogen bonds between the carbonyl oxygen (C=O) and the amide hydrogen (N−H) of the peptide bond are formed.
+B.
+It may be found in typical globular proteins.
+C.
+It is stabilized by interchain hydrogen bonds.
+D.
+It is an example of secondary structure.
+E.
+It may be found in supersecondary structures.
+Correct answer = C.
+The β-sheet is stabilized by interchain hydrogen bonds formed between separate polypeptide chains and by intrachain hydrogen bonds formed between regions of a single polypeptide.
+The α-helix, however, is stabilized only by intrachain hydrogen bonds.
+Statements A, B, D, and E are true for both of these secondary structural elements.
+.4.
+284), and increased susceptibility to infections, usually beginning in infancy.
+Treatment: Therapy involves adequate hydration, analgesics, aggressive antibiotic therapy if infection is present, and transfusions in patients at high risk for fatal occlusion of blood vessels.
+Intermittent transfusions with packed RBC reduce the risk of stroke, but the benefits must be weighed against the complications of transfusion, which include iron overload that can result in hemosiderosis (see p.
+404), bloodborne infections, and immunologic complications.
+Hydroxyurea (hydroxycarbamide), an antitumor drug, is therapeutically useful because it increases circulating levels of HbF, which decreases RBC sickling.
+This leads to decreased frequency of painful crises and reduces mortality.
+Stem cell transplantation is possible.
+[Note: The morbidity and mortality associated with sickle cell anemia has led to its inclusion in newborn screening panels to allow prophylactic antibiotic therapy to begin soon after the birth of an affected child.] 5.
+Possible selective advantage of the heterozygous state: The high frequency of the βS mutation among black Africans, despite its damaging effects in the homozygous state, suggests that a selective advantage exists for heterozygous individuals.
+For example, heterozygotes for the sickle cell gene are less susceptible to the severe malaria caused by the parasite Plasmodium falciparum.
+This organism spends an obligatory part of its life cycle in the RBC.
+One theory is that because these cells in individuals heterozygous for HbS, like those in homozygotes, have a shorter life span than normal, the parasite cannot complete the intracellular stage of its development.
+This may provide a selective advantage to heterozygotes living in regions where malaria is a major cause of death.
+For example, in Africa, the geographic distribution of sickle cell anemia is similar to that of malaria.
+B.
+Hemoglobin C disease
+
+Like HbS, HbC is a hemoglobin variant that has a single amino acid substitution in the sixth position of the β-globin chain (see Fig.
+3.19).
+In HbC, however, a lysine is substituted for the glutamate (as compared with a valine substitution in HbS).
+[Note: This substitution causes HbC to move more slowly toward the anode than HbA or HbS does (see Fig.
+3.20).] Rare patients homozygous for HbC generally have a relatively mild, chronic hemolytic anemia.
+They do not suffer from infarctive crises, and no specific therapy is required.
+C.
+Hemoglobin SC disease
+
+HbSC disease is another of the RBC sickling diseases.
+In this disease, some β-globin chains have the sickle cell mutation, whereas other β-globin chains carry the mutation found in HbC disease.
+[Note: Patients with HbSC disease are doubly heterozygous.
+They are called compound heterozygotes because both of their β-globin genes are abnormal, although different from each other.] Hemoglobin levels tend to be higher in HbSC disease than in sickle cell anemia and may even be at the low end of the normal range.
+The clinical course of adults with HbSC anemia differs from that of sickle cell anemia in that symptoms such as painful crises are less frequent and less severe.
+However, there is significant clinical variability.
+D.
+Methemoglobinemias
+
+Oxidation of the heme iron in hemoglobin from Fe2+ to Fe3+ produces methemoglobin, which cannot bind O2.
+This oxidation may be acquired and caused by the action of certain drugs, such as nitrates, or endogenous products such as reactive oxygen species (see p.
+148).
+It is an important defense mechanism, particularly in bacterial infections.
+Neutrophils and monocytes are armed with both oxygen-independent and oxygen-dependent mechanisms for killing bacteria.
+1.
+Oxygen-independent Oxygen-independent mechanisms use pH changes in phagolysosomes and lysosomal enzymes to destroy pathogens.
+2.
+Oxygen-dependent Oxygen-dependent mechanisms include the enzymes NADPH oxidase and myeloperoxidase (MPO) that work together in killing bacteria (Fig.
+13.8).
+Overall, the MPO system is the most potent of the bactericidal mechanisms.
+An invading bacterium is recognized by the immune system and attacked by antibodies that bind it to a receptor on a phagocytic cell.
+Rare genetic deficiencies in NADPH oxidase cause chronic granulomatous disease (CGD) characterized by severe, persistent infections and the formation of granulomas (nodular areas of inflammation) that sequester the bacteria that were not destroyed.] Next, is converted to H2O2 (also a ROS), either spontaneously or catalyzed by superoxide dismutase.
+In the presence of MPO, a heme-containing lysosomal enzyme present within the phagolysosome, peroxide plus chloride ions are converted to hypochlorous acid ([HOCl] the major component of household bleach), which kills the bacteria.
+The peroxide can also be partially reduced to the hydroxyl radical (OH•), a
+
+ROS, or be fully reduced to H2O by catalase or glutathione peroxidase.
+[Note: Deficiencies in MPO do not confer increased susceptibility to infection because peroxide from NADPH oxidase is bactericidal.]
+
+G; NADP(H) = nicotinamide adenine dinucleotide phosphate; = superoxide; H2O2 = hydrogen peroxide; HOCl = hypochlorous acid; OH• = hydroxyl radical.
+E.
+Nitric oxide synthesis
+
+Nitric oxide (NO) is recognized as a mediator in a broad array of biologic systems.
+An inducible, Ca2+-independent enzyme (iNOS) can be expressed in many cells, including macrophages and neutrophils, as an early defense against pathogens.
+The specific inducers for iNOS vary with cell type and include proinflammatory cytokines, such as tumor necrosis factor-α (TNF-α) and interferon-γ (IFN-γ), and bacterial endotoxins such as lipopolysaccharide (LPS).
+These compounds promote synthesis of iNOS, which can result in large amounts of NO being produced over hours or even days.
+2.
+Nitric oxide and macrophage bactericidal activity In macrophages, iNOS activity is normally low, but synthesis of the enzyme is significantly stimulated by bacterial LPS and by release of IFN-γ response to infection.
+Activated macrophages form radicals that combine with NO to form intermediates that decompose, producing the highly bactericidal OH• radical.
+4.
+However, some patients with G6PD deficiency develop hemolytic anemia if they are treated with an oxidant drug, ingest fava beans, or contract a severe infection.
+1.
+Oxidant drugs Commonly used drugs that produce hemolytic anemia in patients with G6PD deficiency are best remembered from the mnemonic AAA: antibiotics (for example, sulfamethoxazole and chloramphenicol), antimalarials (for example, primaquine but not chloroquine or quinine), and antipyretics (for example, acetanilide but not acetaminophen).
+2.
+Favism Some forms of G6PD deficiency, for example, the Mediterranean variant, are particularly susceptible to the hemolytic effect of the fava (broad) bean, a dietary staple in the Mediterranean region.
+Favism, the hemolytic effect of ingesting fava beans, is not observed in all individuals with G6PD deficiency, but all patients with favism have G6PD deficiency.
+3.
+Infection Infection is the most common precipitating factor of hemolysis in G6PD deficiency.
+The inflammatory response to infection results in the generation of free radicals in macrophages.
+The radicals can diffuse into the RBC and cause oxidative damage.
+C.
+Variant G6PD properties
+
+Almost all G6PD variants are caused by point mutations (see p.
+449) in the gene for G6PD.
+Some mutations do not affect enzymic activity.
+However, other mutations result in decreased catalytic activity, decreased stability, or an alteration of binding affinity for NADP+ or glucose 6-phosphate.
+[Note: Active G6PD exists as a homodimer or tetramer.
+Mutations at the interface between subunits can affect stability.] The severity of the disease usually correlates with the amount of residual enzyme activity in the patient’s RBC.
+For example, variants can be classified as shown in Figure 13.12.
+G6PD A– is the prototype of the moderate (class III) form of the disease.
+The RBC contain an unstable but kinetically normal G6PD, with most of the enzyme activity present in the reticulocytes and younger RBC (Fig.
+13.13).
+Therefore, the oldest RBC have the lowest level of enzyme activity and are preferentially removed in a hemolytic episode.
+Because hemolysis does not affect younger cells, the episodes are self-limiting.
+G6PD Mediterranean is the prototype of a more severe (class II) deficiency.
+Class I mutations (rare) are the most severe and are associated with chronic nonspherocytic hemolytic anemia, which occurs even in the absence of oxidative stress.
+D.
+G6PD molecular biology
+
+The cloning of the gene for G6PD and the sequencing of its DNA (see Chapter 34) have permitted the identification of mutations that cause G6PD deficiency.
+More than 400 G6PD variants have been identified, a finding that explains the numerous biochemical and clinical phenotypes that have been described.
+Most mutations that result in enzymic deficiency are missense mutations (see p.
+449) in the coding region.
+Both G6PD A− and G6PD Mediterranean represent mutant enzymes that differ from the respective normal variants by a single amino acid.
+Large deletions or frameshift mutations have not been identified, suggesting that complete absence of G6PD activity is likely lethal.
+VI.
+CHAPTER SUMMARY
+
+The pentose phosphate pathway includes an irreversible oxidative phase followed by a series of reversible sugar–phosphate interconversions (Fig.
+13.14).
+No ATP is directly consumed or produced in the pathway.
+The reduced nicotinamide adenine dinucleotide phosphate (NADPH)-producing oxidative portion of the pathway is important in providing reducing equivalents for reductive biosynthesis and detoxification reactions.
+In this part of the pathway, glucose 6-phosphate is irreversibly converted to ribulose 5-phosphate, and two NADPH are produced.
+The regulated step is catalyzed by glucose 6-phosphate dehydrogenase (G6PD), which is strongly inhibited by a rise in the NADPH/NADP+ ratio.
+Reversible nonoxidative reactions interconvert sugars.
+This part of the pathway converts ribulose 5-phosphate to ribose 5-phosphate, required for nucleotide and nucleic acid synthesis, or to fructose 6-phosphate and glyceraldehyde 3-phosphate (glycolytic intermediates).
+Rare genetic defects in NADPH oxidase cause chronic granulomatous disease characterized by severe, persistent, infections and granuloma formation.
+The inducible isozyme (iNOS) produces large amounts of NO for defense against pathogens.
+G6PD deficiency impairs the ability of the cell to form the NADPH that is essential for the maintenance of the G-SH pool.
+The cells most affected are RBC because they do not have additional sources of NADPH.
+G6PD deficiency is an X-linked disease characterized by hemolytic anemia caused by the production of free radicals and peroxides following administration of oxidant drugs, ingestion of fava beans, or severe infections.
+The extent of the anemia depends on the amount of residual enzyme.
+Class I variants, the most severe (and least common), are associated with chronic nonspherocytic hemolytic anemia.
+Babies with G6PD deficiency may experience neonatal jaundice.
+Choose the ONE best answer.
+3.1.
+In preparation for a trip to an area of India where chloroquine-resistant malaria is endemic, a young man is given primaquine prophylactically.
+Soon thereafter, he develops a hemolytic condition due to a deficiency in glucose 6-phosphate dehydrogenase.
+A less-than-normal level of which of the following is a consequence of the enzyme deficiency and the underlying cause of the hemolysis?
+A.
+Glucose 6-phosphate
+
+B.
+Oxidized form of nicotinamide adenine dinucleotide
+
+C.
+Reduced form of glutathione D.
+Ribose 5-phosphate
+
+Correct answer = C.
+Glutathione (G-SH) is essential for red cell integrity and is maintained in this reduced (functional) form by nicotinamide adenine dinucleotide phosphate (NADPH)-dependent glutathione reductase.
+The NADPH is from the oxidative portion of the pentose phosphate pathway.
+Individuals with a deficiency of the regulated enzyme of this pathway, glucose 6-phosphate dehydrogenase (G6PD), have a decreased ability to generate NADPH and, therefore, a decreased ability to keep G-SH reduced.
+When treated with an oxidant drug such as primaquine, some patients with G6PD deficiency develop a hemolytic anemia.
+Primaquine does not affect glucose 6phosphate levels.
+Nicotinamide adenine dinucleotide (NAD[H]) is neither produced by the pathway nor used as a coenzyme by G-SH reductase.
+A decrease in ribose 5-phosphate does not cause hemolysis.
+3.2.
+Septic shock, a state of acute circulatory failure characterized by persistent arterial hypotension (low blood pressure) and inadequate organ perfusion refractory to fluid resuscitation, results from a severe inflammatory response to bacterial infection.
+It has a high mortality rate and is associated with changes in the level of nitric oxide.
+Which statement concerning septic shock is most likely correct?
+A.
+Activation of endothelial nitric oxide synthase causes an increase in nitric oxide.
+B.
+High mortality is the result of the long half-life of nitric oxide.
+C.
+Lysine, the nitrogen source for nitric oxide synthesis, is deaminated by bacteria.
+D.
+Overproduction of nitric oxide by a calcium-independent enzyme is the cause of the hypotension.
+Correct answer = D.
+Overproduction of short-lived (not long-lived) nitric oxide (NO) by calcium-independent, inducible nitric oxide synthase (iNOS) results in excessive vasodilation leading to hypotension.
+The endothelial enzyme (eNOS) is constitutive and produces low levels of NO at a consistent rate.
+NOS use arginine, not lysine, as the source of the nitrogen.
+3.3.
+Membrane-bound glycoproteins participate in a broad range of cellular phenomena, including cell-surface recognition (by other cells, hormones, and viruses), cell-surface antigenicity (such as the blood group antigens), and as components of the ECM and of the mucins of the gastrointestinal and urogenital tracts, where they act as protective biologic lubricants.
+Presentation is similar to Hurler syndrome, but immune deficiency is also seen.
+Membrane-bound glycoproteins participate in a broad range of cellular phenomena, including cell-surface recognition (by other cells, hormones, and viruses), cell-surface antigenicity (such as the blood group antigens), and as components of the ECM and of the mucins of the gastrointestinal and urogenital tracts, where they act as protective biologic lubricants.
+[Note: CF also causes chronic lung infections with progressive pulmonary disease and male infertility.]
+
+C.
+[Note: Cardiolipin is antigenic and is recognized by antibodies 3.
+[Note: Acute RDS, seen in all age groups, is the result of alveolar damage (due to infection, injury, or aspiration) that causes fluid to accumulate in the alveoli, impeding the exchange of oxygen (O2) and carbon dioxide (CO2).] 2.
+175.] A number of toxins and venoms have phospholipase activity, and several pathogenic bacteria produce phospholipases that dissolve cell membranes and allow the spread of infection.
+Sphingomyelin is degraded by the lysosomal phospholipase, sphingomyelinase (see B.
+below).
+A.
+Phosphoglycerides
+
+Phospholipases hydrolyze the phosphodiester bonds of phosphoglycerides, with each enzyme cleaving the phospholipid at a specific site.
+The major phospholipases are shown in Figure 17.11.
+[Note: Removal of the FA from carbon 1 or 2 of a phosphoglyceride produces a lysophosphoglyceride, which is the substrate for lysophospholipases.] Phospholipases release molecules that can serve as second messengers (for example, DAG and IP3) or that are the substrates for synthesis of messengers (for example, arachidonic acid).
+Phospholipases are responsible not only for degrading phospholipids but also for remodeling them.
+For example, phospholipases A1 and A2 remove specific FA from membrane-bound phospholipids, which can be replaced with different FA using fatty acyl CoA transferase.
+Glycosphingolipids are antigenic and are the source of ABO blood group antigens (see p.
+165), various embryonic antigens specific for particular stages of fetal development, and some tumor antigens.
+[Note: The carbohydrate portion of a glycolipid is the antigenic determinant.] They have been coopted for use as cell surface receptors for cholera and tetanus toxins as well as for certain viruses and microbes.
+Genetic disorders associated with an inability to properly degrade the glycosphingolipids result in lysosomal accumulation of these compounds.
+[Note: Changes in the carbohydrate portion of glycosphingolipids (and glycoproteins) are characteristic of transformed cells (cells with dysregulated growth).]
+
+VI.
+GLYCOSPHINGOLIPID STRUCTURE
+
+The glycosphingolipids differ from sphingomyelin in that they do not contain phosphate, and the polar head function is provided by a monosaccharide or oligosaccharide attached directly to the ceramide by an O-glycosidic bond (Fig.
+17.14).
+The number and type of carbohydrate moieties present determine the type of glycosphingolipid.
+A.
+Neutral glycosphingolipids
+
+The simplest neutral glycosphingolipids are the cerebrosides.
+These are ceramide monosaccharides that contain either a molecule of galactose (forming ceramide-galactose or galactocerebroside, the most common cerebroside found in myelin, as shown in Fig.
+17.14) or glucose (forming ceramide-glucose or glucocerebroside, an intermediate in the synthesis and degradation of the more complex glycosphingolipids).
+COX-2 is inducible in a limited number of tissues in response to products of activated immune and inflammatory cells.
+[Note: The increase in PG synthesis subsequent to the induction of COX-2 mediates the pain, heat, redness, and swelling of inflammation and the fever of infection.] 2.
+Synthesis inhibition: The synthesis of PG and TX can be inhibited by unrelated compounds.
+They are antigenic.
+Glycolipids are degraded in the lysosomes by acid hydrolases.
+A deficiency of any one of these enzymes causes a sphingolipidosis, in which a characteristic sphingolipid accumulates.
+Prostaglandins (PG), thromboxanes (TX), and leukotrienes (LT), the eicosanoids, are produced in very small amounts in almost all tissues, act locally, and have an extremely short half-life.
+They serve as mediators of the inflammatory response.
+Arachidonic acid is the immediate precursor of the predominant class of human PG (those with two double bonds).
+It is derived by the elongation and desaturation of the essential fatty acid linoleic acid and is stored in the membrane as a component of a phospholipid, generally PI.
+[Note: Addison disease, due to autoimmune destruction of the adrenal cortex, is characterized by adrenocortical insufficiency.]
+
+B.
+In response to severe stress (for example, infection), corticotropin-releasing hormone (CRH), produced by the hypothalamus, travels through capillaries to the anterior lobe of the pituitary, where it induces the production and secretion of adrenocorticotropic hormone (ACTH), a peptide.
+PKA phosphorylates and activates both the esterase that converts cholesteryl ester to free cholesterol and StAR protein.] Cortisol allows the body to respond to stress through its effects on intermediary metabolism (for example, increased gluconeogenesis) and the inflammatory and immune responses (which are decreased).
+Celiac disease (celiac sprue) is a disease of malabsorption resulting from immune-mediated damage to the small intestine in response to ingestion of gluten (or gliadin produced from gluten), a protein found in wheat, barley, and rye.
+C.
+postoperative infections, and immunosuppression.]
+
+II.
+GLUCOGENIC AND KETOGENIC AMINO ACIDS
+
+Amino acids can be classified as glucogenic, ketogenic, or both, based on which of the seven intermediates are produced during their catabolism (see Fig.
+20.2).
+A.
+Glucogenic amino acids
+
+Amino acids whose catabolism yields pyruvate or one of the intermediates of the TCA cycle are termed glucogenic.
+Because these intermediates are substrates for gluconeogenesis (see p.
+The disease is associated with severe deficiency of UROD, but clinical expression of the deficiency is influenced by various factors, such as hepatic iron overload, exposure to sunlight, alcohol ingestion, estrogen therapy, and the presence of hepatitis B or C or HIV infections.
+[Note: Mutations to UROD are found in only 20% of affected individuals.
+Inheritance is AD.] Clinical onset is typically during the fourth or fifth decade of life.
+Inhibitors of human purine synthesis are extremely toxic to tissues, especially to developing structures such as in a fetus, or to cell types that normally replicate rapidly, including those of bone marrow, skin, gastrointestinal (GI) tract, immune system, or hair follicles.
+Adenosine deaminase deficiency
+
+ADA is expressed in a variety of tissues, but, in humans, lymphocytes have the highest activity of this cytoplasmic enzyme.
+A deficiency of ADA results in an accumulation of adenosine, which is converted to its ribonucleotide or deoxyribonucleotide forms by cellular kinases.
+As dATP levels rise, ribonucleotide reductase is inhibited, thereby preventing the production of all deoxyribose-containing nucleotides (see p.
+297).
+Consequently, cells cannot make DNA and divide.
+[Note: The dATP and adenosine that accumulate in ADA deficiency lead to developmental arrest and apoptosis of lymphocytes.] In its most severe form, this autosomal-recessive disorder causes a type of severe combined immunodeficiency disease (SCID), involving a decrease in T cells, B cells, and natural killer cells.
+ADA deficiency accounts for ~14% of cases of SCID in the United States.
+Without appropriate treatment, children with this disorder usually die from infection by age 2 years.
+[Note: Purine nucleoside phosphorylase deficiency results in a less severe immunodeficiency primarily involving T cells.]
+
+VI.
+PYRIMIDINE SYNTHESIS AND DEGRADATION
+
+Unlike the synthesis of the purine ring, which is constructed on a pre-existing ribose 5-phosphate, the pyrimidine ring is synthesized before being attached to ribose 5-phosphate, which is donated by PRPP.
+The sources of the atoms in the pyrimidine ring are glutamine, CO2, and aspartate (Fig.
+22.19).
+A.
+Carbamoyl phosphate synthesis
+
+The regulated step of this pathway in mammalian cells is the synthesis of carbamoyl phosphate from glutamine and CO2, catalyzed by carbamoyl phosphate synthetase (CPS) II.
+CPS II is inhibited by uridine triphosphate (the end product of this pathway, which can be converted into the other pyrimidine nucleotides) and is activated by PRPP.
+[Note: Carbamoyl phosphate, synthesized by CPS I, is also a precursor of urea (see p.
+253).
+Defects in ornithine transcarbamylase of the urea cycle promote pyrimidine synthesis because of increased availability of carbamoyl phosphate.
+A comparison of the two enzymes is presented in Figure 22.20.]
+
+B.
+Orotic acid synthesis
+
+The second step in pyrimidine synthesis is the formation of carbamoylaspartate, catalyzed by aspartate transcarbamoylase.
+The pyrimidine ring is then closed by dihydroorotase.
+The resulting dihydroorotate is oxidized to produce orotic acid (orotate), as shown in Figure 22.21.
+The human enzyme that produces orotate, dihydroorotate dehydrogenase, is a flavin mononucleotide-containing protein of the inner mitochondrial membrane.
+All other enzymes in pyrimidine biosynthesis are cytosolic.
+[Note: The first three enzymic activities in this pathway (CPS II, aspartate transcarbamoylase, and dihydroorotase) are actually three different catalytic domains of a single polypeptide known as CAD from the first letter in the name of each domain.
+(See p.
+18 for a discussion of domains.) This is an example of a multifunctional or multicatalytic polypeptide that facilitates the ordered synthesis of an important compound.
+Synthesis of the purine nucleotide IMP also involves multifunctional proteins.]
+
+C.
+Pyrimidine nucleotide synthesis
+
+The completed pyrimidine ring is converted to the nucleotide orotidine monophosphate (OMP) in the second stage of pyrimidine nucleotide synthesis (see Fig.
+22.21).
+As seen with the purines, PRPP is the ribose 5phosphate donor.
+The enzyme orotate phosphoribosyltransferase produces OMP and releases pyrophosphate, thereby making the reaction biologically irreversible.
+[Note: Both purine and pyrimidine synthesis require glutamine, aspartic acid, and PRPP as essential precursors.] OMP (orotidylate) is decarboxylated to uridine monophosphate (UMP) by orotidylate decarboxylase.
+The phosphoribosyltransferase and decarboxylase activities are separate catalytic domains of a single polypeptide called UMP synthase.
+Hereditary orotic aciduria (a very rare disorder) may be caused by a deficiency of one or both activities of this bifunctional enzyme, resulting in orotic acid in the urine (see Fig.
+22.21).
+UMP is sequentially phosphorylated to UDP and UTP.
+[Note: The UDP is a substrate for ribonucleotide reductase, which generates dUDP.
+The dUDP is phosphorylated to dUTP, which is rapidly hydrolyzed to dUMP by UTP diphosphatase (dUTPase).
+Thus, dUTPase plays an important role in reducing availability of dUTP as a substrate for DNA synthesis, thereby preventing erroneous incorporation of uracil into DNA.]
+
+D.
+Cytidine triphosphate synthesis
+
+Cytidine triphosphate (CTP) is produced by amination of UTP by CTP synthetase (Fig.
+22.22), with glutamine providing the nitrogen.
+Some of this CTP is dephosphorylated to CDP, which is a substrate for ribonucleotide reductase.
+The dCDP product can be phosphorylated to dCTP for DNA synthesis or dephosphorylated to dCMP that is deaminated to dUMP.
+E.
+Deoxythymidine monophosphate synthesis dUMP is converted to deoxythymidine monophosphate (dTMP) by thymidylate synthase, which uses N5,N10-methylene-THF as the source of the methyl group (see p.
+267).
+This is an unusual reaction in that THF contributes not only a one-carbon unit but also two hydrogen atoms from the pteridine ring, resulting in the oxidation of THF to dihydrofolate ([DHF], Fig.
+22.23).
+Inhibitors of thymidylate synthase include thymine analogs such as 5-fluorouracil, which serve as antitumor agents.
+5Fluorouracil is metabolically converted to 5-fluorodeoxyuridine monophosphate (5-FdUMP), which becomes permanently bound to the inactivated thymidylate synthase, making the drug a suicide inhibitor (see p.
+60).
+DHF can be reduced to THF by dihydrofolate reductase (see Fig.
+28.2, p.
+378), an enzyme that is inhibited by folate analogs such as methotrexate.
+By decreasing the supply of THF, these drugs not only inhibit purine synthesis (see Fig.
+22.7), but, by preventing methylation of dUMP to dTMP, they also decrease the availability of this essential component of DNA.
+DNA synthesis is inhibited and cell growth slowed.
+Thus, these drugs are used to treat cancer.
+[Note: Acyclovir (a purine analog) and AZT (3′-azido-3′-deoxythymidine, a pyrimidine analog) are used to treat infections of herpes simplex virus and human immunodeficiency virus, respectively.
+Each inhibits the viral DNA polymerase.]
+
+F.
+Pyrimidine salvage and degradation
+
+Unlike the purine ring, which is not cleaved in humans and is excreted as poorly soluble uric acid, the pyrimidine ring is opened and degraded to highly soluble products, β-alanine (from the degradation of CMP and UMP) and β-aminoisobutyrate (from TMP degradation), with the production of ammonia and CO2.
+Pyrimidine bases can be salvaged to nucleosides, which are phosphorylated to nucleotides.
+However, their high solubility makes pyrimidine salvage less significant clinically than purine salvage.
+[Note: The salvage of pyrimidine nucleosides is the basis for using uridine in the treatment of hereditary orotic aciduria (see p.
+302).]
+
+VII.
+CHAPTER SUMMARY
+
+Nucleotides are composed of a nitrogenous base (adenine = A, guanine = G, cytosine = C, uracil = U, and thymine = T); a pentose sugar; and one, two, or three phosphate groups (Fig.
+22.24).
+A and G are purines, and C, U, and T are pyrimidines.
+If the sugar is ribose, the nucleotide is a ribonucleoside phosphate (for example, adenosine monophosphate [AMP]), and it can have several functions in the cell, including being a component of RNA.
+If the sugar is deoxyribose, the nucleotide is a deoxyribonucleoside phosphate (for example, deoxyAMP) and will be found almost exclusively as a component of DNA.
+The committed step in purine synthesis uses 5-phosphoribosyl-1-pyrophosphate ([PRPP], an activated pentose that provides the ribose 5-phosphate for de novo purine and pyrimidine synthesis and salvage) and nitrogen from glutamine to produce phosphoribosylamine.
+The enzyme is glutamine:phosphoribosylpyrophosphate amidotransferase and is inhibited by AMP and guanosine monophosphate (the end products of the pathway) and activated by PRPP.
+Purine nucleotides can also be produced from preformed purine bases by using salvage reactions catalyzed by adenine phosphoribosyltransferase (APRT) and hypoxanthine–guanine phosphoribosyltransferase (HGPRT).
+Decreased secretion: The synthesis and release of insulin are decreased when there is a scarcity of dietary fuels and also during periods of physiologic stress (for example, infection, hypoxia, and vigorous exercise), thereby preventing hypoglycemia.
+The disease is characterized by an absolute deficiency of insulin caused by an autoimmune attack on the islet β cells of the pancreas.
+In T1D, the islets of Langerhans become infiltrated with activated T lymphocytes, leading to a condition called insulitis.
+Over a period of years, this autoimmune attack on the β cells leads to gradual depletion of the β-cell population (Fig.
+25.2).
+β-Cell destruction requires both a stimulus from the environment (such as a viral infection) and a genetic determinant that causes the β cells to be mistakenly identified as “nonself.” [Note: Among monozygotic (identical) twins, if one sibling develops T1D, the other twin has only a 30%– 50% chance of developing the disease.
+This contrasts with T2D (see p.
+341), in which the genetic influence is stronger and, in virtually all monozygotic twinships, the disease eventually develops in both individuals.]
+
+A.
+Diagnosis
+
+The onset of T1D is typically during childhood or puberty, and symptoms develop suddenly.
+Individuals with T1D can usually be recognized by the abrupt appearance of polyuria (frequent urination), polydipsia (excessive thirst), and polyphagia (excessive hunger), often triggered by physiologic stress such as an infection.
+These symptoms are usually accompanied by fatigue and weight loss.
+The diagnosis is confirmed by a FBG ≥126 mg/dl (normal is 70–99).
+[Note: Fasting is defined as no caloric intake for at least 8 hours.] A FBG of 100–125 mg/dl is categorized as an impaired FBG.
+Individuals with impaired FBG are considered prediabetic and are at increased risk for developing T2D.
+[Note: Acetyl coenzyme A from β-oxidation is the substrate for ketogenesis and the allosteric activator of pyruvate carboxylase, a gluconeogenic enzyme.] Diabetic ketoacidosis (DKA), a type of metabolic acidosis caused by an imbalance between ketone body production and use, occurs in 25%–40% of those newly diagnosed with T1D and may recur if the patient becomes ill (most commonly with an infection) or does not comply with therapy.
+The pathogenesis does not involve viruses or autoimmune antibodies and is not completely understood.
+The disease is characterized by an absolute deficiency of insulin caused by an autoimmune attack on the pancreatic β cells.
+This destruction requires an environmental stimulus (such as a viral infection) and a genetic determinant that causes the β cell to be mistakenly identified as “nonself.” The metabolic abnormalities of T1D include hyperglycemia, diabetic ketoacidosis (DKA), and hypertriacylglycerolemia that result from a deficiency of insulin.
+[Note: Cytokines are small proteins that regulate the immune system.] One hypothesis for why abdominal adipose depots have such a large influence on metabolic dysfunction in obesity is that the FFA and cytokines released from these depots enter the portal vein and, therefore, have direct access to the liver.
+The low-grade, chronic, systemic inflammation seen with obesity contributes to the pathogenesis of insulin resistance and T2D and likely plays a role in metabolic syndrome.
+In obesity, adipocytes release proinflammatory mediators such as IL-6 and TNF-α.
+[Note: Hospitalized individuals are commonly hypercatabolic, and the RMR is multiplied by an injury factor that ranges from 1.0 (mild infection) to 2.0 (severe burns) in calculating their TEE.] 2.
+Physical activity: Muscular activity provides the greatest variation in the TEE.
+The amount of energy consumed depends on the duration and intensity of the exercise.
+This energy cost is expressed as a multiple of the RMR (range is 1.1 to >8.0) that is referred to as the physical activity ratio (PAR) or the metabolic equivalent of the task (MET).
+In general, a lightly active person requires ~30%–50% more calories than the RMR (see Fig.
+27.7), whereas a highly active individual may require ≥100% calories above the RMR.
+3.
+Thermic effect of food: The production of heat by the body increases as much as 30% above the resting level during the digestion and absorption of food.
+This is called the thermic effect of food, or diet-induced thermogenesis.
+The thermic response to food intake may amount to 5%– 10% of the TEE.
+IV.
+ACCEPTABLE MACRONUTRIENT DISTRIBUTION RANGES
+
+Acceptable Macronutrient Distribution Ranges (AMDR) are defined as a range of intakes for a particular macronutrient that is associated with reduced risk of chronic disease while providing adequate amounts of essential nutrients.
+The AMDR for adults is 45%–65% of their total calories from carbohydrates, 20%– 35% from fat, and 10%–35% from protein (Fig.
+27.8).
+The biologic properties of dietary fat, carbohydrate, and protein are described below.
+V.
+DIETARY FATS
+
+The incidence of a number of chronic diseases is significantly influenced by the kinds and amounts of nutrients consumed (Fig.
+27.9).
+Protein-energy (calorie) malnutrition
+
+In developed countries, protein-energy malnutrition (PEM), also known as protein-energy undernutrition (PEU), is most commonly seen in patients with medical conditions that decrease appetite or alter how nutrients are digested or absorbed or in hospitalized patients with major trauma or infections.
+[Note: Such highly catabolic patients frequently require intravenous (IV, or parenteral) or tube-based (enteral) administration of nutrients.] PEM may also be seen in children or the elderly who are malnourished.
+In developing countries, an inadequate intake of protein and/or calories is the primary cause of PEM.
+Affected individuals show a variety of symptoms, including a depressed immune system with a reduced ability to resist infection.
+Death from secondary infection is common.
+PEM is a spectrum of degrees of malnutrition, and two extreme forms are kwashiorkor and marasmus (Fig.
+27.21).
+[Note: Marasmic kwashiorkor has features of both forms.] 1.
+Kwashiorkor: Kwashiorkor occurs when protein deprivation is relatively greater than the reduction in total calories.
+Protein deprivation is associated with severely decreased synthesis of visceral protein.
+[Note: Human milk provides antibodies and other proteins that reduce the risk of infection.]
+
+The microbiota in and on the human body plus their genomes are referred to as the microbiome.
+It is acquired at birth from the environment and changes with the life stages.
+The gut microbiome influences host nutrition by facilitating processing of food consumed and is itself influenced by that food.
+Its relationship with undernutrition, obesity, and diabetes is under investigation.
+2.
+Children: As with infants, children have increased need for calories and nutrients.
+The primary concerns in this stage, however, are deficiencies of iron and calcium.
+3.
+This disease is most commonly a result of an autoimmune destruction of the gastric parietal cells that are responsible for the synthesis of IF (lack of IF prevents B12 absorption).
+[Note: Inclusion of raw eggs in the diet is not recommended because of the possibility of salmonellosis caused by infection with Salmonella enterica.]
+
+Multiple carboxylase deficiency results from decreased ability to add biotin to carboxylases during their synthesis or to remove it during their degradation.
+Treatment is biotin supplementation.
+X.
+PANTOTHENIC ACID (VITAMIN B5)
+
+Pantothenic acid is a component of CoA, which functions in the transfer of acyl groups (Fig.
+28.17).
+CoA contains a thiol group that carries acyl compounds as activated thiol esters.
+Examples of such structures are succinyl CoA, fatty acyl CoA, and acetyl CoA.
+Pantothenic acid is also a component of the acyl carrier protein domain of fatty acid synthase (see p.
+184).
+They also play a role in immune function.
+Epithelial cell maintenance: Vitamin A is essential for normal differentiation of epithelial tissues and mucus secretion and, thus, supports the body’s barrier-based defense against pathogens.
+3.
+Symptoms include rashes, slowed growth and development, diarrhea, and immune deficiencies.
+Vision problems may also occur because Zn is needed in the metabolism of vitamin A.]
+
+Eukaryotic cells infected with bacteria can restrict availability of the essential micronutrients Fe, Mn, and Zn to the pathogens.
+This decreases the intracellular survival of the pathogen and is known as “nutritional immunity.”
+
+E.
+Other microminerals
+
+Chromium (Cr) and fluorine (F) also play roles in the body.
+[Note: Autoimmune destruction of TPO is a cause of Hashimoto thyroiditis (a primary hypothyroidism).] 2.
+Although it can be caused by overingestion of I-containing supplements (UL = 1.1 g/day for adults), the most common cause of hyperthyroidism is Graves disease, in which an antibody that mimics the effect of TSH is produced, resulting in dysregulated production of thyroid hormone.
+Both are autoimmune diseases.] Thyroid hormone increases the resting metabolic rate.
+9.8.
+Clinical manifestations include recurrent infections as a consequence of a deficiency in T cells.
+Cells that have stopped dividing, such as mature T lymphocytes, are said to have gone out of the cell cycle into the G0 phase.
+Such quiescent cells can be stimulated to reenter the G1 phase to resume division.
+[Note: The cell cycle is controlled at a series of checkpoints that prevent entry into the next phase of the cycle until the preceding phase has been completed.
+Two key classes of proteins that control the progress of a cell through the cell cycle are the cyclins and cyclin-dependent kinases (Cdk).]
+
+B.
+Eukaryotic DNA polymerases
+
+At least five high-fidelity eukaryotic DNA pols have been identified and categorized on the basis of molecular weight, cellular location, sensitivity to inhibitors, and the templates or substrates on which they act.
+They are designated by Greek letters rather than by Roman numerals (Fig.
+30.23).
+1.
+Pol α: Pol α is a multisubunit enzyme.
+One subunit has primase activity, which initiates strand synthesis on the leading strand and at the beginning of each Okazaki fragment on the lagging strand.
+The primase subunit synthesizes a short RNA primer that is extended by the 5′→3′ polymerase activity of pol α, generating a short piece of DNA.
+[Note: Pol α is also referred to as pol α/primase.] 2.
+Pol ε and pol δ: Pol ε is recruited to complete DNA synthesis on the leading strand, whereas pol δ elongates the Okazaki fragments of the lagging strand, each using 3′→5′ exonuclease activity to proofread the newly synthesized DNA.
+[Note: DNA pol ε associates with proliferating cell nuclear antigen (PCNA), a protein that serves as a sliding DNA clamp in much the same way the β subunits of DNA pol III do in E.
+coli, thus insuring high processivity.] 3.
+Pol β and pol γ: Pol β is involved in gap filling in DNA repair.
+Pol γ replicates mitochondrial DNA.
+C.
+Following infection of a host cell, the viral enzyme reverse transcriptase uses the viral RNA as a template for the 5′→3′ synthesis of viral DNA, which then becomes integrated into host chromosomes.
+Reverse transcriptase activity is also seen with transposons, DNA elements that can move about the genome (see p.
+477).
+In eukaryotes, most transposons are transcribed to RNA, the RNA is used as a template for DNA synthesis by a reverse transcriptase encoded by the transposon, and the DNA is randomly inserted into the genome.
+[Note: Transposons that involve an RNA intermediate are called retrotransposons or retroposons.]
+
+E.
+DNA replication inhibition by nucleoside analogs
+
+DNA chain growth can be blocked by the incorporation of certain nucleoside analogs that have been modified on the sugar portion (Fig.
+30.25).
+[Note: In systemic lupus erythematosus, an autoimmune disease, patients produce antibodies against their own nuclear proteins such as snRNP.] b.
+Mechanism: The binding of snRNP brings the sequences of neighboring exons into the correct alignment for splicing, allowing two transesterification reactions (catalyzed by the RNA of U2, U5, and U6) to occur.
+The 2′-OH group of an adenine nucleotide (known as the branch site A) in the intron attacks the phosphate at the 5′-end of the intron (splice-donor site), forming an unusual 2′→5′-phosphodiester bond and creating a “lariat” structure (see Fig.
+31.18).
+The newly freed 3′-OH of exon 1 attacks the 5′-phosphate at the spliceacceptor site, forming a phosphodiester bond that joins exons 1 and 2.
+The excised intron is released as a lariat, which is typically degraded but may be a precursor for ncRNA such as snoRNA.
+[Note: The GU and AG sequences at the beginning and end, respectively, of introns are invariant.
+[Note: Phosphorylation of eIF-2 prevents its reactivation by inhibiting GDP-GTP exchange.] Phosphorylation is catalyzed by kinases that are activated in response to environmental conditions, such as amino acid starvation, heme deficiency in erythroblasts, the presence of double-stranded RNA (signaling viral infection), and the accumulation of misfolded proteins in the rough endoplasmic reticulum (see p.
+460).
+phosphate; = phosphate.
+C.
+Regulation through variations in DNA
+
+Gene expression in eukaryotes is also influenced by the accessibility of DNA to the transcriptional apparatus, the amount of DNA, and the arrangement of DNA.
+[Note: Localized transitions between the B and Z forms of DNA (see p.
+414) can also affect gene expression.] 1.
+Access to DNA: In eukaryotes, DNA is found complexed with histone and nonhistone proteins to form chromatin (see p.
+425).
+Transcriptionally active, decondensed chromatin (euchromatin) differs from the more condensed, inactive form (heterochromatin) in a number of ways.
+Active chromatin contains histone proteins that have been covalently modified at their amino terminal ends by reversible methylation, acetylation, or phosphorylation (see p.
+438 for a discussion of histone acetylation/deacetylation by histone acetyltransferase and histone deacetylase).
+Such modifications decrease the positive charge of these basic proteins, thereby decreasing the strength of their association with negatively charged DNA.
+This relaxes the nucleosome (see p.
+425), allowing transcription factors access to specific regions on the DNA.
+Nucleosomes can also be repositioned, an ATP-requiring process that is part of chromatin remodeling.
+Another difference between transcriptionally active and inactive chromatin is the extent of methylation of cytosine bases in CG-rich regions (CpG islands) in the promoter region of many genes.
+Methylation is by methyltransferases that use S-adenosylmethionine as the methyl donor (Fig.
+33.17).
+Transcriptionally active genes are less methylated (hypomethylated) than their inactive counterparts, suggesting that DNA hypermethylation silences gene expression.
+Modification of histones and methylation of DNA are epigenetic in that they are heritable changes in DNA that alter gene expression without altering the base sequence.
+2.
+Amount of DNA: A change up or down in the number of copies of a gene can affect the amount of gene product produced.
+An increase in copy number (gene amplification) has contributed to increased genomic complexity and is still a normal developmental process in certain nonmammalian species.
+In mammals, however, gene amplification is seen with some diseases and in response to particular chemotherapeutic drugs such as methotrexate, an inhibitor of the enzyme dihydrofolate reductase (DHFR), required for the synthesis of thymidine triphosphate (TTP) in the pyrimidine biosynthetic pathway (see p.
+303).
+TTP is essential for DNA synthesis.
+Gene amplification results in an increase in the number of DHFR genes and resistance to the drug, allowing TTP to be made.
+3.
+Arrangement of DNA: The process by which immunoglobulins (antibodies) are produced by B lymphocytes involves permanent rearrangements of the DNA in these cells.
+The immunoglobulins (for example, IgG) consist of two light and two heavy chains, with each chain containing regions of variable and constant amino acid sequence.
+The variable region is the result of somatic recombination of segments within both the light-and the heavy-chain genes.
+During B-lymphocyte development, single variable (V), diversity (D), and joining (J) gene segments are brought together through gene rearrangement to form a unique variable region (Fig.
+33.18).
+This process allows the generation of 109−1011 different immunoglobulins from a single gene, providing the diversity needed for the recognition of an enormous number of antigens.
+A labeled antibody is used to identify which bacterial colony produces the protein and, therefore, contains the cDNA of interest.
+V.
+SOUTHERN BLOTTING
+
+Southern blotting is a technique that combines the use of restriction enzymes, electrophoresis, and DNA probes to generate, separate, and detect pieces of DNA.
+A.
+Procedure
+
+This method, named after its inventor, Edward Southern, involves the following steps (Fig.
+34.13).
+First, DNA is extracted from cells, for example, a patient’s WBC.
+Second, the DNA is cleaved into many fragments using a restriction enzyme.
+Third, the resulting fragments (all of which are negatively charged) are separated on the basis of size by electrophoresis.
+[Note: Because the large fragments move more slowly than the smaller ones, the lengths of the fragments, usually expressed as the number of base pairs, can be calculated from comparison of the position of the band relative to standard fragments of known size.] The DNA fragments in the gel are denatured and transferred (blotted) to a nitrocellulose membrane for analysis.
+If the original DNA represents the individual’s entire genome, the enzymic digest contains ≥106 fragments.
+The gene of interest is on only one (or a few if the gene itself was fragmented) of these pieces of DNA.
+Detection of low-abundance nucleic acid sequences: Viruses that have a long latency period, such as human immunodeficiency virus (HIV), are difficult to detect at the early stage of infection using conventional methods.
+PCR offers a rapid and sensitive method for detecting viral DNA sequences even when only a small proportion of cells harbors the virus.
+[Note: Quantitative PCR (qPCR), also known as real-time PCR, allows quantification of the amount (copy number) of the target nucleic acid after each cycle of amplification (that is, in real time) rather than at the end and is useful in determining viral load (the amount of virus).] 4.
+Prenatal diagnosis and carrier detection of cystic fibrosis: Cystic fibrosis is an autosomal-recessive genetic disease resulting from mutations in the gene for the cystic fibrosis transmembrane conductance regulator (CFTR) protein.
+The most common mutation is a three-base deletion that results in the loss of a phenylalanine residue from the CFTR protein (see p.
+450).
+Because the mutant allele is three bases shorter than the normal allele, it is possible to distinguish them from each other by the size of the PCR products obtained by amplifying that portion of the DNA.
+Figure 34.22 illustrates how the results of such a PCR test can distinguish between homozygous normal, heterozygous (carriers), and homozygous mutant (affected) individuals.
+The simultaneous amplification of multiple regions of a target DNA using multiple primer pairs is known as multiplex PCR.
+It allows detection of the loss of ≥1 exons in a gene with many exons such as the gene for CFTR, which has 27 exons.
+VIII.
+GENE EXPRESSION ANALYSIS
+
+The tools of biotechnology not only allow the study of gene structure, but also provide ways of analyzing the mRNA and protein products of gene expression.
+A.
+Determining messenger RNA levels mRNA levels are usually determined by the hybridization of labeled probes to either mRNA itself or to cDNA produced from mRNA.
+[Note: Amplification by PCR of cDNA made from mRNA by retroviral reverse transcriptase (RT) is referred to as RT-PCR.] 1.
+Northern blots
+
+Northern blots are similar to Southern blots (see Fig.
+34.13), except that the sample contains a mixture of mRNA molecules that are separated by electrophoresis, then transferred to a membrane and hybridized with a radiolabeled probe.
+The bands obtained by autoradiography give a measure of the amount and size of the mRNA molecules in the sample.
+2.
+Microarrays: DNA microarrays contain thousands of immobilized ssDNA sequences organized in an area no larger than a microscope slide.
+These microarrays are used to analyze a sample for the presence of gene variations or mutations (genotyping) or to determine the patterns of mRNA production (gene expression analysis), analyzing thousands of genes at the same time.
+For genotyping analysis, the sample is from genomic DNA.
+For expression analysis, the population of mRNA molecules from a particular cell type is converted to cDNA and labeled with a fluorescent tag (Fig.
+34.23).
+This mixture is then exposed to a gene (or, DNA) chip, which is a glass slide or membrane containing thousands of tiny spots of DNA, each corresponding to a different gene.
+The amount of fluorescence bound to each spot is a measure of the amount of that particular mRNA in the sample.
+DNA microarrays are used to determine the differing patterns of gene expression in two different types of cell (for example, normal and cancer cells; see Fig.
+34.23).
+The antigen (protein) is bound to the plastic of the dish.
+The probe used consists of an Ab specific for the protein (such as troponin, see p.
+66) to be measured.
+The Ab is covalently bound to an enzyme, which will produce a colored product when exposed to its substrate.
+The amount of color produced is proportional to the amount of Ab present and, indirectly, to the amount of protein in a test sample.
+2.
+Western blots: Western blots (also called immunoblots) are similar to Southern blots, except that it is protein molecules in the sample that are separated by electrophoresis and blotted (transferred) to a membrane.
+The probe is a labeled Ab, which produces a band at the location of its antigen.
+3.
+Challenges of gene therapy include development of vectors, achievement of long-lived expression, and prevention of side effects such as an immune response.
+The first successful gene therapy involved two patients with severe combined immunodeficiency disease (SCID) caused by mutations to the gene for adenosine deaminase (ADA, see p.
+301).
+It utilized mature T lymphocytes transduced ex vivo with a retroviral vector (Fig.
+34.26).
+[Note: Human ADA cDNA is now used.] Since 1990, only a small number of patients (with a variety of disorders, such as hemophilia, cancers, and certain types of blindness) have been treated with gene therapy, with varying degrees of success.
+Gene editing, as opposed to gene addition, allows a mutated gene to be repaired.
+Combinations of DNA-binding molecules (proteins or RNA) and endonucleases are used to identify and cleave the mutated sequence.
+Cleavage activates homologous recombination repair of dsDNA breaks (see p.
+429) that integrates DNA containing the correct sequence into the gene.
+[Note: An endonuclease guided to a specific DNA sequence by a custom-designed RNA has been used in gene editing in human cell lines.
+The technique is based on (and named for) the prokaryotic CRISPR-Cas9 (clustered regularly interspaced short palindromic repeats [CRISPR]-associated protein) system that identifies and cleaves foreign DNA in bacterial cells.
+CRISPR is currently used in the laboratory but not in the clinic.]
+
+X.
+TRANSGENIC ANIMALS
+
+Transgenic animals can be produced by injecting a cloned foreign gene (a transgene) into a fertilized egg.
+If the gene randomly and stably integrates into a chromosome, it will be present in the germline of the resulting animal and can be passed from generation to generation.
+[Note: Rare defects in the platelet receptor for FI result in Glanzmann thrombasthenia (decreased platelet function), whereas autoantibodies to this receptor are a cause of immune thrombocytopenia (decreased platelet number).]
+
+Unnecessary activation of platelets is prevented because 1) an intact vascular wall is separated from the blood by a monolayer of endothelial cells, preventing the contact of platelets with collagen; 2) endothelial cells synthesize prostaglandin I2 (PGI2, or prostacyclin) and nitric oxide, each of which causes vasodilation; and 3) endothelial cells have a cell surface ADPase that converts ADP to adenosine monophosphate.
+V.
+Microscopic examination of her urine revealed a urinary tract infection (UTI).
+Diagnosis: MW is in diabetic ketoacidosis (DKA) that was precipitated by a UTI.
+[Note: Diabetes increases the risk for infections such as UTI.]
+
+Immediate Treatment: MW was rehydrated with normal saline given intravenously (IV).
+Genetics Gem: Autoimmune destruction of pancreatic β cells is characteristic of T1D.
+Of the genetic loci that confer risk for T1D, the human-leukocyte antigen (HLA) region on chromosome 6 has the strongest association.
+The majority of genes in the HLA region are involved in the immune response.
+Review Questions: Choose the ONE best answer.
+RQ1.
+Which of the following statements concerning T1D is correct?
+A.
+In response to physiologic stress (for example, a urinary tract infection), secretion of counterregulatory hormones (such as the catecholamines) results in a rise in blood glucose.
+Glucose is a reducing sugar.
+T1D is caused by lack of insulin as a result of the autoimmune destruction of pancreatic β cells.
+Even individuals on a program of tight glycemic control do not achieve euglycemia.
+RQ2.Correct answer = E.
+The ketone bodies 3-hydroxybutyrate and acetoacetate are organic acids, and their ionization contributes to the proton load of the body.
+Focused History: JF began treatment ~4 days ago with a sulfonamide antibiotic and a urinary analgesic for a urinary tract infection.
+He had been told that his urine would change color (become reddish) with the analgesic, but he reports that it has gotten darker (more brownish) over the last 2 days.
+Septic shock is vasodilatory hypotension (low blood pressure caused by blood vessel dilation) resulting from the production of large amounts of nitric oxide by inducible nitric oxide synthase in response to infection.
+The result is pulmonary and gastrointestinal problems such as respiratory infection and impaired exocrine and endocrine pancreatic functions (pancreatic insufficiency).

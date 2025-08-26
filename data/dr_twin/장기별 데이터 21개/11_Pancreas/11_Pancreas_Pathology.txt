@@ -1,0 +1,971 @@
+Receptor tyrosine kinases (RTKs) are integral membrane proteins (e.g., receptors for insulin, epidermal growth factor, and platelet-derived growth factor [PDGF]); ligand-induced crosslinking activates intrinsic tyrosine kinase domains located in their cytoplasmic tails.
+(Modified from McCarthy NJ, et al: Apoptosis in the development of the immune system: growth factors, clonal selection and bcl-2, CancerMetastasisRev11:157, 1992.) including neurons, cardiac muscle, liver cells, and pancreatic islet cells.
+• Tissue stem cells (also called adult stem cells) are found in intimate association with the differentiated cells of a given tissue.
+They are normally protected within specialized tissue microenvironments called stem cell niches.
+Because these cells are derived from the patient, their differentiated progeny (e.g., insulin-secreting β-cells in a patient with diabetes) can be engrafted without eliciting an immunologically mediated rejection reaction that would occur if the differentiated cells were derived from ES cells obtained from another donor.
+Fig.
+1.22 The production of induced pluripotent stem cells (iPS cells).
+Genes that confer stem cell properties are introduced into a patient’s differentiated cells, giving rise to stem cells that can be induced to differentiate into various lineages.
+•Fat necrosis referstofocalareasoffatdestruction,typicallyresultingfromthereleaseofactivatedpancreaticlipasesintothesubstanceofthepancreasandtheperitonealcavity.Thisoccursinthecalamitousabdominalemergencyknownasacutepancreatitis(Chapter17).Inthisdisorder,pancreaticenzymesthathaveleakedoutofacinarcellsandductsliquefythemembranesoffatcellsintheperitoneum,andlipasessplitthetriglycerideesterscontainedwithinfatcells.Thereleasedfattyacidscombinewithcalciumtoproducegrosslyvisiblechalkywhiteareas(fatsaponification),whichenablethesurgeonandthepathologisttoidentifythelesions(
+
+Fig.2.9 ).Onhistologicexamination,thefociofnecrosiscontainshadowyoutlinesofnecroticfatcellssurroundedbybasophiliccalciumdepositsandaninflammatoryreaction.
+Fig.
+This may result from gene mutations that lead to the production of proteins that cannot fold properly; aging, which is associated with a decreased capacity to correct misfolding; infections, especially viral infections, when large amounts of microbial proteins are synthesized within cells, more than the cell can handle; increased demand for secretory proteins such as insulin in insulin-resistant states; and changes in intracellular pH and redox state.
+http://ebooksmedicine.net
+
+Accumulation of mutations in DNA Cellular replication DECREASED CELL FUNCTIONS, CELL LOSS CELL LOSS Altered transcription Proteins, damaged proteins Insulin/IGF signaling DNA repair Protein homeostasis TOR DECREASED CELL FUNCTIONS COUNTERACTS AGING ROS?
+Defective DNA repair CELLULAR AGING
+
+Fig.
+2.27 Mechanismsthatcauseandcounteractcellularaging.DNAdamage,replicativesenescence,anddecreasedandmisfoldedproteinsareamongthebest-describedmechanismsofcellularaging.Someenvironmentalinfluences,suchascalorierestriction,counteractagingbyactivatingvarioussignalingpathwaysandtranscriptionfactors.IGF, Insulin-likegrowthfactor;ROS, reactiveoxygenspecies;TOR, targetofrapamycin.
+These disorders are sometimes considered the prototypic “telomeropathies.” • Defective protein homeostasis.
+With the passage of time, cells are unable to maintain normal protein homeostasis, because of increased turnover and decreased synthesis caused by reduced translation of proteins and defective activity of chaperones (which promote normal protein folding) and proteasomes (which destroy misfolded proteins).
+The resultant decrease in intracellular proteins can have many deleterious effects on cell survival, replication, and functions.
+The concomitant accumulation of misfolded proteins exacerbates the loss of functional proteins and can trigger apoptosis.
+• There has been great interest in defining biochemical signaling pathways that counteract the aging process, not only because of their obvious therapeutic potential
+
+Senescence Depletion of stem/ of mature cells progenitor cells
+
+Fig.
+2.28 Theroleoftelomeresandtelomeraseinreplicativesenescenceofcells.(A)Mechanismsandconsequencesoftelomereattrition.Repeatedcelldivisionassociatedwithagingleadstoprogressiveshorteningoftelomeres,whichtriggerssenescenceandlossofstemcellpools.(B)Telomereattritionischaracteristicofsomaticcells.Stemcellsmaintaintheirtelomeresandare,therefore,capableofmorecyclesofreplication.Cancercellsfrequentlyactivatetelomeraseandarethusabletomaintaintelomeres.
+Among the biochemical alterations associated with calorie restriction that have been described as playing a role in counteracting the aging process is reduced activation of insulin-like growth factor receptor signaling, which involves a downstream network of kinases and transcription factors.
+Reduced IGF-1 signaling leads to lower rates of cell growth and metabolism and possibly reduced errors in DNA replication, better DNA repair and improve protein homeostasis.
+High blood levels of cytokines cause widespread clinical and pathologic abnormalities such as disseminated intravascular coagulation, hypotensive shock, and metabolic disturbances including insulin resistance and hyperglycemia.
+This clinical triad is known as septic shock; it is discussed in more detail in Chapter 4.
+A syndrome similar to septic shock may occur as a complication of noninfectious disorders, such as severe burns, trauma, pancreatitis, and other serious conditions.
+Collectively these reactions are called systemic inflammatory response syndrome (SIRS).
+We next consider the process of repair, which is a healing response to tissue destruction resulting from inflammation or other causes.
+These types of tissues include hematopoietic cells in the bone marrow and many surface epithelia, such as the basal layers of the squamous epithelia of the skin, oral cavity, vagina, and cervix; the cuboidal epithelia of the ducts draining exocrine organs (e.g., salivary glands, pancreas, biliary tract); the columnar epithelium of the gastrointestinal tract, uterus, and fallopian tubes; and the transitional epithelium of the urinary tract.
+These tissues can readily regenerate after injury as long as the pool of stem cells is preserved.
+Other tissues (called stable tissues) are made up of cells that are normally in the G0 stage of the cell cycle and hence not proliferating, but they are capable of dividing in response to injury or loss of tissue mass.
+These tissues include the parenchyma of most solid organs, such as liver, kidney, and pancreas.
+Pancreas, adrenal, thyroid, and lung have some regenerative capacity.
+[An excellent review of neutrophil generation, recruitment, functions and fates, and their roles in different types of inflammatory reactions.]
+
+Kopp JL, Grompe M, Sander M: Stem cell versus plasticity in liver and pancreas regeneration, Nat Cell Biol 18:238, 2016.
+[An excellent review of the relative contributions of parenchymal cells and stem cells to organ regeneration.]
+
+Mayadas TN, Cullere X, Lowell CA: The multifaceted functions of neutrophils, Ann Rev Pathol Mech Dis 9:181, 2014.
+[An excellent review of neutrophil biology.]
+
+McAnully RJ: Fibroblasts and myofibroblasts: their source, function, and role in disease, Int J Biochem Cell Biol 39:666, 2007.
+[A discussion of the two major types of stroma cells and their roles in tissue repair and fibrosis.]
+
+Nathan C, Ding A: Nonresolving inflammation, Cell 140:871, 2010.
+[A discussion of the abnormalities that lead to chronic inflammation.]
+
+Okin D, Medzhitov R: Evolution of inflammatory diseases, Curr Biol 22:R733–R740, 2012.
+[An interesting conceptual discussion of the balance between the high potential cost and benefit of the inflammatory response and how this balance may be disturbed by environmental changes, accounting for the association between inflammation and many of the diseases of the modern world.]
+
+Page-McCaw A, Ewald AJ, Werb Z: Matrix metalloproteinases and the regulation of tissue remodelling, Nat Rev Mol Cell Biol 8:221, 2007.
+Septic patients exhibit insulin resistance and hyperglycemia.
+At the same time, the proinflammatory cytokines suppress insulin release while simultaneously promoting insulin resistance in the liver and other tissues, likely by impairing the surface expression of GLUT-4, a glucose transporter.
+Hyperglycemia decreases neutrophil function—thereby suppressing bactericidal activity—and causes increased adhesion molecule expression on endothelial cells.
+Protein antigens in myelin (e.g., myelin basic protein)
+
+Antigens of pancreatic islet β cells (insulin, glutamic acid decarboxylase, others)
+
+Enteric bacteria; self antigens?
+These include lipoatrophy (loss of facial fat), lipoaccumulation (excess fat deposition centrally), elevated lipids, insulin resistance, peripheral neuropathy, and premature cardiovascular, kidney, and liver disease.
+Finally, non-AIDS morbidity is far more common than classic AIDS-related morbidity in long-term HAART-treated patients.
+Microscopic deposits of localized amyloid may be found in certain endocrine tumors, such as medullary carcinoma of the thyroid gland, islet tumors of the pancreas, pheochromocytomas, and undifferentiated carcinomas of the stomach, and in the islets of Langerhans in individuals with type 2 diabetes mellitus.
+Some cancers, such as Hodgkin lymphoma, are highly curable, whereas others, such as cancer of the pancreas, are virtually always fatal.
+For example, a small nodule of well-developed and normally organized pancreatic tissue may be found in the submucosa of the stomach, duodenum, or small intestine.
+The designation -oma, connoting a neoplasm, imparts to these lesions an undeserved gravity, as they are usually of trivial significance.
+Although the terminology of neoplasms is regrettably complex, an understanding of the nomenclature is important because it is the language by which a tumor’s nature and significance is communicated among physicians in different disciplines involved in cancer care.
+Fig.
+Cancers of nonendocrine origin may produce so-called “ectopic hormones.” For example, certain lung carcinomas may produce adrenocorticotropic hormone (ACTH), parathyroid hormone– like hormone, insulin, glucagon, and others.
+More is said about these so-called “paraneoplastic” phenomena later.
+Also of relevance in the discussion of differentiation and anaplasia is dysplasia, referring to disorderly proliferation.
+Fig.
+Smoking, particularly of cigarettes, has been be as universal as sunlight or be largely restricted to urban implicated in cancer of the mouth, pharynx, larynx, settings (e.g., asbestos) or particular occupations ( esophagus, pancreas, bladder, and, most significantly, 6.2 ).
+Many different precursor lesions have been described; among the most common are the following:
+
+Table 6.3 Chronic Inflammatory States and Cancer
+
+PancreatitisPancreaticcarcinomaAlcoholism,germlinemutations(e.g.,inthetrypsinogengene)
+
+ChroniccholecystitisGallbladdercancerBileacids,bacteria,gallbladderstones
+
+Refluxesophagitis,EsophagealGastricacidBarrettesophaguscarcinoma
+
+Sjögrensyndrome,MALTlymphomaHashimotothyroiditis
+
+Gastritis/ulcersGastricHelicobacter pylori adenocarcinoma,MALTlymphoma
+
+AdaptedfromTlstyTD,CoussensLM:Tumorstromaandregulationofcancerdevelopment,Ann Rev Pathol Mech Dis 1:119,2006.
+Approximately 30% of all human tumors contain mutated RAS genes, and the frequency is even higher in some specific cancers (e.g., pancreatic adenocarcinoma).
+RAS is a member of a family of small G proteins that bind guanosine nucleotides (guanosine triphosphate [GTP] and guanosine diphosphate [GDP]).
+Signaling by RAS involves the following sequential steps: • Normally, RAS flips back and forth between an excited signal-transmitting state and a quiescent state.
+RAS is inactive when bound to GDP; stimulation of cells by growth factors such as EGF and PDGF leads to exchange of GDP for GTP and subsequent conformational changes
+
+Activation of transcription
+
+Fig.
+6.18 Model for action of RAS.
+When a normal cell is stimulated through a growth factor receptor, inactive (GDP-bound) RAS is activated to a GTP-bound state.
+Activated RAS transduces proliferative signals to the nucleus along two pathways: the so-called “RAF/ERK/MAP kinase pathway” and the PI3 kinase/AKT pathway.
+GDP, Guanosine diphosphate; GTP, guanosine triphosphate; MAP, mitogen-activated protein; PI3, phosphatidylinositol-3.
+Fig.
+6.18 ).
+This excited signal-emitting state is short-lived, however, because the intrinsic guanosine triphosphatase (GTPase) activity of RAS hydrolyzes GTP to GDP, releasing a phosphate group and returning the protein to its quiescent GDP-bound state.
+The GTPase activity of activated RAS is magnified dramatically by a family of GTPase-activating proteins (GAPs), which act as molecular brakes that prevent uncontrolled RAS activation by favoring hydrolysis of GTP to GDP.
+• Activated RAS stimulates downstream regulators of proliferation by several interconnected pathways that converge on the nucleus and alter the expression of genes that regulate growth, such as MYC.
+While details of the signaling cascades (some of which are illustrated in
+
+Fig.
+6.18 ) downstream of RAS are not discussed here, an important point is that mutational activation of these signaling intermediates mimics the growth promoting effects of activated RAS.
+For example, BRAF, which lies in the so-called “RAF/ERK/MAP kinase pathway” is mutated in more than 60% of melanomas and is associated with unregulated cell proliferation.
+Mutations of phosphatidly inositol-3 kinase (PI3 kinase) in the PI3K/AKT pathway also occur with high frequency in some tumor types, with similary consequences.
+RAS most commonly is activated by point mutations in amino acid residues that are either within the GTP-binding pocket or in the enzymatic region that carries out GTP hydrolysis.
+Both kinds of mutations interfere with breakdown of GTP, which is essential to inactivate RAS.
+RAS is thus trapped in its activated, GTP-bound form, and the cell is forced into a continuously proliferating state.
+It follows from this scenario that the consequences of activating mutations in RAS should be mimicked by loss-offunction mutations in GAPs, which would lead to a failure to simulate GTP hydrolysis and thereby restrain RAS.
+For example, germline mutations of CDKN2A, a gene that encodes the CDK inhibitor p16, are present in 25% of melanoma-prone kindreds, and acquired deletion or inactivation of CDKN2A is seen in 75% of pancreatic carcinomas, 40% to 70% of glioblastomas, 50% of esophageal cancers and certain leukemias, and 20% of non–small cell lung carcinomas, soft-tissue sarcomas, and bladder cancers.
+A final consideration of importance in a discussion of growth-promoting signals is that the increased production of oncoproteins does not by itself lead to sustained proliferation of cancer cells.
+There are two built-in mechanisms, cell senescence and apoptosis, that oppose oncogene-mediated cell growth.
+As discussed later, genes that regulate these two braking mechanisms must be disabled to allow the action of oncogenes to proceed unopposed.
+Proto-oncogenes: normalcellulargeneswhoseproductspromotecellproliferation
+
+Oncogenes: mutantoroverexpressedversionsofprotooncogenesthatfunctionautonomouslywithoutarequirementfornormalgrowth-promotingsignals
+
+Oncoproteinspromoteuncontrolledcellproliferationbyseveralmechanisms:
+
+Stimulus-independentexpressionofgrowthfactoranditsreceptor,settingupanautocrineloopofcellproliferation(e.g.,PDGF–PDGFreceptorinbraintumors)
+
+FusionofportionsoftheABL tyrosinekinasegeneandtheBCR proteingene,creatingaBCR-ABL fusiongeneencodingaconstitutivelyactivetyrosinekinase,incertainleukemias
+
+RAScommonlyismutatedinhumancancersandnormallyflipsbetweenrestingGDP-boundstateandactiveGTP-boundstate;mutationsblockhydrolysisofGTPtoGDP,leadingtouncheckedsignaling
+
+ComplexesofcyclinswithCDKsdrivethecellcyclebyphosphorylatingvarioussubstratesandnormallyarecontrolledbyCDKinhibitors.Mutationsingenesencodingcyclins,CDKs,andCDKinhibitorsresultinuncontrolledcellcycleprogressionandarefoundinawidevarietyofcancersincludingmelanomasandbrain,lung,andpancreaticcancers.
+InsensitivitytoGrowthInhibitorySignals:TumorSuppressorGenes
+
+Isaac Newton theorized that every action has an equal and opposite reaction.
+Although Newton was not a cancer biologist, his formulation holds true for cell growth.
+Whereas oncogenes encode proteins that promote cell growth, the products of tumor suppressor genes apply brakes to cell proliferation.
+Disruption of such genes renders cells refractory to growth inhibition and mimics the growth-promoting effects of oncogenes.
+The following discussion describes tumor suppressor genes, their products, and possible mechanisms by which loss of their function contributes to unregulated cell growth.
+In principle, anti-growth signals can prevent cell proliferation by several complementary mechanisms.
+The signal may cause dividing cells to enter G0 (quiescence), where they remain until external cues prod their reentry into the proliferative pool.
+Alternatively, the cells may enter a post-mitotic, differentiated pool and lose replicative potential.
+Mutational inactivation of SMAD4, 1 of the 10 proteins known to be involved in TGF-β signaling, is common in pancreatic cancers.
+In other cancers, by contrast, loss of TGF-β–mediated growth control occurs at a level downstream of the core TGF-β signaling pathway; for example, there may be loss of p21 expression and/or overexpression of MYC.
+TGF-β functioniscompromisedinmanytumorsbymutationsinitsreceptors(colon,stomach,endometrium)orbymutationalinactivationofSMAD genesthattransduceTGF-β signaling(pancreas).
+E-cadherinmaintainscontactinhibition,whichislostinmalignantcells.
+TheAPC geneexertsanti-proliferativeactionsbyregulatingthedestructionofthecytoplasmicproteinβ-catenin.WithalossofAPC,β-cateninisnotdestroyed,andittranslocatestothenucleus,whereitactsasagrowth-promotingtranscriptionfactor.
+Neovascularization has a dual effect on tumor growth: perfusion supplies needed nutrients and oxygen, and newly formed endothelial cells stimulate the growth of adjacent tumor cells by secreting growth factors, such as insulin-like growth factors (IGFs) and PDGF.
+In addition, cleavage products of matrix components (e.g., collagen, laminin) and some growth factors (e.g., insulin-like growth factors I and II) have chemotactic activity for tumor cells.
+Stromal cells also produce paracrine effectors of cell motility, such as hepatocyte growth factor/scatter factor (HGF/ SCF), which binds to receptors on tumor cells.
+Likewise, germ line mutations in the BRCA2 gene increase the risk for developing breast cancer in both men and women, as well as cancers originating from the ovary, prostate, pancreas, bile ducts, stomach, melanocytes, and B lymphocytes.
+Although the functions of BRCA1 and BRCA2 have not been elucidated fully, cells with a defective version of these genes develop chromosomal breaks and severe aneuploidy.
+Indeed, both genes seem to function, at least in part, in the homologous recombination DNA repair pathway.
+For example, BRCA1 forms a complex with other proteins in the homologous recombination pathway and also is linked to the ATM kinase pathway.
+BRCA2 was identified as one of several genes mutated in Fanconi anemia, and the BRCA2 protein has been shown to bind to RAD51, a protein required for homologous recombination.
+Similar to other tumor suppressor genes, both copies of BRCA1 and BRCA2 must be inactivated for cancer to develop.
+Adenomas and carcinomas arising in the beta cells of the pancreatic islets of Langerhans can produce hyperinsulinism, sometimes fatal.
+In recognition of this problem and to avoid spurious quantification, it is common practice to characterize a particular neoplasm in descriptive terms, for example, well-differentiated, mucin-secreting adenocarcinoma of the stomach, or poorly differentiated pancreatic adenocarcinoma.
+Staging.
+Modern imaging techniques permit extension of the method to deeper structures, such as the liver, pancreas, and pelvic lymph nodes.
+Use of this diagnostic modality obviates surgery and its attendant risks.
+Although it entails some difficulties, such as small sample size and sampling errors, in experienced hands it can be reliable, rapid, and useful.
+Other tumor markers used in clinical practice include carcinoembryonic antigen (CEA), which is elaborated by carcinomas of the colon, pancreas, stomach, and breast, and alpha fetoprotein (AFP), which is produced by hepatocellular carcinomas, yolk sac remnants in the gonads, and occasionally teratocarcinomas and embryonal cell carcinomas.
+The ion transport defects lead to http://ebooksmedicine.net
+
+Mendelian Disorders: Diseases Caused by Single-Gene Defects251 abnormally viscid mucous secretions that block the airways and the pancreatic ducts which in turn are responsible for the two most important clinical manifestations: recurrent and chronic pulmonary infections and pancreatic insufficiency.
+In addition, although the exocrine sweat glands are structurally normal (and remain so throughout the course of this disease), a high level of sodium chloride in the sweat is a consistent and characteristic biochemical abnormality in CF.
+At the same time, it must be remembered that CF can present with a bewilderingly variable set of clinical findings.
+This variation in phenotype results from diverse mutations in the CF-associated gene, tissue-specific effects of loss of the CF gene’s function, and the influence of disease modifier genes.
+With an incidence of 1 in 2500 live births in the United States, CF is the most common lethal genetic disease that affects white populations.
+The carrier frequency in the United States is 1 in 20 among Caucasians but significantly lower among African Americans, Asians, and Hispanics.
+CF follows simple autosomal recessive transmission, although even heterozygous carriers have a predisposition toward pulmonary and pancreatic disease at higher rates than the general population.
+The primary defect in CF is reduced production, or abnormal function of an epithelial chloride channel protein encoded by the CF transmembrane conductance regulator (CFTR) gene.
+Disruptive mutations in CFTR render the epithelial membranes relatively impermeable to chloride ions (
+
+Fig.
+7.3 ).
+However, the impact of this defect on transport function is tissue specific.
+The major function of the CFTR protein in the sweat gland ducts is to reabsorb luminal chloride ions and augment sodium reabsorption through the epithelial sodium channel (ENaC).
+Therefore, in the sweat ducts, loss of CFTR function leads to decreased reabsorption of sodium chloride and production of hyper-tonic (“salty”) sweat (
+
+Fig.
+7.3 , top).
+Pancreatic insufficiency, a feature of classic CF, is virtually always present in patients who carry CFTR mutations with abnormal bicarbonate conductance.
+Since the CFTR gene was cloned in 1989, more than 1800 disease-causing mutations have been identified.
+They can be classified on the basis of clinical course of CF or the nature of the underlying defect.
+Mechanistically, they may result in reduced quantity of  functional CFTR that reaches the cell surface or reduced function of CFTR that reaches the cell surface.
+As we shall see these differences impact on the development of treatment strategies.
+They can also be classified as severe or mild, depending on the clinical phenotype.
+Severe mutations are associated with complete loss of CFTR protein function, whereas mild mutations allow some residual function.
+The most common severe CFTR mutation is a deletion of three nucleotides coding for phenylalanine at amino acid position 508 (ΔF508).
+This causes misfolding and total loss of the CFTR.
+Worldwide, ΔF508 mutation is found in approximately 70% of patients with CF.
+Since CF is an autosomal recessive disease, affected persons harbor mutations on both alleles.
+As discussed later, the nature of mutations on the two alleles influences the overall phenotype, as well as organ-specific manifestations.
+Although CF remains one of the best-known examples of the “one gene–one disease” axiom, there is increasing evidence that other genes modify the frequency and severity of organ-specific manifestations.
+Pancreatic abnormalities are present in 85% to 90% of patients.
+In the milder cases, there may be only accumulations of mucus in the small ducts, with some dilation of the exocrine glands.
+In more advanced cases, usually seen in older children or adolescents, the ducts are totally plugged, causing atrophy of the
+
+Fig.
+7.5 ).
+The total loss lead to vitamin A deficiency.
+This may contribute to squamous metaplasia of the lining epithelium of the pancreatic ducts, which tions.
+Thick viscid plugs of mucus also may be found in the small
+
+Azoospermia Infertility Bilateral obstruction of vas deferens
+
+Fig.
+7.4 Tissues affected in patients with CF.
+(Adapted from Cutting GR: Cystic fibrosis genetics: from molecular understanding to clinical application.
+Nat Rev Genet 16:45, 2015.) intestine of infants.
+Sometimes these cause small bowel obstruction, known as meconium ileus.
+Fig.
+7.6).
+7.5 Mild to moderate changes of CF in the pancreas.
+The ducts are dilated and plugged with eosinophilic mucin, and the parenchymal glands are atrophic and replaced by fibrous tissue.
+Fig.
+Exocrine pancreatic insufficiency occurs in a majority (85% to 90%) of patients and is associated with “severe” CFTR mutations on both alleles (e.g., ΔF508/ΔF508).
+By contrast, 10% to 15% of patients, who have one “severe” and one “mild” CFTR mutation, or two “mild” CFTR mutations, retain sufficient pancreatic exocrine function that enzyme supplementation is not required—the pancreas-sufficient phenotype.
+Pancreatic insufficiency is associated with malabsorption of protein and fat and increased fecal loss.
+The pancreas-sufficient phenotype usually is not associated with other gastrointestinal complications, and in general, these patients demonstrate excellent growth and development.
+Significant liver disease occurs late in the natural history of CF and is foreshadowed by pulmonary and pancreatic involvement; with increasing life expectancy, liver disease is now the third most common cause of death in patients with CF (after cardiopulmonary and transplant-related complications).
+There have been major improvements in the management of acute and chronic complications of CF, including more potent anti-microbial therapies, pancreatic enzyme replacement, and bilateral lung transplantation.
+Importantly, two new forms of treatment aimed at increasing CFTR protein function in certain CFTR variants have been approved.
+For example, a group of agents known as CFTR “potentiators” are used in a minority (~3% to 5%) of CF patients who harbor a G155D mutation in the CFTR gene.
+In this variant, functionally defective CFTR is present in otherwise normal amounts at the cell membrane; the orally bioavailable CFTR “potentiator” partially restores the critical ion transport functions to the defective channel.
+Another approved drug contains a combination of two agents—one the aforementioned potentiator and the second a drug that increases the transport of the defective Δ508 CFTR protein to the cell membrane.
+Pancreaticinsufficiencyisextremelycommon;infertilitycausedbycongenitalbilateralabsenceofvasdeferensisacharacteristicfindinginadultpatientswithCF.
+Maternal hyperglycemia–induced fetal hyperinsulinemia results in fetal macrosomia (organomegaly and increased body fat and muscle mass); cardiac anomalies, neural tube defects, and other CNS malformations are some of the major anomalies seen in diabetic embryopathy.
+Conversely, the compensatory high blood levels of insulin in infants of diabetic mothers can suppress surfactant synthesis, counteracting the effects of steroids.
+This may explain, in part, why infants of diabetic mothers are at higher risk for developing RDS.
+Labor is known to increase surfactant synthesis; accordingly, cesarean section performed before the onset of labor also may be associated with increased risk for RDS.
+Examples are a pancreatic tissue “rest” found in the wall of the stomach or small intestine and a small mass of adrenal cells found in the kidney, lungs, ovaries, or elsewhere.
+Of all candidate “WT2” genes, imprinting abnormalities of insulinlike growth factor-2 (IGF2) have the strongest relationship to tumor predisposition in persons with BWS.
+IGF2 normally is expressed solely from the paternal allele, whereas the maternal allele is imprinted.
+In some Wilms tumors, loss of imprinting (i.e., reexpression of IGF2 by the maternal allele) can be demonstrated, leading to overexpression of the IGF2 protein, which is postulated to result in both organ enlargement and tumorigenesis.
+In addition to Wilms tumors, patients with BWS also are at increased risk for the development of hepatoblastoma, adrenocortical tumors, rhabdomyosarcomas, and pancreatic tumors.
+http://ebooksmedicine.net
+
+Fig.
+8.7 Adverseeffectsofsmoking.Themorecommonareinboldface.Cancer of oral cavity Cancer of larynx Cancer of esophagus Cancer of lung Myocardial infarction Peptic ulcer Cancer of pancreas Systemic atherosclerosis Chronic bronchitis, emphysema
+
+Cancer of bladder next are some of the agents contained in tobacco and diseases associated with tobacco consumption.
+Adverse effects of smoking in various organ systems are shown in
+
+Fig.
+8.7
+
+The number of potentially noxious chemicals in tobacco smoke is vast;
+
+Table 8.3 presents only a partial list and includes the type of injury produced by these agents.
+Nicotine, an alkaloid present in tobacco leaves, is not a direct cause of tobacco-related diseases, but it is highly addictive.
+Nicotine binds to receptors in the brain and, through the
+
+Table 8.3 Effects of Selected Tobacco Smoke Constituents
+
+NicotineGanglionicstimulationanddepression,tumorpromotion http://ebooksmedicine.net
+
+Table 8.4 Organ-Specific Carcinogens in Tobacco Smoke
+
+Lung,larynxPolycyclicaromatichydrocarbons4-(Methylnitrosoamino)-1-(3-pyridyl)1-butanone(NNK)210Polonium
+
+PancreasNNK(?)
+
+Bladder4-Aminobiphenyl,2-naphthylamine
+
+Oralcavity:smokingPolycyclicaromatichydrocarbons,NNK,NNN
+
+Oralcavity:snuffNNK,NNN,210polonium
+
+DatafromSzczesnyLB,HolbrookJH:Cigarettesmoking.InRomWH,editor:Environmental and occupational medicine, ed2,Boston,1992,Little,Brown,pp1211.
+In addition to lung cancers, tobacco smoke contributes to the development of cancers of the oral cavity, esophagus, pancreas, and bladder.
+Table 8.4 lists organ-specific carcinogens contained in tobacco smoke.
+Chronic alcoholics suffer significant morbidity and have a shortened life span, related principally to damage to the liver, GI tract, CNS, cardiovascular system, and pancreas.
+Vitamin A is a fat-soluble vitamin, and its absorption requires bile, pancreatic enzymes, and some level of antioxidant activity in the food.
+Retinol (generally ingested as retinol ester) and β-carotene are absorbed through the intestinal wall, where β-carotene is converted to retinol (
+
+Fig.
+8.18 ).
+Its main components are leptin and adiponectin produced by fat cells, insulin from the pancreas, ghrelin from the stomach, and peptide YY from the ileum and colon.
+Leptin reduces food intake and is discussed in further detail later.
+Ghrelin secretion stimulates appetite, and it may function as a “meal-initiating” signal.
+In closing it should be mentioned that, like leptin, insulin also exerts anorexigenic responses.
+However, the mechanism of this effect of insulin is less clear, and most of the evidence suggests the primacy of leptin in the regulation of adiposity.
+It also decreases glucose production in the liver, causing an increase in insulin sensitivity and protecting against the metabolic syndrome.
+In addition to its metabolic effects, adiponectin has anti-diabetic, anti-inflammatory, anti-atherogenic, anti-proliferative, and cardioprotective effects.
+Its serum levels are lower in obese than in lean individuals.
+These effects contribute to obesity-associated insulin resistance, type 2 diabetes, nonalcoholic fatty liver disease (Chapter 14), and possibly increased risk of certain cancers, discussed later.
+The inflammasome stimulates secretion of IL-1, which induces insulin resistance.
+The following associations are worthy of note:
+
+Obesity is associated with insulin resistance and hyperinsulinemia, important features of type 2 diabetes (Chapter 20).
+Excess insulin, in turn, may play a role in the retention of sodium, expansion of blood volume, production of excess norepinephrine, and smooth muscle proliferation that are the hallmarks of hypertension.
+Whatever the mechanism, the risk of developing hypertension among previously normotensive persons increases proportionately with weight.
+Whatever the cause, it is thought that chronic inflammation may contribute to many of the complications of obesity, including insulin resistance, metabolic abnormalities, thrombosis, cardiovascular disease, and cancer.
+Elevated insulin levels.
+Insulin resistance leads to hyperinsulinemia, which includes multiple effects that may directly or indirectly contribute to cancer.
+For example, hyperinsulinemia causes a rise in levels of free insulin-like growth factor-1 (IGF-1).
+IGF-1 is a mitogen, and its receptor, IGFR-1, is highly expressed in many human cancers.
+IGFR-1 activates the RAS and PI3K/AKT pathways, which promote the growth of both normal and neoplastic cells (Chapter 6).
+Obesityisadisorderofenergyregulation.Itincreasestheriskforanumberofimportantconditionssuchasinsulinresistance,type2diabetes,hypertension,andhypertriglyceridemia,whichareassociatedwiththedevelopmentofcoronaryarterydisease.
+Theregulationofenergybalanceisverycomplex.Ithasthreemaincomponents:(1)afferentsignals,providedmostlybyinsulin,leptin,ghrelin,andpeptideYY;(2)thecentralhypothalamicsystem,whichintegratesafferentsignalsandtriggerstheefferentsignals;and(3)efferentsignals,whichcontrolenergybalance.
+[A succinct review of the afferent pathways to obesity.]
+
+Wilson J, Enriori PJ: A talk between fat tissue, gut, pancreas, and brain to control body weight, Mol Cell Endocrinol 418:108, 2015.
+Other normal defenses within the gastrointestinal tract include (1) the layer of viscous mucus covering the intestinal epithelium, (2) lytic pancreatic enzymes and bile detergents, (3) mucosal anti-microbial peptides called defensins, (4) normal flora, and (5) secreted IgA antibodies.
+Hostdefensesagainstinfectioninclude:
+
+Skin:toughkeratinizedbarrier,lowpH,fattyacids,normalmicrobiota
+
+Respiratorysystem:alveolarmacrophagesandmucociliaryclearancebybronchialepithelium,IgA
+
+Gastrointestinalsystem:acidicgastricpH,viscousmucus,pancreaticenzymesandbile,defensins,IgA,andnormalflora
+
+Urogenitaltract:repeatedflushingandacidicenvironmentcreatedbycommensalvaginalflora
+
+Infectious agents establish infection and damage tissues by any of three mechanisms:
+
+They can contact or enter host cells and directly cause death of infected cells.
+Associated with central obesity (Chapter 8), this clinical entity is characterized by insulin resistance, hypertension, dyslipidemia (elevated triglycerides and depressed HDL), hypercoagulability, and a pro-inflammatory state, which may be triggered by cytokines released from adipocytes.
+ThisdisorderismarkedbytissuefibrosisassociatedwithfrequentinfiltratingIgG4expressingplasmacells.AsdiscussedinChapter5,IgG4relateddiseasescanalsoaffectavarietyoftissues,includingthepancreas,biliarysystem,thyroidgland,andsalivarygland.Affectedindividualshaveaortitisandperiaortitisthatweakenthewallsufficientlyinsomecasestogiverisetoaneurysms.Recognitionofthisentityisimportantsinceitrespondswelltosteroidtherapy.
+Mycotic AAAs occurwhencirculatingmicroorganisms(asinbacteremiafrominfectiveendocarditis)seedtheaneurysmwallortheassociatedthrombus;theresultingsuppurationacceleratesthemedialdestructionandmayleadtorapiddilationandrupture.
+Fig.
+Cavernous hemangiomas constitute one component of von Hippel-Lindau disease (Chapter 23), in which vascular lesions are commonly found in the cerebellum, brain stem, retina, pancreas, and liver.
+On entering the duodenum, haptocorrin–B12 complexes are processed by pancreatic proteases; this releases B12, which attaches to intrinsic factor secreted from the parietal cells of the gastric fundic mucosa.
+3.
+12.30 Pathophysiologyofdisseminatedintravascularcoagulation.Massive tissue destruction Activation of plasmin Microangiopathic hemolytic anemia Proteolysis of clotting factors Fibrin split products Inhibition of thrombin, platelet aggregation, and fibrin polymerization Endothelial injury Platelet aggregation Consumption of clotting factors and platelets Sepsis Fibrinolysis Bleeding Ischemic tissue damage Vascular occlusion Widespread microvascular thrombosis
+
+Table 12.12 Major Disorders Associated With Disseminated Intravascular Coagulation
+
+Carcinomasofpancreas,prostate,lung,andstomachAcutepromyelocyticleukemia
+
+Acuteintravascularhemolysis,snakebite,gianthemangioma,shock,heatstroke,vasculitis,aorticaneurysm,liverdisease
+
+Release of tissue factor
+
+MORPHOLOGYInDIC,microthrombi aremostoftenfoundinthearteriolesandcapillariesofthekidneys,adrenals,brain,andheart,butnoorganisspared.Theglomerulicontainsmallfibrinthrombi.Thesemaybeassociatedwithonlyasubtle,reactiveswellingoftheendothelialcellsorvaryingdegreesoffocalglomerulitis.Themicrovascularocclusionsgiverisetosmallinfarctsintherenalcortex.Inseverecasestheischemiacandestroytheentirecortexandcausebilateralrenalcorticalnecrosis.InvolvementoftheadrenalglandscanproducetheWaterhouse-Friderichsen syndrome (Chapter20).Microinfarctsalsoarecommonlyencounteredinthebrainandareoftensurroundedbymicroscopicorgrossfociofhemorrhage.Thesecangiverisetobizarreneurologicsigns.Similarchangesareseenintheheartandoftenintheanteriorpituitary.DICmaycontributetothedevelopmentofSheehan postpartum pituitary necrosis (Chapter19).ThebleedingtendencyassociatedwithDICismanifestednotonlybylarger-than-expectedhemorrhagesnearfociofinfarctionbutalsobydiffusepetechiaeandecchymosesontheskin,serosalliningsofthebodycavities,epicardium,endocardium,lungs,andmucosalliningoftheurinarytract.
+As might be imagined, depending on the balance between clotting and bleeding tendencies, the range of possible clinical manifestations is enormous.
+In general, acute DIC (e.g., that associated with obstetric complications) is dominated by bleeding, whereas chronic DIC (e.g., as occurs in those with cancer) tends to manifest with signs and symptoms related to thrombosis.
+The abnormal clotting usually is confined to the microcirculation, but large vessels are involved on occasion.
+Local invasion into the duodenum, pancreas, and retroperitoneum is also characteristic.
+When possible, surgical resection remains the preferred treatment for gastric adenocarcinoma.
+Neuroendocrine tumors, also referred to as carcinoid tumors, arise from neuroendocrine organs (e.g., the endocrine pancreas) and neuroendocrine-differentiated gastrointestinal epithelia (e.g., G cells).
+Rare duodenal gastrin-producing neuroendocrine tumors, also termed gastrinomas, may present with symptoms related to increased acid production, including pain and/or bleeding from gastroduodenal ulcers, refractory gastroesophageal reflux, and diarrhea due to inactivation of pancreatic enzymes by excessive gastric acid.
+The chronic malabsorptive disorders most commonly encountered in Western countries are pancreatic insufficiency, celiac disease, and Crohn disease.
+Environmental enteric dysfunction, or environmental enteropathy, which has a malabsorptive component, is pervasive in some communities within developing countries.
+Owing to mutations of the epithelial cystic fibrosis transmembrane conductance regulator (CFTR), individuals with cystic fibrosis have defects in intestinal and pancreatic ductal ion transport.
+This abnormality interferes with bicarbonate, sodium, and water secretion, ultimately resulting in inadequate luminal hydration.
+The viscous luminal contents may result in meconium ileus, which is present in up to 10% of newborns with cystic fibrosis.
+In the pancreas the ducts are plugged by thick mucus.
+This leads to obstruction, low-grade chronic autodigestion of the pancreas, and eventual exocrine pancreatic insufficiency in more than 80% of patients.
+The result is failure of the intraluminal phase of nutrient absorption, which can be effectively treated in most patients with oral enzyme supplementation.
+Gluten is digested by luminal and brush border enzymes into amino acids and peptides, including a 33–amino acid gliadin peptide that is resistant to degradation by gastric, pancreatic, and small-intestinal proteases (Fig.
+15.21 ).
+Themalabsorptionassociatedwithcysticfibrosisistheresultofpancreatic insufficiency (i.e.,inadequatepancreaticdigestiveenzymes)anddeficient luminal breakdown ofnutrients.
+Peutz-Jeghers syndrome is a rare autosomal dominant disorder defined by the presence of multiple gastrointestinal hamartomatous polyps and mucocutaneous hyperpigmentation that carries an increased risk for http://ebooksmedicine.net
+
+TuberoussclerosisInfancytoTSC1,TSC2 Hamartomatouspolyps(rectal)Facialangiofibroma,corticaladulthood tubers,renalangiomyolipoma development of several malignancies, including cancers of the colon, pancreas, breast, lung, ovaries, uterus, and testes, as well as other unusual neoplasms.
+Germ line loss-of-function mutations in the LKB1/STK11 gene are present in approximately half of the patients with the familial form of Peutz-Jeghers syndrome, as well as a subset of patients with the sporadic form.
+LKB1/STK11 encodes a tumor suppressive protein kinase that regulates cellular metabolism, yet another example of links between alterned metabolism, abnormal cell growth, and cancer risk.
+Type 1, more common in middle-age and older individuals, is characterized by the presence of antinuclear (ANA), anti–smooth muscle actin (SMA), antimitochondrial (AMA), and anti–soluble liver antigen/ liver-pancreas antigen (anti-SLA/LP) antibodies.
+NAFLD is consistently associated with insulin resistance and the metabolic syndrome (Chapter 8).
+Other commonly associated abnormalities are as follows:
+
+Type 2 diabetes (or family history of the condition)
+
+Obesity, primarily central obesity (body mass index >30 kg/m2 in whites and >25 kg/m2 in Asians)
+
+Dyslipidemia (hypertriglyceridemia, low high-density lipoprotein cholesterol, high low-density lipoprotein cholesterol)
+
+The key initiating events in NAFLD appear to be the development of obesity and insulin resistance, the latter within both adipose tissue and the liver.
+These factors combine to increase the mobilization of free fatty acids from adipose tissue, which are taken up by hepatocytes, and to stimulate the synthesis of fatty acids within hepatocytes.
+Excessive intrahepatic lipids and their metabolic intermediates enhance insulin resistance in the liver and sensitize hepatocytes to the toxic effects of inflammatory cytokines, which are produced in increased amounts in the setting of the metabolic syndrome.
+In addition, hepatocytes in patients with NASH show evidence of inflammasome activation, possibly due to direct or indirect effects of particular lipids, leading to local release of the pro-inflammatory cytokine IL-1.
+Current therapy is directed toward obesity reduction and reversal of insulin resistance.
+Hemochromatosis is caused by excessive absoprtion of iron, which is primarily deposited in parenchymal organs such as the liver and pancreas, as well as in the heart, joints, and endocrine organs.
+It results most commonly from an inherited disorder, hereditary hemochromatosis.
+When iron accumulation occurs as a consequence of parenteral administration of iron, usually in the form of transfusions, it is called acquired hemochromatosis.
+Secondary iron overload also can complicate diseases that are associated with persistent ineffective erythropoiesis, particularly thalassemia and myelodysplastic syndromes (Chapter 12).
+As discussed in Chapter 12, the total body iron pool ranges from 2 to 6 gm in normal adults; about 0.5 gm is stored in hepatocytes.
+MORPHOLOGYThemorphologicchangesinseverehemochromatosisarecharacterizedprincipallyby(1)tissue deposition of hemosiderin inthefollowingorgans(indecreasingorderofseverity):liver,pancreas,myocardium,pituitarygland,adrenalgland,thyroidandparathyroidglands,joints,andskin;(2)cirrhosis;and(3)pancreatic fibrosis.Intheliver,ironbecomesevidentfirstasgolden-yellowhemosideringranulesinthecytoplasmofperiportalhepatocytes,whichcanbehistochemicallystainedwithPrussianblue(
+
+Fig.16.20 ).Withincreasingironload,thereisprogressivedepositionintherestofthelobule,thebileductepithelium,andKupffercells.Atthisstage,thelivertypicallyisslightlyenlargedandchocolatebrown.Fibrousseptadevelopslowly,linkingportaltractstoeachotherandleadingultimatelytocirrhosis inanintenselypigmented(verydarkbrowntoblack)liver.
+Thepancreas alsobecomespigmented,acquiresdiffuseinterstitialfibrosis,andmayshowparenchymalatrophy.Hemosiderinisfoundintheacinarandtheisletcellsandsometimesintheinterstitialfibrousstroma.Theheart oftenisenlarged,withhemosideringranuleswithinthemyocardialfibers.Thepigmentationmayinduceastrikingbrowncolorationofthemyocardium.Adelicateinterstitialfibrosismayappear.Althoughskin pigmentation ispartiallyattributabletohemosiderindepositionindermalmacrophagesandfibroblasts,mostofthecolorationresultsfromincreasedepidermalmelaninproduction.Thecombinationofthesepigmentsrenderstheskinslate-gray.Withhemosiderindepositioninthejointsynoviallinings,anacutesynovitismaydevelop.Thereisalsoexcessivedepositionofcalciumpyrophosphate,whichdamagesthearticularcartilageandsometimesproducesdisablingpolyarthritis,referredtoaspseudogout.
+Withtheonsetofcirrhosis,thetestesmaybecomeatrophic.
+The principal manifestations include hepatomegaly, abdominal pain, skin pigmentation (particularly in sun-exposed areas), deranged glucose homeostasis or frank diabetes mellitus due to destruction of pancreatic islets, cardiac dysfunction (arrhythmias, cardiomyopathy), and atypical arthritis.
+In some patients, the presenting complaint is hypogonadism (e.g., amenorrhea in the female, impotence and loss of libido in the male).
+HemochromatosisismostcommonlycausedbymutationsintheHFE geneandlesscommonlybymutationsinothergenes,allofwhichresultindecreasedhepcidinlevelsorfunctionandincreasedintestinalironuptake.Itischaracterizedbyaccumulationofironintheliver,pancreas,andothertissues.
+16.22 http://ebooksmedicine.net
+
+Table 16.4 Major Causes of Jaundice
+
+Excess Production of Bilirubin
+
+Hemolytic anemiasResorption of blood from internal hemorrhage (e.g., alimentary tract bleeding, hematomas)Ineffective erythropoiesis (e.g., pernicious anemia, thalassemia)
+
+Physiologic jaundice of the newbornDiffuse hepatocellular disease (e.g., viral or drug-induced hepatitis, cirrhosis)
+
+Drug-induced canalicular membrane dysfunction (e.g., oral contraceptives, cyclosporine)Hepatocellular damage or toxicity (e.g., viral or drug-induced hepatitis, total parenteral nutrition, systemic infection)
+
+Inflammatory destruction of intrahepatic bile ducts (e.g., primary biliary cirrhosis, primary sclerosing cholangitis, graft-versus-host disease, liver transplantation)
+
+External compression (e.g., carcinoma of the pancreas) which is immediately reduced to bilirubin by biliverdin reductase.
+Bilirubin thus formed is released and binds to serum albumin (step 2), which is critical since bilirubin is virtually insoluble in aqueous solutions at physiologic pH and also highly toxic to tissues.
+Chronic pancreatitis and chronic cholecystitis due to involvement of the pancreatic ducts and gallbladder are also seen.
+Large bile duct obstruction ismostcommonlyassociatedwithgallstonesandmalignanciesinvolvingtheheadofthepancreas.Chronicobstructioncanleadtocirrhosis.
+Neonatal cholestasis isnotaspecificentity;itisvariouslyassociatedwithcholangiopathiessuchasbiliary atresia andavarietyofdisorderscausingconjugatedhyperbilirubinemiaintheneonate,collectivelyreferredtoasneonatal hepatitis.
+In the United States, less than 5% to 6% of the population younger than 40 years of age has stones, in contrast with 25% to 30% of those older than http://ebooksmedicine.net
+
+Table 16.6 Risk Factors for Gallstones
+
+Demography:NorthernEuropeans,NorthandSouthAmericans,Native
+
+Americans,MexicanAmericansAdvancingageFemalesexhormones
+
+Demography:AsianmorethanWestern,ruralmorethanurbanChronichemolysis(e.g.,sicklecellanemia,hereditaryspherocytosis)BiliaryinfectionGastrointestinaldisorders:ilealdisease(e.g.,Crohndisease),ileal resectionorbypass,cysticfibrosiswithpancreaticinsufficiency 80 years of age.
+The prevalence in women of all ages is about twice as high as in men.
+Ethnic and geographic.
+Cholesterol gallstone prevalence approaches 50% to 75% in certain Native American populations (Pima, Hopi, and Navajo), whereas pigment stones are rare.
+The high prevalence in these populations seems to be related to biliary cholesterol hypersecretion.
+Heredity.
+[A review hepatocellular carcinoma pathogenesis seen through the prism of analysis of cancer genomes.] http://ebooksmedicine.net studentconsult.com
+
+The pancreas is a transversely oriented retroperitoneal organ extending from the so-called “C loop” of the duodenum to the hilum of the spleen.
+Although the pancreas does not have well-defined anatomic subdivisions, adjacent vessels and ligaments serve to demarcate the organ into a head, body, and tail.
+The pancreas is really two organs packaged into one.
+The islets of Langerhans scattered in the pancreas serve critical endocrine functions, and the exocrine portion that makes up the bulk of this organ is a major source of enzymes that are essential for digestion.
+Diseases affecting the pancreas can be the source of significant morbidity and mortality.
+Unfortunately, the retroperitoneal location of the pancreas and the generally vague nature of signs and symptoms associated with its injury or with dysfunction of the exocrine portion allow many pancreatic diseases to progress undiagnosed for extended periods of time; thus, recognition of pancreatic disorders requires a high degree of suspicion.
+The pancreas gets its name from the Greek pankreas, meaning “all flesh,” and is a complex lobulated organ.
+The endocrine portion constitutes only 1% to 2% of the pancreas and is composed of about 1 million cell clusters, the islets of Langerhans; these cells secrete insulin, glucagon, and somatostatin.
+The most significant disorders of the endocrine pancreas are diabetes mellitus and neoplasms; these are discussed in detail in Chapter 20 and are not discussed further here.
+The exocrine pancreas is composed of acinar cells and the ductules and ducts that convey their secretions to the duodenum.
+The acinar cells are responsible for the synthesis of digestive enzymes, which are mostly made as inactive pro-enzymes that are stored in zymogen granules.
+When
+
+The contributions of those who authored this chapter in previous editions of this book are gratefully acknowledged.
+The epithelial cells lining the ducts also are active participants in pancreatic secretion: The cuboidal cells that line the smaller ductules secrete bicarbonate-rich fluid, while the columnar cells lining the larger ducts produce mucin.
+The epithelial cells of the ducts also express the cystic fibrosis transmembrane conductance regulator (CFTR); aberrant function of this membrane protein affects the biochemical content and viscosity of pancreatic secretions.
+CFTR has a fundamental role in the pathophysiology of pancreatic disease in individuals with cystic fibrosis (Chapter 7).
+As discussed later, autodigestion of the pancreas (e.g., in pancreatitis) can be a catastrophic event.
+A number of “fail-safe” mechanisms have evolved to minimize the risk for occurrence of this phenomenon:
+
+A majority of pancreatic enzymes are synthesized as inactive pro-enzymes and sequestered in membrane-bound zymogen granules, as mentioned earlier.
+Activation of pro-enzymes requires conversion of trypsinogen to trypsin by duodenal enteropeptidase (also called enterokinase).
+Trypsin inhibitors (e.g., SPINK1, also known as pancreatic secretory trypsin inhibitor) also are secreted by acinar and ductal cells.
+Trypsin cleaves and inactivates itself, a negative feedback mechanism that normally puts a limit on local levels of activated trypsin.
+Acinar cells are remarkably resistant to the action of activated enzymes such as trypsin, chymotrypsin, and phospholipase A2.
+Diseases of the exocrine pancreas include cystic fibrosis, congenital anomalies, acute and chronic pancreatitis, and neoplasms.
+Cystic fibrosis is discussed in detail in Chapter 7; the other pathologic processes are discussed in this chapter.
+http://ebooksmedicine.net
+
+Pancreatic development is a complex process involving fusion of dorsal and ventral primordia; subtle deviations in this process frequently give rise to congenital variations in pancreatic anatomy.
+While most of these do not cause clinical disease, variants (especially in ductal anatomy) can present challenges to the endoscopist and the surgeon.
+For example, failure to recognize idiosyncratic anatomy could result in inadvertent severing of a pancreatic duct during surgery, resulting in pancreatitis.
+Very rarely, the pancreas may be totally absent, a condition usually (but not invariably) associated with additional severe malformations that are incompatible with life.
+Pancreatic duodenal homeobox 1 (PDX1) is a homeodomain transcription factor critical for normal pancreatic development, and germline mutations of this gene have been associated with pancreatic agenesis.
+Pancreas divisum is the most common congenital anomaly of the pancreas, with an incidence of 3% to 10%.
+In most individuals, the main pancreatic duct (the duct of Wirsung) joins the common bile duct just proximal to the papilla of Vater, and the accessory pancreatic duct (the duct of Santorini) drains into the duodenum through a separate minor papilla.
+Pancreas divisum is caused by a failure of fusion of the fetal duct systems of the dorsal and ventral pancreatic primordia.
+As a result, the bulk of the pancreas (formed by the dorsal pancreatic primordium) drains into the duodenum through the small-caliber minor papilla.
+The duct of Wirsung in individuals with divisum drains only a small portion of the head of the gland through the papilla of Vater.
+More than 95% of individuals are asymptomatic.
+The remaining 5% develop acute or chronic pancreatitis, possibly related to inadequate drainage of pancreatic secretions through the minor papilla.
+Annular pancreas is a relatively uncommon variant of pancreatic fusion in which a ring of pancreatic tissue completely encircles the duodenum.
+It can manifest with signs and symptoms of duodenal obstruction such as gastric distention and vomiting.
+Aberrantly situated, or ectopic, pancreatic tissue occurs in about 2% of the population; favored sites are the stomach and duodenum, followed by the jejunum, Meckel diverticulum, and ileum.
+These embryologic rests typically are small (ranging from millimeters to centimeters in diameter) and are located in the submucosa; they are composed of normal pancreatic acini with occasional islets.
+Though usually incidental and asymptomatic, ectopic pancreas may become inflamed, leading to pain, or—rarely—can cause mucosal bleeding.
+Approximately 2% of pancreatic neuroendocrine tumors (Chapter 20) arise in ectopic pancreatic tissue.
+Congenital cysts result from anomalous development of the pancreatic ducts.
+In polycystic disease, the kidneys, liver, and pancreas may all contain cysts (Chapter 14).
+These benign cysts contain clear serous fluid—an important point of distinction from pancreatic cystic neoplasms, which often are mucinous (discussed later).
+Inflammatory disorders of the pancreas are divided into acute and chronic forms.
+In acute pancreatitis, function can return to normal if the underlying cause of inflammation is removed.
+By contrast, chronic pancreatitis causes irreversible destruction of exocrine pancreas.
+Acute pancreatitis is a reversible inflammatory disorder that varies in severity, from focal edema and fat necrosis to widespread hemorrhagic necrosis.
+This is a relatively common condition, with an annual incidence of 10 to 20 per 100,000 people in the Western world.
+The most common cause of acute pancreatitis in the United States is the impaction of gallstones within the common bile duct, impeding the flow of pancreatic enzymes through the ampulla of Vater (“gallstone pancreatitis”); this is closely followed by pancreatitis secondary to excessive alcohol intake.
+Overall, gallstones and alcoholism account for greater than 80% of acute pancreatitis cases, with the remaining caused by a multitude of factors (
+
+Table 17.1 ).
+These include the following:
+
+Non–gallstone-related obstruction of the pancreatic ducts (e.g., due to pancreatic cancer or other periampullary neoplasms, pancreas divisum, biliary “sludge,” or parasites, particularly Ascaris lumbricoides and Clonorchis sinensis)
+
+Medications including anti-convulsants, cancer chemotherapeutic agents, thiazide diuretics, estrogens, and more than 85 others in clinical use
+
+Infections with mumps virus or coxsackievirus, which can directly infect pancreatic exocrine cells
+
+Metabolic disorders, including hypertriglyceridemia, hyperparathyroidism, and other hypercalcemic states http://ebooksmedicine.net
+
+Table 17.1 Etiologic Factors in Acute Pancreatitis
+
+HyperlipoproteinemiaHypercalcemiaDrugs(e.g.,azathioprine) *MostcommoncausesintheUnitedStates.
+Ischemia due to vascular thrombosis, embolism, vasculitis, or shock
+
+Trauma, both blunt force and iatrogenic during surgery or endoscopy
+
+Germline mutations involving genes encoding pancreatic enzymes or their inhibitors.
+For example, hereditary pancreatitis is a rare autosomal dominant disease with 80% penetrance that is characterized by recurrent attacks of severe pancreatitis, usually beginning in childhood.
+It is caused by mutations in the PRSS1 gene, which encodes trypsinogen, the proenzyme of pancreatic trypsin.
+As a result of this unbridled protease activity, the pancreas is prone to autodigestion and injury.
+Loss-of-function mutations in genes that encode protease inhibitors such as SPINK1 are less commonly associated with hereditary pancreatitis.
+Of note, 10% to 20% of cases of acute pancreatitis have no identifiable cause (idiopathic pancreatitis), although a growing body of evidence suggests that many may have an underlying genetic basis.
+For example, a subset of these so-called idiopathic pancreatitis patients has underlying germ line mutations of the CFTR gene with symptoms predominantly restricted to the pancreas (Chapter 7).
+Acute pancreatitis appears to be caused by autodigestion of the pancreas by inappropriately activated pancreatic enzymes.
+As discussed earlier, once activated trypsin is capable of converting other zymogen forms of pancreatic enzymes to their active forms.
+Premature activation of trypsin within the substance of the pancreas can unleash these proenzymes (e.g., phospholipases and elastases), leading to tissue injury and inflammation.
+Trypsin also converts prekallikrein to its activated form, thus sparking the kinin system, and, by activation of factor XII (Hageman factor), also sets in motion the clotting and complement systems (Chapter 4).
+Three pathways can incite the initial enzyme activation that may lead to acute pancreatitis (
+
+Fig.
+17.1
+
+Pancreatic duct obstruction.
+Impaction of a gallstone or biliary sludge, or extrinsic compression of the ductal system by a mass blocks ductal flow, increases intraductal pressure, and allows accumulation of an enzyme-rich interstitial fluid.
+Since lipase is secreted in an active form, local fat necrosis may result.
+This pathogenic mechanism comes into play in acute pancreatitis caused by ischemia, viral infections (e.g., mumps), drugs, and direct trauma to the pancreas.
+Defective intracellular transport of proenzymes within acinar cells.
+In normal acinar cells, digestive enzymes intended for zymogen granules (and eventually extracellular release) and hydrolytic enzymes destined for lysosomes are transported in discrete pathways after synthesis in the endoplasmic reticulum.
+However, at least in some animal models of metabolic injury, pancreatic proenzymes and lysosomal hydrolases become packaged together.
+This results in proenzyme activation, lysosomal rupture (action of phospholipases), and local release of activated enzymes.
+Alcohol transiently increases pancreatic exocrine secretion and contraction of the sphincter of Oddi (the muscle regulating the flow of pancreatic juice through papilla of Vater).
+Alcohol also has direct toxic effects on acinar cells, including induction of oxidative stress in acinar cells, which leads to membrane damage (discussed later).
+Finally, chronic alcohol ingestion results in the secretion of protein-rich pancreatic fluid, which leads to the deposition of inspissated protein plugs and obstruction of small pancreatic ducts.
+lar leakage causing edema, (2) necrosis of fat by lipases, (3) an acute inflammatory reaction, (4) proteolytic destruction of pancreatic parenchyma, and (5) destruction of blood vessels leading to interstitial hemorrhage.
+Inmildforms,thereisinterstitialedemaandfocalareasoffat necrosisinthepancreasandperipancreaticfat(
+
+Fig.17.2A ).Fat necrosis results from enzymatic destruction of fat cells; the releasedfattyacidscombinewithcalciumtoforminsolublesalts thatprecipitateinsitu.
+Inmoresevereforms,suchasacute necrotizing pancreatitis,thedamagealsoinvolvesacinarandductalcells,theislets ofLangerhans,andbloodvessels.Macroscopically,thepancreas exhibits red-blackhemorrhagic areasinterspersedwith foci of yellow-white,chalkyfat necrosis(
+
+Fig.17.2B ).Fatnecrosisalso canoccurinextrapancreaticfat,includingtheomentumandbowel mesentery,andevenoutsidetheabdominalcavity(e.g.,insubcutaneousfat).Inmostcases,theperitoneumcontainsaserous, slightlyturbid,brown-tingedfluidwithglobulesoffat(derivedfrom enzymaticallydigestedadiposetissue).Inthemostsevereform, hemorrhagic pancreatitis, extensive parenchymal necrosis isaccompaniedbydiffusehemorrhagewithinthesubstanceof thegland.
+Abdominal pain is the cardinal manifestation of acute pancreatitis.Its severity varies from mild and uncomfortable to severe and incapacitating.
+17.2 Acutepancreatitis.(A)Themicroscopicfieldshowsaregionoffatnecrosis(right) andfocalpancreaticparenchymalnecrosis(center).
+(B)Thepancreashasbeensectionedlongitudinallytorevealdarkareasofhemorrhageinthepancreaticsubstanceandafocalareaofpalefatnecrosisintheperipancreaticfat(upper left).
+explosive activation of the inflammatory response.
+The enlarged inflamed pancreas can be visualized by computed tomography (CT) or magnetic resonance imaging (MRI).
+The crux of the management of acute pancreatitis is supportive therapy (e.g., maintaining blood pressure and alleviating pain) and “resting” the pancreas by total restriction of oral food and fluids.
+In 40% to 60% of cases of acute necrotizing pancreatitis, the necrotic debris becomes infected, usually by gram-negative organisms from the alimentary tract, further complicating the clinical course.
+In surviving patients, sequelae include sterile or infected pancreatic “abscesses” or pancreatic pseudocysts.
+A common sequela of acute pancreatitis (and in particular, alcoholic pancreatitis) is a pancreatic pseudocyst.
+Liquefied areas of necrotic pancreatic tissue become walled off by fibrous tissue to form a cystic space, lacking an epithelial lining (hence the designation pseudo).
+The cyst contents are rich in pancreatic enzymes, and a laboratory assessment of the cyst aspirate can be diagnostic.
+Pseudocysts account for approximately 75% of all pancreatic cysts.
+While many pseudocysts spontaneously resolve, they can become secondarily infected, and larger pseudocysts can compress or even perforate into adjacent structures.
+Fig.17.3A ).Theycanrangeindiameterfrom2cmto30cm.Sincepseudocystsformbywallingoffareasofhemorrhagicfatnecrosis,theytypicallyarecomposedofnecroticdebrisencasedbywallsofgranulationtissueandfibroblastslackinganepitheliallining(see
+
+Fig.17.3B ).Iftheygetinfected,apancreaticabscessisformed.
+Chronic pancreatitis is characterized by long-standing inflammation that leads to irreversible destruction of the exocrine pancreas, followed eventually by loss of the islets of Langerhans.
+Of note, recurrent bouts of acute pancreatitis regardless of etiology can evolve over time into chronic pancreatitis.
+The prevalence of chronic pancreatitis is difficult to determine but probably ranges between 0.04% and 5% of the U.S.
+population.
+By far the most common cause of chronic pancreatitis is long-term alcohol abuse.
+Middle-aged men constitute the bulk of patients in this etiologic group.
+Less common causes of chronic pancreatitis include the following:
+
+Duct Obstruction.
+Long-standing obstruction of pancreatic duct e.g., by pseudocysts, calculi, neoplasms, or pancreas divisum.
+Tropical pancreatitis, a poorly characterized heterogeneous disorder seen in Africa and Asia, with a subset of cases having a hereditary basis.
+Hereditary pancreatitis due to mutations in the pancreatic trypsinogen gene (PRRS1), or the SPINK1 gene encoding a trypsin inhibitor (see
+
+Table 17.1
+
+Chronic pancreatitis associated with CFTR mutations.
+The pathophysiology of chronic pancreatitis in cystic fibrosis is discussed in detail in Chapter 7.
+17.3 Pancreaticpseudocyst.(A)Cross-sectionrevealingapoorlydefinedcystwithanecroticbrownishwall.(B)Histologically,thecystlacksanepithelialliningandinsteadislinedbyfibrinandgranulationtissue,withtypicalchangesofchronicinflammation.
+presence of IgG4-secreting plasma cells in the pancreas.
+As with acute pancreatitis, however, a growing number of these “idiopathic” cases are associated with inherited mutations in genes, such as CFTR, that are important for normal pancreatic exocrine function.
+Recent studies have also identified polymorphisms in genes encoding exocrine pancreatic enzymes, including carboxypeptidase A1 (CPA1) and lipase (CEL), that may confer increased susceptibility to chronic pancreatitis.
+Many of the inciting agents in chronic pancreatitis (e.g., alcohol) increase the protein concentration of pancreatic secretions, and these proteins can form ductal plugs.
+Toxic-metabolic.
+Toxins, including alcohol and its metabolites, can exert a direct toxic effect on acinar cells, leading to lipid accumulation, acinar cell loss, and eventually parenchymal fibrosis.
+Oxidative stress.
+Alcohol-induced oxidative stress may generate free radicals in acinar cells, leading to membrane damage (Chapter 2), and subsequent expression of chemokines like interleukin-8 (IL-8), which recruits inflammatory cells.
+Oxidative stress also promotes the fusion of lysosomes and zymogen granules with resulting acinar cell necrosis, inflammation, and fibrosis.
+Inappropriate activation of pancreatic enzymes due to mutations affecting genes mentioned earlier.
+These cytokines induce the activation and proliferation of periacinar myofibroblasts (“pancreatic stellate cells”), which deposit collagen and give rise to fibrosis.
+MORPHOLOGYChronicpancreatitisischaracterizedbyparenchymal fibrosis, reduced number and size of acini, and variable dilation of the pancreatic ducts; thereisarelativesparingoftheisletsofLangerhansinitially(
+
+Fig.17.4A ).Acinar loss isaconstantfeature,usuallywithachronicinflammatoryinfiltratearoundremaininglobulesandducts.Theductalepitheliummaybeatrophiedorhyperplasticorexhibitsquamousmetaplasia,andductalconcretionsmaybenoted(
+
+Fig.17.4B ).TheremainingisletsofLangerhansbecomeembeddedinthesclerotictissueandmayfuseandappearenlarged;eventuallytheyalsodisappear.Ongrossevaluation,theglandishard,sometimeswithextremelydilatedductsandvisiblecalcifiedconcretions.
+Autoimmunepancreatitis(AIP)isadistinctformofchronicpancreatitisthatischaracterizedbystrikinginfiltrationofthepancreasbylymphocytesandplasmacells,manyofwhicharepositiveforIgG4,accompaniedbya“swirling”fibrosisandvenulitis(lymphoplasmacytic sclerosing pancreatitis).
+Chronic pancreatitis manifests as repeated bouts of jaundice, vague indigestion, or persistent or recurrent abdominal and back pain, or it may be entirely silent until pancreatic insufficiency and diabetes mellitus develop (the latter as a consequence of islet destruction).
+Attacks can be precipitated by alcohol abuse, overeating (which increases demand on pancreatic secretions), or opiates or other drugs that increase the muscle tone of the sphincter of Oddi.
+http://ebooksmedicine.net
+
+Fig.
+17.4 Chronicpancreatitis.(A)Extensivefibrosisandatrophyhaveleftonlyresidualislets(left) andducts(right), withasprinklingofchronicinflammatorycellsandacinartissue.(B)Ahigher-powerviewdemonstratingdilatedductswithinspissatedeosinophilicconcretionsinapatientwithalcoholicchronicpancreatitis.
+The diagnosis of chronic pancreatitis requires a high degree of clinical suspicion.
+During an attack of abdominal pain, there may be mild fever and modest elevations of serum amylase.
+In end-stage disease, however, acinar destruction may be so advanced that enzyme elevations are absent.
+Gallstone-induced obstruction may manifest as jaundice or elevated levels of serum alkaline phosphatase.
+A very helpful finding is visualization of calcifications within the pancreas by CT or ultrasonography.
+Weight loss and hypoalbuminemic edema from malabsorption caused by pancreatic exocrine insufficiency can also point to the disease.
+The most common longterm sequelae of chronic pancreatitis is insufficiency of pancreatic exocrine enzymes, with consequent malabsorption and deficiency of fat-soluble vitamins (Chapter 8).
+Pancreatic pseudocysts (discussed earlier) develop in about 10% of patients.
+The most feared long-term complication of chronic pancreatitis is pancreatic cancer.
+In contrast, chronic pancreatitis that begins in childhood, such as hereditary pancreatitis secondary to PRSS1 mutations, confers a 40% to 55% lifetime risk for pancreatic cancer.
+It is not unusual for patients with PRSS1 mutations to undergo prophylactic pancreatectomy.
+Chronic pancreatitis ischaracterizedbyirreversibleparenchymaldamageandscarformation;clinicalpresentationsincludechronicmalabsorption(duetopancreaticexocrineinsufficiency)anddiabetesmellitus(duetoisletcellloss).
+Bothentitiessharesimilarpathogenicmechanisms,andindeedrecurrentacutepancreatitiscanresultinchronicpancreatitis.Ductal obstruction andlong-term alcohol abuse arethemostcommoncausesinbothforms.Inappropriateactivationofpancreaticdigestiveenzymes(duetomutationsingenesencodingtrypsinogenortrypsininhibitors)andprimaryacinarinjury(duetotoxins,infections,ischemia,ortrauma)alsocausepancreatitis.
+Pancreatic exocrine neoplasms can be cystic or solid.
+Some tumors are benign, while others are among the most lethal of all malignancies.
+Cystic neoplasms are diverse tumors that range from harmless benign cysts to invasive, potentially lethal, cancers.
+Approximately 5% to 15% of all pancreatic cysts are neoplastic; these constitute less than 5% of all pancreatic neoplasms.
+Some of these are almost always benign (e.g., serous cystadenoma); others, such as mucinous cystic neoplasms, can be benign or malignant.
+Serous cystadenomas account for approximately 25% of all pancreatic cystic neoplasms; they are composed of glycogen-rich cuboidal cells surrounding small cysts containing clear, straw-colored fluid (
+
+Fig.
+17.5 ).
+The tumors typically manifest in the seventh decade of life with nonspecific symptoms such as abdominal pain; the female-to-male ratio is 2:1.
+These tumors are almost uniformly benign, and surgical resection is curative in the vast majority of patients.
+Most serous cystadenomas carry somatic loss of function mutations of the von Hippel-Lindau (VHL) tumor suppressor gene, which you will recall is a negative regulator of hypoxia-inducible factor 1 alpha (HIF-1-alpha) (Chapter 6).
+http://ebooksmedicine.net
+
+Fig.
+17.5 Serouscystadenoma.(A)Cross-sectionthroughaserouscystad-enoma.Onlyathinrimofnormalpancreaticparenchymaremains.Thecystsarerelativelysmallandcontainclear,straw-coloredfluid.(B)Thecystsarelinedbycuboidalepitheliumwithoutatypia.
+In contrast to serous cystic tumors, close to 95% of mucinous cystic neoplasms arise in women, usually in the body or tail of the pancreas, and manifest as painless, slow-growing masses.
+In contrast with mucinous cystic neoplasms, intraductal papillary mucinous neoplasms (IPMNs) occur more frequently in men than in women and more frequently involve the head of the pancreas.
+IPMNs arise in the main pancre-atic ducts, or one of its major branch ducts, and lack the cellular stroma seen in mucinous cystic neoplasms (
+
+Fig.
+17.7 ).
+As with mucinous cystic neoplasms, the epithelia of noninvasive IPMNs harbor various grades of dysplasia, and a subset of lesions is associated with invasive adenocarcinoma.
+In particular, “colloid” carcinomas of the pancreas, which are adenocarcinomas associated with abundant extracellular mucin production, nearly always represent malignant transformation of an IPMN.
+Up to two-thirds of IPMNs harbor oncogenic mutations of GNAS on chromosome 20q13, which encodes the alpha subunit of a stimulatory G-protein, Gs (Chapter 20).
+Constitutive activation of this G-protein is predicted to result in an intracellular cascade that promotes cell proliferation.
+Fig.
+17.6 Mucinouscysticneoplasm.(A)Cross-sectionthroughamucinousmultiloculatedcystinthetailofthepancreas.Thecystsarelargeandfilledwithtenaciousmucin.(B)Thecystsarelinedbycolumnarmucinousepithe-lium,withadenselycellular“ovarian”stroma.
+Infiltrating ductal adenocarcinoma of the pancreas (more commonly referred to as pancreatic cancer) is the third leading cause of cancer deaths in the United States, preceded only by lung and colon cancers.
+Although it is substantially less common than the other two malignancies, pancreatic carcinoma is near the top of the list of killers because it carries one of the highest mortality rates.
+Close to 49,000 Americans were diagnosed with pancreatic cancer in 2015, and virtually all will die in a short period after diagnosis; the 5-year survival rate is a dismal 8%.
+http://ebooksmedicine.net
+
+Like all cancers, pancreatic cancer arises as a consequence of inherited and acquired mutations in cancer-associated
+
+Fig.
+17.7 Intraductal papillary mucinous neoplasm.
+(A) Cross-section through the head of the pancreas showing a prominent papillary neoplasm distending the main pancreatic duct.
+(B) The papillary mucinous neoplasm involves the main pancreatic duct (left) and is extending down into the smaller ducts and ductules (right).
+genes.
+In a pattern analogous to that seen in the multi-step progression of colon cancer (Chapter 6), there is a progressive accumulation of genetic changes in pancreatic epithelium as it proceeds from nonneoplastic, to noninvasive precursor lesions, to invasive carcinoma (
+
+Fig.
+17.8 ).
+While both intraductal papillary mucinous neoplasms and mucinous cystic neoplasms can progress to invasive adenocarcinoma, the most common antecedent lesions of pancreatic cancer arise in small ducts and ductules, and are called pancreatic intraepithelial neoplasias (PanINs).
+Evidence in favor of the precursor relationship of PanINs to frank malignancy includes the observations that these microscopic lesions often are found adjacent to infiltrating carcinomas and the two share a number of genetic alterations.
+The recent sequencing of the pancreatic cancer genome has confirmed that four genes are most commonly affected by somatic mutations in this neoplasm: KRAS, CDKN2A/ p16, SMAD4,andTP53:
+
+KRAS is the most frequently altered oncogene in pancreatic cancer; it is activated by a point mutation in greater than 90% of cases.
+These mutations impair the intrinsic GTPase activity of the KRAS protein so that it is constitutively active.
+In turn, KRAS activates a number of intracellular signaling pathways that promote carcinogenesis (Chapter 6).
+The p16 (CDKN2A) gene is the most frequently inactivated tumor suppressor gene in pancreatic cancer, being turned off in 95% of cases.
+The p16 protein has a critical role in cell-cycle control; inactivation removes an important checkpoint.
+The SMAD4 tumor suppressor gene is inactivated in 55% of pancreatic cancers and only rarely in other tumors; it codes for a protein that plays an important role in signal transduction downstream of the transforming growth factor-β receptor.
+Inactivation of the TP53 tumor suppressor gene occurs in 50% to 70% of pancreatic cancers.
+Its gene
+
+Fig.
+17.8 Progression model for the development of pancreatic cancer.
+PanIN, Pancreatic intraepithelial neoplasm.
+The numbers following the labels on the top refer to stages in the development of PanINs.
+(Modified from Maitra A, Hruban RH: Pancreatic cancer, Annu Rev Pathol Mech Dis 3:157, 2008.) product, p53, acts both to enforce cell-cycle checkpoints and as an inducer of apoptosis or senescence (Chapter 6).
+BRCA2 is also mutated late in a subset of pancreatic cancers.
+Pancreatic cancer is primarily a disease of older adults, with 80% of cases occurring between 60 and 80 years of age.
+The strongest environmental influence is smoking, which doubles the risk.
+Long-standing chronic pancreatitis and diabetes mellitus are also associated with a modestly increased risk for pancreatic cancer.
+These two entities have a bidirectional link with pancreatic cancer.
+Thus, for example, tumors arising in the head of the pancreas often cause chronic pancreatitis in the distal parenchyma, while diabetes caused by duct obstruction and subsequent pancreatitis may be the manifestation of an underlying neoplasm.
+In fact, approximately 1% of the older adult population with new-onset diabetes harbor an unsuspected pancreatic cancer.
+Familial clustering of pancreatic cancer has been reported, and a growing number of inherited genetic defects are now recognized that increase pancreatic cancer risk.
+Approximately 60% of pancreatic cancers arise in the head of the gland, 15% in the body, and 5% in the tail; in the remaining 20%, the neoplasm diffusely involves the entire organ.
+Carcinomasofthepancreasusuallyarehard,gray-white,stellate,poorlydefinedmasses(
+
+Fig.17.9A
+
+Twofeaturesarecharacteristicofpancreaticcancer:Itishighlyinvasive(even“early”invasivepancreaticcancersinvadeperipancreatictissuesextensively),anditelicitsanintensehostreactionintheformofdensefibrosis(desmoplastic response).
+Most carcinomas of the head of the pancreas obstruct the distal common bile duct asitcoursesthroughtheheadofthepancreas.In50%ofsuchcases,thereismarkeddistentionofthebiliarytree,andpatientstypicallyexhibitjaundice.Incontrast,carcinomasofthebodyandtailofthepancreasdonotimpingeonthebiliarytract.Pancreaticcancersoftenextendthroughtheretroperitonealspace,entrappingadjacentnerves(thus,accountingforthepain),andoccasionallyinvadethespleen,adrenalglands,vertebralcolumn,transversecolon,andstomach.Peripancreatic,gastric,mesenteric,omental,andportahepaticlymphnodesfrequentlyareinvolved,andtheliveroftenisenlargedwithmetastaticdeposits.Distantmetastasesmayoccur,principallytothelungsandbones.
+Onmicroscopicexamination,pancreaticcarcinomausuallyisamoderately to poorly differentiated adenocarcinoma formingabortiveglandswithmucinsecretionorcellclustersandexhibitinganaggressive,deeplyinfiltrativegrowthpattern(see
+
+Fig.17.9B ).Densestromalfibrosisaccompaniestumorinvasion,andthereisaproclivityforperineuralinvasionwithinandbeyondtheorgan.Lymphaticinvasionalsoiscommonlyseen.
+Fig.
+17.9 Carcinomaofthepancreas.(A)Cross-sectionthroughtheheadofthepancreasandadjacentcommonbileductshowingbothanill-definedmassinthepancreaticsubstance(arrowheads) andthegreendiscolorationoftheductresultingfromtotalobstructionofbileflow.(B)Poorlyformedglandsarepresentinadenselyfibrotic(desmoplastic)stromawithinthepancreaticsubstance.
+Lesscommonvariantsofpancreaticcancerincludeadenosquamous carcinomas withfocalsquamousdifferentiationinadditiontoglandulardifferentiation;andundifferentiatedcarcinomaswithosteoclast-likegiantcellsofmonocyticlineageintermixedwithintheneoplasm.
+Carcinomas of the pancreas typically remain silent until their extension impinges on some other structure.
+Pain usually is the first symptom, but by that point these cancers are often beyond cure.
+Obstructive jaundice can be associated with carcinoma in the head of the pancreas, but it rarely draws attention to the cancer soon enough for timely intervention.
+Weight loss, anorexia, and generalized malaise and weakness are manifestations of advanced disease.
+As previously stated, new-onset diabetes is the first manifestation of pancreatic cancer in some patients.
+http://ebooksmedicine.net
+
+The clinical course of pancreatic carcinoma is rapidly progressive and often distressingly brief.
+Less than 20% of pancreatic cancers are resectable at the time of diagnosis.
+It has long been recognized that there is a profound need for biomarkers capable of detecting early, potentially curable, pancreatic cancers.
+Pancreaticcancerprobablyarisesfromnoninvasiveprecursorlesions(mostcommonly,PanINs),developingbyprogressiveaccumulationofmutationsofoncogenes(e.g.,KRAS)andtumorsuppressorgenes(e.g.,CDKN2A/p16,TP53, andSMAD4).
+Typically,theseneoplasmsareductaladenocarcinomasthatproduceanintensedesmoplasticresponse.
+Mostpancreaticcancersarediagnosedatanadvancedstage,accountingforthehighmortalityrate.
+Obstructivejaundiceisafeatureofcarcinomaoftheheadofthepancreas;manypatientsalsoexperiencedebilitatingpain.
+Carcinomasofthetailofthepancreasareoftennotdetecteduntillateintheircourse.
+Andersen DK, Andren-Sandberg Å, Duell EJ, et al: Pancreatitisdiabetes-pancreatic cancer: summary of an NIDDK-NCI workshop,
+
+Pancreas 42:1227–1237, 2013.
+[A white paper that summarizes the current state of evidence regarding the bidirectional and complex relationship between chronic pancreatitis or diabetes and pancreatic cancer.
+The recently described entity of pancreatogenic diabetes is also discussed.]
+
+Bailey P, Chang DK, Nones K, et al: Genomic analyses identify molecular subtypes of pancreatic cancer, Nature 531:47–52, 2016.
+[A comprehensive genomic profiling of pancreatic cancer by the International Cancer Genome Consortium.].
+Dellinger EP, Forsmark CE, Layer P, et al: Determinant-based classification of acute pancreatitis severity: an international multidisciplinary consultation, Ann Surg 256:875–880, 2012.
+[An up-to-date review on the etiopathogenesis and clinical subtypes of autoimmune pancreatitis from one of the foremost expert groups on this subject.]
+
+Knudson ES, O’Reilly EM, Brody JR, et al: Genetic diversity of pancreatic ductal adenocarcinoma and opportunities for precision medicine, Gastroenterology 150:48–63, 2016.
+[An up-to-date description of the molecular abnormalities in cancer of the pancreas revealed by next-generation sequencing and possible drug targets.]
+
+Ryan DP, Hong TS, Bardeesy N: Pancreatic adenocarcinoma, N Engl J Med 371:1039–1049, 2014.
+[An outstanding clinically oriented update on pancreatic cancer, including newly emerging molecular targets for therapy.]
+
+Shelton CA, Whitcomb DC: Genetics and treatment options for recurrent acute and chronic pancreatitis, Curr Treat Options Gastroenterol 12:359–371, 2014.
+[A comprehensive review on germ line mutations that result in recurrent pancreatitis, as well as recently identified polymorphisms that enhance the risk for pancreatitis.]
+
+Tanaka M, et al: International consensus guidelines 2012 for the management of IPMN and MCN of the pancreas, Pancreatology 12:183– 197, 2012.
+[An update to the 2006 consensus guidelines on how to identify the presence of malignancy within cystic precursor lesions of pancreatic cancer using imaging and other diagnostic criteria.
+Amonginfantswhoarestillborn,themostcommonmanifestationsarehepatomegaly,boneabnormalities,pancreaticfibrosis,andpneumonitis.Theliveroftenshowsextramedullaryhematopoiesisandportaltractinflammation.Changesinthebonesincludeinflammationanddisruptionoftheosteochondraljunctioninlongbonesand,onoccasion,boneresorptionandfibrosisoftheflatbonesoftheskull.Thelungsmaybefirmandpaleasaresultofthepresenceofinflammatorycellsandfibrosisinthealveolarsepta(pneumoniaalba).Withspecialstains,spirochetesarereadilyseenintissuesections.
+Congenitalsyphilisiscausedbymaternaltransmissionofthespirochetesduringvaginalbirth,mostlyduringtheprimaryandsecondarystagesofdiseaseinthemother.Itmayleadtostillbirthorcausewidespreadtissueinjuryinliver,spleen,lung,bones,andpancreas.
+Hormones can be classified into several broad categories, based on the nature of their receptors: • Hormones that act by binding to cell surface receptors: This large class of compounds is composed of two groups: (1) peptide hormones, such as growth hormone and insulin, and (2) small molecules, such as epinephrine.
+Persistent growth hormone excess stimulates the hepatic secretion of insulin-like growth factor 1 (IGF1), which acts in conjunction with growth hormone to induce overgrowth of bones and muscle.
+This arises because of growth hormone–induced peripheral insulin resistance, which “blunts” the body’s response to elevated glucose levels (see “ ”, later).
+Autoimmune hypoparathyroidism: This is a hereditary polyglandular deficiency syndrome arising from auto-antibodies to multiple endocrine organs (parathyroid, thyroid, adrenals, and pancreas).
+The endocrine pancreas consists of the islets of Langerhans, which contain four major cell types—beta, alpha, delta, and PP (pancreatic polypeptide) cells.
+The beta cell produces insulin, which regulates glucose utilization in tissues and reduces blood glucose levels, as will be detailed in the discussion of diabetes; the alpha cell secretes glucagon, which raises glucose levels through its glycogenolytic activity in the liver; delta cells secrete somatostatin, which suppresses both insulin and glucagon release; and PP cells secrete pancreatic polypeptide, which exerts several gastrointestinal effects, such as stimulation of secretion of gastric and intestinal enzymes and inhibition of intestinal motility.
+The most important disease of the endocrine pancreas is diabetes mellitus, caused by deficient production or action of insulin.
+Diabetes mellitus is a group of metabolic disorders characterized by hyperglycemia.
+Hyperglycemia in diabetes (in common parlance, the suffix “mellitus” is often not used) results from defects in insulin secretion, insulin action, or, most commonly, both.
+Of note, many acute conditions associated with stress, such as severe infections, burns, or trauma, can lead to transient hyperglycemia due to secretion of hormones such as catecholamines and cortisol that oppose the effects of insulin.
+The diagnosis of diabetes requires persistence of hyperglycemia following resolution of the acute illness.
+Impaired glucose tolerance (prediabetes) is defined as: 1.
+Type 1 Diabetes Betacelldestruction,usuallyleadingtoabsoluteinsulindeficiency 2.
+3.
+Genetic Defects of Beta Cell Function Maturity-onsetdiabetesoftheyoung(MODY)(seetext)Insulingenemutations 4.
+5.
+6.
+7.
+8.
+9.
+ModifiedfromDiagnosisandclassificationofdiabetesmellitus(AmericanDiabetesAssociation).Diabetes Care 37:S81-S90;2014.
+The vast majority of cases of diabetes fall into one of two broad classes:
+
+Type 1 diabetes is an autoimmune disease characterized by pancreatic β-cell destruction and an absolute deficiency of insulin.
+Type 2 diabetes is caused by a combination of peripheral resistance to insulin action and an inadequate secretory response by the pancreatic β cells (“relative insulin deficiency”).
+Approximately 90% to 95% of diabetic patients have type 2 diabetes, and many of them are overweight.
+Although classically considered “adult-onset,” the prevalence of type 2 diabetes in children and adolescents is increasing at an alarming pace due to the increasing rates of obesity in these age groups.
+A variety of monogenic and secondary causes are responsible for the remaining cases (discussed later).
+Of note, when combined, monogenic and secondary forms of diabetes account for >10% of diabetes (which together makes them more common than type 1 diabetes).
+Before discussing the pathogenesis of the two major types of diabetes, we briefly review normal insulin physiology and glucose metabolism.
+Normal glucose homeostasis is tightly regulated by three interrelated processes: (1) glucose production in the liver; (2) glucose uptake and utilization by peripheral tissues, chiefly skeletal muscle; and (3) the actions of insulin and counterregulatory hormones (especially glucagon).
+The principal function ofinsulin is toincrease therate of glucose transport into certain cells in the body (Fig.
+20.21 ).
+Glucose uptake in other peripheral tissues, most notably the brain, is insulin-independent.
+Besides promoting lipid synthesis (lipogenesis), insulin also inhibits lipid degradation (lipolysis) in adipocytes.
+Similarly, insulin promotes amino acid uptake and protein synthesis while inhibiting protein degradation.
+Thus, the metabolic effects of insulin can be summarized as anabolic, with increased synthesis and reduced degradation of glycogen, lipid, and protein.
+In addition to these metabolic effects, insulin has several mitogenic functions, including initiation of DNA synthesis in certain cells and stimulation of their growth and differentiation.
+Insulin reduces the production of glucose from the liver.
+Insulin and glucagon have opposing regulatory effects on glucose homeostasis.
+During fasting states, low
+
+Fig.20.21Metabolicactionsofinsulininstriatedmuscle,adiposetissue,andliver.
+http://ebooksmedicine.net insulin and high glucagon levels facilitate hepatic gluconeogenesis and glycogenolysis (glycogen breakdown) while decreasing glycogen synthesis, thereby preventing hypoglycemia.
+After a meal, insulin levels rise and glucagon levels fall in response to the large glucose load.
+The most important stimulus that triggers insulin release from pancreatic beta cells is glucose itself.
+These hormones stimulate insulin secretion from beta cells, and also reduce glucagon secretion and delay gastric emptying, which promotes satiety.
+The incretin effect is significantly blunted in patients with type 2 diabetes, and restoring incretin function can lead to improved glycemic control and loss of weight (through restoration of satiety).
+These observations have resulted in the development of new classes of drugs for patients with type 2 diabetes that mimic incretins or enhance the levels of endogenous incretins through delaying their degradation.
+In peripheral tissues (skeletal muscle and adipose tissue), secreted insulin binds to the insulin receptor, triggering a number of intracellular responses that promote glucose uptake and postprandial glucose utilization, thereby maintaining glucose homeostasis.
+Abnormalities at various points along this complex signaling cascade, from synthesis and release of insulin by beta cells to insulin receptor interactions in peripheral tissues, can result in the diabetic phenotype.
+Most patients with type 1 diabetes depend on exogenous insulin for survival; without insulin they develop serious metabolic complications such as ketoacidosis and coma.
+Several non-HLA genes also increase susceptibility to type 1 diabetes, including polymorphisms within the gene encoding (?) Precipitating event Genetic Overt loss of release insulin release
+
+Fig.20.22Stagesinthedevelopmentoftype1diabetesmellitus.Thestagesarelistedfromlefttoright,andhypotheticalβ cellmassisplottedagainstage.(From Eisenbarth GE: Type 1 diabetes—a chronic autoimmune disease.
+NEnglJMed314:1360, 1986.) insulin itself, as well as CTLA4 and PTPN22.
+As discussed in Chapter 5, CTLA-4 is an inhibitory receptor of T cells, and PTPN-22 is a protein tyrosine phosphatase; both are thought to inhibit T-cell responses, so polymorphisms that interfere with their functional activity are expected to set the stage for excessive T-cell activation.
+Polymorphisms in the insulin gene may reduce its expression in the thymus, thus reducing the elimination of T cells reactive with this self protein (Chapter 5).
+One consequence of loss of self tolerance is the production of autoantibodies against a variety of beta cell antigens, including insulin and the beta cell enzyme glutamic acid decarboxylase, which are detected in the blood of 70% to 80% of patients.
+In the rare cases in which the pancreatic lesions have been examined http://ebooksmedicine.net
+
+Fig.20.23Developmentoftype2diabetes.Insulinresistanceassociatedwithobesityisinducedbyadipokines,freefattyacids,andchronicinflammationinadiposetissue.Pancreaticβ cellscompensateforinsulinresistancebyhypersecretionofinsulin.However,atsomepoint,β cellcompensationisfollowedbyβ cellfailure,anddiabetesensues.(Reproduced with permission from Kasuga M: Insulin resistance and pancreatic β-cell failure.
+The two defects that characterize type 2 diabetes are: (1) a decreased ability of peripheral tissues to respond to insulin (insulin resistance) and (2) beta cell dysfunction that is manifested as inadequate insulin secretion in the face of insulin resistance and hyperglycemia (
+
+Fig.
+20.23 ).
+Insulin resistance predates the development of hyperglycemia and usually is accompanied by compensatory beta cell hyperfunction and hyperinsulinemia in the early stages of the evolution of diabetes.
+Environmental factors, such as a sedentary lifestyle and dietary habits, unequivocally play a role, as described in the subsequent discussion of the association with obesity.
+Genetic factors also are involved, as evidenced by a concordance rate of 80% to 90% in monozygotic twins, which is even greater than that for type 1 diabetes (approximately 50% concordance rates in twins), suggesting perhaps an even larger genetic component in type 2 diabetes.
+Additional evidence for a genetic basis has emerged from recent large-scale genome-wide association studies, which have identified dozens of susceptibility loci called diabetogenic genes.
+Insulin resistance is defined as the failure of target tissues to respond normally to insulin.
+The liver, skeletal muscle, and adipose tissue are the major tissues where insulin resistance manifests as follows:
+
+Failure to inhibit endogenous glucose production (gluconeogenesis) in the liver, which contributes to high fasting blood glucose levels
+
+Abnormally low glucose uptake and glycogen synthesis in skeletal muscle following a meal, which contributes to a high postprandial blood glucose level
+
+Failure to inhibit hormone-sensitive lipase in adipose tissue, leading to excess circulating free fatty acids (FFAs), which, as will be discussed, exacerbates the state of insulin resistance
+
+Few factors play as important a role in the development of insulin resistance as obesity.
+The association of obesity with type 2 diabetes has been recognized for decades, with visceral obesity being common in a majority of affected patients.
+Insulin resistance is present even with simple obesity unaccompanied by hyperglycemia, indicating a fundamental abnormality of insulin signaling in states of fat excess.
+The term metabolic syndrome has been applied to a constellation of findings dominated by visceral obesity, accompanied by insulin resistance, glucose intolerance, and cardiovascular risk factors such as hypertension and abnormal lipid profiles.
+Individuals with metabolic syndrome are at high risk for the development of type 2 diabetes.
+It is not only the absolute amount but also the distribution of body fat that has an effect on insulin sensitivity: central obesity (abdominal fat) is more likely to be associated with insulin resistance than is peripheral (gluteal/ subcutaneous) obesity.
+Obesity can adversely impact insulin sensitivity in numerous ways (see
+
+Fig.
+20.23
+
+Excess FFAs.
+Cross-sectional studies have demonstrated an inverse correlation between fasting plasma FFAs and insulin sensitivity.
+Intracellular triglycerides and products of fatty acid metabolism are potent inhibitors of insulin signaling and result in an acquired insulin resistance state.
+Adipokines.
+Some of these promote hyperglycemia, and others (such as leptin and adiponectin) decrease blood glucose, in http://ebooksmedicine.net part by increasing the insulin sensitivity of peripheral tissues.
+Adiponectin levels are decreased in obesity, thus contributing to insulin resistance.
+• Inflammation.
+It is now known that a permissive inflammatory milieu (mediated by proinflammatory cytokines that are secreted in response to excess nutrients such as FFAs) results in both peripheral insulin resistance and beta cell dysfunction (discussed later).
+Excess FFAs within macrophages and beta cells can activate the inflammasome, a multiprotein cytoplasmic complex that leads to secretion of the cytokine interleukin (IL-1β; Chapter 5).
+IL-1β stimulates the secretion of additional proinflammatory cytokines from macrophages, islets, and other cells, and IL-1 as well as other cytokines promote insulin resistance in peripheral tissues.
+Thus, excess FFAs can impede insulin signaling directly, as well as indirectly through the release of cytokines.
+While insulin resistance by itself can lead to impaired glucose tolerance, beta cell dysfunction is an essential component in the development of overt diabetes.
+Beta cell function actually increases early in the disease process in most patients with type 2 diabetes, mainly as a compensatory measure to counter insulin resistance and maintain euglycemia.
+Eventually, however, beta cells are unable to adapt to the long-term demands of peripheral insulin resistance, and the hyperinsulinemic state gives way to a state of relative insulin deficiency.
+Several mechanisms have been implicated in causing beta cell dysfunction in type 2 diabetes, including the following:
+
+Abnormal incretin effect, leading to reduced secretion of hormones that promote insulin release (discussed earlier)
+
+Amyloid replacement of islets, present in more than 90% of diabetic islets (see ).
+It is unclear whether the amyloid is a cause or effect of beta cell “burnout.”
+
+Polymorphisms associated with an increased lifetime risk for type 2 diabetes in genes that control insulin secretion.
+Type 1 and type 2 diabetes are genetically complex, and despite the associations with multiple susceptibility loci, no single-gene defect (mutation) can account for predisposition to these diseases.
+By contrast, monogenic forms of diabetes (see
+
+Table 20.5 ) are uncommon examples of the diabetes occurring as a result of loss-of-function mutations within a single gene.
+Monogenic causes of diabetes include primary defects in beta cell function and insulin receptor signaling.
+Some of the underlying causes of congenital diabetes include mutations of the insulin gene itself, and mutations in mitochondrial DNA that lead to a syndrome of maternally inherited diabetes and bilateral deafness (the maternal pattern of inheritance being a sine qua non of mitochondrial DNA mutations).
+Rare instances of insulin receptor mutations that affect receptor synthesis, insulin binding, or downstream signal transduction can cause severe insulin resistance, accompanied by hyperinsulinemia (due to lack of feedback inhibition) and congenital diabetes.
+In contrast, MODY is caused by mutations in genes encoding factors driving beta cell function (see
+
+Table 20.5 ), and at least superficially, tends to resemble usual type 2 diabetes in many of its clinical features.
+Here, we will briefly discuss a form of secondary diabetes arising as a result of a variety of chronic exocrine pancreatic diseases (“pancreatogenic” diabetes), and the important subtype known as gestational diabetes.
+Gestational diabetes.
+Approximately 5% of pregnancies occurring in the United States are complicated by hyperglycemia.
+Pregnancy is a “diabetogenic” state in which the prevailing hormonal milieu favors a state of insulin resistance.
+In some euglycemic pregnant women this can give rise to gestational diabetes.
+The latter occurs because maternal hyperglycemia can induce compensatory secretion of insulin-like growth factors in the fetus.
+Most pregnant women who develop gestational diabetes require insulin for glycemic control.
+Pancreatogenic diabetes is defined as hyperglycemia occurring as a result of a disorder of the exocrine pancreas (see
+
+Table 20.5 ).
+Pancreatogenic diabetes is heterogeneous, with underlying causes ranging from cystic fibrosis, to chronic pancreatitis, to pancreatic adenocarcinoma.
+In fact, evidence suggests that approximately 1% of new-onset diabetes in older adults is actually a manifestation of an occult pancreatic adenocarcinoma.
+http://ebooksmedicine.net
+
+It is difficult to discuss with brevity the diverse clinical presentations of diabetes mellitus.
+We will discuss the most common initial presentation or mode of diagnosis for each of the two major subtypes, followed by a discussion of acute and chronic complications of diabetes.
+In the initial 1 or 2 years after manifestation of overt type 1 diabetes (referred to as the honeymoon period), exogenous insulin requirements may be minimal because of residual insulin secretion, but eventually the beta cell reserve is exhausted and exogenous insulin becomes essential to control hyperglycemia.
+Although beta cell destruction is a gradual process, the transition from impaired glucose tolerance to overt diabetes may be abrupt, heralded by an event associated with increased insulin requirements such as infection.
+The onset of diabetes is marked by polyuria, polydipsia, polyphagia (known as the classic triad of diabetes), and in severe cases, ketoacidosis, all resulting from metabolic derangements (
+
+Fig.
+20.24
+
+Since insulin is a major anabolic hormone, its deficiency has widespread effects.
+The assimilation of glucose into
+
+Islets of Langerhans
+
+Leads to decreased tissue glucose
+
+Fig.20.24Sequenceofmetabolicderangementsleadingtodiabeticcomaintype1diabetesmellitus.Anabsoluteinsulindeficiencyleadstoacatabolicstate,eventuatinginketoacidosisandseverevolumedepletion.Thesederangementsbringaboutsufficientcentralnervoussystemcompromisetocausecomaand,eventually,deathifleftuntreated.Adipose tissue Gluconeogenesis Ketogenesis Muscle Liver Kidney Ketonuria Glycosuria Increased lipolysis (free fatty acids) Increased protein catabolism (amino acids) utilization spillover into blood POLYPHAGIA KETOACIDOSIS HYPERGLYCEMIA POLYURIA DIABETIC COMA VOLUME DEPLETION POLYDIPSIA Glucagon excess d muscle and adipose tissue is sharply diminished or abolished.
+The deficiency of insulin leads to the catabolism of proteins and fats.
+The plasma glucose usually is in the range of 500 to 700 mg/dL as a result of absolute insulin deficiency and unopposed effects of counter-regulatory hormones (epinephrine, glucagon).
+The marked hyperglycemia causes an osmotic diuresis and dehydration characteristic of the ketoacidotic state.
+The second major effect is activation of the ketogenic machinery.
+Insulin deficiency leads to activation of hormone-sensitive lipase, with resultant excessive breakdown of adipose stores, giving rise to increased FFAs, which are oxidized by the liver to produce ketones.
+In some tissues that do not require insulin for glucose transport (e.g., nerves, lens, kidneys, blood vessels), hyperglycemia leads to an increase in intracellular glucose that is then metabolized by the enzyme aldose reductase to sorbitol, a polyol, and eventually to fructose, in a reaction that uses NADPH (the reduced form of nicotinamide dinucleotide phosphate) as a cofactor.
+NADPH also is required by the enzyme glutathione reductase in a reaction that regenerates reduced glutathione (GSH).
+As described in Chapter 2, GSH is one of the important anti-oxidant mechanisms in the cell, and reductions in GSH increase cellular susceptibility to oxidative stress.
+20.25
+
+Pancreas.
+Lesions in the pancreas are inconstant.
+One or more of the following alterations may be present:
+
+Reduction in the number and size of islets.
+This changemost often is seen in type 1 diabetes, particularly with rapidly advancing disease.
+Most of the islets are small, inconspicuous, and not easily detected.
+Fig.
+20.26A ).
+They are most often seen type 1 diabetes at the time of clinical presentation.
+Amyloid deposition within islets in type 2 diabetesbegins in and around capillaries and between cells.
+At advanced stages, the islets may be virtually obliterated (see
+
+Fig.
+20.26B ); fibrosis also may be observed.
+Similar lesions may be found in older nondiabetics, apparently as part of normal aging.
+An increase in the number and size of islets, especially characteristic of nondiabetic newborns of diabetic mothers.
+Presumably, fetal islets undergo hyperplasia in response to the maternal hyperglycemia.
+The hallmark of diabetic macrovascular disease is accelerated atherosclerosis
+
+Fig.20.26(A)Autoimmuneinsulitisinahumanpancreaticexplant.ArrowspointtoinflammationsurroundingisletofLangerhans,whilethesurroundingacinarstructuresareessentiallynormal.(Photograph provided by Dr.
+Martha Campbell-Thompson, JDRF Network for Pancreatic Organ Donors, University of Florida., Gainesville, Florida.) (B)Amyloidosisofapancreaticisletintype2diabetes.Amyloidosistypicallyisobservedlateinthenaturalhistoryofthisformofdiabetes, withisletinflammationnotedatearlierobservations.
+The importance of obesity in the pathogenesis of insulin resistance has already been discussed, but it also is an independent risk factor for development of atherosclerosis.
+For patients with type 1 diabetes, insulin replacement therapy is the mainstay of treatment, while nonpharmacologic approaches such as dietary restrictions and exercise (which improves insulin sensitivity) are often the “first line of defense” for type 2 diabetes.
+Most patients with type 2 diabetes eventually require therapeutic intervention to reduce hyperglycemia.
+Glycemic control is assessed clinically by measuring the percentage of glycosylated hemoglobin, also known as HbA1C, which is formed by nonenzymatic addition of glucose moieties to hemoglobin in red cells.
+Type1diabetesisanautoimmunediseasecharacterizedbyprogressivedestructionofisletbetacells,leadingtoabsoluteinsulindeficiency.BothautoreactiveTcellsandautoantibodiesareinvolved.
+Type2diabetesiscausedbyinsulinresistanceandbetacelldysfunction,resultinginrelativeinsulindeficiency.Autoimmunityisnotinvolved.
+Obesityhasanimportantrelationshipwithinsulinresistance(andhencetype2diabetes),mediatedbyvariousfactors,includingexcessfreefattyacids,aberrantlevelsofadipokines,andanalteredinflammatorymilieuwithinadiposetissue.
+Monogenicformsofdiabetesareuncommonandarecausedbysingle-genedefectsthatresultinprimarybetacelldysfunctionorleadtoabnormalitiesofinsulin–insulinreceptorsignaling.
+http://ebooksmedicine.net
+
+Pancreatic neuroendocrine tumors (PanNETs), also known as islet cell tumors, are rare in comparison with tumors of the exocrine pancreas, accounting for only 2% of all pancreatic neoplasms.
+These tumors have a propensity to elaborate pancreatic hormones, but some are nonfunctional.
+All PanNETs, with the exception of insulinomas (see later), are regarded as having malignant potential, and in fact, 60% to 90% of PanNETs manifest with overtly malignant features of biologic aggressiveness, such as invasion into local tissues or distant metastases.
+The tumors frequently have mutations in tumor suppressor genes MEN1 and PTEN, or inactivating mutations in genes (e.g.
+ATRX) whose products maintain telomere length.
+Beta cell tumors (insulinomas) are the most common type of PanNET and elaborate sufficient insulin to induce attacks of hypoglycemia when blood glucose levels fall below 50 mg/dL.
+These attacks manifest as confusion, stupor, and loss of consciousness.
+They are precipitated by fasting or exercise and are promptly relieved by feeding or parenteral administration of glucose.
+Most insulinomas are cured by surgical resection.
+MORPHOLOGYThemajorityofinsulinomasareidentifiedwhiletheyaresmall(<2cmindiameter)andlocalizedtothepancreas.Mostaresolitarylesions,althoughmultifocaltumorsortumorsectopictothepancreasmaybeencountered.Malignancyininsulinomasoccursinlessthan10%ofcases,andisdiagnosedonthebasisoflocalinvasionormetastases.Onhistologicexamination,thebenigntumorslookremarkablylikegiantislets,withpreservationoftheregularcordsofmonotonouscellsandtheirorientationtothevasculature.Malignantlesionsalsotendtobewell-differentiatedandmaybedeceptivelyencapsulated.Depositionofamyloidisacharacteristicfeatureofmanyinsulinomas(
+
+Fig.20.33 ).Undertheelectronmicroscope,neoplasticbetacells,liketheirnormalcounterparts,displaydistinctiveroundgranules.
+Fig.20.33Pancreaticneuroendocrinetumor(PanNET),alsocalledislet cell tumor.
+Theneoplasticcellsaremonotonousinappearanceanddemonstrateminimalpleomorphismormitoticactivity.Thereisabundantamyloiddeposition,characteristicofaninsulinoma.
+Marked hypersecretion of gastrin usually has its origin in gastrin-producing tumors (gastrinomas), which are just as likely to arise in the duodenum and peripancreatic soft tissues as in the pancreas (the so-called “gastrinoma triangle”).
+The Zollinger-Ellison syndrome refers to the association of pancreatic islet cell lesions with hypersecretion of gastric acid and severe peptic ulceration, present in 90% to 95% of patients with gastrinomas.
+Hypergastrinemia from a pancreatic or duodenal tumor stimulates extreme gastric acid secretion, which, in turn, causes peptic ulceration.
+The duodenal and gastric ulcers often are multiple; although they are identical to those found in the general population, they often are unresponsive to usual therapy.
+MORPHOLOGYGastrinomasmayariseinthepancreas,theperipancreaticregion,orthewalloftheduodenum.Overone-halfofgastrin-producingtumorsarelocallyinvasiveorhavealreadymetastasizedatthetimeofdiagnosis.Inapproximately25%ofpatients,gastrinomasariseinconjunctionwithotherendocrinetumors,thusconformingtotheMEN-1syndrome(discussedlater);MEN-1–associatedgastrinomasfrequentlyaremultifocal,whilesporadicgastrinomasusuallyaresingle.Aswithinsulin-secretingtumorsofthepancreas,gastrin-producingtumorsarehistologicallyblandandrarelyexhibitmarkedanaplasia.
+The catabolic effects of insulin resistance on proteins cause loss of collagen.
+Organs most commonly involved are the parathyroid, the pancreas, and the pituitary—the “3 Ps.”
+
+Parathyroid.
+Pancreas.
+Endocrine tumors of the pancreas are the leading cause of death in MEN-1.
+These tumors usually are aggressive and present with metastatic disease.
+Pancreatic endocrine tumors often are functional (i.e., secrete hormones).
+Zollinger-Ellison syndrome, associated with gastrinomas, and hypoglycemia, associated with insulinomas, are common endocrine manifestations.
+Pituitary.
+The most frequent pituitary tumor in patients with MEN-1 syndrome is a prolactin-secreting macroadenoma.
+In some cases, acromegaly develops in association with somatotropin-secreting tumors.
+MEN-2 syndrome actually comprises two distinct groups of disorders that are unified by the occurrence of activating (i.e., gain-of-function) mutations of the RET proto-oncogene at chromosomal locus 10q11.2.
+A strong genotype-phenotype correlation has been recognized for the MEN-2 syndromes, and differences in mutation patterns account for the variable features in the two subtypes.
+MEN-2 is inherited in an autosomal dominant pattern.
+Andersen DK, Andren-Sandberg A, Duell EJ, et al: Pancreatitisdiabetes-pancreatic cancer: summary of a NCI-NIDDK workshop, Pancreas 42:1227–1237, 2013.
+[This workshop summary discusses the complex relationship between diabetes and pancreatic cancer, as well as http://ebooksmedicine.net the recent emergence of the entity known as type 3c or pancreatogenic diabetes.
+One of the causes of type 3c diabetes is pancreatic cancer.]
+
+Asa SL, Ezzat S: Genomic approaches to problems in pituitary neoplasia, Endocr Pathol 25:209–213, 2014.
+Cysts may be found at various sites, including the liver, kidneys, and pancreas.
+Patients also may have cysts involving the pancreas, liver, and kidneys and have an increased propensity to develop renal cell carcinoma.
+The disease frequency is 1 in 30,000 to 40,000.

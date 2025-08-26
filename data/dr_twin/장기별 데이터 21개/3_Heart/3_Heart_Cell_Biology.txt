@@ -1,0 +1,637 @@
+As we have seen in this and the preceding chapter, these complementary templating mechanisms lie at the heart of DNA replication and transcription in modern-day cells.
+large pool of double-stranded DNA molecules, each with a different, randomly generated nucleotide sequence large pool of single-stranded RNA molecules, each with a different, randomly generated nucleotide sequence only the rare RNA molecules able to phosphorylate themselves incorporate sulfur molecules that fail to bind to the rare RNA molecules that can catalyze their own phosphorylation using ATP as a substrate
+
+But the efficient synthesis of RNA by such complementary templating mechanisms requires catalysts to promote the polymerization reaction: without catalysts, polymer formation is slow, error-prone, and inefficient.
+Because RNA has all the properties required of a molecule that could catalyze a variety of chemical reactions, including those that lead to its own synthesis (Figure 6–92), it has been proposed that RNAs served long ago as the catalysts for template-dependent RNA synthesis.
+Although self-replicating systems of RNA molecules have not been found in nature, scientists have made significant progress toward constructing them in the laboratory.
+For example, many bacteria and single-cell eukaryotes form different types of cells, and positive feedback loops lie at the heart of mechanisms that maintain their cell types through many rounds of cell division.
+Plants and animals also make extensive use of transcription feedback loops; as we shall discuss later in the chapter, they have additional, more specialized mechanisms for making cell memory even stronger.
+But first, we briefly consider how combinations of transcription regulators and cis-regulatory sequences can be combined to create useful logic devices for the cell.
+transcription Circuits Allow the Cell to Carry Out logic Operations
+
+Simple gene regulatory switches can be combined to create all sorts of control devices, just as simple electronic switching elements in a computer can be linked to perform different types of operations.
+An analysis of gene regulatory circuits reveals that certain simple types of arrangements (called network motifs) are found over and over again in cells from widely different species.
+For example, positive and negative feedback loops are common in all cells (Figure 7–40).
+Whereas the former provides a simple memory device, the latter is often used to keep the expression of a gene close to a standard level despite the variations in biochemical conditions inside a cell.
+Suppose, for example, that a transcription repressor protein binds to the regulatory region of its own gene and exerts a strong negative feedback, such that transcription falls to a very low rate when the concentration of the repressor protein is above some critical value (determined by its affinity for its DNA binding site).
+The concentration of the protein can then be held close to the critical value, since any circumstance that causes a fall below that value can lead to a steep increase in synthesis, and any that causes a rise above that value will lead to synthesis being switched off.
+Such adjustments will, however, take time, so that an abrupt change of conditions will cause a disturbance of gene expression that is strong but transient.
+If there is a delay in the feedback loop, the result may be spontaneous oscillations in the expression of the gene (see Figure 15–18).
+The different types of behavior produced by a feedback loop will depend on the details of the system; for example, how tightly the transcription regulator binds to its cis-regulatory sequence, its rate of synthesis, and its rate of decay.
+We discuss these issues in quantitative terms and in more detail in Chapter 8.
+With two or more transcription regulators, the possible range of circuit behaviors becomes more complex.
+Some bacterial viruses contain a common type of two-gene circuit that can flip-flop between expression of one gene and expression of the other.
+Another common circuit arrangement is called a feed-forward loop; such a loop can serve as a filter, responding to input signals that are prolonged but disregarding those that are brief (Figure 7–41).
+These various network motifs resemble miniature logic devices, and they can process information in surprisingly sophisticated ways.
+The simple types of devices just illustrated are found to be interwoven in eukaryotic cells, creating exceedingly complex circuits (Figure 7–42).
+Each cell in a developing multicellular organism is equipped with similarly complex control
+
+Figure 7–40 Common types of network motifs in transcription circuits.
+A and B represent transcription regulators, arrows indicate positive transcription control, while lines with bars depict negative transcription control.
+in the feed-forward loop, A and B represent transcription regulators that both activate the transcription of target gene Z (see also figure 8–86).
+machinery, and it must, in effect, use its intricate system of interlocking transcription switches to compute how it should behave at each time point in response to the many different past and present inputs received.
+We are only beginning to understand how to study such complex intracellular control networks.
+Indeed, without new approaches, coupled with quantitative information that is far more precise and complete than we now possess, it will be impossible to predict the behavior of a system such as that shown in Figure 7–42.
+As explained in Chapter 8, a circuit diagram by itself is not enough.
+Figure 7–41 How a feed-forward loop can measure the duration of a signal.
+in this theoretical example, transcription regulators A and B are both required for transcription of Z, and A becomes active only when an input signal is present.
+if the input signal to A is brief, A does not stay active long enough for B to accumulate, and the Z gene is not transcribed.
+(C) if the signal to A persists, B accumulates, A remains active, and Z is transcribed.
+this arrangement allows the cell to ignore rapid fluctuations of the input signal and respond only to persistent levels.
+this strategy could be used, for example, to distinguish between random noise and a true signal.
+the behavior shown here was computed for one particular set of parameter values describing the quantitative properties of A, B, and the product of Z, along with their syntheses.
+In the case of the Kcnq1 gene, which codes for a voltage-gated calcium channel needed for proper heart function, the lncRNA is made from the paternal allele (which is unmethylated) but it is not released by the RNA polymerase, remaining instead at its site of synthesis on the DNA template.
+This RNA in turn recruits histone-modifying and DNA-methylating enzymes that direct the formation of repressive chromatin, which silences the protein-coding gene associated on the paternally derived chromosome (Figure 7–49B).
+We will focus here on the binding interaction that lies at the heart of this regulatory system: the interaction between protein A and the promoter pX.
+Any molecule of protein A that is bound to pX can also dissociate from it.
+The steps represented by the green activation arrow in Figure 8–72A include both the binding of A to pX and the dissociation of the complex A:pX to re-form A and pX, as illustrated
+
+A:pX rate of complex formation = k [A][pX] rate of complex dissociation = koff [A:pX] at steady state: on [A][pX] = koff [A:pX] GENE X GENE Y
+
+Figure 8–71 Diagrams that summarize biochemical relationships.
+Here, a simple cartoon indicates that gene X represses gene Z (left) whereas gene Y activates gene Z (right).
+Figure 8–72 A simple transcriptional interaction.
+(A) Genes A and X each produce a protein, with the product of gene A serving as a transcription activator to stimulate expression of gene X.
+As indicated by the green arrow, stimulation depends in part on the binding of protein A to the promoter region of gene X, designated as pX.
+(B) The binding of protein A to the gene promoter is determined by the concentrations of the two binding partners (denoted as [A] and [pX], in units of mol/liter, or M), the association rate constant kon (in units of sec–1 M–1), and the dissociation rate constant koff (in units of sec–1).
+(C) At steady state, the rates of association and dissociation are equal, and the concentration of the bound complex is determined by Equation 8–1, in which the two rate constants are combined in the equilibrium constant K.
+(D) Equation 8–2 can be derived to calculate the steady-state concentration of bound complex at a known total concentration of the promoter [pXT].
+Humans who inherit mutant genes encoding ion channels can suffer from a variety of nerve, muscle, brain, or heart diseases, depending in which cells the channel encoded by the mutant gene normally functions.
+If the uptake is blocked, cholesterol accumulates in the blood and can contribute to the formation in blood vessel (artery) walls of atherosclerotic plaques, deposits of lipid and fibrous tissue that can cause strokes and heart attacks by blocking arterial blood flow.
+In fact, it was a study of humans with a strong genetic predisposition for atherosclerosis that first revealed the mechanism of receptor-mediated endocytosis.
+The resulting high levels of blood cholesterol predispose these individuals to develop atherosclerosis prematurely, and many would die at an early age of heart attacks resulting from coronary artery disease if they were not treated with drugs such as statins that lower the level of blood cholesterol.
+In some cases, the receptor is lacking altogether.
+In others, the receptors are defective—in either the extracellular binding site for LDL or the
+
+Figure 13–50 Schematic representation of macropinocytosis.
+cell signaling events lead to a reprogramming of actin dynamics, which in turn triggers the formation of cell-surface ruffles.
+as the ruffles collapse back onto the cell surface, they nonspecifically trap extracellular fluid and macromolecules and particles contained in it, forming large vacuoles, or macropinosomes, as shown.
+Figure 13–51 A low-density lipoprotein (LDL) particle.
+each spherical particle has a mass of 3 × 106 daltons.
+It contains a core of about 1500 cholesterol molecules esterified to long-chain fatty acids.
+a lipid monolayer composed of about 800 phospholipid and 500 unesterified cholesterol molecules surrounds the core of cholesteryl esters.
+a single molecule of apolipoprotein b, a 500,000-dalton beltlike protein, organizes the particle and mediates the specific binding of ldl to cell-surface ldl receptors.
+intracellular binding site that attaches the receptor AP2 adaptor protein in clathrin-coated pits.
+In the latter case, normal numbers of LDL receptors are present, but they fail to become localized in clathrin-coated pits.
+Although LDL binds to the surface of these mutant cells, it is not internalized, directly demonstrating the importance of clathrin-coated pits for the receptor-mediated endocytosis of cholesterol.
+More than 25 distinct receptors are known to participate in receptor-mediated endocytosis of different types of molecules.
+They all apparently use clathrin-dependent internalization routes and are guided into clathrin-coated pits by signals in their cytoplasmic tails that bind to adaptor proteins in the clathrin coat.
+Many of these receptors, like the LDL receptor, enter coated pits irrespective of whether they have bound their specific ligands.
+Others enter preferentially when bound to a specific ligand, suggesting that a ligand-induced conformational change is required for them to activate the signal sequence that guides them into the pits.
+In other cells, mitochondria remain fixed at points of high energy demand; for example, in skeletal or cardiac muscle cells, they pack between myofibrils, and in sperm cells they wrap tightly around the flagellum (Figure 14–6).
+Mitochondria also interact with other membrane systems in the cell, most notably the endoplasmic reticulum (ER).
+Contacts between mitochondria and ER define specialized domains thought to facilitate the exchange of lipids between the two membrane systems.
+(Courtesy of Lan Bo Chen.)
+
+Figure 14–6 Localization of mitochondria near sites of high ATP demand in cardiac muscle and a sperm tail.
+(a) Cardiac muscle in the wall of the heart is the most heavily used muscle in the body, and its continual contractions require a reliable energy supply.
+It has limited built-in energy stores and has to depend on a steady supply of atp from the copious mitochondria aligned close to the contractile myofibrils (see Figure 16–32).
+(B) During sperm development, microtubules wind helically around the flagellar axoneme, where they are thought to help localize the mitochondria in the tail to produce the structure shown.
+Figure 14–7 Interaction of mitochondria with the endoplasmic reticulum.
+0 sec 20 sec 30 sec (a) Fluorescence light microscopy shows that tubules of the Er (green) wrap around parts of the mitochondrial network (red) in mammalian cells.
+the mitochondria then divide at the contact sites.
+after contact is established, fission occurs within less than a minute, as indicated by time-lapse microscopy.
+(B) Schematic drawing of an Er tubule wrapped around part of the mitochondrial reticulum.
+It is thought that Er–mitochondrial contacts also mediate the exchange of lipids between the two membrane systems.
+(a, adapted from J.r.
+Friedman et al., Science 334:358–362, 2011.) the Mitochondrion has an Outer Membrane and an Inner Membrane
+
+Like the bacteria from which they originated, mitochondria have an outer and an inner membrane.
+The two membranes have distinct functions and properties, and delineate separate compartments within the organelle.
+The inner membrane, which surrounds the internal mitochondrial matrix compartment (Figure 14–8), is highly folded to form invaginations known as cristae (the singular is crista), which contain in their membranes the proteins of the electron-transport chain.
+Where the inner membrane runs parallel to the outer membrane, between the cristae, it is known as the inner boundary membrane.
+The narrow (20–30 nm) gap between the inner boundary membrane and the outer membrane is known as the intermembrane space.
+The cristae are about 20 nm-wide membrane discs or tubules that protrude deeply into the matrix and enclose the crista space.
+The crista membrane is continuous with the inner boundary membrane, and where their membranes join, the membrane forms narrow membrane tubes or slits, known as crista junctions.
+Like the bacterial outer membrane, the outer mitochondrial membrane is freely permeable to ions and to small molecules as large as 5000 daltons.
+This
+
+Figure 14–8 Structure of a mitochondrion.
+(a) tomographic slice through a three-dimensional map of a mouse heart mitochondrion determined by electron-microscope tomography.
+the outer membrane envelops the inner boundary membrane.
+the inner membrane is highly folded into tubular or lamellar cristae, which crisscross the matrix.
+In highly active cardiac muscle cells, for example, the total area of cristae membranes can be up to 20 times larger than the area of the cell’s plasma membrane.
+In total, the surface area of cristae membranes in each human body adds up to roughly the size of a football field.
+the Citric acid Cycle in the Matrix produces NaDh
+
+Together with the cristae that project into it, the matrix is the major working part of the mitochondrion.
+Mitochondria can use both pyruvate and fatty acids as fuel.
+Pyruvate is derived from glucose and other sugars, whereas fatty acids are derived from fats.
+Both of these fuel molecules are transported across the inner mitochondrial membrane by specialized transport proteins, and they are then converted to the crucial metabolic intermediate acetyl CoA by enzymes located in the mitochondrial matrix (see Chapter 2).
+in medium of low osmolarity the infux of water causes the mitochondrion to swell and the outer membrane to rupture, releasing the contents of the intermembrane space; the inner membrane remains intact FOOD MOLECULES FROM CYTOSOL
+
+The acetyl groups in acetyl CoA are oxidized in the matrix via the citric acid cycle, also called the Krebs cycle (see Figure 2–57 and Movie 2.6).
+The oxidation of these carbon atoms in acetyl CoA produces CO2, which diffuses out of the mitochondrion to be released to the environment as a waste product.
+More importantly, the citric acid cycle saves a great deal of the bond energy released by this oxidation in the form of electrons carried by NADH.
+This NADH transfers its electrons from the matrix to the electron-transport chain in the inner mitochondrial membrane, where—through the chemiosmotic coupling process described previously (see Figures 14–2 and 14–3)—the energy that was carried by NADH electrons is converted into phosphate-bond energy in ATP.
+Figure 14–10 outlines this sequence of reactions schematically.
+The matrix contains the genetic system of the mitochondrion, including the mitochondrial DNA and the ribosomes.
+The mitochondrial DNA (see section on genetic systems, p.
+800) is organized into compact bodies—the nucleoids—by special scaffolding proteins that also function as transcription regulatory proteins.
+The large number of enzymes required for the maintenance of the mitochondrial genetic system, as well as for many other essential reactions to be outlined next, accounts for the very high protein concentration in the matrix; at more than 500 mg/mL, this concentration is close to that in a protein crystal.
+Mitochondria not only generate most of the cell’s ATP; they also provide many other essential resources for biosynthesis and cell growth.
+the bovine heart supercomplex has a total mass of 1.7 megadaltons.
+Shown is a schematic of such a complex that consists of NaDh dehydrogenase, cytochrome c reductase, and cytochrome c oxidase, as indicated.
+the facing quinol-binding sites of NaDh dehydrogenase and cytochrome c reductase, plus the short distance between the cytochrome c-binding sites in cytochrome c reductase and cytochrome c oxidase, facilitate fast, efficient electron transfer.
+Cofactors active in electron transport are marked as a yellow dot (flavin mononucleotide), red and yellow dots (iron–sulfur clusters), Q (quinone), red squares (hemes), and a blue dot (copper atom).
+(B) In bovine heart mitochondria, the Fo rotor ring in the membrane (light blue) has eight c subunits.
+It is attached to the γ subunit of the central stalk (dark blue) by the ε subunit (purple).
+the catalytic F1 head consists of a ring of three α and three β subunits (light and dark green), and it directly converts mechanical energy into chemical-bond energy in atp, as described in the text.
+the elongated peripheral stalk of the stator (orange) is connected to the F1 head by the small δ subunit (red) at one end, and to the a subunit in the membrane (pink oval) at the other.
+together with the c subunits of the ring rotating past it, the a subunit creates a path for protons through the membrane.
+(C) the symbol for atp synthase used throughout this book.
+the closely related atp synthases of mitochondria, chloroplasts, and bacteria synthesize atp by harnessing the proton-motive force across a membrane.
+this powers the rotation of the rotor against the stator in a counterclockwise direction, as seen from the F1 head.
+the same enzyme complex can also pump protons against their electrochemical gradient by hydrolyzing atp, which then drives the clockwise rotation of the rotor.
+the direction of operation depends on the net free-energy change (∆G) for the coupled processes of h+ translocation across the membrane and the synthesis of atp from aDp and pi (Movie 14.5 and Movie 14.6).
+Measurement of the torque that the atp synthase can produce by atp hydrolysis reveals that the atp synthase is 60 times more powerful than a diesel engine of equal dimensions.
+(B, courtesy of K.
+Davies.
+pDB codes: 2WpD, 2CLy, 2WSS, 2BO5.) through the second half-channel into the matrix.
+Thus proton flow causes the rotor ring to spin against the stator like a proton-driven turbine.
+The reaction center is a transmembrane chlorophyll–protein complex that lies at the heart of photosynthesis.
+It harbors the special pair of chlorophyll molecules, which acts as an irreversible trap for excitation energy (see Figure 14–45).
+Chloroplasts contain two functionally different although structurally related photosystems, each of which feeds electrons generated by the action of sunlight into an electron-transfer chain.
+In the chloroplast thylakoid membrane, photo-system I is confined to the unstacked stroma thylakoids, while the stacked grana thylakoids contain photosystem II.
+The two photosystems were named in order of their discovery, not of their actions in the photosynthetic pathway, and electrons are first activated in photosystem II before being transferred to photosystem I (Figure 14–46).
+The path of the electron through the two photosystems can be described as a Z-like trajectory and is known as the Z scheme.
+In the Z scheme, the reaction center of photosystem II first withdraws an electron from water.
+The electron passes via an electron-transport chain (composed of the electron carrier plastoquinone, the cytochrome b6-f complex, and the protein plastocyanin) to photosystem I, which propels the electron across the membrane in a second light-driven charge-separation reaction that leads to NADPH production.
+Figure 14–45 A photosystem.
+Each photosystem consists of a reaction center plus a number of light-harvesting antenna complexes.
+the solar energy for photosynthesis is collected by the antenna complexes, which account for most of the chlorophyll in a plant cell.
+the energy hops randomly by resonance energy transfer (red arrows) from one chlorophyll molecule to another, until it reaches the reaction center complex, where it ionizes a chlorophyll in the special pair.
+the chlorophyll special pair holds its electrons at a lower energy than the chlorophyll in the antenna complexes, causing the energy transferred to it from the antenna complex to become trapped there.
+Note that it is only energy that  moves from one chlorophyll molecule to another in the antenna complex, not electrons (Movie 14.10).
+Figure 14–46 The Z scheme for photosynthesis.
+the thylakoids of plants and cyanobacteria contain two different photosystems, known as photosystem I and photosystem II, which work in series.
+Each of the photosystem I and II reaction centers receives excitation energy from its own set of tightly associated antenna complexes, known as LhC-I and LhC-II, by resonance energy transfer.
+Note that, for historical reasons, the two photosystems were named opposite to the order in which they act, with photosystem II passing its electrons to photosystem I.
+The Z scheme is necessary to bridge the very large energy gap between water and NADPH (Figure 14–47).
+A single quantum of visible light does not contain enough energy both to withdraw electrons from water, which holds on to its electrons very tightly (redox potential +820 mV) and therefore is a very poor electron donor, and to force them on to NADP+, which is a very poor electron acceptor (redox potential –320 mV).
+The Z scheme first evolved in cyanobacteria to enable them to use water as a universally available electron source.
+Other, simpler photosynthetic bacteria have only one photosystem.
+As we shall see, they cannot use water as an electron source and must rely on other, more energy-rich substrates instead, from which electrons are more readily withdrawn.
+The ability to extract electrons from water (and thereby to produce molecular oxygen) was acquired by plants when their ancestors took up the endosymbiotic cyanobacteria that later evolved into chloroplasts (see Figure 1–31).
+photosystem II Uses a Manganese Cluster to Withdraw Electrons From Water
+
+In biology, only photosystem II is able to withdraw electrons from water and to generate molecular oxygen as a waste product.
+This remarkable specialization of photosystem II is conferred by the unique properties of one of the two chlorophyll molecules of its special pair and by a manganese cluster linked to the protein.
+These chlorophyll molecules and the manganese cluster form the catalytic core of the photosystem II reaction center, whose mechanism is outlined in Figure 14–48.
+Water is an inexhaustible source of electrons, but it is also extremely stable; therefore a large amount of energy is required to make it part with its electrons.
+The only compound in living organisms that is able to achieve this feat after its ionization by light, is the chlorophyll special pair called P680 (P680/P680+ redox potential = +1270 mV).
+The reaction 2H2O + 4 photons →4H+ + 4e – + O2 is catalyzed by its adjacent manganese cluster.
+The intermediates remain firmly attached to the manganese cluster until two water molecules have been fully oxidized to O2, thus
+
+Figure 14–47 Changes in redox potential during photosynthesis.
+the redox potential for each molecule is indicated by its position along the vertical axis.
+photosystem II passes electrons derived from water to photosystem I, which in turn passes them to NaDp+ through ferredoxin-NaDp+ reductase.
+the net electron flow through the two photosystems is from water to NaDp+, and it produces NaDph as well as an electrochemical proton gradient.
+this proton gradient is used by the atp synthase to produce atp.
+Details in this figure will be explained in the subsequent text.
+ensuring that no dangerous oxygen radicals are released as the reaction proceeds.
+The protons released by the two water molecules are discharged to the thylakoid space, contributing to the proton gradient across the thylakoid membrane (pH lower in the thylakoid space than in the stroma).
+at the heart of the photosystem I complex assembly is the electron-transfer chain shown.
+at one end is a special pair of chlorophylls called p700 (because it absorbs light of 700 nm wavelength), receiving electrons from plastocyanin (pC).
+at the other end are the a0 chlorophylls, which hand the electrons on to ferredoxin via two plastoquinones (pQ; purple) and three iron–sulfur clusters.
+Even though the roles of photosystems I and II in photosynthesis are very different, their central electron-transfer chains are structurally similar, indicating a common evolutionary origin (see Figure 14–53).
+Note that in photosystem I both branches of the electron-transfer chain are active, unlike in photosystem II (see Figure 14–48).
+(pDB code: 3LW5.)
+
+Figure 14–52 Summary of electron and proton movements during photosynthesis in the thylakoid membrane.
+Electrons are withdrawn, through the action of light energy, from a water molecule that is held by the manganese cluster in photosystem II.
+14–5 Heart muscle gets most of the ATP needed to power its continual contractions through oxidative phosphorylation.
+When oxidizing glucose to CO2, heart muscle consumes O2 at a rate of 10 μmol/min per g of tissue, in order to replace the ATP used in contraction and give a steady-state ATP concentration of 5 μmol/g of tissue.
+At this rate,
+
+What structures are needed to form the barriers that separate and maintain the differentiated membrane domains in a single continuous membrane—as for the cristae and inner boundary membrane in mitochondria?
+how does a eukaryotic cell regulate the many functions of mitochondria, including atp production?
+What are the origins and evolutionary history of photosynthetic complexes?
+how many seconds would it take the heart to consume an amount of ATP equal to its steady-state levels?
+(Complete oxidation of one molecule of glucose to CO2 yields 30 ATP, 26 of which are derived by oxidative phosphorylation using the 12 pairs of electrons captured in the electron carriers NADH and FADH2.) 14–6 Both H+ and Ca2+ are ions that move through the cytosol.
+Why is the movement of H+ ions so much faster than that of Ca2+ ions?
+How do you suppose the speed of these two ions would be affected by freezing the solution?
+Would you expect them to move faster or slower?
+Explain your answer.
+abrahams Jp, Leslie aG, Lutter r & Walker JE (1994) Structure at 2.8 Å resolution of F1-atpase from bovine heart mitochondria.
+Nature 370, 621–628.
+Berg hC (2003) the rotary motor of bacterial flagella.
+Annu.
+Rev.
+Biochem.
+72, 19–54.
+Boyer pD (1997) the atp synthase—a splendid molecular machine.
+Annu.
+Rev.
+Biochem.
+66, 717–749.
+Meier t, polzer p, Diederichs K et al.
+(2005) Structure of the rotor ring of F-type Na+-atpase from Ilyobacter tartaricus.
+Science 308, 659–662.
+Stock D, Gibbons C, arechaga I et al.
+(2000) the rotary mechanism of atp synthase.
+Curr.
+Opin.
+Struct.
+Biol.
+10, 672–679.
+von Ballmoos C, Wiedenmann a & Dimroth p (2009) Essentials for  atp synthesis by F1F0 atp synthases.
+Annu.
+Rev.
+Biochem.
+78, 649–672.
+Barber J (2013) photosystem II: the water-splitting enzyme of photosynthesis.
+Cold Spring Harbor Symp.
+Quant.
+Biol.
+77, 295–307.
+Bassham Ja (1962) the path of carbon in photosynthesis.
+Sci.
+Am.
+206, 89–100.
+Blankenship rE (2002) Molecular Mechanisms of photosynthesis.
+Oxford, UK: Blackwell Scientific.
+Blankenship rE & Bauer CE (eds) (1995) anoxygenic photosynthetic Bacteria.
+Dordrecht: Kluwer.
+Deisenhofer J & Michel h (1989) Nobel lecture.
+the photosynthetic reaction centre from the purple bacterium Rhodopseudomonas viridis.
+EMBO J.
+8, 2149–2170.
+De Las rivas J, Balsera M & Barber J (2004) Evolution of oxygenic photosynthesis: genome-wide analysis of the OEC extrinsic proteins.
+Trends Plant Sci.
+9:18–25.
+hohmann-Marriott MF & Blankenship rE (2011) Evolution of photosynthesis.
+Annu.
+Rev.
+Plant Biol.
+62, 515–548.
+Jordan p, Fromme p, Witt ht et al.
+(2001) three-dimensional structure of cyanobacterial photosystem I at 2.5 Å resolution.
+Nature 411, 909–917.
+Kühlbrandt W, Wang DN & Fujiyoshi y (1994) atomic model of plant light-harvesting complex by electron crystallography.
+Nature 367, 614–621.
+Lane N & Martin WF (2012) the origin of membrane bioenergetics.
+Cell 151, 1406–1416.
+At the heart of all these communication systems are regulatory proteins that produce chemical signals, which are sent from one place to another in the body or within a cell, usually being processed along the way and integrated with other signals to provide clear and effective communication.
+rate of action potential firing in heart pacemaker cells (Figure 15–5B) and stimulates the production of saliva by salivary gland cells (Figure 15–5C), even though the receptors are the same on both cell types.
+Feedback usually lies at the heart of biochemical switches and oscillators, as we describe later.
+6.
+Integration allows a response to be governed by multiple inputs.
+An AKAP located around the nucleus of heart muscle cells, for example, binds both PKA and a phosphodiesterase that hydrolyzes cAMP.
+In unstimulated cells, the phosphodiesterase keeps the local cAMP concentration low, so that the bound PKA is inactive; in stimulated cells, cAMP concentration rapidly rises, overwhelming the phosphodiesterase and activating the PKA.
+Among the target proteins that PKA phosphorylates and activates in these cells is the adjacent phosphodiesterase, which rapidly lowers the cAMP concentration again.
+This negative feedback arrangement converts what might otherwise be a prolonged PKA response into a brief, local pulse of PKA activity.
+Whereas some responses mediated by cAMP occur within seconds (see Figure 15–24), others depend on changes in the transcription of specific genes and take hours to develop fully.
+As an example, acetylcholine released by the vagus nerve reduces the heart rate (see Figure 15–5B).
+Once activated, the αsubunit of Gi inhibits adenylyl cyclase (as described previously), while the βγ subunits bind to K+ channels in the heart muscle cell plasma membrane and open them.
+The opening of these K+ channels makes it harder to depolarize the cell and thereby contributes to the inhibitory effect of acetylcholine on the heart.
+The effect of NO on blood vessels provides an explanation for the mechanism of action of nitroglycerine, which has been used for about 100 years to treat patients with angina (pain resulting from inadequate blood flow to the heart muscle).
+This reduces the workload on the heart and, as a consequence, reduces the oxygen requirement of the heart muscle.
+NO is made by the deamination of the amino acid arginine, catalyzed by enzymes called NO synthases (NOS) (see Figure 15–40).
+In Drosophila and many other animals, including humans, the heart of the circadian clock is a delayed negative feedback loop based on transcription regulators: accumulation of certain gene products switches off the transcription of their own genes, but with a delay, so that the cell oscillates between a state in which the products are present and transcription is switched off, and one in which the products are absent and transcription is switched on (Figure 15–66).
+The negative feedback underlying circadian rhythms does not have to be based on transcription regulators.
+In some cell types, the circadian clock is constructed of proteins that govern their own activities through post-translational mechanisms, as we discuss next.
+The best understood circadian clock is found in the photosynthetic cyanobacterium, Synechococcus elongatus.
+The core oscillator in this organism is remarkably simple, being composed of just three proteins—KaiA, KaiB, and KaiC.
+The central player is KaiC, a multifunctional enzyme that catalyzes its own phosphorylation and dephosphorylation in a 24-hour cycle: it gradually phosphorylates itself sequentially at two sites during the day and dephosphorylates itself during the night.
+This timing depends on interactions with the two other Kai proteins: KaiA binds to unphosphorylated KaiC and stimulates KaiC autophosphosphorylation, first at one site and then, with a delay, at the other.
+The second phosphorylation promotes the binding of the third protein, KaiB, which blocks the stimulatory effect of KaiA and thereby allows KaiC to dephosphorylate itself, bringing KaiC back to its dephosphorylated state.
+This clock depends on a negative feedback loop: KaiC drives its own phosphorylation until, after a delay, it recruits an inhibitor, KaiB, that stimulates KaiC to dephosphorylate itself.
+Amazingly, when the three Kai proteins are purified and incubated in a test tube with ATP, KaiC phosphorylation and dephosphorylation occur with roughly 24-hour timing over a period of several days (Figure 15–67).
+Circadian oscillations in KaiC phosphorylation lead to parallel rhythms in the expression of large numbers of genes involved in controlling metabolic activities and cell division (see Figure 15–67).
+As a result, many aspects of cell behavior are synchronized with the circadian cycle.
+Even in continuous darkness, cyanobacterial cells generate free-running oscillations of KaiC phosphorylation with roughly 24-hour periods.
+As in other circadian clocks, the cyanobacterial clock is entrained by the environmental light/dark
+
+Figure 15–66 Simplified outline of the mechanism of the circadian clock in Drosophila cells.
+A central feature of the clock is the periodic accumulation and decay of two transcription regulatory proteins, Tim (short for timeless, based on the phenotype of a gene mutation) and Per (short for period).
+The mRNAs encoding these proteins rise gradually during the day and are translated in the cytosol, where the two proteins associate to form a heterodimer.
+After a time delay, the heterodimer dissociates and Tim and Per are transported into the nucleus, where Per represses the Tim and Per genes, resulting in negative feedback that causes the levels of Tim and Per to fall.
+In addition to this transcriptional feedback, the clock depends on numerous other proteins.
+For example, the controlled degradation of Per indicated in the diagram imposes delays in the accumulation of Tim and Per, which are crucial to the functioning of the clock.
+Steps at which specific delays are imposed are shown in red.
+Entrainment (or resetting) of the clock occurs in response to new light–dark cycles.
+Although most Drosophila cells do not have true photoreceptors, light is sensed by intracellular flavoproteins, also called cryptochromes.
+In the presence of light, these proteins associate with the  Tim protein and cause its degradation, thereby resetting the clock.
+(Adapted from J.C.
+Dunlap, Science 311:184–186, 2006.) 1.2 1.0 0.8 0.6 0.4 0.2 cycle.
+Light is thought to affect the circadian clock indirectly: the activities of Kai proteins are influenced by changes in intracellular redox potential, which occur as a result of increased photosynthetic activity during the day.
+Some signaling pathways that are especially important in animal development depend on proteolysis to control the activity and location of latent transcription regulatory proteins.
+Notch receptors are themselves such proteins, which are activated by cleavage when Delta on another cell binds to them; the cleaved cytosolic tail of Notch migrates into the nucleus, where it stimulates the transcription of Notch-responsive genes.
+In the Wnt/β-catenin signaling pathway, by contrast, the proteolysis of the latent transcription regulatory protein β-catenin is inhibited when a secreted Wnt protein binds to both a Frizzled and LRP receptor protein; as a result, β-catenin accumulates in the nucleus and activates the transcription of Wnt target genes.
+Hedgehog signaling in flies works much like Wnt signaling.
+In the absence of a signal, a bifunctional, cytoplasmic transcription regulator, Ci, is proteolytically cleaved to form a transcriptional repressor that keeps Hedgehog target genes silenced.
+The binding of Hedgehog to its receptors (Patched and iHog) inhibits the proteolytic processing of Ci; as a result, the intact Ci protein accumulates in the nucleus and activates the transcription of Hedgehog-responsive genes.
+In Notch, Wnt, and Hedgehog signaling, the extracellular signal triggers a switch from transcriptional repression to transcriptional activation.
+Signaling through the latent transcription regulator NFκB also depends on proteolysis.
+NFκB proteins are normally held in an inactive state by inhibitory IκB proteins in the cytoplasm.
+A variety of extracellular stimuli, including proinflammatory cytokines, trigger the phosphorylation and ubiquitylation of IκB, marking it for degradation; this enables the NFκB to translocate to the nucleus and activate
+
+Figure 15–67 The core circadian oscillator of cyanobacteria.
+(A) KaiC is a combined kinase and phosphatase that phosphorylates and dephosphorylates itself on two adjacent sites.
+In the absence of other proteins, the phosphatase activity is dominant, and the protein is mostly unphosphorylated.
+The binding of KaiA to KaiC suppresses the phosphatase activity and promotes the kinase activity, leading to KaiC phosphorylation, first at site 1 and then at site 2, resulting in diphosphorylated KaiC.
+KaiC then dephosphorylates itself slowly at site 1, even in the presence of KaiA, so that KaiC is phosphorylated only at site 2.
+This form of KaiC interacts with KaiB, which blocks the stimulatory effects of KaiA, thereby reducing the rate of KaiC phosphorylation and allowing dephosphorylation to occur.
+Diphosphorylated KaiC increases in abundance during the day and peaks around dusk.
+McConnachie G, Langeberg LK & Scott JD (2006) AKAP signaling complexes: getting to the heart of the matter.
+Trends Mol.
+Med.
+12, 317–323.
+Murad F (2006) Shattuck Lecture.
+Nitric oxide and cyclic GMP in cell signaling and drug development.
+N.
+Engl.
+J.
+Med.
+355, 2003–2011.
+Parker PJ (2004) The ubiquitous phosphoinositides.
+Biochem.
+Soc.
+Trans.
+32, 893–898.
+Rasmussen SG, DeVree BT, Zou Y et al.
+(2011) Crystal structure of the beta2 adrenergic receptor-Gs protein complex.
+Nature 477, 549–555.
+Rhee SG (2001) Regulation of phosphoinositide-specific phospholipase
+
+C.
+Annu.
+Rev.
+Biochem.
+70, 281–312.
+Robishaw JD & Berlot CH (2004) Translating G protein subunit diversity into functional specificity.
+Curr.
+Opin.
+Cell Biol.
+16, 206–209.
+Rosenbaum DM, Rasmussen SG & Kobilka BK (2009) The structure and function of G-protein-coupled receptors.
+Nature 459, 356–363.
+Shenoy SK & Lefkowitz RJ (2011) beta-Arrestin-mediated receptor trafficking and signal transduction.
+Trends Pharmacol.
+Sci.
+32, 521–533.
+Sorkin A & von Zastrow M (2009) Endocytosis and signalling: intertwining molecular networks.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+10, 609–622.
+Stratton MM, Chao LH, Schulman H & Kuriyan J (2013) Structural studies on the regulation of Ca2+/calmodulin dependent protein kinase II.
+Curr.
+Opin.
+Struct.
+Biol.
+23, 292–301.
+Sung CH & Chuang JZ (2010) The cell biology of vision.
+J.
+Cell Biol.
+190, 953–963.
+Willoughby D & Cooper DM (2008) Live-cell imaging of cAMP dynamics.
+Nat.
+Methods 5, 29–36.
+Jura N, Zhang X, Endres NF et al.
+(2011) Catalytic control in the EGF receptor and its connection to general kinase regulatory mechanisms.
+Mol.
+Cell 42, 9–22.
+Lemmon MA & Schlessinger J (2010) Cell signaling by receptor tyrosine kinases.
+Cell 141, 1117–1134.
+Massagué J (2012) TGFβ signalling in context.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+13, 616–630.
+Manning BD & Cantley LC (2007) AKT/PKB signaling: navigating downstream.
+Cell 129, 1261–1274.
+Mitin N, Rossman KL & Der CJ (2005) Signaling interplay in Ras superfamily function.
+Curr.
+Biol.
+15, R563–R574.
+Pitulescu ME & Adams RH (2010) Eph/ephrin molecules—a hub for signaling and endocytosis.
+Genes Dev.
+24, 2480–2492.
+Qi M & Elion EA (2005) MAP kinase pathways.
+J.
+Cell Sci.
+118, 3569–3572.
+Rawlings JS, Rosler KM & Harrison DA (2004) The JAK/STAT signaling pathway.
+J.
+Cell Sci.
+117, 1281–1283.
+Roskoski R, Jr (2004) Src protein-tyrosine kinase structure and regulation.
+Biochem.
+Biophys.
+Res.
+Commun.
+324, 1155–1164.
+Schwartz MA & Madhani HD (2004) Principles of MAP kinase signaling specificity in Saccharomyces cerevisiae.
+Annu.
+Rev.
+Genet.
+38, 725–748.
+Shaw RJ & Cantley LC (2006) Ras, PI(3)K and mTOR signalling controls tumour cell growth.
+Nature 44, 424–430.
+Zoncu R, Efeyan A & Sabatini DM (2011) mTOR: from growth signal integration to cancer, diabetes and ageing.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+12, 21–35.
+Bray SJ (2006) Notch signalling: a simple pathway becomes complex.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+7, 678–689.
+Briscoe J & Therond PP (2013) The mechanisms of Hedgehog signalling and its roles in development and disease.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+14, 416–429.
+In contrast to the smooth ventricular surface in the normal brain, a rough zone of cortical neurons (arrowheads) is seen along the lateral walls of the ventricles, representing neurons that have failed to migrate to the cortex during brain development.
+Cardiac and smooth muscle contain myosin II molecules that are similarly arranged, although different genes encode them.
+Rayment et al., Science 261:50–58, 1993.) movements such as heart pumping and gut peristalsis depend on the contraction of cardiac muscle and smooth muscle, respectively.
+Cardiac muscle and smooth muscle also contain sarcomeres, although the organization is not as regular as that in skeletal muscle.
+The heart is the most heavily worked muscle in the body, contracting about 3 billion (3 × 109) times during the course of a human lifetime (Movie 16.6).
+Heart cells express several specific isoforms of cardiac muscle myosin and cardiac muscle actin.
+Even subtle changes in these cardiac-specific contractile proteins—changes that would not cause any noticeable consequences in other tissues—can cause serious heart disease (Figure 16–38).
+The normal cardiac contractile apparatus is such a highly tuned machine that a tiny abnormality anywhere in the works can be enough to gradually wear it down over years of repetitive motion.
+Familial hypertrophic cardiomyopathy is a common cause of sudden death in young athletes.
+It is a genetically dominant inherited condition that affects about two out of every thousand people, and it is associated with heart enlargement, abnormally small coronary vessels, and disturbances in heart rhythm (cardiac arrhythmias).
+The cause of this condition is either any one of over 40 subtle point mutations in the genes encoding cardiac β myosin heavy chain (almost all causing changes in or near the motor domain) or one of about a dozen mutations in other genes encoding contractile proteins— including myosin light chains, cardiac troponin, and tropomyosin.
+Minor mis-sense mutations in the cardiac actin gene cause another type of heart condition, called dilated cardiomyopathy, which can also result in early heart failure.
+These contractile bundles function to provide mechanical support to cells, for example, by assembling into cortical stress fibers that connect the cell to the extracellular bipolar flament of 15–20 molecules
+
+Figure 16–38 Effect on the heart of a subtle mutation in cardiac myosin.
+Left, normal heart from a 6-day-old mouse pup.
+Right, heart from a pup with a point mutation in both copies of its cardiac myosin gene, changing Arg403 to Gln.
+The arrows indicate the atria.
+In the heart from the pup with the cardiac myosin mutation, both atria are greatly enlarged (hypertrophic), and the mice die within a few weeks of birth.
+(From D.
+Fatkin et al.,
+
+J.
+Clin.
+Invest.
+103:147–153, 1999.
+With permission from The American Society for Clinical Investigation.)
+
+Figure 16–39 Light-chain phosphorylation and the regulation of the assembly of myosin II into thick filaments.
+Desmin, a member of this family, is expressed in skeletal, cardiac, and smooth muscle, where it forms a scaffold around the Z disc of the sarcomere (see Figure 16–34).
+In humans, mutations in desmin are associated with various forms of muscular dystrophy and cardiac myopathy, illustrating the important role of desmin in stabilizing muscle fibers.
+Skeletal and cardiac abnormalities might be explained by a weakened nuclear envelope leading to cell damage and death, but laminopathies are also thought to arise from pathogenic and tissue-specific alterations in gene expression.
+Mice lacking a functional plectin gene die within a few days of birth, with blistered skin and abnormal skeletal and heart muscles.
+Vikstrom KL & Leinwand LA (1996) Contractile protein mutations and heart disease.
+Curr.
+Opin.
+Cell Biol.
+8, 97–105.
+Wells AL, Lin AW, Chen LQ et al.
+(1999) Myosin VI is an actin-based motor that moves backwards.
+Nature 401, 505–508.
+Yildiz A, Forkey JN, McKinney SA et al.
+(2003) Myosin V walks hand-over-hand: single fluorophore imaging with 1.5-nm localization.
+Science 300, 2061–2065.
+In most cells, cytokinesis follows every mitosis, although some cells, such as early Drosophila embryos and some mammalian hepatocytes and heart muscle cells, undergo mitosis without cytokinesis and thereby acquire multiple nuclei.
+In most animal cells, cytokinesis begins in anaphase and ends shortly after the completion of mitosis in telophase.
+Megakaryocytes, which produce blood platelets, and some hepatocytes and heart muscle cells, for example, become multinucleated in this way.
+After cytokinesis, most cells enter G1, in which Cdks are mostly inactive.
+We end this section by discussing how this state is achieved at the end of M phase.
+The g1 phase Is a stable state of Cdk Inactivity
+
+A key regulatory event in late M phase is the inactivation of Cdks, which is driven primarily by APC/C-dependent cyclin destruction.
+The activation of PI 3-kinase leads to the activation of a kinase called TOR, which lies at the heart of cell growth regulatory pathways in all eukaryotes.
+TOR activates many targets in the cell that stimulate metabolic processes , including protein synthesis.
+One target is a protein kinase called S6 kinase (S6K), which phosphorylates ribosomal protein S6, increasing the ability of ribosomes to translate a subset of mRNAs that mostly encode ribosomal components.
+TOR also indirectly activates a translation initiation factor called eIF4E and directly activates transcription regulators that promote the increased expression of genes encoding ribosomal subunits (Figure 17–64).
+PI(3,4,5)P3 PI(4,5)P2 growth factor amino acids activated growth factor receptor activated PI 3-kinase TOR S6K 4E-BP S6 eIF4E transcription regulatory proteins P P P P P PP
+
+Figure 17–63 Cell-cycle arrest or apoptosis induced by excessive stimulation of mitogenic pathways.
+abnormally high levels of myc cause the activation of arf, which binds and inhibits mdm2 and thereby increases p53 levels (see Figure 17–62).
+depending on the cell type and extracellular conditions, p53 then causes either cell-cycle arrest or apoptosis.
+Figure 17–64 Stimulation of cell growth by extracellular growth factors and nutrients.
+The occupation of cell-surface receptors by growth factors leads to the activation of pI 3-kinase, which promotes protein synthesis through a complex signaling pathway that leads to the activation of the protein kinase TOR; extracellular nutrients such as amino acids also help activate TOR.
+TOR phosphorylates multiple proteins to stimulate protein synthesis, as shown; it also inhibits protein degradation (not shown).
+growth factors also stimulate increased production of the transcription regulatory protein myc (not shown),  which activates the transcription of various genes that promote cell metabolism and growth.
+4E-Bp is an inhibitor  of the translation initiation factor eIF4E.
+pI(4,5)p2, phosphatidylinositol 4,5-bisphosphate; pI(3,4,5)p3, phosphatidylinositol 3,4,5-trisphosphate.
+Figure 17–65 Potential mechanisms for coordinating cell growth and division.
+In proliferating cells, cell size is maintained by mechanisms that coordinate rates of cell division and cell growth.
+Among the most dramatic examples are heart attacks and strokes.
+In heart muscle, they anchor the actin bundles of the contractile apparatus and act in parallel with desmosomes to link the contractile cells end-to-end.
+But the prototypical examples of adherens junctions occur in epithelia, where they often form a continuous adhesion belt (or zonula adherens) just beneath the apical face of the epithelium, encircling each of the interacting cells in the sheet (Figure 19–13).
+They are present in most mature vertebrate epithelia and are particularly plentiful in tissues that are subject to high levels of mechanical stress, such as heart muscle and the epidermis, the epithelium that forms the outer layer of the skin.
+Figure 19–16A shows the general structure of a desmosome, and Figure 19–16B shows some of the proteins that form it.
+The particular type of intermediate filaments attached to the desmosomes depends on the cell type: they are keratin filaments in most epithelial cells, for example, and desmin filaments in heart muscle cells.
+Gap junctions are present in most animal tissues, including connective tissues as well as epithelia and heart muscle.
+In vertebrates, for example, electrical coupling through gap junctions synchronizes the contractions of heart muscle cells as well as those of the smooth muscle cells responsible for the peristaltic movements of the intestine.
+Gap junctions also occur in many tissues whose cells are not electrically excitable.
+In principle, the sharing of small metabolites and ions provides a mechanism for coordinating the activities of individual cells in such tissues and for smoothing out random fluctuations in small-molecule concentrations in different cells.
+a Gap-Junction Connexon Is Made of Six transmembrane Connexin Subunits
+
+Connexins are four-pass transmembrane proteins, six of which assemble to form a hemichannel, or connexon.
+In the developing heart, for example, hyaluronan synthesis helps in this way to drive formation of the valves and septa that separate the heart’s chambers.
+Similar processes occur in several other organs.
+When cell migration ends, the excess hyaluronan is generally degraded by the enzyme hyaluronidase.
+Hyaluronan is also produced in large quantities during wound healing, and it is an important constituent of joint fluid, in which it serves as a lubricant.
+proteoglycans are Composed of GaG Chains Covalently Linked to a Core protein
+
+Except for hyaluronan, all GAGs are covalently attached to protein as proteoglycans, which are produced by most animal cells.
+Membrane-bound ribosomes make the polypeptide chain, or core protein, of a proteoglycan, which is then threaded into the lumen of the endoplasmic reticulum.
+this micrograph shows a region between two pieces of embryonic chick heart (rich in fibroblasts as well as heart muscle cells) that were cultured on a collagen gel for 4 days.
+a dense tract of aligned collagen fibers has formed between the explants, presumably as a result of the fibroblasts in the explants tugging on the collagen.
+(From D.
+Stopak and a.K.
+harris, Dev.
+Biol.
+90:383–398, 1982.
+Another consisted of genes in the same regulatory subnetwork as Ras—a more loosely defined system of genes referred to as the RTK/Ras/PI3K pathway, after three of its core components; this pathway serves to transmit signals for cell growth and cell division from the cell exterior into the heart of the cell.
+The third grouping consisted of genes in a pathway regulating responses to stress and DNA damage—the p53 pathway.
+We shall have more to say about each of these pathways below.
+Out of all tumors, 74% had identifiable mutations in all three pathways.
+If one were to trace these three pathways further upstream and include all the components, known and unknown, on which they depend, this percentage would almost certainly be even higher.
+In other words, in almost every case of glioblastoma, there are mutations that disrupt each of three fundamental controls: the control of cell growth, the control of cell division, and the control of responses to stress and DNA damage.
+Strikingly, in any given tumor-cell clone, there is a strong tendency for no more than one gene to be mutated in each pathway.
+Evidently, what matters for tumor evolution is the disruption of the control mechanism, and not the genetic means by which that is achieved.
+Thus, for example, in a patient whose tumor cells have no mutation in Rb itself, there is generally a mutation in some other component of the Rb pathway, producing a similar biological effect.
+Similar patterns are seen in other types of cancers.
+A survey of many specimens of the major variety of ovarian cancer, for example, identified 67% of patients as having mutations in the Rb pathway, 45% in the Ras/PI3K pathway (defined more narrowly than in the glioblastoma study), and more than 96% in the p53 pathway.
+Allowing for additional pathway components not included in the analysis, it seems that most cases of this type of cancer, too, have mutations disrupting the same three controls, leading to misregulated cell growth, misregulated cell proliferation, and abnormal disregard of stress and DNA damage.
+It seems that these three fundamental controls are subverted in one way or another in virtually every type of cancer.
+We have devoted an entire chapter to the cell cycle and growth controls (Chapter 17).
+Some important details of the other two control pathways are reviewed next.
+Mutations in the PI3K/Akt/mTOR Pathway Drive Cancer Cells to Grow
+
+Cell proliferation is not simply a matter of progression through the cell cycle; it also requires cell growth, which involves complex anabolic processes through which the cell synthesizes all the necessary macromolecules from small-molecule precursors.
+If a cell divides inappropriately without growing first, it will get smaller at each division and will ultimately die or become too small to divide.
+the mesoderm also forms the muscles, the entire vascular system—including the heart, blood vessels, and blood cells—and the tubules, ducts, and supporting tissues of the kidneys and gonads.
+The pluripotency is lost as gastrulation proceeds: a cell located in the endodermal germ layer, for example, can give rise to the cell types that will line the gut or form gut-derived organs such as the liver or pancreas, but it no longer has the potential to form mesoderm-derived structures such as skeleton, heart, or kidney.
+Such a cell is said to be determined for an endodermal fate.
+Some 2 to 5% of all human babies are born with anatomical abnormalities, such as heart malformations, truncated limbs, cleft palate, or spina bifida.
+Advances in developmental biology help us understand how these defects arise, even if we cannot yet prevent or cure most of them.
+Less obvious, but even more important from a practical point of view, is that developmental biology provides insights into the workings of cells and tissues in the adult body.
+Developmental processes do not halt at birth; they continue throughout life, as tissues are maintained and repaired.
+The fundamental mechanisms of cell growth and division, cell–cell signaling, cell memory, cell adhesion, and cell movement are involved in adult tissue maintenance and repair—just as they are in embryo development.
+Embryos are simpler than adults, and they allow us to analyze such basic processes more easily.
+In insects, the circulatory system is represented by a tubular heart and a main dorsal blood vessel, which pumps blood out into the tissue spaces through one set of apertures and receives blood back from the tissues through another set.
+Nevertheless, heart development depends on homologous genes in vertebrates and insects, reinforcing the relationship between the two body plans.
+(after e.L.
+Ferguson, Curr.
+Opin.
+Genet.
+Dev.
+6:424–431, 1996.
+With permission from elsevier.)
+
+Bcd, Lab Pb a posterior character.
+Conversely, loss of posterior Hox genes allows the posterior tissue where they are normally expressed to adopt an anterior character (Figure 21–33).
+Because of a redundancy between genes in the four Hox gene clusters, the transformations observed in mouse Hox mutants are not always so straightforward as those in the fly, and they are often incomplete.
+Similar organ-selector proteins are known for foregut, heart, pancreas, and other organs.
+They are all master transcription regulators that directly regulate hundreds of target genes, the products of which then specify and construct the different elements of the appropriate organ.
+glands, cell hollowing is involved in the
+
+As explained in Chapter 19, the process that converts an epithelial sheet into a formation of tracheal terminal cell tubes, and cell assembly generates the heart tube tube depends on contraction of specific bundles of actin filaments.
+With the help that forms at the earliest stage of heart of myosin motor proteins, actin filament bundles can shorten, causing the epithe development.
+lial cells to narrow at their apex.
+These actin bundles are connected from cell to cell by adherens junctions, and if their contraction is coordinated along a specific axis, the result will be that the sheet bends and rolls up into a tube (Figure 21–56).
+refnement of synaptic connections 1200 Chapter 21: Development of Multicellular Organisms lumen of groups ofneural tube differentiatingfoor plate and notochord (ventricle) neurons
+
+Extracellular morphogen gradients, however, are not the only way to generate cell diversity.
+Mammals possess four main categories of cells specialized for contraction: skeletal muscle cells, heart (cardiac) muscle cells, smooth muscle cells, and myoepithelial cells (Figure 22–18).
+These differ in function, structure, and development.
+heart muscle cells (C, from a rat) resemble skeletal muscle fibers in that their actin and myosin filaments are aligned in very orderly arrays to form a series of contractile units called sarcomeres, so that the cells have a striated (striped) appearance.
+the arrows in (C) point to intercalated discs—end-toend junctions between the heart muscle cells; skeletal muscle cells in long muscles are joined end-to-end in a similar way.
+Fujiwara, in Cardiac muscle in handbook of microscopic anatomy [e.d.
+Canal, ed.].
+berlin: Springer-verlag, 1986; d, courtesy of Satoshi nakasiro; e, from t.
+nagato et al., Cell Tissue Res.
+209:1–10, 1980.
+The lymphatics form a branching system of tributaries, all ultimately discharging into a single large lymphatic vessel, the thoracic duct, which opens into a large vein close to the heart.
+Thus, endothelial cells line the entire blood and lymphatic vascular system, from the heart to the smallest capillary, and they control the passage of materials—and the transit of white blood cells—into and out of the bloodstream.
+Likewise, when heart muscle dies for lack of oxygen, as in a heart attack, it is replaced by scar tissue rather than new heart muscle.
+Some animals do far better than humans and can regenerate entire organs, such as whole limbs, after amputation.
+These phenomena encourage the hope that human cells might be coaxed by artificial measures into similar feats of repair and regeneration, so as to replace the skeletal muscle fibers that degenerate in victims of muscular dystrophy, the nerve cells that die in patients with Parkinson’s disease, the insulin-secreting cells that are lacking in type 1 diabetics, the heart muscle cells that die in a heart attack, and so on.
+the brain is viewed from above, in a cut-away section, to show the region lining the ventricles of the forebrain where neural stem cells are found.
+An elegant example comes from studies of the heart.
+By forcing expression of an appropriate combination of factors—not Oct4, Sox2, Klf4, and Myc, but Gata4, Mef2c, and Tbx5—it is possible to convert heart fibroblasts directly into heart muscle cells.
+This has been done in the living mouse, using retroviral vectors, and the transformation occurs with high efficiency when the vectors carrying the transgenes are injected directly into the heart muscle tissue itself.
+Although they occupy only a small fraction of the tissue volume, the fibroblasts in the heart outnumber the heart muscle cells, and they survive in large numbers even where the heart muscle cells have died.
+Thus, in a typical nonfatal heart attack, where heart muscle cells have died for lack of oxygen, the fibroblasts proliferate and make collagenous matrix so as to replace the lost muscle with a fibrous scar.
+This is a poor sort of repair.
+By forcing expression of the appropriate factors in the heart, as described above, it has proved possible, in the mouse at least, to do better than nature and regenerate lost heart muscle by transdifferentiation of heart fibroblasts.
+We are still a long way from putting this technique into practice as a treatment for heart attacks in humans, but it shows what the future may hold—not only for this medical problem, but for many others.
+eS and ipS Cells are useful for drug discovery and analysis of disease
+
+A large part of the excitement surrounding ES and iPS cells and the technology of transdifferentiation comes from the prospect of using the artificially generated cells for tissue repair.
+It begins to seem that virtually any type of tissue might be replaceable, allowing treatment of degenerative diseases that have previously had no cure.
+In this rare genetic condition, there is a severe, life-threatening disorder in the rhythm of the heart beat (as well as several other abnormalities), as a result of a mutation in a specific type of Ca2+ channel.
+To study the underlying pathology, researchers took skin fibroblasts from patients with the disorder, generated iPS cells from the fibroblasts, and drove the iPS cells to differentiate into heart muscle cells.
+These cells, when compared with heart muscle cells prepared similarly from normal control individuals, showed irregular contractions and abnormal patterns of Ca2+ influx and electrical activity that could be characterized in detail.
+From this finding, it is a small step to development of an in vitro assay for drugs that might correct the misbehavior of the heart muscle cells.
+This approach to drug discovery—where iPS cells are prepared from the individual patient, differentiated into the relevant cell type, and used to test candidate drugs in vitro—would seem to represent a huge advance on the slow, costly traditional methods that involve administration of test compounds to large numbers of people.
+Figure 22–47 Use of iPS cells for drug discovery and for analysis and treatment of genetic disease.
+the left side of the diagram shows how differentiated cells that are generated from ipS cells derived from a patient with a genetic disease can be used for analysis of the disease mechanism and for discovery of therapeutic drugs.
+They frequently result from atherosclerosis, the accumulation in blood vessel walls of fatty deposits that can block blood flow and cause heart attacks and strokes.
+The thoracic duct empties into a large vein carrying blood to the heart, completing the circulation cycle for T and B cells.

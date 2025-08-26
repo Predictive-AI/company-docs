@@ -1,0 +1,3437 @@
+Specify whether: _._ (7.7) Substance intoxication deliriuma _._ (7.7) Substance withdrawal deliriuma 292.81 (7.7 Medication-induced deliriuma 293.0 (F05) Delirium due to another medical condition 293.0 (F05) Delirium due to multiple etiologies
+
+Specify if: Acute, Persistent
+
+Specify if: Hyperactive, Hypoactive, Mixed level of activity 780.09 (R410) Other Specified Delirium (602) 780.09 (R41.0) Unspecified Delirium (602)
+
+Specify whether due to: Alzheimer’s disease, Frontotemporal lobar degeneration, Lewy body disease, Vascular disease, Traumatic brain injury, Substance/medication use, HIV infection,
+
+Prion disease, Parkinson’s disease, Huntington’s disease, Another medical condition, Multi- ple etiologies, Unspecified aSpecify Without behavioral disturbance, With behavioral disturbance.
+Specify if: Persistent
+
+Major or Mild Neurocognitive Disorder Due to HIV Infection (632) .7) Major Neurocognitive Disorder Due to HIV Infectionb
+
+Note: Code first 042 (320) HIV infection.
+294.11 (F02.81) With behavioral disturbance 294.10 (F02.80) Without behavioral disturbance 331.83 (631.84) Mild Neurocognitive Disorder Due to HIV Infectiona
+
+Major or Mild Neurocognitive Disorder Due to Prion Disease (634) 7.7 ( .7) Major Neurocognitive Disorder Due to Prion Diseaseb
+
+Note: Code first 046.79 (A813) prion disease.
+Postnatal causes include hypoxic ischemic injury, traumatic brain injury, infections, demyelinating disorders, seizure disorders (e.g., infantile spasms), severe and chronic social deprivation, and toxic metabolic syndromes and intoxications (e.g., lead, mercury).
+Intellectual disability occurs in all races and cultures.
+Cultural sensitivity and knowledge are needed during assessment, and the individual’s ethnic, cultural, and linguistic back- ground, available experiences, and adaptive functioning within his or her community and cultural setting must be taken into account.
+There may be a history of child abuse, neglect, multiple foster placements, neurotoxin exposure (e.g., lead), infections (e.g., encephalitis), or alcohol exposure in utero.
+Exposure to environmental toxicants has been correlated with subsequent ADHD, but it is not known whether these associations are causal.
+Genetic and physiological.
+ADHD is elevated in the first-degree biological relatives of individuals with ADHD.
+The heritability of ADHD is substantial.
+While specific genes have been correlated with ADHD, they are neither necessary nor sufficient causal factors.
+Stereotypic behaviors may result from a painful medical con- dition (e.g., middle ear infection, dental problems, gastroesophageal reﬂux).
+Stereotypic movement disorder, with or without self—injury, occurs in all races and culhares.
+Cultural attitudes toward unusual behaviors may result in delayed diagnosis.
+Overall cultural tolerance and attitudes toward stereotypic movement vary and must be considered.
+Normal development.
+In addition, other prenatal and perinatal adversities, including stress, infection, malnutrition, maternal diabetes, and other medical conditions, have been linked with schizophrenia.
+However, the vast major- ity of offspring with these risk factors do not develop schizophrenia.
+Cultural and socioeconomic factors must be considered, particularly when the individual and the clinician do not share the same cultural and socioeconomic background.
+Additional factors may include concomitant treatments for the underlying medical condition that confer a risk for psychosis independently, such as steroid treatment for autoimmune disorders.
+Prevalence rates for psychotic disorder due to another medical condition are difficult to es- timate given the wide variety of underlying medical etiologies.
+Lifetime prevalence has
+
+Psychotic Disorder Due to Another Medical Condition 117 been estimated to range from 0.21% to 0.54%.
+Rates of psychosis also vary according to the underlying medical condition; conditions most commonly associated with psy- chosis include untreated endocrine and metabolic disorders, autoimmune disorders (e.g., systemic lupus erythematosus, N—methyl—D—aspartate (NMDA) receptor autoimmune en- cephalitis), or temporal lobe epilepsy.
+Psychosis due to epilepsy has been further differ— entiated into ictal, postictal, and interictal psychosis.
+The most common of these is postictal psychosis, observed in 2%—7.8% of epilepsy patients.
+The nature of the underlying medical conditions is likely to change across the lifespan, with younger age groups more affected by epilepsy, head trauma, autoimmune, and neoplastic diseases of early to mid- life, and older age groups more affected by stroke disease, anoxic events, and multiple sys- tem comorbidities.
+These include neurological conditions (e.g., neoplasms, cerebrovascular disease, Huntington‘s disease, multiple sclerosis, epilepsy, auditory or visual nerve injury or impairment, deafness, migraine, central nervous system infections), endocrine conditions (e.g., hyper- and hypo- thyroidism, hyper- and hypoparathyroidism, hyper- and hypoadrenocorticism), metabolic conditions (e.g., hypoxia, hypercarbia, hypoglycemia), ﬂuid or electrolyte imbalances, hepatic or renal diseases, and autoimmune disorders with central nervous system involve- ment (e.g., systemic lupus erythematosus).
+The associated physical examination findings, laboratory findings, and patterns of prevalence or onset reﬂect the etiological medical condition.
+Catatonia can occur in the context of several disorders, including neurodevelopmental, psychotic, bipolar, depressive disorders, and other medical conditions (e.g., cerebral folate deficiency, rare autoimmune and paraneoplastic disorders.
+There are also risks factors pertaining to a specific type of medication (e.g., increased immune activation prior to treatment for hepatitis C associated with inter- lents) of corticosteroids or high plasma concentrations of efavirenz; and high estrogen/ progesterone content in oral contraceptives.
+Course modifiers.
+In a representative US.
+adult population, compared with individuals with major depressive disorder who did not have a substance use disorder, individuals with substance-induced depressive disorder were more likely to be male, to be black, to have at most a high school diploma, to lack insurance, and to have lower family income.
+They were also more likely to report higher family history of substance use disorders and antisocial behavior, higher 12-month history of stressful life events, and a greater number of DSM-IV major depressive disorder criteria.
+If an individual’s primary fear or anxiety is of an ob- ject or situation as a result of obsessions (e.g., fear of blood due to obsessive thoughts about contamination from blood-borne pathogens [i.e., HIV]; fear of driving due to obsessive im- ages of harming others), and if other diagnostic criteria for obsessive-compulsive disorder are met, then obsessive-compulsive disorder should be diagnosed.
+Trauma- and stressor-related disorders.
+If the phobia develops following a traumatic event, posttraumatic stress disorder (PTSD) should be considered as a diagnosis.
+How- ever, traumatic events can precede the onset of PTSD and specific phobia.
+In this case, a di- agnosis of specific phobia would be assigned only if all of the criteria for PTSD are not met.
+Eating disorders.
+A diagnosis of specific phobia is not given if the avoidance behavior is exclusively limited to avoidance of food and food-related cues, in which case a diagnosis of anorexia nervosa or bulimia nervosa should be considered.
+Schizophrenia spectmm and other psychotic disorders.
+Some children may develop the sudden onset of obsessive-compulsive symptoms, which has been asso- ciated with different environmental factors, including various infectious agents and a post-infectious autoimmune syndrome.
+Genetic and physiological.
+The rate of 0CD among first-degree relatives of adults with
+
+OCD is approximately two times that among first-degree relatives of those without the disorder; however, among first-degree relatives of individuals with onset of 0CD in child- hood or adolescence, the rate is increased 10-fold.
+Familial transmission is due in part to genetic factors (e.g., a concordance rate of 0.57 for monozygotic vs.
+0.22 for dizygotic twins).
+Dysfunction in the orbitofrontal cortex, anterior cingulate cortex, and striatum have been most strongly implicated.
+0CD occurs across the world.
+There is substantial similarity across cultures in the gender distribution, age at onset, and comorbidity of OCD.
+Compulsive skin picking intended to improve perceived skin defects is common and can cause skin damage, infections, or ruptured blood vessels.
+The preoccupation must cause clinically significant distress or im- pairment in social, occupational, or other important areas of functioning (Criterion C); usually both are present.
+Body dysmorphic disorder must be differentiated from an eating disorder.
+Hoarding disorder is not diagnosed if the symptoms are judged to be a direct consequence of another medical condition (Criterion E), such as trau- matic brain injury, surgical resection for treatment of a tumor or seizure control, cerebro- vascular disease, infections of the central nervous system (e.g., herpes simplex encephalitis), or neurogenetic conditions such as Prader-Willi syndrome.
+Damage to the anterior ven- tromedial prefrontal and cingulate cortices has been particularly associated with the ex- cessive accumulation of objects.
+Medical complica- tions of skin picking include tissue damage, scarring, and infection and can be life-threaten- ing.
+Rarely, synovitis of the wrists due to chronic picking has been reported.
+It frequently requires antibiotic treat- ment for infection, and on occasion it may require surgery.
+Psychotic disorder.
+There is some controversy about whether obsessive-compulsive and related disorders can be attributed to Group A streptococcal infection.
+Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infec- tions (PANDAS) has been identified as another post-infectious autoimmune disorder characterized by the sudden onset of obsessions, compulsions, and/ or tics accompanied by a variety of acute neuropsychiatric symptoms in the absence of chorea, carditis, or ar- thritis, after Group A streptococcal infection.
+Although there is a body of evidence that supports the existence of PANDAS, it remains a controversial diagnosis.
+The care in Criterion C is presumed to be responsible forthe disturbed behavior in Cri- terion A (e.g.} the disturbances in Criterion A began following the pathogenic care in
+
+Criterion C).
+E.
+The child has a developmental age of at least 9 months.
+Specify if:
+
+Persistent: The disorder has been present for more than 12 months.
+Specify current severity:
+
+Disinhibited social engagement disorder is specified as severe when the child exhibits all symptoms of the disorder.
+with each symptom manifesting at relatively high levels.
+The essential feature of disinhibited social engagement disorder is a pattern of behavior that involves culturally inappropriate, overly familiar behavior with relative strangers (Criterion A).
+This overly familiar behavior violates the social boundaries of the culture.
+A diagnosis of disinhibited social engagement disorder should not be made before children are developmentally able to form selective attachments.
+For this reason, the child must have a developmental age of at least 9 months.
+Because of the shared etiological association with social neglect, disinhibited social en- gagement disorder may co-occur with developmental delays, especially cognitive and lan- guage delays, stereotypies, and other signs of severe neglect, such as malnutrition or poor care.
+However, signs of the disorder often persist even after these other signs of neglect are no longer present.
+Therefore, it is not uncommon for children with the disorder to present with no current signs of neglect.
+Moreover, the condition can present in children who show no signs of disordered attachment.
+Thus, disinhibited social engagement disorder may be seen in children with a history of neglect who lack attachments or whose attach- ments to their caregivers range from disturbed to secure.
+The prevalence of disinhibited social attachment disorder is unknown.
+In some cases, pica comes to clinical attention only following general medical complications (e.g., mechanical bowel problems; intestinal obstruction, such as that resulting from a bezoar; intestinal perfora- tion; infections such as toxoplasmosis and toxocariasis as a result of ingesting feces or dirt; poisoning, such as by ingestion of lead-based paint).
+Blood tests and other laboratory tests can be used to ascertain levels of poisoning or the nature of infection.
+Functional Consequences of Pica
+
+Pica can significantly impair physical functioning, but it is rarely the sole cause of impair- ment in social functioning.
+Pica often occurs with other disorders associated with im- paired social functioning.
+Eating of nonnutritive, nonfood substances may occur during the course of other mental disorders (e.g., autism spectrum disorder, schizophrenia) and in Kleine-Levin syndrome.
+In any such instance, an additional diagnosis of pica should be given only if the eating be- havior is sufficiently persistent and severe to warrant additional clinical attention.
+Anorexia nervosa.
+Pica can usually be distinguished from the other feeding and eating disorders by the consumption of nonnutritive, nonfood substances.
+It is important to note, however, that some presentations of anorexia nervosa include ingestion of nonnutritive, nonfood substances, such as paper tissues, as a means of attempting to control appetite.
+In such cases, when the eating of nonnutritive, nonfood substances is primarily used as a means of weight control, anorexia nervosa should be the primary diagnosis.
+Factitious disorder.
+Some individuals with factitious disorder may intentionally ingest foreign objects as part of the pattern of falsification of physical symptoms.
+In such in— stances, there is an element of deception that is consistent with deliberate induction of in- jury or disease.
+Nonsuicidal seIf-injury and nonsuicidal seIf-injury behaviors in personality disorders.
+Some individuals may swallow potentially harmful items (e.g., pins, needles, knives) in the context of maladaptive behavior patterns associated with personality disorders or nonsuicidal self-injury.
+Disorders most commonly comorbid with pica are autism spectrum disorder and intellec- tual disability (intellectual developmental disorder), and, to a lesser degree, schizophrenia and obsessive-compulsive disorder.
+When an individual is known to have pica, assessment should include con- sideration of the possibility of gastrointestinal complications, poisoning, infection, and nutritional deficiency.
+Diagnostic Criteria 307.53 (F9821)
+
+A.
+Repeated regurgitation of food over a period of at least 1 month.
+Regurgitated food may be re-chewed, re-swallowed, or spit out.
+B.
+The repeated regurgitation is not attributable to an associated gastrointestinal or other medical condition (e.g..
+gastroesophageal reflux, pyloric stenosis).
+C.
+The eating disturbance does not occur exclusively during the course of anorexia nervosa, bulimia nervosa, binge-eating disorder, or avoidant/restrictive food intake disorder.
+D.
+The enuresis commonly per- sists after appropriate treatment of an associated infection.
+The diagnosis of enuresis is not made in the presence of a neurogenic bladder or another medical condition that causes polyuria or urgency (e.g., untreated diabetes mellitus or diabetes insipidus) or during an acute urinary tract infection.
+Urinary tract infections are more common in children with enuresis, especially the diurnal subtype, than in those who are continent.
+Diagnostic Criteria 307.7 (F98.1)
+
+A.
+Repeated passage of feces into inappropriate places (e.g., clothing, floor), whether in- voluntary or intentional.
+B.
+At least one such event occurs each month for at least 3 months.
+0.
+Many children with encopresis and in the bladder or ureters that may lead to chronic urinary infections, the symptoms of which may remit with treatment of the constipation.
+Urinary tract infections can be comorbid with encopresis and are more common in females.
+This category applies to presentations in which symptoms characteristic of an elimination disorder that cause clinically significant distress or impairment in social, occupational, or other important areas of functioning predominate but do not meet the full criteria for any of the disorders in the elimination disorders diagnostic class.
+The other specified elimination disorder category is used in situations in which the clinician chooses to communicate the specific reason that the presentation does not meet the criteria for any specific elimination disorder.
+This is done by recording “other specified elimination disorder" followed by the specific reason (e.g., “Iow-frequency enuresis").
+Viral infections have been reported to have preceded or accompanied hyper- somnolence in about 10% of cases.
+Viral infections, such as HIV pneumonia, infectious mononucleosis, and Guillain-Barré syndrome, can also evolve into hypersomnolence within months after the infection.
+or infection.
+3.
+In narco- lepsy with cataplexy but without hypocretin deficiency, test results for human leukocyte antigen (HLA) DQBl‘06202 may be negative.
+In narcolepsy secondary to infectious (e.g., Whipple’s disease, sarcoidosis), traumatic, or tumoral de- struction of hypocretin neurons, test results for HLA DQB1‘06202 may be positive and may result from the insult triggering the autoimmune process.
+Head trauma or infections of the central nervous system can, however, produce transitory decreases in
+
+CSF hypocretin-l levels without hypocretin cell loss, complicating the diagnosis.
+The essential features of sleepiness in narcolepsy are recurrent daytime naps or lapses into sleep.
+Sleepiness typically occurs daily but must occur at a minimum three times a week for at least 3 months (Criterion A).
+Narcolepsy generally produces cataplexy, which most commonly presents as brief episodes (seconds to minutes) of sudden, bilateral loss of mus- cle tone precipitated by emotions, typically laughing and joking.
+Cell loss is likely autoimmune, and ap- proximately 99% of affected individuals carry HLA-DQB1*06:02 (vs.
+12%—38% of control subjects).
+Thus, checking for the presence of DQB1*06:02 prior to a lumbar puncture for eval- uation of CSF hypocretin-l immunoreactivity may be useful.
+Rarely, low CSF levels of hypo- cretin-I occur without cataplexy, notably in youths who may develop cataplexy later.
+Group A streptococcal throat infection, inﬂuenza (notably pandemic
+
+HINI 2009), or other winter infections are likely triggers of the autoimmune process, pro- ducing narcolepsy a few months later.
+Head trauma and abrupt changes in sleep-wake patterns (e.g., job changes, stress) may be additional triggers.
+Genetic and physiological.
+Monozygotic twins are 25%—32% concordant for narcolepsy.
+The prevalence of narcolepsy is 1%—2% in first-degree relatives (a 10- to 40-fold increase overall).
+Narcolepsy is strongly associated with DQBI‘06202 (99% vs.
+12%—38% in control subjects of various ethnic groups; 25% in the general US.
+population).
+DQB1*03:01 in- creases, while DQB1‘O5:01, DQBI‘06:01, and DQB1*06:03 reduce risk in the presence of
+
+DQBI‘06202, but the effect is small.
+Polymorphisms within the T-cell receptor alpha gene and other immune modulating genes also modulate risk slightly.
+Narcolepsy has been described in all ethnic groups and in many cultures.
+Among African
+
+Americans, more cases present without cataplexy or with atypical cataplexy, complicating diagnosis, especially in the presence of obesity and obstructive sleep apnea.
+Functional imaging suggests impaired hypothalamic responses to humorous stimuli.
+The diagnostic value of the test is not affected by medications, sleep deprivation, or circadian time, but the find- ings are uninterpretable when the individual is severely ill with a concurrent infection or head trauma or is comatose.
+CSF cytology, protein, and glucose are within normal range even when sampled within weeks of rapid onset.
+CSF hypocretin-l in these incipient cases is typically already very diminished or undetectable.
+Functional Consequences of Narcolepsy
+
+Driving and working are impaired, and individuals with narcolepsy should avoid jobs that place themselves (e.g., working with machinery) or others (e.g., bus driver, pilot) in danger.
+Once the narcolepsy is controlled with therapy, patients can usually drive, al- though rarely long distances alone.
+Untreated individuals are also at risk for social isola- tion and accidental injury to themselves or others.
+Social relations may suffer as these individuals strive to avert cataplexy by exerting control over emotions.
+Other hypersomnias.
+Hypersomnolence and narcolepsy are similar with respect to the degree of daytime sleepiness, age at onset, and stable course over time but can be distin- guished based on distinctive clinical and laboratory features.
+Individuals with hypersom- nolence typically have longer and less disrupted nocturnal sleep, greater difficulty awakening, more persistent daytime sleepiness (as opposed to more discrete ”sleep at- tacks" in narcolepsy), longer and less refreshing daytime sleep episodes, and little or no dreaming during daytime naps.
+By contrast, individuals with narcolepsy have cataplexy and recurrent intrusions of elements of REM sleep into the transition between sleep and wakefulness (e.g., sleep-related hallucinations and sleep paralysis).
+The MSLT typically demonstrates shorter sleep latencies (i.e., greater physiological sleepiness) as well as the presence of multiple sleep-onset REM periods in individuals with narcolepsy.
+Sleep deprivation and insufficient nocturnal sleep.
+Sleep deprivation and insufficient nocturnal sleep are common in adolescents and shift workers.
+In adolescents, difficulties falling asleep at night are common, causing sleep deprivation.
+The MSLT result may be positive if conducted while the individual is sleep deprived or while his or her sleep is phase delayed.
+Sleep apnea syndromes.
+Sleep apneas are especially likely in the presence of obesity.
+Because obstructive sleep apnea is more frequent than narcolepsy, cataplexy may be over- looked (or absent), and the individual is assumed to have obstructive sleep apnea unre- sponsive to usual therapies.
+Major depressive disorder.
+Narcolepsy or hypersomnia may be associated or confused with depression.
+Cataplexy is not present in depression.
+The MSLT results are most often normal, and there is dissociation between subjective and objective sleepiness, as measured by the mean sleep latency during the MSLT.
+In young children, cataplexy can be misdiagnosed as chorea or pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections, especially in the context of a strep throat infection and high antistreptolysin 0 antibody levels.
+Some children may have an overlapping movement disorder close to on— set of the cataplexy.
+Schizophrenia.
+In the presence of ﬂorid and vivid hypnagogic hallucinations, individuals may think these experiences are real—a feature that suggests schizophrenia.
+Similarly, with stimulant treatment, persecutory delusions may develop.
+If cataplexy is present, the clinician should first assume that these symptoms are secondary to narcolepsy before con- sidering a co-occurring diagnosis of schizophrenia.
+Narcolepsy can co—occur with bipolar, depressive, and anxiety disorders, and in rare cases with schizophrenia.
+Narcolepsy is also associated with increased body mass index or obe- sity, especially when the narcolepsy is untreated.
+Rapid weight gain is common in young children with a sudden disease onset.
+Comorbid sleep apnea should be considered if there is a sudden aggravation of preexisting narcolepsy.
+Relationship to International Classification of
+
+The International Classification of Sleep Disorders, 2nd Edition (ICSD-Z), differentiates five subtypes of narcolepsy.
+The breathing-related sleep disorders category encompasses three relatively distinct dis- orders: obstructive sleep apnea hypopnea, central sleep apnea, and sleep-related hypo- ventilation.
+Diagnostic Criteria 327.23 (647.33)
+
+A.
+Either (1) or (2): 1.
+Evidence by polysomnography of at least five obstructive apneas or hypopneas per hour of sleep and either of the following sleep symptoms: a.
+Nocturnal breathing disturbances: snoring, snorting/gasping, or breathing pauses during sleep.
+b.
+Daytime sleepiness, fatigue, or unrefreshing sleep despite sufficient opportuni- ties to sleep that is not better explained by another mental disorder (including a sleep disorder) and is not attributable to another medical condition.
+2.
+Evidence by polysomnography 0t 15 or more obstructive apneas andlor hypopneas per hour of sleep regardless of accompanying symptoms.
+Specify current severity:
+
+Mild: Apnea hypopnea index is less than 15.
+Moderate: Apnea hypopnea index is 15-30.
+Severe: Apnea hypopnea index is greater than 30.
+Disease severity is measured by a count of the number of apneas plus hypopneas per hour of sleep (apnea hypopnea index) using polysomnography or other overnight monitoring.
+780.57 (647.37) Central sleep apnea comorbid with opioid use: The pathogenesis of this subtype is attributed to the effects of opioids on the respiratory rhythm genera- tors in the medulla as well as the differential effects on hypoxic versus hypercapnic re- spiratory drive.
+Coding note (for 780.57 [647.37] code only): When an opioid use disorder is present, first code the opioid use disorder: 305.50 (F1 1.10) mild opioid use disorder or 304.00 (F1 1.20) moderate or severe opioid use disorder; then code 780.57 (647.37) central sleep apnea comorbid with opioid use.
+When an opioid use disorder is not present (e.g., after a one- time heavy use of the substance), code only 780.57 (647.37) central sleep apnea comor- bid with opioid use.
+Note: See the section “Diagnostic Features” in text.
+In contrast, the pathogenesis of central sleep apnea comorbid with opioid use has been at- tributed to the effects of opioids on the respiratory rhythm generators in the medulla as well as to its differential effects on hypoxic versus hypercapneic respiratory drive.
+These individuals may have elevated pC02 levels while awake.
+Individuals receiving chronic methadone maintenance therapy have been noted to have increased somnolence and de- pression, although the role of breathing disorders associated with opioid medication in caus- ing these problems has not been studied.
+An increase in the central apnea index (i.e., number of central apneas per hour of sleep) re- ﬂects an increase in severity of central sleep apnea.
+In contrast, the classification used in DSM-5 reflects evidence that there are distinct sleep-related pathogenetic processes leading to hypoventilation.
+A.
+A persistent or recurrent pattern of sleep disruption that is primarily due to an alteration of the circadian system or to a misalignment between the endogenous circadian rhythm and the sleep—wake schedule required by an individual’s physical environment or social or professional schedule.
+B.
+The sleep disruption leads to excessive sleepiness or insomnia, or both.
+C.
+The sleep disturbance causes clinically significant distress or impairment in social, oc- cupational, and other important areas of functioning.
+Coding note: For |CD-9-CM.
+code 307.45 for all subtypes.
+For |CD-10-CM.
+code is based on subtype.
+Genetic factors may play a role in the pathogenesis of familial and sporadic forms of delayed sleep phase type, including mutations in circadian genes (e.g., PER3, CKIe).
+Confirmation of the diagnosis includes a complete history and use of a sleep diary or actigra— phy (i.e., a wrist-worn motion detector that monitors motor activity for prolonged periods and can be used as a proxy for sleep-wake patterns for at least 7 days).
+The period covered should include weekends, when social and occupational obligations are less strict, to ensure that the individual exhibits a consistently delayed sleep-wake pattern.
+Women experiencing superficial pain during sexual inter— course often report the onset of the pain after a history of vaginal infections.
+Even after the in- fections have resolved and there are no known residual physical findings, the pain persists.
+Pain during tampon insertion or the inability to insert tampons before any sexual contact has been attempted is an important risk factor for genit0<pelvic pain/penetration disorder.
+In the past, inadequate sexual education and religious orthodoxy have often been consid- ered to be culturally related predisposing factors to the DSM-IV diagnosis of vaginismus.
+Because pelvic ﬂoor symp- toms are implicated in the diagnosis of genito-pelvic pain/penetration disorder, there is likely to be a higher prevalence of other disorders related to the pelvic ﬂoor or reproduc- tive organs (e.g., interstitial cystitis, constipation, vaginal infection, endometriosis, irrita- ble bowel syndrome).
+Diagnostic Criteria 302.71 (F52.0)
+
+A.
+Persistently or recurrently deficient (or absent) sexuaI/erotic thoughts or fantasies and desire for sexual activity.
+The judgment of deficiency is made by the clinician, taking into account factors that affect sexual functioning.
+such as age and general and socio- cultural contexts of the individual’s life.
+B.
+The symptoms in Criterion A have persisted for a minimum duration of approximately 6 months.
+C.
+The symptoms in Criterion A cause clinically significant distress in the individual.
+D.
+The sexual dysfunction is not better explained by a nonsexual mental disorder or as a consequence of severe relationship distress or other significant stressors and is not at- tributable to thes effects of a substance/medication or another medical condition.
+Specify whether:
+
+Lifelong: The disturbance has been present since the individual became sexually active.
+Acquired: The disturbance began after a period of relatively normal sexual function.
+Specify whether:
+
+Generaiized: Not limited to certain types of stimulation, situations, or partners.
+Situational: Only occurs with certain types of stimulation, situations, or partners.
+Specify current severity:
+
+Mild: Evidence of mild distress over the symptoms in Criterion A.
+Moderate: Evidence of moderate distress over the symptoms in Criterion A.
+Severe: Evidence of severe or extreme distress over the symptoms in Criterion A.
+When an assessment for male hypoactive sexual desire disorder is being made, inter— personal context must be taken into account.
+Severe, repeated alcohol intoxication may also suppress immune mechanisms and predispose individuals to infections and increase the risk for cancers.
+A.
+Recent ingestion of alcohol.
+B.
+Clinically significant problematic behavioral or psychological changes (e.g., inappropri- ate sexual or aggressive behavior, mood lability, impaired judgment) that developed during, or shortly after, alcohol ingestion.
+C.
+One (or more) of the following signs or symptoms developing during, or shortly after, alcohol use:
+
+Slurred speech.
+Incoordination.
+Unsteady gait.
+Nystagmus.
+Impairment in attention or memory.
+Stupor or coma.
+9791:5939)?
+D.
+The signs or symptoms are not attributable to another medical condition and are not better explained by another mental disorder, including intoxication with another substance.
+Coding note: The |CD-9-CM code is 303.00.
+The |CD-10-CM code depends on whether there is a comorbid alcohol use disorder.
+It a mild alcohol use disorder is comorbid, the |CD-10-CM code is F10.129, and if a moderate or severe alcohol use disorder is comorbid, the |CD-10-CM code is F10.229.
+If there is no comorbid alcohol use disorder, then the |CD-10-CM code is F10.929.
+The essential feature of alcohol intoxication is the presence of clinically significant problematic behavioral or psychological changes (e.g., inappropriate sexual or aggressive behavior, mood lability, impaired judgment, impaired social or occupational functioning) that develop during, or shortly after, alcohol ingestion (Criterion B).
+These changes are accompanied by evidence of impaired functioning and judgment and, if intoxication is intense, can result in a life-threaten— ing coma.
+The symptoms must not be attributable to another medical condition (e.g., diabetic ketoacidosis), are not a reﬂection of conditions such as delirium, and are not related to intoxi- cation with other depressant drugs (e.g., benzodiazepines) (Criterion D).
+The levels of incoor- dination can interfere with driving abilities and performance of usual activities to the point of causing accidents.
+Although cannabis use can impact multiple aspects of normal human functioning, in- cluding the cardiovascular, immune, neuromuscular, ocular, reproductive, and respira- tory systems, as well as appetite and cognition/perception, there are few clear medical conditions that commonly co-occur with cannabis use disorder.
+The symptoms are not attributable to another medical condition (e.g., anatomical le- sions and infections of the brain, visual epilepsies) and are not better explained by an- other mental disorder (e.g., delirium, major neurocognitive disorder, schizophrenia) or hypnopompic hallucinations.
+The hallmark of hallucinogen persisting perception disorder is the reexperiencing, when the individual is sober, of the perceptual disturbances that were experienced while the individ- ual was intoxicated with the hallucinogen (Criterion A).
+The symptoms may include any perceptual perturbations, but visual disturbances tend to be predominant.
+Typical of the ab— normal visual perceptions are geometric hallucinations, false perceptions of movement in the peripheral visual fields, ﬂashes of color, intensified colors, trails of images of moving ob- jects (i.e., images left suspended in the path of a moving object as seen in stroboscopic pho- tography), perceptions of entire objects, positive afterimages (i.e., a same-colored or complementary-colored ”shadow” of an object remaining after removal of the object), halos around objects, or misperception of images as too large (macropsia) or too small (micropsia).
+Conditions to be ruled out include schizophrenia, other drug effects, neurodegenerative disorders, stroke, brain tumors, infections, and head trauma.
+Screening test re- sults for hepatitis A, B, and C virus are positive in as many as 80%—90% of injection opioid users, either for hepatitis antigen (signifying active infection) or for hepatitis antibody (sig- nifying past infection).
+HIV is prevalent in injection opioid users as well.
+Tetanus and
+
+Clostridium botulinum infections are relatively rare but extremely serious consequences of injecting opioids, especially with contaminated needles.
+Infections may also occur in other organs and include bacterial endocarditis, hepatitis, and HIV infection.
+Hepatitis C infec- tions, for example, may occur in up to 90% of persons who inject opioids.
+In addition, the prevalence of HIV infection can be high among individuals who inject drugs, a large pro- portion of whom are individuals with opioid use disorder.
+HIV infection rates have been reported to be as high as 60% among heroin users with opioid use disorder in some areas of the United States or the Russian Federation.
+However, the incidence may also be 10% or less in other areas, especially those where access to clean injection material and parapher- nalia is facilitated.
+Tuberculosis is a particularly serious problem among individuals who use drugs in- travenously, especially those who are dependent on heroin; infection is usually asymptom- atic and evident only by the presence of a positive tuberculin skin test.
+However, many cases of active tuberculosis have been found, especially among those who are infected with HIV.
+These individuals often have a newly acquired infection but also are likely to experience reactivation of a prior infection because of impaired immune function.
+In relation to infections such as cellulitis, hepatitis, HIV infection, tuberculosis, and en- docarditis, opioid use disorder is associated with a mortality rate as high as 1.5%—2% per year.
+Death most often results from overdose, accidents, injuries, AIDS, or other general medical complications.
+Accidents and injuries due to violence that is associated with buy- ing or selling drugs are common.
+In some areas, violence accounts for more opioid-related deaths than overdose or HIV infection.
+Physiological dependence on opioids may occur in about half of the infants born to females with opioid use disorder; this can produce a se- vere withdrawal syndrome requiring medical treatment.
+Although low birth weight is also seen in children of mothers with opioid use disorder, it is usually not marked and is generally not associated with serious adverse consequences.
+Opioid-induced mental disorders.
+Opioid-induced disorders occur frequently in individ- uals with opioid use disorder.
+Opioid-induced disorders may be characterized by symptoms (e.g., depressed mood) that resemble primary mental disorders (e.g., persistent depressive dis- order [dysthymia] vs.
+opioid-induced depressive disorder, with depressive features, with on- set during intoxication).
+Opioids are less likely to produce symptoms of mental disturbance than are most other drugs of abuse.
+Opioid intoxication and opioid withdrawal are distin- guished from the other opioid—induced disorders (e.g., opioid-induced depressive disorder, with onset during intoxication) because the symptoms in these latter disorders predominate the clinical presentation and are severe enough to warrant independent Clinical attention.
+Other substance intoxication.
+Alcohol intoxication and sedative, hypnotic, or anxiolytic intoxication can cause a clinical picture that resembles that for opioid intoxication.
+A diag- nosis of alcohol or sedative, hypnotic, or anxiolytic intoxication can usually be made based on the absence of pupillary constriction or the lack of a response to naloxone challenge.
+In some cases, intoxication may be due both to opioids and to alcohol or other sedatives.
+In these cases, the naloxone challenge will not reverse all of the sedative effects.
+Other withdrawal disorders.
+The anxiety and restlessness associated with opioid with- drawal resemble symptoms seen in sedative-hypnotic withdrawal.
+However, opioid
+
+Withdrawal is also accompanied by rhinorrhea, lacrimation, and pupillary dilation, which are not seen in sedative-type withdrawal.
+Dilated pupils are also seen in hallucinogen intoxication and stimulant intoxication.
+However, other signs or symptoms of opioid withdrawal, such as nausea, vomiting, diarrhea, abdominal cramps, rhinorrhea, or lacri— mation, are not present.
+The most common medical conditions associated with opioid use disorder are viral (e.g.,
+
+HIV, hepatitis C virus) and bacterial infections, particularly among users of opioids by in- jection.
+These infections are less common in opioid use disorder with prescription opioids.
+Opioid use disorder is often associated with other substance use disorders, especially those involving tobacco, alcohol, cannabis, stimulants, and benzodiazepines, which are often taken to reduce symptoms of opioid withdrawal or craving for opioids, or to enhance the ef- fects of administered opioids.
+Individuals with opioid use disorder are at risk for the devel- opment of mild to moderate depression that meets symptomatic and duration criteria for persistent depressive disorder (dysthymia) or, in some cases, for major depressive disorder.
+of a preexisting primary depressive disorder.
+Periods of depression are especially common during chronic intoxication or in association with physical or psychosocial stressors that are related to the opioid use disorder.
+Insomnia is common, especially during withdrawal.
+An- tisocial personality disorder is much more common in individuals with opioid use disorder than in the general population.
+Posttraumatic stress disorder is also seen with increased fre- quency.
+A history of conduct disorder in childhood or adolescence has been identified as a significant risk factor for substance-related disorders, especially opioid use disorder.
+A.
+Recent use of an opioid.
+B.
+Clinically significant problematic behavioral or psychological changes (e.g..
+initial eu- phoria followed by apathy, dysphoria, psychomotor agitation or retardation, impaired judgment) that developed during.
+or shortly after, opioid use.
+C.
+Pupillary constriction (or pupillary dilation due to anoxia from severe overdose) and one (or more) of the following signs or symptoms developing during, or shortly after, opioid use: 1.
+Drowsiness or coma.
+2.
+Slurred speech.
+3.
+Impairment in attention or memory.
+D.
+The signs or symptoms are not attributable to another medical condition and are not better explained by another mental disorder, including intoxication with another sub- stance.
+If seizures are a feature of the sedative, hypnotic, or anxiolytic withdrawal, the differential diagnosis includes the various causes of seizures (e.g., infections, head injury, poisonings).
+Essential tremor.
+Essential tremor, a disorder that frequently runs in families, may erroneously suggest the tremulousness associated with sedative, hypnotic, or anxiolytic withdrawal.
+Alcohol withdrawal.
+Alcohol withdrawal produces a syndrome very similar to that of sedative, hypnotic, or anxiolytic withdrawal.
+Other sedative-, hypnotic-, or anxiolytic-induced disorders.
+Sedative, hypnotic, or anx- iolytic withdrawal is distinguished from the other sedative-, hypnotic-, or anxiolytic- induced disorders (e.g., sedative—, hypnotic-, or anxiolytic-induced anxiety disorder, with onset during withdrawal) because the symptoms in the latter disorders predominate in the clinical presentation and are severe enough to warrant clinical attention.
+Anxiety disorders.
+Recurrence or worsening of an underlying anxiety disorder pro- duces a syndrome similar to sedative, hypnotic, or anxiolytic withdrawal.
+Withdrawal would be suspected with an abrupt reduction in the dosage of a sedative, hypnotic, or anx- iolytic medication.
+When a taper is under way, distinguishing the withdrawal syndrome from the underlying anxiety disorder can be difficult.
+As with alcohol, lingering with— drawal symptoms (e.g., anxiety, moodiness, and trouble sleeping) can be mistaken for non-substance/medication-induced anxiety or depressive disorders (e.g., generalized anxiety disorder).
+Risk of HIV infection increases with frequent intravenous injections and unsafe sexual activity.
+Other sexually transmitted diseases, hepatitis, and tuberculosis and other lung infections are also seen.
+Weight loss and mal- nutrition are common.
+Chest pain may be a common symptom during stimulant intoxication.
+Emergency department visits are common for stimulant-re— lated mental disorder symptoms, injury, skin infections, and dental pathology.
+Primary mental disorders.
+Stimulant-induced disorders may resemble primary mental disorders (e.g., major depressive disorder) (for discussion of this differential diagnosis, see ”Stimulant Withdrawal").
+The mental disturbances resulting from the effects of stimulants should be distinguished from the symptoms of schizophrenia; depressive and bipolar dis- orders; generalized anxiety disorder; and panic disorder.
+Phencyclidine intoxication.
+The major or mild NCD subtypes are NCD due to Alzheimer’s disease; vascular NCD; NCD with Lewy bodies; NCD due to Parkinson’s disease; frontotemporal NCD; NCD due to traumatic brain injury; NCD due to HIV infection; substance/medication—induced NCD; NCD due to Huntington’s disease; NCD due to prion disease; NCD due to another medical condi- tion; NCD due to multiple etiologies; and unspecified NCD.
+The NCD category encom- passes the group of disorders in which the primary clinical deficit is in cognitive function, and that are acquired rather than developmental.
+Although cognitive deficits are present in many if not all mental disorders (e.g., schizophrenia, bipolar disorders), only disorders whose core features are cognitive are included in the NCD category.
+Although dementia is the cus- tomary term for disorders like the degenerative dementias that usually affect older adults, the term neurocognitive disorder is widely used and often preferred for conditions affect- ing younger individuals, such as impairment secondary to traumatic brain injury or HIV infection.
+627-632)
+
+HIV infection (pp.
+632—634)
+
+Prion disease (pp.
+634—636)
+
+Parkinson’s disease (pp.
+636—638)
+
+Huntington's disease (pp.
+638—641)
+
+Another medical condition (pp.
+641—642)
+
+Multiple etiologies (pp.
+642—643)
+
+Unspecified (p.
+643)
+
+Coding note: Code based on medical or substance etiology.
+In some cases, there is need for an additional code for the etiological medical condition, which must immediately pre- cede the diagnostic code for major neurocognitive disorder, as follows:
+
+Probable: 331.0 (G309) Probable: 294.1x 331.83 (G31.84)
+
+Possible: no additional (F02.8x) (Do not use addi- medical code Possible: 331.9 tional code for (631.9)C Alzheimer‘s disease.)
+
+Probable: 331.19 Probable: 294.1x 331.83 (G31.84) (G31.09) (F02.8x) (Do not use addi-
+
+Possible: no additional Possible: 331.9 tional code for medical code (631.9)c frontotemporal disease.)
+
+Probable: 331.82 Probable: 294.1x 331.83 (G31.84) (631.83) (F02.8x) (Do not use addi-
+
+Possible: no additional Possible: 331.9 tional code for medical code (631.9)C Lewy body disease.)
+
+No additional medical Probable: 290.40 331.83 (G31.84) code (F01.5x) (Do not use addi-
+
+Possible: 331.9 tional code for the (631.9)c vascular disease.) 907.0 ($06.2X93) 294.1x (F02.8x) 331.83 (631.84) code for the trau- matic brain injury.)
+
+No additional medical Code based on the Code based on the code type of substance causing the major type of substance causing the mild
+
+Due to another
+
+Due to multiple 046.79 (A819)
+
+Probable: 332.0 (620)
+
+Possible: No additional 333.4 (G10)
+
+Code the other medical (e.g., 340 [635]
+
+Code all of the etiological (with the exception of 294.1x (F02.8x) 294.1 x (F02.8x)
+
+Probable: 294.1x (F02.8x)
+
+Possible: 331.9 (631 .9)0 294.1x (F02.8x) 294.1x (F02.8x) 294.1x (F02.8x) (Plus the code for the relevant sub- etiology.) 799.59 (R413) 331.83 (G31.84) infection.) 331.83 (631.84) prion disease.) 331.83 (G31.a4) disease.) 331.83 (G31.84) disease.) 331.83 (G31.84) tions.) 331.83 (G31.84) (Plus the code for the relevant sub- a role in the etiol- ogy.
+627—632)
+
+HIV infection (pp.
+632—634)
+
+Prion disease (pp.
+634—636)
+
+Parkinson’s disease (pp.
+636—638)
+
+Huntington’s disease (pp.
+638-641)
+
+Another medical condition (pp.
+641—642)
+
+Multiple etiologies (pp.
+642—643)
+
+Unspecified (p.
+For those eti- ological subtypes occurring across the lifespan, prevalence estimates for NCD are likely to be available, if at all, only as the fraction of individuals who develop NCD among those with the relevant condition (e.g., traumatic brain injury, HIV infection).
+A careful medical evaluation will help to exclude treatable causes of NCDs, such as metabolic disturbances, nutritional deficiencies, and infections.
+A.
+These include history of traumatic brain injury and infections that can accompany substance use disorder (e.g., HIV, hepatitis C virus, syph- ilis).
+Due to HIV Infection
+
+A.
+There is documented infection with human immunodeficiency virus (HIV).
+C.
+Coding note: For major neurocognitive disorder due to HIV infection, with behavioral dis- turbance, code first 042 (320) HIV infection, followed by 294.11 (F02.81) major neurocog- nitive disorder due to HIV infection, with behavioral disturbance.
+For major neurocognitive disorder due to HIV infection, without behavioral disturbance, code first 042 (320) HIV in- fection, followed by 294.10 (F02.80) major neurocognitive disorder due to HIV infection, without behavioral disturbance.
+For mild neurocognitive disorder due to HIV infection, code 331.83 (631.84).
+(Note: Do not use the additional code for HIV infection.
+Behavioral disturbance cannot be coded but should still be indicated in writing.)
+
+HIV disease is caused by infection with human immunodeficiency Virus type-l (HIV—l), which is acquired through exposure to bodily ﬂuids of an infected person through injection drug use, unprotected sexual contact, or accidental or iatrogenic exposure (e.g., contami- nated blood supply, needle puncture injury to medical personnel).
+HIV infects several types of cells, most particularly immune cells.
+Over time, the infection can cause severe depletion of ”T-helper” (CD4) lymphocytes, resulting in severe immunocompromise, often leading to opportunistic infections and neoplasms.
+This advanced form of HIV infection is termed acquired immune deficiency syndrome (AIDS).
+Diagnosis of HIV is confirmed by established laboratory methods such as enzyme-linked immunosorbent assay for HIV antibody with
+
+Western blot confirmation and/ or polymerase chain reaction—based assays for HIV.
+Some individuals with HIV infection develop an NCD, which generally shows a ”sub- cortical pattern” with prominently impaired executive function, slowing of processing speed, problems with more demanding attentional tasks, and difficulty in learning new information, but fewer problems with recall of learned information.
+In major NCD, slow- ing may be prominent.
+Language difficulties, such as aphasia, are uncommon, although reductions in ﬂuency may be observed.
+HIV pathogenic processes can affect any part of the brain; therefore, other patterns are possible.
+Major or Mild Neurocognitive Disorder Due to HIV Infection 633
+
+Major or mild NCD due to HIV infection is usually more prevalent in individuals with prior episodes of severe immunosuppression, high viral loads in the cerebrospinal ﬂuid, and indicators of advanced HIV disease such as anemia and hypoalbuminemia.
+An NCD due to HIV infection can resolve, improve, slowly worsen, or have a ﬂuctuating course.
+Rapid progression to profound neurocognitive impairment is uncommon in the context of currently available combination antiviral treatment; consequently, an abrupt change in mental status in an individual with HIV may prompt an evaluation of other medical sources for the cognitive change, including secondary infections.
+Because HIV in- fection preferentially affects subcortical regions over the course of illness, including deep white matter, the progression of the disorder follows a ”subcortical” pattern.
+Since HIV can affect a variety of brain regions, and the illness can take on many different trajectories depending on associated comorbidities and consequences of HIV, the overall course of an
+
+NCD due to HIV infection has considerable heterogeneity.
+Risk and prognostic factors for HIV infection.
+Risk factors for HIV infection include injec- tion drug use, unprotected sex, and unprotected blood supply and other iatrogenic factors.
+Paradoxically, NCD due to HIV infection has not declined significantly with the advent of combined antiretroviral therapy, although the most severe presentations (con- sistent with the diagnosis of major NCD) have decreased sharply.
+Contributory factors may include inadequate control of HIV in the central nervous System (CNS), the evolution of drug-resistant viral strains, the effects of chronic long-term systemic and brain inﬂam- mation, and the effects of comorbid factors such as aging, drug abuse, past history of CNS trauma, and co-infections, such as with the hepatitis C virus.
+MRI or lumbar puncture may be helpful to exclude a specific medical condition such as cryptococcus infection or herpes en- cephalitis that may contribute to CNS changes in the context of AIDS.
+Specialized techniques such as diffusion tensor imaging may reveal damage to specific white matter tracts.
+Functional Consequences of Major or Mild
+
+Neurocognitive Disorder Due to HIV Infection
+
+Functional consequences of major or mild NCD due to HIV infection are variable across individuals.
+Thus, impaired executive abilities and slowed information processing may substantially interfere with the complex disease management decisions required for ad- herence to the combined antiretroviral therapy regimen.
+The likelihood of comorbid dis- ease may further create functional challenges.
+In the presence of comorbidities, such as other infections (e.g., hepatitis C virus, syphilis), drug abuse (e.g., methamphetamine abuse), or prior head injury or neurodevelopmental conditions, major or mild NCD due to HIV infection can be diagnosed provided there is ev- idence that infection with HIV has worsened any N CDs due to such preexisting or comorbid conditions.
+Because more severe im- munodeficiency can result in opportunistic infections of the brain (e.g., toxoplasmosis; cryptococcosis) and neoplasia (e.g., CNS lymphoma), sudden onset of an NCD or sudden worsening of that disorder demands active investigation of non-HIV etiologies.
+These complications can be part of the pathogenesis of major or mild NCD due to HIV infection.
+HIV frequently co- occurs with conditions such as substance use disorders when the substance has been in- jected and other sexually transmitted disorders.
+Due to Prion Disease
+
+A.
+Cross-species transmission of prion infections, with agents that are closely related to the human form, has been demonstrated (e.g., the outbreak of bovine spongiform encephalopathy inducing variant CID in the United Kingdom during the mid- 19905).
+The cognitive deficits are not better explained by another mental disorder or another specific neurocognitive disorder (e.g., Alzheimer’s disease, HIV infection).
+These conditions include structural lesions (e.g., primary or secondary brain tumors, subdural hematoma, slowly progressive or normal-pressure hydrocephalus), hypoxia related to hy- poperfusion from heart failure, endocrine conditions (e.g., hypothyroidism, hypercalce- mia, hypoglycemia), nutritional conditions (e.g., deficiencies of thiamine or niacin), other infectious conditions (e.g., neurosyphilis, cryptococcosis), immune disorders (e.g., tempo- ral arteritis, systemic lupus erythematosus), hepatic or renal failure, metabolic conditions (e.g., Kufs’ disease, adrenoleukodystrophy, metachromatic leukodystrophy, other storage diseases of adulthood and childhood), and other neurological conditions (e.g., epilepsy, multiple sclerosis).
+A variety of neurological and other medical conditions may cause personality changes, including central nervous system neoplasms, head trauma, cerebrovascular disease,
+
+Huntington’s disease, epilepsy, infectious conditions with central nervous system in- volvement (e.g., HIV), endocrine conditions (e.g., hypothyroidism, hypo- and hyperadre- nocorticism), and autoimmune conditions with central nervous system involvement (e.g., systemic lupus erythematosus).
+or medical conditions, including central nervous system infections, inﬂammatory or au- toimmune conditions, status epilepticus, subcortical structural lesions, and systemic con- ditions (e.g., pheochromocytoma, thyrotoxicosis, tetanus, heat stroke).
+resulting from the use of other substances or medications, such as serotonin syndrome; parkinsonian hyperthermia syndrome following abrupt discontinuation of dopamine ag- thesia; hyperthermia associated with abuse of stimulants and hallucinogens; and atropine poisoning from anticholinergics.
+High attention seeking and low withdrawal capture the social potency (assertive/dominant) component of psy- chopathy, whereas low anxiousness captures the stress immunity (emotional stability/re- silience) component.
+In addition to psychopathic features, trait and personality functioning specifiers may be used to record other personality features that may be present in antisocial personality dis- order but are not required for the diagnosis.
+For example, traits of Negative Affectivity (e.g., anxiousness), are not diagnostic criteria for antisocial personality disorder (see Criterion B) but can be specified when appropriate.
+Furthermore, although moderate or greater impair- ment in personality functioning is required for the diagnosis of antisocial personality disor- der (Criterion A), the level of personality functioning can also be specified.
+In DSM-S, major or mild NCD due to Alzheimer's disease and major or mild vascular NCD have been re— tained, while new separate criteria are now presented for major or mild frontotemporal NCD,
+
+NCD with Lewy bodies, and NCDs due to traumatic brain injury, a substance/ medication,
+
+HIV infection, prion disease, Parkinson’s disease, Huntington’s disease, another medical con- dition, and multiple etiologies, respectively.
+Unspecified NCD is also included as a diagnosis.
+The criteria for personality disorders in Section II of DSM-5 have not changed from those in
+
+DSM-IV.
+An alternative approach to the diagnosis of personality disorders was developed for Personality Disorders”).
+For the general criteria for personality disorder, presented in
+
+Section III, a revised personality functioning criterion (Criterion A) has been developed based on a literature review of reliable clinical measures of core impairments central to per- sonality pathology.
+A diagnosis of personality disorder—trait specified, based on moderate or greater impairment in personality functioning and the presence of pathological personal- ity traits, replaces personality disorder not otherwise specified and provides a much more in- formative diagnosis for individuals who are not optimally described as having a specific personality disorder.
+A greater emphasis on personality functioning and trait—based criteria increases the stability and empirical bases of the disorders.
+Personality functioning and per- sonality traits also can be assessed whether or not the individual has a personality disor- der—a feature that provides clinically useful information about all individuals.
+An overarching change from DSM-IV is the addition of the course specifiers ”in a controlled environment” and ”in remission” to the diagnostic criteria sets for all the paraphilic disor- ders.
+These specifiers are added to indicate important changes in an individual’s status.
+In
+
+DSM-S, paraphilias are not ipsofucto mental disorders.
+There is a distinction between paraphil- ias and paraphilic disorders.
+A paraphilic disorder is a paraphilia that is currently causing dis- tress or impairment to the individual or a paraphilia whose satisfaction has entailed personal harm, or risk of harm, to others.
+A paraphilia is a necessary but not a sufficient condition for having a paraphilic disorder, and a paraphilia by itself does not automatically justify or require clinical intervention.
+The distinction between paraphilias and paraphilic disorders was im- plemented without making any changes to the basic structure of the diagnostic criteria as they had existed since DSM-III-R.
+syndrome A grouping of signs and symptoms, based on their frequent co-occurrence that may suggest a common underlying pathogenesis, course, familial pattern, or treat- ment selection.
+synesthesias A condition in which stimulation of one sensory or cognitive pathway leads to automatic, involuntary experiences in a second sensory or cognitive pathway.
+temper outburst An emotional outburst (also called a "tantrum”), usually associated with children or those in emotional distress, and typically characterized by stubbom- ness, crying, screaming, defiance, angry ranting, a resistance to attempts at pacifica- tion, and in some cases hitting.
+Physical control may be lost, the person may be unable to remain still, and even if the ”goal” of the person is met, he or she may not be calmed.
+thought-action fusion The tendency to treat thoughts and actions as equivalent.
+tic An involuntary, sudden, rapid, recurrent, nonrhythmic motor movement or vocal- ization.
+tolerance A situation that occurs with continued use of a drug in which an individual requires greater dosages to achieve the same effect.
+transgender The broad spectrum of individuals who transiently or permanently identify with a gender different from their natal gender.
+transsexual An individual who seeks, or has undergone, a social transition from male to female or female to male, which in many, but not all cases may also involve a somatic surgery").
+traumatic stressor Any event (or events) that may cause or threaten death, serious injury, or sexual violence to an individual, a close family member, or a close friend.
+unusual beliefs and experiences Belief that one has unusual abilities, such as mind reading, telekinesis, or THOUGHT-ACTION FUSION; unusual experiences of reality, in- cluding hallucinatory experiences.
+In general, the unusual beliefs are not held at the same level of conviction as DELUSIONS.
+Unusual beliefs and experiences are a facet of the personality trait domain PSYCHOTICISM.
+waxy ﬂexibility Slight, even resistance to positioning by examiner.
+Compare with CAT-
+
+ALEPSY.
+Glossary of Technical Terms 831 withdrawal, social Preference for being alone to being with others; reticence in social situations; AVOIDANCE of social contacts and activity; lack of initiation of social contact.
+Social withdrawal is a facet of the broad personality trait domain DETACHMENT.
+trying to turn the attention to other subjects.
+The worrying is often persistent, repeti- tive, and out of proportion to the topic worried about (it can even be about a triviality).
+Glossary of Cult
+
+Concepts of Dis“?
+Ataque de nervios ("attack of nerves”) is a syndrome among individuals of Latino descent, characterized by symptoms of intense emotional upset, including acute anxiety, anger, or grief; screaming and shouting uncontrollably; attacks of crying; trembling; heat in the chest rising into the head; and becoming verbally and physically aggressive.
+Dissociative experi- ences (e.g., depersonalization, derealization, amnesia), seizure—like or fainting episodes, and suicidal gestures are prominent in some ataques but absent in others.
+A general feature of an ataque de nervios is a sense of being out of control.
+Attacks frequently occur as a direct result of a stressful event relating to the family, such as news of the death of a close relative, con- ﬂicts with a spouse or children, or witnessing an accident involving a family member.
+For a minority of individuals, no particular social event triggers their atuques; instead, their vul- nerability to losing control comes from the accumulated experience of suffering.
+order, although several disorders, including panic disorder, other specified or unspecified dis- sociative disorder, and conversion disorder, have symptomatic overlap with atuque.
+lCD-9-CM |CD-10-CM Disorder, condition, or problem
+
+V62.3
+
+V62.4 308.3 309.24 309.0 309.3 309.28 309.4 309.9
+
+V71.01 307.0 995.81 995.81 995.81 995.81 995.82 995.82 995.82 995.82 995.83 995.83 995.83 995.83 260.3
+
+F43.0 272.811
+
+T74.11XA
+
+T74.11XD
+
+T76.11XA
+
+T76.11XD
+
+T74.31XA
+
+T74.31XD
+
+T76.31XA
+
+T76.31XD
+
+T74.21XA
+
+T74.21XD
+
+T76.21XA
+
+T76.21XD
+
+With disturbance of conduct
+
+With mixed disturbance of emotions and conduct
+
+Adult physical abuse by nonspouse or nonpartner, Confirmed
+
+Adult physical abuse by nonspouse or nonpartner, Suspected
+
+Adult psychological abuse by nonspouse or nonpartner,
+
+Adult psychological abuse by nonspouse or nonpartner, Suspected
+
+Adult sexual abuse by nonspouse or nonpartner, Confirmed
+
+Adult sexual abuse by nonspouse or nonpartner, Suspected
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (lCD-Q-CM and |CD-10-CM) |CD-9-CM |CD-10-CM Disorder, condition, or problem 300.22 291.89 291.89 291.89 291.1 291.2 291.89 291.9 291.89 291.82 303.00 291.0
+
+F40.00
+
+F10.180
+
+F10.280
+
+F10.980
+
+F10.14
+
+F10.24
+
+F10.94
+
+F10.14
+
+F10.24
+
+F10.94
+
+F10.27
+
+F10.288
+
+F10.988
+
+F10.159
+
+F10.259
+
+F10.959
+
+F10.181
+
+F10.281
+
+F10.981
+
+F10.182
+
+F10.282
+
+F10.982
+
+F10.129
+
+F10.229
+
+F10.929
+
+F10.121
+
+F10.221
+
+F10.921
+
+Alcohol-induced major neurocognitive disorder, Amnestic
+
+Alcohol-induced major neurocognitive disorder, Nonamnestic
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM and ICD-10-CM) 841
+
+ICD-9-CM ICDe10-CM Disorder, condition, or problem 305.00 303.90 303.90 291.81 291.0 292.89 292.84 292.84 292.89 292.9 292.89 292.85 292.89
+
+F10.10
+
+F10.232
+
+F10.239
+
+F10.231
+
+F15.180
+
+F15.280
+
+F15.980
+
+F15.14
+
+F15.24
+
+F15.94
+
+F15.921
+
+F15.14
+
+F15.94
+
+F15.188
+
+F15.288
+
+F15.988
+
+F15.159
+
+F15.259
+
+F15.959
+
+F15.181
+
+F15.281
+
+F15.981
+
+F15.182
+
+F15.282
+
+F15.982
+
+F15.122
+
+F15.222
+
+F15.922
+
+Amphetamine or other stimulant intoxication, With perceptual
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM and |CD-10-CM) lCD-9-CM |CD-10-CM Disorder, condition, or problem 292.81 292.0 305.70 304.40 304.40 307.1 995.29 995.29 995.29 301.7 293.84 314.01 314.01 314.00 299.00 301.82 307.59 307.51 296.56 296.55 296.51 296.52 296.53 296.54 296.50 296.40 296.46 296.45 296.40
+
+F15.129
+
+F15.229
+
+F15.929
+
+F15.121
+
+F15.221
+
+F15.921
+
+T43.205A
+
+T43.205D
+
+F90.1
+
+Amphetamine or other stimulant intoxication, Without perceptual
+
+Anxiety disorder due to another medical condition
+
+Bipolar I disorder, Current or most recent episode depressed
+
+Bipolar I disorder, Current or most recent episode hypomanic
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (ICD-9-CM and |CD-10-CM) 843 |CD—9-CM lCD-10-CM Disorder, condition, or problem 296.46 296.45 296.41 296.42 296.43 296.44 296.40 296.7 296.89 293.83 300.7
+
+V62.89 301.83 298.8 307.51 292.89 292.85 305.90 292.0 292.89 292.9 292.85 292.89
+
+F31.74
+
+F31.73
+
+F31.11
+
+F31.12
+
+F31.13
+
+F31.81
+
+F15.180
+
+F15.280
+
+F15.980
+
+F15.182
+
+F 15.282
+
+F15.982
+
+F15.929
+
+F15.93
+
+F12.180
+
+F12.280
+
+F12.980
+
+F12.159
+
+F12.259
+
+F12.959
+
+F12.188
+
+F12.288
+
+F12.988
+
+Bipolar I disorder, Current or most recent episode manic
+
+Bipolar I disorder, Current or most recent episode unspecified
+
+Bipolar and related disorder due to another medical condition 844 Alphabetical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM and |CD-10-CM) lCD-9-CM |CD-10-CM Disorder, condition, or problem 292.81 305.20 304.30 304.30 292.0 293.89 293.89 780.57 786.04 327.21
+
+V61.29 995.52 995.52 995.52 995.52
+
+V71.02 995.54 995.54 995.54 995.54 995.51 995.51 995.51 995.51
+
+F12.122
+
+F12.222
+
+F12.922
+
+F12.129
+
+F12.229
+
+F12.929
+
+F12.121
+
+F12.221
+
+F12.921
+
+F12.10
+
+F12.20
+
+F12.20
+
+F12.288
+
+G47.37 647.31 262.898
+
+T74.02XA
+
+T74.02XD
+
+T76.02XA
+
+T76.02XD
+
+Z72.810
+
+T74.12XA
+
+T74.12XD
+
+T76.12XA
+
+T76.12XD
+
+T74.32XA
+
+T74.32XD
+
+T76.32XA
+
+T76.32XD
+
+Cannabis intoxication, With perceptual disturbances
+
+Cannabis intoxication, Without perceptual disturbances
+
+Catatonia associated with another mental disorder (catatonia
+
+Catatonic disorder due to another medical condition
+
+Central sleep apnea comorbid with opioid use
+
+Child neglect, Confirmed
+
+Child neglect, Suspected
+
+Child physical abuse, Confirmed
+
+Child physical abuse, Suspected
+
+Child psychological abuse, Confirmed
+
+Child psychological abuse, Suspected
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (ICD-9-CM and ICD-10-CM) 845 lCD-9-CM lCD-10-CM Disorder, condition, or problem 995.53 995.53 995.53 995.53 315.35 307.45 307.45 307.45 307.45 307.45 307.45 292.89 292.84 292.84 292.89 292.9 292.89 292.85
+
+T74.22XA
+
+T74.22XD
+
+T76.22XA
+
+T76.22XD
+
+G47.22
+
+G47.21
+
+G47.23
+
+G47.24
+
+G47.26
+
+G47.20
+
+F14.180
+
+F14.280
+
+F14.980
+
+F14.14
+
+F14.188
+
+F14.288
+
+F14.988
+
+F14.159
+
+F14.259
+
+F14.959
+
+F14.181
+
+F14.281
+
+F14.981
+
+F14.182
+
+F14.282
+
+F14.982
+
+Child sexual abuse, Confirmed
+
+Child sexual abuse, Suspected 846 Alphabetical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM and |CD-10-CM) |CD-9-CM |CD-10-CM Disorder, condition, or problem 292.89 292.81 305.60 304.20 304.20 292.0 312.32 312.81 312.89 300.1 1
+
+V62.5 301.13 302.74 293.0 293.0 292.81 297.1 301.6
+
+F14.122
+
+F14.222
+
+F14.922
+
+F14.129
+
+F14.229
+
+F14.929
+
+F14.121
+
+F14.221
+
+F14.921
+
+F14.10
+
+F44.4
+
+F44.7
+
+F44.4
+
+F44.4
+
+F44.4 265.0
+
+Cocaine intoxication, With perceptual disturbances
+
+Cocaine intoxication, Without perceptual disturbances
+
+Delirium due to another medical condition
+
+Delirium due to multiple etiologies
+
+Medication-induced delirium (far ICD-10-CM codes, see specific
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM and lCD-10-CM) 847 |CD-9-CM ICD-10-CM Disorder, condition, or problem 300.6 293.83 315.4
+
+V60.89
+
+V62.89 313.89
+
+V61.03 296.99 300.12 300.13 300.14 307.7 307.6 302.72 698.4 302.4
+
+V62.22
+
+V60.2 300.19 302.73 302.81 302.89 312.31 302.85 302.6 300.02 302.76 315.8 292.89
+
+V61.8 301.50 300.3
+
+V60.0 780.54 300.7
+
+V62.5
+
+V60.1 259.2 264.4 263.5
+
+F44.1 265.5 259.5
+
+F41.1
+
+F52.6
+
+F16.983 263.8
+
+F60.4 259.0 647.10 265.1 259.1
+
+Depressive disorder due to another medical condition
+
+Discord with neighbor, lodger, or landlord
+
+Discord with social service provider, including probation officer, case manager, or social services worker
+
+Disruption of family by separation or divorce
+
+Dissociative amnesia, with dissociative fugue
+
+Exposure to disaster, war, or other hostilities
+
+Alphabetical Listing of DSM-S Diagnoses and Codes (|CD-9-CM and |CD-10-CM)
+
+ICD-9-CM ICD-10-CM Disorder, condition, or problem 292.89 292.84 292.82 292.89 292.9 292.89 292.81 305.90 304.60 304.60 780.52
+
+V60.2 312.34 312.32
+
+V60.2 315.39
+
+V60.2
+
+F18.180
+
+F18.280
+
+F18.980
+
+F18.188
+
+F18.288
+
+F18.988
+
+F18.159
+
+F18.259
+
+F18.959
+
+F18.129
+
+F18.229
+
+F18.929
+
+F18.121
+
+F18.221
+
+F18.921
+
+G47.00 259.7 259.4 259.6
+
+Lack of adequate food or safe drinking water
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (lCD-9-CM and lCD-10-CM) 849 lCD-9-CM ICD-10-CM Disorder, condition, or problem
+
+Major depressive disorder, Recurrent episode 296.36 F3342 In full remission 296.35 F3341 In partial remission 296.31 F330 Mild 296.32 F331 Moderate 296.33 F332 Severe 296.34 F333 With psychotic features 296.30 F339 Unspecified
+
+Major depressive disorder, Single episode 296.26 F325 In full remission 296.25 F324 In partial remission 296.21 F320 Mild 296.22 F321 Moderate 296.23 F322 Severe 296.24 F323 With psychotic features 296.20 F329 Unspecifed 331.9 631.9 Major frontotemporal neurocognitive disorder, Possible
+
+Major frontotemporal neurocognitive disorder, Probable (code first 331.19 [631.09] frontotemporal disease) 294.1 1 F02.81 With behavioral disturbance 294.10 F02.80 Without behavioral disturbance 331.9 631.9 Major neurocognitive disorder due to Alzheimer’s disease, Possible
+
+Major neurocognitive disorder due to Alzheimer’s disease,
+
+Probable (code first 331.0 [630.9] Alzheimer’s disease) 294.11 F02.81 With behavioral disturbance 294.10 F0280 Without behavioral disturbance
+
+Major neurocognitive disorder due to another medical condition 294.11 F02.81 With behavioral disturbance 294.10 F0280 Without behavioral disturbance
+
+Major neurocognitive disorder due to HIV infection (codefirst O42 294.11 F02.81 With behavioral disturbance 294.10 F02.80 Without behavioral disturbance
+
+Major neurocognitive disorder due to Huntington’s disease (code first 333.4 [610] Huntington’s disease) 294.11 F02.81 With behavioral disturbance 294.10 F0280 Without behavioral disturbance 331.9 6319 Major neurocognitive disorder with Lewy bodies, Possible
+
+Major neurocognitive disorder with Lewy bodies, Probable (code first 331.82 [631.83] Lewy body disease) 294.11 F02.81 With behavioral disturbance 294.10 F02.80 Without behavioral disturbance
+
+Major neurocognitive disorder due to multiple etiologies 294.11 F02.81 With behavioral disturbance 294.10 F0280 Without behavioral disturbance
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (ICD-9-CM and lCD—10-CM) lCD-9-CM |CD—10-CM Disorder, condition, or problem 331.9 294.11 294.10 294.11 294.10 294.11 294.10 331.9 290.40 290.40 302.71
+
+V65.2 333.99 333.72 292.81 333.1 331.83 331.83 331.83 331.83 331.83 331.83 331.83 331.83 331.83 331.83 331.83 301.81 347.00 347.00 347.10 347.01 347.00 332.1 631.9
+
+F02.81
+
+F02.80
+
+F02.81 631.9
+
+F52.0 276.5 625.71 624.02 625.1 631.84 631.84 631.84 631.84 631.84 631.84 631.84 631.84 631.84 631.84 631.84 647.419 647.419 647.429 647.411 647.419 621.11
+
+Major neurocognitive disorder clue to Parkinson’s disease, Possible
+
+Major neurocognitive disorder due to Parkinson’s disease,
+
+Probable (code first 332.0 [620] Parkinson’s disease)
+
+Major neurocognitive disorder due to prion disease (code first 046.79 [A819] prion disease)
+
+Major neurocognitive disorder due to traumatic brain injury (code first 907.0 late effect of intracranial injury without skull fracture [506.2X9S diffuse traumatic brain injury with loss of conscious- ness of unspecified duration, sequela])
+
+Major vascular neurocognitive disorder, Possible
+
+Major vascular neurocognitive disorder, Probable
+
+Medication-induced delirium (for ICD-IO-CM codes, see specific
+
+Mild neurocognitive disorder due to Alzheimer’s disease
+
+Mild neurocognitive disorder due to another medical condition
+
+Mild neurocognitive disorder due to HIV infection
+
+Mild neurocognitive disorder due to Huntington’s disease
+
+Mild neurocognitive disorder due to multiple etiologies
+
+Mild neurocognitive disorder due to Parkinson’s disease
+
+Mild neurocognitive disorder due to prion disease
+
+Mild neurocognitive disorder due to traumatic brain injury
+
+Mild neurocognitive disorder with Lewy bodies
+
+Autosomal dominant cerebellar ataxia, deafness, and
+
+Autosomal dominant narcolepsy, obesity, and type 2 diabetes
+
+Narcolepsy secondary to another medical condition
+
+Narcolepsy with cataplexy but without hypocretin deficiency
+
+Narcolepsy without cataplexy but with hypocretin deficiency
+
+Alphabetical Listing of DSM-5 Diagnoses and Codes (ICD-Q-CM and |CD-10-CM) 851 |CD-9-CM lCD_-10-CM Disorder, condition.
+|CD-9-CM Disorder, condition, or problem 278.00 290.40 290.40 291.0 291.0 291.1 291.2 291.81 291.82 291.89 291.89 291.89 291.89 291.89 291.9 291.9 292.0 292.0 292.0 292.0 292.0 292.0 292.0 292.0 292.0 292.0 292.0 292.81 292.81 292.81
+
+Probable major vascular neurocognitive disorder, With behavioral disturbance
+
+Probable major vascular neurocognitive disorder, Without behavioral
+
+Alcohol-induced major neurocognitive disorder, Amnestic confabulatory type
+
+Alcohol-induced major neurocognitive disorder, Nonarrmestic confabulatory type
+
+Sedative, hypnotic, or anxiolytic withdrawal
+
+Sedative, hypnotic, or anxiolytic withdrawal delirium
+
+Numerical Listing of DSM-S Diagnoses and Codes (|CD-9-CM) lCD-9-CM Disorder, condition, or problem 292.81 292.81 292.81 292.81 292.81 292.81 292.81 292.82 292.82 292.82 292.84 292.84 292.84 292.84 292.84 292.84 292.84 292.84 292.84 292.84 292.84 292.84 292.84 292.84 292.85 292.85 292.85 292.85 292.85 292.85 292.85 292.85 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89
+
+Sedative, hypnotic, or anxiolytic intoxication delirium
+
+Sedative-, hypnotic-, or anxiolytic-induced major neurocognitive disorder
+
+Sedative-, hypnotic-, or anxiolytic-induced bipolar and related disorder
+
+Sedative-, hypnotic-, or anxiolytic-induced depressive disorder
+
+Sedative—, hypnotic-, or anxiolytic-induced sleep disorder
+
+Numerical Listing of DSM-5 Diagnoses and Codes (ICD-9-CM) 865 |CD-9-CM Disorder, condition, or problem 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.89 292.9 292.9 292.9 292.9 292.9 292.9 292.9 292.9 292.9 292.9 292.9 292.9 292.9 292.9 292.9 292.9 292.9 292.9 293.0 293.0 293.81 293.82 293.83 293.83 293.84 293.89
+
+Sedative-, hypnotic-, or anxiolytiC-induced anxiety disorder
+
+Sedative-, hypnotic—, or anxiolytic-induced mild neurocognitive disorder
+
+Sedative-, hypnotic-, or anxiolytic-induced sexual dysfunction
+
+Sedative, hypnotic, or anxiolytic intoxication
+
+Sedative-, hypnotic-, or anxiolytic—induced psychotic disorder
+
+Unspecified sedative-, hypnotic-, or anxiolytic-related disorder
+
+Delirium due to another medical condition
+
+Delirium due to multiple etiologies
+
+Psychotic disorder due to another medical condition, With delusions
+
+Psychotic disorder due to another medical condition, With hallucinations
+
+Bipolar and related disorder due to another medical condition
+
+Depressive disorder due to another medical condition
+
+Anxiety disorder due to another medical condition
+
+Catatonia associated with another mental disorder (catatonia specifier)
+
+Numerical Listing of DSM-S Diagnoses and Codes (|CD-9-CM) lCD-9-CM Disorder, condition, or problem 293.89 293.89 294.10 294.10 294.10 294.10 294.10 294.10 294.10 294.10 294.10 294.10 294.1 1 294.11 294.11 294.11 294.11 294.11 294.11 294.11 294.1 1 294.1 1 294.8 294.8 294.9
+
+Catatonic disorder due to another medical condition
+
+Unspecified catatonia (codefirst 781.99 other symptoms involving nervous and
+
+Major neurocognitive disorder due to another medical condition, Without
+
+Major neurocognitive disorder due to HIV infection, Without behavioral
+
+Major neurocognitive disorder due to Huntington’s disease, Without behavioral disturbance (codefirst 333.4 Huntington’s disease)
+
+Major neurocognitive disorder due to multiple etiologies, Without behavioral
+
+Major neurocognitive disorder probably due to Parkinson’s disease, Without behavioral disturbance (codefirst 332.0 Parkinson’s disease)
+
+Major neurocognitive disorder due to prion disease, Without behavioral disturbance (code first 046.79 prion disease)
+
+Major neurocognitive disorder due to traumatic brain injury, Without behavioral disturbance(codefirst907.01ate effect of intracranial injury without
+
+Probable major frontotemporal neurocognitive disorder, Without behavioral disturbance (codefirst 331.19 frontotemporal disease)
+
+Probable major neurocognitive disorder due to Alzheimer’s disease, Without behavioral disturbance (codeﬂrst 331.0 Alzheimer’s disease)
+
+Probable major neurocognitive disorder with Lewy bodies, Without behavioral disturbance (codefirst 331.82 Lewy body disease)
+
+Major neurocognitive disorder due to another medical condition, With
+
+Major neurocognitive disorder due to HIV infection, With behavioral
+
+Major neurocognitive disorder due to Huntington’s disease, With behavioral disturbance (codefirst 333.4 Huntington’s disease)
+
+Major neurocognitive disorder due to multiple etiologies, With behavioral
+
+Major neurocognitive disorder probably due to Parkinson’s disease, With behavioral disturbance (code first 332.0 Parkinson’s disease)
+
+Major neurocognitive disorder due to prion disease, With behavioral disturbance (code first 046.79 prion disease)
+
+Major neurocognitive disorder due to traumatic brain injury, With behavioral disturbance (codefirst 907.0 late effect of intracranial injury without skull
+
+Probable major frontotemporal neurocognitive disorder, With behavioral disturbance (code first 331.19 frontotemporal disease)
+
+Probable major neurocognitive disorder due to Alzheimer’s disease, With behavioral disturbance (codefirst 331.0 Alzheimer’s disease)
+
+Probable major neurocognitive disorder with Lewy bodies, With behavioral disturbance (codefirst 331.82 Lewy body disease)
+
+Obsessive-compulsive and related disorder due to another medical condition
+
+Other specified mental disorder due to another medical condition
+
+Unspecified mental disorder due to another medical condition
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM) 867
+
+ICD-9-CM Disorder.
+condition, or problem 295.40 295.70 295.70 295.90 296.20 296.21 296.22 296.23 296.24 296.25 296.26 296.30 296.31 296.32 296.33 296.34 296.35 296.36 296.40 296.40 296.40 296.41 296.42 296.43 296.44 296.45 296.45 296.46 296.46 296.50 296.51 296.52 296.53 296.54 296.55 296.56 296.7 296.80 296.89 296.89 296.99 297.1 298.8 298.8
+
+Schizoaffective disorder, Bipolar type
+
+Schizoaffective disorder, Depressive type
+
+Major depressive disorder, Single episode, Unspecifed
+
+Major depressive disorder, Single episode, Mild
+
+Major depressive disorder, Single episode, Moderate
+
+Major depressive disorder, Single episode, Severe
+
+Major depressive disorder, Single episode, With psychotic features
+
+Major depressive disorder, Single episode, In partial remission
+
+Major depressive disorder, Single episode, In full remission
+
+Major depressive disorder, Recurrent episode, Unspecified
+
+Major depressive disorder, Recurrent episode, Mild
+
+Major depressive disorder, Recurrent episode, Moderate
+
+Major depressive disorder, Recurrent episode, Severe
+
+Major depressive disorder, Recurrent episode, With psychotic features
+
+Major depressive disorder, Recurrent episode, In partial remission
+
+Major depressive disorder, Recurrent episode, In full remission
+
+Bipolar I disorder, Current or most recent episode hypomanic
+
+Bipolar I disorder, Current or most recent episode hypomanic, Unspecified
+
+Bipolar I disorder, Current or most recent episode manic, Unspecified
+
+Bipolar I disorder, Current or most recent episode manic, Mild
+
+Bipolar I disorder, Current or most recent episode manic, Moderate
+
+Bipolar I disorder, Current or most recent episode manic, Severe
+
+Bipolar I disorder, Current or most recent episode manic, With psychotic features
+
+Bipolar I disorder, Current or most recent episode hypomanic, In partial remission
+
+Bipolar I disorder, Current or most recent episode manic, In partial remission
+
+Bipolar I disorder, Current or most recent episode hypomanic, In full remission
+
+Bipolar I disorder, Current or most recent episode manic, In full remission
+
+Bipolar I disorder, Current or most recent episode depressed, Unspecified
+
+Bipolar I disorder, Current or most recent episode depressed, Mild
+
+Bipolar I disorder, Current or most recent episode depressed, Moderate
+
+Bipolar I disorder, Current or most recent episode depressed, Severe
+
+Bipolar I disorder, Current or most recent episode depressed, With psychotic
+
+Bipolar I disorder, Current or most recent episode depressed, In partial remission
+
+Bipolar I disorder, Current or most recent episode depressed, In full remission
+
+Bipolar I disorder, Current or most recent episode unspecified
+
+Numerical Listing of DSM-5 Diagnoses and Codes (lCD-9-CM)
+
+ICD-9-CM Disorder, condition, or problem 298.9 299.00 300.00 300.01 300.02 300.09 300.11 300.12 300.13 300.14 300.15 300.15 300.19 300.22 300.23 300.29 300.29 300.29 300.29 300.29 300.3 300.3 300.3 300.3 300.4 300.6 300.7 300.7 300.82 300.82 300.89 300.9 300.9 301.0 301.13 301.20 301.22 301.4 301.50 301.6 301.7 301.81 301.82 301.83 301.89
+
+Dissociative amnesia, With dissociative fugue
+
+Specific phobia, Animal
+
+Specific phobia, Blood-injection-injury
+
+Specific phobia, Natural environment
+
+Specific phobia, Other
+
+Specific phobia, Situational
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM) lCD-9-CM Disorder, condition, or problem 301.9 Unspecified personality disorder 302.2 Pedophilic disorder 302.3 Transvestic disorder 302.4 Exhibitionistic disorder 302.6 Gender dysphoria in children 302.6 Other specified gender dysphoria 302.6 Unspecified gender dysphoria 302.70 Unspecified sexual dysfunction 302.71 Male hypoactive sexual desire disorder 302.72 Erectile disorder 302.72 Female sexual interest/arousal disorder 302.73 Female orgasmic disorder 302.74 Delayed ejaculation 302,75 Premature (early) ejaculation 302.76 Genito—pelvic pain/penetration disorder 302.79 Other specified sexual dysfunction 302.81 Fetishistic disorder 302.82 Voyeuristic disorder 302.83 Sexual masochism disorder 302.84 Sexual sadism disorder 302.85 Gender dysphoria in adolescents and adults 302.89 Frotteuristic disorder 302.89 Other specified paraphilic disorder 302.9 Unspecified paraphilic disorder 303.00 Alcohol intoxication 303.90 Alcohol use disorder, Moderate 303.90 Alcohol use disorder, Severe 304.00 Opioid use disorder, Moderate 304.00 Opioid use disorder, Severe 304.10 Sedative, hypnotic, or anxiolytic use disorder, Moderate 304.10 Sedative, hypnotic, or anxiolytic use disorder, Severe 304.20 Cocaine use disorder, Moderate 304.20 Cocaine use disorder, Severe 304.30 Cannabis use disorder, Moderate 304.30 Cannabis use disorder, Severe 304.40 Amphetamine-type substance use disorder, Moderate 304.40 Amphetamine—type substance use disorder, Severe 304.40 Other or unspecified stimulant use disorder, Moderate 304.40 Other or unspecified stimulant use disorder, Severe 304.50 Other hallucinogen use disorder, Moderate 304.50 Other hallucinogen use disorder, Severe 304.60 Inhalant use disorder, Moderate 304.60 Inhalant use disorder, Severe 304.60 Phencyclidine use disorder, Moderate 304.60 Phencyclidine use disorder, Severe
+
+Numerical Listing of DSM—5 Diagnoses and Codes (|CD-9-CM) |CD-9-CM Disorder, condition, or problem 304.90 304.90 305.00 305.1 305.1 305.1 305.20 305.30 305.40 305.50 305.60 305.70 305.70 305.90 305.90 305.90 305.90 307.0 307.1 307.20 307.20 307.21 307.22 307.23 307.3 307.45 307.45 307.45 307.45 307.45 307.45 307.46 307.46 307.47 307.50 307.51 307.51 307.52 307.53 307.59 307.59 307.6 307.7 307.9 308.3
+
+Other (or unknown) substance use disorder, Moderate
+
+Other (or unknown) substance use disorder, Severe
+
+Alcohol use disorder, Mild
+
+Tobacco use disorder, Mild
+
+Tobacco use disorder, Moderate
+
+Tobacco use disorder, Severe
+
+Cannabis use disorder, Mild
+
+Other hallucinogen use disorder, Mild
+
+Sedative, hypnotic, or anxiolytic use disorder, Mild
+
+Opioid use disorder, Mild
+
+Cocaine use disorder, Mild
+
+Amphetamine-type substance use disorder, Mild
+
+Other or unspecified stimulant use disorder, Mild
+
+Inhalant use disorder, Mild
+
+Other (or unknown) substance use disorder, Mild
+
+Phencyclidine use disorder, Mild
+
+Circadian rhythm sleep-wake disorders, Advanced sleep phase type
+
+Circadian rhythm sleep-wake disorders, Delayed sleep phase type
+
+Circadian rhythm sleep-wake disorders, Irregular sleep-wake type
+
+Circadian rhythm sleep-wake disorders, Non-24-hour sleep-wake type
+
+Circadian rhythm sleep-wake disorders, Shift work type
+
+Circadian rhythm sleep-wake disorders, Unspecified type
+
+Non—rapid eye movement sleep arousal disorders, Sleep terror type
+
+Non—rapid eye movement sleep arousal disorders, Sleepwalking type
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM) 871 lCD-9-CM Disorder, condition, or problem 309.0 309.21 309.24 309.28 309.3 309.4 309.81 309.89 309.9 309.9 310.1 312.23 312.31 312.32 312.32 312.33 312.34 312.39 312.81 312.89 312.89 312.9 313.81 313.89 313.89 314.00 314.01 314.01 314.01 314.01 315.00 315.1 315.2 315.35 315.39 315.39 315.39 315.4 315.8 315.8 315.9
+
+Adjustment disorders, With depressed mood
+
+Adjustment disorders, With anxiety
+
+Adjustment disorders, With mixed anxiety and depressed mood
+
+Adjustment disorders, With disturbance of conduct
+
+Adjustment disorders, With mixed disturbance of emotions and conduct
+
+Adjustment disorders, Unspecified
+
+Personality change due to another medical condition
+
+Conduct disorder, Adolescent-onset type
+
+Conduct disorder, Childhood-onset type
+
+Conduct disorder, Unspecified onset
+
+Other specified disruptive, impulse-control, and conduct disorder
+
+Unspecified disruptive, impulse—control, and conduct disorder
+
+Attention-deficit/hyperactivity disorder, Predominantly inattentive presentation
+
+Attention-deficit/ hyperactivity disorder, Combined presentation
+
+Attention-deficit/hyperactivity disorder, Predominantly hyperactive/
+
+Specific learning disorder, With impairment in reading
+
+Specific learning disorder, With impairment in mathematics
+
+Specific learning disorder, With impairment in written expression
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM) |CD-9-CM Disorder, condition, or problem 327.21 327.23 327.24 327.25 327.26 327.42 331.83 331.83 331.83 331.83 331.83 331.83 331.83 331.83 331.83 331.83 331.83 331.9 331.9 331.9 331.9 333.1 332.1 332.1 333.72 333.72 333.85 333.92 333.94 333.99 333.99 333.99 347.00 347.00 347.00 347.01 347.10 625.4 698.4 780.09 780.09 780.52
+
+Central sleep apnea, Idiopathic central sleep apnea
+
+Sleep-related hypoventilation, Idiopathic hypoventilation
+
+Sleep-related hypoventilation, Congenital central alveolar hypoventilation
+
+Sleep-related hypoventilation, Comorbid sleep—related hypoventilation
+
+Mild neurocognitive disorder due to Alzheimer’s disease
+
+Mild neurocognitive disorder due to another medical condition
+
+Mild neurocognitive disorder due to HIV infection
+
+Mild neurocognitive disorder due to Huntington’s disease
+
+Mild neurocognitive disorder with Lewy bodies
+
+Mild neurocognitive disorder due to multiple etiologies
+
+Mild neurocognitive disorder due to Parkinson’s disease
+
+Mild neurocognitive disorder due to prion disease
+
+Mild neurocognitive disorder due to traumatic brain injury
+
+Major neurocognitive disorder possibly due to Parkinson’s disease
+
+Possible major neurocognitive disorder due to Alzheimer’s disease
+
+Possible major neurocognitive disorder with Lewy bodies
+
+Autosomal dominant cerebellar ataxia, deafness, and narcolepsy
+
+Autosomal dominant narcolepsy, obesity, and type 2 diabetes
+
+Narcolepsy without cataplexy but with hypocretin deficiency
+
+Narcolepsy with cataplexy but without hypocretin deficiency
+
+Narcolepsy secondary to another medical condition
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM) 873 |CD-9-CM Disorder, condition, or problem 780.52 780.52 780.54 780.54 780.54 780.57 780.59 780.59 786.04 787.60 787.60 788.30 788.39 799.59 995.20 995.20 995.20 995.29 995.29 995.29 995.51 995.51 995.51 995.51 995.52 995.52 995.52 995.52 995.53 995.53 995.53 995.53 995.54 995.54 995.54 995.54 995.81 995.81 995.81 995.81 995.81 995.81 995.81
+
+Central sleep apnea, Central sleep apnea comorbid with opioid use
+
+Central sleep apnea, Cheyne—Stokes breathing
+
+Other specified elimination disorder, With fecal symptoms
+
+Unspecified elimination disorder, With fecal symptoms
+
+Unspecified elimination disorder, With urinary symptoms
+
+Other specified elimination disorder, With urinary symptoms
+
+Other adverse effect of medication, Initial encounter
+
+Other adverse effect of medication, Sequelae
+
+Other adverse effect of medication, Subsequent encounter
+
+Antidepressant discontinuation syndrome, Initial encounter
+
+Antidepressant discontinuation syndrome, Sequelae
+
+Antidepressant discontinuation syndrome, Subsequent encounter
+
+Child psychological abuse, Confirmed, Initial encounter
+
+Child psychological abuse, Confirmed, Subsequent encounter
+
+Child psychological abuse, Suspected, Initial encounter
+
+Child psychological abuse, Suspected, Subsequent encounter
+
+Child neglect, Confirmed, Initial encounter
+
+Child neglect, Confirmed, Subsequent encounter
+
+Child neglect, Suspected, Initial encounter
+
+Child neglect, Suspected, Subsequent encounter
+
+Child sexual abuse, Confirmed, Initial encounter
+
+Child sexual abuse, Confirmed, Subsequent encounter
+
+Child sexual abuse, Suspected, Initial encounter
+
+Child sexual abuse, Suspected, Subsequent encounter
+
+Child physical abuse, Confirmed, Initial encounter
+
+Child physical abuse, Confirmed, Subsequent encounter
+
+Child physical abuse, Suspected, Initial encounter
+
+Child physical abuse, Suspected, Subsequent encounter
+
+Adult physical abuse by nonspouse or nonpartner, Confirmed, Initial encounter
+
+Adult physical abuse by nonspouse or nonpartner, Confirmed, Subsequent
+
+Adult physical abuse by nonspouse or nonpartner, Suspected, Initial encounter
+
+Adult physical abuse by nonspouse or nonpartner, Suspected, Subsequent
+
+Spouse or partner violence, Physical, Confirmed, Initial encounter
+
+Spouse or partner violence, Physical, Confirmed, Subsequent encounter
+
+Spouse or partner violence, Physical, Suspected, Initial encounter
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-9-CM) |CD-9-CM Disorder, condition, or problem 995.81 995.82 995.82 995.82 995.82 995.82 995.82 995.82 995.82 995.83 995.83 995.83 995.83 995.83 995.83 995.83 995.83 995.85 995.85 995.85 995.85
+
+V15.41
+
+V15.41
+
+V15.41
+
+V15.41
+
+V15.42
+
+V15.42
+
+V15.42
+
+V15.42
+
+V15.49
+
+V15.81
+
+V15.89
+
+V40.31
+
+V60.1
+
+V60.2
+
+V60.2
+
+V60.2
+
+V60.2
+
+Spouse or partner violence, Physical, Suspected, Subsequent encounter
+
+Adult psychological abuse by nonspouse or nonpartner, Confirmed, Initial
+
+Adult psychological abuse by nonspouse or nonpartner, Confirmed,
+
+Adult psychological abuse by nonspouse or nonpartner, Suspected, Initial
+
+Adult psychological abuse by nonspouse or nonpartner, Suspected,
+
+Spouse or partner abuse, Psychological, Confirmed, Initial encounter
+
+Spouse or partner abuse, Psychological, Confirmed, Subsequent encounter
+
+Spouse or partner abuse, Psychological, Suspected, Initial encounter
+
+Spouse or partner abuse, Psychological, Suspected, Subsequent encounter
+
+Adult sexual abuse by nonspouse or nonpartner, Confirmed, Initial encounter
+
+Adult sexual abuse by nonspouse or nonpartner, Confirmed, Subsequent
+
+Adult sexual abuse by nonspouse or nonpartner, Suspected, Initial encounter
+
+Adult sexual abuse by nonspouse or nonpartner, Suspected, Subsequent
+
+Spouse or partner violence, Sexual, Confirmed, Initial encounter
+
+Spouse or partner violence, Sexual, Confirmed, Subsequent encounter
+
+Spouse or partner violence, Sexual, Suspected, Initial encounter
+
+Spouse or partner violence, Sexual, Suspected, Subsequent encounter
+
+Spouse or partner neglect, Confirmed, Initial encounter
+
+Spouse or partner neglect, Confirmed, Subsequent encounter
+
+Spouse or partner neglect, Suspected, Initial encounter
+
+Spouse or partner neglect, Suspected, Subsequent encounter
+
+Personal history (past history) of physical abuse in childhood
+
+Personal history (past history) of sexual abuse in childhood
+
+Personal history (past history) of spouse or partner violence, Physical
+
+Personal history (past history) of spouse or partner violence, Sexual
+
+Personal history (past history) of neglect in childhood
+
+Personal history (past history) of psychological abuse in childhood
+
+Personal history (past history) of spouse or partner neglect
+
+Personal history (past history) of spouse or partner psychological abuse
+
+Other personal history of psychological trauma
+
+Personal history of self—harm
+
+Nonadherence to medical treatment
+
+Wandering associated with a mental disorder
+
+Lack of adequate food or safe drinking water
+
+Numerical Listing of DSM—S Diagnoses and Codes (ICD—Q-CM) 875 |CD-9-CM Disorder, condition, or problem
+
+V60.3
+
+V60.6
+
+V60.89
+
+V60.9
+
+V61.10
+
+V61.11
+
+V61.11
+
+V61.11
+
+V61.11
+
+V61.12
+
+V61.12
+
+V61.12
+
+V61.12
+
+V61.20
+
+V61.21
+
+V61.21
+
+V61.21
+
+V61.21
+
+V61.21
+
+V61.21
+
+V61.21
+
+V61.21
+
+V61.22
+
+V61.22
+
+V61.22
+
+V61.22
+
+V61.29
+
+V61.5
+
+V61.7
+
+V61.8
+
+V62.21
+
+Problem related to living alone
+
+Problem related to living in a residential institution
+
+Discord with neighbor, lodger, or landlord
+
+Disruption of family by separation or divorce
+
+Relationship distress with spouse or intimate partner
+
+Encounter for mental health services for victim of spouse or partner neglect
+
+Encounter for mental health services for victim of spouse or partner
+
+Encounter for mental health services for victim of spouse or partner violence,
+
+Encounter for mental health services for victim of spouse or partner violence,
+
+Encounter for mental health services for perpetrator of spouse or partner
+
+Encounter for mental health services for perpetrator of spouse or partner
+
+Encounter for mental health services for perpetrator of spouse or partner violence, Physical
+
+Encounter for mental health services for perpetrator of spouse or partner violence, Sexual
+
+Encounter for mental health services for victim of child abuse by parent
+
+Encounter for mental health services for victim of child neglect by parent
+
+Encounter for mental health services for victim of child psychological abuse by
+
+Encounter for mental health services for victim of child sexual abuse by parent
+
+Encounter for mental health services for victim of nonparental child abuse
+
+Encounter for mental health services for victim of nonparental child neglect
+
+Encounter for mental health services for victim of nonparental child
+
+EnCOunter for mental health services for victim of nonparental child sexual
+
+Encounter for mental health services for perpetrator of parental child abuse
+
+Encounter for mental health services for perpetrator of parental child neglect
+
+Encounter for mental health services for perpetrator of parental child
+
+Encounter for mental health services for perpetrator of parental child sexual
+
+Problems related to multiparity
+
+Problems related to unwanted pregnancy
+
+Problem related to current military deployment status
+
+Exposure to disaster, war, or other hostilities
+
+Numerical Listing of DSM-5 Diagnoses and Codes (ICD-Q-CM) lCD-9-CM Disorder, condition, or problem
+
+V62.22
+
+V62.3
+
+V62.4
+
+V62.4
+
+V62.4
+
+V62.5
+
+V62.5
+
+V62.5
+
+V62.5
+
+V62.82
+
+V62.83
+
+V62.83
+
+V62.83
+
+V62.83
+
+V62.83
+
+V62.89
+
+V62.89
+
+V62.89
+
+V62.89
+
+V62.89
+
+V62.89
+
+V62.89
+
+V62.9
+
+V62.9
+
+V63.8
+
+V65.40
+
+V65.49
+
+V65.49
+
+V69.9
+
+V71.01
+
+V71.02
+
+Personal history of military deployment
+
+Other problem related to employment
+
+Target of (perceived) adverse discrimination or persecution
+
+Problems related to other legal circumstances
+
+Problems related to release from prison
+
+Encounter for mental health services for perpetrator of nonparental child abuse
+
+Encounter for mental health services for perpetrator of nonparental child
+
+Encounter for mental health services for perpetrator of nonparental child
+
+Encounter for mental health services for perpetrator of nonparental child
+
+Encounter for mental health services for perpetrator of nonspousal adult abuse
+
+Discord with social service provider, including probation officer, case manager,
+
+Other problem related to psychosocial circumstances
+
+Phase of life problem
+
+Victim of crime
+
+Victim of terrorism or torture
+
+Unspecified problem related to social environment
+
+Unspecified problem related to unspecified psychosocial circumstances
+
+Unavailability or inaccessibility of other helping agencies
+
+Unavailability or inaccessibility of health care facilities
+
+Encounter for mental health services for victim of nonspousal adult abuse
+
+Problem related to lifestyle
+
+ICD-lO-CM codes are to be used for coding purposes in the United States starting
+
+October 1, 2014.
+ICD-10-CM Disorder, condition, or problem
+
+F0150 Probable major vascular neurocognitive disorder, Without behavioral disturbance
+
+F0151 Probable major vascular neurocognitive disorder, With behavioral disturbance
+
+F0280 Major neurocognitive disorder due to another medical condition, Without
+
+F02.80 Major neurocognitive disorder due to HIV infection, Without behavioral
+
+F02.80 Major neurocognitive disorder due to Huntington’s disease, Without
+
+F0280 Major neurocognitive disorder due to multiple etiologies, Without behavioral
+
+F0280 Major neurocognitive disorder probably due to Parkinson’s disease, Without
+
+F0280 Major neurocognitive disorder due to prion disease, Without behavioral
+
+F0280 Major neurocognitive disorder due to traumatic brain injury, Without behavioral disturbance (codefirst SO6.2X9S diffuse traumatic brain injury with loss of consciousness of unspecified duration, sequela)
+
+F0280 Probable major frontotemporal neurocognitive disorder, Without behavioral disturbance (codefirst 631.09 frontotemporal disease)
+
+F0280 Probable major neurocognitive disorder due to Alzheimer’s disease, Without behavioral disturbance (codefirst 630.9 Alzheimer’s disease)
+
+F0280 Probable major neurocognitive disorder with Lewy bodies, Without behavioral disturbance (codefirst 631.83 Lewy body disease)
+
+F02.81 Major neurocognitive disorder due to another medical condition, With
+
+F02.81 Major neurocognitive disorder due to HIV infection, With behavioral
+
+F02.81 Major neurocognitive disorder due to Huntington’s disease, With behavioral
+
+F02.81 Major neurocognitive disorder due to multiple etiologies, With behavioral
+
+Numerical Listing of DSM-5 Diagnoses and Codes (ICD-10-CM)
+
+ICD—10—CM Disorder, condition, or problem
+
+F02.81
+
+F02.81
+
+F02.81
+
+F02.81
+
+F02.81
+
+F02.81
+
+F10.10
+
+F10.121
+
+F10.129
+
+F10.159
+
+F10.180
+
+F10.181
+
+F10.182
+
+F10.221
+
+Major neurocognitive disorder probably due to Parkinson’s disease, With
+
+Major neurocognitive disorder due to prion disease, With behavioral
+
+Major neurocognitive disorder due to traumatic brain injury, With behavioral disturbance (codefirst $06.2X9S diffuse traumatic brain injury with loss of consciousness of unspecified duration, sequela)
+
+Probable major frontotemporal neurocognitive disorder, With behavioral disturbance (code first 631.09 frontotemporal disease)
+
+Probable major neurocognitive disorder due to Alzheimer’s disease, With behavioral disturbance (codefirst 630.9 Alzheimer’s disease)
+
+Probable major neurocognitive disorder with Lewy bodies, With behavioral disturbance (code first 631.83 Lewy body disease)
+
+Delirium due to another medical condition
+
+Delirium due to multiple etiologies
+
+Psychotic disorder due to another medical condition, With hallucinations
+
+Catatonia associated with another mental disorder (catatonia specifier)
+
+Catatonic disorder due to another medical condition
+
+Unspecified catatonia (codefirst R29.818 other symptoms involving nervous
+
+Psychotic disorder due to another medical condition, With delusions
+
+Depressive disorder due to another medical condition, With depressive features
+
+Depressive disorder due to another medical condition, With major
+
+Bipolar and related disorder due to another medical condition, With manic features
+
+Bipolar and related disorder due to another medical condition, With manic- or
+
+Bipolar and related disorder due to another medical condition, With mixed
+
+Depressive disorder due to another medical condition, With mixed features
+
+Anxiety disorder due to another medical condition
+
+Obsessive—compulsive and related disorder due to another medical condition
+
+Other specified mental disorder due to another medical condition
+
+Personality change due to another medical condition
+
+Unspecified mental disorder due to another medical condition
+
+Alcohol use disorder, Mild
+
+Alcohol intoxication delirium, With mild use disorder
+
+Alcohol intoxication, With mild use disorder
+
+Alcohol-induced bipolar and related disorder, With mild use disorder
+
+Alcohol-induced depressive disorder, With mild use disorder
+
+Alcohol-induced psychotic disorder, With mild use disorder
+
+Alcohol-induced anxiety disorder, With mild use disorder
+
+Alcohol-induced sexual dysfunction, With mild use disorder
+
+Alcohol-induced sleep disorder, With mild use disorder
+
+Alcohol use disorder, Moderate
+
+Alcohol use disorder, Severe
+
+Alcohol intoxication delirium, With moderate or severe use disorder
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-10—CM) 879 |CD—10-CM Disorder, condition, or problem
+
+F10.229
+
+F10.231
+
+F10.232
+
+F10.239
+
+F10.259
+
+F10.27
+
+F10.280
+
+F10.281
+
+F10.282
+
+F10.288
+
+F10.921
+
+F10.929
+
+F10.94
+
+F10.94
+
+F10.959
+
+F10.980
+
+F10.981
+
+F10.982
+
+F10.988
+
+F11.10
+
+F11.121
+
+F11.122
+
+F11.129
+
+F11.14
+
+F11.181
+
+F11.182
+
+F11.188
+
+F11.222
+
+F11.229
+
+F11.23
+
+Alcohol intoxication, With moderate or severe use disorder
+
+Alcohol withdrawal, With perceptual disturbances
+
+Alcohol withdrawal, Without perceptual disturbances
+
+Alcohol-induced bipolar and related disorder, With moderate or severe use
+
+Alcohol-induced depressive disorder, With moderate or severe use disorder
+
+Alcohol-induced psychotic disorder, With moderate or severe use disorder
+
+Alcohol—induced major neurocognitive disorder, Amnestic confabulatory type, With moderate or severe use disorder
+
+Alcohol-induced major neurocognitive disorder, Nonamnestic confabulatory type, With moderate or severe use disorder
+
+Alcohol-induced anxiety disorder, With moderate or severe use disorder
+
+Alcohol-induced sexual dysfunction, With moderate or severe use disorder
+
+Alcohol-induced sleep disorder, With moderate or severe use disorder
+
+Alcohol-induced mild neurocognitive disorder, With moderate or severe use
+
+Alcohol intoxication delirium, Without use disorder
+
+Alcohol intoxication, Without use disorder
+
+Alcohol-induced bipolar and related disorder, Without use disorder
+
+Alcohol-induced depressive disorder, Without use disorder
+
+Alcohol-induced psychotic disorder, Without use disorder
+
+Alcohol-induced major neurocognitive disorder, Amnestic confabulatory type, Without use disorder
+
+Alcohol-induced major neurocognitive disorder, Nonamnestic confabulatory type, Without use disorder
+
+Alcohol-induced anxiety disorder, Without use disorder
+
+Alcohol-induced sexual dysfunction, Without use disorder
+
+Alcohol-induced sleep disorder, Without use disorder
+
+Alcohol-induced mild neurocognitive disorder, Without use disorder
+
+Opioid use disorder, Mild
+
+Opioid intoxication delirium, With mild use disorder
+
+Opioid intoxication, With perceptual disturbances, With mild use disorder
+
+Opioid intoxication, Without perceptual disturbances, With mild use disorder
+
+Opioid-induced depressive disorder, With mild use disorder
+
+Opioid-induced sexual dysfunction, With mild use disorder
+
+Opioid-induced sleep disorder, With mild use disorder
+
+Opioid-induced anxiety disorder, With mild use disorder
+
+Opioid use disorder, Moderate
+
+Opioid use disorder, Severe
+
+Opioid intoxication delirium, With moderate or severe use disorder
+
+Opioid intoxication, With perceptual disturbances, With moderate or severe
+
+Opioid intoxication, Without perceptual disturbances, With moderate or
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-10-CM) lCD-10-CM Disorder, condition, or problem
+
+F11.281
+
+F11.282
+
+F11.288
+
+F11.921
+
+F11.921
+
+F11.922
+
+F11.929
+
+F11.94
+
+F11.981
+
+F11.982
+
+F11.988
+
+F12.121
+
+F12.122
+
+F12.129
+
+F12.159
+
+F12.180
+
+F12.188
+
+F12.221
+
+F12.222
+
+F12.229
+
+F12.259
+
+F12.280
+
+F12.288
+
+F12.288
+
+F12.921
+
+F12.922
+
+F12.929
+
+F12.959
+
+F12.980
+
+F12.988
+
+F13,121
+
+F13.129
+
+F13.14
+
+F13.14
+
+Opioid-induced depressive disorder, With moderate or severe use disorder
+
+Opioid-induced sexual dysfunction, With moderate or severe use disorder
+
+Opioid-induced sleep disorder, With moderate or severe use disorder
+
+Opioid-induced anxiety disorder, With moderate or severe use disorder
+
+Opioid intoxication delirium, Without use disorder
+
+Opioid intoxication, With perceptual disturbances, Without use disorder
+
+Opioid intoxication, Without perceptual disturbances, Without use disorder
+
+Opioid-induced depressive disorder, Without use disorder
+
+Opioid-induced sexual dysfunction, Without use disorder
+
+Opioid-induced sleep disorder, Without use disorder
+
+Opioid-induced anxiety disorder, Without use disorder
+
+Cannabis use disorder, Mild
+
+Cannabis intoxication delirium, With mild use disorder
+
+Cannabis intoxication, With perceptual disturbances, With mild use disorder
+
+Cannabis intoxication, Without perceptual disturbances, With mild use disorder
+
+Cannabis-induced psychotic disorder, With mild use disorder
+
+Cannabis-induced anxiety disorder, With mild use disorder
+
+Cannabis-induced sleep disorder, With mild use disorder
+
+Cannabis use disorder, Moderate
+
+Cannabis use disorder, Severe
+
+Cannabis intoxication delirium, With moderate or severe use disorder
+
+Cannabis intoxication, With perceptual disturbances, With moderate or severe
+
+Cannabis intoxication, Without perceptual disturbances, With moderate or
+
+Cannabis—induced psychotic disorder, With moderate or severe use disorder
+
+Cannabis-induced anxiety disorder, With moderate or severe use disorder
+
+Cannabis-induced sleep disorder, With moderate or severe use disorder
+
+Cannabis intoxication delirium, Without use disorder
+
+Cannabis intoxication, With perceptual disturbances, Without use disorder
+
+Cannabis intoxication, Without perceptual disturbances, Without use disorder
+
+Cannabis-induced psychotic disorder, Without use disorder
+
+Cannabis-induced anxiety disorder, Without use disorder
+
+Cannabis-induced sleep disorder, Without use disorder
+
+Sedative, hypnotic, or anxiolytic use disorder, Mild
+
+Sedative, hypnotic, or anxiolytic intoxication delirium, With mild use disorder
+
+Sedative, hypnotic, or anxiolytic intoxication, With mild use disorder
+
+Sedative, hypnotic-, or anxiolytic-induced bipolar and related disorder, With
+
+Sedative—, hypnotic-, or anxiolytic-induced depressive disorder, With mild use
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-10-CM) 881 lCD-10-CM Disorder, condition, or problem
+
+F13.159
+
+F13.180
+
+F13.181
+
+F13.182
+
+F13.221
+
+F13.229
+
+F13.231
+
+F13.232
+
+F13.239
+
+F13.259
+
+F13.27
+
+F13.280
+
+F13.281
+
+F13.282
+
+F13.288
+
+F13.921
+
+F13.921
+
+F13.929
+
+F13.959
+
+F13.97
+
+F13.980
+
+F13.981
+
+F13.982
+
+F13.988
+
+Sedative-, hypnotic-, or anxiolytic-induced psychotic disorder, With mild use
+
+Sedative, hypnotic-, or anxiolytic-induced anxiety disorder, With mild use
+
+Sedative-, hypnotic-, or anxiolytic-induced sexual dysfunction, With mild use
+
+Sedative, hypnotic-, or anxiolytic-induced sleep disorder, With mild use disorder
+
+Sedative, hypnotic, or anxiolytic use disorder, Moderate
+
+Sedative, hypnotic, or anxiolytic use disorder, Severe
+
+Sedative, hypnotic, or anxiolytic intoxication delirium, With moderate or
+
+Sedative, hypnotic, or anxiolytic intoxication, With moderate or severe use disorder
+
+Sedative, hypnotic, or anxiolytic withdrawal delirium
+
+Sedative, hypnotic, or anxiolytic withdrawal, With perceptual disturbances
+
+Sedative, hypnotic, or anxiolytic withdrawal, Without perceptual disturbances
+
+Sedative-, hypnotic-, or anxiolytic-induced bipolar and related disorder, With
+
+Sedative-, hypnotic-, or anxiolytic-induced depressive disorder, With
+
+Sedative-, hypnotic-, or anxiolytic-induced psychotic disorder, With moderate
+
+Sedative-, hypnotic-, or anxiolytic-induced major neurocognitive disorder,
+
+Sedative-, hypnotic—, or anxiolytic-induced anxiety disorder, With moderate or
+
+Sedative-, hypnotic-, or anxiolytic-induced sexual dysfunction, With moderate
+
+Sedative-, hypnotic-, or anxiolytic-induced sleep disorder, With moderate or
+
+Sedative-, hypnotic-, or anxiolytic-induced mild neurocognitive disorder,
+
+Sedative-, hypnotic-, or anxiolytic-induced delirium
+
+Sedative, hypnotic, or anxiolytic intoxication delirium, Without use disorder
+
+Sedative, hypnotic, or anxiolytic intoxication, Without use disorder
+
+Sedative, hypnotic—, or anxiolytic-induced bipolar and related disorder,
+
+Sedative-, hypnotic-, or anxiolytic-induced depressive disorder, Without use
+
+Sedative-, hypnotic-, or anxiolytic-induced psychotic disorder, Without use
+
+Sedative, hypnotic-, or anxiolytic-induced major neurocognitive disorder,
+
+Sedative—, hypnotic-, or anxiolytic-induced anxiety disorder, Without use disorder
+
+Sedative-, hypnotic-, or anxiolytic-induced sexual dysfunction, Without use
+
+Sedative, hypnotic-, or anxiolytic-induced sleep disorder, Without use disorder
+
+Sedative, hypnotic-, or anxiolytic-induced mild neurocognitive disorder,
+
+Numerical Listing of DSM-5 Diagnoses and Codes (ICD-10-CM)
+
+ICD-10-CM Disorder, condition, or problem
+
+F14.10
+
+F14.121
+
+F14.122
+
+F14.129
+
+F14.14
+
+F14.14
+
+F14.159
+
+F14.180
+
+F14.181
+
+F14.182
+
+F14.188
+
+F14.221
+
+F14.222
+
+F14.229
+
+F14.259
+
+F14.280
+
+F14.281
+
+F14.282
+
+F14.288
+
+F14.921
+
+F14.922
+
+F14.929
+
+F14.959
+
+F14.980
+
+F14.981
+
+F14.982
+
+F14.988
+
+F14.99
+
+F15.10
+
+F15.10
+
+F15.121
+
+F15.122
+
+Unspecified sedative-, hypnotic-, or anxiolytic-related disorder
+
+Cocaine use disorder, Mild
+
+Cocaine intoxication delirium, With mild use disorder
+
+Cocaine intoxication, With perceptual disturbances, With mild use disorder
+
+Cocaine intoxication, Without perceptual disturbances, With mild use disorder
+
+Cocaine-induced bipolar and related disorder, With mild use disorder
+
+Cocaine-induced depressive disorder, With mild use disorder
+
+Cocaine-induced psychotic disorder, With mild use disorder
+
+Cocaine-induced anxiety disorder, With mild use disorder
+
+Cocaine-induced sexual dysfunction, With mild use disorder
+
+Cocaine-induced sleep disorder, With mild use disorder
+
+Cocaine-induced obsessive-compulsive and related disorder, With mild use
+
+Cocaine use disorder, Moderate
+
+Cocaine use disorder, Severe
+
+Cocaine intoxication delirium, With moderate or severe use disorder
+
+Cocaine intoxication, With perceptual disturbances, With moderate or severe
+
+Cocaine intoxication, Without perceptual disturbances, With moderate or
+
+Cocaine-induced bipolar and related disorder, With moderate or severe use
+
+Cocaine-induced depressive disorder, With moderate or severe use disorder
+
+Cocaine-induced psychotic disorder, With moderate or severe use disorder
+
+Cocaine-induced anxiety disorder, With moderate or severe use disorder
+
+Cocaine-induced sexual dysfunction, With moderate or severe use disorder
+
+Cocaine-induced sleep disorder, With moderate or severe use disorder
+
+Cocaine-induced obsessive—compulsive and related disorder, With moderate
+
+Cocaine intoxication delirium, Without use disorder
+
+Cocaine intoxication, With perceptual disturbances, Without use disorder
+
+Cocaine intoxication, Without perceptual disturbances, Without use disorder
+
+Cocaine-induced bipolar and related disorder, Without use disorder
+
+Cocaine-induced depressive disorder, Without use disorder
+
+Cocaine-induced psychotic disorder, Without use disorder
+
+Cocaine-induced anxiety disorder, Without use disorder
+
+Cocaine-induced sexual dysfunction, Without use disorder
+
+Cocaine-induced sleep disorder, Without use disorder
+
+Cocaine-induced obsessive—compulsive and related disorder, Without use disorder
+
+Unspecified stimulant-related disorder, Unspecified Cocaine-related disorder
+
+Amphetamine-type substance use disorder, Mild
+
+Other or unspecified stimulant use disorder, Mild
+
+Amphetamine (or other stimulant) intoxication delirium, With mild use disorder
+
+Amphetamine or other stimulant intoxication, With perceptual disturbances,
+
+Numerical Listing of DSM-5 Diagnoses and Codes (ICD-10-CM) 883
+
+ICD-10—CM Disorder, condition, or problem
+
+F15.129
+
+F15.14
+
+F15.14
+
+F15.159
+
+F15.180
+
+F15.180
+
+F15.181
+
+F15.182
+
+F15.182
+
+F15.188
+
+F15.221
+
+F15.222
+
+F15.229
+
+F15.259
+
+F15.280
+
+F15.280
+
+F15.281
+
+F15.282
+
+F15.282
+
+F15.288
+
+F15.921
+
+F15.921
+
+F15.922
+
+Amphetamine or other stimulant intoxication, Without perceptual disturbances, With mild use disorder
+
+Amphetamine (or other stimulant)—induced bipolar and related disorder,
+
+Amphetamine (or other stimulant)—induced depressive disorder, With mild
+
+Amphetamine (or other stimulant)—induced psychotic disorder, With mild use
+
+Amphetamine (or other stimulant)—induced anxiety disorder, With mild use
+
+Caffeine-induced anxiety disorder, With mild use disorder
+
+Amphetamine (or other stimulant)—induced sexual dysfunction, With mild
+
+Amphetamine (or other sfimulant)—induced sleep disorder, With mild use disorder
+
+Caffeine-induced sleep disorder, With mild use disorder disorder, With mild use disorder
+
+Amphetamine-type substance use disorder, Moderate
+
+Amphetamine-type substance use disorder, Severe
+
+Other or unspecified stimulant use disorder, Moderate
+
+Other or unspecified stimulant use disorder, Severe
+
+Amphetamine (or other stimulant) intoxication delirium, With moderate or
+
+Amphetamine or other stimulant intoxication, With perceptual disturbances,
+
+Amphetamine or other stimulant intoxication, Without perceptual disturbances, With moderate or severe use disorder
+
+Amphetamine (or other stimulant)—induced bipolar and related disorder,
+
+Amphetamine (or other stimulant)—induced depressive disorder, With
+
+Amphetamine (or other stimulant)—induced psychotic disorder, With
+
+Amphetamine (or other stimulant)—induced anxiety disorder, With moderate
+
+Caffeine-induced anxiety disorder, With moderate or severe use disorder
+
+Amphetamine (or other stimulant)—induced sexual dysfunction, With
+
+Amphetamine (or other stimulant)—induced sleep disorder, With moderate or
+
+Caffeine-induced sleep disorder, With moderate or severe use disorder disorder, With moderate or severe use disorder
+
+Amphetamine (or other stimulant) intoxication delirium, Without use disorder
+
+Amphetamine or other stimulant intoxication, With perceptual disturbances,
+
+Numerical Listing of DSM-5 Diagnoses and Codes (ICD-10-CM) lCD-10-CM Disorder, condition, or problem
+
+F15.929
+
+F15.929
+
+F15.94
+
+F15.94
+
+F15.959
+
+F15.980
+
+F15.980
+
+F15.981
+
+F15.982
+
+F15.982
+
+F15.988
+
+F16.10
+
+F16.10
+
+F16.121
+
+F16.121
+
+F16.129
+
+F16.129
+
+F16.14
+
+F16.14
+
+F16.14
+
+F16.14
+
+F16.159
+
+F16.159
+
+F16.180
+
+F16.180
+
+F16.221
+
+F16.221
+
+F16.229
+
+F16.229
+
+Amphetamine or other stimulant intoxication, Without perceptual disturbances, Without use disorder
+
+Amphetamine (or other stimulant)—induced bipolar and related disorder,
+
+Amphetamine (or other stimulant)—induced depressive disorder, Without use
+
+Amphetamine (or other stimulant)—induced psychotic disorder, Without use
+
+Amphetamine (or other stimulant)—induced anxiety disorder, Without use
+
+Caffeine-induced anxiety disorder, Without use disorder
+
+Amphetamine (or other stimulant)—induced sexual dysfunction, Without use
+
+Amphetamine (or other stimulant)—induced sleep disorder, Without use disorder
+
+Caffeine-induced sleep disorder, Without use disorder disorder, Without use disorder
+
+Other hallucinogen use disorder, Mild
+
+Phencyclidine use disorder, Mild
+
+Other hallucinogen intoxication delirium, With mild use disorder
+
+Phencyclidine intoxication delirium, With mild use disorder
+
+Other hallucinogen intoxication, With mild use disorder
+
+Phencyclidine intoxication, With mild use disorder
+
+Other hallucinogen—induced bipolar and related disorder, With mild use disorder
+
+Other hallucinogen—induced depressive disorder, With mild use disorder
+
+Phencyclidine-induced bipolar and related disorder, With mild use disorder
+
+Phencyclidine-induced depressive disorder, With mild use disorder
+
+Other hallucinogen—induced psychotic disorder, With mild use disorder
+
+Phencyclidine-induced psychotic disorder, With mild use disorder
+
+Other hallucinogen—induced anxiety disorder, With mild use disorder
+
+Phencyclidine-induced anxiety disorder, With mild use disorder
+
+Other hallucinogen use disorder, Moderate
+
+Other hallucinogen use disorder, Severe
+
+Phencyclidine use disorder, Moderate
+
+Phencyclidine use disorder, Severe
+
+Other hallucinogen intoxication delirium, With moderate or severe use disorder
+
+Phencyclidine intoxication delirium, With moderate or severe use disorder
+
+Other hallucinogen intoxication, With moderate or severe use disorder
+
+Phencyclidine intoxication, With moderate or severe use disorder
+
+Other hallucinogen—induced bipolar and related disorder, With moderate or
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-10-CM) 885 |CD-10-CM Disorder, condition, or problem
+
+F16.259
+
+F16.259
+
+F16.280
+
+F16.280
+
+F16.921
+
+F16.921
+
+F16.929
+
+F16.929
+
+F16.959
+
+F16.959
+
+F16.980
+
+F16.980
+
+F16.983
+
+F17.200
+
+F17.200
+
+F17.203
+
+F17.208
+
+F17.209
+
+F18.10
+
+F18.121
+
+F18.129
+
+F18.14
+
+F18.159
+
+F18.180
+
+F18.188
+
+F18.221
+
+F18.229
+
+F18.24
+
+F18.259
+
+Other hallucinogen—induced depressive disorder, With moderate or severe
+
+Phencyclidine-induced bipolar and related disorder, With moderate or severe
+
+Phencyclidirie-induced depressive disorder, With moderate or severe use disorder
+
+Other hallucinogen—induced psychotic disorder, With moderate or severe use
+
+Phencyclidine-induced psychotic disorder, With moderate or severe use disorder
+
+Other hallucinogen—induced anxiety disorder, With moderate or severe use
+
+Phencyclidine-induced anxiety disorder, With moderate or severe use disorder
+
+Other hallucinogen intoxication delirium, Without use disorder
+
+Phencyclidine intoxication delirium, Without use disorder
+
+Other hallucinogen intoxication, Without use disorder
+
+Phencyclidine intoxication, Without use disorder
+
+Other hallucinogen—induced bipolar and related disorder, Without use disorder
+
+Other hallucinogen—induced depressive disorder, Without use disorder
+
+Phencyclidine-induced bipolar and related disorder, Without use disorder
+
+Phencyclidine-induced depressive disorder, Without use disorder
+
+Other hallucinogen—induced psychotic disorder, Without use disorder
+
+Phencyclidine-induced psychotic disorder, Without use disorder
+
+Other hallucinogen—induced anxiety disorder, Without use disorder
+
+Phencyclidine-induced anxiety disorder, Without use disorder
+
+Tobacco use disorder, Moderate
+
+Tobacco use disorder, Severe
+
+Tobacco-induced sleep disorder, With moderate or severe use disorder
+
+Inhalant use disorder, Mild
+
+Inhalant intoxication delirium, With mild use disorder
+
+Inhalant intoxication, With mild use disorder
+
+Inhalant—induced depressive disorder, With mild use disorder
+
+Inhalant-induced psychotic disorder, With mild use disorder
+
+Inhalant-induced major neurocognitive disorder, With mild use disorder
+
+Inhalant-induced anxiety disorder, With mild use disorder
+
+Inhalant-induced mild neurocognitive disorder, With mild use disorder
+
+Inhalant use disorder, Moderate
+
+Inhalant use disorder, Severe
+
+Inhalant intoxication delirium, With moderate or severe use disorder
+
+Inhalant intoxication, With moderate or severe use disorder
+
+Inhalant-induced depressive disorder, With moderate or severe use disorder
+
+Inhalant-induced psychotic disorder, With moderate or severe use disorder
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-10-CM)
+
+ICD-10-CM Disorder, condition, or problem
+
+F18.27
+
+F18.280
+
+F18.288
+
+F18.921
+
+F18.929
+
+F18.959
+
+F18.97
+
+F18.980
+
+F18.988
+
+F19.121
+
+F19.129
+
+F19.159
+
+F19.17
+
+F19.180
+
+F19.181
+
+F19.182
+
+F19.188
+
+F19.188
+
+F19.229
+
+F19.231
+
+F19.239
+
+F19.259
+
+F19.27
+
+Inhalant-induced major neurocognitive disorder, With moderate or severe use
+
+Inhalant-induced anxiety disorder, With moderate or severe use disorder
+
+Inhalant-induced mild neurocognitive disorder, With moderate or severe use
+
+Inhalant intoxication delirium, Without use disorder
+
+Inhalant intoxication, Without use disorder
+
+Inhalant-induced depressive disorder, Without use disorder
+
+Inhalant-induced psychotic disorder, Without use disorder
+
+Inhalant-induced major neurocognitive disorder, Without use disorder
+
+Inhalant—induced anxiety disorder, Without use disorder
+
+Inhalant-induced mild neurocognitive disorder, Without use disorder
+
+Other (or unknown) substance use disorder, Mild
+
+Other (or unknown) substance intoxication delirium, With mild use disorder
+
+Other (or unknown) substance intoxication, With mild use disorder
+
+Other (or unknown) substanc&induced bipolar and related disorder, With
+
+Other (or unknown) substance—induced depressive disorder, With mild use
+
+Other (or unknown) substance—induced psychotic disorder, With mild use
+
+Other (or unknown) substance—induced major neurocognitive disorder, With
+
+Other (or unknown) substance—induced anxiety disorder, With mild use disorder
+
+Other (or unknown) substance—induced sexual dysfunction, With mild use
+
+Other (or unknown) substance—induced sleep disorder, With mild use disorder
+
+Other (or unknown) substance—induced mild neurocognitive disorder, With disorder, With mild use disorder
+
+Other (or unknown) substance use disorder, Moderate
+
+Other (or unknown) substance use disorder, Severe
+
+Other (or unknown) substance intoxication delirium, With moderate or severe
+
+Other (or unknown) substance intoxication, With moderate or severe use disorder
+
+Other (or unknown) substance—induced bipolar and related disorder, With
+
+Other (or unknown) substance—induced depressive disorder, With moderate
+
+Other (or unknown) substance—induced psychotic disorder, With moderate or
+
+Other (or unknown) substance—induced major neurocognitive disorder, With
+
+Numerical Listing of DSM-5 Diagnoses and Codes (ICD-10-CM) 887 |CD-10-CM Disorder, condition, or problem
+
+F19.280
+
+F19.281
+
+F19.282
+
+F19.288
+
+F19.288
+
+F19.921
+
+F19.921
+
+F19.929
+
+F19.959
+
+F19.97
+
+F19.980
+
+F19.981
+
+F19.982
+
+F19.988
+
+F19.988
+
+F25.1
+
+F31.0
+
+F31.11
+
+F31.12
+
+F31.13
+
+F31.4
+
+Othet (or unknown) substance—induced anxiety disorder, With moderate or
+
+Other (or unknown) substance—induced sexual dysfunction, With moderate or
+
+Other (or unknown) substancehinduced sleep disorder, With moderate or
+
+Other (or unknown) substance—induced mild neurocognitive disorder, With disorder, With moderate or severe use disorder
+
+Other (or unknown) substance intoxication delirium, Without use disorder
+
+Other (or unknown) substance intoxication, Without use disorder
+
+Other (or unknown) substance—induced bipolar and related disorder, Without
+
+Other (or unknown) substance—induced depressive disorder, Without use disorder
+
+Other (or unknown) substance—induced psychotic disorder, Without use disorder
+
+Other (or unknown) substance—induced major neurocognitive disorder,
+
+Other (or unknown) substance—induced anxiety disorder, Without use disorder
+
+Other (or unknown) substance—induced sexual dysfunction, Without use disorder
+
+Other (or unknown) substance—induced sleep disorder, Without use disorder
+
+Other (or unknown) substance—induced mild neurocognitive disorder, disorder, Without use disorder
+
+Schizoaffective disorder, Bipolar type
+
+Schizoaffective disorder, Depressive type
+
+Bipolar I disorder, Current or most recent episode hypomanic
+
+Bipolar I disorder, Current or most recent episode manic, Mild
+
+Bipolar I disorder, Current or most recent episode manic, Moderate
+
+Bipolar I disorder, Current or most recent episode manic, Severe
+
+Bipolar I disorder, Current or most recent episode manic, With psychotic features
+
+Bipolar I disorder, Current or most recent episode depressed, Mild
+
+Bipolar I disorder, Current or most recent episode depressed, Moderate
+
+Bipolar I disorder, Current or most recent episode depressed, Severe
+
+Bipolar I disorder, Current or most recent episode depressed, With psychotic
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-10-CM)
+
+ICD-10-CM Disorder, condition, or problem
+
+F31.74
+
+F31.74
+
+F40.218
+
+F40.228
+
+F40.230
+
+F40.231
+
+F40.232
+
+F40.233
+
+F40.248
+
+F40.298
+
+F41.0
+
+F41.1
+
+Bipolar I disorder, Current or most recent episode hypomanic, In partial remission
+
+Bipolar I disorder, Current or most recent episode manic, In partial remission
+
+Bipolar I disorder, Current or most recent episode hypomanic, In full remission
+
+Bipolar I disorder, Current or most recent episode manic, In full remission
+
+Bipolar I disorder, Current or most recent episode depressed, In partial remission
+
+Bipolar I disorder, Current or most recent episode depressed, In full remission
+
+Bipolar I disorder, Current or most recent episode depressed, Unspecified
+
+Bipolar I disorder, Current or most recent episode hypomanic, Unspecified
+
+Bipolar I disorder, Current or most recent episode manic, Unspecified
+
+Bipolar I disorder, Current or most recent episode unspecified
+
+Major depressive disorder, Single episode, Mild
+
+Major depressive disorder, Single episode, Moderate
+
+Major depressive disorder, Single episode, Severe
+
+Major depressive disorder, Single episode, With psychotic features
+
+Major depressive disorder, Single episode, In partial remission
+
+Major depressive disorder, Single episode, In full remission
+
+Major depressive disorder, Single episode, Unspecifed
+
+Major depressive disorder, Recurrent episode, Mild
+
+Major depressive disorder, Recurrent episode, Moderate
+
+Major depressive disorder, Recurrent episode, Severe
+
+Major depressive disorder, Recurrent episode, With psychotic features
+
+Major depressive disorder, Recurrent episode, In partial remission
+
+Major depressive disorder, Recurrent episode, In full remission
+
+Major depressive disorder, Recurrent episode, Unspecified
+
+Specific phobia, Animal
+
+Specific phobia, Natural environment
+
+Specific phobia, Fear of blood
+
+Specific phobia, Fear of injections and transfusions
+
+Specific phobia, Fear of other medical care
+
+Specific phobia, Fear of injury
+
+Specific phobia, Situational
+
+Specific phobia, Other
+
+Numerical Listing of DSM-5 Diagnoses and Codes (ICD-10-CM) 889
+
+ICD-10-CM Disorder, condition, or problem
+
+F41 .9
+
+F44.1
+
+F44.4
+
+F44.4
+
+F44.4
+
+F44.4
+
+F44.7
+
+Adjustment disorders, Unspecified
+
+Adjustment disorders, With depressed mood
+
+Adjustment disorders, With anxiety
+
+Adjustment disorders, With mixed anxiety and depressed mood
+
+Adjustment disorders, With disturbance of conduct
+
+Adjustment disorders, With mixed disturbance of emotions and conduct
+
+Dissociative amnesia, With dissociative fugue
+
+Conversion disorder (functional neurological symptom disorder), With
+
+Conversion disorder (functional neurological symptom disorder), With
+
+Conversion disorder (functional neurological symptom disorder), With
+
+Conversion disorder (functional neurological symptom disorder), With
+
+Conversion disorder (functional neurological symptom disorder), With
+
+Conversion disorder (functional neurological symptom disorder), With
+
+Conversion disorder (functional neurological symptom disorder), With
+
+Conversion disorder (functional neurological symptom disorder), With mixed
+
+Anorexia nervosa, Restricting type
+
+Anorexia nervosa, Binge-eating/purging type
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-10-CM)
+
+ICD-10-CM Disorder, condition, or problem
+
+F52.4
+
+F63.1
+
+F64.1
+
+F65.1
+
+Pica, in adults
+
+Non—rapid eye movement sleep arousal disorders, Sleepwalking type
+
+Non—rapid eye movement sleep arousal disorders, Sleep terror type
+
+Numerical Listing of DSM-5 Diagnoses and Codes (ICD-10-CM) 891 |CD-10-CM Disorder, condition, or problem
+
+F90.1
+
+F91.1
+
+F91.3
+
+F94.1
+
+Intellectual disability (intellectual developmental disorder), Mild
+
+Intellectual disability (intellectual developmental disorder), Moderate
+
+Intellectual disability (intellectual developmental disorder), Severe
+
+Intellectual disability (intellectual developmental disorder), Profound
+
+Specific learning disorder, With impairment in reading
+
+Specific learning disorder, With impairment in mathematics
+
+Specific learning disorder, With impairment in written expression
+
+Attention-deficit/hyperactivity disorder, Predominantly inattentive presentation
+
+Attention-deficit/hyperactivity disorder, Predominantly hyperactive/
+
+Attention-deficit/hyperactivity disorder, Combined presentation
+
+Conduct disorder, Childhood-onset type
+
+Conduct disorder, Adolescent-onset type
+
+Other specified disruptive, impulse-control, and conduct disorder
+
+Conduct disorder, Unspecified onset
+
+Unspecified disruptive, impulse-control, and conduct disorder
+
+Numerical Listing of DSM-S Diagnoses and Codes (|CD-10-CM)
+
+ICD-10-CM Disorder, condition, or problem 621.0 621.11 621.19 624.01 624.02 624.09 625.1 625.71 625.71 625.79 625.81 631.84 631.84 631.84 631.84 631.84 631.84 631.84 631.84 631.84 631.84 631.84 631.9 631.9 631.9 631.9 631.9 647.00 647.00 647.09 647.10 647.10 647.19 647.20 647.21 647.22 647.23 647.24 647.26 647.31
+
+Pica, in children
+
+Mild neurocognitive disorder due to Alzheimer’s disease
+
+Mild neurocognitive disorder due to another medical condition
+
+Mild neurocognitive disorder due to HIV infection
+
+Mild neurocognitive disorder due to Huntington’s disease
+
+Mild neurocognitive disorder with Lewy bodies
+
+Mild neurocognitive disorder due to multiple etiologies
+
+Mild neurocognitive disorder due to Parkinson’s disease
+
+Mild neurocognitive disorder due to prion disease
+
+Mild neurocognitive disorder due to traumatic brain injury
+
+Major neurocognitive disorder possibly due to Parkinson’s disease
+
+Possible major neurocognitive disorder due to Alzheimer’s disease
+
+Possible major neurocognitive disorder with Lewy bodies
+
+Circadian rhythm sleep—wake disorders, Unspecified type
+
+Circadian rhythm sleep-wake disorders, Delayed sleep phase type
+
+Circadian rhythm sleep-wake disorders, Advanced sleep phase type
+
+Circadian rhythm sleep-wake disorders, Irregular sleep-wake type
+
+Circadian rhythm sleep-wake disorders, Non-24-hour sleep-wake type
+
+Circadian rhythm sleep-wake disorders, Shift work type
+
+Central sleep apnea, Idiopathic central sleep apnea
+
+Numerical Listing of DSM-5 Diagnoses and Codes (|CD-10-CM) 893 lCD-10-CM Disorder.

@@ -1,0 +1,1172 @@
+ Remove the eyepiece (or use a centering telescope or a phase telescope accessory if available) and observe the exit pupil of the objective.
+You will see an illuminated cir-cular field that has a radius directly proportional to the numeric aperture of the objective.
+(Courtesy of Carl Zeiss, Inc., Thornwood, NY.) eyepiece final image exit pupil (eyepoint) real interme-diate image exit pupil of objective specimen condenser diaphragm field diaphragm light source focusing control light source tube objective auxiliary condenser lens stage condenser diaphragm condenser stage control field diaphragm KÖHLER ILLUMINATION THROUGH THE MICROSCOPE IMAGING BEAM PATH ILLUMINATING BEAM PATH the ﬂuorescence in situ hybridization (FISH) procedure, is extensively used in the clinic for genetic testing.
+For example, a probe hybridized to metaphase chromosomes can be used to identify the chromosomal position of a gene.
+The FISH procedure is used to simultaneously examine chromosomes, gene expression, and the distribution of gene products such as pathologic or abnormal proteins.
+Many specific ﬂuorescent probes are now commercially available and are used clinically in screening procedures for cervical cancer or for the detection of HIV-infected cells.
+A microscope, whether simple (one lens) or compound (multiple lenses), is an instrument that magnifies an image and allows visualization of greater detail than is possible with the unaided eye.
+The simplest microscope is a magnifying glass or a pair of reading glasses.
+TABLE Eye Versus Instrument Resolution1.3 Distance Between Resolvable Points Human eye 0.2 mm Bright-field microscope 0.2 m SEM 2.5 nm TEM Theoretical 0.05 nm Tissue section 1.0 nm Atomic force microscopy 50.0 pm
+
+The resolving power of the human eye—that is, the distance by which two objects must be separated to be seen as two objects (0.2 mm)—is determined by the spacing of the photoreceptor cells in the retina.
+The role of a microscope is to magnify an image to a level at which the retina can resolve the information that would otherwise be below its limit of resolution.
+Table 1.3 compares the resolution of the eye with that of various instruments.
+Resolving power is the ability of a microscope lens or optical system to produce separate images of closely positioned objects.
+Resolution depends not only on the optical system but also on the wavelength of the light source and other factors such as specimen thickness, quality of fixation, and staining intensity.
+With light of wavelength 540 nm (see Table 1.1), a green-filtered light to which the eye is extremely sensitive, and with appropriate objective and condenser lenses, the greatest attainable resolving power of a bright-field microscope would be about 0.2 m (see Folder 1.4, page 12 for method of calculation).
+This is the theoretical resolution and, as mentioned, depends on all conditions being optimal.
+The ocular or eyepiece lens magnifies the image produced by the objective lens, but it cannot increase resolution.
+1.9) essentially consists of:  a light source for illumination of the specimen (e.g., a substage lamp), a condenser lens to focus the beam of light at the level of the specimen, a stage on which the slide or other specimen is placed, an objective lens to gather the light that has passed through the specimen, and an ocular lens (or a pair of ocular lenses in the more commonly used binocular microscopes) through which the image formed by the objective lens may be examined directly.
+image in electron eye detector with CCD camera defective blade) can produce artifacts in the final preparation.
+It is important for students to recognize that not every slide in their slide collection is perfect and that they should be familiar with the most common artifacts found on their slides.
+The light reflected off the dust particles reaches the retina of the eye, thus making the particles visible.
+The resolution of the dark-field microscope cannot be better than that of the bright-field microscope, using, as it does, the same wavelength source.
+Smaller individual particles can be detected in dark-field images, however, because of the enhanced contrast that is created.
+A second set of filters inserted between the specimen and the objective allows only the narrow band of wavelength of the fluorescence to reach the eye or to reach a photographic emulsion or other analytic processor.
+The confocal scanning microscope combines components of a light optical microscope with a scanning system to dissect a specimen optically.
+The confocal scanning microscope allows visualization of a biologic specimen in three dimensions.
+The two lenses in the confocal microscope (objective and phototube lens) are perfectly aligned to focus light from the focal point of one lens to the focal point of the other lens.
+The major difference between a conventional and a confocal microscope is the addition of a detector aperture (pinhole) that is conjugate with the focal point of the lens; therefore, it is confocal.
+This precisely positioned pinhole allows only “in-focus” light to pass into a photomultiplier (detector) device, whereas the “out-of-focus” light is blocked from entering the detector (Fig.
+1.11).
+This system
+
+FIGURE 1.11 • Diagram of the in-focus and out-of-focus emitted light in the confocal microscope.
+a.
+This diagram shows the path of the laser beam and emitted light when the imaging structure is directly at the focus of the lens.
+The screen with a pinhole at the other side of the optical system of the confocal microscope allows the light from the structure in focus to pass through the pinhole.
+The light is then translated into an image by computer software.
+Because the focal point of the objective lens of the microscope forms a sharp image at the level at which the pinhole is located, these two points are referred to as confocal points.
+b.
+This diagram shows the path of the laser beam and the emitted light, which is out of focus in relation to the pinhole.
+Thus, the light from the specimen that gets blocked by the pinhole is never detected.
+FIGURE 1.12 • Structure of the confocal microscope and diagram of the beam path.
+The light source for the confocal microscope comes from a laser.
+The laser beam (red line) travels to the tissue sample via a dichroic beam splitter and then to two movable scanning mirrors; these mirrors scan the laser beam across the sample in both x and y directions.
+Finally, the laser beam enters the fluorescence microscope and travels through its optical system to illuminate an examined tissue sample.
+The emitted light by the illuminated tissue sample (blue line) travels back through the optical system of the microscope, through both scanning mirrors, passes through the beam splitter, and is focused onto the pinhole.
+The light that passes through the pinhole is received and registered by the detector attached to a computer that builds the image one pixel at a time.
+has the capability to obtain exceptional resolution (0.2 to 0.5 m) and clarity from a thin section of a biologic sample simply by rejecting out-of-focus light.
+The confocal microscope uses an illuminating laser light system that is strongly convergent and therefore produces a high-intensity excitation light in the form of a shallow scanning spot.
+A mirror system is used to move the laser beam across the specimen, illuminating a single spot at a time (Fig.
+1.12).
+Many single spots in the same focal plane are scanned, and a computer software program reconstructs the image from the data recorded during scanning.
+In this aspect, confocal microscopy resembles the imaging process in a computed axial tomography (CAT) scan.
+Furthermore, by using only the narrow depth of the in-focus image, it is possible to create multiple images at varying depths within the specimen.
+Thus, one can literally dissect layer by layer through the thickness of the specimen.
+It is also possible to use the computer to make three-dimensional reconstructions of a series of these images.
+Because each individual image located at a specific depth within the specimen is extremely sharp, the resulting assembled three-dimensional image is equally sharp.
+Moreover, once the computer has assembled each sectioned image, the reconstructed three-dimensional image can be rotated and viewed from any orientation desired (see Fig.
+1.4).
+The ultraviolet microscope uses quartz lenses with an ultraviolet light source.
+The image in the ultraviolet (UV) microscope depends on the absorption of UV light by molecules in the specimen.
+The UV source has a wavelength of approximately 200 nm.
+Thus, the UV microscope may achieve a resolution of 0.1 m.
+In principle, UV microscopy resembles the workings of a spectrophotometer; the results are usually recorded photographically.
+The specimen cannot be inspected directly through an ocular because the UV light is not visible and is injurious to the eye.
+The method is useful in detecting nucleic acids, specifically the purine and pyrimidine bases of the nucleotides.
+It is also useful for detecting proteins that contain certain amino acids.
+Using specific illuminating wavelengths, UV spectrophotometric measurements are commonly made through the UV microscope to determine quantitatively the amount of DNA and RNA in individual cells.
+As described in the Folder 1.2 on page 7, Feulgen microspectrophoto metry is used clinically to evaluate the degree of ploidy (multiples of normal DNA quantity) in sections of tumors.
+The polarizing microscope uses the fact that highly ordered molecules or arrays of molecules can rotate the angle of the plane of polarized light.
+The polarizing microscope is a simple modification of the light microscope in which a polarizing filter (the polarizer) is located between the light source and the specimen, and a second polarizer (the analyzer) is located between the objective lens and the viewer.
+Both the polarizer and the analyzer can be rotated; the difference between their angles of rotation is used to determine the degree by which a structure affects the beam of polarized light.
+The ability of a crystal or paracrystalline array to rotate the plane of polarized light is called birefringence (double refraction).
+The frst LSD was described in 1881 by British ophthalmologist Warren Tay, who reported symp-toms of retinal abnormalities in a 12-month-old infant with severe neuromuscular symptoms.
+In 1896, U.S.
+neurologist Bernard Sachs described a patient with similar eye symp-toms found earlier by Tay.
+This disease is now known as Tay-Sachs disease.
+Some proteins, such as those of the plectin family, possess binding sites for actin filaments,
+
+TABLE Classes of Intermediate Filaments Their Location and Associated Diseases 2.3 Molecular Weight Examples of Type of Protein (kDa) Where Found Associated Diseases Class 1 and 2: Keratins Acid cytokeratins 40–64 All epithelial cells Epidermolysis bullosa simplex Basic cytokeratins 52–68 All epithelial cells Keratoderma disorders caused by keratin mutations Meesman corneal dystrophy Class 3: Vimentin and Vimentin-like Vimentin 55 Cells of mesenchymal origin Desmin-related myopathy (including endothelial cells, (DRM) myofbroblasts, some smooth Dilated cardiomyopathy muscle cells) and some cells of Alexander disease neuroectodermal origin Amyotrophic lateral sclerosis Desmin 53 Muscle cells; co-assembles with (ALS) nestin, synemin and paranemin Glial fbrillary acidic protein 50–52 Neuroglial cells (mainly astrocytes; (GFAP) to lesser degree, ependymal cells), Schwann cells, enteric glial cells, satellite cells of sensory ganglia, and pituicytes Peripherin 54 Peripheral neurons Class 4: Neurofilaments Neuroflament L (NF-L) 68 Neurons Charcot-Marie-tooth disease Co-assembles with NF-M or NF-H Parkinson disease Neuroflament M (NF-M) 110 Neurons Co-assembles with NF-L Neuroflament H (NF-H) 130 Neurons Co-assembles with NF-L Nestin 240 Neural stem cells, some cells of neuroectodermal origin, muscle cells Co-assembles with desmin Α-Internexin 68 Neurons Synemin Α/ΒA 182 Muscle cells Co-assembles with desmin Syncoilin 64 Muscle cells Paranemin 178 Muscle cells Co-assembles with desmin Class 5: Lamins Lamin A/CB 62–72 Nucleus of all nucleated cells Emery-Dreyfuss muscular dystrophy Lamin B 65–68 Nucleus of all nucleated cells Limb girdle muscular dystrophy Class 6: Beaded Filaments Phakinin (CP49)C 49 Eye lens fber cells Juvenile-onset cataracts Co-assembles with flesin Congenital cataracts Filesin (CP115) 115 Eye lens fber cells Co-assembles with phakinin A Synemin and synemin represent two alternative transcripts of the DMN gene.
+BLamin C is a splice product of lamin A.
+C The molecular weight of filensin/phakinin heterodimer is 131 kilodaltons.
+microtubules, and intermediate filaments and are thus important in the proper assembly of the cytoskeleton.
+ Slowly renewing populations include smooth muscle cells of most hollow organs, fibroblasts of the uterine wall, and epithelial cells of the lens of the eye.
+Surface ectoderm gives rise to:  epidermis and its derivatives (hair, nails, sweat glands, sebaceous glands, and the parenchyma and ducts of the mammary glands),  cornea and lens epithelia of the eye,  enamel organ and enamel of the teeth,  components of the internal ear,  adenohypophysis (anterior lobe of pituitary gland), and  mucosa of the oral cavity and lower part of the anal canal.
+Neuroectoderm gives rise to:  the neural tube and its derivatives, including components of the central nervous system, ependyma (epithelium lining the cavities of the brain and spinal cord), pineal body, posterior lobe of pituitary gland (neurohypophysis), and the sensory epithelium of the eye, ear, and nose;  the neural crest and its derivatives, including components of the peripheral nervous system (cranial, spinal, and autonomic ganglia, peripheral nerves, and Schwann cells); glial cells (oligodendrocytes and astrocytes); chromaffin (medullary) cells of the adrenal gland; enteroendocrine (APUD) cells of the diffuse neuroendocrine system; melanoblasts, the precursors of melanocytes; the mesenchyme of the head and its derivatives (such as pharyngeal arches that contain muscles, connective tissue, nerves, and vessels); odontoblasts; and corneal and vascular endothelium.
+Mesoderm is the middle of the three primary germ layers of an embryo.
+Philadelphia: WB Saunders, 1998.) cranial and sensory ganglia and nerves adrenal medulla melanocytes pharyngeal arch cartilages head mesenchyme and connective tissue Schwann cells odontoblasts surface ectoderm epidermis, hair, nails, cutaneous, and mammary glands anterior pituitary gland enamel of theeth internal ear corneal epithelium and lens of eye neuroectoderm (neural tube) central nervous system retina pineal body posterior pituitary gland head mesoderm cranium (skull) connective tissue of head dentin paraxial mesoderm skeletal muscle of trunk and limbs except cranium muscles of head dermis of skin connective tissue intermediate mesoderm urogenital system including gonads, ducts and accessory glands lateral mesoderm connective tissue and muscle of viscera serous membranes of pleura, pericardium, and peritoneum blood and lymph cells cardiovascular and lymphatic systems spleen adrenal cortex endoderm respiratory tract (trachea, bronchi, lungs) GI tract (pharynx, esophagus, stomach, small and large intestines) urinary bladder and urachus thyroid gland tympanic cavity auditory tube tonsils parathyroid glands liver pancreas epithelial lining of: epithelial parts of: It is of clinical interest that, under certain conditions, abnor-mal differentiation may occur.
+Most of the tumors derive from the cells that originate from a single germ cell layer.
+However, if the tumor cells arise from the pluripotential stem cells, their mass may contain cells that differentiate and re-semble cells originating from all three germ layers.
+The result is formation of a tumor that contains a variety of mature tis-sues arranged in an unorganized fashion.
+Such masses are referred to as teratomas.
+Since pluripotential stem cells are primarily encountered in gonads, teratomas almost al-ways occur in the gonads.
+A given epithelium may serve one or more functions, depending on the activity of the cell types that are present:  secretion, as in the columnar epithelium of the stomach and the gastric glands; absorption, as in the columnar epithelium of the intestines and proximal convoluted tubules in the kidney;  transportation, as in the transport of materials or cells along the surface of an epithelium by motile cilia or in the transport of materials across an epithelium to and from the connective tissue;  protection, as in the stratified squamous epithelium of the skin (epidermis) and the transitional epithelium of the urinary bladder; and  receptor function to receive and transduce external stimuli, as in the taste buds of the tongue, olfactory epithelium of the nasal mucosa, and the retina of the eye.
+Epithelia involved in secretion or absorption are typically simple or, in a few cases, pseudostratified.
+The height of the cells often reflects the level of secretory or absorptive activity.
+Simple squamous epithelia are compatible with a high rate of transepithelial transport.
+Stratification of the epithelium usually correlates with transepithelial impermeability.
+Finally, in some pseudostratified epithelia, basal cells are the stem cells that give rise to the mature  functional cells of the epithelium, thus balancing cell turnover.
+Epithelial cells exhibit distinct polarity.
+They have an apical domain, a lateral domain, and a basal domain.
+Specific biochemical characteristics are associated with each cell surface.
+These characteristics and the geometric arrangements of the cells in the epithelium determine the functional polarity of all three cell domains.
+The free or apical domain is always directed toward the exterior surface or the lumen of an enclosed cavity or tube.
+The lateral domain communicates with adjacent cells and is characterized by specialized attachment areas.
+The basal domain rests on the basal lamina anchoring the cell to underlying connective tissue.
+They are also found in some epithelial cells (e.g., the epithelial cells of the rete testis in the male reproductive tract, epithelial cells lining the biliary tract, epithelial cells of kidney tubules, epithelial-like ependymal cells lining the fluid-filled cavities of the central nervous system, the connecting stalk of photoreceptor cells in the retina, and the vestibular hair cells of the ear.
+Primary cilia were formerly classified as nonfunctional vestigial developmental abnormalities of 9  2 motile cilia.
+Experimental studies of the last decade  elevated the status of primary cilia to the level of important  cellular-signaling devices functioning comparably to an antenna on a global positioning system (GPS) receiver.
+Similar to an antenna that takes information from satellites and allows the GPS receiver to calculate the user’s exact location, primary cilia receive chemical, osmotic, light, and mechanical stimuli from the extracellular environment.
+In response to these stimuli, primary cilia generate signals that are transmitted into the cell to modify cellular processes in response to changes in the external environment.
+In many mammalian cells, signaling through the primary cilia seems to be essential for controlled cell division and subsequent gene expression.
+Primary cilia containing a 9  0 pattern of microtubules function as signal receptors sensing a flow of fluid in developing organs.
+Other changes include retinitis pigmentosa (abnormalities of the photoreceptors cells of the retina that cause progressive vision loss), sensorineural hearing loss, diabetes, and learning disabilities.
+The knowledge of the distribution of primary cilia in the body may help to explain the crucial role of these once-forgotten cellular projections in the normal function of many vital internal organs.
+Both proteins are localized within the lens of the eye and form extensive gap junctions between the epithelial cells and lens fibers.
+Analyses of basal laminae derived from epithelia in many locations (kidney glomeruli, lung, cornea, lens of the eye) indicate that they consist of approximately 50 proteins that can be classified into four groups: collagens, laminins, glycoproteins, and proteoglycans.
+These proteins are synthesized and secreted by the epithelial cells and other cell types that possess an external lamina.
+ Collagens.
+At least three types of collagen species are present in the basal lamina; they represent a fraction of the approximately 28 types of collagen found in the body.
+The major component, comprising 50% of all basal used inconsistently in the literature.
+Some authors use basement membrane when referring to both light and electron microscopic images.
+Others dispense with the term basement membrane altogether and use basal lam-ina in both light and electron microscopy.
+Because the term basement membrane originated with light mi-croscopy, it is used in this book only in the context of light microscopic descriptions and only in relation to epithelia.
+tural content to denote the layer present at the interface of connective tissue with epithelial cells.
+In this context, the light microscopy term basement membrane actually de-scribes basal lamina and the underlying reticular lamina combined.
+Typically, it occurs in the cornea, the skin, and the mucosa of the oral cavity, esophagus, and vagina.
+It also occurs in the apocrine glands of skin, ciliary (Moll’s) glands of the eyelid, and the ceruminous glands of the external auditory meatus.
+ Holocrine secretion.
+The secretory product accumulates within the maturing cell, which simultaneously undergoes programmed cell death.
+Both secretory products and cell debris are discharged into the lumen of the gland.
+This mechanism is found in sebaceous glands of skin and the tarsal (Meibomian) glands of the eyelid.
+Exocrine glands are classified as either unicellular or multicellular.
+Unicellular glands are the simplest in structure.
+In unicellular exocrine glands, the secretory component consists of single cells distributed among other nonsecretory cells.
+A typical example is the goblet cell, a mucus-secreting cell positioned among other columnar cells (Fig.
+5.38).
+This orthogonal array is also found in the cornea of the eye and is responsible for its transparency.
+Connective tissue fibers are of three principal types.
+Connective tissue fibers are present in varying amounts, depending on the structural needs or function of the connective tissue.
+Each type of fiber is produced by fibroblasts and is composed of protein consisting of long peptide chains.
+The types of connective tissue fibers are
+
+Collagen fibers are the most abundant type of connective tissue fiber.
+Collagen fbers are the most abundant structural components of the connective tissue.
+They are flexible and have a
+
+FIGURE 6.4 • Dense regular connective tissue—tendon.
+a.
+Electron micrograph of a tendon at low magnification, showing tendinocytes (fibroblasts) and their thin processes (arrows) lying between the collagen bundles.
+1,600.
+b.
+A tendinocyte with prominent profiles of rough endoplasmic reticulum (rER) is shown at higher magnification.
+The collagen fibers (C) can be resolved as consisting of very tightly packed collagen fibrils.
+The arrows indicate processes of tendinocytes.
+9,500.
+Inset.
+Photomicrograph of a tendon.
+Note the orderly and regular alignment of the bundles of collagen fibers.
+Tendinocytes are aligned in rows between the collagen fibers.
+200.
+(Electron micrographs modified from Rhodin J.
+Histology.
+New York: Oxford University Press, 1974.) remarkably high tensile strength.
+IV [ 1(IV)]2 2(IV) or Basal laminae of epithelia, kidney Provides support and filtration 3(IV) 4(IV) 5(IV) or glomeruli, and lens capsule barrier [ 5(IV)]2 6(IV) V [ 1(V)]2 2(V) or Distributed uniformly throughout Localized at the surface of type I 1(V) 2(V) 3(V) connective tissue stroma; may be collagen fibrils along with type XII related to reticular network and XIV collagen to modulate biomechanical properties of the fibril VI [ 1(VI)]2 2(VI) or Forms part of the cartilage matrix Attaches the chondrocyte to the 1(VI) 2(VI) 3(VI) immediately surrounding the matrix; covalently bound to type I chondrocytes collagen fibrils VII [ 1(VII)]3 Present in anchoring fibrils of skin, Secures basal lamina to connective eye, uterus, and esophagus tissue fibers VIII [ 1(VIII)]2 2(VIII) Product of endothelial cells Facilitates movement of endothelial cells during angiogenesis IX 1(IX) 2(IX) 3(IX) Found in cartilage associated with Stabilizes network of cartilage type II collagen fibrils type II collagen fibers by interaction with proteoglycan molecules at their intersections X [ 1(X)]3 Produced by chondrocytes in the Contributes to the bone mineral-zone of hypertrophy of normal ization process by forming growth plate hexagonal lattices necessary to arrange types II, IX, and XI collagen within cartilage XI [ 1(XI)]2 2(XI) or Produced by chondrocytes; Regulates size of type II collagen 1(XI) 2(XI) 3(XI) associated with type II collagen fibrils, fibrils; it is essential for cohesive forms core of type I collagen fibrils properties of cartilage matrix XII [ 1(XII)]3 Isolated from skin and placenta; Localized at the surface of type I abundant in tissues in which collagen fibrils along with type V mechanical strain is high and XIV collagen to modulate biomechanical properties of the fibril XIII [ 1(XIII)]3 An unusual transmembrane collagen Associated with the basal lamina detected in bone, cartilage, intestine, along with type VII collagen skin, placenta, and striated muscles continued next page
+
+TABLE Types of Collagen, Composition, Location, and Function (Cont.)6.2 XIV [ 1(XIV)]3 Isolated from placenta; also Localized at the surface of type I detected in the bone marrow collagen fibrils along with type V and XII collagen to modulate biomechanical properties of the fibril; has a strong cell–cell binding property XV [ 1(XV)]3 Present in tissues derived from Involved in adhesion of basal lamina mesenchyme; expressed in heart to the underlying connective tissue and skeletal muscles XVI [ 1(XVI)]3 Broad tissue distribution; associated Contributes to structural with fibroblasts and arterial smooth integrity of connective tissue muscle cells, but not associated with type I collagen fibrils XVII [ 1(XVII)]3 Another unusual transmembrane collagen Interacts with integrins to stabilize found in epithelial cell membranes hemidesmosome structure XVIII [ 1(XVIII)]3 Found in epithelial and vascular Represents a basement membrane basement membrane heparan sulfate proteoglycan thought to inhibit endothelial cell proliferation and angiogenesis XIX [ 1(XIX)]3 Discovered from the sequence of Pronounced vascular and stromal human rhabdomyosarcoma cDNA; interaction suggests involvement in present in fibroblasts and liver angiogenesis XX [ 1(XX)]3 Discovered from chick embryonic Binds to the surface of other tissue; also in corneal epithelium, collagen fibrils sternal cartilage, and tendons XXI [ 1(XXI)]3 Found in human gingiva, heart and Plays a role in maintaining three-skeletal muscle, and other tissues dimensional architecture of dense containing type I collagen fibrils connective tissues XXII [α1(XXII)]3 Found in myotendinous junction, Belongs to FACIT family skeletal and heart muscle, articular Expressed at tissue junctions cartilage–synovial fluid junction, at In skin, influences epithelial-the border between hair follicle mesenchymal interactions during hair and dermis follicle morphogenesis and cycling XXIII [ 3(XXIII)]3 Discovered in metastatic tumor cells Transmembrane collagen Also expressed in heart, retina, Interacts with ECM proteins (collagen and metastatic prostate cancer cells XIII and XXV, fibronectin, heparin) Increased expression in patient with metastatic prostate cancer XXIV [ 1(XXIV)]3 Found co-expressed with type I Fibrillarlike collagen collagen in the developing bone Regarded as an ancient molecule that and eye regulates type I collagen fibrillogenesis in bone and eye during fetal development XXV [ 1(XXV)]3 A brain-specific transmembrane collagen Binds to fibrillized β-amyloid peptide Discovered in amyloid of amyloid plaques in Alzheimer’s plaques in brains of patients disease with Alzheimer’s disease Overexpressed in neurons aEach collagen molecule is composed of three polypeptide chains intertwined in a helical configuration.
+The Roman numerals in the parentheses in the Composition column indicate that the chains have a distinctive structure that differs from the chains with different numerals.
+Thus, collagen type I has two identical 1 chains and one 2 chain; collagen type II has three identical 1 chains.
+fibrillar collagen; FACITs; basement membrane–forming collagen; hexagonal network–forming collagen; transmembrane collagens; multiplexins Type Compositiona Location Functions
+
+Formation of mRNA in the nucleus Initiation of synthesis of pro–α chains with signal sequences by ribosomes Synthesis of pro–α chains on the rER Hydroxylation of proline and lysine residues (vitamin C required) and cleavage of signal sequence from pro-α-chain Glycosylation of specific hydroxylysyl residues in the rER Formation of procollagen triple helix molecules from a C terminus toward the N terminus in a zipper-like manner 1.
+2.
+3.
+4.
+5.
+6.
+The Most Common Collagenopathies in Humans Type of Collagen Disease Symptoms I Osteogenesis imperfecta Repeated fractures after minor trauma, brittle bones, abnormal teeth, thin skin, weak tendons, blue sclerae, progressive hearing loss II Kniest dysplasia; Short stature, restricted joint mobility, ocular changes Achondrogenesis, type 2 leading to blindness, wide metaphyses, and  joint abnormality seen in radiographs III Ehlers-Danlos type IV Hypermobility of joints of digits, pale thin skin, severe bruisability, early morbidity and mortality, resulting from rupture of vessels and internal organs IV Alport’s syndrome Hematuria resulting from structural changes in the glomerular basement membrane of the kidney, progressive hearing loss, and ocular lesions VII Kindler’s syndrome Severe blistering and scarring of the skin after minor trauma, resulting from absence of anchoring fibrils IX Multiple ephiphyseal dysplasia Skeletal deformations resulting from impaired (MED) endochondral ossification and dysplasia (MED), premature degenerative joint disease X Schmid metaphysal Skeletal deformations characterized by modifications chondrodysplasia of the vertebral bodies and chondrodysplasia metaphyses of the long bone XI Weissenbacher-Zweymuller Similar clinical features to type II collagenopathies syndrome Stickler’s syndrome  in addition to craniofacial and skeletal deformations, (includes also additional mutations   severe myopia, retinal detachment, and progressive of type II collagen gene) hearing loss XVII Generalized atrophic benign Blistering skin disease with mechanically induced epidermolysis bullosa (GABEB) dermal–epidermal separation, epidermolysis bullosa resulting from faulty hemidesmosomes, skin atrophy, nail dystrophy, and alopecia
+
+Reticular fibers provide a supporting framework for the cellular constituents of various tissues and organs.
+Reticular fbers and collagen type I fibers share a prominent feature.
+They both consist of collagen fibrils.
+Unlike collagen fibers, however, reticular fibers are composed of type III collagen.
+The individual fibrils that constitute a reticular fiber exhibit a 68-nm banding pattern (the same as the fibrils of type I collagen).
+The fibrils have a narrow diameter (about 20 nm), exhibit a branching pattern, and typically do not bundle to form thick fibers.
+In routinely stained H&E preparations, reticular fibers cannot be identified positively.
+Aggrecan confers on articular cartilage shock-Chondroitin 25 D-Glucuronic acid absorbing properties 6-sulfate N-acetylgalactosamine 6-sulfate Dermatan 35 L-Iduronic acid Skin, blood vessels, Dermatan sulfate proteogly-sulfate N-acetylgalactosamine heart valves cans have been implicated 4-sulfate in cardiovascular disease, tumorigenesis, infection, wound repair, fibrosis, and as a modulator in cell behavior Keratan 10 Galactose or galactose Bone, cartilage, cornea Keratan sulfate proteoglycans sulfate 6-sulfate N-acetylgluco-function in cellular recognition samine 6-sulfate of protein ligands, axonal guidance, cell motility, corneal transparency, and embryo implantation Heparan 15 Glucuronic acid Basal lamina, normal Facilitates interactions with sulfate or L-iduronic acid component of cell fibroblastic growth factor 2-sulfate N-sulfamyl-surface (FGF) and its receptor glucosamine or N-acetyl-glucosamine Heparin 40 Glucuronic acid Limited to granules of Functions as an anticoagulant, or L-iduronic acid mast cells and facilitates interactions with 2-sulfate N-sulfamyl-basophiles FGF and its receptor glucosamine or N-acetylglucosamine 6-sulfate Cartilage, bone, heart valves kDa, kilodaltons.
+because other macromolecules have difficulty diffusing through the dense hyaluronan network.
+The role of pericytes as mesenchymal stem cells was confirmed experimentally in studies in which cultured pericytes from retinal capillaries were able to differentiate into a variety of cells, including osteoblasts, adipocytes, chondrocytes, and fibroblasts.
+The most regular dense connective tissue is that of the stroma of the cornea of the eye (see Chapter 24).
+In this tissue, the collagen fibrils are arranged in parallel in lamellae that are separated by large, flattened fibroblasts.
+Adjacent lamellae are arranged at approximately right an-gles to one another, thus forming an orthogonal array.
+The extreme regularity of fibril size and fibril spacing in each lamella, in conjunction with the orthogonal array of the lamellae, is believed to be the basis of corneal transparency.
+There are two types of adipose tissue: white (unilocular) and brown (multilocular).
+The two types of adipose tissue, white adipose tissue and brown adipose tissue, are so named because of their color in the living state.
+ White adipose tissue is the predominant type in adult humans.
+ Brown adipose tissue is present in humans during fetal life but diminishes during the first decade after birth.
+White (unilocular) adipose tissue forms a layer called the panniculus adiposus [Lat.
+In the palms of the hands and the soles of the feet, beneath the visceral pericardium (around the outside of the heart), and in the orbits around the eyeballs, adipose tissue functions as a cushion.
+It retains this structural function even during reduced caloric intake; when adipose tissue elsewhere becomes depleted of lipid, this structural adipose tissue remains undiminished.
+Because these cells have a single lipid droplet, they are designated unilocular [Lat.
+unus, single; loculus, a little place] adipocytes or mature lipocytes.
+Structure of Adipocytes and Adipose Tissue
+
+Unilocular adipocytes are large cells, sometimes 100 m or more in diameter.
+Adipocytes of brown, multilocular adipose tissue contain numerous fat droplets.
+The cells of brown (multilocular) adipose tissue are smaller than those of white adipose tissue.
+mature multilocular adipocyte is typically in an eccentric position within the cell, but it is not flattened as is the nucleus of a unilocular adipocyte.
+In routine H&E–stained sections, the cytoplasm of the multilocular adipocyte consists largely of empty vacuoles because the lipid that ordinarily occupies the vacuolated spaces is lost during preparation (Fig.
+9.5).
+Multilocular adipocytes depleted of their lipid bear a closer resemblance to epithelial cells than to connective tissue cells.
+The multilocular adipocyte contains numerous mitochondria, a small Golgi apparatus, and only small amounts of rER and sER.
+The mitochondria contain large amounts of cytochrome oxidase, which imparts the brown color to the cells.
+Brown adipose tissue features are listed in Table 9.2.
+Brown adipose tissue, abundant in newborns, is markedly reduced in adults.
+Brown adipose tissue is present in large amounts in the newborn, which helps offset the extensive heat loss that results from the newborn’s high surface-to-mass ratio and avoid lethal hypothermia (a major risk of death for premature babies).
+In experimental animals, chapter 9 Adipose Tissue B ROWN AD I POSE TISS U E TABLE Summary of Adipose Tissue Features 9.2 Features White Adipose Tissue Brown Adipose Tissue Location Subcutaneous layer, mammary gland, Large amounts in newborn greater omentum, mesenteries, Remnants in adults at the retroperitoneal retroperitoneal space, visceral space, deep cervical and supraclavicular pericardium, orbits (eye sockets), regions of the neck, interscapular, bone marrow cavity paravertebral regions of the back, mediastinum Function Metabolic energy storage, insulation, Heat production (thermogenesis) cushioning, hormone production, source of metabolic water Adipocyte morphology Unilocular, spherical, flatten nucleus, Multilocular, spherical, round rim of cytoplasm eccentric nucleus Large diameter (15–150 m) Smaller diameter (10–25 m) Transcription factors “master PPAR-/RXR PRDM16/PGC-1 switch” in differentiation UCP-1 genes expression No Yes (unique to brown fat) Mitochondria Few, poorly developed Many, well developed Innervation Few sympathetic nerve fibers High density of sympathetic nerve fibers Vascularization Few blood vessels Highly vascularized tissue Response to environmental Decreased lipogenesis Increased lipogenesis stress (cold exposure) Increased lipoprotein lipase activity Decreased lipoprotein lipase activity Growth and differentiation Throughout entire life from Only during fetal period stromal-vascular cells Decreases in adult life (exception: individuals with pheochromocytoma and hibernoma)  FOLDER 9.3 Clinical Correlation: PET Scanning and Brown Adipose Tissue Interference
+
+Positron emission tomography, also called a “PET scan,” is a diagnostic tool that can locate malignant cells in the body.
+PET is based on the detection of high-energy gamma rays created when positrons (subatomic particles of antimatter), produced during decay of radioactive mate-rials, are encountered by electrons.
+The procedure re-quires the injection of a radioactive tracer, most commonly 18-fuorine-2-fuoro-2-deoxy-D-glucose (18F-FDG).
+This radioactive glucose isotope is used in PET imaging because malignant cells metabolize glucose at a greater rate than normal cells.
+After injection of the isotope, a de-tector scans the entire body and records radiation emitted by the 18F-FDG tracer as it becomes incorporated within the body’s cells.
+A computer reassembles the signals into images, which are, in effect, biological maps of 18F-FDG distribution in the body.
+Recently, due to greater diagnostic accuracy and improved biopsy methods, combined positron emission tomography and computed tomography (PET/CT) scanners are utilized more frequently.
+One drawback to PET imaging is that many normal tissues and benign lesions also show increased glucose metabolism and can thus be misinterpreted as malignant.
+For example, brown adipose tissue, with its increased glucose uptake me-diated by increased activity of glucose transporters, can be a potential source of false-positive interpretation of PET scans.
+Since brown adipose tissue is present in the neck, supraclavicular regions, and mediastinum (see page 260) it is commonly observed on PET scans, especially in underweight patients and during winter months, when brown adipose tis-sue is more predominant.
+This 18F-FDG uptake most likely represents activated brown adipose tissue during increased sympathetic nerve activity related to cold stress.
+A typical PET image of brown fat is usually bilateral and symmetric; however, in the mediastinum, the image may be asymmetric or focal and can mimic malignancy.
+Barriers also exist between the blood and the parenchymal tissue in the testis, thymus gland, eye, and other epithelial compartments.
+Fluids, barriers, and their functions are discussed in subsequent chapters that describe these particular organs.
+MBP, ECP, and EPO have a strong cytotoxic effect on protozoans and helminthic parasites; EDN causes nervous system dysfunction in parasitic organisms; histaminase neutralizes the  activity of histamine; and arylsulfatase neutralizes leukotrienes secreted by basophils and mast cells (see Chapter 6, Connective Tissue,  FOLDER 10.5 Clinical Correlation: Hemoglobin Breakdown and Jaundice
+
+If the conjugation of bilirubin or its excretion into bile by the liver cells is inhibited, or if blockage of the bile duct system occurs, bilirubin may reenter the blood, causing a yellow appearance of the sclera of the eye and the skin.
+This con-dition is called jaundice.
+In addition, skeletal muscles of the eye (extraocular muscles) provide precise eye movement.
+Smooth muscle is restricted to the viscera and vascular system, the arrector pili muscles of the skin, and the intrinsic muscles of the eye.
+They constitute most fibers of the extraocular muscles and the muscles that control the movements of the digits.
+In rapidly contracting muscles, such as the leg muscles in running or the extraocular muscles, most of the energy for contraction is supplied by anaerobic glycolysis of stored glycogen.
+The buildup of intermediary metabolites from this pathway, particularly lactic acid, can produce an oxygen deficit that causes ischemic pain (cramps) in cases of extreme muscular exertion.
+For example, in eye muscles, the innervation ratio is about one neuron to three muscle fibers; in the postural muscles of the back, a single neuron may innervate hundreds of muscle fibers.
+Initially, weakness begins with extraocular muscles, drooping eyelids, double vision, and generalized muscular weakness.
+Epithelial cells in numerous locations, particularly sweat glands, mammary glands, salivary glands, and the iris of the eye, may acquire the characteristics of smooth muscle cells (myoepithelial cells).
+It is also a component of the nipple, scrotum, skin (arrector pili muscle) and parts of the eye (iris).
+They are generally found within the retina of the eye and the ganglia of the vestibulocochlear nerve (cranial nerve VIII) of the ear.
+For example, amacrine cells of the retina have no axons, and olfactory receptors resemble neurons of primitive neural systems, in that they retain a surface location and regenerate at a much slower rate than other neurons.
+Some vertebral axon terminals (i.e., from the retina) contain polyribosomes with complete translational machinery for protein synthesis.
+These discrete areas within the axon terminals, called periaxoplasmic plaques, possess biochemical and molecular characteristics of active protein synthesis.
+Examples of the latter include terminal neuroglia (teloglia), which are associated with the motor end plate; enteric neuroglia associated with the ganglia located in the wall of the alimentary canal; and Mler’s cells in the retina.
+Schwann Cells and the Myelin Sheath
+
+In the PNS, Schwann cells produce the myelin sheath.
+The main function of Schwann cells is to support myelinated and unmyelinated nerve cell fibers.
+Schwann cells develop from neural crest cells and differentiate by expressing transcription factor Sox-10.
+In the PNS, Schwann cells produce a lipid-rich layer called the myelin sheath that surrounds the axons (Fig.
+12.9).
+The myelin sheath isolates the axon from the surrounding extracellular compartment of endoneurium.
+Its presence ensures the rapid conduction of nerve impulses.
+Louis: CV Mosby, 1978.) blood vessels of visceral structures, blood vessels, sweat glands, and arrector muscles of hairs eye (iris) cephalic arterial ramus carotid periarterial plexus cardiopulmonary splanchnic nerves heart larynx trachea bronchi lungs diaphragm stomach pancreas spleen liver gallbladder bladder penis (clitoris) gonad inferior mesenteric ganglion superior mesenteric ganglion aorticorenal ganglion celiac ganglion abdominopelvic splanchnic nerves large intestine small intestine kidney suprarenal (adrenal) gland rectum internal anal sphincter presynaptic postsynaptic sympathetic fibers lacrimal gland nasal, palatine, and pharyngeal glands eye (iris, ciliary mm.) sacral parasympathetic outflow (via pelvic splanchnic nerves) parotid gland sublingual and submandibular glands heart larynx trachea bronchi lungs liver gallbladder left colic (splenic) flexure dividing sacral para-sympathetic supply from cranial supply large intestine small intestine rectum innervation via sacral outflow innervation via cranial outflow ciliary ganglion bladder penis (clitoris) stomach pancreas pterygopalatine ganglion otic ganglion submandibular ganglion cranial parasympathetic outflow (via 4 cranial nerves) III VII IX X S2 S3 S4
+
+FIGURE 12.25 • Schematic diagram showing the general arrangement of sympathetic and parasympathetic neurons of the ANS.
+The sympathetic outflow is shown on the right; the parasympathetic, on the left.
+the spinal nerve of that segment, and as such is conveyed to the muscle.
+The axon is myelinated except at its origin and termination.
+Normally, many of the white blood cells conveyed in the blood leave the blood vessels to enter the tissues.
+Endothelial cells function in the conversion of angiotensin I to angiotensin II in the renin–angiotensin system that controls blood pressure, as well as in the inactivation or conversion of a several compounds conveyed in the blood (norepinephrine, thrombin, prostaglandins, bradykinin, and serotonin) to inactive forms.
+ Modification of the lipoproteins occurs by oxidation.
+FIGURE 13.20 • Photomicrograph of the capillary network in the retina.
+This is a whole-mount preparation of retinal capillaries.
+After mild enzymatic digestion, retina was spread on a glass slide, stained with the periodic acid–Schiff (PAS) procedure, and counterstained with hematoxylin.
+Veins in certain other locations (e.g., retina, placenta, trabeculae of the spleen) also have atypical walls and are discussed in the chapters that describe these organs.
+Within the lymph nodes, foreign substances (antigens) conveyed in the lymph are trapped by the follicular dendritic cells.
+Lymphocytes conveyed in the lymph enter lymph nodes via afferent lymphatic vessels, whereas lymphocytes conveyed in the blood enter the node through the walls of postcapillary venules (high endothelial venules [HEVs]; Fig.
+14.11).
+The lymphocytes are conveyed to and from the various lymphatic tissues via the blood vessels.
+ Peyer’s patches are located in the ileum (distal portion of the small intestine) and consist of numerous aggregations of lymphatic nodules containing T and B lymphocytes (Fig.
+14.16).
+They range in size from about 1 mm (barely visible with the unaided eye) to about 1 to 2 cm in their longest dimension.
+This accumulation of lymphatic tissue is known as a Peyer’s patch.
+The physical accumulation of microorganisms and particulate substances conveyed in the lymph and phagocytosis of the particulate material help to concentrate antigen, thus enhancing its presentation to lymphocytes.
+Antigens conveyed in the lymph percolate through the sinuses and penetrate the lymph nodules to initiate an immune response.
+In humans, germinal centers develop within 24 hours after antigen exposure and may become extremely large and visible with the naked eye.
+They, along with the pharyngeal tonsils (adenoids) and lingual tonsils, form a ring at the entrance to the oropharynx (Waldeyer’s ring).
+In contrast, in certain other sites such as the eyelid, the skin is extremely thin.
+The ceruminous glands of the external acoustic meatus canal and the apocrine glands of eyelashes (glands of Moll) are also apocrine-type glands.
+Eccrine sweat glands are simple coiled glands that regulate body temperature.
+Lymphatic tissue is organized into a tonsillar (Waldeyer’s) ring of immunologic protection located at the shared entrance to the digestive and respiratory tracts.
+They are visible to the eye and are called Fordyce spots.
+They project above the filiform papillae, among which they are scattered, and are just visible to the unaided eye as small spots (see Fig.
+16.3 and Plate 50, page 561).
+In the distal small intestine, the ileum, extensive aggregates of nodules, called Peyer’s patches, occupy much of the lamina propria and submucosa.
+They tend to be located on the side of the tube opposite the attachment of the mesentery.
+They completely cover the surface of the small intestine, giving it a velvety appearance when viewed with the unaided eye.
+ Microvilli of the enterocytes provide the major amplification of the luminal surface.
+Each cell possesses several thousand closely packed microvilli.
+Galactose, glucose, and fructose are absorbed directly into venous capillaries and conveyed to the liver by the vessels of the hepatic portal system.
+These nodular aggregations are known as aggregated nodules or Peyer’s patches.
+Small secretory vesicles con-
+
+FIGURE 17.20 • Photomicrograph of Peyer’s patches.
+Lymphatic nodules within the Peyer’s patch are primarily located within the lamina propria, although many extend into the submucosa.
+M cells convey microorganisms and other macromolecules from the intestinal lumen to Peyer’s patches.
+M cells are epithelial cells that overlie Peyer’s patches and other large lymphatic nodules; they differ significantly from the surrounding intestinal epithelial cells (Folder 17.5).
+M cells have microfolds rather than microvilli on their apical surface, and they take up microorganisms and macromolecules from the lumen in endocytotic vesicles.
+The M cells that cover Peyer’s patches and lymphatic nodules have a distinctive surface that might be misinterpreted in sections as thick microvilli.
+The cells are readily identified with the scanning electron microscope because microfolds con-trast sharply with the microvilli that constitute the striated border of the adjacent enterocytes.
+It has been shown with horseradish peroxidase (an enzyme used as an experimental marker) that the M cells pinocytose protein, from the intestinal lumen, transport the pinocytotic vesicles through the cell and discharge the protein by exocytosis into deep recesses of the adjacent extracellular space (Fig.
+F17.5.1).
+Scanning electron micrograph of a Peyer’s patch lymphatic nodule bulging into the lumen of the ileum.
+Note that the area of the follicle covered by M cells is surrounded by the fingerlike projections of the intestinal villi.
+Epithelial cell specialization within human Peyer’s patches: an ultrastructural study of intestinal lymphoid follicles.
+The nodes fuse to form large ac-cumulations of lymphatic tissue called Peyer’s patches.
+In the ileum, large aggregates of lymph nodules are regularly seen; they are referred to as Peyer’s patches.
+Several lymphatic nodules (LN ) forming a Peyer’s patch are shown in this figure.
+Vitamin A is the precursor of retinal, which is required for the synthesis of rhodopsin in the eye.
+It is then transported from the liver to the retina, where its stereoisomer 11-cis retinal binds to the protein opsin to form rhodopsin, the visual pigment of rods and cones of the retina.
+Each cavity or chamber communicates anteriorly with the external environment through the anterior nares (nostrils), posteriorly with the nasopharynx through the choanae, and laterally with the paranasal sinuses and nasolacrimal duct, which drains tears from the eye into the nasal cavity (Fig.
+19.2).
+The final urine is conveyed by the ureters to the urinary bladder, where it is stored until discharged via the urethra.
+The final urine contains water and electrolytes as well as waste products, such as urea, uric acid, and creatinine, and breakdown products of various substances.
+Examination with the naked eye of the cut face of a fresh, hemisected kidney reveals that its substance can be divided into two distinct regions:  Cortex, the outer reddish brown part  Medulla, the much lighter-colored inner part
+
+The color seen in the cut surface of the unfixed kidney reflects the distribution of blood in the organ.
+The renal corpuscles are spherical structures, barely visible with the naked eye.
+cells (secretion of pancreatic fluids), lacrimal apparatus (secretion and resorption of tears), and eye (aqueous  AQP-3 and AQP-4 have also been detected in the bahumor secretion and reabsorption).
+AQP-1 is also expressed in the lymph intracranial or intraocular pressure.
+They are shorter, with a less well-developed brush border and with fewer and less complex lateral and basolateral processes.
+The mitochondria are smaller than those of the cells of the convoluted segment and are randomly distributed in the cytoplasm.
+There are fewer apical invaginations and endocytotic vesicles, as well as fewer lysosomes.
+It obtains information about light and dark cycles from the retina via the retinohypothalamic tract, which connects in the suprachiasmatic nucleus with sympathetic neural tracts traveling into the pineal gland.
+Animal studies demonstrate that information relating to the length of daylight reaches the pineal gland from photoreceptors in the retina.
+The pineal gland thus influences seasonal sexual activity.
+Recent studies in humans suggest that the pineal gland has a role in adjusting to sudden changes in day length, such as those experienced by travelers who suffer from jet lag.
+In addition, the pineal gland may play a role in altering emotional responses to the reduced length of day during winter in temperate and subarctic zones known as seasonal affective disorder (SAD).
+Noticeable features include protrusion of the eyeballs and retraction of the eyelids, resulting from increased sym-pathetic activity and increased deposition of extracellular matrix in the adipose tissue located behind the eyeball (Fig.
+F21.4.1a).
+Note the enlarged mass on the neck and the typical ocular symptoms known as exophthalmos.
+b.
+Autonomic nerve fibers that supply the ovary are conveyed mainly by the ovarian plexus.
+D, interlobular duct Ly, lymphocyte M, myoepithelial cell P, plasma cell S, connective tissue septa TDLU, terminal duct lobular unit arrow, union of intralobular duct with interlobular duct asterisks, sites of merging alveoli KEY
+
+PLATE 103 • MAMMARY GLAND, LATE PROLIFERATIVE AND LACTATING STAGES TDLUTDLUTDLU TDLUTDLUTDLU TDLUTDLUTDLU DDD MMM *** *** *** *** *** *** *** *** DDDDD DDDD LyLyPPLy P SSS SSS
+
+OVERVIEW OF THE EYE / 896 GENERAL STRUCTURE OF THE EYE / 896 Layers of the Eye / 896 Chambers of the Eye / 897 Development of the Eye / 898 MICROSCOPIC STRUCTURE OF THE EYE / 899 Corneoscleral Coat / 899 Vascular Coat (Uvea) / 902 Retina / 907 Crystalline Lens / 915 Vitreous Body / 915 Accessory Structures of the Eye / 916 Folder 24.1 Clinical Correlation: Glaucoma / 905 Folder 24.2 Clinical Correlation: Retinal Detachment / 908 Folder 24.3 Clinical Correlation: Age-Related Macular Degeneration (ARMD) / 909 Folder 24.4 Clinical Correlation: Conjunctivitis / 917
+
+The eye is a complex sensory organ that provides the sense of sight.
+In many ways, the eye is similar to a digital camera.
+Like the optical system of a camera, the cornea and lens of the eye capture and automatically focus light.
+The iris also automatically adjusts the eye to differences in illumination of visual fields.
+In many aspects, the optical system of the eye is far more elaborate and complex than a camera.
+For example, the eye has the ability to track moving objects with coordinated eye movements.
+The eye can also protect, maintain, self-repair, and clean its transparent optical system.
+The light detector in a digital camera, the charge-coupled device (CCD), consists of closely spaced photodiodes that capture, collect, and convert the light image into a series of electrical impulses.
+Similarly, the photoreceptor cells in the retina of the eye detect light intensity and color (wavelengths of visible light that are reflected by different objects) and encode these parameters into electrical impulses for transmission to the brain via the optic nerve.
+The retina has other capabilities beyond those of a CCD: It can extract and modify specific impulses from the visual image before sending them to the central nervous system (CNS).
+Because the eyes are paired, two somewhat different and overlapping images (visual fields) are sent to the brain.
+The brain can be compared to a computer, which processes the slightly different images from each eye, separates them into layers, and projects them onto the primary visual cortex located in the occipital lobes.
+Complex neural mechanisms coordinate eye movements, enabling us to perceive depth and distance to achieve a three-dimensional image.
+Therefore, the way in which we perceive the world around us largely depends on impulses processed within the retina and analysis and interpretation of these impulses by the CNS.
+The eye measures approximately 25 mm in diameter.
+A thick layer of adipose tissue partially surrounds and cushions the eye as it moves within the orbit.
+The extraocular muscles are coordinated so that the eyes move symmetrically around their own central axes.
+Layers of the Eye
+
+The wall of the eye consists of three concentric layers or coats.
+The eyeball is composed of three structural layers (Fig.
+24.1):  The corneoscleral coat, the outer or fibrous layer, includes the sclera, the white portion, and the cornea, the transparent portion.
+FIGURE 24.1 • Schematic diagram of the layers of the eye.
+The wall of the eyeball is organized in three separate concentric layers: (a) an outer supporting layer, the corneoscleral coat (colorless and blue); (b) a middle vascular coat or uvea (pink); and (c) an inner photosensitive layer, the retina (yellow).
+ The retina, the inner layer, includes an outer pigment ep ithelium, the inner neural retina, and the epithelium of the ciliary body and iris.
+The neural retina is continuous with the central nervous system through the optic nerve.
+The corneoscleral coat consists of the transparent cornea and the white opaque sclera.
+The cornea covers the anterior one-sixth of the eye (Fig.
+24.1a).
+In this windowlike region, the surface of the eye has a prominence or convexity.
+The cornea is continuous with the sclera (Gr.
+skleros, hard).
+The sclera is composed of dense fibrous connective tissue that provides attachment for the extrinsic muscles of the eye.
+The sclera constitutes the “white” of the eye.
+In children, it has a slightly blue tint because of its thinness; in elderly people, it is yellowish because of the accumulation of lipofuscin in its stromal cells.
+The corneoscleral coat encloses the inner two layers except where it is penetrated by the optic nerve.
+The uvea consists principally of the choroid, the vascular layer that provides nutrients to the retina.
+The pigment absorbs scattered and reflected light to minimize glare within the eye.
+The choroid contains many venous plexuses and layers of capillaries and is firmly attached to the retina (Fig.
+24.1b).
+The anterior rim of the uveal layer continues forward, where it forms the stroma of the ciliary body and iris.
+The ciliary body is a ringlike thickening that extends inward just posterior to the level of the corneoscleral junction.
+Contraction of the ciliary muscle changes the shape of the lens, which enables it to bring light rays from different distances to focus on the retina.
+The iris is a contractile diaphragm that extends over the anterior surface of the lens.
+It appears black because one looks through the lens toward the heavily pigmented back of the eye.
+In the process of adaptation, the pupil changes in size to control the amount of light that passes through the lens to reach the retina.
+The retina consists of two components: The neural retina and pigment epithelium.
+The retina is a thin, delicate layer (Fig.
+24.1c) consisting of two components:  The neural retina is an inner layer that contains light-sensitive receptors and complex neuronal networks.
+ The retinal pigment epithelium (RPE) is an outer layer composed of simple cuboidal melanin-containing cells.
+Externally, the retina rests on the choroid; internally, it is associated with the vitreous body.
+The neural retina consists largely of photoreceptor cells, called retinal rods and cones, and interneurons.
+Visual information encoded by the rods and cones is sent to the brain via impulses conveyed along the optic nerve.
+Chambers of the Eye
+
+The layers of the eye and the lens serve as boundaries for three chambers within the eye.
+The chambers of the eye are the following.
+ The anterior chamber is the space between the cornea and the iris.
+ The posterior chamber is the space between the posterior surface of the iris and the anterior surface of the lens.
+ The vitreous chamber is the space between the posterior surface of the lens and the neural retina (Fig.
+24.2).
+The cornea, the anterior and posterior chambers, and their contents constitute the anterior segment of the eye.
+The
+
+FIGURE 24.2 • Schematic diagram canal of illustrating the internal structures of the human eye.
+The retina consists of that differ in their function.
+Note that the photosensitive region of the retina occupies the posterior part of the eye and terminates iris anteriorly along the ora serrata.
+The nonphotosensitive region of the retina is located anterior to the ora serrata and lines the inner aspect of the ciliary body and the posterior surface of the iris.
+The other layers of the eyeball as well as the attachment of two of the extraocular muscles to the sclera inferior rectus muscle are also shown.
+vitreous chamber, visual retina, RPE, posterior sclera, and Development of the Eye uvea constitute the posterior segment.
+To appreciate the unusual structural and functional relationships in the eye, it is helpful to understand how it forms in the
+
+The refractile media components of the eye alter the light embryo.
+path to focus it on the retina.
+As light rays pass through the components of the eye, they are
+
+The tissues of the eye are derived from neuroectoderm, refracted.
+Refraction focuses the light rays on the photorecep surface ectoderm, and mesoderm.
+tor cells of the retina.
+Four transparent components of the By the 22nd day of development, the eyes are evident as eye, called the refractile (or dioptric) media, alter the path shallow grooves—the optic sulci or grooves—in the neural of the light rays: folds at the cranial end of the human embryo.
+As the neural  The cornea is the anterior window of the eye.
+tube closes, the paired grooves form outpocketings called optic The aqueous humor is the watery fluid located in the vesicles (Fig.
+24.3a).
+As each optic vesicle grows laterally, the anterior and posterior chambers.
+The inner layer becomes absorber” that protects the fragile retina during rapid eye the neural retina.
+The outer layer becomes the RPE.
+movement and helps to maintain the shape of the eye.
+Invagination of the central region of each lens placode re-The vitreous body is almost 99% water with soluble prosults in the formation of the lens vesicles.
+By the fifth week teins, hyaluronan, glycoproteins, widely dispersed collaof development, the lens vesicle loses contact with the surface gen fibrils, and traces of other insoluble proteins.
+The ectoderm and comes to lie in the mouth of the optic cup.
+fluid component of the vitreous body is called the vitre-After the lens vesicle detaches from the surface ectoderm, this ous humor.
+same site again thickens to form the corneal epithelium.
+Mes-The cornea is the chief refractive element of the eye.
+It has a enchymal cells from the periphery then give rise to the refractive index of 1.376 (air has a refractive index of 1.0).
+corneal endothelium and the corneal stroma.
+The lens is second in importance to the cornea in the refrac-Grooves containing blood vessels derived from mesenchyme tion of light rays.
+Because of its elasticity, the shape of the lens develop along the inferior surface of each optic cup and stalk.
+These changes are important in accommoda-artery to reach the inner chamber of the eye.
+The distal portions of the hyaloid nutrients to two avascular structures, the lens and cornea.
+In vessels degenerate, but the proximal portions remain as the cenaddition to transmitting light, the vitreous body helps main-tral retinal artery and central retinal vein.
+By the end of the tain the position of the lens and helps keep the neural retina seventh week, the edges of the choroid fissure fuse, and a round in contact with the RPE.
+opening, the future pupil, forms over the lens vesicle.
+forebrain of optic cup lumen of choroid inner layer of optic nerveoptic stalk
+
+FIGURE 24.3 • Schematic drawing illustrating the development of the eye.
+a.
+The optic stalk connects the developing eye to the brain.
+c.
+The eye as seen in a 15-week fetus.
+All the layers of the eye are established, and the hyaloid artery traverses the vitreous body from the optic disc to the posterior surface of the lens.
+(Modified from Mann IC.
+The Development of the
+
+Human Eye.
+New York: Grune & Stratton, 1974.)
+
+The outer layer of the optic cup forms a single layer of pigmented cells (Fig.
+24.3c).
+Pigmentation begins at the end of the fifth week.
+The inner layer undergoes a complex differentiation into the nine layers of the neural retina.
+The photoreceptor cells (rods and cones), as well as the bipolar, amacrine, and ganglion cells and nerve fibers are present by the seventh month.
+The macular depression begins to develop during the eighth month and is not complete until about 6 months after birth.
+During the third month, growth of the optic cup gives rise to the ciliary body and the future iris, which forms a double row of epithelium in front of the lens.
+The mesoderm located external to this region becomes the stroma of the ciliary body and iris.
+Both epithelial layers of the iris become pigmented.
+In the ciliary body, however, only the outer layer is pigmented.
+The embryonic origins of the individual eye structures are summarized in Table 24.1.
+The cornea consists of five layers: Three cellular layers and two noncellular layers.
+The transparent cornea (see Figs.
+24.1 and 24.2) is only 0.5 mm thick at its center and about 1 mm thick peripherally.
+Thus, the fve layers of the cornea seen in a transverse section are the following:
+
+TABLE Embryonic Origins of the Individual Structures of the Eye24.1 Source Derivative Surface ectoderm Lens Epithelium of the cornea, conjunctiva, and lacrimal gland and its drainage system Neural ectoderm Vitreous body (derived partly from neural ectoderm of the optic cup and partly from mesenchyme) Epithelium of the retina, iris, and ciliary body Sphincter pupillae and dilator papillae muscles Optic nerve Mesoderm Sclera Stroma of the cornea, ciliary body, iris, and choroid Extraocular muscles Eyelids (except epithelium and conjunctiva) Hyaloid system (most of which degenerates before birth) Coverings of the optic nerve Connective tissue and blood vessels of the eye, bony orbit, and vitreous body
+
+The corneal epithelium is a nonkeratinized stratified squamous epithelium.
+The corneal epithelium (Fig.
+24.4) consists of approximately five layers of nonkeratinized cells and measures about 50 m in average thickness.
+It is continuous with the conjunctival epithelium that overlies the adjacent sclera.
+The epithelial cells adhere to neighboring cells via desmosomes that are present on short interdigitating processes.
+The corneal epithelium has a remarkable regenerative capacity with a turnover time of approximately 7 days.
+The actual stem cells for the corneal epithelium reside at the corneoscleral limbus, the junction of the cornea and sclera.
+The microenvironment of this stem cell niche is important in maintaining the population of stem cells that also act as a “barrier” to conjunctival epithelial cells and normally prevent their migration to the corneal surface.
+The corneal epithelial stem cells may be partially or totally depleted by disease or extensive injury, resulting in abnormalities of the corneal surface that lead to conjunctivalization of the cornea, which is characterized by vascularization, appearance of goblet cells, and an irregular and unstable epithelium.
+These changes cause ocular discomfort and reduced vision.
+Minor injuries of the corneal surface heal rapidly by inducing stem cell proliferation and migration of cells from the corneoscleral limbus to fll the defect.
+Numerous free nerve endings in the corneal epithelium provide it with extreme sensitivity to touch.
+Stimulation of
+
+FIGURE 24.4 • Photomicrograph of the cornea.
+a.
+This photomicrograph of a section through the full thickness of the cornea shows the corneal stroma and the two corneal surfaces covered by different types of epithelia.
+The corneal stroma does not contain blood or lymphatic vessels.
+140.
+b.
+A higher magnification of the anterior surface of the cornea showing the corneal stroma covered by a stratified squamous (corneal) epithelium.
+The basal cells that rest on Bowman’s membrane, which is a homogeneous condensed layer of corneal stroma, are low columnar in contrast to the squamous surface cells.
+Note that one of the surface cells is in the process of desquamation (arrow).
+280.
+c.
+A higher-magnification photomicrograph of the posterior surface of the cornea covered by a thin layer of simple squamous epithelium (corneal endothelium).
+These cells are in direct contact with the aqueous humor of the anterior chamber of the eye.
+Note the very thick Descemet’s membrane (basal lamina) of the corneal endothelial cells.
+280.
+these nerves (e.g., by small foreign bodies) elicits blinking of the eyelids, flow of tears, and, sometimes, severe pain.
+Microvilli present on the surface epithelial cells help retain the tear film over the entire corneal surface.
+Drying of the corneal surface may cause ulceration.
+DNA in corneal epithelial cells is protected from UV light damage by nuclear ferritin.
+Despite constant exposure of the corneal epithelium to UV light, cancer of this epithelium is extremely rare.
+Unlike the epidermis, which is also exposed to UV light, melanin is not present as a defense mechanism in corneal epithelium.
+The presence of melanin in the cornea would diminish light transmission.
+Instead, it has recently been shown that corneal epithelial cell nuclei contain ferritin, an iron-storage protein.
+Experimental studies with avian corneas have shown that nuclear ferritin protects the DNA in the corneal epithelial cells from free radical damage caused by UV light exposure.
+Bowman’s membrane is a homogeneous-appearing layer on which the corneal epithelium rests.
+Bowman’s membrane (anterior basement membrane) is a homogeneous, faintly fibrillar lamina that is approximately 8 m to 10 m thick.
+It lies between the corneal epithelium and the underlying corneal stroma and ends abruptly at the corneoscleral limbus.
+The collagen fibrils of Bowman’s membrane have a diameter of about 18 nm and are randomly oriented.
+Bowman’s membrane imparts some strength to the cornea, but more signifcantly, it acts as a barrier to the spread of infections.
+It does not regenerate.
+Therefore, if damaged, an opaque scar forms that may impair vision.
+In addition, changes in Bowman’s membrane are associated with recurrent corneal erosions.
+The corneal stroma constitutes 90% of the corneal thickness.
+The corneal stroma, also called substantia propria, is composed of about 60 thin lamellae.
+Each lamella consists of parallel bundles of collagen fibrils.
+The ground substance contains corneal proteoglycans, which are sulfated glycosaminoglycans— chiefly, keratan sulfate (lumican) and chondroitin sulfate covalently bound to protein (decorin).
+Lumican regulates normal collagen fibril assembly in the cornea and is critical in the development of a highly organized collagenous matrix.
+It is believed that the uniform spacing of collagen fibrils and lamellae, as well as the orthogonal array of the lamellae (alternating layers at right angles), is responsible for the transparency of the cornea.
+Proteoglycans (lumican), along with type V collagen, regulate the precise diameter and spacing of the collagen fibrils.
+Swelling of the cornea after injury to the epithelium or endothelium disrupts this precise array and leads to translucency or opacity of the cornea.
+Lumican is
+
+FIGURE 24.5 • Electron micrograph of the corneal stroma.
+This electron micrograph shows parts of three lamellae and a portion of a corneal fibroblast (CF) between two of the lamellae.
+Note that the collagen fibrils in adjacent lamellae are oriented at right angles to one another.
+16,700.
+overexpressed during the wound-healing process following corneal injury.
+Normally, the cornea contains no blood vessels or pigments.
+During an infammatory response involving the cornea, large numbers of neutrophilic leukocytes and lymphocytes migrate from blood vessels of the corneoscleral limbus and penetrate the stromal lamellae.
+Descemet’s membrane is an unusually thick basal lamina.
+Descemet’s membrane (posterior basement membrane) is the basal lamina of corneal endothelial cells.
+It is intensely positive to periodic acid–Schiff (PAS) and can be as thick as 10 m.
+It separates the corneal endothelium from the adjacent corneal stroma.
+Unlike Bowman’s membrane, Descemet’s membrane readily regenerates after injury.
+It is produced continuously but slowly thickens with age.
+Strands from the pectinate ligament penetrate the ciliary muscle and sclera and may help to maintain the normal curvature of the cornea by exerting tension on Descemet’s membrane.
+The corneal endothelium provides for metabolic exchange between the cornea and aqueous humor.
+The corneal endothelium is a single layer of squamous cells covering the surface of the cornea that faces the anterior chamber (see Fig.
+24.4).
+The cells are joined by well-developed zonulae adherentes, relatively leaky zonulae occludentes, and desmosomes.
+Virtually all of the metabolic exchanges of the cornea occur across the endothelium.
+The endothelial cells contain many mitochondria and vesicles and an extensive rough-surfaced endoplasmic reticulum (rER) and Golgi apparatus.
+They demonstrate endocytotic activity and are engaged in active transport.
+Transparency of the cornea requires precise regulation of the water content of the stroma.
+Physical or metabolic damage to the endothelium leads to rapid corneal swelling and, if the damage is severe, corneal opacity.
+Restoration of endothelial integrity is usually followed by deturgescence, although corneas can swell beyond their ability for self-repair.
+Such swelling can result in permanent focal opacities caused by aggregation of collagen fbrils in the swollen cornea.
+Essential sulfated glycosaminoglycans that normally separate the corneal collagen fbers are extracted from the swollen cornea.
+Human corneal endothelium has a limited proliferative capacity.
+Severely damaged endothelium can only be repaired by transplantation of a donor cornea.
+Recent studies indicate that the periphery of the cornea represents a regenerative zone of the corneal endothelial cells.
+However, soon after corneal transplantation, endothelial cells exhibit contact inhibition when exposed to the extracellular matrix of Descemet’s membrane.
+This fnding that inhibitory factors released by Descemet’s membrane prevent proliferation of endothelial cells has focused some current corneal research on reversal or prevention of this inhibition with exogenous growth factors.
+The sclera is an opaque layer that consists predominantly of dense connective tissue.
+The sclera is a thick fibrous layer containing flat collagen bundles that pass in various directions and in planes parallel to its surface.
+Both the collagen bundles and fibrils that form them are irregular in diameter and arrangement.
+Interspersed between the collagen bundles are fine networks of elastic fibers and a moderate amount of ground substance.
+Fibroblasts are scattered among these fibers (Plate 107, page 926).
+The opacity of the sclera, like that of other dense connective tissues, is primarily attributable to the irregularity of its structure.
+ The substantia propria (sclera proper, also called
+
+Tenon’s capsule), is the investing fascia of the eye and is composed of a dense network of thick collagen fibers.
+ The suprachoroid lamina (lamina fusca), the inner aspect of the sclera, is located adjacent to the choroid and contains thinner collagen fibers and elastic fibers as well as fibroblasts, melanocytes, macrophages, and other connective tissue cells.
+In addition, the episcleral space (Tenon’s space) is located between the episcleral layer and substantia propria of the sclera.
+This space and the surrounding periorbital fat allow the eye to rotate freely within the orbit.
+The tendons of the extraocular muscles attach to the substantia propria of the sclera.
+The corneoscleral limbus is the transitional zone between the cornea and sclera.
+At the junction of the cornea and sclera (Fig.
+24.6 and Plate 107, page 926), Bowman’s membrane ends abruptly.
+The overlying epithelium at this site thickens from the 5 cell layers of the cornea to the 10 to 12 cell layers of the conjunctiva.
+The surface of the limbus is composed of two distinct types of epithelial cells: one type constitutes the conjunctival cells and the other corneal epithelial cells.
+At this junction, the corneal lamellae become less regular as they merge with the oblique bundles of collagen fibers of the sclera.
+An abrupt transition from the avascular cornea to the well-vascularized sclera also occurs here.
+The limbus region, specifically, the iridocorneal angle, contains the apparatus for the outflow of aqueous humor (Fig.
+24.7).
+This sinus encircles the eye (see Figs.
+24.6 and 24.7).
+The aqueous humor is produced by the ciliary processes that border the lens in the posterior chamber of the eye.
+The fluid passes from the posterior chamber into the anterior chamber through the valvelike potential opening between the iris and lens.
+Changes in the iridocorneal angle may lead to blockage in the drainage of aqueous humor causing glaucoma (see Folder 24.1).
+The iridocorneal angle can be visualized during eye examination using a gonioscope, a specialized optical device that utilizes mirrors or prisms to refect the light from the iridocorneal angle into the direction of the observer.
+In conjunction with a slit lamp or operating microscope, the ophthalmologist can examine this region to monitor various eye conditions associated with glaucoma.
+canal of Schlemm ciliary muscle ciliary process zonular fibers
+
+FIGURE 24.6 • Schematic diagram of the structure of the eye.
+This drawing shows a horizontal section of the eyeball with color-coded layers of its wall.
+Upper inset.
+Enlargement of the anterior and posterior chambers is shown in more detail.
+Note the location of the iridocorneal angle and canal of Schlemm (scleral venous sinus), which drains the aqueous humor from the anterior chamber of the eye.
+Lower inset.
+Typical organization of the cells and nerve fibers of the fovea.
+these cells faces the posterior chamber of the eye.
+The degree of pigmentation is so great that neither the nucleus nor character of the cytoplasm can be seen in the light microscope.
+Located beneath this layer is a layer of myoepithelial cells, the anterior pigment myoepithelium.
+The apical (posterior) portions of these myoepithelial cells are laden with melanin granules, which effectively obscure their boundaries with the adjacent posterior pigment epithelial cells.
+The number of melanocytes in the stroma is responsible for variation in eye color.
+The function of these pigment-containing cells in the iris is to absorb light rays.
+If there are few melanocytes in the stroma, eye color is derived from light refected from the pigment present in the cells of the posterior surface of the iris, giving it a blue appearance.
+As the amount of pigment present in the stroma increases, the color changes from blue to shades of greenish blue, gray, and, fnally, brown.
+The process of adaptation (increasing or decreasing the size of the pupil) ensures that only the appropriate amount of light enters the eye.
+Failure of the
+
+FIGURE 24.7 • Photomicrograph of the ciliary body and iridocorneal angle.
+This photomicrograph of the human eye shows the anterior portion of the ciliary body and parts of the iris and sclera.
+The inner surface of the ciliary body forms radially arranged, ridge-shaped elevations, the ciliary processes, to which the zonula fibers are anchored.
+Anterior to the ciliary body, between the iris and the cornea, is the iridocorneal angle.
+The scleral venous sinus (canal of Schlemm) located in close proximity to this angle drains the aqueous humor to regulate intraocular pressure.
+120.
+The inset shows that the ciliary epithelium consists of two layers, the outer pigmented layer and the inner nonpigmented layer.
+480.
+pupil to respond when light is shined into the eye— “pupil fxed and dilated”—is an important clinical sign showing lack of nerve or brain function.
+Just before ophthalmoscopic examination, mydriatic agents such as atropine are given as eye drops to cause dilation of the pupil.
+These grooves mark the anterior limit of both the retina and the choroid.
+The anterior third of the ciliary body has about 75 radial ridges or ciliary processes (see Fig.
+24.7).
+The fibers of the zonule arise from the grooves between the ciliary processes.
+The layers of the ciliary body are similar to those of the iris and consist of a stroma and an epithelium.
+The epithelial layer covering the internal surface of the ciliary body is a direct continuation of the two layers of the retinal epithelium (see Fig.
+24.1).
+The muscle fibers spread out in several directions and are classified into three functional groups on the basis of their direction and insertion:
+
+Glaucoma is a clinical condition resulting from increased intraocular pressure over a sustained period of time.
+It can be caused by excessive secretion of aqueous humor or impedance of the drainage of aqueous humor from the an-terior chamber.
+The internal tissues of the eye, particularly the retina, are nourished by the diffusion of oxygen and nutrients from the intraocular vessels.
+Blood flows normally through these vessels (including the capillaries and veins) when the hydrostatic pressure within the vessels exceeds the intraocular pressure.
+If the drainage of the aqueous humor is impeded, the intraocular pressure increases be-cause the layers of the eye do not allow the wall to expand.
+This increased pressure interferes with normal retinal nour-ishment and function, causing the retinal nerve fiber layer to atrophy (Fig.
+F24.1.1).
+There are two major types of glaucoma:  Open-angle glaucoma is the most common type of glaucoma and the leading cause of blindness among adults.
+The removal of aqueous humor is obstructed be-cause of reduced flow through the trabecular meshwork of the iridocorneal angle into the scleral venous sinus (canal of Schlemm).
+ Close-angle glaucoma (acute glaucoma) is much less common and is characterized by a narrowed irido-corneal angle that obstructs inflow of the aqueous humor into the scleral venous sinus.
+Visual deficits associated with glaucoma include blurring of vision and impaired dark adaptation (symptoms that indicate loss of normal retinal function) and halos around lights (a symptom indicating corneal endothelial damage).
+If the con-dition is not treated, the retina will be permanently damaged, and blindness will occur.
+Treatments are directed  toward lowering the intraocular pressure by decreasing the rate of production of aqueous humor or eliminating the cause of the obstruction of normal drainage.
+Recently,  carbonic anhydrase inhibitors that specifically inhibit carbonic an-hydrase isoenzyme CA-II, which plays an  important role in the production of aqueous humor in humans, are used as the pharmacologic treatment of choice.
+Dorzolamide and brinzolamide are two carbonic anhydrase inhibitors that are currently available as eyedrops to treat glaucoma.
+ FOLDER 24.1 Clinical Correlation: Glaucoma
+
+FIGURE F24.1.1 • Glaucoma.
+This image shows a view of the fundus of the left eye in a patient with advanced glaucoma.
+As a result of the increased intraocular pressure, retinal nerve fibers undergo atrophy and shrink in size.
+Note a pale optic disc in the center of the image with a less pronounced rim due to atrophy of nerve fibers.
+Enlargement of the optic nerve cup (central area of the optic disc) is also visible and a characteristic finding for glaucoma.
+Compare this image to a normal retina in Fig.
+24.14.
+(Courtesy of Dr.
+Renzo A.
+It also may help open the iridocorneal angle and facilitate drainage of the aqueous humor.
+The basal lamina (not visible) faces the posterior chamber of the eye.
+Because of intense pigmentation, the histologic features of these cells are not discernible.
+Just anterior to these cells is the anterior pigment myoepithelium layer (the dashed line separates the two layers).
+The ciliary epithelium has three principal functions:  Secretion of aqueous humor Participation in the blood–aqueous barrier (part of the blood–ocular barrier  Secretion and anchoring of the zonular fbers that form the suspensory ligament of the lens
+
+The inner cell layer of the ciliary epithelium has a basal lamina facing the posterior and vitreous chambers.
+The cells in this layer are nonpigmented.
+The cell layer that has its basal lamina facing the connective tissue stroma of the ciliary body is heavily pigmented and is directly continuous with the pigmented epithelial layer of the retina.
+The double-layered ciliary epithelium continues over the iris, where it becomes the posterior pigmented epithelium and anterior pigmented myoepithelium.
+The zonular fibers extend from the basal lamina of the nonpigmented epithelial cells of the ciliary processes and insert into the lens capsule (the thickened basal lamina of the lens).
+The aqueous humor passes from the ciliary body toward the lens, and then between the iris and lens, before it reaches the anterior chamber of the eye (see Fig.
+24.6).
+In the anterior chamber of the eye, the aqueous humor passes laterally to the angle formed between the cornea and iris.
+The choroid is the portion of the vascular coat that lies deep to the retina.
+It lies between the sclera and retina (see Fig.
+24.1).
+A potential space, the perichoroidal space (between the sclera and retina), is traversed by thin, ribbon-like, branching lamellae or strands that pass from the sclera to the choroid.
+Lymphatic channels called epichoroid lymph spaces, long and short posterior ciliary vessels, and nerves on their way to the front of the eye are also present in the suprachoroid lamina.
+Most of the blood vessels decrease in size as they approach the retina.
+The largest vessels continue forward beyond the ora serrata into the ciliary body.
+These vessels can be seen with an ophthalmoscope.
+The vessels of this layer provide nutrients to the cells of the retina.
+The fenestrated capillaries have lumina that are large and irregular in shape.
+Bruch’s membrane measures 1 to 4 m in thickness and lies between the choriocapillary layer and the pigment epithelium of the retina.
+It runs from the optic nerve to the ora serrata, where it undergoes modifications before continuing into the ciliary body.
+Bruch’s membrane is a thin, amorphous refractile layer, also called the lamina vitrea.
+The transmission electron microscope (TEM) reveals its structure as consisting of a multilaminar sheet containing a center layer of elastic and collagen fibers.
+Five different layers are identified in Bruch’s membrane:  The basal lamina of the endothelial cells of the choriocap illary layer  A layer of collagen fibers approximately 0.5 m thick  A layer of elastic fibers approximately 2 m thick  A second layer of collagen fibers (thus forming a “sandwich” around the intervening elastic tissue layer)  The basal lamina of the retinal epithelial cells
+
+At the ora serrata, the collagenous and elastic layers disappear into the ciliary stroma, and Bruch’s membrane becomes continuous with the basal lamina of the RPE of the ciliary body.
+The retina represents the innermost layer of the eye.
+The retina, derived from the inner and outer layers of the optic cup, is the innermost of the three concentric layers of the eye (see Fig.
+24.1c).
+It consists of two basic layers:  The neural retina or retina proper is the inner layer that contains the photoreceptor cells.
+A potential space exists between the two layers of the retina.
+The two layers may be separated mechanically in the preparation of histologic specimens.
+Separation of the layers, “retinal detachment” (Folder 24.2), also occurs in the living state because of eye disease or trauma.
+In the neural retina, two regions or portions that differ in function are recognized:  The nonphotosensitive region (nonvisual part), located anterior to the ora serrata, lines the inner aspect of the ciliary body and the posterior surface of the iris (this portion of the retina is described in the sections on the iris and  ciliary body).
+ The photosensitive region (optic part) lines the inner surface of the eye posterior to the ora serrata except where it is pierced by the optic nerve (see Fig.
+24.1).
+The site where the optic nerve joins the retina is called the optic disc or optic papilla.
+Because the optic disc is devoid of photoreceptor cells, it is a blind spot in the visual field.
+The fovea centralis is a shallow depression located about 2.5 mm lateral to the optic disc.
+It is the area of greatest visual acuity.
+The visual axis of the eye passes through the fovea.
+A yellow-pigmented zone called the macula lutea surrounds the fovea.
+In relative terms, the fovea is the region of the retina that contains the highest concentration and most precisely ordered arrangement of the visual elements.
+Layers of the Retina
+
+Ten layers of cells and their processes constitute the retina.
+Before discussing the ten layers of the retina, it is important to identify the types of cells found there.
+This identification will aid in understanding the functional relationships of the cells.
+Studies of the retina in primates have identified at least 15 types of neurons that form at least 38 different types of synapses.
+24.9):  Photoreceptor cells—the retinal rods and cones  Conducting neurons—bipolar neurons and ganglion cells  Association neurons and others—horizontal, centrifugal, interplexiform, and amacrine neurons  Supporting (neuroglial) cells—Mler’s cells, microglial cells, and astrocytes
+
+The specific arrangement and associations of the nuclei and processes of these cells result in the retina being organized in ten layers that are seen with the light microscope.
+The ten layers of the retina, from outside inward, are (Figs.
+24.9 and 24.10).
+1.
+Retinal pigment epithelium (RPE)—the outer layer of the retina, actually not part of the neural retina but intimately associated with it 2.
+Layer of rods and cones—contains the outer and inner segments of photoreceptor cells
+
+A potential space exists in the retina as a vestige of the space between the apical surfaces of the two epithelial lay-ers of the optic cup.
+If this space expands, the neural retina separates from the retinal pigment epithelium (RPE), which remains attached to the choroid layer.
+This condition is called retinal detachment.
+As a result of retinal detach-ment, the photoreceptor cells are no longer supplied by nu-trients from the underlying vessels in the choriocapillary plexus of the choroid.
+Clinical symptoms of retinal detachment include visual sensations commonly described as a “shower of pepper” or floaters.
+These are caused by red blood cells extravasated from the capillary vessels that have been injured during the retinal tear or detachment.
+In addition, some individuals describe sudden flashes of light, as well as a “web” or “veil” in front of the eye in conjunction with the onset of floaters.
+A detached retina can be observed and diagnosed during ophthalmoscopic eye examination (Fig.
+F24.2.1).
+If not repositioned quickly, the detached area of the retina will undergo necrosis, resulting in blindness.
+More commonly, as the vitreous body ages (in the sixth and sev-enth decades of life), it tends to shrink and pull away from the neural retina, which causes single or multiple tears in the neural retina.
+An argon laser is often used to repair reti-nal detachment by photocoagulating the edges of the de-tachment and producing scar tissue.
+This method prevents the retina from further detachment and facilitates the repo-sitioning of photoreceptor cells.
+ FOLDER 24.2 Clinical Correlation: Retinal Detachment fovea area ofretinalarea of detachmentretinal detachment optic disc FIGURE F24.2.1 • Retinal detachment.
+This image shows a view of the fundus of the right eye in a patient with retinal detachment.
+The central retinal vessels emerging from the optic disc are in focus, but in the area of the retinal detachment they appear to be out of focus.
+This is due to the fact that the area of retinal detachment is elevated (note multiple ridges and shadows) and is located anterior to the plane of focus of the ophtalmoscope.
+(Courtesy of Dr.
+Renzo A.
+Zaldivar.) 3.
+Outer limiting membrane—the apical boundary of Mler’s cells 4.
+Outer nuclear layer—contains the cell bodies (nuclei) of retinal rods and cones 5.
+Outer plexiform layer—contains the processes of retinal rods and cones and processes of the horizontal, amacrine, and bipolar cells that connect to them 6.
+Layer of optic nerve fbers—contains processes of ganglion cells that lead from the retina to the brain 10.
+Inner limiting membrane—composed of the basal lamina of Mler’s cells
+
+Each of the layers is more fully described in the following sections (see corresponding numbers).
+The cells of the RPE (layer 1) have extensions that surround the processes of the rods and cones.
+The RPE is a single layer of cuboidal cells about 14 m wide and 10 to 14 m tall.
+The cells rest on Bruch’s membrane of the choroid layer.
+The pigment cells are tallest in the fovea and adjacent regions, which accounts for the darker color of this region.
+Adjacent RPE cells are connected by a junctional complex consisting of gap junctions and elaborate zonulae occludentes and adherentes.
+This junctional complex is the site of the blood–retina barrier.
+The pigment cells have cylindrical sheaths on their apical surface that are associated with, but do not directly contact, the tip of the photoreceptor processes of the adjacent rod and cone cells.
+Complex cytoplasmic processes project for a short distance between the photoreceptor cells of the rods and cones.
+Numerous elongated melanin granules, unlike those found elsewhere in the eye, are present in many of these processes.
+These changes lead to deterioration of the overlying photosensi-tive retina, resulting in the formation of blind spots in the visual field (Fig.
+F24.3.1).
+Wet ARMD is a complication of dry ARMD caused by neovascularization of blind spots of the retina in the large drusen.
+These newly formed, thin, fragile vessels frequently leak and produce exudates and hemorrhages in the space just beneath the retina, result-ing in fibrosis and scarring.
+These changes are responsi-ble for the progressive loss of central vision over a short time.
+The treatment of wet ARMD includes conventional laser treatment therapy; however, new surgical methods such as macular translocation have been recently introduced.
+In this procedure, the retina is detached, translocated, and reattached in a new location, away from the choroid neovascular tissue.
+Conventional laser treat-ment is then applied to destroy pathologic vessels with-out destroying central vision.
+FIGURE F24.3.1 • Photograph depicting the visual feld in individuals with age-related macular degeneration.
+Note that central vision is absent because of the changes in the macula region of the retina.
+To maximize their remaining vision, individuals with this condition are instructed to use eccentric fixation of their eyes.
+endoplasmic reticulum (sER) surround the melanin granules and residual bodies that are present in the cytoplasm.
+The RPE serves several important functions, including the following:  It absorbs light passing through the neural retina to prevent reflection and resultant glare.
+ It isolates the retinal cells from blood-borne substances.
+It serves as a major component of the blood–retina barrier via tight junctions between RPE cells.
+ It participates in restoring photosensitivity to visual pigments that were dissociated in response to light.
+The metabolic apparatus for visual pigment resynthesis is present in the RPE cells.
+ It phagocytoses and disposes of membranous discs from the rods and cones of the retinal photoreceptor cells.
+The rods and cones of the photoreceptor cell (layer 2) extend from the outer layer of the neural retina to the pigment epithelium.
+The rods and cones are the outer segments of photoreceptor cells whose nuclei form the outer nuclear layer of the retina (Figs.
+24.10 and 24.11).
+The light that reaches the photoreceptor cells must first pass through all of the internal layers of the neural retina.
+The retina contains approximately 120 million rods and 7 million cones.
+The rods are about 2 m thick and 50 m long (ranging from about 60 m at the fovea to 40 m peripherally).
+The cones vary in length from 85 m at the fovea to 25 m at the periphery of the retina.
+Functionally, the rods are more sensitive to light and are the receptors used during periods of low light intensity (e.g., at dusk or at night).
+The rod pigments have a maximum absorption at 496 nm of visual spectrum, and the image provided is one composed of gray tones (a “black and white picture”).
+In contrast, the cones exist in three classes: L, M, and S (long-, middle-, and short-wavelength sensitive, respectively) that cannot be distinguished morphologically.
+They are less sensitive to low light but more sensitive to red, green, and blue regions of the visual spectrum.
+Each class of cones contains a different visual pigment molecule that is activated by the absorption of light at the blue (420 nm), green (531 nm), and red (588 nm) ranges in the color spectrum.
+Cones provide a visual image composed of color by mixing the appropriate proportion of red, green, and blue light.
+segment of cones outer membrane outer segment of cones and rods
+
+FIGURE 24.9 • Schematic drawing of the layers of the retina.
+Light enters the retina and passes through the inner layers of the retina before reaching the photoreceptor cells of the rods and cones that are closely associated with the pigment epithelium.
+The specificity of the cones provides a functional basis to explain color blindness.
+Trichromats, almost 90% of the population, are those people who can mix a given color from impulses generated in all three classes of cones.
+True color-blind individuals (almost all are male) are dichromats and are believed to have a defect in the red-, green-, or (much less commonly) blue-sensitive cones.
+They are able to distinguish different colors by matching the impulses generated by any of the two normal classes of cones.
+In addition, about 6% of the population of trichromats matches colors with an unusual proportion of red and green.
+These individuals are called anomalous trichromats.
+Each rod and cone photoreceptor consists of three parts:  The outer segment of the photoreceptor is roughly cylindrical or conical (hence, the descriptive name rod or cone).
+This portion of the photoreceptor is intimately related to microvilli projecting from the adjacent pigment epithelial cells.
+ The connecting stalk contains a cilium composed of nine peripheral microtubule doublets extending from a basal body.
+In this layer of
+
+FIGURE 24.10 • Photomicrograph of a human retina.
+On the basis of histologic features that are evident in this micrograph, the retina can be divided into ten layers as indicated on this photomicrograph.
+The chromophore of rods is a vitamin A–derived carotenoid called retinal.
+Thus, an adequate intake of vitamin A is essential for normal vision.
+Prolonged dietary defciency of vitamin A leads to the inability to see in dim light (night blindness).
+The interior of the discs of cones is continuous with the extracellular space.
+In contrast, although visual proteins are constantly produced in retinal cones, the proteins are incorporated into cone discs located anywhere in the outer segment.
+Vision is a process by which light striking the retina is converted into electrical impulses that are transmitted to the brain.
+The impulses produced by light reaching the photoreceptor cells are conveyed to the brain by an elaborate network of nerves.
+The conversion of the incident light into nerve impulses is called visual processing and involves two basic steps:  Step 1 is a photochemical reaction that occurs in the outer segment of the rod and cone receptors as absorbed light energy causes conformational changes in the chromophores.
+The activated opsin molecules interact with a G-protein called transducin.
+Transducin then activates phosphodiesterase, which breaks down cyclic GMP (cGMP).
+In the dark, high levels of cGMP in the photoreceptor cells are bound to the cytoplasmic surface of Na channels, causing them to stay open.
+As a result, photoreceptor cells have a low membrane potential.
+ Step 2 consists of a decrease in the concentration of cGMP within the cytoplasm of the inner segment of the photoreceptor cells.
+This decrease in glutamate secretion is detected by bipolar cells of the retina, which initiate electrical impulses that are conveyed to the brain.
+In rods, absorbed light energy causes conformational changes in retinal, converting it to retinol.
+The conversion of retinal to retinol results in its release from scotopsin (a reaction called bleaching).
+The energy for this process is provided by the mitochondria located in the inner segment.
+Mler’s cells and pigment epithelial cells
+
+FIGURE 24.12 • Electron micrographs of portions of the inner and outer segments of cones and rods.
+a.
+This electron micrograph shows the junction between the inner and outer segments of the rod cell.
+The outer segments contain the horizontally flattened discs.
+The plane of this section passes through the connecting stalk and cilium.
+A centriole, a cilium and its basal body, and a calyceal process are identified.
+32,000.
+b.
+Another electron micrograph shows a similar section of a cone cell.
+The interior of the discs in the outer segment of the cone is continuous with the extracellular space (arrows).
+32,000.
+(Courtesy of Dr.
+Toichiro Kuwabara.) also participate in the interconversion of retinal and retinol and the reactions necessary for the resynthesis of rhodopsin.
+During normal functioning of the photoreceptor cells, the membranous discs of the outer segment are shed and phagocytosed by the pigment epithelial cells (Fig.
+24.13).
+It is estimated that each of these cells is capable of phagocytosing and disposing of about 7,500 discs per day.
+The discs are constantly turning over, and the production of new discs must equal the rate of disc shedding.
+Discs are shed from both rods and cones.
+In rods, after a period of sleep, a burst of disc shedding occurs as light first enters the eye.
+The time of disc shedding in cones is more variable.
+The shedding of discs in cones also enables the receptors to eliminate superfluous membrane.
+Although not fully understood, the shedding process in cones also alters the size of the discs so that the conical form is maintained as discs are released from the distal end of the cone.
+FIGURE 24.13 • Electron micrograph of the retinal pigment epithelium in association with the outer segments of rods and cones.
+Retinal pigment epithelial cells (RPE) contain numerous elongated melanin granules that are aggregated in the apical portion of the cell, where the microvilli extend from the surface toward the outer segments of the rod and cone cells.
+The retinal pigment epithelial cells contain numerous mitochondria and phagosomes.
+The arrow indicates the location of the junctional complex between two adjacent cells.
+20,000.
+(Courtesy of Dr.
+Toichiro Kuwabara.)
+
+The outer limiting membrane (layer 3) is formed by a row of zonulae adherentes between Mler’s cells.
+The outer limiting membrane is not a true membrane.
+It is a row of zonulae adherentes that attaches the apical ends of Mler’s cells (i.e., the end that faces the pigment epithelium) to each other and to the rods and cones (see Fig.
+24.10).
+Because Mler’s cells end at the base of the inner segments of the receptors, they mark the location of this layer.
+Thus, the supporting processes of Mler’s cells, on which the rods and cones rest, are pierced by the inner and outer segments of the photoreceptor cells.
+This layer is thought to be a metabolic barrier that restricts the passage of large molecules into the inner layers of the retina.
+The outer nuclear layer (4) contains the nuclei of the retinal rods and cones.
+The region of the rod cytoplasm that contains the nucleus is separated from the inner segment by a tapering process of the cytoplasm.
+In cones, the nuclei are located close to the outer segments, and no tapering is seen.
+The cone nuclei stain lightly and are larger and more oval than rod nuclei.
+Rod nuclei are surrounded by only a thin rim of cytoplasm.
+In contrast, a relatively thick investment of cytoplasm surrounds the cone nuclei (see Fig.
+24.11).
+The outer plexiform layer is formed by the processes of retinal rods and cones and the processes of horizontal, interplexiform, amacrine, and bipolar cells.
+The fovea is also unique in that the compactness of the inner neural layers of the retina causes the photoreceptor cells to be oriented obliquely.
+Horizontal cell dendritic processes synapse with photoreceptor cells throughout the retina and further contribute to the elaborate neuronal connections in this layer.
+Mler’s cells form the scaffolding for the entire retina.
+Their processes invest the other cells of the retina so completely that they fill most of the extracellular space.
+The basal and apical ends of Mler’s cells form the inner and outer limiting membranes, respectively.
+Microvilli extending from their apical border lie between the photoreceptor cells of the rods and cones.
+Capillaries from the retinal vessels extend only to this layer.
+The rods and cones carry out their metabolic exchanges with extracellular fluids transported across the blood–retina barrier of the RPE.
+The four types of conducting cells—bipolar, horizontal, interplexiform, and amacrine—found in this layer have distinct orientations (see Fig.
+24.9).
+ Bipolar cells and their processes extend to both the inner and outer plexiform layer.
+In the peripheral regions of the retina, the axons of bipolar cells pass to the inner plexiform layer where they synapse with several ganglion cells.
+In the peripheral regions of the retina, a single ganglion cell may synapse with a hundred bipolar cells.
+In marked contrast, in the macular region surrounding the fovea, the bipolar cells are smaller (some authors refer to them as “midget” bipolar cells), and they tend to make one-to-one connections with ganglion cells.
+Over most of the retina, the ganglion cells are only a single layer of cells.
+At the macula, however, they are piled as many as eight deep, although they are absent over the fovea itself.
+The axonal processes of the ganglion cells form a flattened layer running parallel to the retinal surface.
+This layer increases in depth as the axons converge at the optic disc (Fig.
+24.14).
+The axons are thin, nonmyelinated processes measuring as much as 5 m in diameter (see Fig.
+24.10).
+The retinal vessels, including the superficial capillary network, are primarily located in this layer.
+The inner limiting membrane (layer 10) consists of a basal lamina separating the retina from the vitreous body.
+The inner limiting membrane forms the innermost boundary of the retina.
+It serves as the basal lamina of Mler’s cells (see Fig.
+24.10).
+In younger individuals, refections from the internal limiting membrane produce a retinal sheen that is seen during ophthalmoscopic examination of the eye.
+Specialized Regions of the Retina
+
+The fovea (fovea centralis) appears as a small (1.5 mm in diameter), shallow depression located at the posterior pole of the optical axis of the eye.
+Its central region, known as the foveola, is about 200 m in diameter (see Fig.24.14).
+Except for the photoreceptor layer, most of the layers of the retina are markedly reduced or absent in this region (see Fig.
+24.6).
+Here the photoreceptor is composed entirely of cones (approximately 4,000) that are longer and more slender and rodlike than they are elsewhere.
+In this area, the retina is specialized for discrimination of details and color vision.
+The ratio between cones and ganglion cells is close to 1:1.
+Retinal vessels are absent in the fovea, allowing light to pass unobstructed into the cone’s outer segment.
+The adjacent pigment epithelial cells and choriocapillaris are also thickened in this region.
+The macula lutea is the area surrounding the fovea, approximately 5.5 mm in diameter.
+It is yellowish because of the presence of yellow pigment (xanthophyll).
+The macula lutea contains approximately 17,000 cones and gains rods at its periphery.
+Retinal vessels are also absent in this region.
+Here the retinal cells and their processes, especially the ganglion cells, are heaped up on the sides of the fovea so that light may pass unimpeded to this most sensitive area of the retina.
+Vessels of the Retina
+
+The central retinal artery and central retinal vein, the vessels that can be seen and assessed with an ophthalmoscope, pass through the center of the optic nerve to enter the bulb of the eye at the optic disc (see Fig.
+24.2 and page 898,
+
+FIGURE 24.14 • Normal view of the fundus in ophthalmoscopic examination of the right eye.
+The site where the axons converge to form the optic nerve is called the optic disc.
+Because the optic disc is devoid of photoreceptor cells, it is a blind spot in the visual field.
+From the center of the optic nerve (clinically called the optic cup), central retinal vessels emerge.
+Zaldivar.) the section on the development of the eye).
+The central retinal artery provides nutrients to the inner retinal layers.
+As the vessels pass laterally, they also move deeper within the inner retinal layers.
+Branches from these vessels form a capillary plexus that reaches the inner nuclear layer and therefore provides nutrients to the inner retinal layers (layers 6–10; see pages 907–908).
+The branches of the central retinal artery do not anastomose and therefore are classifed as anatomic end arteries.
+Evaluation of the retinal vessels and appearance of the optic disc during the ophthalmoscopy not only provides important information on the state of the eye but also provides early clinical signs of a number of conditions, including elevated intracranial pressure, hypertension, glaucoma, and diabetes.
+Release of tension causes the lens to fatten or accommodate to bend light rays originating close to the eye so that they focus on the retina.
+The lens has three principal components (Fig.
+24.15):  The lens capsule is a thick basal lamina measuring ap proximately 10 m to 20 m produced by the anterior lens cells.
+ The Subcapsular epithelium is a cuboidal layer of cells present only on the anterior surface of the lens.
+ The lens fbers are structures derived from subcapsular epithelial cells.
+The lens capsule, composed primarily of type IV collagen and proteoglycans, is elastic.
+It is thickest at the equator where the fibers of the zonule attach to it.
+Gap junctions connect the cuboidal cells of the subcapsular epithelium.
+They have few cytoplasmic organelles and stain faintly.
+The apical region of the cell is directed toward the internal aspect of the lens and the lens fbers, with which they form junctional complexes.
+The lens increases in size during normal growth and then continues to produce new lens fibers at an ever-decreasing rate throughout life.
+The vitreous body is the transparent jellylike substance that fills the vitreous chamber in the posterior segment of the eye.
+The vitreous body is loosely attached to the surrounding structures, including the inner limiting membrane of the
+
+FIGURE 24.15 • Structure of the lens.
+a.
+This schematic drawing of the lens indicates its structural components.
+Note that the capsule of the lens is formed by the basal lamina of the lens fibers and the subcapsular epithelium located on the anterior surface of the lens.
+Also note the location of the germinal zone at the equatorial area of the lens.
+b.
+retina.
+The main portion of the vitreous body is a homogeneous gel containing approximately 99% water (the vitreous humor), collagen, glycosaminoglycans (principally hyaluronan), and a small population of cells called hyalocytes.
+These cells are believed to be responsible for synthesis of collagen fibrils and glycosaminoglycans.
+Hyalocytes in routine hematoxylin and eosin (H&E) preparation are difficult to visualize.
+Often, they exhibit a well-developed rER and Golgi apparatus.
+Fibroblasts and tissue macrophages are sometimes seen in the periphery of the vitreous body.
+The hyaloid canal (or Cloquet’s canal), which is not always visible, runs through the center of the vitreous body from the optic disc to the posterior lens capsule.
+It is the remnant of the pathway of the hyaloid artery of the developing eye.
+Accessory Structures of the Eye
+
+The conjunctiva lines the space between the inner surface of the eyelids and the anterior surface of the eye lateral to the cornea.
+The conjunctiva is a thin, transparent mucous membrane that extends from the corneoscleral limbus located on the peripheral margin of the cornea across the sclera (bulbar conjunctiva) and covers the internal surface of the eyelids (palpebral conjunctiva).
+It consists of a stratified columnar epithelium containing numerous goblet cells and rests on a lamina propria composed of loose connective tissue.
+The goblet cell secretion is a component of the tears that bathe the eye.
+Conjunctivitis, an infammation of the conjunctiva that is commonly called pinkeye, is characterized by redness, irritation, and watering of the eyes.
+For more clinical information, see Folder 24.4.
+The primary function of the eyelids is to protect the eye.
+The skin of the eyelids is loose and elastic to accommodate their movement.
+Within each eyelid is a flexible support, the tarsal plate, consisting of dense fibrous and elastic tissue.
+In addition, the connective tissue of the eyelid contains tendon fibers of the levator palpebrae superioris muscle that open the eyelid (see Fig.
+24.16).
+In addition to eccrine sweat glands, which discharge their secretions directly onto the skin, the eyelid contains four other major types of glands (see Fig.
+ FOLDER 24.4
+
+Clinical Correlation: Conjunctivitis
+
+Conjunctivitis otherwise known as pinkeye, is an inflam-mation of the conjunctiva.
+It may be localized in either the palpebral conjunctiva or bulbar conjunctiva.
+Individuals may present with relatively nonspecific symptoms and signs that include redness, irritation, and watery discharge from the eye (Fig.
+F24.4.1).
+The symptoms can also mimic a foreign body sensation.
+Extended use of contact lenses can cause an allergic or bacterial conjunctivitis and may be the first sign of more serious ocular disease (i.e., corneal ulcer).
+In general, symptoms that last less than 4 weeks are classified as acute conjunctivitis, and those extending for a longer period are referred to as chronic conjunctivitis.
+Acute conjunctivitis is most commonly caused by bac-teria; a variety of viruses including HIV, varicella-zoster virus (VZV), and herpes simplex virus (HSV); or allergic reac-tions.
+Bacterial conjunctivitis often shows an opaque puru-lent discharge containing white cells and desquamated epithelial cells.
+On eye examination, the purulent discharge and conjunctival papillae help to differentiate between bac-terial and viral etiology.
+Viral conjunctivitis is most common in adults.
+Patients need to be advised to avoid touching their eyes, to wash their hands frequently, and to avoid sharing towels and washcloths.
+Bacterial conjunctivitis is usually treated with antibiotic eye drops or ointments.
+For viral etiology, no antimicrobials therapy is needed.
+However, conservative management with artificial tears to keep the eye lubricated may relieve symptoms.
+This photograph of the lower part of the eyeball with reflected lower eyelid shows an infected conjunctiva.
+The enlarged blood vessels of the conjunctiva are responsible for moderate redness of the eye with conjunctival swelling.
+Zaldivar.)
+
+About 25 tarsal glands are present in the upper  eyelid, and 20 are present in the lower eyelid.
+It presents as a painless cyst usually on the upper eyelid that disappears after a few months without any therapeutic intervention.
+ Sebaceous glands of eyelashes (glands of Zeis) are small, modified sebaceous glands that are connected with and empty their secretion into the follicles of the eyelashes.
+Bacterial infection of these sebaceous glands causes a stye (also called hordeolum), a painful tenderness and redness of the affected area of the eyelid.
+ Apocrine glands of eyelashes (glands of Moll) are small sweat glands with unbranched sinuous tubules that begin as a simple spiral.
+ Accessory lacrimal glands are compound serous tubuloalveolar glands that have distended lumina.
+They are located on the inner surface of the upper eyelids (glands of Wolfring) and in the fornix of the lacrimal sac (glands of Krause).
+All glands of the human eyelid are innervated by neurons of the autonomic nervous system, and their secretion is synchronized with the lacrimal glands by a common neurotransmitter, vasoactive intestinal polypeptide (VIP).
+The eyelashes emerge from the most anterior edge of the lid margin, in front of the openings of the Meibomian glands.
+The lashes are short, stiff, curved hairs and may occur in double or triple rows.
+The lashes on the same eyelid margin may have different lengths and diameters.
+The lacrimal gland produces tears that moisten the cornea and pass to the nasolacrimal duct.
+The lacrimal gland is duct of tarsalgland glands apocrine glands of eyelids (of Moll) eyelids (of Moll) eyelash sebaceous glands(of Zeis) of eyelashes (of Zeis)
+
+FIGURE 24.16 • Structure of the eyelid.
+a.
+This schematic drawing of the eyelid shows the skin, associated skin appendages, muscles, tendons, connective tissue, and conjunctiva.
+Note the distribution of multiple small glands associated with the eyelid and observe the reflection of the palpebral conjunctiva in the fornix of the lacrimal sac to become the bulbar conjunctiva.
+b.
+Photomicrograph of a sagittal section of the eyelid stained with picric acid for better visualization of epithelial components of the skin and the numerous glands.
+Note the presence of the numerous glands within the eyelid.
+The tarsal (Meibomian) gland is the largest gland, and it is located within the dense connective tissue of the tarsal plates.
+This sebaceous gland secretes into ducts opening onto the eyelids.
+20.
+Inset.
+Higher magnification of a tarsal gland from the boxed area, showing the typical structure of a holocrine gland.
+60.
+located beneath the conjunctiva on the upper lateral side of the orbit (Fig.
+24.17).
+The lacrimal gland consists of several separate lobules of tubuloacinar serous glands.
+The acini have large lumina lined with columnar cells.
+Approximately 12 ducts drain from the lacrimal gland into the reflection of conjunctiva just beneath the upper eyelid, known as the fornix of the lacrimal sac.
+Tears drain from the eye through lacrimal puncta, the small openings of the lacrimal canaliculi, located at the medial angle.
+The upper and lower canaliculi join to form the common canaliculus, which opens into the lacrimal sac.
+Tears protect the corneal epithelium and contain antibacterial and UV-protective agents.
+Tears keep the conjunctiva and corneal epithelium moist and wash foreign material from the eye as they flow across the corneal surface toward the medial angle of the eye (see Fig.
+24.17).
+The thin film of tears covering the corneal surface is not homogeneous but a mixture of products secreted by the lacrimal glands, the accessory lacrimal glands, the goblet cells of the conjunctiva, and the tarsal glands of the eyelid.
+FIGURE 24.17 • Schematic diagram of the eye and lacrimal apparatus.
+The eye is moved within the orbit by coordinated contraction of extraocular muscles.
+Six muscles of the eyeball (also called extraocular or extrinsic muscles) attach to each eye.
+All of the remaining extraocular muscles are innervated by the oculomotor nerve (cranial nerve III).
+The combined, precisely controlled action of these muscles allows vertical, lateral, and rotational movement of the eye.
+Normally, the actions of the muscles of both eyes are coordinated so that the eyes move in parallel (called conjugate gaze).
+The human eye is a complex sensory organ that provides sight.
+The wall of the eye consists of three concentric layers or coats: the retina, the inner layer; the uvea, the middle or vascular layer; and the corneosclera, the outer fibrous layer.
+The eye is often compared to a simple camera with a lens to capture and focus light, a diaphragm to regulate the amount of light, and film to record the image.
+In the eye, the cornea and lens concentrate and focus light on the retina.
+The iris, located between the cornea and lens, regulates the size of the pupil through which light enters the eye.
+Photoreceptor cells (rods and cones) in the retina detect the intensity (rods) and color (cones) of the light that reaches them and encode the various parameters for transmission to the brain via the optic nerve (cranial nerve II).
+The eye measures 25 mm in diameter.
+The extraocular muscles are coordinated so that both eyes move synchronously, with each moving symmetrically around its own central axis.
+A thick layer of adipose tissue partially surrounds and cushions the eye as it moves within the orbit.
+Modifed drawing of human eye, meridional perspective by E.
+Sobotta.
+The innermost layer is the retina (R), which consists of several layers of cells.
+The receptor components of the retina are situated in the posterior three fifths of the eyeball.
+At the anterior boundary of the receptor layer, the ora serrata (OS), the retina becomes reduced in thickness, and nonreceptor components of the retina continue forward to cover the posterior or inner surface of the ciliary body (CB) and the iris (I).
+This anterior nonreceptor extension of the inner layer is highly pigmented, and the pigment (melanin) is evident as the black inner border of these structures.
+The uvea, the middle layer of the eyeball, consists of the choroid, the ciliary body, and the iris.
+On this basis, the choroid (Ch) is identified as being just external to the pigmented layer of the retina.
+It is also highly pigmented; the choroidal pigment is evident as a discrete layer in several parts of the section.
+Anterior to the ora serrata, the uvea is thickened; here, it is called the ciliary body (CB).
+The outermost layer of the eyeball, the fbrous layer, consists of the sclera (S) and the cornea (C).
+Both of these contain collagenous fibers as their main structural element; however, the cornea is transparent, and the sclera is opaque.
+The extrinsic muscles of the eye insert into the sclera and effect movements of the eyeball.
+A deep depression in the neural retina lateral to the optic nerve (above the ON in this figure) is the fovea centralis (FC ), the thinnest and most sensitive portion of the neural retina.
+The lens is considered in Plate 107.
+Just posterior to the lens is the large cavity of the eye, the vitreous cavity (V ), which is filled with a thick jellylike material, the vitreous humor or body.
+Anterior to the lens are two additional, fluid-filled chambers of the eye, the anterior chamber (AC ) and the posterior chamber (PC ), separated by the iris.
+KEY AC, anterior chamber C, cornea CB, ciliary body Ch, choroid FC, fovea centralis I, iris L, lens ON, optic nerve OS, ora serrata PC, posterior chamber R, retina S, sclera V, vitreous cavity arrows, muscle insertions
+
+PLATE 105 Eye II: Retina
+
+The retina and optic nerve are projections of the forebrain.
+The neural retina is a multilayered structure consisting of photoreceptors (rods and cones), neurons, some of which are specialized as conducting and associating neurons, and supporting cells (Mler’s cells).
+External to the neural retina is a layer of simple columnar retinal pigment epithelium (RPE).
+Processes of Mler’s cells ramify virtually through the entire thickness of the retina.
+The internal limiting membrane is the basal lamina of these cells; the external limiting membrane is actually a line formed by the junctional complexes between processes of these cells and the photoreceptor cells.
+The neurons of the retina are arranged sequentially in three layers: (1) a deep layer of rods and cones; (2) an intermediate layer of bipolar, horizontal, and amacrine cells; and (3) a superficial layer of ganglion cells.
+Nerve impulses originating in the rods and cones are transmitted to the intermediate layer and then to the ganglion cells.
+Optic disc and nerve, eye, human, H&E 65.
+The site where the optic nerve leaves the eyeball is called the optic disc (OD).
+It is characteristically marked by a depression, evident here.
+Receptor cells are not present at the optic disc, and because it is not sensitive to light stimulation, it is sometimes referred to as the blind spot.
+The fibers that give rise to the optic nerve originate in the retina, more specifically, in the ganglion cell layer (see below).
+They traverse the sclera through a number of openings (arrows) to form the optic nerve (ON ).
+The region of the sclera that contains these openings is called the lamina cribrosa (LC) or cribriform plate.
+Branches of these blood vessels (BV ) supply the inner portion of the retina.
+PLATE 105 • EYE II: RETINA
+
+Retina, eye, human, H&E 325.
+On the basis of structural features that are evident in histologic sections, the retina is divided into ten layers, from posterior to anterior, as listed below and labeled in this figure: 1.
+Retinal pigment epithelium (RPE ), the outermost layer of the retina 2.
+Layer of rods and cones (R&C ), the photoreceptor layer of the retina 3.
+External limiting membrane (ELM ), a line formed by the junctional complexes of the photoreceptor cells 4.
+These vessels supply the outer part of the retina.
+KEY BV, blood vessels Ch, choroid ELM, external limiting membrane GC, layer of ganglion cells ILM, internal limiting membrane INL, inner nuclear layer (nuclei of bipolar, horizontal, amacrine, and Mler’s cells) IPL, inner plexiform layer LC, lamina cribrosa LV, lamina vitrea NFL, nerve fiber layer OD, optic disc ON, optic nerve ONL, outer nuclear layer (nuclei of rod and cone cells) OPL, outer plexiform layer RPE, retinal pigment epithelium R&C, layer of rods and cones arrows, openings in sclera (lamina cribrosa)
+
+PLATE 106 Eye III: Anterior Segment
+
+The anterior segment is that part of the eye anterior to the ora serrata, the most anterior extension of the neural retina, and includes the anterior and posterior chambers and the structures that define them.
+These include the cornea and sclera, the iris, the lens, the ciliary body, and the connections between the basal lamina of the ciliary processes and the lens capsule (thick basal lamina of the lens epithelium) that form the suspensory ligament of the lens, the zonular fbers.
+The posterior chamber is bounded posteriorly by the anterior surface of the lens and anteriorly by the posterior surface of the iris.
+The ciliary body forms the lateral boundary.
+Aqueous humor flows through the pupil into the anterior chamber, which occupies the space between the cornea and the iris, and drains into the canal of Schlemm.
+Anterior segment, eye, human, H&E 45; inset 75.
+A portion of the anterior segment of the eye, shown in this figure, includes parts of the cornea (C ), sclera (S), iris (I ), ciliary body (CB), anterior chamber (AC ), posterior chamber (PC ), lens (L), and zonular fibers (ZF ).
+The relationship of the cornea to the sclera is illustrated to advantage here.
+The junction between the two (arrows) is marked by a 924 change in staining, with the substance of the cornea appearing lighter than that of the sclera.
+The corneal epithelium (CEp) is continuous with the conjunctival epithelium (CjEp) that covers the sclera.
+Note that the epithelium thickens considerably at the corneoscleral junction and resembles that of the oral mucosa.
+The epithelial-connective tissue junction of the conjunctiva is irregular; in contrast, the undersurface of the corneal epithelium presents an even profile.
+Just lateral to the junction of the cornea and sclera is the canal of Schlemm (CS; see also figure below).
+This canal takes a circular route about the perimeter of the cornea.
+It communicates with the anterior chamber through a loose trabecular meshwork of tissue, the spaces of Fontana.
+PLATE 106 • EYE III: ANTERIOR SEGMENT
+
+Anterior segment, eye, human, H&E 90; inset 350.
+Immediately internal to the anterior margin of the sclera (S) is the ciliary body (CB).
+The inner surface of this forms radially arranged, ridge-shaped elevations, the ciliary processes (CP), to which the zonular fibers (ZF ) are anchored.
+It radiates from the region of the sclerocorneal junction into the ciliary body.
+KEY A, artery AC, anterior chamber C, cornea CA, circular artery CB, ciliary body CEp, corneal epithelium Ch, choroid CiEp, ciliary epithelium Cj, conjunctiva CjEp, conjunctival epithelium CM, ciliary muscle CP, ciliary processes CS, canal of Schlemm CV, circular vein I, iris IEp, iridial epithelium L, lens LV, lamina vitrea M, iridial constrictor muscle npE, nonpigmented layer of ciliary epithelium PC, posterior chamber PE, pigmented layer of ciliary epithelium S, sclera V, vein VL, vascular layer (of ciliary body) ZF, zonular fibers arrows, junction between cornea and sclera
+
+PLATE 107 Eye IV: Sclera, Cornea, and Lens
+
+The transparent cornea is the primary dioptric (refractive element) of the eye and is covered with nonkeratinized, stratified squamous epithelium.
+Its stroma consists of alternating lamellae of collagen fibrils and fibroblasts (keratocytes).
+The fibrils in each lamella are extremely uniform in diameter and uniformly spaced; fibrils in adjacent lamellae are arranged at approximately right angels to each other.
+This orthogonal array of highly regular fibrils is responsible for the transparency of the cornea.
+The posterior surface is covered with a single layer of low cuboidal cells, the corneal endothelium, which rest on a thickened basal lamina called Descemet’s membrane.
+Nearly all of the metabolic exchanges of the avascular cornea occur across the endothelium.
+Damage to this layer leads to corneal swelling and can produce temporary or permanent loss of transparency.
+Tension on these fibers keeps the lens flattened; reduced tension allows it to fatten or accommodate to bend light rays originating close to the eye to focus them on the retina.
+PLATE 107 • EYE IV: SCLERA, CORNEA, AND LENS
+
+Corneoscleral junction, eye, human, H&E 130.
+of corneal tissue.
+The conjunctival epithelium (CjEp) is irregular
+
+Corneoscleral junction and canal of Schlemm, eye, the sclera.
+Note that Bowman’s membrane (B), lying under the corneal human, H&E 360.
+That the space shown here is not an artithe transition from the corneal epithelium (CEp) to the irfact is evidenced by the endothelial lining cells (En) that face the lumen.
+Cornea, eye, human, H&E 175.
+white spaces seen here and in figure on left are artifacts).
+Nuclei (N ) of the keratocytes of the stroma lie between lamellae.
+The corneal epithelium rests
+
+This low-magnification micrograph shows the full thickness of on a thickened anterior basement membrane called Bowman’s membranethe cornea (C) and can be compared with the sclera shown in (B).
+The posterior surface of the cornea is lined by a simple squamous figure on left.
+The corneal epithelium (CEp) presents a uniepithelium called the corneal endothelium (CEn); its thick posterior base-form thickness and the underlying stroma (S ) has a more ment membrane is called Descemet’s membrane (D).
+homogeneous appearance than the stroma of the sclera (the
+
+Corneal epithelium and endothelium, eye, human, underlying stroma (S ).
+Note that the stromal tissue has a  homogeneous ap-H&E 360.
+Lower figure shows the posterior
+
+Upper is a higher magnification showing the corneal epithe surface of the cornea.
+Note the thick homogeneous Descemet’s memlium (CEp) with its squamous surface cells, the very thick brane (D) and the underlying corneal endothelium (CEn).
+homogeneous-appearing Bowman’s membrane (B), and the
+
+Lens, eye, human, H&E 360.
+The lens capsule is a very thick basal lamas evidenced by the deeper portion of the cornea in this micrograph.
+ina of the epithelial cells.
+Simple cuboidal lens epithelial cells
+
+KEY AC, anterior chamber B, Bowman’s membrane BV, blood vessels C, cornea CEn, corneal endothelium CEp, corneal epithelium Cj, conjunctiva CjEp, conjunctival epithelium CS, canal of Schlemm D, Descemet’s membrane En, endothelial lining cells LC, lens capsule LF, lens fibers N, nuclei S, stroma
+
+PLATE 107 • EYE IV: SCLERA, CORNEA, AND LENSLFLFCEnCEnDCSCSBCjEpCjEpCEpCEpBCEpCEpCEnCEnDCSNBCEpCEpBVBVCSCSSCjEpCjEpCjCjCjCjEpSBVCSACCEpBSCCEnDACNCjEpCEpBCEpBDCEnEnCSLFLCSSSS
+
+OVERVIEW OF THE EAR / 928 EXTERNAL EAR / 928 MIDDLE EAR / 929 INTERNAL EAR / 932 Structures of the Bony Labyrinth / 932 Structures of the Membranous Labyrinth / 933 Sound Perception / 941 Innervation of the Internal Ear / 942 Blood Vessels of the Membranous Labyrinth / 945 Folder 25.1 Clinical Correlation: Otosclerosis / 933 Folder 25.2 Clinical Correlation: Hearing Loss— Vestibular Dysfunction / 934 Folder 25.3 Clinical Correlation: Vertigo / 937
+
+The ear is a three-chambered sensory organ that functions as an auditory system for sound perception and as a vestibular system for balance.
+They are responsible for the sense of balance and equilibrium and help to coordinate movements of the head and eyes.
+This deflection activates MET channels located at the tips of stereocilia and generates action potentials that are conveyed to the brain via the cochlear nerve (cochlear division of the vestibulocochlear nerve, cranial nerve VIII).
+Some secondary neuronal fibers travel to the cerebellum and to the nuclei of cranial nerves III, IV, and VI, which innervate the muscles of the eye.

@@ -1,0 +1,635 @@
+In addition to differences in specialized products such as hormones or antibodies, there are significant differences in the “common” metabolic pathways among various types of cells in the same organism.
+Although virtually all cells contain the enzymes of glycolysis, the citric acid cycle, lipid synthesis and breakdown, and amino acid metabolism, the levels of these processes required in different tissues are not the same.
+For example, nerve cells, which are probably the most fastidious cells in the body, maintain almost no reserves of glycogen or fatty acids and rely almost entirely on a constant
+
+Figure 2–62 The nine essential amino acids.
+These cannot be synthesized by human cells and so must be supplied in the diet.
+Figure 2–63 Glycolysis and the citric acid cycle are at the center of an elaborate set of metabolic pathways in human cells.
+some 2000 metabolic reactions are shown schematically with the reactions of glycolysis and the citric acid cycle in red.
+Other specialized proteins act as antibodies, toxins, hormones, antifreeze molecules, elastic fibers, ropes, or sources of luminescence.
+The polypeptide hormone insulin cannot spontaneously re-form efficiently if its disulfide bonds are disrupted.
+This is even the case for some small protein assemblies, including the structural protein collagen and the hormone insulin (Figure 3–30).
+From these relatively simple examples, it seems certain that the assembly of a structure as complex as a cilium will involve a temporal and spatial ordering that is imparted by numerous other components.
+A special class of protein structures, utilized for some normal cell functions, can also contribute to human diseases when not controlled.
+These are self-propagating, stable β-sheet aggregates called amyloid fibrils.
+These fibrils are built from a series of identical polypeptide chains that become layered one over the other to create a continuous stack of β sheets, with the β strands oriented perpendicular to the fibril axis to form a cross-beta filament (Figure 3–31).
+Typically, hundreds of monomers will aggregate to form an unbranched fibrous structure that is several micrometers long and 5 to 15 nm in width.
+Eukaryotic cells, for example, store many different peptide and protein hormones that they will secrete in specialized “secretory granules,” which package a high concentration of their cargo in dense cores with a regular structure (see Figure 13–65).
+We now know that these structured cores consist of amyloid fibrils, which in this case have a structure that causes them to dissolve to release soluble cargo after being secreted by exocytosis to the cell exterior (Figure 3–34A).
+Many bacteria use the amyloid structure in a very different way, secreting proteins that form long amyloid fibrils projecting from the cell exterior that help to bind bacterial neighbors into biofilms (Figure 3–34B).
+For example, proteins and peptide hormones of the endocrine system, such as glucagon and calcitonin, are efficiently stored as short amyloid fibrils, which dissociate when they reach the cell exterior.
+(B) Bacteria produce amyloid fibrils on their surface by secreting the precursor proteins; these fibrils then create biofilms that link together, and help to protect, large numbers of individual bacteria.
+soluble protein with green fuorescent tag hnRNPA2 t/2 = 10.1 minSOLUBLE PROTEIN REPLACED BY BUFFER hnRNPA1 t/2 = 3.6 min 0.5 1 2 3 5 101520304560dissociation of green protein from time after washinggel is measured by fuorescence (A) microscope as a function of time (B)
+
+Figure 3–35 Measuring the association between “reversible amyloids.” (A) Experimental setup.
+The fiber-forming domains from proteins that contain a low-complexity domain were produced in large quantities by cloning the DNA sequence that encodes them into an E.
+coli plasmid so as to allow overproduction of that domain (see p.
+483).
+After these protein domains were purified by affinity chromatography, a tiny droplet of concentrated solution of one of the domains (here the FUS low-complexity domain) was deposited onto a microscope dish and allowed to gel.
+The gel was then soaked in a dilute solution of a fluorescently labeled low-complexity domain from the same or a different protein, making the gel fluorescent.
+After replacing the dilute protein solution with buffer, the relative strength of binding of the various domains to each other could then be measured by the decay of fluorescence, as indicated.
+(B) Results.
+The low-complexity domain from the FUS protein binds more tightly to itself than it does to the low-complexity domains from the proteins hnRNPA1 or hnRNPA2.
+A separate experiment reveals that these three different RNA binding proteins associate by forming mixed amyloid fibrils.
+(Adapted from M.Kato et al., Cell 149: 753-767, 2012).
+in the cell can form a hydrogel that pulls these and other molecules into punctate structures called intracellular bodies, or granules.
+Specific mRNAs can be sequestered in such granules, where they are stored until made available by a controlled disassembly of the core amyloid structure that holds them together.
+(2009) Functional amyloids as natural storage of peptide hormones in pituitary secretory granules.
+Science 325, 328–332.
+Nelson R, Sawaya MR, Balbirnie M et al.
+leptin is a hormone that regulates food intake and energy utilization in response to the adequacy of 300-nucleotide segment of a leptin-coding fat reserves.
+As indicated by the codons boxed in green, only 5 nucleotides (of 120 441 total) differ between the two species.
+moreover, in only one of the five positions does the difference in nucleotide lead to a difference in the encoded amino acid.
+For each of the five variant nucleotide positions, the corresponding sequence in the gorilla is also indicated.
+In two cases, sequence, while in three cases it agrees with the chimpanzee sequence.
+the gorilla sequence agrees with the human what was the sequence of the leptin gene in the last common ancestor?
+The most economical assumption is that evolution minimum number of mutations consistent with the data.
+Thus, it seems likely that chimp TACCAACAGATCCTCACCAGTATGCCTTCCAGAAACATGATCCAAATATCCAACGACCTG protein Y  Q  Q  I  L  T  S  M  P  S  R  N  M  I  Q  I  S  N  D L the leptin sequence of the last common has followed a pathway requiring the ancestor was the same as the human and chimpanzee sequences when they agree; when they disagree, the gorilla sequence would be used as a tiebreaker.
+For convenience, only the first 300 nucleotides of the leptin-coding sequences are given.
+The remaining 141 are identical between humans and chimpanzees.
+Figure 4–65 The very different rates of evolution of exons and introns, as illustrated by comparing a portion of the mouse and human leptin genes.
+Positions where the sequences differ by a single nucleotide substitution are boxed in green, and positions that differ by the addition or deletion of nucleotides are boxed in yellow.
+Note that, thanks to purifying selection, the coding sequence of the exon is much more conserved than is the adjacent intron sequence.
+based on radioisotope decay in the rock formations in which fossils are found.
+Because the fossil record has many gaps, however, precise divergence times between species are difficult to establish, even for species that leave good fossils with distinctive morphology.
+If a liver cell is exposed to a glucocorticoid hormone, for example, the production of a set of proteins is dramatically increased.
+When the hormone is no longer present, the production of these proteins drops to its normal, unstimulated level in liver cells.
+Other cell types respond to glucocorticoids differently.
+Fat cells, for example, reduce the production of tyrosine aminotransferase, while some other cell types do not respond to glucocorticoids at all.
+These examples illustrate a general feature of cell specialization: different cell types often respond very differently to the same extracellular signal.
+Other features of the gene expression pattern do not change and give each cell type its permanently distinctive character.
+Gene expression Can Be regulated at Many of the Steps in the pathway from DnA to rnA to protein
+
+If differences among the various cell types of an organism depend on the particular genes that the cells express, at what level is the control of gene expression exercised?
+As we saw in the previous chapter, there are many steps in the pathway leading from DNA to protein.
+We now know that all of them can in principle be regulated.
+Thus a cell can control the proteins it makes by (1) controlling when and how often a given gene is transcribed (transcriptional control), (2) controlling the splicing and processing of RNA transcripts (RNA processing control), (3) selecting which completed mRNAs are exported from the nucleus to the cytosol and determining where in the cytosol they are localized (RNA transport and localization control), (4) selecting which mRNAs in the cytoplasm are translated by ribosomes (translational control), (5) selectively destabilizing certain mRNA molecules in the cytoplasm (mRNA degradation control), or (6) selectively activating, inactivating, degrading, or localizing specific protein molecules after they have been made (protein activity control) (Figure 7–5).
+For most genes, transcriptional controls are paramount.
+This makes sense because, of all the possible control points illustrated in Figure 7–5, only transcriptional control ensures that the cell will not synthesize superfluous intermediates.
+In the following sections, we discuss the DNA and protein components that perform this function by regulating the initiation of gene transcription.
+We shall then return to the additional ways of regulating gene expression.
+To bind to its cis-regulatory sequences in the genome, this transcription regulator must first form a complex with a molecule of a glucocorticoid steroid hormone, such as cortisol (see Figure 15–64).
+The body releases this hormone during times of starvation and intense physical activity, and among its other activities, it stimulates liver cells to increase the production of glucose from amino acids and other small molecules.
+Although these genes all have different and complex control regions, their maximal expression depends on the binding of the hormone–glucocorticoid receptor complex to its cis-regulatory sequence, which is present in the control region of each gene.
+When the body has recovered and the hormone is no longer present, the expression of each of these genes drops to its normal level in the liver.
+In this way, a single transcription regulator can rapidly control the expression of many different genes (Figure 7–38).
+In other cell types, activation of this transcription regulator by hormone also causes changes in the expression levels of many genes; the genes affected, however, are usually different from those affected in liver cells.
+As we have seen, each cell type has an individualized set of transcription regulators, and because of combinatorial control, these critically influence the action of the glucocorticoid receptor.
+Because the receptor is able to assemble with many different sets of celltype-specific transcription regulators, switching it on with hormone produces a different spectrum of effects in each cell type.
+Once a cell has become differentiated into a particular cell type, it will generally remain differentiated, and all its progeny cells will remain that same cell type.
+But many other differentiated cells—such as receptor in absence of glucocorticoid hormone
+
+Figure 7–38 A single transcription regulator can coordinate the expression of many different genes.
+the action of the glucocorticoid receptor is illustrated schematically.
+On the left is a series of genes, each of which has various transcription regulators bound to its regulatory region.
+however, these bound proteins are not sufficient on their own to fully activate transcription.
+On the right is shown the effect of adding an additional transcription regulator—the glucocorticoid receptor in a complex with glucocorticoid hormone—that has a cisregulatory sequence in the control region of each gene.
+the glucocorticoid receptor completes the combination of transcription regulators required for maximal initiation of transcription, and the genes are now switched on as a set.
+when the hormone is no longer present, the glucocorticoid receptor dissociates from DnA and the genes return to their pre-stimulated levels.
+The cells can be watched continuously under the microscope or analyzed biochemically, and the effects of adding or removing specific molecules, such as hormones or growth factors, can be systematically explored.
+Experiments performed on cultured cells are sometimes said to be carried out in vitro (literally, “in glass”) to contrast them with experiments using intact organisms, which are said to be carried out in vivo (literally, “in the living organism”).
+Figure 8–1 Microscopic life.
+A sample of “diverse animalcules” seen by van Leeuwenhoek using his simple microscope.
+(A) Bacteria seen in material he excavated from between his teeth.
+Those in fig.
+B he described as “swimming first forward and then backwards” (1692).
+(B) The eukaryotic green alga Volvox (1700).
+(Courtesy of the John Innes Foundation.)
+
+These terms can be confusing, however, because they are often used in a very different sense by biochemists.
+In the biochemistry lab, in vitro refers to reactions carried out in a test tube in the absence of living cells, whereas in vivo refers to any reaction taking place inside a living cell, even if that cell is growing in culture.
+This technology is also used to make large amounts of many medically useful proteins, including hormones (such as insulin and growth factors) used as human pharmaceuticals, and viral coat proteins for use in vaccines.
+Expression vectors also allow scientists to produce many proteins of biological interest in large enough amounts for detailed structural studies.
+In this example, sample 1 sample 2 mRNA is collected from two different cell samples—for example, cells treated with a hormone and untreated cells of the same type—to allow for a direct comparison of the specific genes expressed under both conditions.
+convert to cDNA, convert to cDNA,
+
+The mRNAs are converted to cDNAs that are labeled with a red fluorescent labeled with red labeled with green dye for one sample and a green fluorescent dye for the other.
+The labeled samples are mixed and then allowed to hybridize to the microarray.
+Each microscopic spot on the microarray is a 50-nucleotide DNA molecule of defined sequence made by chemical synthesis and spotted on the array.
+The DNA sequence represented by each spot is different, and the hundreds of thousands of such spots are designed to span the sequence of the genome.
+The DNA sequence of each spot is kept track of by computer.
+After incubation, the array is washed and the fluorescence scanned.
+Only a small proportion of the microarray, representing 676 genes, is shown.
+Red spots indicate that the gene in sample 1 is expressed at a higher level than the corresponding gene in sample 2, and the green spots indicate the opposite.
+Yellow spots reveal genes that are expressed at about equal levels in both cell samples.
+The intensity of the fluorescence provides an estimate of how much RNA is present from a gene.
+Dark spots indicate little or no expression of the gene whose probe is located at that position in the array.
+that occur as cells progress through the cell cycle to those made in response to sudden shifts in temperature.
+Many human pharmaceuticals in routine use (insulin, human growth hormone, blood-clotting factors, and interferon, for example) are based on cloning human genes and expressing the encoded proteins in large amounts.
+As DNA sequencing continues to drop in cost, more and more individuals will elect to have their genome sequenced; this information can be used to predict susceptibility to diseases (often with the option of minimizing this possibility by appropriate behavior) or to predict the way an individual will respond to a given drug.
+The genomes of tumor cells from an individual can be sequenced to determine the best type of anticancer treatment.
+And mutations that cause or greatly increase the risk of disease continue to be identified at an unprecedented pace.
+Using the recombinant DNA technologies discussed in this chapter, these mutations can then be introduced into animals, such as mice, that can be studied in the laboratory.
+The resulting transgenic animals, which often mimic some of the phenotypic abnormalities associated with the condition in patients, can be used to explore the cellular and molecular basis of the disease and to screen for drugs that could potentially be used therapeutically in humans.
+number of sequence reads
+
+Figure 8–67 Results of several chromatin immunoprecipitations showing proteins bound to the control region that control expression of the Oct4 gene.
+In this series of chromatin immunoprecipitation experiments, antibodies directed against a transcription regulator (first three panels) or a particular histone modification (fourth panel) were used to precipitate bound, cross-linked DNA.
+Precipitated DNA was sequenced, and the positions across the genome were mapped.
+(Only the small part of the mouse genome containing the Oct4 gene is shown.) The results show that, in the embryonic stem cells analyzed in these experiments, Oct4 binds upstream of its own gene and that Sox2 and Nanog are bound in close proximity.
+Oct4, Sox2, and Nanog are key regulators in embryonic stem cells (discussed in Chapter 22) and this experiment reveals the position on the genome through which they exert their effects on Oct4 expression.
+In the fourth panel, the positions of a histone modification associated with actively transcribed genes is shown (see Figure 4–39).
+Finally, the bottom panel shows the RNA produced from the Oct4 gene under the same conditions used for the chromatin immunoprecipitations.
+Note that the introns and exons are relatively easy to identify from these RNA-seq data.
+Figure 8–68 Ribosome profiling.
+RNA
+
+AUG UGA AAAAAAAAAAAA is purified from cells and digested with an RNAse to leave only those portions AUG of the mRNAs that are protected by a bound ribosome.
+8–15 Discuss the following statement: “We would have no idea today of the importance of insulin as a regulatory hormone if its absence were not associated with the human disease diabetes.
+The plasma membrane of all electrically excitable cells—not only neurons, but also muscle, endocrine, and egg cells—contains voltage-gated cation channels, which are responsible for generating the action potentials.
+The action potentials in some muscle, egg, and endocrine cells, for example, depend on voltage-gated Ca2+ channels rather than on Na+ channels.
+pull micropipette away from cellglass to detach themicropipette patch of
+
+Figure 11–34 The technique of patch-clamp recording.
+Because of the extremely tight seal between the micropipette and the membrane, current can enter or leave the micropipette only by passing through the ion channels in the patch of membrane covering its tip.
+The term clamp is used because an electronic device is employed to maintain, or “clamp,” the membrane potential at a set value while recording the ionic current through individual channels.
+The current through these channels can be recorded with the patch still attached to the rest of the cell, as in (A), or detached, as in (B).
+The advantage of the detached patch is that it is easy to alter the composition of the solution on either side of the membrane to test the effect of various solutes on channel behavior.
+A detached patch can also be produced with the opposite orientation, so that the cytoplasmic surface of the membrane faces the inside of the pipette.
+There is a surprising amount of structural and functional diversity within each of the different classes of voltage-gated cation channels, generated both by multiple genes and by the alternative splicing of RNA transcripts produced from the same gene.
+Nonetheless, the amino acid sequences of the known voltage-gated Na+, K+, and Ca2+ channels show striking similarities, demonstrating that they all belong to a large superfamily of evolutionarily and structurally related proteins and share many of the design principles.
+Whereas the single-celled yeast S.
+cerevisiae contains a single gene that codes for a voltage-gated K+ channel, the genome of the worm C.
+elegans contains 68 genes that encode different but related K+ channels.
+It is prominent, for example, in cells that specialize in lipid metabolism, such as cells that synthesize steroid hormones from cholesterol; the expanded smooth ER accommodates the enzymes that make cholesterol and modify it to form the hormones (see Figure 12–33B).
+(B) abundant smooth er in a steroid-hormone-secreting cell.
+This electron micrograph is of a testosterone-secreting leydig cell in the human testis.
+These membrane transport proteins are stored in specialized recycling endosomes until the hormone insulin stimulates the cell to increase its rate of glucose uptake.
+Similarly, kidney cells regulate the insertion of aquaporins and V-ATPase into the plasma membrane to increase water and acid excretion, respectively, both in response to hormones.
+Phagocytosis is a special form of endocytosis in which a cell uses large endocytic vesicles called phagosomes to ingest large particles such as microorganisms and dead cells.
+This is the regulated secretory pathway, found mainly in cells specialized for secreting products rapidly on demand—such as hormones, neurotransmitters, or digestive enzymes (Figure 13–62).
+In this section, we consider the role of the Golgi apparatus in both of these pathways and compare the two mechanisms of secretion.
+The secreted product can be either a small molecule (such as histamine or a neuropeptide) or a protein (such as a hormone or digestive enzyme).
+Proteins destined for secretory vesicles (called secretory proteins) are packaged into appropriate vesicles in the TGN by a mechanism that involves the selective aggregation of the secretory proteins.
+Clumps of aggregated, electron-dense material can be detected by electron microscopy in the lumen of the TGN.
+The signals that direct secretory proteins into such aggregates are not well defined and may be quite diverse.
+When a gene encoding a secretory protein is artificially expressed in a secretory cell that normally does not make the protein, the foreign protein is appropriately packaged into secretory vesicles.
+This observation
+
+Figure 13–62 The constitutive and regulated secretory pathways.
+The two pathways diverge in the Tgn.
+The constitutive secretory pathway operates in all cells.
+Many protein hormones and small neuropeptides,
+
+Figure 13–64 The formation of secretory vesicles.
+(a) secretory proteins become segregated and highly concentrated in secretory vesicles by two mechanisms.
+first, they aggregate in the ionic environment of the Tgn; often the aggregates become more condensed as secretory vesicles mature and their lumen becomes more acidic.
+second, clathrincoated vesicles retrieve excess membrane and lumenal content present in immature secretory vesicles as the secretory vesicles mature.
+The signal can be an electrical nerve impluse (an action potential) or an extracellular signal molecule, such as a hormone: in either case, it leads to a transient increase in the concentration of free Ca2+ in the cytosol.
+for rapid exocytosis, synaptic vesicles are primed at the presynaptic plasma Membrane
+
+Nerve cells (and some endocrine cells) contain two types of secretory vesicles.
+
+Figure 13–66 Alternative processing pathways for the prohormone polyprotein proopiomelanocortin.
+The initial cleavages are made by proteases that cut next to pairs of positively charged amino acids (lys-arg, lys-lys, arg-lys, or arg-arg pairs).
+Trimming reactions then produce the final secreted products.
+different cell types produce different concentrations of individual processing enzymes, so that the same prohormone precursor is cleaved to produce different peptide hormones.
+In the anterior lobe of the pituitary gland, for example, only corticotropin (acTh) and β-lipotropin are produced from proopiomelanocortin, whereas in the intermediate lobe of the pituitary gland mainly α-melanocyte stimulating hormone (α-Msh), γ-lipotropin, β-Msh, and β-endorphin are produced— α-Msh from acTh and the other three from β-lipotropin, as shown.
+presynaptic (B) 1.
+DOCKING presynaptic 2.
+These tiny uniform vesicles are found only in nerve cells and in some endocrine cells, where they store and secrete small-molecule neurotransmitters.
+Synaptic vesicles, which are confined it change these amounts as needed to nerve cells and some endocrine cells, form from both endocytic vesicles and from (for example, to greatly expand the endoplasmic reticulum when the cell endosomes, and they mediate the regulated secretion of small-molecule neurotrans needs to produce large amounts of mitters at the axon terminals of nerve cells.
+secreted proteins)?
+The study of cell signaling has traditionally focused on the mechanisms by which eukaryotic cells communicate with each other using extracellular signal molecules such as hormones and growth factors.
+In this chapter, we describe the features of some of these cell–cell communication systems, and we use them to illustrate the general principles by which any regulatory system, inside or outside the cell, is able to generate, process, and respond to signals.
+Our main focus is on animal cells, but we end by considering the special features of cell signaling in plants.
+(D) Endocrine signaling depends on endocrine cells, which secrete hormones into the bloodstream for distribution throughout the body.
+Many of the same types of signaling molecules are used in paracrine, synaptic, and endocrine signaling; the crucial differences lie in the speed and selectivity with which the signals are delivered to their targets.
+In most cases, however, signaling cells secrete signal molecules into the extracellular fluid.
+Often, the secreted molecules are local mediators, which act only on cells in the local environment of the signaling cell.
+This is called paracrine signaling (Figure 15–2B).
+Usually, the signaling and target cells in paracrine signaling are of different cell types, but cells may also produce signals that they themselves respond to: this is referred to as autocrine signaling.
+Cancer cells, for example, often produce extracellular signals that stimulate their own survival and proliferation.
+Large multicellular organisms like us need long-range signaling mechanisms to coordinate the behavior of cells in remote parts of the body.
+Thus, they have evolved cell types specialized for intercellular communication over large distances.
+A quite different strategy for signaling over long distances makes use of endocrine cells, which secrete their signal molecules, called hormones, into the bloodstream.
+As an example, Figure 15–11 illustrates how some interaction domains mediate the formation of a large signaling complex around the receptor for the hormone insulin.
+Another way of bringing receptors and intracellular signaling proteins together is to concentrate them in a specific region of the cell.
+Hormones tend to act at very low concentrations on their distant target cells, which are therefore highly sensitive to low concentrations of signal.
+Other systems, like those controlling vision or the metabolic response to some hormones, are highly responsive over a much broader range of signal strengths.
+We will see that broad dynamic range is often achieved by adaptation mechanisms that adjust the responsiveness of the system according to the prevailing amount of signal.
+4.
+Persistence of a response can vary greatly.
+A transient response of less than a second is appropriate in some synaptic responses, for example, while a prolonged or even permanent response is required in cell fate decisions during development.
+Numerous mechanisms, including positive feedback, can be used to alter the duration and reversibility of a response.
+5.
+Signal processing can convert a simple signal into a complex response.
+In many systems, for example, a gradual increase in an extracellular signal is converted into an abrupt, switchlike response.
+In other cases, a simple input signal is converted into an oscillatory response, produced by a repeating series of transient intracellular signals.
+minutes after the synthesis rate has minutes after the synthesis rate has been decreased by a factor of 10 been increased by a factor of 10 relative concentration of intracellular molecule
+
+Cells Can Respond Abruptly to a Gradually Increasing Signal
+
+Some signaling systems are capable of generating a smoothly graded response over a wide range of extracellular signal concentrations (Figure 15–15, blue line); such systems are useful, for example, in the fine tuning of metabolic processes by some hormones.
+Other signaling systems generate significant responses only when the signal concentration rises beyond some threshold value.
+These abrupt responses are of two types.
+One is a sigmoidal response, in which low concentrations of stimulus do not have much effect, but then the response rises steeply and continuously at intermediate stimulus levels (Figure 15–15, red line).
+Such systems provide a filter to reduce inappropriate responses to low-level background signals but respond with high sensitivity when the stimulus falls within a small range of physiological signal concentrations.
+A second type of abrupt response is the discontinuous or all-or-none response, in which the response switches on completely (and often irreversibly) when the signal reaches some threshold concentration (Figure 15–15, green line).
+Such responses are particularly useful for controlling the choice between two alternative cell states, and they generally involve positive feedback, as we describe in more detail shortly.
+Cells use a variety of molecular mechanisms to produce a sigmoidal response to increasing signal concentrations.
+In one mechanism, more than one intracellular signaling molecule must bind to its downstream target protein to induce a response.
+As we discuss later, for example, four molecules of the second messenger cyclic AMP must bind simultaneously to each molecule of cyclic-AMP-dependent protein kinase (PKA) to activate the kinase.
+A similar sharpening of response is seen when the activation of an intracellular signaling protein requires phosphorylation at more than one site.
+Such responses become sharper as the number of required molecules or phosphate groups increases, and if the number is large enough, responses become almost all-or-none (Figure 15–16).
+Responses are also sharpened when an intracellular signaling molecule activates one enzyme and also inhibits another enzyme that catalyzes the opposite reaction.
+A well-studied example of this common type of regulation is the stimulation of glycogen breakdown in skeletal muscle cells induced by the hormone adrenaline (epinephrine).
+In these experiments, immature frog eggs (oocytes) were stimulated with increasing concentrations of the hormone progesterone.
+The response was assessed by analyzing the activation of MAP kinase (discussed later), which is one of the protein kinases activated by phosphorylation in the response.
+The amount of phosphorylated (activated) MAP kinase in extracts of the oocytes was assessed biochemically.
+G-protein-coupled receptors (GPCRs) form the largest family of cell-surface receptors, and they mediate most responses to signals from the external world, as well as signals from other cells, including hormones, neurotransmitters, and local mediators.
+Our senses of sight, smell, and taste depend on them.
+There are more than 800 GPCRs in humans, and in mice there are about 1000 concerned with the sense of smell alone.
+The signal molecules that act on GPCRs are as varied in structure as they are in function and include proteins and small peptides, as well as derivatives of amino acids and fatty acids, not to mention photons of light and all the molecules that we can smell or taste.
+Some cell types, such as fat cells, activate adenylyl cyclase in response to multiple hormones, all of which thereby stimulate the breakdown of triglyceride (the storage form of fat) to fatty acids.
+Individuals with genetic defects in the Gs α subunit show decreased responses to certain hormones, resulting in metabolic abnormalities, abnormal bone development, and mental retardation.
+Cyclic-AMP-Dependent Protein Kinase (PKA) Mediates Most of the Effects of Cyclic AMP
+
+In most animal cells, cAMP exerts its effects mainly by activating cyclic-AMPdependent protein kinase (PKA).
+This kinase phosphorylates specific serines or
+
+Figure 15–25 The synthesis and degradation of cyclic AMP.
+In a reaction catalyzed by the enzyme adenylyl cyclase, cyclic AMP (cAMP) is synthesized from ATP through a cyclization reaction that removes two phosphate groups as pyrophosphate (PPi); a pyrophosphatase drives this synthesis by hydrolyzing the released pyrophosphate to phosphate (not shown).
+Cyclic AMP is short-lived (unstable) in the cell because it is hydrolyzed by specific phosphodiesterases to form 5ʹ-AMP, as indicated.
+Figure 15–24 An increase in cyclic AMP in response to an extracellular signal.
+In cells that secrete the peptide hormone somatostatin, regulatory inactive complex of
+
+Figure 15–26 The activation of cyclicAMP-dependent protein kinase (PKA).
+The binding of cAMP to the regulatory subunits of the PKA tetramer induces a conformational change, causing these subunits to dissociate from the catalytic subunits, thereby activating the kinase activity of the catalytic subunits.
+The release of the catalytic subunits requires the binding of more than two cAMP molecules to the regulatory subunits in the tetramer.
+for example, cAMP activates the gene that encodes this hormone.
+The regulatory region of the somatostatin gene contains a short cis-regulatory sequence, called the cyclic AMP response element (CRE), which is also found in the regulatory region of many other genes activated by cAMP.
+A specific transcription regulator called CRE-binding (CREB) protein recognizes this sequence.
+When PKA is activated by cAMP, it phosphorylates CREB on a single serine; phosphorylated CREB then recruits a transcriptional coactivator called CREB-binding protein (CBP), which stimulates the transcription of the target genes (Figure 15–27).
+In some cases, the frequency-dependent response itself is also oscillatory: in hormone-secreting pituitary cells, for example, stimulation by an extracellular signal induces repeated Ca2+ spikes, each of which is associated with a burst of hormone secretion.
+In other cases, the frequency-dependent response is non-oscillatory: in some types of cells, for instance, one frequency of Ca2+ spikes activates the transcription of one set of genes, while a higher frequency activates the transcription of a different set.
+How do cells sense the frequency of Ca2+ spikes and change their response accordingly?
+The mechanism presumably depends on Ca2+-sensitive proteins that change their activity as a function of Ca2+-spike frequency.
+A protein kinase that acts as a molecular memory device seems to have this remarkable property, as we discuss next.
+Ca2+/Calmodulin-Dependent Protein Kinases Mediate Many Responses to Ca2+ Signals
+
+Various Ca2+-binding proteins help to relay the cytosolic Ca2+ signal.
+The most important is calmodulin, which is found in all eukaryotic cells and can constitute as much as 1% of a cell's total protein mass.
+Calmodulin functions as a multipurpose intracellular Ca2+ receptor, governing many Ca2+-regulated processes.
+It consists of a highly conserved, single polypeptide chain with four high-affinity Ca2+-binding sites (Figure 15–33A).
+When activated by Ca2+ binding, it undergoes a conformational change.
+The PI-3-kinase–Akt signaling pathway is the major pathway activated by the hormone insulin.
+A variety of receptor classes belong in this category, including the receptors for antigen and interleukins on lymphocytes (discussed in Chapter 24), integrins (discussed in Chapter 19), and receptors for various cytokines and some hormones.
+As with RTKs, many of these receptors are either preformed dimers or are cross-linked into dimers by ligand binding.
+Some of these receptors depend on members of the largest family of mammalian cytoplasmic tyrosine kinases, the Src family (see Figures 3–10 and 3–64), which includes Src, Yes, Fgr, Fyn, Lck, Lyn, Hck, and Blk.
+Cytokine Receptors Activate the JAK–STAT Signaling Pathway
+
+The large family of cytokine receptors includes receptors for many kinds of local mediators (collectively called cytokines), as well as receptors for some hormones, such as growth hormone and prolactin (Movie 15.8).
+These receptors are stably associated with cytoplasmic tyrosine kinases called Janus kinases (JAKs) (after the two-faced Roman god), which phosphorylate and activate transcription regulators called STATs (signal transducers and activators of transcription).
+STAT proteins are located in the cytosol and are referred to as latent transcription regulators because they migrate into the nucleus and regulate gene transcription only after they are activated.
+Although many intracellular signaling pathways lead from cell-surface receptors to the nucleus, where they alter gene transcription (see Figure 15–55), the JAK–STAT signaling pathway provides one of the more direct routes.
+Cytokine receptors are dimers or trimers and are stably associated with one or two of the four known JAKs (JAK1, JAK2, JAK3, and Tyk2).
+Cytokine binding alters the arrangement so as to bring two JAKs into close proximity so that they phosphorylate each other, thereby increasing the activity of their tyrosine kinase domains.
+The JAKs then phosphorylate tyrosines on the cytoplasmic tails of cytokine receptors, creating phosphotyrosine docking sites for STATs (Figure 15–56).
+In response to the hormone prolactin, for example, which stimulates breast cells to produce milk, activated STAT5 stimulates the transcription of genes that encode milk proteins.
+Table 15–6 lists some of the more than 30 cytokines and hormones that activate the JAK–STAT pathway by binding to cytokine receptors.
+Negative feedback regulates the responses mediated by the JAK–STAT pathway.
+In addition to activating genes that encode proteins mediating the cytokine-induced response, the STAT dimers can also activate genes that encode inhibitory proteins that help shut off the response.
+Some of these proteins bind to and inactivate phosphorylated JAKs and their associated phosphorylated receptors; others bind to phosphorylated STAT dimers and prevent them from binding to their DNA targets.
+Such negative feedback mechanisms, however, are not enough on their own to turn off the response.
+Inactivation of the activated JAKs and STATs requires dephosphorylation of their phosphotyrosines.
+In all signaling pathways that use tyrosine phosphorylation, the tyrosine phosphorylations are reversed by protein tyrosine phosphatases.
+These phosphatases are as important in the signaling process as the protein tyrosine kinases that add the phosphates.
+Whereas only a few types of serine/threonine protein phosphatase
+
+Figure 15–56 The JAK–STAT signaling pathway activated by cytokines.
+The binding of the cytokine either causes two separate receptor polypeptide chains to dimerize (as shown) or re-orients the receptor chains in a preformed dimer.
+In either case, the associated JAKs are brought together so that they can phosphorylate each other on tyrosines to become fully activated, after which they phosphorylate the receptors to generate binding sites for the SH2 domains of STAT proteins.
+The JAKs also phosphorylate the STAT proteins, which dissociate from the receptor to form dimers and enter the nucleus to control gene expression.
+catalytic subunits are responsible for removing phosphate groups from phosphorylated serines and threonines on proteins, there are about 100 protein tyrosine phosphatases encoded in the human genome, including some dual-specificity phosphatases that also dephosphorylate serines and threonines.
+Like tyrosine kinases, the tyrosine phosphatases occur in both cytoplasmic and transmembrane forms.
+Unlike serine/threonine protein phosphatases, which generally have broad specificity, most tyrosine phosphatases display exquisite specificity for their substrates, removing phosphate groups from only selected phosphotyrosines on a subset of proteins.
+Together, these phosphatases ensure that tyrosine phosphorylations are short-lived and that the level of tyrosine phosphorylation in resting cells is very low.
+They do not, however, simply continuously reverse the effects of protein tyrosine kinases; they are often regulated to act only at the appropriate time and place.
+Having discussed the crucial role of tyrosine phosphorylation and dephosphorylation in the intracellular signaling pathways activated by many enzyme-coupled receptors, we now turn to a class of enzyme-coupled receptors that rely on serine and threonine phosphorylation.
+These receptor serine/threonine kinases activate an even more direct signaling pathway to the nucleus than does the JAK– STAT pathway.
+They directly phosphorylate latent transcription regulators called Smads, which then translocate into the nucleus to control gene transcription.
+Signal Proteins of the TGFβ Superfamily Act Through Receptor Serine/Threonine Kinases and Smads
+
+The transforming growth factor-β (TGFβ) superfamily consists of a large number (33 in humans) of structurally related, secreted, dimeric proteins.
+They act either as hormones or, more commonly, as local mediators to regulate a wide range of biological functions in all animals.
+During development, they regulate pattern formation and influence various cell behaviors, including proliferation, specification and differentiation, extracellular matrix production, and cell death.
+These signal molecules include steroid hormones, thyroid hormones, retinoids, and vitamin D.
+Although they differ greatly from one another in both
+
+Figure 15–62 The activation of the NFκb pathway by TNFα.
+Both TNFα and its receptors are trimers.
+It seems likely that the nuclear receptors for hormones evolved from such receptors for intracellular metabolites, which would help explain their intracellular location.
+Steroid hormones—which include cortisol, the steroid sex hormones, vitamin D (in vertebrates), and the molting hormone ecdysone (in insects)—are all made from cholesterol.
+Cortisol is produced in the cortex of the adrenal glands and influences the metabolism of many types of cells.
+The steroid sex hormones are made in the testes and ovaries and are responsible for the secondary sex characteristics that distinguish males from females.
+The thyroid hormones, which are made from the amino acid tyrosine, act to increase the metabolic rate of many cell types, while the retinoids, such as retinoic acid, are made from vitamin A and have important roles as local mediators in vertebrate development.
+Some of the receptors, such as those for cortisol, are located primarily in the cytosol and enter the nucleus only after ligand binding; others, such as the thyroid and retinoid receptors, are bound to DNA in the nucleus even in the absence of ligand.
+In either case, the inactive receptors are usually bound to inhibitory protein complexes.
+Ligand binding alters the conformation of the receptor protein, causing the inhibitory complex to dissociate, while also causing the receptor to bind coactivator proteins that stimulate gene transcription (Figure 15–65).
+In other cases, however, ligand binding to a nuclear receptor inhibits transcription: some thyroid hormone receptors, for example, act as transcriptional activators in the absence of their hormone and become transcriptional repressors when hormone binds.
+Thus far, we have focused on the control of gene expression by extracellular signal molecules produced by other cells.
+Estradiol and testosterone are steroid sex hormones.
+ligand ˜ helix of coactivator even when the environmental cues (changes in light and dark) are removed, but the period of this free-running rhythm is generally a little less or more than 24 hours.
+External signals indicating the time of day cause small adjustments in the running of the clock, so as to keep the organism in synchrony with its environment.
+Following more drastic shifts, circadian cycles become gradually reset (entrained) by the new cycle of light and dark, as anyone who has experienced jet lag can attest.
+We might expect that the circadian clock would be a complex multicellular device, with different groups of cells responsible for different parts of the oscillation mechanism.
+Remarkably, however, in almost all multicellular organisms, including humans, the timekeepers are individual cells.
+Thus, a clock that operates in each member of a specialized group of brain cells (the SCN cells in the suprachiasmatic nucleus of the hypothalamus) controls our diurnal cycles of sleeping and waking, body temperature, and hormone release.
+In the intact body, the SCN cells receive neural cues from the retina, entraining the SCN cells to the daily cycle of light and dark; they also send information about the time of day to another brain area, the pineal gland, which relays the time signal to the rest of the body by releasing the hormone melatonin in time with the clock.
+Although the SCN cells have a central role as timekeepers in mammals, almost all the other cells in the mammalian body have an internal circadian rhythm, which has the ability to reset in response to light.
+Similarly, in Drosophila, many different types of cells have a similar circadian clock, which continues to cycle when they have been dissected away from the rest of the fly and can be reset by externally imposed light and dark cycles.
+The working of circadian clocks, therefore, is a fundamental problem in cell biology.
+Although we do not yet understand all the details, studies in a wide variety of organisms have revealed the basic principles and molecular components.
+The key principle is that circadian clocks generally depend on negative feedback loops.
+Some small, hydrophobic signal molecules, including steroid and thyroid hormones, diffuse across the plasma membrane of the target cell and activate intracellular receptor proteins that directly regulate the transcription of specific genes.
+In many cell types, gene expression is governed by circadian clocks, in which delayed negative feedback produces 24-hour oscillations in the activities of transcription regulators, anticipating the cell's changing needs during the day and night.
+In plants, as in animals, cells are in constant communication with one another.
+Plant cells communicate to coordinate their activities in response to the changing conditions of light, dark, and temperature, which guide the plant’s cycle of growth, flowering, and fruiting.
+Plant cells also communicate to coordinate activities in their roots, stems, and leaves.
+In this final section, we consider how plant cells signal to one another and how they respond to light.
+Less is known about the receptors and intracellular signaling mechanisms involved in cell communication in plants than is known in animals, and we will concentrate mainly on how the receptors and intracellular signaling mechanisms differ from those used by animals.
+These include a protein called Bri1, which forms part of a cell-surface steroid hormone receptor.
+Plants synthesize a class of steroids that are called brassinosteroids because they were originally identified in the mustard family Brassicaceae, which includes Arabidopsis.
+These signal molecules regulate the growth and differentiation of plants throughout their life cycle.
+Binding of a brassinosteroid to a Bri1 cell-surface receptor kinase initiates an intracellular signaling cascade that uses a GSK3 protein kinase and a protein phosphatase to regulate the phosphorylation and degradation of specific transcription regulatory proteins in the nucleus, and thereby specific gene transcription.
+Mutant plants that are deficient in the Bri1 receptor kinase are insensitive to brassinosteroids and are therefore dwarfs.
+The LRR receptor kinases are only one of many classes of transmembrane receptor serine/threonine kinases in plants.
+There are at least six additional families, each with its own characteristic set of extracellular domains.
+The lectin receptor kinases, for example, have extracellular domains that bind carbohydrate signal molecules.
+The Arabidopsis genome encodes over 300 receptor serine/threonine kinases, which makes them the largest family of receptors known in plants.
+Ethylene Blocks the Degradation of Specific Transcription Regulatory Proteins in the Nucleus
+
+Various plant growth regulators (also called plant hormones) help to coordinate plant development.
+They include ethylene, auxin, cytokinins, gibberellins, and abscisic acid, as well as brassinosteroids.
+Growth regulators are all small molecules made by most plant cells.
+They diffuse readily through cell walls and can either act locally or be transported to influence cells further away.
+Each growth regulator can have multiple effects.
+The specific effect depends on environmental conditions, the nutritional state of the plant, the responsiveness of the target cells, and which other growth regulators are acting.
+Ethylene is an important example.
+This small gas molecule (Figure 15–69A) can influence plant development in various ways; it can, for example, promote fruit ripening, leaf abscission, and plant senescence.
+Regulated Positioning of Auxin Transporters Patterns Plant Growth
+
+The plant hormone auxin, which is generally indole-3-acetic acid (Figure 15–71A), binds to receptor proteins in the nucleus.
+It helps plants grow toward light, grow upward rather than branch out, and grow their roots downward.
+Unlike animal hormones, which are usually secreted by a specific endocrine organ and transported to target
+
+Figure 15–70 The ethylene signaling pathway.
+(A) In the absence of ethylene, the receptors and CTR1 are active, causing the ubiquitylation and destruction of EIN3, the transcription regulatory protein in the nucleus that is responsible for the transcription of ethylene-responsive genes.
+(B) The binding of ethylene inactivates the receptors and disrupts the activation of CTR1.
+The EIN3 protein is not degraded and can therefore activate the transcription of ethylene-responsive genes.
+Figure 15–71 The auxin signaling pathway.
+(A) The structure of the auxin indole-3-acetic acid.
+(B) In the absence of auxin, a transcriptional repressor protein (called Aux/IAA) binds and suppresses a transcription regulatory protein (called auxin-response factor, ARF), which is required for the transcription of auxin-responsive genes.
+(C) The auxin receptor proteins are mainly located in the nucleus and form part of ubiquitin ligase complexes (not shown).
+When activated by auxin binding, the receptor–auxin complexes recruit the ubiquitin ligase ARF complexes, which ubiquitylate the Aux/IAA proteins, marking them for degradation in proteasomes.
+ARF is now free to activate the transcription of auxin-responsive genes.
+There are many ARFs, Aux/IAA proteins, and auxin receptors that work as illustrated.
+cells via the circulatory system, auxin has its own transport system.
+Various plant hormones, or growth regulators, including ethylene and auxin, help coordinate plant development.
+The receptors for some other plant hormones, including auxin, also regulate the degradation of specific transcription regulators, although the details vary.
+15–7 Suppose that the circulating concentration of hormone is 10–10 M and the Kd for binding to its receptor is 10–8
+
+M.
+What fraction of the receptors will have hormone bound?
+If a meaningful physiological response occurs when 50% of the receptors have bound a hormone molecule, how much will the concentration of hormone have to rise to elicit a response?
+The fraction of receptors (R) bound to hormone (H) to form a receptor–hormone complex (R–H) is [R–H]/ ([R] + [R–H]) = [R–H]/[R]TOT = [H]/([H] + Kd).
+15–8 Cells communicate in ways that resemble human communication.
+Decide which of the following forms of human communication are analogous to autocrine, paracrine, endocrine, and synaptic signaling by cells.
+A.
+A telephone conversation b.
+Talking to people at a cocktail party
+
+C.
+D.
+Talking to yourself 15–9 Why do signaling responses that involve changes in proteins already present in the cell occur in milliseconds to seconds, whereas responses that require changes in gene expression require minutes to hours?
+15–10 How is it that different cells can respond in different ways to exactly the same signaling molecule even when they have identical receptors?
+15–11 Why do you suppose that phosphorylation/ dephosphorylation, as opposed to allosteric binding of small molecules, for example, has evolved to play such a prominent role in switching proteins on and off in signaling pathways?
+15–12 Consider a signaling pathway that proceeds through three protein kinases that are sequentially activated by phosphorylation.
+In one case, the kinases are held in a signaling complex by a scaffolding protein; in the other, the kinases are freely diffusible (Figure Q15–1).
+Discuss the properties of these two types of organization in terms of signal amplification, speed, and potential for cross-talk between signaling pathways.
+Figure Q15–1 A kinase cascade organized by a scaffolding protein or composed of freely diffusing components (Problem 15–12).
+An increase in the hormone progesterone triggers the module by stimulating the translation of Mos mRNA, which is the frog’s MAP kinase kinase kinase (Figure Q15–2).
+Maturation is easy to score visually by the presence of a white spot in the middle of the brown surface of the oocyte (see Figure Q15–2).
+To determine the dose–response curve for pro-gesterone-induced activation of MAP kinase, you place 16 oocytes in each of six plastic dishes and add various concentrations of progesterone.
+After an overnight incubation, you crush the oocytes, prepare an extract, and determine the state of MAP kinase phosphorylation (hence, activation) by SDS polyacrylamide-gel electrophoresis (Figure Q15–3A).
+This analysis shows a graded response of MAP kinase to increasing concentrations of progesterone.
+progesterone Figure Q15–2 Progesterone-induced MAP kinase activation, leading to oocyte Mos maturation (Problem 15–14).
+(Courtesy of Helfrid Hochegger.) (A) POOLED OOCYTES –+ of frog oocytes (Problem 15–14).
+pooled oocytes.
+(B) Phosphorylation of
+
+MAP kinase in individual oocytes.
+Other extracellular signal molecules that stimulate apoptosis are especially important during vertebrate development: a surge of thyroid hormone in the bloodstream, for example, signals cells in the tadpole tail to undergo apoptosis at metamorphosis.
+In mice, locally produced signal proteins stimulate cells between developing fingers and toes to kill themselves (see Figure 18–2).
+Here, however, we focus on extracellular signal molecules that inhibit apoptosis, which are collectively called survival factors.
+Most animal cells require continuous signaling from other cells to avoid apoptosis.
+This surprising arrangement apparently helps ensure that cells survive only when and where they are needed.
+Nerve cells, for example, are produced in excess in the developing nervous system and then compete for limited amounts of survival factors that are secreted by the target cells that they normally connect to (see Figure 21–81).
+Nerve cells that receive enough survival signals live, while the others die.
+The polysaccharide gel resists compressive forces on the matrix while permitting the rapid diffusion of nutrients, metabolites, and hormones between the blood and the tissue cells.
+The collagen fibers strengthen and help organize the matrix, while other fibrous proteins, such as the rubberlike elastin, give it resilience.
+Finally, the many matrix glycoproteins help cells migrate, settle, and differentiate in the appropriate locations.
+Glycosaminoglycan (GaG) Chains Occupy Large amounts of Space and Form hydrated Gels
+
+Glycosaminoglycans (GAGs) are unbranched polysaccharide chains composed of repeating disaccharide units.
+One of the two sugars in the repeating disaccharide is always an amino sugar (N-acetylglucosamine or N-acetylgalactosamine), which in most cases is sulfated.
+The second sugar is usually a uronic acid (glucuronic or iduronic).
+Because there are sulfate or carboxyl groups on most of their sugars, GAGs are highly negatively charged (Figure 19–32).
+Indeed, they are the most anionic molecules produced by animal cells.
+Four main groups of GAGs are distinguished by their sugars, the type of linkage between the sugars, and the number and location of sulfate groups: (1) hyaluronan, (2) chondroitin sulfate and dermatan sulfate, (3) heparan sulfate, and (4) keratan sulfate.
+Polysaccharide chains are too stiff to fold into compact globular structures, and they are strongly hydrophilic.
+Thus, GAGs tend to adopt highly extended conformations that occupy a huge volume relative to their mass (Figure 19–33), and they form hydrated gels even at very low concentrations.
+The weight of GAGs in connective tissue is usually less than 10% of the weight of proteins, but GAG chains fill most of the extracellular space.
+Their high density of negative charges attracts a cloud of cations, especially Na+, that are osmotically active, causing large amounts of water to be sucked into the matrix.
+This creates a swelling pressure, or turgor, that enables the matrix to withstand compressive forces (in contrast to collagen fibrils, which resist stretching forces).
+Integrins Cluster to Form Strong adhesions
+
+Integrins, like other cell adhesion molecules, differ from cell-surface receptors for hormones and for other extracellular soluble signal molecules in that they usually bind their ligand with lower affinity and are present at a 10–100-fold higher concentration on the cell surface.
+Gambhir.) respiratorycancers of system epithelia: carcinomas breast blood: myelomas, leukemias, and lymphomas bones, connective tissue, new cases muscles, and vasculature
+
+KEY: deaths/year endocrine system, thyroid
+
+Even when a cancer has metastasized, we can usually trace its origins to a single primary tumor, arising in a specific organ.
+The primary tumor is thought to derive by cell division from a single cell that initially experienced some heritable change.
+Subsequently, additional changes accumulate in some of the descendants of this cell, allowing them to outgrow, out-divide, and often outlive their neighbors.
+The cells of the prostate gland, on the other hand, respond to the androgen hormone testosterone, and in prostate cancer, components of the androgen receptor signaling pathway (a variety of nuclear hormone receptor signaling; see Chapter 15) are often mutated.
+In the normal gut lining, Wnt signaling is critical, and Wnt pathway mutations are present in most colorectal cancers.
+But there are also many other influences—including the amount of food we eat, the hormones that circulate in our bodies, and the irritations, infections, and damage to which we expose our tis-sues—that are no less important and favor development of the disease in other ways.
+Under the influence of signaling molecules and gene regulatory factors, cells acquire more restricted fates until they differentiate into highly specialized cell types, such as the pancreatic β-islet cells that secrete the hormone insulin.
+Genes Involved in cell–cell communication and transcriptional control are especially Important for animal Development
+
+What are the genes that animals share with one another but not with other kingdoms of life?
+These would be expected to include genes required specifically for animal development but not needed for unicellular existence.
+Comparison of animal genomes with the genome of budding yeast—a unicellular eukaryote— suggests that three classes of genes are especially important for multicellular organization.
+The first class includes genes that encode proteins used for cell–cell adhesion and cell signaling; hundreds of human genes encode signal proteins, cell-surface receptors, cell adhesion proteins, or ion channels that are either not present in yeast or present in much smaller numbers.
+The second class includes genes encoding proteins that regulate transcription and chromatin structure: more than 1000 human genes encode transcription regulators, but only about 250 yeast genes do so.
+As we shall see, the development of animals is dominated by cell–cell interactions and by differential gene expression.
+The third class of non-coding RNAs has a more uncertain status: it includes genes that encode microR-NAs (miRNAs); there are at least 500 of these in humans.
+The coordination in such cases is provided by hormones—signal molecules that spread throughout the body.
+The metamorphosis of amphibians provides a spectacular example.
+During this developmental transition, amphibians switch from an aquatic to a terrestrial life.
+This dramatic transformation is triggered by thyroid hormone, produced in the thyroid gland.
+If the gland is removed or if thyroid hormone action is blocked, metamorphosis does not occur, although growth continues, producing a giant tadpole.
+Conversely, a dose of thyroid hormone given to a tadpole by an experimenter can trigger metamorphosis prematurely.
+The thyroid hormone is distributed through the vascular system and induces changes throughout the animal by binding to intracellular nuclear hormone receptors, which regulate hundreds of genes.
+This does not mean, however, that target tissues all respond in the same way to the hormone: organs differ not only in their levels of thyroid hormone receptors and levels of extracellular proteins that locally regulate the amount of active hormone, but also in the sets of genes that respond.
+Thyroid hormone induces muscle in the limbs to grow and muscle in the tail to die.
+The timing of the responses also differs: for example, the legs form early in response to a very low concentration of circulating hormone, but it requires a high level of the hormone to induce resorption of the tail.
+A surge of thyroid hormone triggers metamorphosis, but how is the timing of the surge controlled?
+One mechanism depends on coupling hormone synthesis to the size of the thyroid gland, which reflects the size of the tadpole.
+Only when the gland attains a certain size does it produce enough thyroid hormone to initiate metamorphosis.
+However, environmental cues other than nutrition also play a part: conditions such as temperature and light are sensed by the nervous system, which regulates the secretion of another tier of hormones (neurohormones) that stimulate the secretion of thyroid hormone.
+Thus, tadpole-intrinsic factors such as size combine with environmental factors to determine when metamorphosis begins.
+environmental cues Determine the time of Flowering
+
+Another striking example of environmentally controlled developmental timing is the flowering of plants.
+Flowering involves a transformation of the behavior of the cells at the growing apex of the plant shoot—the apical meristem.
+During ordinary vegetative growth, these cells behave as stem cells, generating a steady succession of new leaves and new segments of stalk.
+Global coordination of developmental timing is achieved by hormones: as a tadpole grows, for example, thyroid hormone levels surge and trigger its metamorphosis into a frog.
+Environmental control of developmental timing is especially striking in plants and reveals the presence of molecular timers that act over the long term.
+In vernalization, for example, prolonged cold induces changes in chromatin that chart the passage through winter so as to allow flowering only in the spring.
+Slow, progressive changes in chromatin structure are likely to be important timers in the long-term programming of development in animals too.
+The specialization of cells into distinct types at specific times is important, but it is only one aspect of animal development.
+Equally important are the movements and deformations that cells go through to assemble into tissues and organs with specific shapes and sizes.
+Like developmental timing, this process of morphogenesis (“form generation”) is less well understood than the processes of differential gene expression and inductive signaling that lead to cell-type specialization.
+The cell movements can be readily described, but the underlying molecular mechanisms that coordinate the movements are much harder to decipher.
+In Chapter 19, we saw how cells cohere to form epithelial sheets or surround themselves with extracellular matrix to create connective tissues.
+We also discussed how the basic features of tissues, such as the polarity of epithelia, arise from the properties of individual cells.
+We have already seen how some signals act systemically as hormones to regulate the development of the animal as a whole.
+Some of these serve to regulate growth.
+In mammals, for instance, growth hormone (GH) is secreted by the pituitary gland into the bloodstream and stimulates growth throughout the body: excessive production of growth hormone leads to gigantism, and too little leads to dwarfism (Figure 21–61).
+Growth hormone stimulates growth largely by inducing the liver and other organs to produce insulin-like growth factor 1 (IGF1), which acts mainly as a local signal within many tissues to increase cell survival, cell growth, cell proliferation, or some combination of these, depending on the cell type.
+Large breeds of dogs such as Great Danes owe their great size to high levels of IGF1, while miniature breeds such as Chihuahuas have low levels (see Figure 21–57).
+Not all growth-regulating extracellular signals stimulate growth; some inhibit it, by promoting cell death or inhibiting cell growth, cell division, or both.
+Although most of these signals operate locally to help sculpt the size and shape of the animal, its organs, and appendages, others act as hormones to regulate the growth of the animal as a whole.
+Nutrients can regulate growth through hormonal signals in the entire body.
+Many animals and organs can, by unknown mechanisms, assess their total cell mass and regulate it.
+If, for example, cell size is artificially increased or decreased in these cases, cell numbers adjust to maintain a normal total cell mass.
+Conversely, if cell numbers are artificially increased or decreased, cell size adjusts to compensate.
+The development of the nervous system poses problems that have little parallel in other tissues.
+Enteroendocrine cells, of more than 15 different subtypes, secrete serotonin and peptide hormones that act on neurons and other cell types in the gut wall and regulate the growth, proliferation, and digestive activities of cells of the gut and other tissues.
+As if on a conveyor belt, the absorptive, goblet, and enteroendocrine cells travel mainly upward from their site of birth in the crypt, by a sliding movement in the plane of the epithelial sheet, to cover the surfaces of the villi.
+Within 3–5 days (in the mouse) after emerging from the crypts, the cells reach the tips of the villi, where they undergo apoptosis and are finally discarded into the gut lumen (see
+
+Figure 22–1 Renewal of the gut lining.
+enteroendocrine cells (not labeled) are less numerous and less easy to identify without special stains.
+Movie 20.6).
+The Paneth cells in the crypts are produced in much smaller numbers and have a different migration pattern.
+They live at the bottom of the crypts, where they too are continually replaced, although not so rapidly, persisting for several weeks (in the mouse) before undergoing apoptosis and being phagocytosed by their neighbors.
+The central problem is to understand the processes in the crypt that generate a continual supply of all these nondividing, terminally differentiated cell types.
+different subtypes of enteroendocrine cells secrete serotonin and peptide hormones into the gut wall (and thence the blood).
+Cholecystokinin is a hormone released from enteroendocrine cells in response to the presence of nutrients in the gut.
+the CreERT2 gene encodes a chimeric form of the Cre recombinase called CreeRt, which consists of Cre recombinase linked to the estrogen receptor protein; this enzyme becomes active as a recombinase only when it binds the artificial estrogen analog tamoxifen.
+the second transgene (bottom) carries a marker gene, LacZ, under the control of a promoter that is active in all cells.
+the LacZ gene encodes β-galactosidase, an enzyme that can be detected histochemically in tissues (see Figure 7–28).
+however, LacZ expression in the transgene shown here is prevented by a blocking sequence (red) that is flanked by LoxP sites (pink; see Figure 5–66).
+when tamoxifen is provided, CreeRt becomes active––leading to a recombination event that removes the blocking dna sequence (and leaves one LoxP site behind).
+as a result, the lacZ marker is expressed.
+because this change is heritable, the marker continues to be expressed in all cells descended from those in which a recombination event has occurred.
+with a low dose of the inducer molecule tamoxifen, it is possible to activate the marker at random in just a few widely spaced cells, which, in the course of time, give rise to widely separated and easily distinguished clones of progeny (see Figure 22–6).
+is descended from whom, or, equivalently, what progeny will be produced from any given cell.
+This can best be done using a heritable marker that can be activated in an individual cell, thus allowing the identification of the clone of progeny descended from that cell.
+A modern method uses transgenic animals to create a visible genetic mark in just a few widely spaced cells, which, in the course of time, give rise to widely separated and easily distinguished clones of progeny, as explained in Figure 22–5.
+Moreover, each single clone typically contains all the major differentiated gut cell types—absorptive, goblet, Paneth, and enteroendocrine—in their normal proportions.
+The Lgr5-expressing cells, therefore, are true stem cells that are multipotent—that is, able to generate a diverse set of differentiated cell types.
+Goblet and enteroendocrine cells are also present, scattered through the epithelium, and the whole “minigut” structure, with all its cell types, grows and renews itself in much the same way as the lining of the normal intestine.
+Figure 22–8 Genesis of a minigut from a single Lgr5-expressing cell cultured in a cell-free matrix.
+(a,b) the founder cell first divides to form a small vesicle.
+at random, one or more of the cells in this vesicle differentiates as a paneth cell (blue).
+this cell maintains Lgr5 expression (yellow) in its immediate neighbors, which persist as stem cells that generate the full range of intestinal cell types.
+(C ) Schematic diagram of the key organizing signals.
+the paneth cells organize crypts by producing a wnt signal that acts on neighboring cells and keeps them proliferating in the stem-cell state.
+a repulsive interaction based on ephrin–eph binding causes the crypt cell types (which express ephb, induced by wnt) to segregate from the nondividing differentiated villus cell types (which express ephrinb).
+The cells that live in the crypts express EphB receptor proteins, while absorptive, goblet, and enteroendocrine cells, as they begin to differentiate, switch off expression of this receptor and instead switch on expression of its ligands, cell-surface proteins of the EphrinB family (Figure 22–8C).
+In various other tissues, cells expressing Eph proteins are repelled by contacts with cells expressing ephrins on their surface (see Figures 21–49 and 21–79).
+It seems that the same is true in the gut lining, and that this mechanism serves to keep the cells segregated and in their proper places.
+In EphB knockout mutants, the populations become mixed, so that, for example, Paneth cells wander out onto the villi.
+notch Signaling Controls Gut Cell diversification and helps maintain the Stem-Cell State
+
+If a single type of stem cell generates all the differentiated cell types in the gut lining, what causes the progeny of this stem cell to diversify?
+Notch signaling has this role in many other systems, where it mediates lateral inhibition—a competitive interaction that drives neighboring cells toward different fates (see Figure 15–58 and Figure 21–35).
+All the essential components of the Notch pathway are expressed in the crypts; it seems that Wnt signaling maintains them there.
+If Notch signaling is abruptly blocked, within a few days all the cells in the crypts differentiate as goblet cells, and absorptive cells cease to be produced; conversely, if Notch signaling is artificially activated in all the cells, absorptive cells continue
+
+IN CRYPT, to be generated but no goblet cells are produced.
+This reflects the lateral inhibition mechanism operating in normal animals: the nascent goblet (and other secretory) cells express the Notch ligand Delta and thereby activate Notch in their neighbors, inhibiting them from differentiating as secretory (Figure 22–9).
+Delta-Notch signaling is crucial not only in the transit amplifying population, but also at the crypt base: the Paneth cells express Delta and this activates Notch in the stem cells, inhibiting differentiation.
+Without this influence, the stem cells lose their special character and differentiate as secretory cells.
+Thus maintenance of the intestinal stem-cell state requires a combination of signals, with both Wnt and Notch acting as central players.
+the epidermal Stem-Cell System maintains a Self-Renewing waterproof barrier
+
+Stem-cell systems are organized in many different ways, but they share some underlying principles.
+These transformations of connective-tissue cell type are regulated by the composition of the surrounding extracellular matrix, by cell shape, and by hormones and growth factors.
+Some of these factors circulate in the blood and act as hormones, while others act in the bone marrow as secreted local mediators; still others take the form of membrane-bound signals that act through cell– cell contact.
+An important example of the latter is a protein called Steel or Stem Cell Factor (SCF ).
+erythropoiesis depends on the hormone erythropoietin
+
+The best understood of the CSFs that act as hormones is the glycoprotein erythropoietin, which is produced in the kidneys and regulates erythropoiesis, the formation of red blood cells, to which we now turn.
+Clearly, the hormone must act on cells that are close precursors of the mature erythrocytes.
+retinoic acid insulin, thyroid hormone
+
+Figure 22–44 Factors that have been observed to enhance reprogramming efficiency.
+emphasized here are those factors that can alter chromatin states, with those in the top three rows having the most direct effects.
+an up arrow indicates that reprogramming is increased when the activity of the indicated factor is increased; a down arrow indicates that reprogramming is increased when the activity of the indicated factor is decreased.
+thus, for example, increased activity of histone acetyl transferases and increased activity of histone deacetylases have opposite effects, as expected from their biochemical activities (see p.
+196).
+Figure 22–45 Production of differentiated cells from eS or iPS cells in culture.
+these cells can be cultured indefinitely as pluripotent cells when attached as a monolayer to a dish.
+alternatively they can be detached and allowed to form aggregates called embryoid bodies, which causes the cells to begin to specialize.
+Cells from embryoid bodies, cultured in media with different factors added, can then be driven to differentiate in various ways.
+(based on e.
+Fuchs and J.a.
+Segre, Cell.
+auxin Plant hormone, commonly indole-3-acetic acid, with numerous roles in plant growth and development.
+cytokine receptor   Cell-surface receptor that binds a specific cytokine or hormone and acts through the JAK–STAT signaling pathway.
+(Figure 15–56) cytokinesis Division of the cytoplasm of a plant or animal cell into two, as distinct from the associated division of its nucleus (which is mitosis).
+Part of M phase.
+endocrine cell   Specialized animal cell that secretes a hormone into the blood.
+erythropoietin   A hormone produced by the kidney that stimulates the production of red blood cells in bone marrow.
+ESCRT protein complexes   Four protein complexes (ESCRT-0, ESCRT-1, ESCRT-2, and ESCRT-3) that act sequentially to shepherd mono-ubiquitylated membrane proteins on endosomal membranes into intralumenal vesicles.
+ESCRT-3 complex catalyzes the pinching-off reaction.
+growth hormone (GH) Mammalian hormone secreted by the pituitary gland into the bloodstream that stimulates growth throughout the body.
+GTP (guanosine 5′-triphosphate) Nucleoside triphosphate produced by the phosphorylation of GDP (guanosine diphosphate).
+Like ATP, it releases a large amount of free energy on hydrolysis of its terminal phosphate group.
+Has a special role in microtubule assembly, protein synthesis, and cell signaling.
+(Figure 2–58)
+
+GTP-binding protein Also called GTPase; an enzyme that converts GTP to GDP.
+GTPase   An enzyme that converts GTP to GDP.
+GTPases fall into two large families.
+hormone   Signal molecule secreted by an endocrine cell into the bloodstream, which can then carry the signal to distant target cells.
+Hox complex A gene complex consisting of a series of Hox genes
+
+Hox genes coding for transcription regulators, each gene containing a homeodomain, and specifying body-region differences.
+Hox mutations typically cause homeotic transformations.
+Hox proteins   Transcription regulator proteins encoded by Hox genes; possess a highly conserved, 60-amino-acid-long DNA-binding homeodomain.
+HPV Human papillomavirus; infects the cervical epithelium and is important as a cause of carcinoma of the uterine cervix.
+hyaluronan (hyaluronic acid) Type of nonsulfated glycosaminoglycan with a regular repeating sequence of up to 25,000 identical disaccharide units, not linked to a core protein.
+Found in the fluid lubricating joints and in many other tissues.
+(Figures 19–33 and 19–34) hybridization   In molecular biology, the process whereby two complementary nucleic acid strands form a base-paired duplex DNA-DNA, DNA-RNA, or RNA-RNA molecule.
+Forms the basis of a powerful technique for detecting specific nucleotide sequences.
+(Figures 5–47 and 8–33) hybridoma Hybrid cell line generated by fusion of a tumor cell and another cell type.
+(Figures 24–28 and 24–29)
+
+JAK–STAT signaling pathway Signaling pathway activated by cytokines and some hormones, providing a rapid route from the plasma membrane to the nucleus to alter gene transcription.
+Involves cytoplasmic Janus kinases (JAKs), and signal transducers and activators of transcription (STATs).
+Janus kinases (JAKs) Cytoplasmic tyrosine kinases associated with cytokine receptors, which phosphorylate and activate transcription regulators called STATs.
+(Figure 12–8) nuclear receptor superfamily   Intracellular receptors for hydrophobic signal molecules such as steroid and thyroid hormones and retinoic acid.
+The receptor-ligand complex acts as a transcription factor in the nucleus.
+(Figure 21–51) plant growth regulator (plant hormone) Signal molecule that helps coordinate growth and development.
+Examples are ethylene, auxins, gibberellins, cytokinins, abscisic acid, and the brassinosteroids.
+regulated secretory pathway   A second secretory pathway found mainly in cells specialized for secreting products rapidly on demand—such as hormones, neurotransmitters, or digestive enzymes—in which soluble proteins and other substances are initially stored in secretory vesicles for later release.
+(Figure 13–62) regulator of G protein signaling (RGS) A GAP protein that binds to a trimeric G protein and enhances its GTPase activity, thus helping to limit G-protein-mediated signaling.
+(Figure 15–8) regulatory site Region of an enzyme surface to which a regulatory molecule binds and thereby influences the catalytic events at the separate active site.
+steroid hormones   Hormones, including cortisol, estrogen, and testosterone, that are hydrophobic lipid molecules derived from cholesterol that activate intracellular nuclear receptors.
+stimulatory G protein (Gs) G protein that, when activated, activates the enzyme adenylyl cyclase and thus stimulates the production of cyclic AMP.
+See also G protein.
+(Table 15–3, p.
+846) stochastic   Random.
+Involving chance, probability, or random variables.
+stop-transfer signal   Hydrophobic amino acid sequence that halts translocation of a polypeptide chain through the endoplasmic reticulum membrane, thus anchoring the protein chain in the membrane.
+transforming growth factor-β superfamily (TGFβ superfamily) Large family of structurally related secreted proteins that act as hormones and local mediators to control a wide range of functions in animals, including during development.
+voltage-gated cation channel   Type of ion channel found in the membranes of electrically excitable cells (such as nerve, endocrine, egg, and muscle cells).
+Opens in response to a shift in membrane potential past a threshold value.
+voltage-gated K+ channel Ion channel in the membrane of nerve cells that opens in response to membrane depolarization, enabling K+ efflux and rapid restoration of the negative membrane potential.

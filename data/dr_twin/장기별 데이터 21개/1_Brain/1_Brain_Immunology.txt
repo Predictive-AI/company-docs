@@ -1,0 +1,313 @@
+But some, particularly certain tissue-resident macrophage populations (for example, the microglia of the central nervous system), originate from the yolk sack or fetal liver during embryonic development.
+They seed tissues before birth and are maintained throughout life as independent, self-renewing populations.
+SSPe stands for subacute sclerosing panencephalitis, a brain disease that is a late consequence of measles infection in a few patients.
+In other cases, such as tetanus, the bacterium (Clostridium tetani in this case) secretes a powerful neurotoxin, and the infection causes serious illness as it spreads through the lymphatics or the bloodstream, invades and destroys tissues, and disrupts the body’s workings.
+Singhrao, S.K., Neal, J.W., Rushmere, N.K., Morgan, B.P., and Gasque, P.: Spontaneous classical pathway activation and deficiency of membrane regulators render human neurons susceptible to complement lysis.
+Am.
+J.
+Pathol.
+2000, 157:905–918.
+Smith, G.P., and Smith, R.A.: Membrane-targeted complement inhibitors.
+Mol.
+Immunol.
+2001, 38:249–255.
+Spencer, K.L., Hauser, M.A., Olson, L.M., Schmidt, S., Scott, W.K., Gallins, P., Agarwal, A., Postel, E.A., Pericak-Vance, M.A., and Haines, J.L.: Protective effect of complement factor B and complement component 2 variants in age-related macular degeneration.
+Hum.
+Mol.
+Genet.
+2007, 16:1986–1992.
+Spencer, K.L., Olson, L.M., Anderson, B.M., Schnetz-Boutaud, N., Scott, W.K., Gallins, P., Agarwal, A., Postel, E.A., Pericak-Vance, M.A., and Haines, J.L.: C3 R102G polymorphism increases risk of age-related macular degeneration.
+Hum.
+Mol.
+Genet.
+2008, 17:1821–1824.
+†in the brain, most cell types are Mhc class ii-negative, but microglia, which are related to macrophages, are Mhc class ii-positive.
+4-19 The two classes of MHC molecules are expressed differentially on cells.
+MHC class I and MHC class II molecules have distinct distributions among cells, and these reflect the different effector functions of the T cells that recognize them (Fig.
+4.30).
+Dscam was originally discovered in the fly as a protein involved in specifying neuronal wiring.
+There is some differential usage of exons in neurons, fat-body cells, and hemocytes.
+All three cell types use the entire range of alternative exons for exons 4 and 6.
+For exon 9, there is a restricted use of alternative exons in hemocytes and fat-body cells.
+The combinatorial use of alternative exons in the Dscam gene makes it possible to generate more than 38,000 protein isoforms.
+Adapted from Anastassiou, D.: Genome Biol.
+2006, 7:R2.
+Together with cytoskeletal changes (discussed in the next section), this process promotes stability of the T cell-APC interaction and localizes active signaling complexes into a structure known as the ‘immune synapse’ described below in Section 7-19 (and see Fig.
+7.25).
+The immune synapse, the region of the T-cell membrane that is in direct and stable contact with the APC or target cell, is formed within minutes of T-cell receptor recognition of MHC/peptide ligands.
+One important component of this is increased adhesiveness of the T-cell integrin LFA-1.
+On nonstimulated T cells, LFA-1 resides in a low-affinity state and is well dispersed on the T-cell membrane, resulting in weak binding to its ligand, ICAM-1.
+Following T-cell receptor stimulation, LFA-1 molecules aggregate at the synapse, and also undergo a conformational change that converts each LFA-1 molecule into a high-affinity binding partner for ICAM-1.
+Together, these changes lead to enhanced adhesion between the T cell and the APC, and to stabilization of this cell–cell interaction.
+These effects on LFA-1 are induced by the recruitment of the adaptor protein ADAP to the LAT:Gads:SLP-76 scaffold complex (Fig.
+7.23).
+In turn, ADAP recruits two additional proteins, SKAP55 and RIAM.
+The ADAP:SKAP55:RIAM complex binds to the small GTPase Rap1, activating Rap1 at the site of T-cell receptor signaling.
+GTP-bound Rap1 then promotes LFA-1 aggregation and the conformational change that converts LFA-1 into a high-affinity binding partner for ICAM-1.
+The importance of this pathway is underscored by the finding that ADAP-deficient T cells show impaired proliferation and cytokine production following T-cell receptor stimulation.
+The fourth TCR signaling module, also involved in the formation of a stable immune synapse, leads to reorganization of the actin cytoskeleton.
+Without this process, integrin aggregation would not occur, interactions between the T cell and the APC would not stabilize, and in fact, T-cell activation would completely fail.
+A major component of this T-cell receptor signal is transduced by Vav, a GEF that activates Rho-family GTPases, including Cdc42.
+Like PLC-γand Itk, Vav is recruited to the site of receptor activation by interactions of the Vav PH domain with PIP3 and of the Vav SH2 domain with the LAT:Gads:SLP-76 scaffold complex (Fig.
+7.24).
+When Cdc42 is activated by Vav, the GTP-bound Cdc42 induces a conformational change in the protein WASp (Wiskott– Aldrich syndrome protein), which is also recruited to the LAT:Gads:SLP-76 scaffold complex by binding to the small adaptor protein Nck.
+This active form of WASp binds to WIP, and together, these proteins recruit Arp2/3, leading to actin polymerization.
+The importance of this pathway is underscored by the fact that defects in WASp are the basis for the immunodeficiency disease Wiskott–Aldrich syndrome.
+Thus, the failure of WASpdeficient T cells to provide adequate ‘help’ to B cells most likely results from a defect in the formation of the immune synapse, which is normally required to ensure directed secretion of cytokines from the T cell onto the B-cell membrane (Fig.
+7.25).
+7-20 The logic of B-cell receptor signaling is similar to that of T-cell receptor signaling, but some of the signaling components are specific to B cells.
+There are many similarities between signaling from T-cell receptors and signaling from B-cell receptors.
+7.25 The immune synapse provides a structure for directed secretion of T-cell cytokines.
+Left panel: when a cd4+ T cell recognizes its peptide:mhc ligand on a B cell, the immune synapse functions to direct T-cell-secreted cytokines onto the B-cell surface at the site of closest contact between the plasma membranes of the two cells.
+Right panel: confocal microscopy images of the TcR/peptide:mhc (red) and the Lfa-1/icam-1 (green) proteins 30 minutes after the initiation of signaling show a central accumulation of the TcR/peptide:mhc complexes and a peripheral ring of the Lfa-1/icam-1 complexes.
+These structures have been called the central supermolecular activation complex (cSmac, red) and the peripheral supermolecular activation complex (pSmac, green).
+The combined structure is known as the immune synapse.
+photograph courtesy of y.
+Kaizuka.
+resting receptors via a low-affinity interaction with unphosphorylated ITAMs in Igα and Igβ.
+membrane-bound antigen, B-cell receptor signaling also produces an immune synapse that localizes signaling complexes to the cell–cell interface.
+One key function of the immune synapse in B cells is to promote antigen uptake by the B cell, a prerequisite to presenting that antigen in the form of peptide:MHC complexes to CD4 T cells.
+B-cell receptor signaling also induces metabolic changes in activated B cells.
+As is the case for T cells, this response is dependent on the action of PI 3-kinase, whose activation leads to formation of the membrane phosphoinositide PI(3,4,5)P3 at the site of the activated B-cell receptor.
+This response is augmented by combined signaling through the B-cell receptor plus the B-cell co-receptor complex of CD19/CD21/CD81.
+PI(3,4,5)P3 recruits Akt, which is then phosphorylated and activated, leading to downstream activation of mTOR, as well as additional Akt-dependent pathways promoting cell survival and proliferation (see Fig.
+7.27).
+Summary.
+When binding to their specific antigenic peptide:self MHC complexes or to self peptide:self MHC complexes, the T-cell receptors and their associated co-receptors cluster at the site of cell–cell contact, forming what is called the supramolecular activation complex (SMAC) or the immunological synapse.
+Other cell-surface molecules also cluster here.
+For example, the
+
+Fig.
+9.36 Interactions of T cells with their targets initially involve nonspecific adhesion molecules.
+The major initial interaction is between LFa-1 on the T cell, illustrated here as a cytotoxic Cd8 T cell, and ICaM-1 or ICaM-2 on the target cell (top panel).
+This binding allows the T cell to remain in contact with the target cell and to scan its surface for the presence of specific peptide:MhC complexes.
+Chapter 9: T-Cell-Mediated Immunity
+
+Outer ring (red) pSMAC LFA-1:ICAM-1 talin TCR, CD4, CD28 peptide:MHC CD8, PKC-˜Inner circle (green) cSMAC Organization of the immunological synapse T cell dendritic cell pSMAC cSMAC
+
+Fig.
+9.37 The area of contact between an effector T cell and another cell forms an immunological synapse.
+proteins in the contact area between the T cell and the apC form a structure called the immunological synapse, also known as the supramolecular activation complex (sMaC), which is organized into two distinct regions: the outer, or peripheral sMaC (psMaC), indicated by the red ring; and the inner, or central sMaC (csMaC), indicated in bright green.
+The csMaC is enriched in the T-cell receptor (TCr), Cd4, Cd8, Cd28, Cd2, and pKC-ε.
+The immunological synapse is not a static structure as implied by Fig.
+9.37, but is quite dynamic.
+T-cell receptors move from the periphery into the cSMAC, where they undergo endocytosis through ubiquitin-mediated degradation involving the E3 ligase Cbl (see Section 7-5).
+Because T-cell receptors are being degraded in the cSMAC, signaling is actually weaker there than in the peripheral contact areas, where microclusters of T-cell receptors are being formed and are highly active (see Section 7-8).
+Clustering of the T-cell receptors signals a reorientation of the cytoskeleton that polarizes the effector cell and focuses the release of effector molecules at the site of contact with the target cell.
+This is illustrated for a cytotoxic T cell in Fig.
+9.38.
+9.47) and is of crucial importance in tissues where cell regeneration does not occur, as with the neurons of the central nervous system, or is very limited, as in the pancreatic islets.
+Cytotoxic T cells can kill their targets rapidly because they store preformed cytotoxic proteins in forms that are inactive in the environment of the cytotoxic granule.
+Cytoskeletal reorganization directs effector molecule release at the immunological synapse.
+D.
+Integrins such as LFa-1 associate in the sMaC.
+9.14 Fill-in-the-Blanks: For each of the following sentences, fill in the blanks with the best word selected from the list below.
+not all words will be used; each word should be used only once.
+Cd8 T cells can specifically mediate the destruction of infected or malignant cells.
+In order to do this, Cd8 T cells induce _______ cell death, which can be induced in two different ways.
+First, Cd8 T cells possess ligands such as _______, _______, or _______ that can induce the _______ apoptosis pathway.
+In contrast, cell death can also be induced through an intrinsic pathway.
+To initiate this mechanism, _______ are released, which allow the entrance of granzymes into the cell.
+once the granzymes have gained access to the cell’s cytoplasm, these can cleave and activate _______, which in turn cleaves _______, allowing _______ to degrade dna.
+Granzyme B also cleaves _______, and as a consequence disrupts the mitochondrial membrane, allowing for release of _______ and formation of the _______.
+General references.
+Coffman, R.L.: Origins of the TH1-TH2 model: a personal perspective.
+Nat.
+Immunol.
+2006, 7:539–541.
+Dustin, M.L.: T-cell activation through immunological synapses and kinapses.
+Immunol.
+Rev.
+2008, 221:77–89.
+Wang, J., and Eck, M.J.: Assembling atomic resolution views of the immunological synapse.
+Curr.
+Opin.
+Immunol.
+2003, 15:286–293.
+Dustin, M.L.: T-cell activation through immunological synapses and kinases.
+Immunol.
+Rev.
+2008, 221:77–89.
+Bossi, G., Trambas, C., Booth, S., Clark, R., Stinchcombe, J., and Griffiths, G.M.: The secretory synapse: the secrets of a serial killer.
+Immunol.
+Rev.
+2002, 189:152–160.
+Type I interferon produced by pDCs restricts further viral spread, which would otherwise eventually pass on to the central nervous system.
+The brain is normally devoid of immunoglobulin.
+Fig.
+10.31 Many common diseases are caused by bacterial toxins.
+The toxins shown here are all exotoxins—proteins secreted by the bacteria.
+High-affinity IgG and IgA antibodies protect against these toxins.
+Iannacone, M., Moseman, E.A., Tonti, E., Bosurgi, L., Junt, T., Henrickson, S.E., Whelan, S.P., Guidotti, L.G., and von Andrian, U.H.: Subcapsular sinus macrophages prevent CNS invasion on peripheral infection with a neurotropic virus.
+Nature 2010, 465:1079–1083.
+Yoshinaga, S.K., Whoriskey, J.S., Khare, S.D., Sarmiento, U., Guo, J., Horan, T., Shih, G., Zhang, M., Coccia, M.A., Kohno, T., et al.: T-cell co-stimulation through B7RP-1 and ICOS.
+Nature 1999, 402:827–832.
+As discussed in Chapter 9, distinguishing features of effector T cells are their capacity for antigen-induced activation of effector functions without the requirement for co-stimulation, and also their efficient delivery of effector molecules through polarized secretion or expression of cytokines and cell-surface molecules—often through formation of an immunological synapse with an antigen-bearing cell (see Section 9-25).
+Effective immunity against polio virus, for example, requires preexisting antibody, because the virus rapidly infects motor neurons and destroys them unless it is immediately neutralized by antibody and prevented from spreading within the body.
+In polio, specific IgA on mucosal epithelial surfaces also neutralizes the virus before it enters the tissues.
+Cua, D.J., Sherlock, J., Chen, Y., Murphy, C.A., Joyce, B., Seymour, B., Lucian, L., To, W., Kwan, S., Churakova, T., et al.: Interleukin-23 rather than interleukin-12 is the critical cytokine for autoimmune inflammation of the brain.
+Nature 2003, 421:744–748.
+Ghilardi, N., Kljavin, N., Chen, Q., Lucas, S., Gurney, A.L., and De Sauvage, F.J.: Compromised humoral and delayed-type hypersensitivity responses in IL-23deficient mice.
+J.
+Immunol.
+2004, 172:2827–2833.
+Unlike many other tissue-resident macrophages, such as those in the brain or liver, which develop from embryonic precursors (see Section 3-1), those in the intestine require constant replenishment by blood monocytes.
+Macrophages are important for maintaining a healthy intestine.
+They are positioned immediately under the epithelium and are highly phagocytic, and thus ideally suited to ingest and degrade any microbes that penetrate across the epithelial barrier.
+Wiskott–Aldrich syndrome (WAS), which is caused by a defect in the WAS gene on the X chromosome that encodes WAS protein (WASp), has shed new light on the molecular basis of signaling and immune synapse formation between various cells in the immune system.
+Activation of WASp in turn activates the Arp2/3 complex, which is essential for initiating actin polymerization that is critical for immune synapse formation and the polarized release of effector molecules by T cells.
+In patients with WAS, and in mice whose Was gene has been knocked out, T cells fail to respond normally to Tcell receptor crosslinking.
+Following antigen recognition, there is polarization of perforin-containing cytotoxic granules of the Ctl toward the target cell at the site of immunological synapse formation.
+through the actions of Munc18-2, a fusion reaction is initiated via the syntaxin 11-containing SnaRe complex that releases the contents of the cytotoxic granules into the synapse-bounded intercellular space, allowing perforin-mediated pore formation in the target-cell plasma membrane.
+On the other hand, patients with hemizygous (dominant) and homozygous (recessive) mutations in the gene encoding TLR3, which senses doublestranded RNA, typically have recurrent herpes simplex virus1 (HSV1) infections of the central nervous system (herpes simplex encephalitis) due to impaired production of type I interferons by cells of the nervous system.
+Those with inherited deficiencies in molecules involved in TLR3 signaling (for example, TRIF, TRAF3, or TBK1) are similarly susceptible to HSV1 encephalitis, as are patients with mutations in the TLRtransport protein UNC93B1, which is required for the transport of TLR3 from the endoplasmic reticulum to the endolysosome.
+Interestingly, leukocytes from these patients have no defect in their response to TLR3 ligands or HSV1, indicating redundancy of TLR3 function in these cells, but not those of the central nervous system.
+Mutations in NLRP3 are also associated with the autoinflammatory disorder chronic infantile neurologic cutaneous and articular syndrome (CINCA), in which short, recurrent fever episodes are common, although severe arthropathic, neurologic, and dermatologic symptoms predominate.
+inflammation, and eventually to neurological damage, resulting finally in the coma that gives sleeping sickness its name.
+An example is herpes simplex virus (HSV), the cause of cold sores, which infects epithelial cells and then spreads to sensory neurons serving the infected area.
+An effective immune response controls the epithelial infection, but the virus persists in a latent state in the sensory neurons.
+Factors such as sunlight, bacterial infection, or hormonal changes reactivate the virus, which then travels down the axons of the sensory neuron and reinfects the epithelial tissues (Fig.
+13.26).
+the initial infection in the skin is cleared by an effective immune response, but residual infection persists in sensory neurons such as those of the trigeminal ganglion, whose axons innervate the lips.
+There are two reasons why the sensory neuron remains infected: first, the virus is quiescent and generates few virusderived peptides to present on MHC class I molecules; second, neurons carry very low levels of MHC class I molecules, which makes it harder for CD8 cytotoxic T cells to recognize infected neurons and attack them.
+The low level of MHC class I expression is beneficial because it reduces the risk that neurons, which have a limited capacity for regeneration, will be targeted inappropriately by cytotoxic T cells.
+It does, however, make neurons attractive as cellular reservoirs for persistent infections.
+Herpesviruses often enter latency.
+Herpes zoster (varicellazoster), which causes chickenpox, remains latent in one or a few dorsal root ganglia after the acute illness is over, and can be reactivated by stress or immunosuppression.
+However, they appear to be important in spreading virus to other tissues, such as the brain, where infected cells in the central nervous system may contribute to the virus’s longterm persistence.
+They can be stimulated by neuropeptides such as substance P and by TLR ligands.
+In response to multiple stimuli, they can secrete the immunosuppressive cytokine IL-10, suppressing
+
+Fig.
+14.10 Eosinophils secrete a range of highly toxic granule proteins and other inflammatory mediators.
+As for mast cells (see Fig.
+14.9), enzymes and toxic mediators released by eosinophils are largely stored preformed in granules.
+In contrast, cytokines, chemokines, and lipid mediators are largely synthesized after eosinophil activation.
+T-cell responses.
+Conversely, interactions between mast cells and regulatory T cells can prevent mast-cell degranulation.
+14-8 Eosinophils and basophils cause inflammation and tissue damage in allergic reactions.
+Kulka, M., Sheen, C.H., Tancowny, B.P., Grammer, L.C., and Schleimer, R.P.: Neuropeptides activate human mast cell degranulation and chemokine production.
+Immunology 2007, 123:398–410.
+Metcalfe, D.: Mast cells and mastocytosis.
+For instance, grafts placed in the brain and anterior chamber of the eye do not induce rejection.
+Such locations are termed immunologically privileged sites (Fig.
+15.7).
+The brain, for example, is guarded by the blood–brain barrier.
+Paradoxically, antigens sequestered in immunologically privileged sites are often targets of autoimmune attack; for example, brain and spinal cord autoantigens such as myelin basic protein are targeted in the autoimmune disease multiple sclerosis, a chronic inflammatory demyelinating disease of the central nervous system (see Fig.
+15.1).
+In experimental autoimmune encephalomyelitis (EAE), a mouse model for multiple sclerosis, mice become diseased only when they are immunized with myelin antigens and adjuvants, which cause infiltration of the central nervous system with antigen-specific TH17 and TH1 cells that induce a local inflammatory response that damages nerve tissue.
+Examples of systemic autoimmune disease are SLE and primary Sjögren’s syndrome, in which tissues as diverse as the skin, kidneys, and brain may all be affected (Fig.
+15.10).
+In myasthenia gravis, for example, autoantibodies produced against the acetylcholine receptor block receptor function at the neuromuscular junction, resulting in a syndrome of muscle weakness.
+Inflammation of the brain inflammation of the brain in experimental autoimmune and paralysis are mediated by TH1 and TH17 cells specific for MBP.
+encephalomyelitis (EAE).
+This disease is produced in experimental Cloned MBP‑specific TH1 cells can transfer symptoms of EAE to animals by injecting them with isolated spinal cord homogenized in naive recipients provided that the recipients carry the correct MHC complete Freund’s adjuvant.
+EAE is due to an inflammatory reaction allele.
+In this system it has therefore proved possible to identify the in the brain that causes a progressive paralysis affecting first the tail peptide:MHC complex recognized by the TH1 clones that transfer and hind limbs (as shown in the mouse on the left of the photograph, disease.
+Photograph from Wraith, D., et al.: Cell 1989, identified in the spinal cord homogenate is myelin basic protein 59:247–255.
+With permission from Elsevier.
+(MBP).
+Immunization with MBP alone in complete Freund’s adjuvant
+
+Pregnancy can demonstrate a role for antibodies in disease, as IgG antibodies, but not T cells, can cross the placenta (see Section 10-15).
+In myasthenia gravis, autoantibodies against the α chain of the nicotinic acetylcholine receptor present at neuromuscular junctions in skeletal muscle cells can block stimulation of muscle contraction.
+The antibodies are believed to drive internalization and degradation of the receptor (Fig.
+15.22).
+Fig.
+15.22 Autoantibodies inhibit receptor function in myasthenia gravis.
+In normal circumstances, acetylcholine released from stimulated motor neurons at the neuromuscular junction binds to acetylcholine receptors on skeletal muscle cells, triggering muscle contraction (upper panel).
+Myasthenia gravis is caused by autoantibodies against the α subunit of the receptor for acetylcholine.
+These autoantibodies bind to the receptor without activating it and also cause receptor internalization and degradation (lower panel).
+Multiple sclerosis (MS) is a T-cell-mediated neurologic disease caused by a destructive immune response against central nervous system myelin antigens,
+
+Fig.
+MS takes its name from the hard (sclerotic) lesions, or plaques, that develop in the white matter of the central nervous system.
+Patients with MS may develop a variety of neurological symptoms, including muscle weakness, ataxia, blindness, and paralysis.
+Normally, few lymphocytes cross the blood–brain barrier, but if this barrier breaks down, activated CD4 T cells specific for myelin antigens and expressing α4:β1 integrin can bind vascular cell adhesion molecules (VCAMs) on activated endothelium (see Section 11-3), enabling the T cells to migrate out of the blood vessel.
+There they reencounter their specific autoantigen presented by MHC class II molecules on infiltrating macrophages or microglial cells (phagocytic macrophage-like cells resident in the central nervous system).
+These combined activities lead to demyelination and interference with neuronal function.
+Not only are the triggers of relapses not always clear, but the events leading to spontaneous disease remission—even when the autoantigen is still present
+
+Infammatory reaction occurs in the brain due to mast-cell activation, complement activation, antibodies, and cytokines in the organ—remain to be discovered.
+Furthermore, the relapsing–remitting nature of diseases such as MS makes conducting clinical trials around these disorders especially difficult, as they must be performed over relatively long periods of time to ensure a therapy is effective in preventing relapses and disability.
+Ultimately, often after decades, most MS patients change from a relapsing– remitting disease course to ‘secondary progressive’ MS.
+In this phase patients begin to undergo a steady neurologic decline without overt periods of remission, and for many patients their disease becomes less responsive to the therapies that effectively target the adaptive immune system in relapsing–remitting MS.
+The reasons for this are unclear, though it has been suggested that the long-term relapsing–remitting course ultimately exhausts the central nervous system’s regenerative capacity, leading to chronic neurodegeneration.
+Further, prolonged disease may allow immune cells and activated microglia to remain behind the blood–brain barrier, continuing to promote neuronal damage without the need for continuous recruitment of large numbers of inflammatory cells from the periphery.
+Rheumatoid arthritis (RA) is a chronic disease characterized by inflammation of the synovium (the thin lining of a joint).
+At sites of inflammation, activated T cells autoreactive for brain antigens can cross the blood–brain barrier and enter the brain, where they reencounter their antigens on microglial cells and secrete cytokines such as IFN‑γ.
+The individual roles of these components in demyelination and loss of neuronal function are still not well understood.
+CNS, central nervous system.
+In each case the effector functions target autoantigens that are restricted to particular organs—insulin-producing β cells of the pancreas (type 1 diabetes), the myelin sheathing on axons in the central nervous system (multiple sclerosis), and the thyroid-stimulating hormone receptor (Graves’ disease)—or, in the case of Crohn’s disease, components of the intestinal microbiota.
+Tissue barriers that exclude naive lymphocytes (for example, the blood–brain barrier)
+
+C.
+Anti‑inflammatory cytokine production (for example, TGF‑β)
+
+D.
+In _______________, autoantibodies against the _______________ receptor block its function in the neuromuscular junction, resulting in a syndrome of muscle weakness.
+T‑cell‑mediated autoimmune attack against central nervous system myelin antigens, leading to demyelinating       disease with neurological phenotypes
+
+C.
+Multiple sclerosis iii.
+Autoantibodies against IgG
+
+D.
+Steinman, L.: Multiple sclerosis: a coordinated immunological attack against myelin in the central nervous system.
+Cell 1996, 85:299–302.
+Vincent, A., Lily, O., and Palace, J.: Pathogenic autoantibodies to neuronal proteins in neurological disorders.
+J.
+Neuroimmunol.
+1999, 100:169–180.
+Neurol.
+2012, 8:647–656.
+Ransohoff, R.M., and Engelhardt, B.: The anatomical and cellular basis of immune surveillance in the central nervous system.
+Nat.
+Rev.
+Immunol.
+2012, 12:623–635.
+Zamvil, S., Nelson, P., Trotter, J., Mitchell, D., Knobler, R., Fritz, R., and Steinman, L.: T-cell clones specific for myelin basic protein induce chronic relapsing paralysis and demyelination.
+Nature 1985, 317:355–358.
+Effector lymphocytes expressing the integrin α4:β1 (VLA-4) bind to VCAM-1 on endothelium in the central nervous system, while those expressing integrin α4:β7 (lamina propria-associated molecule 1) bind to MAdCAM-1 on the endothelium in the gut.
+The early signs that this treatment could be successful illustrate the fact that disease depends on the continuing emigration of lymphocytes, monocytes, and macrophages from the circulation into the tissues of the brain in multiple sclerosis, and into the gut wall in Crohn’s disease.
+Left panel: interaction between α4:β1 integrin (VLA-4) on lymphocytes and macrophages and VCAM-1 expressed on endothelial cells permits the adhesion of these cells to brain endothelium.
+This facilitates the migration of these cells into the plaques of inflammation in multiple sclerosis.
+Right panel: the number of new lesions detected on magnetic resonance imaging (MRI) of the brain is greatly reduced in patients treated with natalizumab compared with a placebo.
+Data from Miller, D.H., et al.:
+
+N.
+Engl.
+J.
+Med.
+2003, 348:15–23.
+On extremely rare occasions, reversion of the vaccine to a neurovirulent strain can occur, causing paralytic disease in the unfortunate recipient.
+During the 1970s, widespread concern developed after several anecdotal observations that encephalitis leading to irreversible brain damage might very rarely follow pertussis vaccination.
+In Japan, in 1972, about 85% of children were given the pertussis vaccine, and fewer than 300 cases of whooping cough and no deaths were reported.
+The possibility that pertussis vaccine very rarely causes severe brain damage has been studied extensively, and expert consensus is that pertussis vaccine is not a primary cause of brain injury.
+There is no doubt that there is greater morbidity from whooping cough than from the vaccine.
+The public and medical perception that whole-cell pertussis vaccination might be unsafe provided a powerful incentive to develop safer pertussis vaccines.
+The starting point was the association between the human MHC class I molecule HLA-B53 and resistance to cerebral malaria, a relatively infrequent, but usually fatal, complication of infection by P.
+falciparum.
+It was thought that HLA-B53 might protect against cerebral malaria because it could present peptides that are particularly good at activating naive cytotoxic T lymphocytes.
+Peptides eluted from HLA-B53 frequently contain a proline as the second of their nine amino acids.
+On the basis of this information, reverse genetic analysis identified candidate protective peptides from four proteins of P.
+Neurol.
+Neurosurg.
+2004, 106:270–274.
+JAMA Neurol.
+2013, 70:398–402.
+Clifford, D.B., De Luca, A., Simpson, D.M., Arendt, G., Giovannoni, G., and Nath, A.: Natalizumab-associated progressive multifocal leukoencephalopathy in patients with multiple sclerosis: lessons from 28 cases.
+Lancet Neurol.
+2010, 9:438–446.
+Youssef, S., Stuve, O., Patarroyo, J.C., Ruiz, P.J., Radosevich, J.L., Hur, E.M., Bravo, M., Mitchell, D.J., Sobel, R.A., Steinman, L., et al.: The HMG-CoA reductase inhibitor, atorvastatin, promotes a Th2 bias and reverses paralysis in central nervous system autoimmune disease.
+Nature 2002, 420:78–84.
+experimental autoimmune encephalomyelitis (EAE) An inﬂammatory disease of the central nervous system that develops after mice are immunized with neural antigens in a strong adjuvant.
+extrachromosomal DNA   DNA not contained within chromosomes, such as the circular DNA produced by V(D)J recombination occurring between RSSs in the same chromosomal orientation and is eventually lost from the cell.
+immunological synapse The highly organized interface that develops between a T cell and the target cell it is in contact with, formed by T-cell receptors binding to antigen and cell-adhesion molecules binding to their counterparts on the two cells.
+Also known as the supramolecular adhesion complex.
+immunological tolerance See tolerance.
+immunologically privileged sites   Certain sites in the body, such as the brain, that do not mount an immune response against tissue allografts.
+microglial cells An embryonically derived form of tissue macrophage in the central nervous system that is dependent on IL-34 for local self-renewal throughout life.
+multiple sclerosis A neurological autoimmune disease characterized by focal demyelination in the central nervous system, lymphocytic infiltration in the brain, and a chronic progressive course.
+myasthenia gravis An autoimmune disease in which autoantibodies against the acetylcholine receptor on skeletal muscle cells cause a block in neuromuscular junctions, leading to progressive weakness and eventually death.
+mycophenolate An inhibitor of the synthesis of guanosine monophosphate that acts as a cytotoxic immunosuppressive drug.

@@ -1,0 +1,1263 @@
+For example, several catabolic actions of the glucocorticoid hormones lead to increased blood sugar, an effect that is physiologically opposed by insulin.
+Although glucocorticoids and
+
+Percentage of maximal binding 1.0 0.8
+
+Response log (Partial agonist) 0.6 0.4 0.2 Response –6–8–10 Partial agonist Full agonist Partial agonist Full agonist 0.0 –10 –8 –6 –10 –8 –6 log (Partial agonist) log (Full agonist or partial agonist) 1.0 0.8 0.6 0.4 0.2 0.0
+
+FIGURE 2–4 A: The percentage of receptor occupancy resulting from full agonist (present at a single concentration) binding to receptors in the presence of increasing concentrations of a partial agonist.
+Because the full agonist (blue line) and the partial agonist (green line) compete to bind to the same receptor sites, when occupancy by the partial agonist increases, binding of the full agonist decreases.
+B: When each of the two drugs is used alone and response is measured, occupancy of all the receptors by the partial agonist produces a lower maximal response than does similar occupancy by the full agonist.
+C: Simultaneous treatment with a single concentration of full agonist and increasing concentrations of the partial agonist produces the response patterns shown in the bottom panel.
+The fractional response caused by a single high concentration of the full agonist decreases as increasing concentrations of the partial agonist compete to bind to the receptor with increasing success; at the same time, the portion of the response caused by the partial agonist increases, while the total response—ie, the sum of responses to the two drugs (red line)—gradually decreases, eventually reaching the value produced by partial agonist alone (compare with B).
+insulin act on quite distinct receptor-effector systems, the clinician must sometimes administer insulin to oppose the hyperglycemic effects of a glucocorticoid hormone, whether the latter is elevated by endogenous synthesis (eg, a tumor of the adrenal cortex) or as a result of glucocorticoid therapy.
+In general, use of a drug as a physiologic antagonist produces effects that are less specific and less easy to control than are the effects of a receptor-specific antagonist.
+This class of receptor molecules mediates the first steps in signaling by insulin, epidermal growth factor (EGF), platelet-derived growth factor (PDGF), atrial natriuretic peptide (ANP), transforming growth factor-β (TGF-β), and many other trophic hormones.
+These receptors are polypeptides consisting of an extracellular
+
+Altered transcription of specific genes
+
+FIGURE 2–6 Mechanism of glucocorticoid action.
+The glucocorticoid receptor polypeptide is schematically depicted as a protein with three distinct domains.
+Insulin, for example, uses a single class of tyrosine kinase receptors to trigger increased uptake of glucose and amino acids and to regulate metabolism of glycogen and triglycerides in the cell.
+Activation of the receptor in specific target cells drives a complex program of cellular events ranging from altered membrane transport of ions and metabolites to changes in the expression of many genes.
+Inhibitors of particular receptor tyrosine kinases are finding increased use in neoplastic disorders in which excessive growth factor signaling is often involved.
+Some of these inhibitors are monoclonal antibodies (eg, trastuzumab, cetuximab), which bind to the extracellular domain of a particular receptor and interfere with binding of growth factor.
+Other inhibitors are membranepermeant small molecule chemicals (eg, gefitinib, erlotinib), which inhibit the receptor’s kinase activity in the cytoplasm.
+The intensity and duration of action of EGF, PDGF, and other agents that act via receptor tyrosine kinases are often limited by a process called receptor down-regulation.
+Ligand binding often induces accelerated endocytosis of receptors from the cell surface, followed by the degradation of those receptors (and their bound ligands).
+When this process occurs at a rate faster than de novo synthesis of receptors, the total number of cell-surface receptors is reduced (down-regulated), and the cell’s responsiveness to ligand is correspondingly diminished.
+In some of these cases (eg, bleeding caused by anticoagulant therapy; hypoglycemic coma due to insulin), toxicity may be avoided by judicious management of the dose of drug administered, guided by careful monitoring of effect (measurements of blood coagulation or serum glucose) and aided by ancillary measures (avoiding tissue trauma that may lead to hemorrhage; regulation of carbohydrate intake).
+In still other cases, the toxicity may be avoided by not administering the drug at all, if the therapeutic indication is weak or if other therapy is available.
+One mole cillin), by digestive enzymes (eg, polypeptides such as insulin), of this enzyme contains 1 mol each of flavin mononucleotide or by enzymes in the wall of the intestine (eg, sympathomimetic (FMN) and flavin adenine dinucleotide (FAD).
+The second catecholamines).
+microsomal enzyme is a hemoprotein called cytochrome P450,
+
+Although drug biotransformation in vivo can occur by spon-which serves as the terminal oxidase.
+In fact, the microsomal taneous, noncatalyzed chemical reactions, most transformations membrane harbors multiple forms of this hemoprotein, and are catalyzed by specific cellular enzymes.
+At the subcellular level, this multiplicity is increased by repeated administration of or these enzymes may be located in the endoplasmic reticulum, exposure to exogenous chemicals (see text that follows).
+Holzer P, Reichmann F, Farzi A: Neuropeptide Y, peptide YY and pancreatic polypeptide in the gut-brain axis.
+The salivary and gastric glands are strongly stimulated; the pancreas and small intestinal glands are stimulated less so.
+Peristaltic activity is increased throughout the gut, and most sphincters are relaxed.
+Pancreatic and intestinal secretion are little affected by atropine; these processes are primarily under hormonal rather than vagal control.
+Beta receptors and α2 receptors that are expressed in pancreatic islets tend to increase and decrease insulin secretion, respectively, although the major regulator of insulin release is the plasma concentration of glucose.
+As mentioned above, insulin secretion is stimulated by β receptors and inhibited by α2 receptors.
+There has been experimental interest in the development of highly selective antagonists for treatment of type 2 diabetes (α2 receptors inhibit insulin secretion) and for treatment of psychiatric depression.
+It is likely that better understanding of the subtypes of α2 receptors will lead to development of clinically useful subtype-selective α2 antagonists.
+Beta-receptor antagonists share the common feature of antagonizing the effects of catecholamines at β adrenoceptors.
+Beta-blocking drugs occupy β receptors and competitively reduce receptor occupancy by catecholamines and other β agonists.
+Most β-blocking drugs in clinical use are pure antagonists; that is, the occupancy of a β receptor by such a drug causes no activation of the receptor.
+However, some are partial agonists; that is, they cause partial activation of the receptor, albeit less than that caused by the full agonists epinephrine and isoproterenol.
+As described in Chapter 2, partial agonists inhibit the activation of β receptors in the presence of high catecholamine concentrations but moderately activate the receptors in the absence of endogenous agonists.
+Finally, evidence suggests that some β blockers (eg, betaxolol, metoprolol) are inverse agonists—drugs that reduce constitutive activity of β receptors—in some tissues.
+The clinical significance of this property is not known.
+The β-receptor–blocking drugs differ in their relative affinities for β1 and β2 receptors (Table 10–1).
+Some have a higher affinity for β1 than for β2 receptors, and this selectivity may have important clinical implications.
+Since none of the clinically available β-receptor antagonists are absolutely specific for β1 receptors, the selectivity is dose-related; it tends to diminish at higher drug concentrations.
+Other major differences among β antagonists relate to their pharmacokinetic characteristics and local anesthetic membrane-stabilizing effects.
+Chemically, most β-receptor antagonist drugs (Figure 10–5) resemble isoproterenol to some degree (see Figure 9–4).
+Pharmacokinetic Properties of the Beta-Receptor Antagonists
+
+A.
+Absorption
+
+Most of the drugs in this class are well absorbed after oral administration; peak concentrations occur 1–3 hours after ingestion.
+Sustained-release preparations of propranolol and metoprolol are available.
+B.
+Copyright Elsevier.)
+
+Glucagon is the primary hormone used to combat hypoglycemia; it is unclear to what extent β antagonists impair recovery from hypoglycemia, but they should be used with caution in insulin-dependent diabetic patients.
+The mechanisms by which β-receptor antagonists cause these changes are not understood, although changes in sensitivity to insulin action may contribute.
+E.
+Effects Not Related to Beta-Blockade
+
+Partial β-agonist activity may have been considered desirable to prevent untoward effects such as precipitation of asthma or excessive bradycardia.
+Pindolol and other partial agonists are noted in Table 10–2.
+However, these drugs may not be as effective as the pure antagonists in secondary prevention of myocardial infarction.
+Clinical trials of partial β-agonist drugs in hypertension have not confirmed increased benefit.
+Local anesthetic action, also known as “membrane-stabilizing” action, is a prominent effect of several β blockers (Table 10–2).
+Nebivolol may increase insulin sensitivity and does not adversely affect lipid profile.
+Agents of this type are sometimes referred to as third-generation β-blocking drugs because they activate nitric oxide synthase.
+In patients with metabolic syndrome, for an equivalent reduction of blood pressure and heart rate, metoprolol, but not nebivolol, decreased insulin sensitivity and increased oxidative stress.
+Timolol is a nonselective agent with no local anesthetic activity.
+Nevertheless, it is inadvisable to use β antagonists in insulin-dependent diabetic patients who are sub-compared with that in diabetics receiving nonselective β-adrenoceptor ject to frequent hypoglycemic reactions if alternative therapies are antagonists.
+There is considerable potential benefit from these drugs available.
+Beta1-selective antagonists offer some advantage in these in diabetics after a myocardial infarction, so the balance of risk versus patients, since the rate of recovery from hypoglycemia may be faster benefit must be evaluated in individual patients.
+Ayers K et al: Differential effects of nebivolol and metoprolol on insulin sensitivity and plasminogen activator inhibitor in the metabolic syndrome.
+Hypertension 2012;59:893.
+Bell CM et al: Association between tamsulosin and serious ophthalmic adverse events in older men following cataract surgery.
+JAMA 2009;301:1991.
+Berruezo A, Brugada J: Beta blockers: Is the reduction of sudden death related to pure electrophysiologic effects?
+Cardiovasc Drug Ther 2008;22:163.
+Diazoxide is an effective and relatively long-acting potassium channel opener that causes hyperpolarization in smooth muscle and pancreatic β cells.
+Because of its arteriolar dilating property, it was formerly used parenterally to treat hypertensive emergencies.
+At present, it is used orally in the USA for the treatment of hypoglycemia in hyperinsulinism.
+Diazoxide inhibits insulin release from the pancreas (probably by opening potassium channels in the beta cell membrane) and is used to treat hypoglycemia secondary to insulinoma.
+Oral dosage for hypoglycemia is 3–8 mg/kg/day in 3 divided doses, with a maximum of 15 mg/kg/day.
+Diazoxide is similar chemically to the thiazide diuretics but has no diuretic activity.
+Bisoprolol Generic,Zebeta
+
+Esmolol Generic,Brevibloc
+
+Metoprolol Generic,Lopressor,Toprol-XL
+
+Nadolol Generic, Corgard
+
+VASODILATORS USED IN HYPERTENSION Diazoxide Hyperstat IV, Proglycem (oral for insulinoma)
+
+Penbutolol Levatol Fenoldopam Corlopam Propranolol Generic, Inderal, Inderal LA
+
+Hydralazine Generic,Apresoline
+
+Pindolol Generic,Visken
+
+Minoxidil Generic, Loniten
+
+Nitroprusside Generic, Nitropress
+
+Clonidine Generic, Catapres, Catapres-TTS
+
+GuanabenzGeneric,Wytensin
+
+Guanfacine Generic, Tenex
+
+Felodipine Generic, Plendil
+
+Diltiazem Generic,Cardizem,Cardizem CD, Cardizem SR, Dilacor XL
+
+Isradipine Generic,DynaCirc,Dynacirc CR
+
+Nicardipine Generic, Cardene, Cardene SR, Reserpine Generic
+
+Captopril Generic,Capoten
+
+Fosinopril Generic,Monopril
+
+Moexipril Generic,Univasc
+
+Quinapril Generic,Accupril
+
+Candesartan Generic,Atacand
+
+Irbesartan Generic,Avapro
+
+Treatment of Angina Pectoris
+
+Bertram G.
+Verapamil has been shown to inhibit insulin release in humans, but the dosages required are greater than those used in management of angina and other cardiovascular conditions.
+The effect is due to both impaired pancreatic release of insulin and diminished tissue utilization of glucose.
+Thiazides have a weak, dose-dependent, off-target effect to stimulate ATP-sensitive K+ channels and cause hyperpolarization of beta cells, thereby inhibiting insulin release.
+This effect is exacerbated by hypokalemia, and thus thiazide-induced hyperglycemia may be partially reversed with correction of hypokalemia.
+C.
+Hyperlipidemia
+
+Thiazides cause a 5–15% increase in total serum cholesterol and low-density lipoproteins (LDLs).
+These levels may return toward baseline after prolonged use.
+D.
+Hyponatremia
+
+Hyponatremia is an important adverse effect of thiazide diuretics.
+They also show insulin resistance and increased blood levels of leptin and insulin.
+Kallikreins are serine proteases present in plasma (plasma kallikrein) and in several organs (tissue kallikrein), including the kidneys, pancreas, intestine, sweat glands, and salivary glands.
+The two groups are secreted as zymogens and are activated by proteolytic cleavage.
+As noted earlier, prekallikreins and kallikreins are present in several glands, including the pancreas, kidney, intestine, salivary glands, and sweat glands, and they can be released into the secretory fluids of these glands.
+The function of the enzymes in these tissues is not known.
+Since kinins have such marked effects on smooth muscle, they may modulate the tone of salivary and pancreatic ducts, help regulate gastrointestinal motility, and act as local modulators of blood flow.
+Finally, kallikreins may play a role in the physiologic activation of certain prohormones, including proinsulin and prorenin.
+Bradykinin has long been known to produce the four classic symptoms of inflammation—redness, local heat, swelling, and pain.
+Kinins are rapidly generated after tissue injury and play a pivotal role in the development and maintenance of these inflammatory processes.
+Kinins are potent pain-producing substances when applied to a blister base or injected intradermally.
+GC-A, guanylate cyclase type A; GC-B, guanylate cyclase type B; IDE, insulin degrading enzyme; NEP, neprilysin.
+It is also present in the circulation and in several organs including the heart, lungs, liver, pancreas, and spleen.
+AM also acts on the kidneys to increase sodium excretion and renin release, and it exerts other endocrine effects including inhibition of aldosterone and insulin secretion.
+The peptides are pancreatic polypeptide (PP), peptide YY (PYY), and neuropeptide Y (NPY).
+Each peptide consists of 36 amino acids and has an amidated C-terminus.
+Y4 receptors have a high affinity for pancreatic polypeptide and may be a receptor for the pancreatic peptide rather than for NPY.
+Major sites of UII expression in humans include the central nervous system, cardiovascular system, lungs, liver, and endocrine glands including the pituitary, pancreas, and adrenal.
+In addition to its cardiovascular effects, UII exerts osmoregulatory actions, induces collagen and fibronectin accumulation, modulates the inflammatory response, and inhibits glucose-induced insulin release.
+The actions of UII are mediated by a Gq protein-coupled receptor referred to as the UT receptor.
+UT receptors are widely distributed in the brain, spinal cord, heart, vascular smooth muscle, skeletal muscle, and pancreas.
+These mechanistic studies, paired with the observed up-regulation of both COX-2 and 5-LOX in multiple human tumors, including pancreatic cancer, suggest that this may be an important avenue for further investigations.
+Several approaches have been used in the clinical application of eicosanoids.
+First, stable oral or parenteral long-acting analogs of the naturally occurring prostaglandins have been developed (Figure 18–5).
+Second, enzyme inhibitors and receptor antagonists have been developed to interfere with the synthesis or effects of the eicosanoids.
+Rao CV et al: Simultaneous targeting of 5-LOX-COX and EGFR blocks progression of pancreatic ductal adenocarcinoma.
+Oncotarget 2015;6:33290.
+Smith WL, Urade Y, Jakobsson PJ: Enzymes of the cyclooxygenase pathways of prostanoid biosynthesis.
+Chem Rev 2011;111:5821.
+Smyth EM et al: Prostanoids in health and disease.
+J Lipid Res 2009;50:S423.
+Stitham J, Hwa J: Prostacyclin, atherothrombosis and diabetes mellitus: Physiologic and clinical considerations.
+Curr Mol Med 2016:16:328.
+Varnavas DM, Dennis EA: Membrane and inhibitor interactions of intracellular phospholipase A2.
+Adv Biol Regul 2016;61:17.
+Wang D, Dubois RN: Eicosanoids and cancer.
+Nat Rev Cancer 2010;10:181.
+Woodward DF, Jones RL Narumiya S: International Union of Basic and Clinical Pharmacology.
+In addition to its direct toxic effect on pancreatic acinar cells, alcohol alters pancreatic epithelial permeability and promotes the formation of protein plugs and calcium carbonate-containing stones.
+Immune System
+
+The effects of alcohol on the immune system are complex; immune function in some tissues is inhibited (eg, the lung), whereas pathologic, hyperactive immune function in other tissues is triggered (eg, liver, pancreas).
+In addition to the inflammatory damage that chronic heavy alcohol use precipitates in the liver and pancreas, it predisposes to infections, especially of the lung, and worsens the morbidity and increases the mortality risk of patients with pneumonia.
+H.
+• Ethanol Multiple effects on neurotransmitter receptors, ion channels, and signaling pathways
+
+Zero-order metabolism • duration depends on dose • Toxicity:
+
+Acutely, central nervous system depression and respiratory failure • chronically, damage to many systems, including liver, pancreas, gastrointestinal tract, and central and peripheral nervous systems • Interactions: Induces CYP2E1 • increased conversion of acetaminophen to toxic metabolite
+
+Methanol: Poisonings result in toxic levels of formate, which causes characteristic visual disturbance plus coma, seizures, acidosis, and death due to respiratory failure
+
+Ethylene glycol: Poisoning creates toxic aldehydes and oxalate, which causes kidney damage and severe acidosis •Benzodiazepines(eg, chlordiazepoxide, diazepam, lorazepam) BDZ receptor agonists that facilitate GABA-mediated activation of GABAA receptors Prevention and treatment of acute ethanol withdrawal syndrome See Chapter 22 •Thiamine(vitaminB1) Essential vitamin required for synthesis of the coenzyme thiamine pyrophosphate Administered to patients suspected of having alcoholism (those exhibiting acute alcohol intoxication or alcohol withdrawal syndrome) to prevent Wernicke-Korsakoff syndrome Administeredparenterally•Toxicity: None•Interactions: None DRUGS USED IN ACUTE ETHANOL WITHDRAWAL • Ethanol: Higher affinity than methanol or ethylene glycol for alcohol dehydrogenase; used to reduce metabolism of methanol and ethylene glycol to toxic products
+
+Disulfiram Generic, Antabuse
+
+Chlordiazepoxide HCl Generic, Librium
+
+DRUGS FOR THE PREVENTION OF ALCOHOL ABUSE Acamprosate calcium Generic, Campral
+
+Diazepam Generic, Valium
+
+Naltrexone HCl Generic, Vivitrol, ReVia
+
+Lorazepam Generic, Ativan
+
+Oxazepam Generic, Serax Thiamine HCl Generic Ethanol Generic Fomepizole Generic, Antizol
+
+Anton RF: Naltrexone for the management of alcohol dependence.
+N Engl J Med 2008;359:715.
+Anton RF et al: Combined pharmacotherapies and behavioral interventions for alcohol dependence: The COMBINE study: A randomized controlled trial.
+JAMA 2006;295:2003.
+Brent J: Fomepizole for ethylene glycol and methanol poisoning.
+N Engl J Med 2009;360:2216.
+Brodie MS et al: Ethanol interactions with calcium-dependent potassium channels.
+Alcohol Clin Exp Res 2007;31:1625.
+Centers for Disease Control and Prevention: Fetal alcohol spectrum disorder.
+https://www.cdc.gov/ncbddd/fasd/
+
+Chan LN, Anderson GD: Pharmacokinetic and pharmacodynamics interactions with ethanol (alcohol).
+Clin Pharmacokinet 2014;53:1115.
+Chen YC et al: Polymorphism of ethanol-metabolism genes and alcoholism: Correlation of allelic variations with the pharmacokinetic and pharmacodynamic consequences.
+Chem Biol Interact 2009;178:2.
+Colombo G et al: The cannabinoid CB1 receptor antagonist, rimonabant, as a promising pharmacotherapy for alcohol dependence: Preclinical evidence.
+Hyperglycemia may develop, but whether secondary to weight gain-associated insulin resistance or to other mechanisms remains to be clarified.
+Hyperlipidemia may occur.
+The management of weight gain, insulin resistance, and increased lipids should include monitoring of weight at each visit and measurement of fasting blood sugar and lipids at 3to 6-month intervals.
+These include signaling via insulin/insulin-like growth factor, brain-derived neurotrophic factor (BDNF), and the Wnt pathway.
+Lithium-induced inhibition of GSK-3 results in reduction of phosphorylation of β-catenin, which allows β-catenin to accumulate and translocate to the nucleus.
+There, β-catenin facilitates transcription of a variety of proteins.
+The sphincter of Oddi may constrict, resulting in reflux of biliary and pancreatic secretions and elevated plasma amylase and lipase levels.
+d.
+Chronic Iron Toxicity
+
+Chronic iron toxicity (iron overload), also known as hemochromatosis, results when excess iron is deposited in the heart, liver, pancreas, and other organs.
+It can lead to organ failure and death.
+It most commonly occurs in patients with inherited hemochromatosis, a disorder characterized by excessive iron absorption, and in patients who receive many red cell transfusions over a long period of time (eg, individuals with β-thalassemia).
+Chronic iron overload in the absence of anemia is most efficiently treated by intermittent phlebotomy.
+Ferrous gluconate and ferrous fumarate: Oral iron preparations
+
+Iron dextran, iron sucrose complex, sodium ferric gluconate complex, ferric carboxymaltose, and ferumoxytol: Parenteral preparations can cause pain, hypersensitivity reactions
+
+Required for biosynthesis of heme and heme-containing proteins, including hemoglobin and myoglobin Adequate supplies required for normal heme synthesis
+
+Iron deficiency, which manifests as preparation Complicated endogenous system for absorbing, storing, and transporting iron • Toxicity: Acute overdose results in necrotizing gastroenteritis, abdominal pain, bloody diarrhea, shock, lethargy, and hemochromatosis, with damage to the heart, liver, pancreas, and other organs
+
+Preferred route of administration is IM or SC • Toxicity: Rapid IV administration may cause hypotension • neurotoxicity and increased susceptibility to certain infections have occurred with long-term use • Deferasirox: Orally administered iron chelator for treatment of hemochromatosis
+
+Anemia, especially anemia associated with chronic renal failure, HIV infection, cancer, and prematurity • prevention of the need for transfusion in patients undergoing certain types of elective surgery IV or SC administration 1–3 times per week •EpoetinalfaAgonist of erythropoietin receptors expressed by red cell progenitors Stimulates erythroid proliferation and differentiation, and induces the release of reticulocytes from the bone marrow
+
+Darbepoetin alfa: Long-acting glycosylated form administered weekly
+
+Methoxy polyethylene glycol-epoetin beta: Long-acting form administered 1–2 times per month • Toxicity: Hypertension, thrombotic complications, and, very rarely, pure red cell aplasia • to reduce the risk of serious cerebrovascular events, hemoglobin levels should be maintained <12 g/dL
+
+Pegfilgrastim: Long-acting form of filgrastim that is covalently linked to a type of polyethylene glycol
+
+Tbo-filgrastim: Similar to filgrastim
+
+GM-CSF (sargramostim): Myeloid growth factor that acts through a distinct GM-CSF receptor to stimulate proliferation and differentiation of early and late granulocytic progenitor cells, and erythroid and megakaryocyte progenitors; clinical uses are similar to those of G-CSF, but it is more likely than G-CSF to cause fever, arthralgia, myalgia, and capillary leak syndrome
+
+Plerixafor: Antagonist of CXCR4 used in combination with G-CSF for mobilization of peripheral blood cells prior to autologous transplantation in patients with multiple myeloma or non-Hodgkin’s lymphoma who responded suboptimally to G-CSF alone
+
+Romiplostim: Subcutaneously administered thrombopoietin agonist approved for treatment of chronic immune thrombocytopenia with insufficient response to corticosteroids, intravenous immunoglobulin, or splenectomy.
+Hypertriglyceridemia is an important component of the metabolic syndrome, which also includes insulin resistance, hypertension, and abdominal obesity.
+Reduced levels of HDL-C are usually observed due to transfer of cholesteryl esters to the triglyceride-rich lipoprotein particles.
+Hyperuricemia is frequently present.
+Insulin resistance appears to be central to this disorder.
+Management of these patients frequently requires, in addition to a fibrate, the use of metformin, another antidiabetic agent, or both (see Chapter 41).
+The severity of hypertriglyceridemia of any cause is increased in the presence of the metabolic syndrome or type 2 diabetes.
+Chylomicrons are not present in the serum of normal individuals who have fasted 10 hours.
+The recessive traits of deficiency of LPL, its cofactor apo C-II, the LMF1 or GPIHBP1 proteins, or ANGPTL4 and Apo A-V, are usually associated with severe lipemia (2000 mg/dL of triglycerides or higher when the patient is consuming a typical American diet).
+Many patients have centripetal obesity with insulin resistance.
+If insulin resistance is not present, niacin may be useful.
+In this common disorder, which is associated with an increased incidence of coronary disease, individuals may have elevated levels of VLDL, LDL, or both, and the pattern may change with time.
+The latter requires the discontinuance of niacin because of its association with insulin resistance.
+Some patients experience nausea and abdominal discomfort.
+Many can continue the drug at reduced dosage, with inhibitors of gastric acid secretion or with antacids not containing aluminum.
+Niacin should be avoided in patients with significant peptic disease.
+Niacin may be given to diabetics who are receiving insulin and to some receiving oral agents but it may increase insulin resistance.
+This can be addressed by increasing the dose of insulin or the oral agents.
+Hyperuricemia occurs in some patients and occasionally precipitates gout.
+Allopurinol can be given with niacin if needed.
+Red cell macrocytosis can occur and is not an indication for discontinuing treatment.
+The latter effect is due to increased secretion of the incretin glucagon-like peptide-1 from the intestine, thus increasing insulin secretion.
+When increased ATP availability is required, AMP kinase increases fatty acid oxidation and insulin sensitivity, and inhibits cholesterol and triglyceride biosynthesis.
+Although the trials to date have been directed at decreasing LDL-C levels, AMP kinase activation may have merit for management of the metabolic syndrome and diabetes.
+An agent combining AMP kinase activation and ATP citrate lyase inhibition is in clinical trials.
+GH and its primary peripheral mediator, insulin-like growth factor-I (IGF-I), also provide feedback to inhibit GH release.
+Prolactin production is inhibited by the catecholamine dopamine acting through the D2 subtype of dopamine receptors.
+The direct and indirect effects of GH on carbohydrate metabolism are mixed, in part because GH and IGF-I have opposite effects on insulin sensitivity.
+Growth hormone reduces insulin sensitivity, which results in mild hyperinsulinemia and increased blood glucose levels, whereas IGF-I has insulin-like effects on glucose transport.
+In patients who are unable to respond to growth hormone because of severe resistance (caused by GH receptor mutations, post-receptor signaling mutations, or GH antibodies), the administration of recombinant human IGF-I may cause hypoglycemia because of its insulin-like effects.
+A.
+Another early sign of GH deficiency is hypoglycemia due to the loss of a counter-regulatory hormonal response of GH to hypoglycemia; young children are at risk for this condition due to high sensitivity to insulin.
+Criteria for diagnosis of GH deficiency usually include (1) a subnormal height velocity for age and (2) a subnormal serum GH response following provocative testing with at least two GH secretagogues.
+Clonidine (α2-adrenergic agonist), levodopa (dopaminergic agonist), and exercise are factors that increase GHRH levels.
+Arginine and insulin-induced hypoglycemia cause diminished SST, which increases GH release.
+The prevalence of GH deficiency is approximately 1:5000.
+Mecasermin is rhIGF-I alone, while mecasermin rinfabate is a complex of rhIGF-I and recombinant human insulin-like growth factor–binding protein-3 (rhIGFBP-3).
+This binding protein significantly increases the circulating half-life of rhIGF-I.
+Somatostatin, a 14-amino-acid peptide (Figure 37–2), is found in the hypothalamus, other parts of the central nervous system, the pancreas, and other sites in the gastrointestinal tract.
+It functions primarily as an inhibitory paracrine factor and inhibits the release of GH, TSH, glucagon, insulin, and gastrin.
+Octreotide, the most widely used somatostatin analog (Figure 37–2), is 45 times more potent than somatostatin in inhibiting GH release but only twice as potent in reducing insulin secretion.
+Because of this relatively reduced effect on pancreatic beta cells, hyperglycemia rarely occurs during treatment.
+Octreotide, 50–200 mcg given subcutaneously every 8 hours, reduces symptoms caused by a variety of hormone-secreting tumors: acromegaly, carcinoid syndrome, gastrinoma, glucagonoma, insulinoma, VIPoma, and ACTH-secreting tumor.
+Other therapeutic use indications include diarrhea—secretory, HIV associated, diabetic, chemotherapy, or radiation induced—and portal hypertension.
+Milk production is stimulated by prolactin when appropriate circulating levels of estrogens, progestins, corticosteroids, and insulin are present.
+A deficiency of prolactin—which can occur in rare states of pituitary deficiency—is manifested by failure to lactate.
+No preparation of prolactin is available for use in prolactin-deficient patients.
+Subclass, Drug Mechanism of Action Effects Clinical Applications Pharmacokinetics, Toxicities, Interactions
+
+Inhibits production of GH receptors and, to a lesser extent, of TSH, glucagon, insulin, and gastrin Acromegaly and several other hormone-secreting tumors • acute control of bleeding from esophageal varices SC or IV injection • long-acting formulation injected IM monthly • Toxicity: Gastrointestinal disturbances, gallstones, bradycardia, cardiac conduction problems • Lanreotide: Similar to octreotide; available as a long-acting formulation for acromegaly
+
+GONADOTROPINS: FOLLICLE-STIMULATING HORMONE (FSH) ANALOGS •FollitropinalfaActivatesFSHreceptorsMimicseffectsofendogenousFSHControlledovarianstimulation•infertilityduetohypogonadotropichypogonadisminmenSCinjection•Toxicity: Ovarianhyperstimulationsyndromeandmultiplepregnanciesinwomen•gynecomastiainmen•headache,depression,edemainbothsexes
+
+Follitropin beta: A recombinant product with the same peptide sequence as follitropin alfa but differs in its carbohydrate side chains
+
+Urofollitropin: Human FSH purified from the urine of postmenopausal women
+
+Menotropins (hMG): Extract of the urine of postmenopausal women; contains both FSH and LH activity
+
+GONADOTROPINS: LUTEINIZING HORMONE (LH) ANALOGS
+
+Choriogonadotropin alfa: Recombinant form of hCG
+
+Lutropin: Recombinant form of human LH
+
+Menotropins (hMG): Extract of the urine of postmenopausal women that contains both FSH and LH activity
+
+GONADOTROPIN-RELEASING HORMONE (GnRH) RECEPTOR ANTAGONISTS •GanirelixBlocksGnRHreceptorsReducesendogenousproductionofLHandFSHPreventionofprematureLHsurgeduringcontrolledovarianstimulationSCinjection•Toxicity: Nausea,headache • Desmopressin Relatively selective vasopressin V2 receptor agonist Acts in the kidney collecting duct cells to decrease the excretion of water • acts on extrarenal V2 receptors to increase factor VIII and von Willebrand factor Pituitary diabetes insipidus
+
+Oral, IV, SC, or intranasal • Toxicity:
+
+Gastrointestinal disturbances, headache, hyponatremia, allergic reactions • Vasopressin: Available for treatment of diabetes insipidus and sometimes used to control bleeding from esophageal varices • Conivaptan Antagonist of vasopressin V1a and V2 receptors • Tolvaptan: Similar but more selective for vasopressin V2 receptors; oral administration; treatment course limited to 30 days due to risk of hepatotoxicity 1See Tables 37–2 and 37–3 for summaries of the clinical uses of the rarely used hypothalamic and pituitary hormones not described in this table.
+GENERIC NAME AVAILABLE AS GROWTH FACTOR AGONISTS & ANTAGONISTS Lanreotide acetate Somatuline Depot Mecasermin Increlex Octreotide acetate Generic, Sandostatin, Sandostatin LAR Depot Pegvisomant Somavert Somatropin Genotropin, Humatrope, Norditropin, Nutropin, Omnitrope, Saizen, Serostim, Tev-tropin, Zorbtive GONADOTROPIN AGONISTS & ANTAGONISTS Abarelix Plenaxis* Cetrorelix acetate Cetrotide Choriogonadotropin alfa (rhCG) Ovidrel Chorionic gonadotropin (hCG) Generic, Profasi, Pregnyl Degarelix Firmagon Follitropin alfa (rFSH) Gonal-f Follitropin beta (rFSH) Follistim Ganirelix acetate Antagon Gonadorelin hydrochloride (GnRH) Factrel Goserelin acetate Zoladex Histrelin acetate Supprelin LA, Vantas Urofollitropin Bravelle*, Fertinex*PROLACTIN ANTAGONISTS (DOPAMINE AGONISTS) Cabergoline Generic, Dostinex OXYTOCIN GENERIC NAME AVAILABLE AS Leuprolide acetate Generic, Eligard, Lupron Lutropin alfa (rLH) Luveris*Menotropins (hMG) Menopur, Repronex Nafarelin acetate Synarel Triptorelin pamoate Trelstar, Trelstar LA, Trelstar Depot Bromocriptine mesylate Generic, Parlodel, Cycloset Oxytocin Generic, Pitocin VASOPRESSIN AGONISTS AND ANTAGONISTS Conivaptan HCl Vaprisol Desmopressin acetate (DDAVP) Generic, Minirin, Stimate Tolvaptan Samsca Vasopressin Generic, Pitressin OTHER Corticorelin ovine triflutate Acthrel Corticotropin H.P.
+Acthar Gel Cosyntropin Generic, Cortrosyn, Cosyntropin Thyrotropin alfa Thyrogen PREP AR A TIONS A V AIL ABLE *Withdrawn from the USA.
+Abramovici A, Cantu J, Jenkins SM: Tocolytic therapy for acute preterm labor.
+Obstet Gynecol Clin North Am 2012;39:77.
+Collett-Solberg PF et al: The role of recombinant human insulin-like growth factor-I in treating children with short stature.
+J Clin Endocrinol Metab 2008;93:10.
+While growth hormone (GH) may have some direct growth-promoting effects, it is thought to mediate skeletal growth principally through production of insulin-like growth factor-I (IGF-I) at the epiphyseal plate, which acts mainly in an autocrine/paracrine manner.
+Conversely, the secretion and degradation rates of virtually all other hormones, including catecholamines, cortisol, estrogens, testosterone, and insulin, are affected by thyroid status.
+However, some important effects are the result of homeostatic responses by insulin and glucagon.
+Although many of the effects of glucocorticoids are dose-related and become magnified when large amounts are administered for therapeutic purposes, there are also other effects—called permissive effects—without which many normal functions become deficient.
+Glucocorticoids increase serum glucose levels and thus stimulate insulin release but inhibit the uptake of glucose by muscle cells, while they stimulate hormone-sensitive lipase and thus lipolysis.
+The increased insulin secretion stimulates lipogenesis and to a lesser degree inhibits lipolysis, leading to a net increase in fat deposition combined with increased release of fatty acids and glycerol into the circulation.
+The continuing breakdown of protein and diversion of amino acids to glucose production increase the need for insulin and over time result in weight gain; visceral fat deposition; myopathy and muscle wasting; thinning of the skin, with striae and bruising; hyperglycemia; and eventually osteoporosis, diabetes, and aseptic necrosis of the hip.
+Wound healing is also impaired under these circumstances.
+When diabetes occurs, it is treated with diet and insulin.
+These patients are often resistant to insulin but rarely develop ketoacidosis.
+In general, patients treated with corticosteroids should be on high-protein and potassium-enriched diets.
+B.
+Other Complications
+
+Other serious adverse effects of glucocorticoids include peptic ulcers and their consequences.
+Progesterone increases basal insulin levels and the insulin response to glucose.
+There is usually no manifest change in carbohydrate tolerance.
+In the liver, progesterone promotes glycogen storage, possibly by facilitating the effect of insulin.
+Progesterone also promotes ketogenesis.
+The three-dimensional structure of relaxin is related to that of growth-promoting peptides and is similar to that of insulin.
+Although the amino acid sequence differs from that of insulin, this hormone, like insulin, consists of two chains linked by disulfide bonds, cleaved from a prohormone.
+Progesterone increases the basal insulin level and the rise in insulin induced by carbohydrate ingestion.
+Naka KK et al: Effect of the insulin sensitizers metformin and pioglitazone on endothelial function in young women with polycystic ovary syndrome: A prospective randomized study.
+Fertil Steril 2011;95:203.
+He was initially given metformin but when his control deteriorated, the metformin was stopped and insulin treatment initiated.
+The patient was taking 50 units of insulin glargine and an average of 25 units of insulin aspartate pre-meals.
+He had never seen a diabetes educator or a dietitian.
+He was checking his glucose levels 4 times a day.
+He was smoking half a pack of cigarettes a day.
+The endocrine pancreas in the adult human consists of approximately 1 million islets of Langerhans interspersed throughout the pancreatic gland.
+Their hormone products include insulin, the storage and anabolic hormone of the body; islet amyloid polypeptide (IAPP, or amylin), which modulates appetite, gastric emptying, and glucagon and insulin secretion; glucagon, the hyperglycemic factor that mobilizes glycogen stores; somatostatin, a universal inhibitor of secretory cells; pancreatic peptide, a small protein that facilitates digestive processes by a mechanism not yet clarified; and ghrelin, a peptide known to increase pituitary growth hormone release.
+Insulin is a small protein with a molecular weight in humans of 5808.
+It contains 51 amino acids arranged in two chains (A and
+
+B) linked by disulfide bridges; there are species differences in the amino acids of both chains.
+Proinsulin, a long single-chain protein molecule, is processed within the Golgi apparatus of beta cells and packaged into granules, where it is hydrolyzed into insulin and a residual connecting segment called C-peptide by removal of four amino acids (Figure 41–1).
+Insulin and C-peptide are secreted in equimolar amounts in response to all insulin secretagogues; a small quantity of
+
+TABLE 41–1 Pancreatic islet cells and their secretory products.
+1Within pancreatic polypeptide-rich lobules of adult islets, located only in the posterior portion of the head of the human pancreas, glucagon cells are scarce (<0.5%) and F cells make up as much as 80% of the cells.
+unprocessed or partially hydrolyzed proinsulin is released as well.
+Although proinsulin may have some mild hypoglycemic action, C-peptide has no known physiologic function.
+Granules within the beta cells store the insulin in the form of crystals consisting of two atoms of zinc and six molecules of insulin.
+The entire human pancreas contains up to 8 mg of insulin, representing approximately 200 biologic units.
+Originally, the unit was defined on the basis of the hypoglycemic activity of insulin in rabbits.
+With improved purification techniques, the unit is presently defined on the basis of weight, and present insulin standards used for assay purposes contain 28 units per milligram.
+Insulin is released from pancreatic beta cells at a low basal rate and at a much higher stimulated rate in response to a variety of stimuli, especially glucose.
+Other stimulants such as other sugars (eg, mannose), amino acids (especially gluconeogenic amino acids, eg, leucine, arginine), hormones such as glucagon-like polypeptide 1 (GLP-1), glucose-dependent insulinotropic polypeptide (GIP), glucagon, cholecystokinin, high concentrations of fatty acids, and β-adrenergic sympathetic activity are recognized.
+Stimulatory drugs include sulfonylureas, meglitinide and nateglinide, isoproterenol, and acetylcholine.
+Inhibitory signals are hormones including insulin itself, islet amyloid polypeptide, somatostatin, and leptin; α-adrenergic sympathetic activity; chronically elevated glucose; and low concentrations of fatty acids.
+Inhibitory drugs include diazoxide, phenytoin, vinblastine, and colchicine.
+One mechanism of stimulated insulin release is diagrammed in Figure 41–2.
+As shown in the figure, hyperglycemia results in increased intracellular ATP levels, which close ATP-dependent potassium channels.
+Decreased outward potassium efflux results in depolarization of the beta cell and opening of voltage-gated calcium channels.
+The insulin secretagogue drug group (sulfonylureas, meglitinides, and d-phenylalanine) exploits parts of this mechanism.
+The liver and kidney are the two main organs that remove insulin from the circulation.
+The liver normally clears the blood of approximately 60% of the insulin released from the pancreas by virtue of its location as the terminal site of portal vein blood flow, with the kidney removing 35–40% of the endogenous hormone.
+However, in insulin-treated diabetics receiving subcutaneous insulin injections, this ratio is reversed, with as much as 60% of exogenous insulin being cleared by the kidney and the liver removing no more than 30–40%.
+The half-life of circulating insulin is 3–5 minutes.
+Basal serum insulin values of 5–15 μU/mL (30–90 pmol/L) are found in normal humans, with a peak rise to 60–90 μU/mL (360–540 pmol/L) during meals.
+The Insulin Receptor
+
+After insulin has entered the circulation, it diffuses into tissues, where it is bound by specialized receptors that are found on the membranes of most tissues.
+The biologic responses promoted by these insulin-receptor complexes have been identified in the primary target tissues regulating energy metabolism, ie, liver, muscle,
+
+FIGURE 41–1 Structure of human proinsulin (C-peptide plus A and B chains) and insulin.
+Insulin is shown as the shaded (orange color) peptide chains, A and B.
+Differences in the A and B chains and amino acid modifications for the rapid-acting insulin analogs (aspart, lispro, and glulisine) and long-acting insulin analogs (glargine and detemir) are discussed in the text.
+(Adapted, with permission, from Gardner DG, Shoback D [editors]: Greenspan’s Basic & Clinical Endocrinology, 9th ed.
+McGraw-Hill, 2011.
+Copyright © The McGraw-Hill Companies, Inc.) +––Insulin Insulin Exocytosis Glucose Glucose transporter Metabolism GLUT2 ATP K+ channel Sulfonylurea drugs (block, depolarize) Ca2+ channel (depolarization opens channel) Ca2+Ca2+ K+(Closes channel, depolarizes cell)
+
+FIGURE 41–2 One model of control of insulin release from the pancreatic beta cell by glucose and by sulfonylurea drugs.
+In the resting cell with normal (low) ATP levels, potassium diffuses down its concentration gradient through ATP-gated potassium channels, maintaining the intracellular potential at a fully polarized, negative level.
+Insulin release is minimal.
+If glucose concentration rises, ATP production increases, potassium channels close, and depolarization of the cell results.
+Increased intracellular calcium results in increased insulin secretion.
+Insulin secretagogues close the ATP-dependent potassium channel, thereby depolarizing the membrane and causing increased insulin release by the same mechanism.
+and adipose tissue.
+The receptors bind insulin with high specificity and affinity in the picomolar range.
+The full insulin receptor consists of two covalently linked heterodimers, each containing an α subunit, which is entirely extracellular and constitutes the recognition site, and a β subunit that spans the membrane (Figure 41–3).
+The β subunit contains a tyrosine kinase.
+The binding of an insulin molecule to the α subunits at the outside surface of the cell activates the receptor and through a conformational change brings the catalytic loops of the opposing cytoplasmic β subunits into closer proximity.
+This facilitates mutual phosphorylation of tyrosine residues on the β subunits and tyrosine kinase activity directed at cytoplasmic proteins.
+The first proteins to be phosphorylated by the activated receptor tyrosine kinases are the docking proteins: insulin receptor substrates (IRS).
+After tyrosine phosphorylation at several critical sites, the IRS molecules bind to and activate other kinases subserving energy metabolism—most significantly phosphatidylinositol3-kinase—which produce further phosphorylations.
+Alternatively, they may stimulate a mitogenic pathway and bind to an adaptor protein such as growth factor receptor–binding protein 2, which translates the insulin signal to a guanine nucleotide-releasing factor that ultimately activates the GTP binding protein, Ras, and the mitogen-activated protein kinase (MAPK) system.
+The particular IRS-phosphorylated tyrosine kinases have binding specificity with downstream molecules based on their surrounding 4–5 amino acid sequences or motifs that recognize specific Src homology 2 (SH2) domains on the other protein.
+This network of phosphorylations within the cell represents insulin’s second message and results in multiple effects, including translocation of glucose transporters (especially GLUT 4, Table 41–2) to the cell membrane with a resultant increase in glucose uptake; increased glycogen synthase activity and increased glycogen formation; multiple effects on protein synthesis, lipolysis, and lipogenesis; and activation of transcription factors that enhance DNA synthesis and cell growth and division.
+Various hormonal agents (eg, glucocorticoids) lower the affinity of insulin receptors for insulin; growth hormone in excess increases this affinity slightly.
+Aberrant serine and threonine phosphorylation of the insulin receptor β subunits or IRS molecules may result in insulin resistance and functional receptor down-regulation.
+Effects of Insulin on Its Targets
+
+Insulin promotes the storage of fat as well as glucose (both sources of energy) within specialized target cells (Figure 41–4) and influences cell growth and the metabolic functions of a wide variety of tissues (Table 41–3).
+Glucagon is synthesized in the alpha cells of the pancreatic islets of Langerhans (Table 41–1).
+Glucagon is a peptide— identical in all mammals—consisting of a single chain of
+
+FIGURE 41–3 Schematic diagram of the insulin receptor heterodimer in the activated state.
+IRS, insulin receptor substrate; MAP, mitogen-activated protein; P, phosphate; Tyr, tyrosine.
+29 amino acids, with a molecular weight of 3485.
+Selective proteolytic cleavage converts a large precursor molecule of approximately 18,000 MW to glucagon.
+One of the precursor intermediates consists of a 69-amino-acid peptide called glicentin, which contains the glucagon sequence interposed between peptide extensions.
+TABLE 41–2 Glucose transporters.
+GLUT 1 All tissues, especially red cells, brain 1–2 GLUT 2 Beta cells of pancreas; liver, kidney; gut 15–20 GLUT 3 Brain, placenta <1 GLUT 4 Muscle, adipose ~5 GLUT 5 Gut, kidney 1–2
+
+FIGURE 41–4 Insulin promotes synthesis (from circulating nutrients) and storage of glycogen, triglycerides, and protein in its major target tissues: liver, fat, and muscle.
+The release of insulin from the pancreas is stimulated by increased blood glucose, incretins, vagal nerve stimulation, and other factors (see text).
+Its half-life in plasma is between 3 and 6 minutes, which is similar to that of insulin.
+Pharmacologic Effects of Glucagon
+
+A.
+Pharmacological amounts of glucagon cause release of insulin from normal pancreatic beta cells, catecholamines from pheochromocytoma, and calcitonin from medullary carcinoma cells.
+Basal uptake of glucose; transport across the blood-brain barrier Regulation of insulin release, other aspects of glucose homeostasis Uptake into neurons, other tissues Insulin-mediated uptake of glucose Absorption of fructose
+
+TABLE 41–3 Endocrine effects of insulin.
+Effect on liver:
+
+Reversal of catabolic features of insulin deficiency
+
+Inhibits conversion of fatty acids and amino acids to keto acids
+
+Inhibits conversion of amino acids to glucose
+
+Promotes glucose storage as glycogen (induces glucokinase and glycogen synthase, inhibits phosphorylase)
+
+Effect on muscle:
+
+Effect on adipose tissue:
+
+Lipoprotein lipase is induced and activated by insulin to hydrolyze triglycerides from lipoproteins
+
+Glucose transport into cell provides glycerol phosphate to permit esterification of fatty acids supplied by lipoprotein transport
+
+Intracellular lipase is inhibited by insulin
+
+B.
+In patients with type 1 diabetes mellitus, a classic research test of pancreatic beta-cell secretory reserve uses 1 mg of glucagon administered as an intravenous bolus.
+Because insulin-treated patients develop circulating anti-insulin antibodies that interfere with radioimmunoassays of insulin, measurements of C-peptide are used to indicate beta-cell secretion.
+C.
+Diabetes mellitus is defined as an elevated blood glucose associated with absent or inadequate pancreatic insulin secretion, with or without concurrent impairment of insulin action.
+The disease states underlying the diagnosis of diabetes mellitus are now classified into four categories: type 1, type 2, other, and gestational diabetes mellitus.
+The hallmark of type 1 diabetes is selective beta cell (B cell) destruction and severe or absolute insulin deficiency.
+Most patients with type 1 diabetes have one or more circu lating antibodies to glutamic acid decarboxylase 65 (GAD 65), insulin autoantibody, tyrosine phosphatase IA2 (ICA 512), and zinc transporter 8 (ZnT8) at the time of diagnosis.
+These anti bodies facilitate the diagnosis of type 1a diabetes and can also be used to screen family members at risk for developing the disease.
+Most type 1 patients with acute symptomatic presentation have significant beta cell loss and insulin therapy is essential to control glucose levels and to prevent ketosis.
+and initially retain enough beta cell function to avoid ketosis.
+They can be treated at first with oral hypoglycemic agents but then need insulin as their beta cell function declines.
+Type 2 diabetes is a heterogenous group of conditions characterized by tissue resistance to the action of insulin combined with a relative deficiency in insulin secretion.
+A given individual may have more resistance or more beta-cell deficiency, and the abnormalities may be mild or severe.
+Although the circulating endogenous insulin is sufficient to prevent ketoacidosis, it is inadequate to prevent hyperglycemia.
+Patients with type 2 diabetes can initially be controlled with diet, exercise and oral glucose lowering agents or non-insulin injectables.
+Some patients have progressive beta cell failure and eventually may also need insulin therapy.
+Other Specific Types of Diabetes Mellitus
+
+The “other” designation refers to multiple other specific causes of an elevated blood glucose: pancreatectomy, pancreatitis, non-pancreatic diseases, drug therapy, etc.
+For a detailed list the reader is referred to the reference Expert Committee, 2003.
+Gestational diabetes (GDM) is defined as any abnormality in glucose levels noted for the first time during pregnancy.
+During pregnancy, the placenta and placental hormones create an insulin resistance that is most pronounced in the last trimester.
+Risk assessment for diabetes is suggested starting at the first prenatal visit.
+High-risk women should be screened immediately.
+Screening may be deferred in lower-risk women until the 24th to 28th week of gestation.
+TABLE 41–4 Diagnostic criteria for diabetes.
+A.
+Some meters are designed to communicate with an insulin pump.
+A number of continuous glucose monitoring (CGM) systems are also available for clinical use.
+There is great interest in using continuous glucose monitoring systems to automatically deliver insulin by continuous subcutaneous insulin infusion pump.
+The first artificial pancreas system has been approved by the U.S.
+Food and Drug Administration (FDA) and will become available in 2017.
+With this system, the continuous glucose monitor readings are used to automatically adjust the basal insulin dosing by the insulin pump.
+Human insulin is dispensed as regular (R) and neutral protamine hagedorn (NPH) formulations.
+There are also six analogs of human insulin.
+Three of the analogs are rapidly acting: insulin lispro, insulin aspart, and insulin glulisine; and three are long acting: insulin glargine, insulin detemir, and insulin degludec.
+Animal insulins are not available in the United States.
+Pork and beef preparations (isophane, neutral, 30/70, and lente) are still available in other parts of the world.
+All the insulins in the United States are available in a concentration of 100 units/ML (U100) and dispensed as 10-mL vials or 0.3-mL cartridges or prefilled disposable pens.
+Several insulins are also available at higher concentrations in the prefilled disposable pen form: insulin glargine 300 units/mL (U300); insulin degludec (U200); insulin lispro 200 units/mL (U200); and regular insulin 500 units/mL (U500) (Tables 41–5, 41–6).
+A.
+Short-Acting Insulin Preparations (Tables 41–5, 41–6)
+
+The short-acting preparations include regular human insulin and the three rapidly acting insulin analogs.
+The insulin molecules exist as dimers that assemble into hexamers in the presence of two zinc ions.
+The hexamers are further stabilized by phenolic compounds such as phenol and meta-Cresol.
+The mutations engineered into the rapidly acting insulin analogs are designed to disrupt the stabilizing intermolecular interactions of the dimers and hexamers, leading to more rapid absorption into the circulation after subcutaneous injection.
+1.
+Regular insulin—Regular insulin is a short-acting, soluble crystalline zinc insulin whose hypoglycemic effect appears within 30 minutes after subcutaneous injection, peaks at about 2 hours, and lasts for 5–7 hours when usual quantities (ie, 5–15 U) are administered.
+For very insulin-resistant subjects who would otherwise require large volumes of insulin solution, a U500 preparation of human regular insulin is available both in a vial form and a disposable pen.
+If the vial form is used, it is necessary to use a U100-insulin syringe or tuberculin syringe to measure doses.
+TABLE 41–5 Summary of bioavailability characteristics of the insulins.
+TABLE 41–6 Some insulin preparations available in the United States.1
+
+All insulins are now made by recombinant technology; they should be refrigerated and brought to room temperature just before injection.
+NPA, neutral protamine aspart; NPL, neutral protamine lispro.
+The physician should then carefully note dosages in both units and volume to avoid overdosage.
+The disposable pen avoids this conversion issue and dispenses the regular U500 insulin in 5-unit increments.
+Intravenous infusions of regular insulin are particularly useful in the treatment of diabetic ketoacidosis and during the perioperative management of insulin-requiring diabetics.
+2.
+Rapidly acting insulin analogs—Insulin lispro (Humalog) is an insulin analog in which the proline at position B28 is reversed with the lysine at B29.
+Insulin aspart (Novolog) is a single substitution of proline by aspartic acid at position B28.
+Insulin glulisine (Apidra) differs from human insulin in that the amino acid asparagine at position B3 is replaced by lysine and the lysine in position B29 by glutamic acid.
+The amino acid changes in these analogs do not interfere with their binding to the insulin receptor, with the circulating half-life, or with their immunogenicity, which are all identical to those of human regular insulin.
+Clinical trials have demonstrated that the optimal times of preprandial subcutaneous injection of comparable doses of the rapid-acting insulin analogs and of regular human insulin are 15 minutes and 45 minutes before the meal, respectively.
+Although the more rapid onset of action has been welcomed as a great convenience by patients with diabetes who object to waiting as long as 45 minutes after injecting regular human insulin before they can begin their meal, patients must be taught to ingest adequate absorbable carbohydrate early in the meal to avoid hypoglycemia during the meal.
+The analogs also have lowest variability of absorption: approximately 5%.
+This compares with 25% for regular insulin.
+Another desirable feature of rapidly acting insulin analogs is that their duration of action remains at about 4 hours for most commonly used dosages.
+This contrasts with regular insulin, whose duration of action is significantly prolonged when larger doses are used.
+The rapidly acting analogs are commonly used in insulin pumps.
+In a double-blind crossover study comparing insulin lispro with regular insulin in insulin pumps, persons using insulin lispro had lower HbA1c values and improved postprandial glucose control with the same frequency of hypoglycemia.
+However, the concern remains that in the event of pump failure, users of the rapidly acting insulin analogs will have more rapid onset of hyperglycemia and ketosis.
+While insulin aspart has been approved for intravenous use (eg, in hyperglycemic emergencies), there is no advantage in using insulin aspart over regular insulin by this route.
+A U200 concentration of insulin lispro is available in a disposable prefilled pen.
+The only advantage of the U200 over the U100 insulin lispro preparation is that it delivers the same dose in half the volume.
+B.
+Long-Acting Insulin Preparations (Tables 41–5, 41–6) 1.
+NPH (neutral protamine Hagedorn, or isophane) insulin—NPH insulin is an intermediate-acting insulin whose absorption and onset of action are delayed by combining appropriate amounts of insulin and protamine so that neither is present in an uncomplexed form (“isophane”).
+After subcutaneous injection, proteolytic tissue enzymes degrade the protamine to permit absorption of insulin.
+NPH insulin has an onset of approximately 2–5 hours and duration of 4–12 hours (Figure 41–5); it is usually mixed with regular, lispro, aspart, or glulisine insulin and given two to four times daily for insulin replacement.
+Insulin glargine—Insulin glargine is a soluble, “peakless” (ie, having a broad plasma concentration plateau), long-acting insulin analog.
+Individual insulin molecules slowly dissolve away from the crystalline depot and provide a low, continuous level of circulating insulin.
+Insulin glargine has a slow onset of action (1–1.5 hours) and achieves a maximum effect after 4–6 hours.
+This maximum activity is maintained for 11–24 hours or longer.
+Glargine is usually given once daily, although some very insulin-sensitive or insulin-resistant individuals benefit from split (twice a day) dosing.
+To maintain solubility, the formulation is unusually acidic (pH 4.0), and insulin glargine should not be mixed with other insulins.
+Separate syringes must be used to minimize the risk of contamination and subsequent loss of efficacy.
+The absorption pattern of insulin glargine appears to be independent of the anatomic site of injection, and this drug is associated 1 2 3 4 5 6 7 8 9101112131415161718192021222324 Time (h) Insulin lispro, aspart, glulisine with less immunogenicity than human insulin in animal studies.
+Glargine’s interaction with the insulin receptor is similar to that of native insulin and shows no increase in mitogenic activity in vitro.
+It has sixfold to sevenfold greater binding than native insulin to the insulin-like growth factor 1 (IGF-1) receptor, but the clinical significance of this is unclear.
+3.
+Insulin detemir—In this insulin the terminal threonine is dropped from the B30 position and myristic acid (a C-14 fatty acid chain) is attached to the B29 lysine.
+The affinity of insulin detemir is fourto fivefold lower than that of human soluble insulin and, therefore, the U100 formulation of insulin detemir has a concentration of 2400 nmol/mL compared with 600 nmol/mL for NPH.
+The duration of action for insulin detemir is about 17 hours at therapeutically relevant doses.
+It is recommended that the insulin be injected once or twice a day to achieve a stable basal coverage.
+This insulin has been reported to have lower within-subject pharmacodynamic variability compared with NPH insulin and insulin glargine.
+4.
+Insulin Degludec—In this insulin analog, the threonine at position B30 has been removed and the lysine at position B29 is conjugated to hexadecanoic acid via a gamma-l-glutamyl spacer.
+In the vial, in the presence of phenol and zinc, the insulin is in the form of dihexamers but, when injected subcutaneously, it self-associates into large multihexameric chains consisting of thousands of dihexamers.
+The chains slowly dissolve in the subcutaneous tissue, and insulin monomers are steadily released into the systemic circulation.
+The half-life of the insulin is 25 hours.
+Its onset of action is in 30–90 minutes, and its duration of action is more than 42 hours.
+It is recommended that the insulin be
+
+FIGURE 41–5 Extent and duration of action of various types of insulin as indicated by the glucose infusion rates (mg/kg/min) required to maintain a constant glucose concentration.
+The durations of action shown are typical of an average dose of 0.2–0.3 U/kg.
+The durations of regular and NPH insulin increase considerably when dosage is increased.
+injected once or twice a day to achieve a stable basal coverage.
+Insulin degludec is available in two concentrations, U100 and U200, and dispensed in pre-filled disposable pens.
+5.
+Mixtures of insulins—Because intermediate-acting NPH insulins require several hours to reach adequate therapeutic levels, their use in patients with diabetes usually requires supplements of rapidor short-acting insulin before meals.
+For convenience, these are often mixed together in the same syringe before injection.
+The regular insulin or rapidly acting insulin analog is withdrawn first, then the NPH insulin and then injected immediately.
+Stable premixed insulins (70% NPH and 30% regular) are available as a convenience to patients who have difficulty mixing insulin because of visual problems or insufficient manual dexterity.
+Premixed preparations of rapidly acting insulin analogs (lispro, aspart) and NPH are not stable because of exchange of the rapidly acting insulin analog for the human regular insulin in the protamine complex.
+Consequently, over time, the soluble component becomes a mixture of regular and rapidly acting insulin analog at varying ratios.
+To remedy this problem, intermediate insulins composed of isophane complexes of protamine with the rapidly acting insulin analogs were developed (neutral protamine lispro [NPL]; aspart protamine).
+Premixed combinations of NPL and insulin lispro are now available for clinical use (Humalog Mix 75/25 and Humalog Mix 50/50).
+These mixtures have a more rapid onset of glucose-lowering activity compared with 70% NPH/30% regular human insulin mixture and can be given within 15 minutes before or after starting a meal.
+A similar 70% insulin aspart protamine/30% insulin aspart (NovoLog Mix 70/30) is now available.
+The main advantages of these new mixtures are that (1) they can be given within 15 minutes of starting a meal and (2) they are superior in controlling the postprandial glucose rise after a carbohydrate-rich meal.
+Insulin glargine or insulin detemir cannot be acutely mixed with either regular insulin or the rapid-acting insulin analogs.
+Insulin degludec, however, can be mixed and is available as 70% insulin degludec/30% insulin aspart and is injected once or twice a day.
+A.
+Insulin Syringes and Needles
+
+Disposable plastic syringes with needles attached are available in 1-mL (100 units), 0.5-mL (50 units), and 0.3-mL (30 units) sizes.
+The “low-dose” 0.3-mL syringes are popular because many patients with diabetes do not take more than 30 units of insulin in a single injection except in rare instances of extreme insulin resistance.
+They are also available in half-unit marking.
+Three lengths of needles are available; longer needles are preferable in obese patients to reduce variability of insulin absorption.
+Insulin Pens
+
+The pens eliminate the need for carrying insulin vials and syringes.
+Cartridges of insulin lispro, insulin aspart, and insulin glargine are available for reusable pens (Lilly, Novo Nordisk, and Owen Mumford).
+Disposable prefilled pens are also available for regular insulin (U100, U500), insulin lispro, insulin aspart, insulin glulisine, insulin detemir, insulin glargine, insulin degludec, NPH, 70% NPH/30% regular, 75% NPL/25% insulin lispro, 50% NPL/50% insulin lispro, 70% insulin aspart protamine/30% insulin aspart, and 70% insulin degludec/30% insulin aspart (Table 41–6).
+C.
+Continuous Subcutaneous Insulin Infusion Devices (CSII, Insulin Pumps)
+
+Continuous subcutaneous insulin infusion devices are external open-loop pumps for insulin delivery.
+The devices have a user-programmable pump that delivers individualized basal and bolus insulin replacement doses based on blood glucose self-monitoring results.
+Normally, the 24-hour background basal rates are preprogrammed and relatively constant from day to day, although temporarily altered rates can be superimposed to adjust for a short-term change in requirement.
+For example, the basal delivery rate might need to be decreased for several hours because of the increased insulin sensitivity associated with strenuous activity.
+Boluses are used to correct high blood glucose levels and to cover mealtime insulin requirements based on the carbohydrate content of the food and concurrent activity.
+Bolus amounts are either dynamically programmed or use pre-programmed algorithms.
+Alternatively, the meal or snack dose algorithm (grams of carbohydrate covered by a unit of insulin) and insulin sensitivity or blood glucose correction factor (fall in blood glucose level in response to a unit of insulin) can be preprogrammed into the pump.
+If the user enters the carbohydrate content of the food and current blood glucose value, the insulin pump will calculate the most appropriate dose of insulin.
+Advanced insulin pumps also have an “insulin on board” feature that adjusts a high blood glucose correction dose to correct for residual activity of previous bolus doses.
+The traditional pump (by MiniMed, Animas, Roche, Sooil)— which contains an insulin reservoir, the program chip, the keypad, and the display screen—is about the size of a pager.
+It is usually placed on a belt or in a pocket, and the insulin is infused through thin plastic tubing that is connected to the subcutaneously inserted infusion set.
+The abdomen is the favored site for the infusion set, although flanks and thighs are also used.
+The insulin reservoir, tubing, and infusion set need to be changed using sterile techniques every 2 or 3 days.
+Currently, only one pump does not require tubing (OmniPod, Insulet).
+In this model, the pump is attached directly to the infusion set (electronic patch pump).
+Programming is done through a hand-held unit that communicates wirelessly with the pump.
+Optimal use of these devices requires responsible involvement and commitment by the patient.
+Insulin aspart, lispro, and glulisine all are specifically approved for pump use and are preferred pump insulins because their favorable pharmacokinetic attributes allow glycemic control without increasing the risk of hypoglycemia.
+A mechanical patch pump (V-Go, Valeritas) designed specifically for patients with type 2 diabetes is available on a basalplus-bolus insulin regimen.
+Inhaled Insulin
+
+A dry powder formulation of recombinant regular insulin (technosphere insulin, Afrezza) is now approved for use in adults with diabetes.
+It consists of 2to 2.5-μm crystals of the excipient, fumaryl diketopiperazine, that provide a large surface area for adsorption of proteins like insulin.
+After inhalation from the small, single-use device, pharmacokinetic studies show that peak levels are reached in 12–15 minutes and decline to baseline in 3 hours, significantly faster in onset and shorter in duration than subcutaneous insulin.
+Pharmacodynamic studies show that median time to maximum effect with inhaled insulin is approximately 1 hour and declines to baseline by about 3 hours.
+In contrast, the median time to maximum effect with subcutaneous insulin lispro is about 2 hours and declines to baseline by 4 hours.
+In trials, inhaled insulin combined with injected basal insulin was as effective in lowering glucose as injected rapid-acting insulin combined with basal insulin.
+The manufacturer provides a dose conversion table; patients injecting up to 4 units of rapid-acting insulin analog should use the 4-unit cartridge.
+Those injecting 5–8 units should use the 8-unit cartridge.
+If the dose is 9–12 units of rapid-acting insulin pre-meal then one 4-unit cartridge and one 8-unit cartridge or one 12-unit cartridge should be used.
+The inhaler is about the size of a referee’s whistle.
+The most common adverse effect of inhaled insulin was cough, affecting 27% of trial patients.
+Inhaled insulin is contraindicated in smokers and patients with chronic lung disease, such as asthma and chronic obstructive pulmonary disease.
+During the clinical trials, there were two cases of lung cancer in patients who were taking inhaled insulin and none in the comparator-treated patients.
+Immunopathology of Insulin Therapy
+
+At least five molecular classes of insulin antibodies may be produced in diabetics during the course of insulin therapy: IgA, IgD, IgE, IgG, and IgM.
+Insulin allergy—Insulin allergy, an immediate type hypersensitivity, is a rare condition in which local or systemic urticaria results from histamine release from tissue mast cells sensitized by anti-insulin IgE antibodies.
+In severe cases, anaphylaxis results.
+Because sensitivity is often to non-insulin protein contaminants, the human and analog insulins have markedly reduced the incidence of insulin allergy, especially local reactions.
+2.
+Immune insulin resistance—A low titer of circulating IgG anti-insulin antibodies that neutralize the action of insulin to a negligible extent develops in most insulin-treated patients.
+Rarely, the titer of insulin antibodies leads to insulin resistance and may be associated with other systemic autoimmune processes such as lupus erythematosus.
+Injection of animal insulin preparations sometimes led to atrophy of subcutaneous fatty tissue at the site of injection.
+Since the development of human and analog insulin preparations of neutral pH, this type of immune complication is almost never seen.
+Injection of these newer preparations directly into the atrophic area often results in restoration of normal contours.
+Several categories of glucose-lowering agents are available for patients with type 2 diabetes: (1) agents that bind to the sulfonylurea receptor and stimulate insulin secretion (sulfonylureas, meglitinides, d-phenylalanine derivatives); (2) agents that lower glucose levels by their actions on liver, muscle, and adipose tissue (biguanides, thiazolidinediones); (3) agents that principally slow the intestinal absorption of glucose (α-glucosidase inhibitors); agents that mimic incretin effect or prolong incretin action (GLP-1 receptor agonists, dipeptidyl peptidase 4 [DPP-4] inhibitors), (5) agents that inhibit the reabsorption of glucose in the kidney (sodium-glucose co-transporter inhibitors [SGLTs]), and agents that act by other or ill-defined mechanisms (pramlintide, bromocriptine, colesevelam).
+Mechanism of Action
+
+The major action of sulfonylureas is to increase insulin release from the pancreas (Table 41–7).
+They bind to a 140-kDa high-affinity sulfonylurea receptor that is associated with a beta-cell inward rectifier ATP-sensitive potassium channel (Figure 41–2).
+Binding of a sulfonylurea inhibits the efflux of potassium ions through the channel and results in depolarization.
+Depolarization opens a voltage-gated calcium channel and results in calcium influx and the release of preformed insulin.
+TABLE 41–7 Regulation of insulin release in humans.
+Stimulants of insulin release
+
+Humoral: Glucose, mannose, leucine, arginine, other amino acids, fatty acids (high concentrations)
+
+Hormonal: Glucagon, glucagon-like peptide 1 (7–37), glucose-dependent insulinotropic polypeptide, cholecystokinin, gastrin
+
+Neural: β-Adrenergic stimulation, vagal stimulation
+
+Drugs: Sulfonylureas, meglitinide, nateglinide, isoproterenol, acetylcholine
+
+Inhibitors of insulin release
+
+Hormonal: Somatostatin, insulin, leptin
+
+Neural: α-Sympathomimetic effect of catecholamines
+
+Drugs: Diazoxide, phenytoin, vinblastine, colchicine
+
+Adapted, with permission, from Greenspan FS, Gardner DG [editors]: Basic & Clinical Endocrinology, 6th ed.
+McGraw-Hill, 2001.
+Copyright © The McGraw-Hill Companies, Inc.
+In 1970, the University Group Diabetes Program (UGDP) in the United States reported that the number of deaths due to cardiovascular disease in diabetic patients treated with tolbutamide was excessive compared with either insulin-treated patients or those receiving placebos.
+Owing to design flaws, this study and its conclusions were not generally accepted.
+Glimepiride is approved for once-daily use as monotherapy or in combination with insulin.
+Repaglinide is the first member of the meglitinide group of insulin secretagogues.
+These drugs modulate beta-cell insulin release by regulating potassium efflux through the potassium channels previously discussed.
+There is overlap with the sulfonylureas in their molecular sites of action because the meglitinides have two binding sites in common with the sulfonylureas and one unique binding site.
+Repaglinide has a fast onset of action, with a peak concentration and peak effect within approximately 1 hour after ingestion, but the duration of action is 4–7 hours.
+Nateglinide, a d-phenylalanine derivative, stimulates rapid and transient release of insulin from beta cells through closure of the ATP-sensitive K+ channel.
+Because metformin is an insulin-sparing agent and does not increase body weight or provoke hypoglycemia, it offers obvious advantages over insulin or sulfonylureas in treating hyperglycemia in such persons.
+Biguanides are also indicated for use in combination with insulin secretagogues or thiazolidinediones in type 2 diabetics in whom oral monotherapy is inadequate.
+Metformin is useful in the prevention of type 2 diabetes; the landmark Diabetes Prevention Program concluded that metformin is efficacious in preventing the new onset of type 2 diabetes in middle-aged, obese persons with impaired glucose tolerance and fasting hyperglycemia.
+It is interesting that metformin did not prevent diabetes in older, leaner prediabetics.
+Although the recommended maximal dosage is 2.55 g daily, little benefit is seen above a total dosage of 2000 mg daily.
+Treatment is initiated at 500 mg with a meal and increased gradually in divided doses.
+Common schedules would be 500 mg once or twice daily increased to 1000 mg twice daily.
+The maximal dosage is 850 mg three times a day.
+Epidemiologic studies suggest that metformin use may reduce the risk of some cancers.
+These data are still preliminary, and the speculative mechanism of action is a decrease in insulin (which also functions as a growth factor) levels as well as direct cellular effects mediated by AMPK.
+Thiazolidinediones act to decrease insulin resistance.
+PPAR-γ receptors modulate the expression of the genes involved in lipid and glucose metabolism, insulin signal transduction, and adipocyte and other tissue differentiation.
+Pioglitazone is approved as a monotherapy and in combination with metformin, sulfonylureas, and insulin for the treatment of type 2 diabetes.
+Rosiglitazone is rapidly absorbed and highly protein bound.
+Rosiglitazone is approved for use in type 2 diabetes as monotherapy, in double combination therapy with a biguanide or sulfonylurea, or in quadruple combination with a biguanide, sulfonylurea, and insulin.
+The combination of a thiazolidinedione and metformin has the advantage of not causing hypoglycemia.
+These drugs also have some additional effects apart from glucose lowering.
+Pioglitazone lowers triglycerides and increases high-density lipoprotein (HDL) cholesterol without affecting total cholesterol and low-density lipoprotein (LDL) cholesterol.
+Rosiglitazone increases total cholesterol, HDL cholesterol, and LDL cholesterol but does not have significant effect on triglycerides.
+Fluid retention occurs in about 3–4 % patients on thiazolidinedione monotherapy and occurs more frequently (10–15%) in patients on concomitant insulin therapy.
+Weight gain occurs, especially when used in combination with a sulfonylurea or insulin.
+Some of the weight gain is fluid retention but there is also an increase in total fat mass.
+An oral glucose load provokes a higher insulin response compared with an equivalent dose of glucose given intravenously.
+This is because the oral glucose causes a release of gut hormones (“incretins”), principally GLP-1 and glucose-dependent insulinotropic peptide (GIP), that amplify the glucose-induced insulin secretion.
+When GLP-1 is infused in patients with type 2 diabetes, it stimulates insulin release and lowers glucose levels.
+The GLP-1 effect is glucose dependent in that the insulin release is more pronounced when glucose levels are elevated but less so when glucose levels are normal.
+For this reason, GLP-1 has a lower risk for hypoglycemia than the sulfonylureas.
+In addition to its insulin stimulatory effect, GLP-1 has a number of other biologic effects.
+It suppresses glucagon secretion, delays gastric emptying, and reduces apoptosis of human islets in culture.
+Hypoglycemia can occur when the drug is combined with insulin secretagogues or insulin.
+There have been postmarketing reports of acute pancreatitis (fatal and nonfatal) and severe allergic and hypersensitivity reactions.
+Sitagliptin should be immediately discontinued if pancreatitis or allergic and hypersensitivity reactions occur.
+Saxagliptin is given orally as 2.5–5 mg daily.
+The drug reaches maximal concentrations within 2 hours (4 hours for its active metabolite).
+The dosage of a concurrently administered insulin secretagogue or insulin may need to be lowered to prevent hypoglycemia.
+In animal studies, high doses of DPP-4 inhibitors and GLP-1 agonists cause expansion of pancreatic ductal glands and generation of premalignant pancreatic intraepithelial (PanIN) lesions that have the potential to progress to pancreatic adenocarcinoma.
+The relevance to human therapy is unclear and currently there is no evidence that these drugs cause pancreatic cancer in humans.
+SGLT2 inhibitors lower glucose levels by changing the renal threshold and not by insulin action.
+The SGLT2 inhibitors canagliflozin, dapagliflozin, and empagliflozin, all oral medications, are approved for clinical use.
+It has been shown to reduce HbA1c by 0.6–1% when used alone or in combination with other oral agents or insulin.
+It also results in modest weight loss of 2–5 kg.
+The usual dosage is 100 mg daily.
+Dapagliflozin reduces HbA1c by 0.5–0.8% when used alone or in combination with other oral agents or insulin.
+It also results in modest weight loss of about 2–4 kg.
+Empagliflozin reduces HbA1c by 0.5–0.7% when used alone or in combination with other oral agents or insulin.
+It also results in modest weight loss of 2–3 kg.
+The usual dosage is 10 mg daily, but 25 mg/d may be used.
+Type 1 patients are taught to give less insulin if their glucose levels are not elevated.
+Because type 1 patients on an SGLT2 inhibitor may have normal glucose levels, they may either withhold or reduce their insulin doses to such a degree as to induce ketoacidosis.
+Therefore, SGLT2 inhibitors should not be used in patients with type 1 diabetes and in those patients labelled as having type 2 diabetes but who are very insulin deficient and prone to ketosis.
+Pramlintide is an islet amyloid polypeptide (IAPP, amylin) analog.
+IAPP is a 37-amino-acid peptide present in insulin secretory granules and secreted with insulin.
+It has approximately 46% homology with the calcitonin gene-related peptide (CGRP; see Chapter 17) and physiologically acts as a negative feedback on insulin secretion.
+At pharmacologic doses, IAPP reduces glucagon secretion, slows gastric emptying by a vagally mediated mechanism, and centrally decreases appetite.
+Pramlintide is an IAPP analog with substitutions of proline at positions 25, 28, and 29.
+These modifications make pramlintide soluble, non-selfaggregating, and suitable for pharmacologic use.
+Pramlintide is approved for use in insulin-treated type 1 and type 2 patients who are unable to achieve their target postprandial blood glucose levels.
+Because of the risk of hypoglycemia, concurrent rapid-or short-acting mealtime insulin dosages should be decreased by 50% or more.
+Pramlintide should always be injected by itself using a separate syringe; it cannot be mixed with insulin.
+The major adverse effects of pramlintide are hypoglycemia and gastrointestinal symptoms, including nausea, vomiting, and anorexia.
+Since the drug slows gastric emptying, recovery from hypoglycemia can be problematic because of the delay in absorption of fast-acting carbohydrates.
+Selected patients with type 1 diabetes who have problems with postprandial hyperglycemia can use pramlintide effectively to control the glucose rise especially in the setting of a high-carbohydrate meal.
+The drug is not very useful in type 2 patients who can instead use the GLP-1 receptor agonists.
+Self-monitoring of glucose levels should be emphasized, especially if the patient is on insulin or oral secretagogues that can cause hypoglycemia.
+The patient on insulin therapy should understand the action profile of the insulins.
+He or she should know how to determine if the basal insulin dose is correct and how to adjust the rapidly acting insulin dose for carbohydrate content of meals.
+Insulin adjustments for exercise and infections should be discussed.
+The patient and family members also should be informed about the signs and symptoms of hypoglycemia.
+The American Diabetes Association criteria for acceptable control include an HbA1c of less than 7% (53 mmol/mol) and pre-meal glucose levels of 90–130 mg/dL (5–7.2 mmol/L) and less than 180 mg/dL (10 mmol/L) one hour and 150 mg/dL (8.3 mmol/L) two hours after meals.
+While the HbA1c target is appropriate for individuals treated with lifestyle interventions and euglycemic therapy, it may need to be modified for individuals treated with insulin or insulin secretagogues due to their increased risk of hypoglycemia.
+Type 1 Diabetes
+
+For most type 1 patients, at least 3 or 4 insulin injections a day are necessary for safe and effective control of glucose levels.
+A combination of rapidly acting insulin analogs and long-acting insulin analogs allow for more physiologic insulin replacement.
+Generally, for an adult with type 1 diabetes, the total daily insulin requirement in units is equal to the weight in pounds divided by four, or 0.55 times the person’s weight in kilograms.
+Approximately 40% of the total daily insulin dosage covers the background or basal insulin requirements, and the remainder covers meal and snack requirement and high blood sugar corrections.
+This is an approximate calculation and should be individualized.
+Patients were given dietary treatment alone or intensive therapy with insulin, chlorpropamide, glyburide, or glipizide.
+Metformin was an option for patients with inadequate response to other therapies.
+TABLE 41–8 Examples of intensive insulin regimens using rapid-acting insulin analogs (insulin lispro, aspart, or glulisine) and NPH, or insulin detemir, glargine, or degludec in a 70-kg man with type 1 diabetes.1–3 1Assumes that patient is consuming approximately 75 g carbohydrate at breakfast, 60 g at lunch, and 90 g at dinner.
+2The dose of rapid-acting insulin analogs can be raised by 1 or 2 U if extra carbohydrate (15–30 g) is ingested or if premeal blood glucose is >170 mg/dL.
+The rapid-acting insulin analogs can be mixed in the same syringe with NPH insulin.
+3Insulin glargine or insulin detemir must be given as a separate injection.
+reduced insulin requirement include newly diagnosed persons and those with ongoing endogenous insulin production, long-standing diabetes with insulin sensitivity, significant renal insufficiency, or other endocrine deficiencies.
+Increased insulin requirements typically occur with obesity, during adolescence, and during the latter trimesters of pregnancy.
+Table 41–8 illustrates regimens of rapidly acting insulin analogs and basal analogs that might be appropriate for a 70-kg person with type 1 diabetes.
+If the patient is on an insulin pump, he or she may require about a basal infusion rate of 0.6 units per hour throughout the 24 hours with the exception of 4:00 am to 8:00 am, when 0.7 units per hour might be appropriate (dawn phenomenon).
+Type 2 Diabetes
+
+Normalization of glucose levels can occur with weight loss and improved insulin sensitivity in the obese patient with type 2 diabetes.
+A combination of caloric restriction and increased exercise is necessary if a weight reduction program is to be successful.
+Understanding the long-term consequences of poorly controlled diabetes may motivate some patients to lose weight.
+For selected patients, medical or surgical options should be considered.
+Orlistat, phentermine/ topiramate, lorcaserin, naltrexone plus extended release bupropion, and high-dose liraglutide are approved weight loss medications for use in combination with diet and exercise.
+Bariatric surgery (Roux-en-Y, gastric banding, gastric sleeve, biliopancreatic diversion/duodenal switch) typically result in significant weight loss and can result in remission of the diabetes.
+Nonobese patients with type 2 diabetes frequently have increased visceral adiposity—the so-called metabolically obese normal weight patient.
+There is less emphasis on weight loss in such patients, but exercise is important.
+Multiple medications may be required to achieve glycemic control (Figure 41–6) in patients with type 2 diabetes.
+Unless there is a contraindication, medical therapy should be initiated with intensive lifestyle interventions (diet and exercise), diabetes self-management education, and metformin.
+If clinical failure occurs with metformin monotherapy, a second agent is added.
+Options include sulfonylureas, repaglinide or nateglinide, pioglitazone, GLP-1 receptor agonists, DPP-4 inhibitors, SGLT2 inhibitors, and insulin.
+In the choice of the second agent, consideration should be given to efficacy of the agent, hypoglycemic risk, effect on weight, adverse effects, and cost.
+In patients who experience * Step taken if needed to reach individualized HbA1c target after ~ 3 months.
+FIGURE 41–6 Suggested algorithm for the treatment of type 2 diabetes.
+The seven main classes of agents are metformin, sulfonylureas (includes nateglinide, repaglinide), pioglitazone, GLP-1 receptor agonists, DPP-4 inhibitors, SGLT2 inhibitors, insulins.
+(α-Glucosidase inhibitors, colesevelam, pramlintide, and bromocriptine not included because of limited efficacy and significant adverse reactions).
+(Data from the consensus panel of the American Diabetes Association/ European Association for the Study of Diabetes, as described in Inzucchi SE et al: Diabetes Care 2012;35:1364.) hyperglycemia after a carbohydrate-rich meal (such as dinner), a short-acting secretagogue before that meal may suffice to control the glucose levels.
+Patients with severe insulin resistance may be candidates for pioglitazone.
+Patients who are very concerned about weight gain may benefit from a trial of a GLP-1 receptor agonist, a DPP-4 inhibitor, or an SGLT2 inhibitor, although the average weight loss with these medication is not great.
+If two agents are inadequate a third agent is added, although data regarding efficacy of such combined therapy are limited.
+When the combination of oral agents and injectable GLP-1 receptor agonists fails to adequately control glucose levels, insulin therapy should be instituted.
+Various insulin regimens may be effective.
+Simply adding nighttime intermediateor long-acting insulin to the oral regimen may lead to improved fasting glucose levels and adequate control during the day.
+If daytime glucose levels are problematic, premixed insulins before breakfast and dinner may help.
+If such a regimen does not achieve adequate control or leads to unacceptable rates of hypoglycemia, a more intensive basal bolus insulin regimen (long-acting basal insulin) combined with rapid-acting analog before meals can be instituted.
+Metformin has been shown to be effective when combined with insulin therapy and should be continued.
+Pioglitazone can be used with insulin, but this combination is associated with more weight gain and peripheral and macular edema.
+Continuing with sulfonylureas, GLP-1 receptor agonists, DPP-4 inhibitors, and SGLT2 inhibitors can be of benefit in selected patients.
+Cost, complexity, and risk for adverse events should be considered when deciding which drugs to continue once the patient starts on insulin therapy.
+Acute Complications of Diabetes
+
+A.
+Hypoglycemia
+
+Hypoglycemic reactions are the most common complication of insulin therapy.
+It can also occur in any patient taking oral agents that stimulate insulin secretion (eg, sulfonylureas, meglitinide, d-phenylalanine analogs), particularly if the patient is elderly, has renal or liver disease, or is taking certain other medications that alter metabolism of the sulfonylureas (eg, phenylbutazone, sulfonamides, warfarin).
+It occurs more frequently with the use of long-acting sulfonylureas.
+Rapid development of hypoglycemia in persons with intact hypoglycemic awareness causes signs of autonomic hyperactivity— both sympathetic (tachycardia, palpitations, sweating, tremulousness) and parasympathetic (nausea, hunger)—and may progress to convulsions and coma if untreated.
+In persons exposed to frequent hypoglycemic episodes during tight glycemic control, autonomic warning signals of hypoglycemia are less common or even absent.
+This dangerous acquired condition is termed hypoglycemic unawareness.
+In patients with persistent, untreated hypoglycemia, the manifestations of insulin excess may develop— confusion, weakness, bizarre behavior, coma, seizures—at which point they may not be able to procure or safely swallow glucose-containing foods.
+Hypoglycemic awareness may be restored by preventing frequent hypoglycemic episodes.
+An identification bracelet, necklace, or card in the wallet or purse, as well as some form of rapidly absorbed glucose, should be carried by every dia betic person who is receiving hypoglycemic drug therapy.
+All the manifestations of hypoglycemia are relieved by glu cose administration.
+To expedite absorption, simple sugar or glucose should be given, preferably in liquid form.
+To treat mild hypoglycemia in a patient who is conscious and able to swallow, dextrose tablets, glucose gel, or any sugar-containing beverage or food may be given.
+Diabetic ketoacidosis—Diabetic ketoacidosis (DKA) is a life-threatening medical emergency caused by inadequate or absent insulin replacement, which occurs in people with type 1 diabetes and infrequently in those with type 2 diabetes.
+It typically occurs in newly diagnosed type 1 patients or in those who have experienced interrupted insulin replacement, and rarely in people with type 2 diabetes who have concurrent unusually stressful conditions such as sepsis or pancreatitis or are on high-dose steroid therapy.
+DKA occurs more frequently in patients on insulin pumps.
+Poor compliance—either for psychological reasons or because of inadequate education—is one of the most common causes of DKA, particularly when episodes are recurrent.
+The fundamental treatment for DKA includes aggressive intravenous hydration and insulin therapy and maintenance of potassium and other electrolyte levels.
+Fluid and insulin therapy is based on the patient’s individual needs and requires frequent reevaluation and modification.
+Regular human insulin should be used for intravenous therapy with a usual starting dosage of about 0.1 U/kg/h.
+2.
+Low-dose insulin therapy may be required.
+•Glipizide•Glyburide•Glimepiride•Gliclazide1 Insulin secretagogues: Close K+ channels in betacells•increaseinsulin release Reduce circulating glucose in patients with functioning beta cells Type 2 diabetes Orallyactive•duration10–24h•Toxicity: Hypoglycemia, weight gain •Tolazamide, tolbutamide, chlorpropamide, acetohexamide: Older sulfonylureas, lower potency, greater toxicity; rarely used •ColesevelamhydrochlorideBile acid binder: Lowers glucose through unknown mechanisms Reduces glucose levels Type 2 diabetes Oral•24-hdurationofaction•Toxicity: Constipation, indigestion, flatulence 1Not available in United States.
+GENERIC NAME AVAILABLE AS SULFONYLUREAS Acetohexamide‡ Generic, Dymelor Chlorpropamide Generic, Diabinese Gliclazide‡ Generic, Diamicron Glimepiride Generic, Amaryl Glipizide Generic, Glucotrol, Glucotrol XL Glyburide Generic, Diaβeta, Micronase, Glynase PresTab Tolazamide Generic, Tolinase Tolbutamide Generic, Orinase MEGLITINIDES Repaglinide Generic, Prandin Mitiglinide‡ DPHENYLALANINE DERIVATIVE Nateglinide Generic, Starlix BIGUANIDE Metformin Generic, Glucophage, Glucophage XR METFORMIN COMBINATIONS† Glipizide plus metformin Generic, Metaglip Glyburide plus metformin Generic, Glucovance Pioglitazone plus metformin ACTOplus Met Repaglinide plus metformin Prandi-Met Rosiglitazone plus metformin Avandamet Saxagliptin plus metformin Kombiglyze Sitagliptin plus metformin Janumet Linagliptin plus metformin Jentadueto Alogliptin plus metformin Kazano Dapagliflozin plus metformin Xigduo Canagliflozin plus metformin Invokamet Empagliflozin plus metformin Synjardy THIAZOLIDINEDIONE DERIVATIVES Pioglitazone Generic, Actos Rosiglitazone Avandia ALPHA-GLUCOSIDASE INHIBITORS Acarbose Generic, Precose GENERIC NAME AVAILABLE AS THIAZOLIDINEDIONE COMBINATION Pioglitazone plus glimepiride Duetact Alogliptin plus pioglitazone Oseni Rosiglitazone plus glimepiride Avandaryl Miglitol Glyset Voglibose‡ GLUCAGON-LIKE POLYPEPTIDE-1 RECEPTOR AGONISTS Exenatide Byetta Liraglutide Victoza Albiglutide Tanzeum, Eperzan Dulaglutide Trulicity DIPEPTIDYL PEPTIDASE-4 INHIBITORS Linagliptin Tradjenta Saxagliptin Onglyza Sitagliptin Januvia Alogliptin Nesina Vildagliptin‡ SODIUM GLUCOSE CO-TRANSPORTER 2 INHIBITORS Canagliflozin Invokana Dapagliflozin Farxiga Empagliflozin Jardiance SODIUM GLUCOSE CO-TRANSPORTER INHIBITORS COMBINATION Empagliflozin plus linagliptin Glyxambi ISMISCELLANEOUS DRUGSLET AMYLOID POLYPEPTIDE ANALOG Pramlintide Symlin BILE ACID SEQUESTRANT Colesevelam hydrochloride Welchol DOPAMINE RECEPTOR AGONIST Bromocriptine Generic, Parlodel, Cycloset GLUCAGON Glucagon Generic *See Table 41–5 for insulin preparations.
+†Other combinations are available.
+‡Not available in the United States.
+Guo S: Insulin signaling, resistance, and the metabolic syndrome: Insights from mouse models to disease mechanisms.
+J Endocrinol 2014;220:T1.
+Inzucchi SE et al: Management of hyperglycaemia in type 2 diabetes, 2015: a patient-centred approach.
+Update to a position statement of the American Diabetes Association and the European Association for the Study of Diabetes.
+Diabetologia 2015;58:429.
+Karagiannis T et al: Dipeptidyl peptidase-4 inhibitors for treatment of type 2 diabetes mellitus in the clinical setting: Systematic review and meta-analysis.
+BMJ 2012;344:e1369.
+Miyazaki Y, DeFronzo RA: Rosiglitazone and pioglitazone similarly improve insulin sensitivity and secretion, glucose tolerance and adipocytokines in type 2 diabetic patients.
+Diabetes Obes Metab 2008;10:1204.
+Nauck M: Incretin therapies: Highlighting common features and differences in the modes of action of glucagon-like peptide-1 receptor agonists and dipeptidyl peptidase-4 inhibitors.
+Diabetes Obes Metab 2016;18:203.
+Nwose OM, Jones MR: Atypical mechanism of glucose modulation by colesevelam in patients with type 2 diabetes.
+Clin Med Insights Endocrinol Diabetes 2013;6:75.
+Ratner RE et al: Amylin replacement with pramlintide as an adjunct to insulin therapy improves long term glycemic and weight control in type 1 diabetes mellitus: A 1-year randomized controlled trial.
+Diabetic Med 2004; 21:1204.
+Reitman ML et al: Pharmacogenetics of metformin response: A step in the path toward personalized medicine.
+J Clin Invest 2007;117:1226.
+Rizzo M et al: Non-glycemic effects of pioglitazone and incretin-based therapies.
+Expert Opin Ther Targets 2013;17:739.
+Rosenstock J, Ferrannini E: Euglycemic diabetic ketoacidosis: A predictable, detectable, and preventable safety concern with SGLT2 inhibitors.
+Diabetes Care 2015;38:1638.
+Switzer SM et al: Intensive insulin therapy in patients with type 1 diabetes mellitus.
+Endocrinol Metab Clin North Am 2012;41:89.
+United Kingdom Prospective Diabetes Study (UKPDS) Group: Glycemic control with diet, sulfonylurea, metformin, or insulin in patients with type 2 diabetes mellitus: Progressive requirement for multiple therapies: UKPDS 49.
+JAMA 1999;281:2005.
+This patient had significant insulin resistance, taking about 125 units of insulin daily (approximately 1 unit per kilogram).
+He had had limited instruction on how to manage his dia-betes.
+Metformin therapy was reinitiated and his insulin doses were reduced.
+The patient was then given the GLP1 receptor agonist, exenatide.
+The patient lost about 8 kg in weight over the next 3 years and was able to stop his insulin.
+He had excellent control with an HbA1c of 6.5 % on a combination of metformin, exenatide, and glimepiride.
+His antihyperten-sive therapy was optimized and his urine albumin excretion declined to 1569 mg/g creatinine.
+This case illustrates the importance of weight loss in controlling glucose levels in the obese patient with type 2 diabetes.
+It also shows that simply increasing the insulin dose is not always effective.
+Combin-ing metformin with other oral agents and non-insulin inject-ables may be a better option.
+Daniel D.
+Furthermore, bone has been implicated as an endocrine tissue with release of osteocalcin, which in its uncarboxylated form stimulates insulin secretion and testicular function.
+Other hormones—calcitonin, prolactin, growth hormone, insulin, insulin-like growth factors, thyroid hormone, glucocorticoids, and sex steroids—influence calcium and phosphate homeostasis under certain physiologic circumstances and can be considered secondary regulators.
+Deficiency or excess of these secondary regulators within a physiologic range does not produce the disturbance of calcium and phosphate homeostasis that is observed in situations of deficiency or excess of PTH, FGF23, and vitamin D.
+This net anabolic action may be indirect, involving other growth factors such as insulin-like growth factor 1 (IGF1) as well as inhibition of sclerostin as noted above.
+These anabolic actions have led to the approval of recombinant PTH 1-34 (teriparatide and abaloparatide) for the treatment of osteoporosis.
+These non-classic actions include regulation of the secretion of PTH, insulin, and renin; regulation of innate and adaptive immune function through actions on dendritic cell and T-cell differentiation; enhanced muscle function; and proliferation and differentiation of a number of cancer cells.
+Thus, the potential clinical utility of 1,25(OH)2D and its analogs is expanding.
+Fibroblast growth factor 23 (FGF23) is a single-chain protein with 251 amino acids, including a 24-amino-acid leader sequence.
+This inhibition by calcium of PTH secretion, along with inhibition of renin and atrial natriuretic peptide secretion, is the opposite of the effect in other tissues such as the beta cell of the pancreas, in which calcium stimulates secretion.
+Phosphate regulates PTH secretion directly and indirectly.
+Its indirect actions are the result of forming complexes with calcium in the serum.
+Emergency treatment of hyperphosphatemia is seldom necessary but can be achieved by dialysis or glucose and insulin infusions.
+In general, control of hyperphosphatemia involves restriction of dietary phosphate plus phosphate-binding gels such as sevelamer, or lanthanum carbonate and calcium supplements.
+Lipoatrophy and insulin resistance may occur most frequently with use of the thymidine analogs stavudine and zidovudine, and least frequently with use of tenofovir, lamivudine, emtricitabine, and abacavir.
+Abacavir is a guanosine analog that is well absorbed following oral administration (83%) and is unaffected by food.
+The serum half-life is 1.5 hours.
+2All PI agents carry the risk of hyperlipidemia, fat maldistribution, hyperglycemia, and insulin resistance as potential adverse events.
+Insulin resistance may be more common with indinavir than with the other PIs, occurring in 3–5% of patients.
+In some studies but not in others, indinavir has been associated with a higher risk of myocardial infarction.
+There have also been rare cases of acute hemolytic anemia.
+Since indinavir is an inhibitor of CYP3A4, numerous and complex drug interactions can occur (Tables 49–3 and 49–4).
+Boosting with ritonavir allows for twice-daily rather than thrice-daily dosing and eliminates the food restriction associated with use of indinavir.
+However, there is potential for an increase in nephrolithiasis with this combination compared with indinavir alone; thus, a high fluid intake (1.5–2 L/d) is advised.
+Indinavir should not be co-administered with astemizole, cerivastatin, efavirenz, ergotamine, etravirine, lovastatin, pimozide, rifampin, simvastatin, terfenadine, or triazolam.
+Levels of amlodipine, levodopa, and trazodone may be increased with concurrent administration of indinavir.
+Lopinavir is available only in combination with low-dose ritonavir as a pharmacologic “booster” via inhibition of its CYP3Amediated metabolism, resulting in increased exposure and a reduced pill burden.
+Lopinavir is highly protein bound (98–99%), and its half-life is 5–6 hours.
+It is extensively metabolized by CYP3A, which is inhibited by ritonavir.
+Lopinavir/ritonavir is one of the recommended antiretroviral agents for use in pregnant women (Table 49–5).
+Therapeutic doses may cause hypoglycemia through stimulation of insulin release; this is a particular problem in severe infections and in pregnant patients, who may have increased sensitivity to insulin.
+Quinine can stimulate uterine contractions, especially in the third trimester.
+However, this effect is mild, and quinine and quinidine remain appropriate for treatment of severe falciparum malaria during pregnancy.
+Intravenous infusions of the drugs may cause thrombophlebitis.
+Severe hypotension can follow too-rapid intravenous infusions of quinine or quinidine.
+Electrocardiographic abnormalities (QT interval prolongation) are fairly common with intravenous quinidine, but dangerous arrhythmias are uncommon when the drug is administered appropriately in a monitored setting.
+Blackwater fever is a rare severe illness that includes marked hemolysis and hemoglobinuria in the setting of quinine therapy for malaria.
+Pancreatic toxicity is common.
+Hypoglycemia due to inappropriate insulin release often appears 5–7 days after onset of treatment, can persist for days to several weeks, and may be followed by hyperglycemia.
+This agent has activity in the treatment of insulin-secreting islet cell carcinoma of the pancreas.
+Several other compounds have mechanisms of action that involve DNA alkylation as their cytotoxic mechanism of action.
+These agents include procarbazine, dacarbazine, and bendamustine.
+Their clinical activities and toxicities are listed in Table 54–2.
+Clinical activity has also been observed in other gastrointestinal cancers, such as pancreatic, gastroesophageal, and hepatocellular cancer.
+Drug Mechanism of Action Clinical Applications Toxicity
+
+Capecitabine Inhibits TS; incorporation of FUTP into RNA Breast cancer, colorectal can-Diarrhea, hand-foot syndrome, resulting in alteration in RNA processing; cer, gastroesophageal cancer, myelosuppression, nausea and incorporation of FdUTP into DNA resulting hepatocellular cancer, pancreatic vomiting in inhibition of DNA synthesis and function cancer 5-Fluorouracil Inhibits TS; incorporation of FUTP into RNA Colorectal cancer, anal cancer, breast Nausea, mucositis, diarrhea, bone resulting in alteration in RNA processing; cancer, gastroesophageal cancer, marrow depression, neurotoxicity incorporation of FdUTP into DNA resulting head and neck cancer, hepatocellular in inhibition of DNA synthesis and function cancer
+
+Methotrexate Inhibits DHFR; inhibits TS; inhibits de novo Breast cancer, head and neck cancer, Mucositis, diarrhea, myelosup purine nucleotide synthesis osteogenic sarcoma, primary central pression with neutropenia and nervous system lymphoma, non-thrombocytopenia Hodgkin’s lymphoma, bladder cancer, choriocarcinoma
+
+Pemetrexed Inhibits TS, DHFR, and purine nucleotide Mesothelioma, non-small cell lung Myelosuppression, skin rash, synthesis cancer mucositis, diarrhea, fatigue, hand-foot syndrome
+
+Cytarabine Inhibits DNA chain elongation, DNA synthesis and repair; inhibits ribonucleotide reductase with reduced formation of dNTPs; incorporation of cytarabine triphosphate into DNA
+
+Gemcitabine Inhibits DNA synthesis and repair; inhibits ribonucleotide reductase with reduced formation of dNTPs; incorporation of gemcitabine triphosphate into DNA resulting in inhibition of DNA synthesis and function
+
+Fludarabine Inhibits DNA synthesis and repair; inhibits ribonucleotide reductase; incorporation of fludarabine triphosphate into DNA; induction of apoptosis AML, ALL, CML in blast crisis
+
+Pancreatic cancer, bladder cancer, breast cancer, non-small cell lung cancer, ovarian cancer, non-Hodgkin’s lymphoma, soft tissue sarcoma
+
+Non-Hodgkin’s lymphoma, CLL Nausea and vomiting, myelosuppression with neutropenia and thrombocytopenia, cerebellar ataxia
+
+Nausea, vomiting, diarrhea, myelosuppression
+
+Myelosuppression, immunosuppression, nausea and vomiting, fever, myalgias, arthralgias
+
+Cladribine Inhibits DNA synthesis and repair; inhibits Hairy cell leukemia, CLL, Myelosuppression, nauribonucleotide reductase; incorporation of non-Hodgkin’s lymphoma sea and vomiting, and cladribine triphosphate into DNA; induction immunosuppression of apoptosis 6-Mercaptopurine Inhibits de novo purine nucleotide synthe-AML Myelosuppression, immunosup(6-MP) sis; incorporation of triphosphate into RNA; pression, and hepatotoxicity incorporation of triphosphate into DNA 6-Thioguanine Same as 6-MP ALL, AML Same as 6-MP
+
+ALL, acute lymphoblastic leukemia; AML, acute myelogenous leukemia; CLL, chronic lymphocytic leukemia; CML, chronic myelogenous leukemia; DHFR, dihydrofolate reductase; dNTP, deoxyribonucleotide triphosphate; FdUTP, 5-fluorodeoxyuridine-5′-triphosphate; FUTP, 5-fluorouridine-5′-triphosphate; TS, thymidylate synthase.
+transported into the cell via the reduced folate carrier and requires activation by FPGS to yield higher polyglutamate forms.
+While this agent targets DHFR and enzymes involved in de novo purine nucleotide biosynthesis, its main mechanism of action is inhibition of thymidylate synthase (TS).
+Pemetrexed is currently approved for use in combination with cisplatin in the treatment of mesothelioma, as a single agent in the second-line therapy of NSCLC, in combination with cisplatin for the first-line treatment of NSCLC, and most recently, as maintenance therapy in patients with NSCLC whose disease has not progressed after four cycles of platinum-based chemotherapy.
+It also has activity against a wide range of solid tumors, including cancers of the breast, stomach, pancreas, esophagus, liver, head and neck, and anus.
+In fact, this nucleoside analog was initially approved for use in advanced pancreatic cancer and is now widely used to treat a broad range of malignancies, including NSCLC, bladder cancer, ovarian cancer, soft tissue sarcoma, and non-Hodgkin’s lymphoma.
+Myelosuppression in the form of neutropenia is the principal dose-limiting toxicity.
+Nausea and vomiting occur in 70% of patients, and a flu-like syndrome has also been observed.
+An albumin-bound paclitaxel nanoparticle formulation (Abraxane) is approved for several solid tumors, including breast cancer, pancreatic cancer, and non-small cell lung cancer.
+In contrast to paclitaxel, this nanoparticle formulation is not associated with hypersensitivity reactions, and premedication to prevent such reactions is not required.
+Liposomal irinotecan is approved in combination with 5-FU and leucovorin for the treatment of metastatic adenocarcinoma of the pancreas after disease progression following gemcitabine-based therapy.
+The main adverse effects associated with the liposomal formulation are myelosuppression and GI toxicity with diarrhea and nausea and vomiting.
+Relatively little is known about the clinical pharmacology and metabolism of this liposomal formulation of irinotecan.
+Screening of microbial products led to the discovery of a number of growth-inhibiting compounds that have proved to be clinically useful in cancer chemotherapy.
+Many of these antibiotics bind to DNA through intercalation between specific bases and block the synthesis of RNA, DNA, or both; cause DNA strand scission; and interfere with cell replication.
+All of the anti-cancer antibiotics now being used in clinical practice are products of various strains of the soil microbe Streptomyces.
+These include the anthracyclines, bleomycin, and mitomycin.
+The anthracycline antibiotics, isolated from Streptomyces peucetius var caesius, are among the most widely used cytotoxic anti-cancer drugs.
+The structures of the two original anthracyclines, doxorubicin and daunorubicin, are shown below.
+Several other anthracycline analogs have entered clinical practice, including idarubicin, epirubicin, and mitoxantrone.
+The anthracyclines exert their cytotoxic action through four major mechanisms: (1) inhibition of topoisomerase II; (2) generation of semiquinone free radicals and oxygen free radicals through an iron-dependent, enzyme-mediated reductive process; (3) high-affinity binding to DNA through intercalation, with consequent blockade of the synthesis of DNA and RNA, and DNA strand scission; and (4) binding to cellular membranes to alter fluidity and ion transport.
+While the precise mechanisms by which the anthracyclines exert their cytotoxic effects remain to be defined in particular tumors, the free radical mechanism is well-established to be the cause of the cardiotoxicity associated with the anthracyclines (Table 54–4).
+R:
+
+Anthracyclines are administered via the intravenous route.
+Cetuximab, Panitumumab, & Necitumumab
+
+The epidermal growth factor receptor (EGFR) is a member of the erb-B family of growth factor receptors, and it is overexpressed in a number of solid tumors, including colorectal cancer, head and neck cancer, NSCLC, and pancreatic cancer.
+Activation of the EGFR signaling pathway results in downstream activation of several key cellular events involved in cellular growth and proliferation, invasion and metastasis, and angiogenesis.
+In addition, this pathway inhibits the cytotoxic activity of various anti-cancer agents and radiation therapy, presumably through suppression of key apoptotic mechanisms, thereby leading to the development of cellular drug resistance.
+In addition, erlotinib has been approved for use in combination with gemcitabine for the treatment of advanced pancreatic cancer.
+The incidence of gastric cancer, esophageal cancer, and pancreatic cancer is much lower than for CRC, but these malignancies tend to be more aggressive and result in greater tumor-related symptoms.
+In most cases, they cannot be completely resected surgically, as most patients present with either locally advanced or metastatic disease at the time of their initial diagnosis.
+Although gemcitabine is approved for use as a single agent in metastatic pancreatic cancer, the overall response rate is low at less than 10%, with complete responses being exceedingly rare.
+Intense efforts have focused on incorporating gemcitabine into various combination regimens, and currently, the most commonly used regimen for the first-line treatment of metastatic pancreatic cancer is gemcitabine plus nanoparticle albumin-bound paclitaxel (nab-paclitaxel [Abraxane]).
+In patients who are able to tolerate a more aggressive approach, the FOLFIRINOX regimen, which includes intravenous 5-FU, irinotecan, and oxaliplatin, has become a widely used therapy.
+Single-agent irinotecan or liposomal irinotecan in combination with intravenous 5-FU are appropriate treatment options in the second-line setting.
+In patients with early-stage pancreatic cancer who have undergone successful surgical resection, adjuvant chemotherapy with either single-agent gemcitabine or 5-FU/leucovorin is recommended.
+Examples of such diseases include rheumatoid arthritis, psoriasis, systemic lupus erythematosus, multiple sclerosis, and insulin-dependent diabetes mellitus (type 1 diabetes).
+In multiple sclerosis and type 1 diabetes, cell-mediated autoimmune attack destroys myelin surrounding nerve cells and insulin-producing islet beta cells of the pancreas, respectively.
+In type 1 diabetes, activated CD4 TDTH cells that infiltrate the islets of Langerhans and recognize self islet beta cell peptides are thought to produce cytokines that stimulate macrophages to produce lytic enzymes, which destroy islet beta cells.
+It has been used successfully as the sole immunosuppressant for cadaveric transplantation of the kidney, pancreas, and liver, and it has proved extremely useful in cardiac transplantation as well.
+In combination with methotrexate, cyclosporine is a standard prophylactic regimen to prevent GVH disease after allogeneic stem cell transplantation.
+Desensitization to Drugs
+
+When reasonable alternatives are not available, certain drugs (eg, penicillin, insulin) must be used for life-threatening illnesses even in the presence of known allergic sensitivity.
+In such cases, desensitization (also called hyposensitization) can sometimes be accomplished by starting with very small doses of the drug and gradually increasing the dose over a period of hours or days to the full therapeutic range (see Chapter 43).
+This practice is hazardous and must be performed under direct medical supervision with epinephrine available for immediate injection, as anaphylaxis may occur before desensitization has been achieved.
+It is thought that slow and progressive administration of the drug gradually binds all available IgE on mast cells, triggering a gradual release of granules.
+Epidemiologic studies have established increases in various cancers including melanoma, breast, pancreatic, and thyroid cancers.
+These findings and animal studies provided a sufficient basis for the IARC to classify some co-planar PCBs as class 1, carcinogenic to humans, in volume 100 of the IARC monographs.
+Introduction to Toxicology: Occupational & Environmental 1015
+
+A comprehensive EPA fact sheet on PCBs may be found at https:// www.epa.gov/pcbs.
+The polybrominated biphenyls (PBBs) and their ethers (PBDEs) share many of the toxic and environmentally damag ing persistent qualities of PCBs.
+They were introduced as fire retardants in the 1950s and have been used in massive quantities since that time.
+Fucic A et al: Environmental exposure to xenoestrogens and oestrogen related cancers: Reproductive system, breast, lung, kidney, pancreas, and brain.
+Environ Health 2012;11(Suppl 1):S8.
+Gawarammana IB, Buckley NA: Medical management of paraquat ingestion.
+Br J Clin Pharmacol 2011;72:745.
+Geusau A et al: Severe 2,3,7,8-tetrachlorodibenzo-p-dioxin (TCDD) intoxication: Clinical and laboratory effects.
+Environ Health Perspect 2001;109:865.
+Gosselin RE, Smith RP, Hodge HC: Clinical Toxicology of Commercial Products, 5th ed.
+Williams & Wilkins, 1984.
+Goyal P, Mishra D, Kumar A: Vehicular emission inventory of criteria pollutants in Delhi.
+Springerplus 2013;2:216.
+Other treatments reported to be helpful in managing hypotension associated with calcium channel blocker poisoning include high-dose insulin (0.5–1 unit/kg/h) plus glucose supplementation to maintain euglycemia; glucagon; veno-arterial extracorporeal membrane oxygenation (ECMO-VA); and methylene blue.
+A few case reports have suggested benefit from administration of lipid emulsion (normally used as an intravenous dietary fat supplement) for severe verapamil overdose.
+Carbon monoxide (CO) is a colorless, odorless gas that is ubiquitous because it is created whenever carbon-containing materials are burned.
+Carbon monoxide poisoning is the leading cause of death due to poisoning in the USA.
+Most cases occur in victims of fires, but accidental and suicidal exposures are also common.
+The diagnosis and treatment of carbon monoxide poisoning are described in Chapter 56.
+Many other toxic gases are produced in fires or released in industrial accidents (Table 58–4).
+Organophosphate and carbamate cholinesterase inhibitors (see Chapter 7) are widely used to kill insects and other pests.
+Most cases of serious organophosphate or carbamate poisoning result from intentional ingestion by a suicidal person, but poisoning has also occurred at work (pesticide application or packaging) or, rarely, as a result of food contamination or terrorist attack (eg, release of the chemical warfare nerve agent sarin in the Tokyo subway system in 1995).
+For example, cardiac glycosides and diuretics may be needed for heart failure precipitated by the increased cardiac workload of pregnancy, or insulin may be required for control of blood glucose in pregnancy-induced diabetes.
+B.
+Therapeutic Drug Actions in the Fetus
+
+Fetal therapeutics is an emerging area in perinatal pharmacology.
+This involves drug administration, mostly to the pregnant woman, with the fetus as the target of the drug.
+Activities of α-amylase and other pancreatic enzymes in the duodenum are low in infants up to 4 months of age.
+For drugs with narrow therapeutic windows (eg, digoxin, insulin, potassium), independent double-checking of dose and volume calculations is widely practiced.
+A good rule for avoiding such “decimal point” errors is to use a leading “0” plus decimal point when dealing with doses less than “1” and to avoid using a zero after a decimal point (see Chapter 65).
+Lamming DW et al: Rapamycin-induced insulin resistance is mediated by mTORC2 loss and uncoupled from longevity.
+Science 2012;335:1638.
+Langa KM et al: A comparison of the prevalence of dementia in the United States in 2000 and 2012.
+JAMA Intern Med 2017;177:51.
+Approximately 1% of patients may experience sphincter of Oddi spasm (usually within the first week of therapy) resulting in abdominal pain, pancreatitis, and/or elevated pancreatic or liver enzymes.
+Eluxadoline should not be used in patients with a history of pancreatitis, alcoholism, or known sphincter of Oddi disease.
+Caution is advised in patients with prior cholecystectomy, in whom there is up to a 5% risk of complications due to sphincter of Oddi spasm.
+Somatostatin is a 14-amino-acid peptide that is released in the gastrointestinal tract and pancreas from paracrine cells, D cells, and enteric nerves as well as from the hypothalamus (see Chapter 37).
+Somatostatin is a key regulatory peptide that has many physiologic effects: 1.
+It inhibits the secretion of numerous hormones and transmitters, including gastrin, cholecystokinin, glucagon, growth hormone, insulin, secretin, pancreatic polypeptide, vasoactive intestinal peptide, and 5-HT.
+2.
+It reduces intestinal fluid secretion and pancreatic secretion.
+3.
+Other uses—Because it inhibits pancreatic secretion, octreotide may be of value in patients with pancreatic fistula.
+The role of octreotide in the treatment of pituitary tumors (eg, acromegaly) is discussed in Chapter 37.
+Octreotide is sometimes used in gastrointestinal bleeding (see below).
+Impaired pancreatic secretion may cause steatorrhea, which can lead to fat-soluble vitamin deficiency.
+Alterations in gastrointestinal motility cause nausea, abdominal pain, flatulence, and diarrhea.
+Because octreotide alters the balance among insulin, glucagon, and growth hormone, hyperglycemia or, less frequently, hypoglycemia (usually mild) can occur.
+Exocrine pancreatic insufficiency is most commonly caused by cystic fibrosis, chronic pancreatitis, or pancreatic resection.
+When secretion of pancreatic enzymes falls below 10% of normal, fat and protein digestion is impaired and can lead to steatorrhea, azotorrhea, vitamin malabsorption, and weight loss.
+Pancreatic enzyme supplements, which contain a mixture of amylase, lipase, and proteases, are the mainstay of treatment for pancreatic enzyme insufficiency.
+Two major types of preparations in use are pancreatin and pancrelipase.
+Pancreatin is an alcohol-derived extract of hog pancreas with relatively low concentrations of lipase and proteolytic enzymes, whereas pancrelipase is an enriched preparation.
+On a per-weight basis, pancrelipase has approximately 12 times the lipolytic activity and more than 4 times the proteolytic activity of pancreatin.
+Consequently, pancreatin is no longer in common clinical use.
+Only pancrelipase is discussed here.
+Pancrelipase is available worldwide in both non-enteric-coated and enteric-coated preparations.
+Formulations are available in sizes containing varying amounts of lipase, amylase, and protease.
+However, manufacturers’ listings of enzyme content do not always reflect true enzymatic activity.
+Pancrelipase enzymes are rapidly and permanently inactivated by gastric acids.
+Dosing should be individualized according to the age and weight of the patient, the degree of pancreatic insufficiency, and the amount of dietary fat intake.
+Therapy is initiated at a dose that provides 60,000–90,000 USP units (20,000–30,000 IU) of lipase activity in the prandial and postprandial period—a level that is sufficient to reduce steatorrhea to a clinically insignificant level in most cases.
+Suboptimal response to enteric-coated formulations may be due to poor mixing of granules with food or slow dissolution and release of enzymes.
+Gradual increase of dose, change to a different formulation, or addition of acid suppression therapy may improve response.
+For patients with feeding tubes, microspheres may be mixed with enteral feeding prior to administration.
+Pancreatic enzyme supplements are well tolerated.
+The capsules should be swallowed, not chewed, because pancreatic enzymes may cause oropharyngeal mucositis.
+Excessive doses may cause diarrhea and abdominal pain.
+The high purine content of pancreas extracts may lead to hyperuricosuria and renal stones.
+Teduglutide is a glucagon-like peptide 2 analog that binds to enteric neurons and endocrine cells, stimulating release of a number of trophic hormones (including insulin-like growth factor) that stimulate mucosal epithelial growth and enhance fluid absorption.
+It also is a ligand for the nuclear farnesoid X receptor, which modulates hepatic inflammation, fibrosis, gluconeogenesis, lipid synthesis, and insulin sensitivity.
+Obeticholic acid was recently approved for the treatment of PBC at a dose of 5–10 mg/d orally in combination with ursodiol in patients who have had an inadequate response to ursodiol monotherapy.
+In a randomized, double-blind, placebo-controlled, 12-month trial, almost 50% of patients treated with combination therapy had a clinical response compared with 10% treated with ursodiol alone.
+Obeticholic acid causes severe pruritus in up to 25% of patients (especially at the 10 mg dose), leading to discontinuation in up to 10% of patients.
+OTC preparations popular and have some value in travelers’ diarrhea due to adsorption of toxins
+
+Kaolin + pectin: Adsorbent compounds available OTC in some countries
+
+Anticholinergics: Nonselective action on gut activity, usually associated with typical antimuscarinic toxicity
+
+Chloride channel activator: Lubiprostone (see above); useful in constipation-predominant IBS in women; linaclotide (see above): useful in adults with constipation-predominant IBS
+
+Corticosteroids: Mechanism not known but useful in antiemetic IV cocktails
+
+Antimuscarinics (scopolamine): Effective in emesis due to motion sickness; not other types
+
+Antihistaminics: Moderate efficacy in motion sickness and chemotherapy-induced emesis
+
+Phenothiazines: Act primarily through block of D2 and muscarinic receptors
+
+Cannabinoids: Dronabinol is available for use in chemotherapy-induced nausea and vomiting, but is associated with CNS marijuana effects • Corticosteroids: Generalized anti-inflammatory effect; see Chapter 39
+
+PANCREATIC SUPPLEMENTS •PancrelipaseReplacement enzymes from animal pancreatic extracts Improves digestion of dietary fat, protein, and carbohydrate Pancreatic insufficiency due to cystic fibrosis, pancreatitis, pancreatectomy Takenwitheverymeal•mayincreaseincidence of gout •Pancreatin: Similar pancreatic extracts but much lower potency; rarely used
+
+Aluminum hydroxide gel * Generic, AlternaGEL, others
+
+Calcium carbonate*Generic, Tums, others
+
+Famotidine Generic, Maalox, Mylanta, Gaviscon, Gelusil, others
+
+Generic, Pepcid, Pepcid AC, * Pepcid Complete *
+
+Nizatidine Generic, Axid, Axid AR*
+
+Ranitidine Generic, Zantac, Zantac 75 *
+
+Dicyclomine Generic, Bentyl, others
+
+Glycopyrrolate Generic, Robinul
+
+Hyoscyamine Anaspaz, Levsin, others
+
+Scopolamine Generic, Transderm Scop
+
+Omeprazole Generic, Prilosec, Prilosec OTC*
+
+Lansoprazole Generic, Prevacid *
+
+Pantoprazole Generic, Protonix
+
+Granisetron Generic, Kytril
+
+Ondansetron Generic, Zofran
+
+Dronabinol Generic, Marinol
+
+Fosaprepitant Emend, Emend IV
+
+Metoclopramide Generic, Reglan, others
+
+Netupitant/palonosetron Akynzeo Prochlorperazine Generic, Compazine Promethazine Generic, Phenergan, others
+
+Trimethobenzamide Generic, Tigan, others
+
+Budesonide Entocort, Uceris
+
+Hydrocortisone Cortenema, Cortifoam, Proctofoam–HC
+
+Rectal: Rowasa, Canasa
+
+Sulfasalazine Generic, Azulfidine
+
+Diphenoxylate Generic, Lomotil, others
+
+Methylcellulose Generic, Citrucel
+
+Bisacodyl *Generic, Dulcolax, others
+
+Docusate*Generic, Colace, others
+
+Lactulose Generic, Chronulac, Cephulac, others
+
+Magnesium hydroxide (milk of magnesia, Epsom Salt) *Generic
+
+Polycarbophil*Equalactin, Mitrolan, FiberCon, Fiber–Lax
+
+Polyethylene glycol electrolyte Co–Lyte, GoLYTELY, HalfLytely, solution Moviprep, others
+
+Senna *Senokot, ExoLax, others
+
+Sodium Phosphate Fleets Phospho-soda, OsmoPrep, Visicol
+
+Ursodiol Generic, Actigall, URSO *Over-the-counter formulations.
+Alshamsi F et al: Efficacy and safety of proton pump inhibitors for stress ulcer prophylaxis in critically ill patients: A systematic review and meta-analysis of randomized trials.
+Crit Care 2016;20:120.
+Barletta JF et al: Stress ulcer prophylaxis.
+Crit Care Med 2016;44:1395.
+Bredenoord AJ et al: Gastro-oesophageal reflux disease.
+Lancet 2013; 381(9881):1933.
+Whitcomb DC et al: Pancrelipase delayed-release capsules (CREON) for exocrine pancreatic insufficiency due to chronic pancreatitis or pancreatic surgery: A double-blind randomized trial.
+Am J Gastroenterol 2010;105:2276.
+Wier HA et al: Pancreatic enzyme supplementation.
+Curr Opin Pediatr 2011;23:541.
+Hempfling W, Dilger K, Beuers U: Systematic review: Ursodeoxycholic acid— Adverse effects and drug interactions.
+Aliment Pharmacol Ther 2003;18:963.
+Hirschfield GM et al: Efficacy of obeticholic acid in patients with primary biliary cirrhosis and inadequate response to ursodeoxycholic acid.
+Gastroenterology 2015;148:751.
+Ahmed ME: Treatment of portal hypertension.
+World J Gastroenterol 2012; 18:1166.
+Garcia-Tsao G et al: Management of varices and variceal hemorrhage in cirrhosis.
+N Engl J Med 2010;362:823.
+Buchman AL: Teduglutide and short bowel syndrome: Every night without parenteral fluids is a good night.
+Gastroenterology 2012;143:1416.
+Jeppesen PB et al: Teduglutide reduces need for parenteral support among patients with short bowel syndrome with intestinal failure.
+Gastroenterology 2012;143:1473.
+The immediate goals of therapy are to improve this young woman’s symptoms of abdominal pain, diarrhea, weight loss, and fatigue.
+Equally important goals are to reduce the intestinal inflammation in hopes of preventing progression to intestinal stenosis, fistulization, and need for surgery.
+One option now is to step up her therapy by giving her a slow, tapering course of systemic corticosteroids (eg, prednisone) for 8–12 weeks in order to quickly bring her symptoms and inflammation under control while also initiating therapy with an immunomodulator (eg, azathioprine or mercap-topurine) in hopes of achieving long-term disease remis-sion.
+If satisfactory disease control is not achieved within 3–6 months, therapy with an anti-TNF agent would then be recommended.
+Alternatively, patients with moderate-to-severe Crohn’s disease who have failed mesalamine may be treated upfront with both an anti-TNF agent and immu-nomodulators, which achieves higher remission rates than either agent alone and may improve long-term outcomes.
+Therapeutic & Toxic Potential of Over-the-Counter Agents
+
+Valerie B.
+Clinard, PharmD, & Robin L.
+Corelli, PharmD
+
+Her social history is significant for alcohol use (three to four glasses of wine/night).
+Miscellaneous effects included antioxidant activity; anti-inflammatory effects (inhibited tumor necrosis factor-α, interleukin-1β, and vascular and intracellular cell adhesion molecules); antistress activity (ie, stimulated pituitary-adrenocortical system, agonist at glucocorticoid receptor); analgesia (inhibited substance P); vasoregulatory effects (increased endothelial nitric oxide, inhibited prostacyclin production); cardioprotective activity (reduced ventricular remodeling and cardiac hypertrophy in animal models of myocardial ischemia); antiplatelet activity; improved glucose homeostasis (reduced cell death in pancreatic beta cells; increased insulin release, number of insulin receptors, and insulin sensitivity); and anticancer properties (reduced tumor angiogenesis, increased tumor cell apoptosis).
+Such extensive claims naturally evoke skepticism and require careful replication.
+Ginseng is most often claimed to help improve physical and mental performance or to function as an “adaptogen,” an agent that helps the body to return to normal when exposed to stressful or noxious stimuli.
+However, the clinical trials evaluating ginseng for these indications have shown few, if any, benefits.
+Some randomized controlled trials evaluating “quality of life” and “cognition” have claimed significant benefits in some subscale measures of behavior, cognitive function, or quality of life but rarely in overall composite scores using P ginseng.
+Better results have been observed with P quinquefolium and P ginseng in lowering postprandial glucose indices in subjects with and without diabetes.
+This was the subject of a systematic review in which 15 studies (13 randomized and 2 nonrandomized) were evaluated.
+For example, certain insulin preparations should not be mixed.
+Similarly, the simultaneous administration of antacids or products high in metal content may compromise the absorption of many drugs in the intestine, eg, tetracyclines.
+The package insert and the Handbook on Injectable Drugs (see References) are good sources for this information.
+Seventy percent of prescriptions in the USA are now E-prescribed.
+Congress has passed legislation related to E-prescribing, including Medicare Improvement for Patients and Providers Act (MIPPA) and the Medicare and Medicaid Electronic Health Record Incentive Program or the “meaningful use program.” E-prescribing provides an electronic flow of information between the prescriber, intermediary, pharmacy, and health plan.
+The health plan can provide information on patient eligibility, formulary, benefits, costs, and sometimes, a medication history.
+The prescriber selects the medication, strength, dosage form, quantity, and directions for use and the prescription is transmitted to the pharmacy where the appropriate data fields are populated.
+The pharmacist reviews the order and, if appropriate, dispenses the prescription.
+The electronic system must be Health Insurance Portability and Accountability Act (HIPAA)-compliant, and there is often a business association agreement between the parties involved.
+Prescribers can obtain decision support information such as disease-drug and drug-drug interaction information or cost information prior to prescribing as part of the health plan information.
+Insulin: [NE] Acute alcohol intake may increase hypoglycemic effect of insulin (especially in fasting patients).
+Drugs that may produce a disulfiram-like reaction:
+
+Cephalosporins: [NP] Disulfiram-like reactions are noted with cefamandole, cefoperazone, cefotetan, and moxalactam.
+Chloral hydrate: [NP] Mechanism not established.
+Disulfiram: [HP] Inhibited aldehyde dehydrogenase.
+Metronidazole: [NP] Mechanism not established.
+Sulfonylureas: [NE] Chlorpropamide is most likely to produce a disulfiram-like reaction; acute alcohol intake may increase hypoglycemic effect (especially in fasting patients).
+Anticoagulants, oral: [NP] Increased hypoprothrombinemic effect.
+Azathioprine: [P] Decreased azathioprine detoxification resulting in increased azathioprine toxicity.
+Mercaptopurine: [P] Decreased mercaptopurine metabolism resulting in increased mercaptopurine toxicity.
+E, Expected; HP, Highly predictable.
+Interaction occurs in almost all patients receiving the interacting combination; P, Predictable.
+Interaction occurs in most patients receiving the combination; NP, Not predictable.
+Interaction occurs only in some patients receiving the combination; NE, Not established.
+Insufficient data available on which to base estimate of predictability.
+TABLE 66–1 Important drug interactions.
+(Continued)
+
+E, Expected; HP, Highly predictable.
+Interaction occurs in almost all patients receiving the interacting combination; P, Predictable.
+Interaction occurs in most patients receiving the combination; NP, Not predictable.
+Interaction occurs only in some patients receiving the combination; NE, Not established.
+Insufficient data available on which to base estimate of predictability.
+TABLE 66–1 Important drug interactions.
+liver, lung, pancreas, and heart transplant recipients.

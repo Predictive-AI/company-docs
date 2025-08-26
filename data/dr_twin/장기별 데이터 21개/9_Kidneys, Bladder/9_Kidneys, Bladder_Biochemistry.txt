@@ -1,0 +1,938 @@
+[Note: The lifetime of a RBC in sickle cell anemia is <20 days, compared with 120 days for normal RBC, hence, the anemia.] Other symptoms include acute chest syndrome, stroke, splenic and renal dysfunction, and bone changes due to marrow hyperplasia.
+Life expectancy is reduced.
+Heterozygotes, representing 1 in 12 African Americans, have one normal and one sickle cell gene.
+Basement membranes are thin, sheet-like structures that provide mechanical support for adjacent cells and function as a semipermeable filtration barrier to macromolecules in organs such as the kidney and the lung.
+3.
+Fibril-associated collagens: Types IX and XII bind to the surface of collagen fibrils, linking these fibrils to one another and to other components in the ECM (see Fig.
+4.2).
+B.
+Structure
+
+Unlike most globular proteins that are folded into compact structures, collagen, a fibrous protein, has an elongated, triple-helical structure that is stabilized by interchain hydrogen bonds.
+1.
+Amino acid sequence: Collagen is rich in proline and glycine, both of which are important in the formation of the triple-stranded helix.
+Proline facilitates the formation of the helical conformation of each α chain because its ring structure causes “kinks” in the peptide chain.
+[Note: The presence of proline dictates that the helical conformation of the α chain cannot be an α helix (see p.
+16).] Glycine, the smallest amino acid, is found in every third position of the polypeptide chain.
+It fits into the restricted spaces where the three chains of the helix come together.
+The glycine residues are part of a repeating sequence, −Gly–X–Y–, where X is frequently proline, and Y is often hydroxyproline (but can be hydroxylysine, Fig.
+4.5).
+Thus, most of the α chain can be regarded as a polytripeptide whose sequence can be represented as (−Gly–Pro– Hyp–)333.
+2.
+Hydroxyproline and hydroxylysine: Collagen contains hydroxyproline and hydroxylysine, which are nonstandard amino acids (see p.
+1) not present in most other proteins.
+They result from the hydroxylation of some of the proline and lysine residues after their incorporation into polypeptide chains (Fig.
+4.6).
+Therefore, the hydroxylation is a posttranslational modification (see p.
+460).
+[Note: Generation of hydroxyproline maximizes formation of interchain hydrogen bonds that stabilize the triple-helical structure.] 3.
+Glycosylation: The hydroxyl group of the hydroxylysine residues of collagen may be enzymatically glycosylated.
+Most commonly, glucose and galactose are sequentially attached to the polypeptide chain prior to triple-helix formation (Fig.
+4.7).
+C.
+311 for a discussion of insulin and glucose transport.)] GLUT-2 is abundant in the liver, kidneys, and pancreatic β cells.
+The other GLUT isoforms also have tissue-specific distributions.
+2.
+Specialized functions: In facilitated diffusion, transporter-mediated glucose movement is down a concentration gradient (that is, from a high concentration to a lower one, therefore requiring no energy).
+In contrast, GLUT-2, in the liver and kidneys, can either transport glucose into these cells when blood glucose levels are high or transport glucose from these cells when blood glucose levels are low (for example, during fasting).
+87), renal tubules, and choroid plexus.
+Reduction to lactate is the major fate for pyruvate in tissues that are poorly vascularized (for example, the lens and cornea of the eye and the kidney medulla) or in RBC that lack mitochondria.
+1.
+GLUT-1 is abundant in RBC and the brain, GLUT-4 (which is insulin dependent) in muscle and adipose tissue, and GLUT-2 in the liver, kidneys, and pancreatic β cells.
+The oxidation of glucose to pyruvate (glycolysis, see Fig.
+8.25) occurs through an energy-investment phase in which phosphorylated intermediates are synthesized at the expense of ATP and an energy-generation phase in which ATP is produced by substrate-level phosphorylation.
+OVERVIEW
+
+Some tissues, such as the brain, red blood cells (RBC), kidney medulla, lens and cornea of the eye, testes, and exercising muscle, require a continuous supply of glucose as a metabolic fuel.
+[Note: Deficiencies of gluconeogenic enzymes cause hypoglycemia.] During an overnight fast, ~90% of gluconeogenesis occurs in the liver, with the remaining ~10% occurring in the kidneys.
+However, during prolonged fasting, the kidneys become major glucose-producing organs, contributing ~40% of the total glucose production.
+[Note: HCO3− provides the CO2.] The PC reaction occurs in the mitochondria of liver and kidney cells and has two purposes: to allow production of PEP, an important substrate for gluconeogenesis, and to provide OAA that can replenish the TCA cycle intermediates that may become depleted.
+For example, this occurs during fasting, when OAA is used for gluconeogenesis in the liver and kidneys.
+Conversely, at low levels of acetyl CoA, PC is largely inactive, and pyruvate is primarily oxidized by the PDHC to acetyl CoA that can be further oxidized by the TCA cycle (see p.
+109).
+B.
+Oxaloacetate transport to the cytosol
+
+For gluconeogenesis to continue, OAA must be converted to PEP by PEPCK.
+PEP production in the cytosol requires transport of OAA out of mitochondria.
+However, there is no OAA transporter in the inner mitochondrial membrane, and OAA is first reduced to malate by mitochondrial malate dehydrogenase (MD).
+Malate is transported into the cytosol and reoxidized to OAA by cytosolic MD as nicotinamide adenine dinucleotide (NAD+) is reduced to NADH (see Fig.
+10.3).
+The NADH is used in the reduction of 1,3-bisphosphoglycerate to glyceraldehyde 3phosphate by glyceraldehyde 3-phosphate dehydrogenase (see p.
+101), a reaction common to glycolysis and gluconeogenesis.
+[Note: When abundant, lactate is oxidized to pyruvate as NAD+ is reduced.
+The pyruvate is transported into mitochondria and carboxylated by PC to OAA, which can be converted to PEP by the mitochondrial isozyme of PEPCK.
+PEP is transported to the cytosol.
+OAA can also be converted to aspartate that is transported into the cytosol.]
+
+C.
+Cytosolic oxaloacetate decarboxylation
+
+OAA is decarboxylated and phosphorylated to PEP in the cytosol by PEPCK.
+The reaction is driven by hydrolysis of guanosine triphosphate ([GTP] see Fig.
+10.3).
+The combined actions of PC and PEPCK provide an energetically favorable pathway from pyruvate to PEP.
+PEP is then acted on by the reactions of glycolysis running in the reverse direction until it becomes fructose 1,6-bisphosphate.
+The pairing of carboxylation with decarboxylation drives reactions that would otherwise be energetically unfavorable.
+This strategy is also used in fatty acid (FA) synthesis (see p.
+184).
+D.
+Fructose 1,6-bisphosphate dephosphorylation
+
+Hydrolysis of fructose 1,6-bisphosphate by fructose 1,6-bisphosphatase, found in the liver and kidneys, bypasses the irreversible phosphofructokinase-1 (PFK-1) reaction of glycolysis and provides an energetically favorable pathway for the formation of fructose 6-phosphate (Fig.
+10.4).
+This reaction is an important regulatory site of gluconeogenesis.
+1.
+Regulation by intracellular energy levels: Fructose 1,6-bisphosphatase is inhibited by a rise in the adenosine monophosphate (AMP)/ATP ratio, which signals a low-energy state in the cell.
+Conversely, low AMP and high ATP levels stimulate gluconeogenesis, an energy-requiring pathway.
+2.
+Seven of the reactions of glycolysis are reversible and are used for gluconeogenesis in the liver and kidneys.
+Three reactions, catalyzed by pyruvate kinase, phosphofructokinase-1, and glucokinase/hexokinase, are physiologically irreversible and must be circumvented.
+Pyruvate is converted to oxaloacetate and then to phosphoenolpyruvate (PEP) by pyruvate carboxylase (PC) and PEPcarboxykinase (PEPCK ).
+PC requires biotin and ATP and is allosterically activated by acetyl coenzyme A.
+PEPCK requires guanosine triphosphate.
+This is an energy-requiring (endergonic) pathway (both ATP and GTP get hydrolyzed) that occurs primarily in the liver, with the kidneys becoming major glucose producers in prolonged fasting.
+Liver phosphorylase kinase activation: During physiologic stress, epinephrine is released from the adrenal medulla and signals the need for blood glucose.
+A particular enzyme may be defective in a single tissue, such as the liver (resulting in hypoglycemia) or muscle (causing muscle weakness), or the defect may be more generalized, affecting a variety of tissues, such as the heart and kidneys.
+It is found in the liver (which processes most of the dietary fructose), kidneys, and the small intestine and converts fructose to fructose 1-phosphate, using ATP as the phosphate donor.
+[Note: These three tissues also contain aldolase B, discussed in section B.]
+
+B.
+Fructose 1-phosphate cleavage
+
+Fructose 1-phosphate is not phosphorylated to fructose 1,6-bisphosphate as is fructose 6-phosphate (see p.
+99) but is cleaved by aldolase B (also called fructose 1-phosphate aldolase) to two trioses, dihydroxyacetone phosphate (DHAP) and glyceraldehyde.
+[Note: Humans express three aldolase isozymes (the products of three different genes): aldolase A in most tissues; aldolase B in the liver, kidneys, and small intestine; and aldolase C in the brain.
+All cleave fructose 1,6-bisphosphate produced during glycolysis to DHAP and glyceraldehyde 3-phosphate (see p.
+101), but only aldolase B cleaves fructose 1-phosphate.] DHAP can be used in glycolysis or gluconeogenesis, whereas glyceraldehyde can be metabolized by a number of pathways, as illustrated in Figure 12.3.
+C.
+Kinetics
+
+The rate of fructose metabolism is more rapid than that of glucose because triose production from fructose 1-phosphate bypasses phosphofructokinase-1, the major rate-limiting step in glycolysis (see p.
+99).
+D.
+Disorders
+
+A deficiency of one of the key enzymes required for the entry of fructose into metabolic pathways can result in either a benign condition as a result of fructokinase deficiency (essential fructosuria) or a severe disturbance of liver and kidney metabolism as a result of aldolase B deficiency (hereditary fructose intolerance [HFI]), which occurs in ~1:20,000 live births (see Fig.
+12.3).
+Renal reabsorption of Pi is also decreased.
+[Note: The drop in Pi also inhibits glycogenolysis (see p.
+This enzyme is found in many tissues, including the retina, lens, kidneys, peripheral nerves, ovaries, and seminal vesicles.
+Hyperglycemia and sorbitol metabolism: Because insulin is not required for the entry of glucose into cells of the retina, lens, kidneys, and peripheral nerves, large amounts of glucose may enter these cells during times of hyperglycemia (for example, in uncontrolled diabetes).
+Elevated intracellular glucose concentrations and an adequate supply of reduced nicotinamide adenine dinucleotide phosphate (NADPH) cause aldose reductase to produce a significant increase in the amount of sorbitol, which cannot pass efficiently through cell membranes and, therefore, remains trapped inside the cell (see Fig.
+12.4).
+This is exacerbated when sorbitol dehydrogenase is low or absent (for example, in cells of the retina, lens, kidneys, and peripheral nerves).
+As a result, sorbitol accumulates in these cells, causing strong osmotic effects and cell swelling due to water influx and retention.
+These enzymes are found in the liver, kidneys, and small intestine.
+Glucose can be reduced to sorbitol (glucitol) by aldose reductase in many tissues, including the lens, retina, peripheral nerves, kidneys, ovaries, and seminal vesicles.
+186); in the testes, ovaries, placenta, and adrenal cortex for the NADPH-dependent biosynthesis of steroid hormones (see p.
+In steroidogenic tissues, such as the placenta, ovaries, testes, and adrenal cortex, it is used to hydroxylate intermediates in the conversion of cholesterol to steroid hormones, a process that makes these hydrophobic compounds more water soluble (see p.
+237).
+390), and the kidney uses it to hydroxylate vitamin D3 to its biologically active 1,25-dihydroxylated form.
+2.
+NADPH is a source of reducing equivalents in reductive biosynthesis, such as the production of fatty acids in liver, adipose tissue, and the mammary gland; cholesterol in the liver; and steroid hormones in the placenta, ovaries, testes, and adrenal cortex.
+NADPH provides reducing equivalents for the mitochondrial cytochrome P450 monooxygenase system, which is used in steroid hormone synthesis in steroidogenic tissue, bile acid synthesis in the liver, and vitamin D activation in the liver and kidneys.
+The microsomal system uses NADPH to detoxify foreign compounds (xenobiotics), such as drugs and a variety of pollutants.
+NADPH provides the reducing equivalents for phagocytes in the process of eliminating invading microorganisms.
+NADPH oxidase uses molecular oxygen (O2) and electrons from NADPH to produce superoxide radicals, which, in turn, can be converted to peroxide by superoxide dismutase.
+Myeloperoxidase catalyzes the formation of bactericidal hypochlorous acid from peroxide and chloride ions.
+Bile salts, made in the liver and stored in the gallbladder, are amphipathic derivatives of cholesterol (see p.
+224).
+CCK acts on the gallbladder (causing it to contract and release bile, a mixture of bile salts, phospholipids, and free cholesterol) and on the exocrine cells of the pancreas (causing them to release digestive enzymes).
+The peptide hormone secretin causes the gallbladder to contract and release bile.
+D.
+Cholecystokinin is the hormone that causes contraction of the gallbladder and release of stored bile, and secretin causes release of bicarbonate.
+Chylomicron formation requires synthesis of apolipoprotein B-48.
+5.2.
+Which one of the following statements about lipid absorption from the intestine is correct?
+A.
+Dietary triacylglycerol must be completely hydrolyzed to free fatty acids and glycerol before absorption.
+B.
+It can also be synthesized from the amino acids lysine and methionine by an enzymatic pathway found in the liver and kidneys but not in skeletal or cardiac muscle.
+Primary carnitine deficiency is caused by defects in a membrane transporter that prevent uptake of carnitine by cardiac and skeletal muscle and the kidneys, causing carnitine to be excreted.
+Treatment includes carnitine supplementation.
+Secondary carnitine deficiency occurs primarily as a result of defects in fatty acid oxidation leading to the accumulation of acylcarnitines that are excreted in the urine, decreasing carnitine availability.
+Acquired secondary carnitine deficiency can be seen, for example, in patients with liver disease (decreased carnitine synthesis) or those taking the antiseizure drug valproic acid (decreased renal reabsorption).
+[Note: Defects in mitochondrial oxidation can also be caused by deficiencies in CPT-I and CPT-II.
+Ketone bodies are important sources of energy for the peripheral tissues because they 1) are soluble in aqueous solution and, therefore, do not need to be incorporated into lipoproteins or carried by albumin as do the other lipids; 2) are produced in the liver during periods when the amount of acetyl CoA present exceeds the oxidative capacity of the liver; and 3) are used in proportion to their concentration in the blood by extrahepatic tissues, such as skeletal and cardiac muscle, the intestinal mucosa, and the renal cortex.
+This is seen most often in cases of uncontrolled type 1 diabetes mellitus (T1D), where the blood concentration of ketone bodies may reach 90 mg/dl (versus <3 mg/dl in normal individuals), and urinary excretion of ketone bodies may be as high as 5,000 mg/24 hour.
+Therefore, each ketone body loses a proton (H+) as it circulates in the blood, which lowers the pH.] Also, in uncontrolled T1D, urinary loss of glucose and ketone bodies results in dehydration.
+A defect in the carnitine transporter (primary carnitine deficiency) would result in low levels of carnitine in the blood (as a result of increased urinary loss) and low levels in the tissues.
+Sulfatides are found predominantly in the brain and kidneys.
+VII.
+GLYCOSPHINGOLIPID SYNTHESIS AND DEGRADATION
+
+Synthesis of glycosphingolipids occurs primarily in the Golgi by sequential addition of glycosyl monomers transferred from UDP-sugar donors to the acceptor molecule.
+The mechanism is similar to that used in glycoprotein synthesis (see p.
+166).
+A.
+Enzymes involved in synthesis
+
+The enzymes involved in the synthesis of glycosphingolipids are glycosyltransferases that are specific for the type and location of the glycosidic bond formed.
+[Note: These enzymes can recognize both glycosphingolipids and glycoproteins as substrates.]
+
+B.
+Sulfate group addition
+
+A sulfate group from the sulfate carrier 3ʹ-phosphoadenosine-5ʹphosphosulfate ([PAPS], Fig.
+17.16) is added by a sulfotransferase to the 3ʹ-hydroxyl group of the galactose in a galactocerebroside, forming the sulfatide galactocerebroside 3-sulfate (Fig.
+17.17).
+[Note: PAPS is also the sulfur donor in glycosaminoglycan synthesis (see p.
+Gaucher disease, in which macrophages become engorged with glucocerebroside, and Fabry disease, in which globosides accumulate in the vascular endothelial lysosomes of the brain, heart, kidneys, and skin, are treated by recombinant human enzyme replacement therapy, but the monetary cost is extremely high.
+They insure gastric integrity and renal function, regulate smooth muscle contraction (the intestine and uterus are key sites) and blood vessel diameter, and maintain platelet homeostasis.
+COX-1 is made constitutively in most tissues and is required for maintenance of healthy gastric tissue, renal homeostasis, and platelet aggregation.
+[Note: Systemic inhibition of COX-1, with subsequent damage to the stomach and the kidneys and impaired clotting of blood, is the basis of aspirin’s toxicity.] Aspirin (but not other NSAID) also induces synthesis of lipoxins (anti-inflammatory mediators made from arachidonic acid) and resolvins and protectins (inflammationresolving mediators made from EPA).
+Inhibitors specific for COX-2 (the coxibs, for example, celecoxib) were designed to reduce pathologic inflammatory processes mediated by COX-2 while maintaining the physiologic functions of COX-1.
+It is characterized by pain in the extremities, a red-purple skin rash (generalized angiokeratomas), and kidney and cardiac complications.
+Protein in his urine indicates kidney damage.
+Enzyme replacement therapy is available.
+7.4.
+Current medical advice for individuals experiencing chest pain is to call emergency medical services and chew a regular strength, noncoated aspirin.
+What is the basis for recommending aspirin?
+CHOLESTEROL SYNTHESIS
+
+Cholesterol is synthesized by virtually all tissues in humans, although liver, intestine, adrenal cortex, and reproductive tissues, including ovaries, testes, and placenta, make the largest contributions to the cholesterol pool.
+As with FA, all the carbon atoms in cholesterol are provided by acetyl coenzyme A (CoA), and nicotinamide adenine dinucleotide phosphate (NADPH) provides the reducing equivalents.
+The pathway is endergonic, being driven by hydrolysis of the high-energy thioester bond of acetyl CoA and the terminal phosphate bond of ATP.
+Synthesis requires enzymes in the cytosol, the membrane of the smooth endoplasmic reticulum (SER), and the peroxisome.
+The pathway is responsive to changes in cholesterol concentration, and regulatory mechanisms exist to balance the rate of cholesterol synthesis against the rate of cholesterol excretion.
+Bile can either pass directly from the liver, where it is synthesized, into the duodenum through the common bile duct, or be stored in the gallbladder when not immediately needed for digestion.
+A.
+If this dual process is disrupted and more cholesterol is present than can be solubilized by the bile salts and PC present, the cholesterol may precipitate in the gallbladder, leading to cholesterol gallstone disease or cholelithiasis (Fig.
+18.12).
+Laparoscopic cholecystectomy (surgical removal of the gallbladder through a small incision) is currently the treatment of choice.
+[Note: Glucocorticoids and mineralocorticoids are collectively called corticosteroids.] Synthesis and secretion occur in the adrenal cortex (cortisol, aldosterone, and androgens), ovaries and placenta (estrogens and progestins), and testes (testosterone).
+Collectively, these disorders are known as the congenital adrenal hyperplasias (CAH), because they result in enlarged adrenals.
+[Note: Addison disease, due to autoimmune destruction of the adrenal cortex, is characterized by adrenocortical insufficiency.]
+
+B.
+Adrenal cortical steroid hormones
+
+Steroid hormones are synthesized and secreted in response to hormonal signals.
+The corticosteroids and androgens are made in different regions of the adrenal cortex and are secreted into blood in response to different signals.
+[Note: The adrenal medulla makes catecholamines (see p.
+285).] 1.
+Cortisol: Its production in the middle layer (zona fasciculata) of the adrenal cortex is controlled by the hypothalamus, to which the pituitary gland is attached (Fig.
+18.26).
+ACTH stimulates the adrenal cortex to synthesize and secrete the glucocorticoid cortisol, the stress hormone.
+[Note: ACTH binds to a membrane G protein–coupled receptor, resulting in cyclic AMP (cAMP) production and activation of protein kinase A ([PKA] see p.
+94).
+[Note: The reduction of cortisol in CAH results in a rise in ACTH that causes adrenal hyperplasia.] 2.
+Aldosterone: Its production in the outer layer (zona glomerulosa) of the adrenal cortex is induced by a decrease in the plasma Na+/potassium (K+) ratio and by the hormone angiotensin II (Ang-II).
+Cleavage is catalyzed by renin, made and secreted by the kidneys.] Ang-II binds to cell surface receptors.
+However, in contrast to ACTH, its effects are mediated through the phosphatidylinositol 4,5bisphosphate pathway (see p.
+205) and not by cAMP.
+Aldosterone’s primary effect is on the kidney tubules, where it stimulates Na+ and water uptake and K+ excretion (Fig.
+18.27).
+Androgens: Both the inner (zona reticularis) and middle layers of the adrenal cortex produce androgens, primarily dehydroepiandrosterone and androstenedione.
+Although adrenal androgens themselves are weak, they are converted by aromatase (CYP19) to testosterone, a stronger androgen, in the testes and to estrogens in the ovaries (primarily) of premenopausal women.
+Cholesterol is synthesized by virtually all human tissues, although primarily by the liver, intestine, adrenal cortex, and reproductive tissues (Fig.
+18.29).
+All the carbon atoms are provided by acetyl coenzyme A (CoA), and nicotinamide adenine dinucleotide phosphate provides the reducing equivalents.
+The pathway is driven by hydrolysis of the high-energy thioester bond of acetyl CoA and the terminal phosphate bond of ATP.
+Synthesis requires enzymes of the cytosol, smooth endoplasmic reticulum (SER), and peroxisomes.
+The rate-limiting and regulated step in cholesterol synthesis is catalyzed by the SER-membrane protein hydroxymethylglutaryl coenzyme A (HMG CoA) reductase, which produces mevalonate from HMG CoA.
+Synthesis, using primarily cytochrome P450 mixed function oxidases, occurs in the adrenal cortex (cortisol in the zona fasciculata, aldosterone in the zona glomerulosa, and androgens in the zona reticularis), ovaries and placenta (estrogens and progestins), and testes (testosterone).
+The initial and rate-limiting step is the conversion of cholesterol to pregnenolone by the side-chain cleavage enzyme P450scc.
+Deficiencies in synthesis lead to congenital adrenal hyperplasia (CAH).
+Absorption abnormalities
+
+The small intestine and the proximal tubules of the kidneys have common transport systems for amino acid uptake.
+Consequently, a defect in any one of these systems results in an inability to absorb particular amino acids into the intestine and into the kidney tubules.
+For example, one system is responsible for the uptake of cystine and the dibasic amino acids ornithine, arginine, and lysine (represented as COAL).
+The disease expresses itself clinically by the precipitation of cystine to form kidney stones (calculi), which can block the urinary tract.
+Oral hydration is an important part of treatment for this disorder.
+[Note: Defects in the uptake of tryptophan by a neutral amino acid transporter can result in Hartnup disorder and pellagra-like (see p.
+These reactions occur primarily in the liver and kidney.
+They are, however, efficiently metabolized to α-keto acids, ammonia, and hydrogen peroxide in the peroxisomes of liver and kidney cells by flavin adenine dinucleotide–dependent D-amino acid oxidase (DAO).
+The αketo acids can enter the general pathways of amino acid metabolism and be reaminated to L-isomers or catabolized for energy.
+[Note: DAO degrades D-serine, the isomeric form of serine that modulates N-methylD-aspartate (NMDA)-type glutamate receptors.
+Increased DAO activity has been linked to increased susceptibility to schizophrenia.
+DAO also converts glycine to glyoxylate (see p.
+263).] L-Amino acid oxidases are found in snake venom.
+C.
+Urea is produced by the liver and then is transported in the blood to the kidneys for excretion in the urine.
+A.
+Reactions
+
+The first two reactions leading to the synthesis of urea occur in the mitochondrial matrix, whereas the remaining cycle enzymes are located in the cytosol (Fig.
+19.14).
+[Note: Gluconeogenesis (see p.
+117) and heme synthesis (see p.
+278) also involve both the mitochondrial matrix and the cytosol.]
+
+Pi = inorganic phosphate; NAD(H) = nicotinamide adenine dinucleotide; MD = malate dehydrogenase.
+1.
+Carbamoyl phosphate formation: Formation of carbamoyl phosphate by carbamoyl phosphate synthetase I (CPS I) is driven by cleavage of two molecules of ATP.
+Ammonia incorporated into carbamoyl phosphate is provided primarily by the oxidative deamination of glutamate by mitochondrial GDH (see Fig.
+19.11).
+Ultimately, the nitrogen atom derived from this ammonia becomes one of the nitrogens of urea.
+CPS I requires N-acetylglutamate (NAG) as a positive allosteric activator (see Fig.
+19.14).
+[Note: Carbamoyl phosphate synthetase II participates in the biosynthesis of pyrimidines (see p.
+302).
+It does not require NAG, uses glutamine as the nitrogen source, and occurs in the cytosol.] 2.
+Citrulline formation: The carbamoyl portion of carbamoyl phosphate is transferred to ornithine by ornithine transcarbamylase (OTC) as the phosphate is released as inorganic phosphate.
+The reaction product, citrulline, is transported to the cytosol.
+[Note: Ornithine and citrulline move across the inner mitochondrial membrane via an antiporter.
+These basic amino acids are not incorporated into cellular proteins because there are no codons for them (see p.
+447).] Ornithine is regenerated with each turn of the urea cycle, much in the same way that oxaloacetate is regenerated by the reactions of the tricarboxylic acid (TCA) cycle (see p.
+109).
+3.
+Argininosuccinate formation: Argininosuccinate synthetase combines citrulline with aspartate to form argininosuccinate.
+The α-amino group of aspartate provides the second nitrogen that is ultimately incorporated into urea.
+The formation of argininosuccinate is driven by the cleavage of ATP to adenosine monophosphate and pyrophosphate.
+This is the third and final molecule of ATP consumed in the formation of urea.
+4.
+Argininosuccinate cleavage: Argininosuccinate is cleaved by argininosuccinate lyase to yield arginine and fumarate.
+The arginine serves as the immediate precursor of urea.
+The fumarate is hydrated to malate, providing a link with several metabolic pathways.
+Malate can be oxidized by malate dehydrogenase to oxaloacetate, which can be transaminated to aspartate (see Fig.
+19.8) and enter the urea cycle (see Fig.
+19.14).
+Alternatively, malate can be transported into mitochondria via the malate–aspartate shuttle (see p.
+80), reenter the TCA cycle, and get oxidized to oxaloacetate, which can be used for gluconeogenesis (see p.
+120).
+[Note: Malate oxidation generates NADH for oxidative phosphorylation (see p.
+77), thereby reducing the energy cost of the urea cycle.] 5.
+Therefore, only the liver can cleave arginine, thereby synthesizing urea, whereas other tissues, such as the kidney, can synthesize arginine from citrulline.
+[Note: Arginase-II in kidneys controls arginine availability for nitric oxide synthesis (see p.
+150).] 6.
+Fate of urea: Urea diffuses from the liver and is transported in the blood to the kidneys, where it is filtered and excreted in the urine (see Fig.
+19.19).
+In patients with kidney failure, plasma urea levels are elevated, promoting a greater transfer of urea from blood into the gut.
+The intestinal action of urease on this urea becomes a clinically important source of ammonia, contributing to the hyperammonemia often seen in these patients.
+Oral administration of antibiotics reduces the number of intestinal bacteria responsible for this ammonia production.
+B.
+Overall stoichiometry
+
+Because four high-energy phosphate bonds are consumed in the synthesis of each molecule of urea, the synthesis of urea is irreversible, with a large, negative ∆G (see p.
+70).
+One nitrogen of the urea molecule is supplied by free ammonia and the other nitrogen by aspartate.
+Glutamate is the immediate precursor of both ammonia (through oxidative deamination by GDH) and aspartate nitrogen (through transamination of oxaloacetate by AST).
+In effect, both nitrogen atoms of urea arise from glutamate, which, in turn, gathers nitrogen from other amino acids (Fig.
+19.15).
+C.
+Regulation
+
+NAG is an essential activator for CPS I, the rate-limiting step in the urea cycle.
+It increases the affinity of CPS I for ATP.
+NAG is synthesized from acetyl CoA and glutamate by N-acetylglutamate synthase (NAGS), as shown in Figure 19.16, in a reaction for which arginine is an activator.
+The cycle is also regulated by substrate availability (short-term regulation) and enzyme induction (long term).
+activator of carbamoyl phosphate synthetase I.
+CoA = coenzyme A.
+VI.
+This glutamine is taken up by cells of the intestine, the liver, and the kidneys.
+The liver and kidneys generate ammonia from glutamine by the actions of glutaminase (Fig.
+19.17) and GDH.
+In the kidneys, most of this ammonia is excreted into + the urine as NH4 , which provides an important mechanism for maintaining the body’s acid–base balance through the excretion of protons.
+[Note: α-Ketoglutarate, the second product of GDH, is a glucogenic precursor in the liver and kidneys.] Ammonia is also generated by intestinal glutaminase.
+[Note: Intestinal glutamine metabolism also produces alanine, which is used by the liver for gluconeogenesis, and citrulline, which is used by the kidneys to synthesize arginine.] 2.
+Intestinal bacteria: Ammonia is formed from urea by the action of bacterial urease in the lumen of the intestine.
+Urea travels in the blood from the liver to the kidneys, where it passes into the glomerular filtrate.
+2.
+Glutamine: This amide of glutamate provides a nontoxic storage and transport form of ammonia (Fig.
+19.18).
+Muscle-derived glutamine is metabolized in liver and kidney tissue to ammonia + a gluconeogenic precursor.
+E.
+The first step in the catabolism of most amino acids is their oxidative deamination.
+F.
+The liver converts ammonia to urea, and the kidneys use ammonia to buffer protons.
+Amino acid catabolism begins with transamination that generates glutamate.
+The glutamate undergoes oxidative deamination.
+Toxic ammonia is transported as glutamine and alanine.
+118), they can give rise to the net synthesis of glucose in the liver and kidney.
+B.
+Ketogenic amino acids
+
+Amino acids whose catabolism yields either acetoacetate or one of its precursors (acetyl CoA or acetoacetyl CoA) are termed ketogenic (see Fig.
+20.2).
+Acetoacetate is one of the ketone bodies, which also include 3hydroxybutyrate and acetone (see p.
+195).
+Leucine and lysine are the only exclusively ketogenic amino acids found in proteins.
+Their carbon skeletons are not substrates for gluconeogenesis and, therefore, cannot give rise to the net synthesis of glucose.
+III.
+AMINO ACID CARBON SKELETON
+
+The pathways by which amino acids are catabolized are conveniently organized according to which one (or more) of the seven intermediates listed above is produced from a particular amino acid.
+A.
+Amino acids that form oxaloacetate
+
+Asparagine is hydrolyzed by asparaginase, liberating ammonia and aspartate (Fig.
+20.3).
+Aspartate loses its amino group by transamination to form oxaloacetate (see Fig.
+20.3).
+[Note: Some rapidly dividing leukemic cells are unable to synthesize sufficient asparagine to support their growth.
+Deficiency of the transaminase in liver peroxisomes causes overproduction of oxalate, the formation of oxalate stones, and kidney damage (primary oxaluria type 1).] 4.
+Cysteine: This sulfur-containing amino acid undergoes desulfurization to yield pyruvate.
+[Note: The sulfate released can be used to synthesize 3′phosphoadenosine-5′-phosphosulfate (PAPS), an activated sulfate donor to a variety of acceptors.] Cysteine can also be oxidized to its disulfide derivative, cystine.
+5.
+Threonine: This amino acid is converted to pyruvate in most organisms but is a minor pathway (at best) in humans.
+D.
+Amino acids that form fumarate 1.
+Phenylalanine and tyrosine: Hydroxylation of phenylalanine produces tyrosine (Fig.
+20.7).
+This irreversible reaction, catalyzed by tetrahydrobiopterin-requiring phenylalanine hydroxylase (PAH), initiates the catabolism of phenylalanine.
+Thus, phenylalanine metabolism and tyrosine metabolism merge, leading ultimately to fumarate and acetoacetate formation.
+Therefore, phenylalanine and tyrosine are both glucogenic and ketogenic.
+2.
+Inherited deficiencies: Inherited deficiencies in the enzymes of phenylalanine and tyrosine metabolism lead to the diseases phenylketonuria (PKU) (see p.
+270), tyrosinemia (see p.
+274), and alkaptonuria (see p.
+274) as well as the condition of albinism (see p.
+273).
+E.
+Amino acids that form succinyl CoA: Methionine
+
+Methionine is one of four amino acids that form succinyl CoA.
+This sulfur-containing amino acid deserves special attention because it is converted to S-adenosylmethionine (SAM), the major methyl group donor in one-carbon metabolism (Fig.
+20.8).
+These autosomal-recessive diseases are characterized by high urinary levels of Hcy, high plasma levels of Hcy and methionine, and low plasma levels of cysteine.
+The most common cause of homocystinuria is a defect in the enzyme cystathionine β-synthase, which converts Hcy to cystathionine (Fig.
+20.22).
+They can give rise to the net formation of glucose in the liver and kidneys.
+The solely glucogenic amino acids are glutamine, glutamate, proline, arginine, histidine, alanine, serine, glycine, cysteine, methionine, valine, threonine, aspartate, and asparagine.
+Amino acids whose catabolism yields either acetoacetate or one of its precursors, acetyl coenzyme A (CoA) or acetoacetyl CoA, are termed ketogenic.
+Leucine and lysine are solely ketogenic.
+Tyrosine, phenylalanine, tryptophan, and isoleucine are both ketogenic and glucogenic.
+Nonessential amino acids can be synthesized from metabolic intermediates or from the carbon skeletons of essential amino acids.
+Essential amino acids need to be obtained from the diet.
+They include histidine, methionine, threonine, valine, isoleucine, phenylalanine, tryptophan, leucine, and lysine.
+Phenylketonuria (PKU) is caused by a deficiency of phenylalanine hydroxylase (PAH), which converts phenylalanine to tyrosine.
+Hyperphenylalaninemia may also be caused by deficiencies in the enzymes that synthesize or regenerate the coenzyme for PAH, tetrahydrobiopterin.
+Untreated individuals with PKU suffer from severe intellectual disability, developmental delay, microcephaly, seizures, and a characteristic musty (mousy) smell of the urine.
+Treatment involves controlling dietary phenylalanine.
+Tyrosine becomes an essential dietary component for people with PKU.
+Maple syrup urine disease (MSUD) is caused by a partial or complete deficiency in branched-chain a-keto acid dehydrogenase, the enzyme that decarboxylates the branched-chain amino acids (BCAA) leucine, isoleucine, and valine.
+Cystine crystals in urine are seen with cystinuria, a defect in intestinal and renal cystine absorption.
+Increased branched-chain amino acids are seen in maple syrup urine disease, increased methionine is seen in defects in homocysteine metabolism, and increased phenylalanine is seen in phenylketonuria.
+0.4.
+A 1-week-old infant, who was born at home in a rural, medicallyunderserved area, has undetected classic phenylketonuria.
+Which statement about this baby and/or her treatment is correct?
+A.
+A diet devoid of phenylalanine should be initiated immediately.
+B.
+Dietary treatment will be discontinued in adulthood.
+C.
+Supplementation with vitamin B6 is required.
+D.
+Tyrosine is an essential amino acid.
+Correct answer = D.
+In patients with phenylketonuria, tyrosine cannot be synthesized from phenylalanine and, hence, becomes essential and must be supplied in the diet.
+Phenylalanine in the diet must be controlled but cannot be eliminated entirely because it is an essential amino acid.
+Dietary treatment must begin during the first 7–10 days of life to prevent intellectual disability, and lifelong restriction of phenylalanine is recommended to prevent cognitive decline.
+Additionally, elevated levels of phenylalanine are teratogenic to a developing fetus.
+0.5.
+Which one of the following statements concerning amino acids is correct?
+A.
+Alanine is ketogenic.
+B.
+Amino acids that are catabolized to acetyl coenzyme A are glucogenic.
+C.
+The remainder of the urobilinogen is transported by the blood to the kidney, where it is converted to yellow urobilin and excreted, giving urine its characteristic color.
+The metabolism of bilirubin is summarized in Figure 21.10.
+E.
+[Note: With hemolysis, more CB is made and excreted into the bile, the amount of urobilinogen entering the enterohepatic circulation is increased, and urinary urobilinogen is increased.] b.
+The CB is eventually excreted in the urine (which darkens over time) and is referred to as urinary bilirubin.
+Urinary urobilinogen is absent.
+2.
+Dopamine, norepinephrine (NE), and epinephrine (or, adrenaline) are biologically active (biogenic) amines that are collectively termed catecholamines.
+Epinephrine is synthesized from NE in the adrenal medulla.
+1.
+NE and epinephrine are released from storage vesicles in the adrenal medulla in response to fright, exercise, cold, and low levels of blood glucose.
+The tetrahydrobiopterin (BH4)-requiring enzyme is abundant in the CNS, the sympathetic ganglia, and the adrenal medulla, and it catalyzes the rate-limiting step of the pathway.
+DOPA is decarboxylated in a reaction requiring PLP to form dopamine, which is hydroxylated by dopamine βhydroxylase to yield NE in a reaction that requires ascorbic acid (vitamin C) and copper.
+Epinephrine is formed from NE by an N-methylation reaction using S-adenosylmethionine (SAM) as the methyl donor (see p.
+264).
+[Note: VMA and the metanephrines are increased with pheochromocytomas, rare tumors of the adrenal gland characterized by excessive production of catecholamines.] 4.
+Synthesis: Creatine is synthesized in the liver and kidneys from glycine and the guanidino group of arginine, plus a methyl group from SAM (see Fig.
+21.19).
+Animal products are dietary sources.
+Creatine is reversibly phosphorylated to creatine phosphate by creatine kinase, using ATP as the phosphate donor.
+In addition, a rise in blood creatinine is a sensitive indicator of kidney malfunction, because creatinine normally is rapidly cleared from the blood and excreted.
+A typical adult male excretes ~1–2 g of creatinine/day.
+E.
+The CB is excreted in the urine (which darkens) and is referred to as urinary bilirubin.
+Urinary urobilinogen is not present because its source is intestinal urobilinogen, which is low.
+The other choices do not match the data.
+1.4.
+In patients with Lesch-Nyhan syndrome, the hyperuricemia frequently results in the formation of uric acid stones in the kidneys (urolithiasis) and the deposition of urate crystals in the joints (gouty arthritis) and soft tissues.
+In addition, the syndrome is characterized by motor dysfunction, cognitive deficits, and behavioral disturbances that include self-mutilation (for example, biting of lips and fingers), as shown in Figure 22.11.
+IV.
+DEOXYRIBONUCLEOTIDE SYNTHESIS
+
+The nucleotides described thus far all contain ribose (ribonucleotides).
+DNA synthesis, however, requires 2′-deoxyribonucleotides, which are produced from ribonucleoside diphosphates by the enzyme ribonucleotide reductase during the S-phase of the cell cycle (see p.
+423).
+[Note: The same enzyme acts on pyrimidine ribonucleotides.]
+
+A.
+Ribonucleotide reductase
+
+Ribonucleotide reductase (ribonucleoside diphosphate reductase) is a dimer composed of two nonidentical subunits, R1 (or, α) and the smaller R2 (or, β), and is specific for the reduction of purine nucleoside diphosphates (ADP and GDP) and pyrimidine nucleoside diphosphates (CDP and UDP) to their deoxy forms (dADP, dGDP, dCDP, and dUDP).
+The immediate donors of the hydrogen atoms needed for the reduction of the 2′-hydroxyl group are two sulfhydryl (–SH) groups on the enzyme itself (R1 subunit), which form a disulfide bond during the reaction (see p.
+19).
+[Note: R2 contains the stable tyrosyl radical required for catalysis at R1.] 1.
+Reduced enzyme regeneration: In order for ribonucleotide reductase to continue to produce deoxyribonucleotides at R1, the disulfide bond created during the production of the 2′-deoxy carbon must be reduced.
+The source of the reducing equivalents is thioredoxin, a protein coenzyme of ribonucleotide reductase.
+Thioredoxin contains two cysteine residues separated by two amino acids in the peptide chain.
+The two –SH groups of thioredoxin donate their hydrogen atoms to ribonucleotide reductase, forming a disulfide bond in the process (Fig.
+22.12).
+2.
+Reduced thioredoxin regeneration: Thioredoxin must be converted back to its reduced form in order to continue performing its function.
+The reducing equivalents are provided by NADPH + H+, and the reaction is catalyzed by thioredoxin reductase, a selenoprotein (see p.
+268).
+B.
+Deoxyribonucleotide synthesis regulation
+
+Ribonucleotide reductase is responsible for maintaining a balanced supply of the deoxyribonucleotides required for DNA synthesis.
+Consequently, the regulation of the enzyme is complex.
+In addition to the catalytic site, R1 contains two distinct allosteric sites involved in regulating enzymic activity (Fig.
+22.13).
+1.
+Activity sites: The binding of dATP to allosteric sites (known as activity sites) on R1 inhibits the overall catalytic activity of the enzyme and, therefore, prevents the reduction of any of the four nucleoside diphosphates.
+This effectively prevents DNA synthesis and explains the toxicity of increased levels of dATP seen in conditions such as adenosine deaminase (ADA) deficiency (see p.
+301).
+In contrast, ATP bound to these sites activates the enzyme.
+2.
+Substrate specificity sites: The binding of nucleoside triphosphates to additional allosteric sites (known as substrate specificity sites) on R1 regulates substrate specificity, causing an increase in the conversion of different species of ribonucleotides to deoxyribonucleotides as they are required for DNA synthesis.
+For example, deoxythymidine triphosphate binding at the specificity site causes a conformational change that allows reduction of GDP to dGDP at the catalytic site when ATP is at the activity site.
+The drug hydroxyurea (hydroxycarbamide) inhibits ribonucleotide reductase, thereby inhibiting the generation of substrates for DNA synthesis.
+The drug is an antineoplastic agent and is used in the treatment of cancers such as melanoma.
+Hydroxyurea is also used in the treatment of sickle cell anemia (see p.
+36).
+However, the increase in fetal hemoglobin seen with hydroxyurea is because of changes in gene expression and not to ribonucleotide reductase inhibition.
+V.
+Formation of uric acid stones in the kidney (urolithiasis) may also be seen.
+[Note: Hyperuricemia is not sufficient to cause gout, but gout is always preceded by hyperuricemia.
+Hyperuricemia is typically asymptomatic but may be indicative of comorbid conditions such as hypertension.] The definitive diagnosis of gout requires aspiration and examination of synovial fluid (Fig.
+22.17) from an affected joint (or material from a tophus) using polarized light microscopy to confirm the presence of needle-shaped MSU crystals (Fig.
+22.18).
+a.
+Uric acid underexcretion: In >90% of individuals with hyperuricemia, the cause is underexcretion of uric acid.
+Underexcretion can be primary, because of as-yet-unidentified inherent excretory defects, or secondary to known disease processes that affect how the kidney handles urate (for example, in lactic acidosis, lactate increases renal urate reabsorption, thereby decreasing its excretion) and to environmental factors such as the use of drugs (for example, thiazide diuretics) or exposure to lead (saturnine gout).
+b.
+Uric acid overproduction: A less common cause of hyperuricemia is from the overproduction of uric acid.
+Primary hyperuricemia is, for the most part, idiopathic (having no known cause).
+However, several identified mutations in the gene for X-linked PRPP synthetase result in the enzyme having an increased maximal velocity ([Vmax] see p.
+57) for the production of PRPP, a lower Km (see p.
+59) for ribose 5phosphate, or a decreased sensitivity to purine nucleotides, its allosteric inhibitors (see p.
+62).
+Uricosuric agents, such as probenecid or sulfinpyrazone, that increase renal excretion of uric acid, are used in patients who are underexcretors of uric acid.
+Allopurinol, a structural analog of hypoxanthine, inhibits uric acid synthesis and is used in patients who are overproducers of uric acid.
+Allopurinol is oxidized to oxypurinol, a long-lived inhibitor of XO.
+This results in an accumulation of hypoxanthine and xanthine (see Fig.
+22.15), compounds more soluble than uric acid and, therefore, less likely to initiate an inflammatory response.
+In patients with normal levels of HGPRT, the hypoxanthine can be salvaged, reducing the levels of PRPP and, therefore, de novo purine synthesis.
+Febuxostat, a nonpurine inhibitor of XO, is also available.
+Uric acid, the end product of purine degradation, is a relatively insoluble compound that can cause gout (and kidney stones).
+Pyrimidine metabolism is not associated with uric acid production.
+Overproduction of purines can indirectly result in hyperuricemia.
+Purine salvage decreases uric acid production.
+2.3.
+Which one of the following enzymes of nucleotide metabolism is correctly paired with its pharmacologic inhibitor?
+A.
+Dihydrofolate reductase—methotrexate
+
+B.
+Inosine monophosphate dehydrogenase—hydroxyurea C.
+Ribonucleotide reductase—5-fluorouracil
+
+D.
+Thymidylate synthase—allopurinol
+
+E.
+Xanthine oxidase—probenecid
+
+Correct answer = A.
+Methotrexate interferes with folate metabolism by acting as a competitive inhibitor of the enzyme dihydrofolate reductase.
+This starves cells for tetrahydrofolate and makes them unable to synthesize purines and thymidine monophosphate.
+Inosine monophosphate dehydrogenase is inhibited by mycophenolic acid.
+Ribonucleotide reductase is inhibited by hydroxyurea.
+Thymidylate synthase is inhibited by 5-fluorouracil.
+Xanthine oxidase is inhibited by allopurinol.
+Probenecid increases renal excretion of urate but does not inhibit its production.
+2.4.
+459 for a discussion of the synthesis of secreted proteins.) Insulin is degraded by insulin-degrading enzyme, which is present in the liver and, to a lesser extent, in the kidneys.
+These effects are mediated primarily by the catecholamines norepinephrine and epinephrine, which are made from tyrosine in the sympathetic nervous system (SNS) and the adrenal medulla and then secreted.
+Secretion is largely controlled by neural signals.
+For example, hepatocytes, erythrocytes, and cells of the nervous system, intestinal mucosa, renal tubules, and cornea do not require insulin for glucose uptake.
+4.
+Catecholamines: Elevated levels of circulating epinephrine (from the adrenal medulla), norepinephrine (from sympathetic innervation of the pancreas), or both stimulate the release of glucagon.
+Thus, during periods of physiologic stress, the elevated catecholamine levels can override the effect on the α cell of circulating substrates.
+[Note: ACTH increases cortisol synthesis and secretion in the adrenal cortex (see p.
+Thus, low blood glucose levels are often seen in patients with hepatocellular damage or adrenal insufficiency or in fasting individuals who have consumed large quantities of ethanol (see 4.
+below).
+These hormones, which are secreted from the sympathetic nerve endings in adipose tissue and/or from the adrenal medulla, are physiologically important activators of HSL (Fig.
+24.14, ).
+2.
+KIDNEY IN LONG-TERM FASTING
+
+As fasting continues into early starvation and beyond, the kidney plays important roles.
+The renal cortex expresses the enzymes of gluconeogenesis, including glucose 6-phosphatase, and, in late fasting, ~50% of gluconeogenesis occurs here.
+[Note: A portion of this glucose is used by the kidney itself.] The kidney also provides compensation for the acidosis that accompanies the increased production of ketone bodies (organic acids).
+The glutamine released from the muscle’s metabolism of BCAA is taken up by the kidney and acted upon by renal glutaminase and glutamate dehydrogenase (see p.
+256), producing αketoglutarate, which can be used as a substrate for gluconeogenesis, plus ammonia (NH3).
+The NH3 picks up protons from ketone body dissociation and is excreted in the urine as ammonium (NH4+), thereby decreasing the acid load in the body (Fig.
+24.19).
+Therefore, in long-term fasting, there is a switch from nitrogen disposal in the form of urea to disposal in the form of NH4 .
+[Note: As ketone body concentration rises, enterocytes, typically consumers of glutamine, become consumers of ketone bodies.
+This allows more glutamine to be available to the kidney.]
+
+XIII.
+CHAPTER SUMMARY
+
+The flow of intermediates through metabolic pathways is controlled by four regulatory mechanisms: 1) the availability of substrates, 2) allosteric activation and inhibition of enzymes, 3) covalent modification of enzymes, and 4) induction-repression of enzyme synthesis.
+In the absorptive state, the 2-to 4-hour period after ingestion of a meal, these mechanisms insure that available nutrients are captured as glycogen, triacylglycerol (TAG), and protein (Fig.
+24.20).
+From late fasting into starvation, the kidneys play important roles by synthesizing glucose and excreting the protons from ketone body dissociation as ammonium (NH4+).
+Choose the ONE best answer.
+4.1.
+Diabetes is the leading cause of adult blindness and amputation and a major cause of renal failure, nerve damage, heart attacks, and strokes.
+Most cases of diabetes mellitus can be separated into two groups (Fig.
+342).]
+
+When blood glucose is >180 mg/dl, the ability of renal sodium-dependent glucose transporters (SGLT) to reclaim glucose is impaired, and glucose “spills” into urine.
+The loss of glucose is accompanied by the loss of water, resulting in the characteristic polyuria (with dehydration) and polydipsia of diabetes.
+B.
+310), thiazolidinediones (decrease FFA levels and increase peripheral insulin sensitivity), α-glucosidase inhibitors (decrease absorption of dietary carbohydrate), and SGLT inhibitors (decrease renal reabsorption of glucose), or subq insulin therapy may be required to achieve satisfactory plasma glucose levels.
+[Note: Bariatric surgery in morbidly obese individuals with T2D has been shown to result in disease remission in most patients.
+Remission may not be permanent.]
+
+IV.
+CHRONIC EFFECTS AND PREVENTION
+
+As noted previously, available therapies moderate the hyperglycemia of diabetes but fail to completely normalize metabolism.
+Diabetes is the leading cause of adult blindness and amputation and a major cause of renal failure, nerve damage, heart attacks, and stroke.
+Diabetes can be classified into two groups, type 1 (T1D) and type 2 (T2D).
+T1D constitutes ~10% of >29 million cases of diabetes in the United States.
+26.9) and is a risk factor for a number of chronic conditions, including T2D, dyslipidemias, hypertension, CVD, some cancers, gallstones, arthritis, gout, pelvic floor disorders (for example, urinary incontinence), NAFLD, and sleep apnea.
+For example, wheat (lysine deficient but methionine rich) may be combined with kidney beans (methionine poor but lysine rich) to produce a higher biologic value than either of the component proteins (Fig.
+27.20).
+[Note: Animal proteins can also complement the biologic value of plant proteins.]
+
+B.
+Nitrogen balance
+
+Nitrogen balance occurs when the amount of nitrogen consumed equals that of the nitrogen excreted in the urine (primarily as urinary urea nitrogen, or UUN), sweat, and feces.
+Most healthy adults are normally in nitrogen balance.
+[Note: There is, on average, 1 g nitrogen in 6.25 g protein.] 1.
+Positive nitrogen balance: This occurs when nitrogen intake exceeds nitrogen excretion.
+It is observed during situations in which tissue growth occurs, for example, in childhood, pregnancy, or during recovery from an emaciating illness.
+2.
+Negative nitrogen balance: This occurs when nitrogen loss is greater than nitrogen intake.
+It is associated with inadequate dietary protein; lack of an essential amino acid; or during physiologic stresses, such as trauma, burns, illness, or surgery.
+Nitrogen (N) balance (g Nin – g Nout) in a 24-hour period can be determined by the formula, N balance = protein intake in g/6.25 – (UUN + 4 g), where 4 g accounts for urinary loss in forms other than UUN plus loss in skin and feces.
+C.
+Protein requirements
+
+The amount of dietary protein required in the diet varies with its biologic value.
+The greater the proportion of animal protein in the diet, the less protein is required.
+The RDA for protein is computed for proteins of mixed biologic value at 0.8 g/kg of body weight for adults, or ~56 g of protein for a 70-kg individual.
+Protein restriction may be needed in kidney disease, whereas burns require increased protein intake.] 1.
+Consumption of excess protein: There is no physiologic advantage to the consumption of more protein than the RDA.
+Protein consumed in excess of the body’s needs is deaminated, and the resulting carbon skeletons are metabolized to provide energy or acetyl coenzyme A for fatty acid synthesis.
+When excess protein is eliminated from the body as urinary nitrogen, it is often accompanied by increased urinary calcium, thereby increasing the risk of nephrolithiasis (kidney stones) and osteoporosis.
+2.
+The protein-sparing effect of carbohydrates: The dietary protein requirement is influenced by the carbohydrate content of the diet.
+Milk is frequently given because it is rich in phosphate.]
+
+Cachexia, a wasting disorder characterized by loss of appetite and muscle atrophy (with or without increased lipolysis) that cannot be reversed by conventional nutritional support, is seen with a number of chronic diseases, such as cancer and chronic pulmonary and renal disease.
+It is associated with decreased treatment tolerance and response and decreased survival time.
+VIII.
+NUTRITION TOOLS
+
+A set of tools has been developed that gives consumers information about what (and how much) they should eat as well as the nutritional content of the foods they do eat.
+Additional tools allow medical professionals to assess whether or not the nutritional needs of an individual are being met.
+A.
+MyPlate
+
+MyPlate was designed by the U.S.
+Department of Agriculture (USDA) to graphically illustrate its recommendations as to what food groups and how much of each should be consumed daily.
+In MyPlate, the relative amounts of each of five food groups (vegetables, grains, protein, fruit, and dairy) are represented by the relative size of their section on the plate (Fig.
+27.23).
+The number of servings depends on variables that include age and sex.
+[Note: MyPlate replaced MyPyramid in 2011.]
+
+B.
+Nutrition facts label
+
+Most types of packaged goods are required to have a Nutrition Facts label, or “food label” (Fig.
+27.24), that includes the size of a single serving, the Cal it provides, and the number of servings per container.
+In addition, a percent daily value (%DV) is shown for most nutrients listed.
+[Note: The %DV is based on a 2,000-Cal diet for healthy adults.] 1.
+Percent daily value: The %DV compares the amount of a given nutrient in a single serving of a product to the recommended daily intake for that nutrient.
+For example, the %DV for the micronutrients listed, as well as for total carbohydrates and fiber, are based on their recommended minimum daily intake.
+Thus, if the label lists 20% for calcium, one serving provides 20% of the minimum recommended amount of calcium needed each day.
+In contrast, the %DV for saturated fat, cholesterol, and sodium are based on their recommended maximum daily intake, and the %DV reflects what percentage of this maximum a serving provides.
+There is no %DV for protein because the recommended intake depends on body weight (see p.
+367).
+[Note: “Sugars” represents mono-and disaccharides.
+The remainder of the carbohydrate (total carbohydrate – [fiber + sugars]) is the oligo-and polysaccharides.] 2.
+Proposed revisions: In 2014, the USDA proposed the following changes to the Nutrition Facts label for implementation by 2018: Added sugars, vitamin D, and potassium are to be included; vitamins A and C, total fat, and Cal from fat are to be removed; and serving size is to be adjusted to reflect the amounts people are now consuming.
+Additionally, design changes to highlight key parts of the label were proposed (Fig.
+27.25).
+[Note: The proposed addition/removal of certain micronutrients is based on newer data on the risk for underingestion.]
+
+C.
+Nutrition assessment
+
+Nutrition assessment evaluates nutritional status based on clinical information.
+It includes (but is not limited to) dietary history, anthropometric measures, and laboratory data.
+[Note: Assessment findings may result in medical nutrition therapy, which is the treatment of medical conditions through changes in diet (for example, replacement of long-chain TAG with medium-chain TAG in malabsorption disorders) and/or the method of intake (for example, enteral [tube] or parenteral [IV] feeding).] 1.
+Dietary history: This is a record of food intake over a period of time.
+For a food diary, the specific types and exact amounts of food eaten are recorded in “real time” (as soon as possible after eating) for a period of 3–7 days.
+Retrospective approaches include a food frequency questionnaire (for example, what fruits were eaten and how often they were eaten in a typical day, week, or month) and a 24-hour recall of the specific foods and the amounts eaten in the last 24 hours.
+2.
+Anthropometric measures: These are physical measures of the body.
+They include (but are not limited to) weight, height, body mass index (an indicator of obesity, see p.
+Distribution
+
+Liver, kidney, cream, butter, and egg yolk are good sources of preformed vitamin A.
+Yellow, orange, and dark-green vegetables and fruits are good sources of the carotenes (provitamin A).
+G.
+Requirement
+
+The RDA for adults is 900 retinol activity equivalents (RAE) for males and 700 RAE for females.
+In comparison, 1 RAE = 1 µg of retinol, 12 µg of β carotene, or 24 µg of other carotenoids.
+H.
+Clinical indications for vitamin A
+
+Although chemically related, retinoic acid and retinol have distinctly different therapeutic applications.
+Retinol and its carotenoid precursor are used as dietary supplements, whereas various forms of retinoic acid are useful in dermatology (Fig.
+28.21).
+1.
+Deficiency: Vitamin A, administered as retinol or retinyl esters, is used to treat patients who are deficient in the vitamin.
+25-OH-D3 is further hydroxylated at the 1 position by 25-hydroxycholecalciferol 1 hydroxylase found primarily in the kidney, resulting in the formation of 1,25-diOH-D3 (calcitriol).
+[Note: Both hydroxylases are cytochrome P450 proteins (see p.
+149).] 2.
+Hydroxylation regulation: Calcitriol is the most potent vitamin D metabolite.
+Its formation is tightly regulated by the level of serum phosphate (PO43−) and calcium ions (Ca2+) as shown in Figure 28.24.
+It performs this function by 1) increasing uptake of Ca2+ by the intestine, 2) minimizing loss of Ca2+ by the kidney by increasing reabsorption, and 3) stimulating resorption (demineralization) of bone when blood Ca2+ is low (see Fig.
+28.23).
+1.
+Effect on the intestine: Calcitriol stimulates intestinal absorption of Ca2+ by first entering the intestinal cell and binding to a cytosolic receptor.
+The 1,25-diOH-D3–receptor complex then moves to the nucleus where it selectively interacts with response elements on the DNA.
+As a result, Ca2+ uptake is enhanced by increased expression of the calcium-binding protein calbindin.
+[Note: PTH and calcitriol also work together to prevent renal loss of Ca2+.]
+
+D.
+Renal osteodystrophy: Chronic kidney disease causes decreased ability to form active vitamin D as well as increased retention of PO43− , resulting in hyperphosphatemia and hypocalcemia.
+Chronic kidney disease results in overproduction of 1,25dihydroxycholecalciferol (calcitriol).
+C.
+25-Hydroxycholecalciferol (calcidiol) is the active form of the vitamin.
+D.
+It is required in the diet of individuals with limited exposure to sunlight.
+E.
+Its actions are mediated through binding to G protein–coupled receptors.
+F.
+Chronic kidney disease decreases production of calcitriol (1,25-dihydroxycholecalciferol), the active form of the vitamin.
+This may cause constipation and kidney stones.
+Hypocalcemia (low serum Ca2+) can result from a deficiency of PTH or vitamin D.
+369), overuse of aluminum-containing antacids (aluminum chelates Pi), and increased urinary loss in response to increased production of PTH (see below).
+Calcitriol, produced by the kidneys, increases serum Ca2+ and Pi by increasing bone resorption and intestinal absorption and renal reabsorption of Ca2+ and Pi (Fig.
+29.2).
+PTH (from the parathyroid glands) increases serum Ca2+ by increasing bone resorption, increasing renal reabsorption of Ca2+ , and activating the renal 1-hydroxylase that produces calcitriol from calcidiol (see p.
+390) (Fig.
+29.3).
+In contrast to calcitriol, PTH decreases Pi reabsorption in the kidneys, lowering serum Pi.
+[Note: High serum Pi increases PTH and decreases calcitriol.] A third hormone, calcitonin (from the C cells of the thyroid gland), responds to elevated serum Ca2+ levels by promoting bone mineralization and increasing renal excretion of Ca2+ (and Pi).
+B.
+[Note: Na+ is required for the intestinal absorption (and renal reabsorption) of glucose and galactose (see p.
+87) and free amino acids (see p.
+249) by Na+-linked transporters.
+Cl− is used to form hydrochloric acid required for digestion (see p.
+248).] In the United States, the average daily consumption of NaCl is 1.5–3 times the adequate intake (AI) of 3.8 mg/day (UL = 5.8 g/day).
+Dietary deficiency is rare.
+a.
+Chronic hypertension can damage the heart, kidneys, and blood vessels.
+Modest reductions in Na+ intake have been shown to result in modest reductions in BP.
+[Note: Some populations (for example, African Americans) are “salt sensitive” and have larger responses to Na+.] b.
+Consequently, urinary and serum free (unbound) Cu are low, as is the concentration of ceruloplasmin, which carries over 90% of the Cu in the circulation (Fig.
+29.6).
+Cu accumulates in the liver; leaks into the blood; and is deposited in the brain, eyes, kidneys, and skin.
+In contrast to Menkes syndrome, urinary and serum free Cu are high (see Fig.
+29.6).
+Increased calcium reabsorption in the kidney
+
+C.
+Increased serum calcitriol
+
+D.
+Increased serum phosphate Correct answer = D.
+It also increases the renal reabsorption of calcium, because PTH activates the renal hydroxylase that converts calcidiol to calcitriol.
+PTH also increases the renal excretion of phosphate.
+Laboratory tests were remarkable for elevated liver function tests (serum aspartate and alanine aminotransferases) and elevated urinary calcium and phosphate.
+Some copper leaks into the blood and is deposited in the brain, eyes, kidney, and skin.
+This results in liver and kidney damage, neurologic effects, and corneal changes caused by the excess copper.
+Administration of the metal chelator penicillamine is the treatment.
+Nephrotic syndrome is a kidney disease characterized by protein loss in the urine (≥3 g/day) that is accompanied by edema.
+The loss of protein results in a hypercoagulable state.
+Excretion of which of the following proteins would explain the thrombophilia seen in the syndrome?
+A.
+Antithrombin III
+
+B.
+FV
+
+C.
+FVIII
+
+D.
+Prothrombin Correct answer = A.
+Antithrombin III (ATIII) inhibits the action of thrombin (FIIa), a Gla-containing protein of clotting that activates the extrinsic, intrinsic, and common pathways.
+Excretion of ATIII in nephrotic syndrome allows the actions of FIIa to continue, resulting in a hypercoagulable state.
+The other choices are proteins required for clotting.
+Their excretion in the urine would decrease clotting.
+5.12.
+Blocking the action of which of the following proteins would be a rational therapy for hemophilia B?
+A.
+FIX
+
+B.
+FXIII
+
+C.
+Protein C
+
+D.
+Tissue factor pathway inhibitor
+
+Correct answer = D.
+Hemophilia B is a coagulopathy caused by decreased thrombin production by the common pathway as a result of a deficiency in FIX of the intrinsic pathway.
+Because the extrinsic pathway also can result in thrombin production, blocking the inhibitor of this pathway (tissue factor pathway inhibitor) should, in principle, increase thrombin production.
+5.13.
+The parents of a newborn baby girl refuse to allow the baby to be given the injection of vitamin K that is recommended shortly after birth to prevent vitamin K deficiency bleeding, which is caused by the low levels of the vitamin in newborns.
+The activity of which one of the following protein factors involved in clotting would be decreased with vitamin K deficiency?
+A.
+FV
+
+B.
+FVII
+
+C.
+FXI
+
+D.
+FXII
+
+E.
+FXIII
+
+Correct answer = B.
+FVII is a γ-carboxyglutamate (Gla)-containing protein of clotting.
+The creation of Gla residues by γ-glutamyl carboxylase requires vitamin K as a coenzyme.
+FII, FIX, and FX, as well as proteins C and S that limit clotting, also contain Gla residues.
+The other choices do not contain Gla residues.
+5.14.
+Thrombin, produced in the common pathway of clotting, has both procoagulant and anticoagulant activities.
+Which one of the following is an anticoagulant activity of thrombin?
+A.
+Activating FXIII
+
+B.
+Binding to thrombomodulin
+
+C.
+Increasing nitric oxide production
+
+D.
+Inhibiting FV and FVIII
+
+E.
+His kidneys are enlarged and symmetrical.
+Pertinent Test Results:
+
+H = High; L = Low.
+JS is sent to the regional children’s hospital for further evaluation.
+Ultrasound studies confirm hepatomegaly and renomegaly and show no evidence of tumors.
+Enzyme assay using liver homogenate treated with detergent reveals <10% of the normal activity of glucose 6-phosphatase, an enzyme of the endoplasmic reticular (ER) membrane in the liver and the kidneys.
+Diagnosis: JS has glucose 6-phosphatase deficiency (glycogen storage disease [GSD] type Ia, von Gierke disease).
+Kidney glomerular function is impaired and can result in kidney failure.
+Patients are at increased risk for developing gout, but this rarely occurs before puberty.
+the decrease in the insulin/glucagon ratio upregulates glucose transporters in the liver and kidneys, resulting in increased uptake of blood glucose.
+RQ2.
+Microscopic examination of her urine revealed a urinary tract infection (UTI).
+Diagnosis: MW is in diabetic ketoacidosis (DKA) that was precipitated by a UTI.
+What response is likely occurring in the kidney?
+Hint: In addition to conversion to urea, how is toxic ammonia removed from the body?
+TQ6.
+What would be true about the levels of ketone bodies and glucose during periods of physiologic stress in individuals with impaired FA oxidation?
+The glucose transporters in the liver and kidneys are insulin insensitive.
+RQ2.Answer = C.
+With the rise in glucose 6-phosphate, glycogen synthesis is activated, and glycogen stores are increased in both the liver and the kidneys.
+The increased availability of glucose 6-phosphate also drives glycolysis.
+The increase in glycolysis provides substrates for lipogenesis, thereby increasing synthesis of FA and triacylglycerols (TAG).
+In response to physiologic stress (for example, a urinary tract infection), secretion of counterregulatory hormones (such as the catecholamines) results in a rise in blood glucose.
+Glucose is a reducing sugar.
+TQ2.The blood glucose level has exceeded the capacity of the kidney to reabsorb glucose (via a sodium-dependent glucose transporter [SGLT]).
+The high concentration of glucose in the urine osmotically draws water from the body.
+This causes increased urination (polyuria) with loss of water that results in dehydration.
+TQ3.The NADH generated in FA β-oxidation inhibits the tricarboxylic acid (TCA) cycle at the three NADH-producing dehydrogenase steps.
+[Note: Urea in the urine is reported as urinary urea nitrogen.] TQ5.The Kussmaul respiration seen in MW is a respiratory response to the metabolic acidosis.
+Hyperventilation blows off CO2 and water, reducing the concentration of protons (H+) and bicarbonate (HCO3−) as reflected in the following equation: The renal response includes, in part, the excretion of H+ as ammonium (NH4+).
+The kidneys take up and catabolize the Gln, generating NH3 in the process.
+The NH3 is converted to NH4+ by secreted H+ and is excreted (see figure at middle right).
+[Note: When ketone bodies are plentiful, enterocytes shift to using them as a fuel instead of
+
+Gln.
+This increases the amount of Gln going to the kidney.] TQ6.Because FA β-oxidation supplies the acetyl CoA substrate for ketogenesis, impaired β-oxidation decreases the ability to make ketone bodies.
+Ketone bodies are an alternate to the use of glucose, and, thus, dependence on glucose increases.
+Because FA β-oxidation supplies the NADH and the nucleoside triphosphates needed for gluconeogenesis, glucose production decreases.
+The result is a hypoketotic hypoglycemia.
+Recall that this was seen with medium-chain acyl CoA dehydrogenase (MCAD) deficiency.
+Case 4: Answers to Review Questions
+
+RQ1.Answer = D.
+The rise in reduced nicotinamide adenine dinucleotide (NADH) in the mitochondria decreases the tricarboxylic acid (TCA) cycle, fatty acid (FA) oxidation, and gluconeogenesis.
+NADH inhibits the isocitrate dehydrogenase reaction, the key regulated step of the TCA cycle, and the αketoglutarate dehydrogenase reaction (see figure at bottom right).
+It also favors the reduction of oxaloacetate (OAA) to malate (not malate to OAA), decreasing the availability of OAA for condensation with acetyl coenzyme A (CoA) in the TCA cycle and for gluconeogenesis.
+FA oxidation requires the oxidized form of nicotinamide adenine dinucleotide (NAD+) for the 3-hydroxyacyl CoA dehydrogenase step and, thus, is inhibited by the rise in NADH.
+The decrease in FA oxidation decreases the production of ATP and acetyl CoA (the allosteric activator of pyruvate carboxylase) needed for gluconeogenesis.
+Lactate decreases the renal excretion of uric acid, thereby causing hyperuricemia, a necessary step in an acute gouty attack.
+[Note: The shift from pyruvate to lactate decreases the availability of pyruvate, a substrate for gluconeogenesis.
+Diagnosis: BE has a pheochromocytoma, a rare catecholamine-secreting tumor of the adrenal medulla.
+Treatment: Imaging studies of the abdomen were done to locate the tumor.
+Surgical resection of the tumor was performed.
+The tumor was found to be nonmalignant.
+Focused History: JF began treatment ~4 days ago with a sulfonamide antibiotic and a urinary analgesic for a urinary tract infection.
+He had been told that his urine would change color (become reddish) with the analgesic, but he reports that it has gotten darker (more brownish) over the last 2 days.
+Why is urinary urobilinogen increased relative to normal in hemolytic jaundice and absent in obstructive jaundice?
+Prognosis: Gout increases the risk of developing renal stones.
+It is also released from the adrenal medulla and, along with epinephrine, functions as a counterregulatory hormone that results in mobilization of stored fuels (for example, glucose and triacylglycerols).
+CB is sent to the intestine where it is converted to urobilinogen, some of which is reabsorbed, enters the portal blood, and travels to the kidney.
+Because the source of urinary urobilinogen is intestinal urobilinogen, urinary urobilinogen will be low in obstructive jaundice because intestinal urobilinogen will be low as a result of the obstruction of the common bile duct (see Figure D).
+Case 7: Joint Pain with Gout
+
+Answer = F.
+Salvage of the purine bases hypoxanthine and guanine to the purine nucleotides inosine monophosphate (IMP) and guanosine monophosphate (GMP) by hypoxanthine-guanine phosphoribosyltransferase (HGPRT) requires 5-phosphoribosyl-1-pyrophosphate (PRPP) as the source of the ribose 1phosphate.
+Salvage decreases the amount of substrate available for degradation to uric acid.
+Therefore, a deficiency in salvage results in hyperuricemia (see figure at right).
+Noncompetitive inhibitors such as oxypurinol have no effect on the Michaelis constant (Km) but decrease the apparent maximal velocity (Vmax).
+Colchicine is an anti-inflammatory drug.
+It has no effect on the enzymes of purine synthesis or degradation.
+Glutamine (not glutamate) is a nitrogen source for purine ring synthesis.
+In purine nucleotide synthesis, the purine ring system is constructed on the ribose 5-phosphate provided by PRPP.
+Allopurinol and its metabolite, oxypurinol, inhibit xanthine oxidase of purine degradation.
+The amidotransferase is the regulated enzyme of purine synthesis.
+Its activity is decreased by purine nucleotides and increased by PRPP.
+Answer = B.
+Methotrexate inhibits dihydrofolate reductase, decreasing the availability of N5,N10-methylene tetrahydrofolate needed for synthesis of deoxythymidine monophosphate (dTMP) from deoxyuridine monophosphate (dUMP) by thymidylate synthase (see figure at right).
+Carbamoyl phosphate synthetase (CPS) II is the regulated enzymic activity of pyrimidine biosynthesis in humans.
+CPS I is an enzyme of the urea cycle.
+Orotic aciduria is a rare pathology of pyrimidine synthesis caused by a deficiency in one or both enzymic activities of bifunctional uridine monophosphate synthase.
+Pyrimidine nucleotide synthesis, like purine synthesis and salvage, requires PRPP.
+Increased activity of PRPP synthetase results in increased synthesis of PRPP.
+This results in an increase in purine nucleotide synthesis beyond need.
+The excess purine nucleotides get degraded to uric acid, thereby causing hyperuricemia.
+Case 8: No Bowel Movement with Cystic Fibrosis
+
+Answer = A.
+The clinical manifestations of cystic fibrosis (CF) are the consequence of chloride retention with increased water absorption that causes mucus on an epithelial surface to be excessively thick and sticky.
+Deficiency of ornithine transcarbamoylase (OTC), the only X-linked enzyme of the urea cycle, would result in low levels of Arg and citrulline and elevated levels of urinary orotic acid.
+[Note: The orotic acid is elevated because the carbamoyl phosphate (CP) substrate of OTC is being used in the cytosol as a substrate for pyrimidine synthesis.]
+
+Arg supplementation is helpful because the Arg will be hydrolyzed to urea + ornithine by arginase.
+The ornithine will be combined with CP to form citrulline (see figure above).
+With ASL (and ASS) deficiency, citrulline accumulates and is excreted, thereby carrying waste nitrogen out of the body.
+Answer = D.

@@ -1,0 +1,543 @@
+galactose, and mannose have the same formula (C6H12O6) but differ in the arrangement of groups around one or two carbon atoms.
+chemical properties of the sugars.
+But they are recognized by enzymes and other proteins and therefore can have major 5CH2OH has a number.
+biological effects.
+˜ AND ° LINKS The hydroxyl group on the carbon that carries the aldehyde or ketone can rapidly change from one position to the other.
+These two positions are called ˜ and °.
+As soon as one sugar is linked to another, the ˜ or ° form is frozen.
+OH O OH O ° hydroxyl ˜ hydroxyl CH2OH NH2 H O OH OH HO glucosamine CH2OH O OH OH HO CH3 O NH C H N-acetylglucosamine C O OH OH OH HO OH glucuronic acid O CH2OH HO O OH OH CH2OH OH HOCH2 HO CH2OH HO O OH OH OH CH2OH OH HOCH2 HO H O + sucrose ˜glucose °fructoseDISACCHARIDES The carbon that carries the aldehyde or the ketone can react with any hydroxyl group on a second sugar molecule to form a disaccharide.
+The linkage is called a glycosidic bond.
+Three common disaccharides are maltose (glucose + glucose) lactose (galactose + glucose) sucrose (glucose + fructose) The reaction forming sucrose is shown here.
+Hybridoma cells are widely employed to produce unlimited quantities of uniform monoclonal antibodies, which are used to detect and purify cell proteins, as well as to diagnose and treat diseases.
+The challenge of isolating a single type of protein from the thousands of other proteins present in a cell is a formidable one, but must be overcome in order to study protein function in vitro.
+As we shall see later in this chapter, recombinant DNA technology can enormously simplify this task by “tricking” cells into producing large quantities of a given protein, thereby making its purification much easier.
+Whether the source of the protein is an engineered cell or a natural tissue, a purification procedure usually starts with subcellular fractionation to reduce the complexity of the material, and is then followed by purification steps of increasing specificity.
+To purify a protein, it must first be extracted from inside the cell.
+Cells can be broken up in various ways: they can be subjected to osmotic shock or ultrasonic vibration, forced through a small orifice, or ground up in a blender.
+coli cells, the AraJ gene controls some aspects of arabinose sugar metabolism: its expression requires two transcription regulators, one activated by arabinose and the other activated by the small molecule cAMP (Figure 8–84E).
+KA[A]fraction of A bound = fraction of R not bound =
+
+P(A,R) = .
+= concentration of R concentration of R concentration of A concentration of A
+
+Figure 8–83 Combinatorial control of gene expression.
+There are many ways in which gene expression can be controlled by two transcription regulators.
+To define precisely the relationship between the two inputs and the gene expression output, a regulatory circuit is often described as a specific type of logic gate, a term borrowed from electronic circuit design.
+A simple example is the OR logic gate (not shown here), in which a gene is controlled by two transcription activators, and one or the other can activate gene expression.
+(A) In a system with an activator A and repressor R, if transcription is turned on only when A is bound and R is not, then the result is an AND NOT logic gate.
+We saw an example of this logic in Chapter 7 (Figure 7–15).
+(B) An AND gate results when two transcription activators, A1 and A2, are both required to turn on a gene.
+Figure 8–84 How the quantitative output of a gene depends on both its combinatorial logic and the affinities of transcription regulators.
+(A) In a combinatorial gene regulatory system like that illustrated in Figure 8–83A, the fraction of promoters bound by activator A and not bound by repressor R are each determined as shown here.
+The product of these probabilities provides the probability, P(A, R), that a gene promoter is active.
+(B–E) In these four panels, red indicates high gene expression and blue indicates low gene expression.
+(B) and (C) depict gene expression from the system described in panel (A).
+The two panels demonstrate how the system behaves when the relative concentration of A1 concentration of A2 arabinose (mM) S.
+Kaplan et al., Mol.
+Cell 29:786–792, 2008.) 0.02 1.3 43 affinities of the two transcription regulators change as indicated above each panel.
+(D) Gene expression in a case where the gene turns on only at high levels of both activating inputs (A1 and A2), as shown in Figure 8–83B.
+(E) Experimental data showing measured expression of a gene in E.
+coli that is combinatorially regulated by two inputs: arabinose and cAMP.
+Note the close resemblance to panel (D).
+(E, adapted from rate of protein synthesis rate of protein synthesis
+
+Imagine that a sudden input signal immediately activates a transcription activator A and that the same input signal induces the much slower synthesis of a transcription repressor protein R that acts on the same gene X.
+If A and R control gene expression by an AND NOT logic function like that described above, our intuition tells us that this system should be able to generate a pulse of transcription: when A is activated (and R is absent), the transcription of gene X will begin and cause an increase in the concentration of protein X, but then transcription will shut off when the concentration of R increases to a sufficiently high value.
+Arrangements of this type are common in the cell.
+In E.
+coli, for example, galactose metabolic genes are positively regulated by the catabolite activator protein (CAP), which is activated at high levels of cAMP.
+The same genes are repressed by the GalS repressor protein, which is encoded by a gene whose transcription is likewise activated by CAP.
+Thus, an increase in input (cAMP) activates A (CAP), and transcription of the galactose genes begins.
+But activation of A also causes a subsequent buildup of R (GalS), which causes the same genes to be repressed after a delay.
+This results in an incoherent feed-forward motif (Figure 8–85A).
+The response of the incoherent feed-forward motif will vary, depending on the parameters of the system.
+Suppose, for example, that the transcription activator protein A binds more weakly to the gene regulatory region than does the transcription repressor protein R (KA < KR).
+In this case, there will be a transient burst of protein synthesized by the affected gene (gene X) in response to a sudden activating input (Figure 8–85B).
+In contrast, the output will be more sustained if KA is much larger than KR, because the repression will be too weak to overcome the gene activation (Figure 8–85C).
+Other properties of this network, such as the dependence of the amplitude of the pulse on the various rate constants in the system, can be explored with the same computational tools.
+Thus, our intuitive guess about how this system would behave was only partially correct; even the simplest of networks depends on precise interaction strengths, demonstrating yet again why mathematics is needed to complement cartoon drawings.
+In the bacterium E.
+coli, the sugar arabinose is only consumed when the preferred sugar, glucose, is scarce.
+The strategy that cells use to assess the presence of arabinose and absence of glucose involves a feed-forward arrangement that is different from the one just described.
+In this case, depletion of glucose causes an increase of cAMP, which is sensed by the CAP transcription activator protein, as described previously.
+In this case, however, CAP also induces the synthesis of a second transcription activator, AraC.
+Both activator proteins are necessary to activate arabinose metabolic genes (the AND logic function in Figure 8–83B).
+Figure 8–85 How an incoherent feed-forward motif can generate a brief pulse of gene activation in response to a sustained input.
+(A) Diagram of an incoherent feed-forward motif in which the transcription activator A and the repressor R control the expression of gene X using the AND NOT logic of Figure 8–83A.
+(B) When KA « KR, this motif generates a pulse of protein X expression, such that the output goes back down even if the input remains high.
+(C) When KA » KR, the same motif responds to a sustained input by generating a sustained output.
+This arrangement, known as a coherent feed-forward motif, has the interesting characteristics illustrated in Figure 8–86.
+Imagine that two activators, A1 and A2, are both required to initiate transcription of a gene.
+The input to the network activates A1 directly, but only activates A2 through this A1 activation.
+Thus, for a protein to be synthesized from this gene, long-term inputs are required that allow both A1 and A2 to be produced in active form.
+Brief input pulses are either ignored or produce small outputs.
+The requirement for a long input is important if assurances about a signal are needed before a costly cellular program is triggered.
+For example, glucose is the sugar on which E.
+coli cells grow best.
+Before cells trigger arabinose metabolism in the example above, it might be beneficial to be sure that glucose has been depleted (a sustained CAP pulse), rather than inducing the arabinose program during a transient glucose fluctuation.
+The Same Network Can Behave Differently in Different Cells Due to Stochastic Effects
+
+Up to this point, we have assumed that all cells in a population produce identical behaviors if they contain the same network.
+It is important, however, to account for the fact that cells often show considerable individuality in their responses.
+Consider a situation in which a single mother cell divides into two daughter cells of equal volume.
+If the mother cell has only one molecule of a given protein, then only one daughter will inherit it.
+The daughters, though genetically identical, are already different.
+This variability is most pronounced for molecules that are present in small numbers.
+Nevertheless, even when there are many copies of a particular protein (or RNA), it is very unlikely that both daughter cells will end up with exactly the same number of molecules.
+This is just one illustration of a universal feature of cells: their behaviors are often stochastic, meaning that they display variability in their protein content and therefore exhibit variations in phenotypes.
+In addition to the asymmetric partitioning of molecules following cell division, variability can originate from many chemical reactions.
+Imagine, for example, that our mother cell contains a simple gene regulatory circuit with a positive feedback loop like that shown in Figure 8–80B.
+Numerous proteins are known to be capable of responding to such mechanical forces, and a large subset of those proteins has been identified as possible mechanosensitive channels, but very few of the candidate proteins have been shown directly to be mechanically activated ion channels.
+Additional difficulties arise because the gating mechanisms of many mechanosensitive channel types require the channels to be embedded in complex architectures that require attachment to the extracellular matrix or to the cytoskeleton and are difficult to reconstitute in the test tube.
+The study of mechanosensitive receptors is a field of active investigation.
+A well-studied class of mechanosensitive channels is found in the bacterial plasma membrane.
+These channels open in response to mechanical stretching of the lipid bilayer in which they are embedded.
+When a bacterium experiences a low-ionic-strength external environment (hypotonic conditions), such as
+
+Figure 11–25 K+ specificity of the selectivity filter in a K+ channel.
+The drawings show K+ and Na+ ions (A) in the vestibule and (B) in the selectivity filter of the pore, viewed in cross section.
+In the vestibule, the ions are hydrated.
+In the selectivity filter, they have lost their water, and the carbonyl oxygens are placed to accommodate a dehydrated K+ ion.
+The dehydration of the K+ ion requires energy, which is precisely balanced by the energy regained by the interaction of the ion with all of the carbonyl oxygens that serve as surrogate water molecules.
+Because the Na+ ion is too small to interact with the oxygens, it can enter the selectivity filter only at a great energetic expense.
+The filter therefore selects K+ ions with high specificity.
+(A, adapted from Y.
+Zhou et al., Nature 414:43–48, 2001.
+With permission from Macmillan Publishers Ltd.)
+
+Figure 11–26 a model for the gating of a bacterial K+ channel.
+The channel is viewed in cross section.
+Perozo et al., Science 285:73–78, 1999.) (A) CLOSED (B) OPEN Figure 11–27 The structure of mechanosensitive channels.
+The crystal structures of MscS in its (A) closed and (B) open conformation are shown.
+The side views (lower panels) show the entire protein, including the large intracellular domain.
+The face views (upper panels) show the transmembrane domains only.
+The open structure occupies more area in the lipid bilayer and is energetically favored when a membrane is stretched.
+This may explain why the MscS channel opens as pressure builds up inside the cell.
+(PDB codes: 2OAU, 2VV5.) rainwater, the cell swells as water seeps in due to an increase in the osmotic pressure.
+If the pressure rises to dangerous levels, the cell opens mechanosensitive channels that allow small molecules to leak out.
+Bacteria that are experimentally placed in fresh water can rapidly lose more than 95% of their small molecules in this manner, including amino acids, sugars, and potassium ions.
+However, they keep their macromolecules safely inside and thus can recover quickly after environmental conditions return to normal.
+Mechanical gating has been demonstrated using biophysical techniques in which force is exerted on pure lipid bilayers containing the bacterial mechanosensitive channels; for example, by applying suction with a micropipette.
+Such measurements demonstrate that the cell has several different channels that open at different levels of pressure.
+The mechanosensitive channel of small conductance, called the MscS channel, opens at low and moderate pressures (Figure 11–27).
+It is composed of seven identical subunits, which in the open state form a pore about 1.3 nm in diameter—just big enough to pass ions and small molecules.
+Large cytoplasmic domains limit the size of molecules that can reach the pore.
+The mechanosensitive channel of large conductance, called the MscL channel, opens to over 3 nm in diameter when the pressure gets so high that the cell might burst.
+Arnadóttir J & Chalfie M (2010) Eukaryotic mechanosensitive channels.
+Annu.
+Rev.
+Biophys.
+39, 111–137.
+Bezanilla F (2008) How membrane proteins sense voltage.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+9, 323–332.
+Catterall WA (2010) Ion channel voltage sensors: structure, function, and pathophysiology.
+During the most common form of protein glycosylation in the ER, a preformed precursor oligosaccharide (composed of N-acetylglucosamine, mannose, and glucose, and containing a total of 14 sugars) is transferred en bloc to proteins.
+Because this oligosaccharide is transferred to the side-chain NH2 group of an asparagine in the protein, it is said to be N-linked or asparagine-linked (Figure 12–47A).
+The transfer is catalyzed by a membrane-bound enzyme complex, an protein with N-glycosylation site
+
+Figure 12–47 N-linked protein glycosylation in the rough ER.
+(a) almost as soon as a polypeptide chain enters the er lumen, it is glycosylated on target asparagine amino acids.
+The precursor oligosaccharide (shown in color) is attached only to asparagines in the sequences asnX-ser and asn-X-Thr (where X is any amino acid except proline).
+These sequences occur much less frequently in glycoproteins than in nonglycosylated cytosolic proteins.
+evidently there has been selective pressure against these sequences during protein evolution, presumably because glycosylation at too many sites would interfere with protein folding.
+The five sugars in the gray box form the core region of this oligosaccharide.
+for many glycoproteins, only the core sugars survive the extensive oligosaccharide trimming that takes place in the Golgi apparatus.
+(B) The precursor oligosaccharide is transferred from a dolichol lipid anchor to the asparagine as an intact unit in a reaction catalyzed by a transmembrane oligosaccharyl transferase enzyme.
+one copy of this enzyme is associated with each protein translocator in the er membrane.
+(The translocator is not shown.) oligosaccharyl transferase contains 13 transmembrane α helices and a large er lumenal domain that contains its substrate-binding sites.
+The asparagine binds a tunnel that penetrates the enzyme interior.
+There, the amino group of the asparagine is twisted out of the plane that stabilizes the otherwise poorly reactive amide bond, activating it for reaction with the dolichol–oligosaccharide.
+The structure shown is of a prokaryotic homolog that closely resembles the catalytic subunit of the eukaryotic oligosaccharyl transferase.
+(pDB code: 3rCe.) oligosaccharyl transferase, which has its active site exposed on the lumenal side of the ER membrane; this explains why cytosolic proteins are not glycosylated in this way.
+A special lipid molecule called dolichol anchors the precursor oligosaccharide in the ER membrane.
+The precursor oligosaccharide is transferred to the target asparagine in a single enzymatic step immediately after that amino acid has reached the ER lumen during protein translocation.
+The precursor oligosaccharide is linked to the dolichol lipid by a high-energy pyrophosphate bond, which provides the activation energy that drives the glycosylation reaction (Figure 12–47B).
+One copy of oligosaccharyl transferase is associated with each protein translocator, allowing it to scan and glycosylate the incoming polypeptide chains efficiently.
+The precursor oligosaccharide is built up sugar by sugar on the membrane-bound dolichol lipid and is then transferred to a protein.
+The sugars are first activated in the cytosol by the formation of nucleotide (UDP or GDP)-sugar intermediates, which then donate their sugar (directly or indirectly) to the lipid in an orderly sequence.
+Part way through this process, the lipid-linked oligosaccharide is flipped, with the help of a transporter, from the cytosolic to the lumenal side of the ER membrane (Figure 12–48).
+All of the diversity of the N-linked oligosaccharide structures on mature glycoproteins results from the later modification of the original precursor oligosaccharide.
+While still in the ER, three glucoses (see Figure 12–47) and one mannose are quickly removed from the oligosaccharides of most glycoproteins.
+We shall return to the importance of glucose trimming shortly.
+This oligosaccharide “trimming,” or “processing,” continues in the Golgi apparatus, as we discuss in Chapter 13.
+The N-linked oligosaccharides are by far the most common oligosaccharides, being found on 90% of all glycoproteins.
+Less frequently, oligosaccharides are linked to the hydroxyl group on the side chain of a serine, threonine, or hydroxy-lysine amino acid.
+A first sugar of these O-linked oligosaccharides is added in the ER and the oligosaccharide is then further extended in the Golgi apparatus (see Figure 13–32).
+lipid bilayer of ER membrane
+
+Figure 12–48 Synthesis of the lipid-linked precursor oligosaccharide in the rough ER membrane.
+The oligosaccharide is assembled sugar by sugar onto the carrier lipid dolichol (a polyisoprenoid; see panel 2–5, pp.
+98–99).
+Dolichol is long and very hydrophobic: its 22 five-carbon units can span the thickness of a lipid bilayer more than three times, so that the attached oligosaccharide is firmly anchored in the membrane.
+The first sugar is linked to dolichol by a pyrophosphate bridge.
+This high-energy bond activates the oligosaccharide for its eventual transfer from the lipid to an asparagine side chain of a growing polypeptide on the lumenal side of the rough er.
+as indicated, the synthesis of the oligosaccharide starts on the cytosolic side of the er membrane and continues on the lumenal face after the (man)5(Glcnac)2 lipid intermediate is flipped across the bilayer by a transporter (which is not shown).
+all the subsequent glycosyl transfer reactions on the lumenal side of the er involve transfers from dolichol-p-glucose and dolichol-pmannose; these activated, lipid-linked monosaccharides are synthesized from dolichol phosphate and UDp-glucose or GDp-mannose (as appropriate) on the cytosolic side of the er and are then flipped across the er membrane.
+Glcnac = N-acetylglucosamine; man = mannose; Glc = glucose.
+oligosaccharides are Used as Tags to mark the state of protein folding
+
+It has long been debated why glycosylation is such a common modification of proteins that enter the ER.
+One particularly puzzling observation has been that some proteins require N-linked glycosylation for proper folding in the ER, yet the precise location of the oligosaccharides attached to the protein’s surface does not seem to matter.
+A clue to the role of glycosylation in protein folding came from studies of two ER chaperone proteins, which are called calnexin and calreticulin because they require Ca2+ for their activities.
+These chaperones are carbohydrate-binding proteins, or lectins, which bind to oligosaccharides on incompletely folded proteins and retain them in the ER.
+Like other chaperones, they prevent incompletely folded proteins from irreversibly aggregating.
+Both calnexin and calreticulin also promote the association of incompletely folded proteins with another ER chaperone, which binds to cysteines that have not yet formed disulfide bonds.
+Calnexin and calreticulin recognize N-linked oligosaccharides that contain a single terminal glucose, and they therefore bind proteins only after two of the three glucoses on the precursor oligosaccharide have been removed during glucose trimming by ER glucosidases.
+When the third glucose has been removed, the glycoprotein dissociates from its chaperone and can leave the ER.
+How, then, do calnexin and calreticulin distinguish properly folded from incompletely folded proteins?
+The answer lies in yet another ER enzyme, a glucosyl transferase that keeps adding a glucose to those oligosaccharides that have lost their last glucose.
+It adds the glucose, however, only to oligosaccharides that are attached to unfolded proteins.
+Thus, an unfolded protein undergoes continuous cycles of glucose trimming (by glucosidase) and glucose addition (by glucosyl transferase), maintaining an affinity for calnexin and calreticulin until it has achieved its fully folded state (Figure 12–49).
+improperly folded proteins are exported from the er and Degraded in the Cytosol
+
+Despite all the help from chaperones, many protein molecules (more than 80% for some proteins) translocated into the ER fail to achieve their properly folded or oligomeric state.
+Such proteins are exported from the ER back into the cytosol, where they are degraded in proteasomes (discussed in Chapter 6).
+In many ways, the mechanism of retrotranslocation is similar to other post-translational
+
+Figure 12–49 The role of N-linked glycosylation in ER protein folding.
+The er-membrane-bound chaperone protein calnexin binds to incompletely folded proteins containing one terminal glucose on N-linked oligosaccharides, trapping the protein in the er.
+removal of the terminal glucose by a glucosidase releases the protein from calnexin.
+a glucosyl transferase is the crucial enzyme that determines whether the protein is folded properly or not: if the protein is still incompletely folded, the enzyme transfers a new glucose from UDp-glucose to the N-linked oligosaccharide, renewing the protein’s affinity for calnexin and retaining it in the er.
+The cycle repeats until the protein has folded completely.
+Calreticulin functions similarly, except that it is a soluble er resident protein.
+another er chaperone, erp57 (not shown), collaborates with calnexin and calreticulin in retaining an incompletely folded protein in the er.
+erp57 recognizes free sulfhydryl groups, which are a sign of incomplete disulfide bond formation.
+modes of translocation.
+For example, like translocation into mitochondria or chloroplasts, chaperone proteins are necessary to keep the polypeptide chain in an unfolded state prior to and during translocation.
+Similarly, a source of energy is required to provide directionality to the transport and to pull the protein into the cytosol.
+Finally, a translocator is necessary.
+Selecting proteins from the ER for degradation is a challenging process: mis-folded proteins or unassembled protein subunits should be degraded, but folding intermediates of newly made proteins should not.
+Help in making this distinction comes from the N-linked oligosaccharides, which serve as timers that measure how long a protein has spent in the ER.
+The slow trimming of a particular man-nose on the core oligosaccharide tree by an enzyme (a mannosidase) in the ER creates a new oligosaccharide structure that ER-lumenal lectins of the retrotranslocation apparatus recognize.
+Proteins that fold and exit from the ER faster than the mannosidase can remove its target mannose therefore escape degradation.
+it is followed by a glucosamine and three mannoses.
+The terminal mannose links to a phosphoethanolamine that provides the amino group to attach the protein.
+The signal that specifies this modification is contained within the hydrophobic C-terminal sequence and a few amino acids adjacent to it on the lumenal side of the er membrane; if this signal is added to other proteins, they too become modified in this way.
+One such lectin, for example, binds to mannose on two secreted blood-clotting factors (Factor V and Factor VIII), thereby packaging the proteins into transport vesicles in the ER; its role in protein transport was identified because humans who lack it owing to an inherited mutation have lowered serum levels of Factors V and VIII, and they therefore bleed excessively.
+only proteins That are properly folded and assembled can leave the er
+
+To exit from the ER, proteins must be properly folded and, if they are subunits of multiprotein complexes, they need to be completely assembled.
+Those that are misfolded or incompletely assembled transiently remain in the ER, where they are bound to chaperone proteins (discussed in Chapter 6) such as BiP or calnexin.
+The chaperones may cover up the exit signals or somehow anchor the proteins in the ER.
+Such failed proteins are eventually transported back into the cytosol, where they are degraded by proteasomes (discussed in Chapters 6 and 12).
+This quality-control step prevents the onward transport of misfolded or misassembled proteins that could potentially interfere with the functions of normal proteins.
+Such failures are surprisingly common.
+More than 90% of the newly synthesized subunits of the T cell receptor (discussed in Chapter 24) and of the acetylcholine receptor (discussed in Chapter 11), for example, are normally degraded without ever reaching the cell surface where they function.
+Thus, cells must make a large excess of some protein molecules to produce a select few that fold, assemble, and function properly.
+Sometimes, however, there are drawbacks to the stringent quality-control mechanism.
+The removal of mannose and the addition of N-acetylglucosamine, for example, occur in the cis and medial cisternae, while the addition of galactose and sialic acid occurs in the trans cisterna and trans Golgi network.
+Figure 13–29 summarizes the functional compartmentalization of the Golgi apparatus.
+oligosaccharide chains are processed in the golgi apparatus
+
+Whereas the ER lumen is full of soluble lumenal resident proteins and enzymes, the resident proteins in the Golgi apparatus are all membrane bound, as the enzymatic reactions apparently occur entirely on membrane surfaces.
+All of the Golgi glycosidases and glycosyl transferases, for example, are single-pass transmembrane proteins, many of which are organized in multienzyme complexes.
+Figure 13–28 Molecular compartmentalization of the Golgi apparatus.
+a series of electron micrographs shows the golgi apparatus (a) unstained, (b) stained with osmium, which preferentially labels the cisternae of the cis compartment, and (c and d) stained to reveal the location of specific enzymes.
+nucleoside diphosphatase is found in the trans golgi cisternae (c), while acid phosphatase is found in the trans golgi network (d).
+note that usually more than one cisterna is stained.
+The enzymes are therefore thought to be highly enriched rather than precisely localized to a specific cisterna.
+(courtesy of daniel s.
+friend.) 1 µm
+
+Two broad classes of N-linked oligosaccharides, the complex oligosaccharides and the high-mannose oligosaccharides, are attached to mammalian glycoproteins.
+Sometimes, both types are attached (in different places) to the same polypeptide chain.
+Complex oligosaccharides are generated when the original N-linked oligosaccharide added in the ER is trimmed and further sugars are added; by contrast, high-mannose oligosaccharides are trimmed but have no new sugars added to them in the Golgi apparatus (Figure 13–30).
+The sialic acids in the = N-acetylneuraminic acid (sialic acid, or NANA) (C) HIGH-MANNOSE OLIGOSACCHARIDE
+
+Figure 13–30 The two main classes of asparagine-linked (N-linked) oligosaccharides found in mature mammalian glycoproteins.
+(a) both complex oligosaccharides and high-mannose oligosaccharides share a common core region derived from the original n-linked oligosaccharide added in the er (see figure 12–50) and typically containing two n-acetylglucosamines (glcnac) and three mannoses (Man).
+(b) each complex oligosaccharide consists of a core region, together with a terminal region that contains a variable number of copies of a special trisaccharide unit (n-acetylglucosamine–galactose–sialic acid) linked to the core mannoses.
+frequently, the terminal region is truncated and contains only glcnac and galactose (gal) or just glcnac.
+In addition, a fucose may be added, usually to the core glcnac attached to the asparagine (asn).
+Thus, although the steps of processing and subsequent sugar addition are rigidly ordered, complex oligosaccharides can be heterogeneous.
+Moreover, although the complex oligosaccharide shown has three terminal branches, two and four branches are also common, depending on the glycoprotein and the cell in which it is made.
+(c) high-mannose oligosaccharides are not trimmed back all the way to the core region and contain additional mannoses.
+hybrid oligosaccharides with one Man branch and one glcnac and gal branch are also found (not shown).
+The three amino acids indicated in (a) constitute the sequence recognized by the oligosaccharyl transferase enzyme that adds the initial oligosaccharide to the protein.
+ser, serine; Thr, threonine;  x, any amino acid, except proline.
+Figure 13–29 Oligosaccharide processing in Golgi compartments.
+The localization of each processing step shown was determined by a combination of techniques, including biochemical subfractionation of the golgi apparatus membranes and electron microscopy after staining with antibodies specific for some of the processing enzymes.
+Man, mannose; glcnac, n-acetylglucosamine; gal, galactose; nana, n-acetylneuraminic acid (sialic acid).
+KEY: = N-acetylneuraminic acid (sialic acid, or NANA)
+
+Figure 13–31 Oligosaccharide processing in the ER and the Golgi apparatus.
+The processing pathway is highly ordered, so that each step shown depends on the previous one.
+step 1: processing begins in the er with the removal of the glucoses from the oligosaccharide initially transferred to the protein.
+Then a mannosidase in the er membrane removes a specific mannose.
+The remaining steps occur in the golgi stack.
+step 2: golgi mannosidase I removes three more mannoses.
+step 3: n-acetylglucosamine transferase I then adds an n-acetylglucosamine.
+step 4: Mannosidase II then removes two additional mannoses.
+This yields the final core of three mannoses that is present in a complex oligosaccharide.
+at this stage, the bond between the two n-acetylglucosamines in the core becomes resistant to attack by a highly specific endoglycosidase (Endo H).
+since all later structures in the pathway are also endo h-resistant, treatment with this enzyme is widely used to distinguish complex from high-mannose oligosaccharides.
+step 5: finally, as shown in figure 13–30, additional n-acetylglucosamines, galactoses, and sialic acids are added.
+These final steps in the synthesis of a complex oligosaccharide occur in the cisternal compartments of the golgi apparatus: three types of glycosyl transferase enzymes act sequentially, using sugar substrates that have been activated by linkage to the indicated nucleotide; the membranes of the golgi cisternae contain specific carrier proteins that allow each sugar nucleotide to enter in exchange for the nucleoside phosphates that are released after the sugar is attached to the protein on the lumenal face.
+note that, as a biosynthetic organelle, the golgi apparatus differs from the er: all sugars in the golgi are assembled inside the lumen from sugar nucleotide, whereas in the er, the n-linked precursor oligosaccharide is assembled partly in the cytosol and partly in the lumen, and most lumenal reactions use dolichol-linked sugars as their substrates (see figure 12–51).
+Whether a given oligosaccharide remains high-mannose or is processed depends largely on its position in the protein.
+If the oligosaccharide is accessible to the processing enzymes in the Golgi apparatus, it is likely to be converted to a complex form; if it is inaccessible because its sugars are tightly held to the protein’s surface, it is likely to remain in a high-mannose form.
+The processing that generates complex oligosaccharide chains follows the highly ordered pathway shown in Figure 13–31.
+Beyond these commonalities in oligosaccharide processing that are shared among most cells, the products of the carbohydrate modifications carried out in the Golgi apparatus are highly complex and have given rise to a new field of study called glycobiology.
+The human genome, for example, encodes hundreds of different Golgi glycosyl transferases and many glycosidases, which are expressed differently from one cell type to another, resulting in a variety of glycosylated forms of a given protein or lipid in different cell types and at varying stages of differentiation, depending on the spectrum of enzymes expressed by the cell.
+The complexity of modifications is not limited to N-linked oligosaccharides but also occurs on O-linked sugars, as we discuss next.
+proteoglycans are assembled in the golgi apparatus
+
+In addition to the N-linked oligosaccharide alterations made to proteins as they pass through the Golgi cisternae en route from the ER to their final destinations, many proteins are also modified in the Golgi apparatus in other ways.
+Some proteins have sugars added to the hydroxyl groups of selected serines or threonines,
+
+H H NHCOCH3 remainder of H NHCOCH3 oligosaccharide side chain remainder of oligosaccharide side chain or, in some cases—such as collagens—to hydroxylated proline and lysine side chains.
+This O-linked glycosylation (Figure 13–32), like the extension of N-linked oligosaccharide chains, is catalyzed by a series of glycosyl transferase enzymes that use the sugar nucleotides in the lumen of the Golgi apparatus to add sugars to a protein one at a time.
+Usually, N-acetylgalactosamine is added first, followed by a variable number of additional sugars, ranging from just a few to 10 or more.
+The Golgi apparatus confers the heaviest O-linked glycosylation of all on mucins, the glycoproteins in mucus secretions, and on proteoglycan core proteins, which it modifies to produce proteoglycans.
+As discussed in Chapter 19, this process involves the polymerization of one or more glycosaminoglycan chains (long, unbranched polymers composed of repeating disaccharide units; see Figure 19–35) onto serines on a core protein.
+The mannoses on the N-linked oligosaccharides that are added to proteins in the ER are often initially removed, and further sugars are added.
+Moreover, the Golgi apparatus is the site where O-linked glycosylation occurs and where glycosaminoglycan chains are added to core proteins to form proteoglycans.
+Sulfation of the sugars in proteoglycans and of selected tyrosines on proteins also occurs in a late Golgi compartment.
+a Mannose 6-phosphate receptor sorts lysosomal hydrolases in the Trans golgi network
+
+We now consider the pathway that delivers lysosomal hydrolases from the TGN to lysosomes.
+In animal cells they carry a unique marker in the form of mannose 6-phosphate (M6P) groups, which are added exclusively to the N-linked oligosaccharides of these soluble lysosomal enzymes as they pass through the lumen of the cis Golgi network (Figure 13–44).
+Transmembrane M6P receptor proteins, which are present in the TGN, recognize the M6P groups and bind to the lysosomal hydrolases on the lumenal side of the membrane and to adaptor proteins in assembling clathrin coats on the cytosolic side.
+Since all glycoproteins leave the ER with identical N-linked oligosaccharide chains, the signal for
+
+Figure 13–44 The structure of mannose 6-phosphate on a lysosomal hydrolase.
+adding the M6P units to oligosaccharides must reside somewhere in the polypeptide chain of each hydrolase.
+Genetic engineering experiments have revealed that the recognition signal is a cluster of neighboring amino acids on each protein’s surface, known as a signal patch (Figure 13–46).
+Since most lysosomal hydrolases contain multiple oligosaccharides, they acquire many M6P groups, providing a high-affinity signal for the M6P receptor.
+defects in the glcnac phosphotransferase cause a lysosomal storage disease in humans
+
+Genetic defects that affect one or more of the lysosomal hydrolases cause a number of human lysosomal storage diseases.
+The defects result in an accumulation of undigested substrates in lysosomes, with severe pathological consequences, most often in the nervous system.
+In most cases, there is a mutation in a structural gene that codes for an individual lysosomal hydrolase.
+This occurs in Hurler’s disease, for example, in which the enzyme required for the breakdown of certain types of glycosaminoglycan chains is defective or missing.
+The most severe form of lysosomal storage disease, however, is a very rare inherited metabolic disorder called inclusion-cell disease (I-cell disease).
+In this condition, almost all of the hydrolytic enzymes are missing from the lysosomes of many cell types, and their undigested substrates accumulate in these lysosomes, which consequently form large inclusions in the cells.
+The sequential action of two enzymes in the cis and trans golgi network adds mannose 6-phosphate (M6p) groups to the precursors of lysosomal enzymes (see figure 13–46).
+The M6p-tagged hydrolases then segregate from all other types of proteins in the Tgn because adaptor proteins (not shown) in the clathrin coat bind the M6p receptors, which, in turn, bind the M6p-modified lysosomal hydrolases.
+with GlcNAc attached to mannose in oligosaccharide pathway for directing hydrolases to lysosomes that is used by some cell types but not others.
+Alternative sorting receptors function in these M6P-independent pathways.
+Similarly, an M6P-independent pathway in all cells sorts the membrane proteins of lysosomes from the TGN for transport to late endosomes, and those proteins are therefore normal in I-cell disease.
+Targeting of material to lysosomes is not necessarily the end of the pathway.
+Lysosomal secretion of undigested content enables all cells to eliminate indigestible debris.
+For most cells, this seems to be a minor pathway, used only when the cells are stressed.
+The lysosomal hydrolases contain N-linked oligosaccharides that are covalently modified in a unique way in the cis Golgi so that their mannoses are phosphorylated.
+These mannose 6-phosphate (M6P) groups are recognized by an M6P receptor protein in the trans Golgi network that segregates the hydrolases and helps package them into budding transport vesicles that deliver their contents to endosomes.
+The M6P receptors shuttle back and forth between the trans Golgi network and the endosomes.
+The low pH in endosomes and the removal of the phosphate from the
+
+Figure 13–46 The recognition of a lysosomal hydrolase.
+a glcnac phosphotransferase recognizes lysosomal hydrolases in the golgi apparatus.
+The enzyme has separate catalytic and recognition sites.
+The catalytic site binds both high-mannose n-linked oligosaccharides and udp-glcnac.
+The recognition site binds to a signal patch that is present only on the surface of lysosomal hydrolases.
+a second enzyme cleaves off the glcnac, leaving the mannose 6-phosphate exposed.
+M6P group cause the lysosomal hydrolases to dissociate from these receptors, making the transport of the hydrolases unidirectional.
+(1) proteins with the mannose 6-phosphate (M6p) marker (see figure 13–45) are diverted to lysosomes (via endosomes) in clathrin-coated transport vesicles.
+(2) proteins with signals directing them to secretory vesicles are concentrated in such vesicles as part of a regulated secretory pathway that is present only in specialized secretory cells.
+The GPCR superfamily includes rhodopsin, the light-activated protein in the vertebrate eye, as well as the large number of olfactory receptors in the vertebrate nose.
+Other family members are found in unicellular organisms: the receptors in yeasts that recognize secreted mating factors are an example.
+It is likely that the GPCRs that mediate cell–cell signaling in multicellular organisms evolved from the sensory receptors in their unicellular eukaryotic ancestors.
+It is remarkable that almost half of all known drugs work through GPCRs or the signaling pathways GPCRs activate.
+Of the many hundreds of genes in the human genome that encode GPCRs, about 150 encode orphan receptors, for which the ligand is unknown.
+Many of them are likely targets for new drugs that remain to be discovered.
+When an extracellular signal molecule binds to a GPCR, the receptor undergoes a conformational change that enables it to activate a trimeric GTP-binding protein (G protein), which couples the receptor to enzymes or ion channels in the membrane.
+In some cases, the G protein is physically associated with the receptor before the receptor is activated, whereas in others it binds only after receptor activation.
+Humans can distinguish more than 10,000 distinct smells, which they detect using specialized olfactory receptor neurons in the lining of the nose.
+These cells use specific GPCRs called olfactory receptors to recognize odors; the receptors are displayed on the surface of the modified cilia that extend from each cell (Figure 15–36).
+The receptors act through cAMP.
+When stimulated by odorant binding,
+
+Figure 15–35 CaM-kinase II as a frequency decoder of Ca2+ oscillations.
+(A) At low frequencies of Ca2+ spikes, the enzyme becomes inactive after each spike, as the autophosphorylation induced by Ca2+/calmodulin binding does not maintain the enzyme’s activity long enough for the enzyme to remain active until the next Ca2+ spike arrives.
+(B) At higher spike frequencies, however, the enzyme fails to inactivate completely between Ca2+ spikes, so its activity ratchets up with each spike.
+If the spike frequency is high enough, this progressive increase in enzyme activity will continue until the enzyme is autophosphorylated on all subunits and is therefore maximally activated.
+Although not shown, once enough of its subunits are autophosphorylated, the enzyme can be maintained in a highly active state even with a relatively low frequency of Ca2+ spikes (a form of cell memory).
+The binding of Ca2+/ calmodulin to the enzyme is enhanced by the CaM-kinase II autophosphorylation (an additional form of positive feedback), helping to generate a more switchlike response to repeated Ca2+ spikes.
+(From
+
+P.I.
+Hanson, T.
+With permission from Elsevier.) they activate an olfactory-specific G protein (known as Golf), which in turn activates adenylyl cyclase.
+The resulting increase in cAMP opens cyclic-AMP-gated cation channels, thereby allowing an influx of Na+, which depolarizes the olfactory receptor neuron and initiates a nerve impulse that travels along its axon to the brain.
+There are about 1000 different olfactory receptors in a mouse and about 350 in a human, each encoded by a different gene and each recognizing a different set of odorants.
+Each olfactory receptor neuron produces only one of these receptors; the neuron responds to a specific set of odorants by means of the specific receptor it displays, and each odorant activates its own characteristic set of olfactory receptor neurons.
+The same receptor also helps direct the elongating axon of each developing olfactory neuron to the specific target neurons that it will connect to in the brain.
+A different set of GPCRs acts in a similar way in some vertebrates to mediate responses to pheromones, chemical signals detected in a different part of the nose that are used in communication between members of the same species.
+Humans, however, are thought to lack functional pheromone receptors.
+Figure 15–36 Olfactory receptor neurons.
+(A) A section of olfactory epithelium in the nose.
+Olfactory receptor neurons possess modified cilia, which project from the surface of the epithelium and contain the olfactory receptors, as well as the signal transduction machinery.
+(B) A scanning electron micrograph of the cilia on the surface of an olfactory neuron.
+(B, from
+
+E.E.
+Morrison and R.M.
+Costanzo,
+
+J.
+Comp.
+Breer H (2003) Sense of smell: recognition and transduction of olfactory signals.
+Biochem.
+Soc.
+Trans.
+31, 113–116.
+Hoeflich KP & Ikura M (2002) Calmodulin in action: diversity in target recognition and activation mechanisms.
+Cell 108, 739–742.
+Kamenetsky M, Middelhaufe S, Bank EM et al.
+(2006) Molecular details of cAMP generation in mammalian cells: a tale of two systems.
+J.
+Mol.
+Biol.
+362, 623–639.
+This syndrome is characterized by inversion of the normal asymmetry of internal organs (sinus inversus) due to disruption of fluid flow in the developing embryo, male sterility due to immotile sperm, and a high susceptibility to lung infections due to paralyzed cilia being unable to clear the respiratory tract of debris and bacteria.
+Bacteria also swim using cell-surface structures called flagella, but these do not contain microtubules or dynein and do not wave or beat.
+Instead, bacterial flagella are long, rigid helical filaments, made up of repeating subunits of the protein flagellin.
+The flagella rotate like propellers, driven by a special rotary motor embedded in the bacterial cell wall.
+The use of the same name to denote these two very different types of swimming apparatus is an unfortunate historical accident.
+Many cells possess a shorter, nonmotile counterpart of cilia and flagella called the primary cilium.
+Primary cilia can be viewed as specialized cellular compartments or organelles that perform a wide range of cellular functions, but share
+
+Figure 16–64 Ciliary dynein.
+In the nasal epithelium, cilia protruding from dendrites of olfactory neurons are the site of both odorant reception and signal amplification.
+There are many classes of cross-linking glycans, but they all have a long linear backbone composed of one type of sugar (glucose, xylose, or mannose) from which short side chains of other sugars protrude.
+The total number of new cases diagnosed in 2012 in the United States was 1,665,540, and total cancer deaths were 585,720.
+Note that deaths reflect cases diagnosed at many different times and that somewhat less than half of the people who develop cancer die of it.
+The number of newly 180 diagnosed cases of colon cancer in women in England and Wales in 1 year is plotted as a function of age at diagnosis, relative to the total number of individuals in each age group.
+The incidence of cancer rises steeply as a function of age.
+If only a single mutation were required to trigger the cancer and this mutation had an equal chance of occurring at any time, the incidence of this cancer would be the same at all ages.
+Analyses of this type suggest that the development of a solid tumor instead requires five to eight independent accidents (“hits”) that occur randomly over time.
+This calculation incidence rate per 100,000 assumes that the mutation rate remains constant as a cancer evolves, where in fact it often increases (see p.
+1097).
+(Data from C.
+Muir et al., Cancer
+
+Incidence in Five Continents, Vol.
+V.
+Although many such cancers in humans are not diagnosed until a relatively late stage, in some cases it is possible to observe the earlier steps and, as we shall see later, to relate them to specific genetic changes
+
+Tumor Progression Involves Successive Rounds of Random Inherited Change Followed by Natural Selection
+
+From all the evidence, therefore, it seems that cancers arise by a process in which an initial population of slightly abnormal cells—descendants of a single abnormal ancestor—evolve from bad to worse through successive cycles of random inherited change followed by natural selection.
+Like most cancers, they are not usually diagnosed until late in life (90% occur after the age of 55).
+It will also give rise to the whole of the nervous system, central and peripheral, including not only neurons and glia but also the sensory cells of the nose, the ear, the eye, and other sense organs.
+(B, after t.
+Mohun et al., Cell 22:9–15, 1980.
+Determinants that
+
+Figure 21–34 The basic structure of a mechanosensory bristle.
+the lineage of the four cells of the bristle—all descendants of a single sensory mother cell—is shown on the left.
+the sensory mother cell, once it is specified, generates this set of cells through a short program of division cycles.
+Similarly, in the inner ear of a vertebrate, each mechanosensory hair cell has a precisely oriented asymmetric bundle of actin-filled, rodlike protrusions called stereocilia sticking up from its apical plasma membrane as a detector of sound and of forces such as gravity.
+Tilting the bundle in one direction causes ion channels in the membrane to open, electrically activating the cell; tilting in the opposite direction has the opposite effect.
+this drawing depicts a section through a small part of a mammalian brain—the olfactory bulb of a dog—stained by the Golgi technique.
+San Diego, ca: academic press, 2000.) genitalia leg toesfoot intra-abdominalpharynx tongue teeth, gums, and jawlower lip lips upper lip facenoseeyethumbindexmiddleringlittlehandwristforearmelbowarmshoulderheadnecktrunkhip
+
+Figure 21–76 A map of the body surface in the human brain.
+how do cells use genetic instructions to form the shape of something as complex as the human nose?
+Some tissues lack Stem Cells and are not Renewable
+
+The variety among tissues in the capacity for self-renewal is illustrated in a striking way by comparing the olfactory epithelium in the nose, the auditory epithelium of the inner ear, and the photoreceptive epithelium of the retina.
+The olfactory epithelium contains a population of stem cells that give rise to differentiated cells that have a limited life-span and are continually replaced.
+But unlike the epidermis, these differentiated cells (the olfactory receptor cells) are neurons, with cell bodies lying in the olfactory epithelium and axons that extend back to the olfactory lobes in the brain.
+In the finest branches of the vascular tree—the capillaries and sinusoids—the walls consist of nothing but endothelial cells and a basal lamina (Figure 22–22), together with a few scattered pericytes.
+megakaryocyte process budding off platelets endothelial cell of sinus wall bone marrow Contains multipotent hematopoietic Stem Cells, able to Give Rise to all Classes of blood Cells
+
+In the bone marrow, the developing blood cells and their precursors, including the stem cells, are intermingled with one another, as well as with fat cells and other stromal cells (connective-tissue cells), which produce a delicate supporting meshwork of collagen fibers and other extracellular matrix components.
+In addition, the whole tissue is richly supplied with thin-walled blood vessels, called blood sinuses, into which the new blood cells are discharged.
+They normally lie close beside blood sinuses, and they extend processes through holes in the endothelial lining of these vessels; platelets pinch off from the processes and are swept away into the blood (Figure 22–29 and Movie 22.4).
+one megakaryocyte produces about 10,000 platelets, which split off from long processes that extend through holes in the walls of an adjacent blood sinus.
+these cells continually produce progeny that migrate to the olfactory bulb, where they differentiate as neurons.
+the constant turnover of neurons in the olfactory bulb is presumably linked in some way to the turnover of the olfactory receptor neurons that project to it from the olfactory epithelium, as mentioned earlier.
+Stem cells from the mouse hippocampus, for example, when implanted in the mouse olfactory-bulb-precursor pathway (see Figure 22–38), give rise to neurons that become correctly incorporated into the olfactory bulb.
+(2004) mice cloned from olfactory sensory neurons.
+Nature 428, 44–49.
+Fox iJ, daley GQ, Goldman Sa et al.
+(2014) use of differentiated pluripotent stem cells as replacement therapy for treating disease.
+Science 345, 1247391.
+inoue h, nagata n, kurokawa h & yamanaka S (2014) ipS cells: a game changer for future medicine.
+EMBO J.
+33, 409–417.
+kim J, Chu J, Shen X et al.
+(2008) an extended transcriptional network for pluripotency of embryonic stem cells.
+Cell 132, 1049–1061.
+orkin Sh & hochedlinger k (2011) Chromatin connections to pluripotency and cellular reprogramming.
+Cell 145, 835–850.
+polo Jm, anderssen e, walsh Rm et al.
+(2012) a molecular roadmap of reprogramming somatic cells into ipS cells.
+Cell 151, 1617–1632.
+Radzisheuskaya a & Silver JCR (2014) do all roads lead to oct4?
+the emerging concepts of induced pluripotency.
+Trends Cell Biol.
+24, 275–284.
+Sasai y, eiraku m & Suga h (2012) In vitro organogenesis in three dimensions: self-organising stem cells.
+Development 139, 4111–4121.
+Soza-Ried J & Fisher aG (2012) Reprogramming somatic cells towards pluripotency by cellular fusion.
+Curr.
+Opin.
+Genet.
+Dev.
+22, 459–465.
+takahashi k & yamanaka S (2006) induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors.
+Cell 126, 663–676.
+theunissen tw & Jaenisch R (2014) molecular control of induced pluripotency.
+Cell Stem Cell 14, 720–734.
+watanabe a, yamada y & yamanaka S (2013) epigenetic regulation in pluripotent stem cells: a key to breaking the epigenetic barrier.
+Philos.
+Trans.
+R.
+Soc.
+Lond.
+B Biol.
+Sci.
+368, 20120292.
+yamanaka S (2013) the winding road to pluripotency (nobel lecture).
+Angew.
+Chem.
+Int.
+Ed.
+Engl.
+52, 13900–13909.
+The protective boundaries of some other human tissues (eyes, nasal passages, respiratory tract, mouth, digestive tract, urinary tract, and female genital tract) are less robust.
+Staphylococci from the skin and nose, or Streptococci from the throat and mouth, are two examples of opportunistic bacterial pathogens that are responsible for many serious infections resulting from breaches in epithelial barriers.
+The recent emergence of bacterial strains of Staphylococcus that are resistant to the antibiotics commonly used for treatment (for example, methicillin-resistant Staphylococcus aureus, or MRSA, which infects up to 50,000,000 people worldwide) is of particular concern.
+Papillomaviruses, which cause warts and cervical cancer, also take advantage of breaches in epithelial barriers.
+In addition, a secreted PRR (mannose-binding lectin) activates the complement system when the PRR binds to a pathogen; fragments of complement proteins released during complement activation stimulate an inflammatory response (discussed shortly; see Figure 24–7).
+When activated by PAMPs, most cell-surface and intracellular PRRs stimulate the production of multiple pro-inflammatory cytokines by activating intracellular signaling pathways that switch on transcription regulators, including NFκB, to induce the transcription of the relevant cytokine genes (see Figure 15–62).
+Some PRRs, however, can also stimulate pro-inflammatory cytokine production by a different mechanism: when activated, several cytoplasmic NLRs assemble with adaptor proteins and specific protease precursors of the caspase family (discussed in Chapter 18) to form inflammasomes, in which pro-inflammatory cytokines such as IL1 are cleaved from their inactive precursor proteins by activated caspases.
+These cytokines are then released from the cell by a poorly understood, unconventional secretion pathway.
+Inflammasomes closely resemble apoptosomes in their assembly and structure, but, in apoptosomes, procaspases are activated to initiate a proteolytic caspase cascade that leads to apoptosis (see Figure 18–7).
+As indicated, the complement proteins c1 to c9, mannose-binding lectin (MBL), MBL-associated serine protease (MASp), and factors B and D are the central components of the complement system.
+Mannose‑binding lectin, mentioned earlier, is a secreted PRR that initiates the lectin pathway of complement activation when it recognizes bacterial or fungal glycolipids and glycoproteins bearing terminal mannose and fucose sugars in a particular spatial conformation.
+If they do not encounter their specific antigen, both B cells and T cells then enter the medullary sinuses and leave the node via the efferent lymphatic vessel.
+Has a long linear backbone of one sugar type (glucose, xylose, or mannose) with short side chains of other sugars.
+cross-presentation   A process in which extracellular proteins taken up by specialized dendritic cells can give rise to peptides that can be presented by class I MHC proteins to cytotoxic  T cells.
+high-mannose oligosaccharides   Broad class of N-linked oligosaccharides, attached to mammalian glycoproteins in the endoplasmic reticulum, containing two N-acetylglucosamine residues and many mannose residues.
+high-performance liquid chromatography (HPLC) Type of chromatography that uses columns packed with tiny beads of matrix; the solution to be separated is pushed through under high pressure.
+histone   One of a group of small abundant proteins, rich in arginine and lysine, that combine to form the nucleosome cores around which DNA is wrapped in eukaryotic chromosomes.
+(Figure 4–24) histone chaperone (chromatin assembly factor) Protein that binds free histones, releasing them once they have been incorporated into newly replicated chromatin.
+(Figure 4–27) histone H1    “Linker” (as opposed to “core”) histone protein that binds to DNA where it exits from a nucleosome and helps package nucleosomes into the 30-nm chromatin fiber.
+(Figure 4–30)
+
+Holliday junction (cross-strand exchange) X-shaped structure observed in DNA undergoing recombination, in which the two DNA molecules are held together at the site of crossing-over, also called a cross-strand exchange.
+(Figure 5–55) homeotic selector gene In Drosophila development, a gene that defines and preserves the differences between body segments.
+homolog   One of two or more genes that are similar in sequence as a result of derivation from the same ancestral gene.
+The term covers both orthologs and paralogs.
+(Figure 1–21) See homologous chromosomes.
+homologous   Genes, proteins, or body structures that are similar as a result of a shared evolutionary origin.
+homologous chromosomes (homologs) The maternal and paternal copies of a particular chromosome in a diploid cell.
+homologous recombination (general recombination) Genetic exchange between a pair of identical or very similar DNA sequences, typically those located on two copies of the same chromosome.
+Also a DNA repair mechanism for double-strand breaks.
+(Figures 5–48, 5–50, and 5–54) homophilic Binding between molecules of the same kind, especially those involved in cell–cell adhesion.
+(Figure 19–5) horizontal gene transfer Gene transfer between bacteria via natural transformation by released naked DNA, transduction by bacteriophages, or sexual exchange by conjugation.
+(Figure 17–11)
+
+M6P receptor proteins   Transmembrane receptor proteins present in the trans Golgi network that recognize the mannose 6-phosphate (M6P) groups added exclusively to lysosomal enzymes, marking the enzymes for packaging and delivery to early endosomes.
+macromolecule Polymers constructed of long chains of covalently linked, small organic (carbon-containing) molecules.
+The principal building blocks from which a cell is constructed and the components that confer the most distinctive properties of living things.
+mechanosensitive channels   Transmembrane ion channels that open in response to a mechanical stress on the lipid bilayer in which they are embedded.
+olfactory receptors   G-protein-coupled receptors on the modified cilia of olfactory receptor neurons that recognize odors.
+The receptors activate adenylyl cyclase via an olfactoryspecific G protein (Golf) and resultant increases in cAMP open cyclic-AMP-gated cation channels, allowing Na+ influx and depolarization and initiation of a nerve impulse.

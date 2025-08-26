@@ -1,0 +1,46 @@
+Some antigens, like the thyroid product thyroglobulin, are highly tissue specific, or are compartmentalized so that little if any is available in the circulation.
+Patients with this syndrome have normal levels of serum immunoglobulin but an absence of, or incomplete development of, the thymus and parathyroid glands, with varying degrees of Tcell immunodeficiency.
+Defects in the expression of MHC molecules can lead to severe immunodeficiency as a result of effects on the positive selection of T cells in the thymus (see Fig.
+13.2).
+In both types, disease has a tendency to become chronic because, with a few notable exceptions (for example, Hashimoto’s thyroiditis), autoantigens are rarely cleared from the body.
+Examples include Hashimoto’s thyroiditis and Graves’ disease, which both predominantly affect the thyroid gland; and type 1 diabetes, which is caused by immune attack on insulin-producing pancreatic β cells.
+Thus, Graves’ disease is characterized by the production of antibodies against the thyroid-stimulating hormone (TSH) receptor, Hashimoto’s thyroiditis by antibodies against thyroid peroxidase, and type 1 diabetes by anti-insulin antibodies.
+In pregnant women, IgG by antibodies against the thyroid‑stimulating hormone receptor antibodies cross the placenta and accumulate in the fetus before (TSHR).
+Children of mothers making thyroid‑stimulating antibody are birth (see Fig.
+10.30).
+Babies born to mothers with IgG‑mediated born with hyperthyroidism, but this can be corrected by replacing autoimmune disease therefore frequently show symptoms similar to the plasma with normal plasma (plasmapheresis), thus removing the those of the mother in the first few weeks of life.
+Because antibody-mediated injury can target a specific cell or tissue type (for example, autoimmune thyroiditis), or it can result in immune complexes that are deposited in specific vascular beds (for example, rheumatoid arthritis), disease can be organ-specific or systemic.
+A probable example of this type of autoimmunity is Hashimoto’s thyroiditis, in which autoantibodies against tissue-specific antigens are found at extremely high levels for prolonged periods.
+Direct T-cell-mediated cytotoxicity, which we discuss later, is probably also important in this disease.
+Fig.
+15.21 Feedback regulation of thyroid hormone production is disrupted in Graves’ disease.
+Graves’ disease is caused by autoantibodies specific for the receptor for thyroid‑stimulating hormone (TSH).
+Normally, thyroid hormones are produced in response to TSH and limit their own production by inhibiting the production of TSH by the pituitary (left panels).
+In Graves’ disease, the autoantibodies are agonists for the TSH receptor and therefore stimulate the production of thyroid hormones (right panels).
+The thyroid hormones inhibit TSH production in the normal way but do not affect production of the autoantibody; the excessive thyroid hormone production induced in this way causes hyperthyroidism.
+15-15 Autoantibodies against receptors cause disease by stimulating or blocking receptor function.
+In Graves’ disease, autoantibodies against the thyroid-stimulating hormone (TSH) receptor on thyroid cells stimulate excessive production of thyroid hormone.
+The production of thyroid hormone is normally controlled by feedback regulation; high levels of thyroid hormone inhibit the release of TSH by the pituitary.
+In Graves’ disease, feedback inhibition fails because the autoantibody continues to stimulate the TSH receptor in the absence of TSH, and the patient produces chronically elevated levels of thyroid hormone (‘hyperthyroidism’; Fig.
+15.21).
+In each case the effector functions target autoantigens that are restricted to particular organs—insulin-producing β cells of the pancreas (type 1 diabetes), the myelin sheathing on axons in the central nervous system (multiple sclerosis), and the thyroid-stimulating hormone receptor (Graves’ disease)—or, in the case of Crohn’s disease, components of the intestinal microbiota.
+For example, type 1 diabetes, Graves’ disease, Hashimoto’s thyroiditis, rheumatoid arthritis, and multiple sclerosis all show genetic association with the CTLA4 locus on chromosome 2.
+The cell-surface protein CTLA-4 is produced by activated T cells and is an inhibitory receptor for B7 co-stimulatory molecules (see Section 9-17).
+Another example is _________________, where autoantibodies against the __________________ receptor stimulate excessive production of thyroid hormone.
+Hashimoto’s thyroiditis iv.
+Cell‑ and autoantibody cryoglobulinemia mediated autoimmune  attack of the thyroid  leading to hypothyroidism
+
+Nemazee, D.A., and Burki, K.: Clonal deletion of B lymphocytes in a transgenic mouse bearing anti-MHC class-I antibody genes.
+Nature 1989, 337:562–566.
+Steinman, R.M., Hawiger, D., and Nussenzweig, M.C.: Tolerogenic dendritic cells.
+Annu.
+Rev.
+Immunol.
+2003, 21:685–711.
+Parathyroid glands are also absent and there are anomalies in the large blood vessels.
+Graves’ disease An autoimmune disease in which antibodies against the thyroid-stimulating hormone receptor cause overproduction of thyroid hormone and thus hyperthyroidism.
+Griscelli syndrome An inherited immunodeficiency disease that affects the pathway for secretion of lysosomes.
+It is caused by mutations in a small GTPase Rab27a, which controls the movement of vesicles within cells.
+Hashimoto’s thyroiditis An autoimmune disease characterized by persistent high levels of antibody against thyroid-specific antigens.
+These antibodies recruit NK cells to the thyroid, leading to damage and inﬂammation.
+heavy chain, H chain One of the two types of protein chain in an immunoglobulin molecule, the other being called the light chain.

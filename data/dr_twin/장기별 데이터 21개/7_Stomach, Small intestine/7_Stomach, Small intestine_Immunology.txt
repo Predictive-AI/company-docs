@@ -1,0 +1,117 @@
+Indeed, some commensal organisms perform important functions, as in the case of the bacteria that aid in cellulose digestion in the stomachs of ruminants.
+In humans, the spleen is a fist-sized organ situated just behind the stomach (see Fig.
+1.18).
+The gut-associated lymphoid tissues (GALT) include the tonsils, adenoids, appendix, and specialized structures in the small intestine called Peyer’s patches, and they collect antigen from the epithelial surfaces of the gastrointestinal tract.
+mucosa of the small intestine __ 1.
+2.
+3.
+1.11 Multiple Choice: Which of the following events do not occur during inflammation?
+A.
+Cytokine secretion
+
+B.
+Chemokine secretion
+
+C.
+For example, the acid pH of the stomach and the digestive enzymes, bile salts, fatty acids, and lysolipids present in the upper gastrointestinal tract create a substantial chemical barrier to infection (see Fig.
+2.5).
+One important group of antimicrobial proteins comprises enzymes that attack chemical features specific to bacterial cell walls.
+Lysozyme is also produced by Paneth cells, specialized epithelial cells in the base of the crypts in the small intestine that secrete many antimicrobial proteins into the gut (see Fig.
+2.6).
+Paneth cells also produce secretory phospholipase A2, a highly basic enzyme that can enter the bacterial cell wall to access and hydrolyze phospholipids in the cell membrane, killing the bacteria.
+The second group of antimicrobial agents secreted by epithelial cells and phagocytes is the antimicrobial peptides.
+They migrate from the bone marrow and populate lymphoid tissues and peripheral organs, notably the dermis, liver, small intestine, and lung.
+Kasugai, T., Tei, H., Okada, M., Hirota, S., Morimoto, M., Yamada, M., Nakama, A., Arizono, N., and Kitamura, Y.: Infection with Nippostrongylus brasiliensis induces invasion of mast cell precursors from peripheral blood to small intestine.
+Thus, at homeostasis CCR9 expressed on T cells primed in lymphoid
+
+Intestinal epithelial cells express CCL25, which binds CCR9 on gut-homing effector T cell CCL25CCR9˜4:°7integrinCCL25bloodvesselLymphocytes homing to the small intestine bind MAdCAM-1 and the chemokine CCL25 on vascular endothelium laminapropriaintestinalepitheliumCCR9MAdCAM-1˜4:°7
+
+Fig.
+tissues of the small intestine recruits those T cells back to the lamina propria subjacent to the epithelium of the small intestine along a CCL25 gradient (see Fig.
+11.7, upper right panel).
+These T cells also express the chemokine receptor ______, which attracts T cells to the lamina propria subjacent to the small intestine epithelium via a _________ gradient.
+respiratory tract gastrointestinal tract urogenital tract conjunctiva esophagus stomach intestine sinus middle ear trachea lungs oral cavity lachrymal gland salivary gland Mucosal tissues of the human body mammary gland kidney uterus bladder vagina Fig.
+The human small intestine, for instance, has a surface area of almost 400 m2, which is 200 times that of the skin.
+The intestinal mucosa of the small intestine to mesenteric lymph node isolated lymphoid follicle Intestinal lumen Peyer’s patch subepithelial dome crypt follicle (B cells) T-cell area lamina propria lamina propria lymphocyte epithelium intraepithelial lymphocyte lymphatic villus Scattered lymphoid cells Organized lymphoid tissues Intestinal lymphocytes are found in organized tissues where immune responses are induced, and scattered throughout the intestine, where they carry out effector functions
+
+Fig.
+The GALT comprises the Peyer’s patches, which are present only in the small intestine; isolated lymphoid follicles (ILF), which are found throughout the intestine; the appendix (in humans); and the tonsils and adenoids in the throat.
+The Peyer’s patches of the small intestine, the lymphoid tissue of the appendix, and the isolated lymphoid follicles are located within the intestinal wall.
+There are 100–200 Peyer’s patches in the human small intestine.
+The tissues of the small intestine drain to the mesenteric lymph nodes, which are located in the connective tissue that tethers the intestine to the rear wall of the abdomen.
+The lymphoid component of the epithelium consists mainly of lymphocytes, which in the small intestine are virtually all CD8 T cells.
+T cells in the lamina propria of the small intestine express the integrin α4:β7 and the chemokine receptor CCR9 (Fig.
+The thoracic duct empties into the bloodstream, delivering the activated T cells back to the wall of the small intestine.
+Right panel: if primed in the small intestine, the effector lymphocytes also express the chemokine receptor CCR9, which allows them to respond to CCL25 (yellow circles) produced by epithelial cells of the small intestine; this enhances selective recruitment.
+In the case of the small intestine, CCL25 (TECK) produced constitutively by epithelial cells is a ligand for the receptor CCR9 expressed on gut-homing T cells and B cells.
+Within the intestine there seems to be regional specialization of chemokine expression, as CCL25 is not expressed outside the small intestine and CCR9 is not required for migration of lymphocytes to the colon.
+Thus, effector T and B cells primed in lymphoid organs draining the small intestine (mesenteric lymph nodes and Peyer’s patches) are most likely to return to the small intestine; similarly, those primed in the respiratory tract migrate most efficiently back to the respiratory mucosa.
+Dendritic cells are also abundant in the wall of the small intestine outside Peyer’s patches, mainly in the lamina propria.
+These ‘primed’ Treg cells then leave the lymph node, return to the wall of the small intestine, and suppress the production of inflammatory responses to harmless antigens in food.
+Fig.
+The micrograph shows mononuclear cells stained for CD11c (green) in the lamina propria of a villus of mouse small intestine.
+Retinol stored in the liver and delivered into the small intestine via the bile provides an additional source for the local generation of retinoic acid for conditioning dendritic cells in the wall of the small intestine.
+The ratio of IgA1 to IgA2 varies markedly depending on the tissue, being about 10:1 in the blood and upper respiratory tract, about 3:2 in the small intestine, and 2:3 in the colon.
+In this way, secretory IgA can be delivered directly into the upper small intestine via the common bile duct.
+In the small intestine, these are mostly FoxP3-negative, whereas in the colon, FoxP3positive T cells dominate.
+CD1-restricted iNKT cells (see Section 6-18) and mucosal invariant T (MAIT) cells (see Section 6-19) are also present in the lamina propria, and account for 2–3% of lamina propria T cells in human small intestine.
+MAIT cells express an invariant TCRα chain paired with a limited range of TCRβ chain and recognize metabolites of vitamin B derived mainly from the riboflavin metabolism pathway in microbes presented by MR1.
+In the healthy small intestine, there are 10–15 lymphocytes for every 100 epithelial cells, making the IELs one of the single largest populations of lymphocytes in the body (Fig.
+12.13).
+More than 90% of the IELs in the small intestine are T cells, and around 80% of these carry CD8, in complete contrast to the lymphocytes in the lamina propria.
+IELs are also present in the large intestine, although there are fewer of them relative to the number of epithelial cells and the proportion of CD4 T cells is greater than in the small intestine.
+The IELs of the small intestine express the chemokine receptor CCR9, and the αE:β7 integrin (CD103), which interacts with E-cadherin expressed on epithelial cells and assists their retention in the epithelium (see Fig.12.9).
+The electron micrograph on small intestine contains a large population of lymphocytes known the right shows that the IELs lie between epithelial cells (EC) on the as intraepithelial lymphocytes (IELs; left panel).
+The micrograph in basement membrane (BM) separating the lamina propria (LP) from the center is of a section through human small intestine in which the epithelium.
+Paneth cells are found only in the small intestine, where they produce antimicrobial peptides such as RegIIIγ and defensins when exposed to IL-22 released by CD4 TH17 cells or ILC3s.
+They can also respond directly to microbes, as they express TLRs and NODs and they are highly autophagic.
+Defects in Paneth cell function lead to reduced bacterial defense and are believed to be important in susceptibility to inflammatory bowel disease in humans.
+Goblet cells are a further kind of specialized epithelial cell and produce mucus in response to cytokines derived from CD4 TH2 cells or ILC2s.
+We each harbor more than 1000 species of commensal bacteria in our intestine, and they are present in greatest numbers in the colon and lower ileum.
+As many of the species cannot be grown in culture, their exact numbers and identities are only now being established by high-throughput sequencing techniques.
+In humans, there are several major phyla of bacteria, plus the archaea—in descending order, Firmicutes, Bacteroidetes, Proteobacteria, Actinobacteria, and Archaea.
+There are at least 1014 of these microorganisms that collectively weigh about 1 kg.
+12.11 True or False: Most Tregs in the small intestine do not express FoxP3.
+General references.
+Agnello, D., Denimal, D., Lavaux, A., Blondeau-Germe, L., Lu, B., Gerard, N.P., Gerard, C., and Pothier, P.: Intrarectal immunization and IgA antibody-secreting cell homing to the small intestine.
+J.
+Immunol.
+2013, 190:4836–4847.
+McDole, J.R., Wheeler, L.W., McDonald, K.G., Wang, B., Konjufca, V., Knoop, K.A., Newberry, R.D., and Miller, M.J.: Goblet cells deliver luminal antigen to CD103+ dendritic cells in the small intestine.
+Nature 2012, 483:345–349.
+Schulz, O., and Pabst, O.: Antigen sampling in the small intestine.
+Trends Immunol.
+2013, 34:155–161.
+Of interest is that one of the characteristic features of food allergens is a high degree of resistance to digestion by pepsin in the stomach.
+This allows them to reach the mucosal surface of the small intestine as intact allergens.
+Cases of IgE-mediated food allergies arising in small numbers of previously unaffected adults who were taking antacids or proton-pump inhibitors for ulcers or acid reflux have been proposed to be due to impaired digestion of potential allergens in the less acidic stomach conditions produced by these medications.
+14-13 IgE-mediated allergic disease can be treated by inhibiting the effector pathways that lead to symptoms or by desensitization techniques that aim at restoring biological tolerance to the allergen.
+Most of the current drugs that are used to treat allergic disease either treat only the symptoms—examples of such drugs are antihistamines and β-agonists—or are general anti-inflammatory or immunosuppressive drugs such as the corticosteroids (Fig.
+14.16).
+Treatment is largely palliative, rather than curative, and the drugs often need to be taken throughout life.
+Anaphylactic reactions are treated with epinephrine, which stimulates the re-formation of endothelial
+
+Fig.
+14.16 Approaches to the treatment of allergic disease.
+Examples of treatments in current clinical use for allergic reactions are listed in the top half of the table, with approaches under investigation listed below.
+Left: the surface of the normal small intestine is folded into fingerlike villi, which provide an extensive surface for nutrient absorption.
+Celiac disease is a chronic condition of the upper small intestine caused by an immune response directed at gluten, a complex of proteins present in wheat, oats, and barley.
+Elimination of gluten from the diet restores normal gut function, but to date no approach for desensitization to gluten has been developed, so gluten ingestion must be avoided throughout life.
+The pathology of celiac disease is characterized by the loss of the slender, fingerlike villi formed by the intestinal epithelium (a condition termed villous atrophy), together with an increase in the size of the sites in which epithelial cells are renewed (crypt hyperplasia) (Fig.
+14.24).
+Patients with CD have episodes of severe inflammation that commonly affect the terminal ileum, with or without involvement of the colon—hence the alternative name ‘regional ileitis’ for this disease—but any part of the gastrointestinal tract can be involved.
+The disease is characterized by chronic inflammation and granulomatous lesions in the mucosa and sub-mucosa of the intestine.
+Genetic analysis of patients with CD and their families has identified a growing list of disease-susceptibility genes (see Fig.
+15.34).
+One of the earliest to be identified was NOD2 (also known as CARD15), which is expressed predominantly in monocytes, dendritic cells, and the Paneth cells of the small intestine, and is involved in recognition of microbial antigens as part of the innate immune response (see Section 3-8).
+Mutations and rare polymorphic variants in NOD2 are strongly associated with CD.
+12.10 bottom center micrograph from McDole, J.R., et al.: Goblet cells deliver luminal antigen to CD103+ DCs in the small intestine.
+Nature 2012, 483: 345–9.
+With permission from Macmillan Publishers Ltd.
+Fig.
+celiac disease A chronic condition of the upper small intestine caused by an immune response directed at gluten, a complex of proteins present in wheat, oats, and barley.
+The gut wall becomes chronically inﬂamed, the villi are destroyed, and the gut’s ability to absorb nutrients is compromised.
+cell-adhesion molecules Cell-surface proteins of several different types that mediate the binding of one cell to other cells or to extracellular matrix proteins.
+cryptdins α-Defensins (antimicrobial peptides) made by the Paneth cells of the small intestine.
+Paneth cells   Specialized epithelial cells at the base of the crypts in the small intestine that secrete antimicrobial peptides.
+Peyer’s patches Organized peripheral lymphoid organs under the epithelium in the small intestine, especially the ileum, and in which an adaptive immune response can be initiated.

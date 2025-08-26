@@ -1,0 +1,369 @@
+Vasodilation and increased vascular permeability cause redness, heat, and swelling fuids protein neutrophil Infammatory cells migrate into tissue, releasing infammatory mediators that cause pain monocyte
+
+Instead of presenting all the cytokines together all at once, we introduce each cytokine as it arises during our description of cellular and functional responses.
+We list the cytokines, their producer and target cells, and their general functions in Appendix III.
+Cytokines and complement fragments have important effects on the endothelium that lines blood vessels; the endothelial cells themselves also produce cytokines in response to infection.
+lymphatics drain extracellular fluid from the peripheral tissues, through the lymph nodes, and into the thoracic duct, which empties into the left subclavian vein.
+naive lymphocytes enter the node from the bloodstream through specialized postcapillary venules (not shown) and leave with the lymph through the efferent lymphatic.
+In each area of white pulp, blood carrying both the schematic at top left shows that the spleen consists of red pulp lymphocytes and antigen flows from a trabecular artery into a (pink areas), which is a site of red blood cell destruction, interspersed central arteriole.
+C5a has the highest specific biological activity, but both C3a and C5a induce the contraction of smooth muscle and increase vascular permeability and act on the endothelial cells lining blood vessels to induce the synthesis of adhesion molecules.
+In addition, C3a and C5a can activate the mast cells that populate submucosal tissues to release inflammatory molecules such as histamine and the cytokine tumor necrosis factor-α (TNF-α), which cause similar effects.
+Small complement-cleavage products act on blood vessels to increase vascular permeability and cell-adhesion molecules
+
+Migration of macrophages, polymorphonuclear leukocytes (PMNs), and lymphocytes is increased.
+Microbicidal activity of macrophages and PMNs is also increased
+
+Fig.
+2.33 Local inflammatory responses can be induced by small complement fragments, especially C5a.
+The small complement fragments are differentially active: C5a is more active than C3a; C4a is weak or inactive.
+C5a and C3a cause local inflammatory responses by acting directly on local blood vessels, stimulating an increase in blood flow, increased vascular permeability, and increased binding of phagocytes to endothelial cells.
+C3a and C5a also activate mast cells (not shown) to release mediators, such as histamine and TNF-α, that contribute to the inflammatory response.
+The increase in vessel diameter and permeability leads to the accumulation of fluid and protein in the surrounding tissue.
+This causes the disease paroxysmal nocturnal hemoglobinuria, which is characterized by episodes of intravascular red blood cell lysis by complement.
+2.6 Fill-in-the-Blanks: Paroxysmal nocturnal hemoglobinuria, a disease characterized by episodes of intravascular red blood cell lysis, is the result of red blood cells losing the expression of ________ and ________, which renders them susceptible to lysis by the ________ pathway of the complement system.
+2.7 Matching: Match each of the following complement-regulatory proteins with the pathological manifestation that would develop if this factor were defective:
+
+A.
+C1INH 1.
+Atypical hemolytic uremic syndrome
+
+B.
+Factor H & factor I 2.
+Hereditary angioedema
+
+C.
+DAF 3.
+A smaller population are the ‘patrolling monocytes’ that roll along the endothelium rather than circulating freely in the blood.
+In humans, they express CD14 and CD16, a type of Fc receptor (FcγRIII; see Section 10-21), and are thought to survey for injury to the endothelium but do not differentiate into tissue macrophages.
+In mice, they express low levels of Ly6C.
+The second major family of phagocytes comprises the granulocytes, which include neutrophils, eosinophils, and basophils.
+The first is an increase in vascular diameter, leading to increased local blood flow—hence the heat and redness—and a reduction in the velocity of blood flow, especially along the inner walls of small blood vessels.
+The combination of slowed blood flow and adhesion molecules allows leukocytes to attach to the endothelium and migrate into the tissues, a process known as extravasation.
+All these changes are initiated by the pro-inflammatory cytokines and chemokines produced by activated macrophages and parenchymal cells.
+Adhesion molecules on the endothelial cells of the blood vessel wall capture the monocyte and cause it to adhere to the vascular endothelium.
+Chemokines bound to the vascular endothelium then signal the monocyte to migrate across the endothelium into the underlying tissue.
+The third major change in local blood vessels is an increase in vascular permeability.
+The changes that occur in endothelium as a result of inflammation are known generally as endothelial activation.
+Besides stimulating the respiratory burst in phagocytes and acting as a chemoattractant for neutrophils and monocytes, C5a also promotes inflammation by increasing vascular permeability and inducing the expression of certain adhesion molecules on endothelium.
+C5a also activates local mast cells (see Section 1-4), which are stimulated to release their granules containing the small inflammatory molecule histamine as well as TNF-α and cathelicidins.
+Although we will not fully describe its components here, one inflammatory mediator produced is the vasoactive peptide bradykinin, which increases vascular permeability to promote the influx of plasma proteins to the site of tissue injury.
+It also causes pain.
+In this case, LPS induces an overwhelming secretion of cytokines, particularly TNF-α (see Section 3-15), causing systemic vascular permeability, an undesirable effect of its normal role in containing local infections.
+The
+
+Local effects Systemic effects IL-12IL-1˜Fever Production of IL-6 Fever Mobilization of metabolites Shock Fever Induces acute-phase protein production Activated macrophages secrete a range of cytokines CXCL8TNF-°IL-6 Activates vascular endothelium Activates lymphocytes Local tissue destruction Increases access of effector cells Lymphocyte activation Increased antibody production Chemotactic factor recruits neutrophils, basophils, and T cells to site of infection Activates NK cells Induces the differentiation of CD4 T cells into TH1 cells Activates vascular endothelium and increases vascular permeability, which leads to increased entry of IgG, complement, and cells to tissues and increased ˜uid drainage to lymph nodes chemokine CXCL8 is also involved in the local inflammatory response, helping to attract neutrophils to the site of infection.
+Now, however, we turn to the molecules that enable leukocytes to adhere to the endothelium, and we shall then describe step by step the extravasation process by which monocytes and neutrophils enter infected sites.
+response.
+Members of this family are induced on activated endothelium and initiate endothelium–leukocyte interactions by binding to fucosylated oligosaccharide ligands on passing leukocytes (see Fig.
+3.29).
+The next step in leukocyte recruitment depends on tighter adhesion, which is due to the binding of intercellular adhesion molecules (ICAMs) on the endothelium to heterodimeric proteins of the integrin family on leukocytes.
+ICAMs are single-pass membrane proteins that belong to the large superfamily of immunoglobulin-like proteins, which contain protein domains similar to those of immunoglobulins.
+The extracellular regions of ICAMs are composed of several immunoglobulin-like domains.
+An integrin molecule is composed
+
+Fig.
+To navigate out of the blood vessel, they may adhere to ICAM-2, which is expressed at low levels by unactivated endothelium.
+CR3 also binds to fibrinogen and factor X, both substrates of the coagulation cascade.
+Strong adhesion between leukocytes and endothelial cells is promoted by the induction of ICAM-1 on inflamed endothelium together with a conformational change in LFA-1 and CR3 that occurs on the leukocyte.
+Integrins can switch between an ‘active’ state, in which they bind strongly to their ligands, and an ‘inactive’ state, in which binding is easily broken.
+This enables cells to make and break integrin-mediated adhesions in response to signals received by the cell either through the integrin itself or through other receptors.
+In the activated state, an integrin molecule is linked via the intracellular protein talin to the actin cytoskeleton.
+Sulfated sialyl-LewisX is present on the surface of neutrophils, and its interactions with P-selectin and E-selectin are important for neutrophil rolling on the endothelium.
+3.30 Phagocyte adhesion to vascular endothelium is mediated by integrins.
+When vascular endothelium is activated by inflammatory mediators it expresses two adhesion molecules, namely ICAM-1 and ICAM-2.
+These are ligands for integrins expressed by phagocytes— αM:β2 (also called CR3, Mac-1, or CD11b:CD18) and αL:β2 (also called LFA-1 or CD11a:CD18)
+
+MOVIE 3.11
+
+MOVIE 3.12
+
+MOVIE 3.13 and a second branch that lacks CD11b:CD18.
+Within sites of inflammation, the vessels are dilated and the consequent slower blood flow allows leukocytes to interact in large numbers with the vascular endothelium.
+In the first, induction of selectins induces leukocyte rolling along the endothelium.
+When the sulfated sialyl-LewisX on monocytes and neutrophils contacts these exposed P-and E-selectins, these cells adhere reversibly to the vessel wall and begin to ‘roll’ along endothelium (see Fig.
+Neutrophils are particularly efficient at rolling along endothelium even under flow rates that prevent rolling by other cells.
+Such ‘shear-resistant rolling’ by neutrophils uses long extensions of plasma membrane, termed slings, that bind the endothelium and wrap around the cell as it rolls, serving to tether the cell firmly to the endothelium and to promote rapid entry to sites of infection.
+The second step depends on interactions between the leukocyte integrins LFA-1 and CR3 with adhesion molecules such as ICAM-1 (which can be induced on endothelial cells by TNF-α) and ICAM-2 on endothelium (see Fig.
+3.31, bottom panel).
+The cell then attaches firmly to the endothelium, and its rolling is arrested.
+Chemokines such as
+
+Selectin-mediated adhesion to leukocyte sialyl-Lewisx is weak, and allows leukocytes to roll along the vascular endothelial surface
+
+CXCL8 and CCL2 (see Section 3-17) are produced at the site of infection and bind to proteoglycans in the extracellular matrix and on endothelial cell surfaces.
+Top panel: the first step involves the reversible binding of a neutrophil to vascular endothelium through interactions between selectins induced on the endothelium and their carbohydrate ligands on the neutrophil, shown here for E-selectin and its ligand, the sialyl-LewisX moiety (s-Lex).
+This interaction cannot anchor the cells against the shearing force of the flow of blood, and thus they roll along the endothelium, continually making and breaking contact.
+Bottom panel: the binding does, however, eventually trigger stronger interactions, which result only when binding of a chemokine such as CXCL8 to its specific receptor on the neutrophil triggers the activation of the integrins LFA-1 and CR3 (Mac-1; not shown).
+Inflammatory cytokines such as TNF-α are also necessary to induce the expression of adhesion molecules such as ICAM-1 and ICAM-2, the ligands for these integrins, on the vascular endothelium.
+The systemic release of TNF-α into the bloodstream causes vasodilation, which leads to a loss of blood pressure and increased vascular permeability; this in turn leads to a loss of plasma volume and eventually to shock, known in this case as septic shock because the underlying cause is a bacterial infection.
+The TNF-α released in septic shock also triggers blood clotting in small vessels throughout the body—known as disseminated intravascular coagulation—which leads to the massive consumption of clotting proteins, so that the patient’s blood cannot clot appropriately.
+Disseminated intravascular coagulation frequently leads to the failure of vital organs such as the kidneys, liver, heart, and lungs, which are quickly compromised by the failure of normal blood perfusion; consequently, septic shock has a very high mortality rate.
+Local vessel Disseminated intravascular coagulation occlusion.
+In both cases TNF-α acts on blood vessels, especially venules, to increase blood flow and vascular permeability to fluid, proteins, and cells, and to increase endothelial adhesiveness for leukocytes and platelets (center row).
+Local release thus allows an influx of fluid, cells, and proteins into the infected tissue, where they participate in host defense.
+The result is shock, disseminated intravascular coagulation with depletion of clotting factors, and consequent bleeding, multiple organ failure, and frequently death.
+Fig.
+IL-1β, IL-6, and TNF-α activate hepatocytes to synthesize acute-phase proteins, and bone marrow endothelium to release neutrophils.
+They are, for example, found along with macrophages in the alveolar fluid of the lung, where they are secreted by
+
+Liver Activation of complement Opsonization Bone marrow endothelium Phagocytosis Hypothalamus Decreased viral and bacterial replication Increased antigen processing Increased speciÿc immune response Fat, muscle Dendritic cells Acute-phase proteins (C-reactive protein, mannose-binding lectin) Neutrophil mobilization Increased body temperature Protein and energy mobilization to allow increased body temperature TNF-˜stimulates migration to lymph nodes and maturation Initiation of adaptive immune response IL-1˜/IL-6/TNF-°
+
+Fig.
+Decreased vascular permeability
+
+E.
+Jacobsen, K., Kravitz, J., Kincade, P.W., and Osmond, D.G.: Adhesion receptors on bone-marrow stromal cells—in vivo expression of vascular cell adhesion molecule-1 by reticular cells and sinusoidal endothelium in normal and γ-irradiated mice.
+Each area of white pulp is demarcated from the red pulp by a marginal sinus, a vascular network that is formed from branches of the central arteriole.
+These cells bud from the vein, migrate away, and reassociate to form a parallel network of lymphatic vessels.
+Mice lacking Prox1 have normal arteries and veins, but fail to form a lymphatic system, showing this factor to be critical in establishing the identity of lymphatic endothelium.
+The cellular organization of lymphoid organs is initiated by stromal cells and vascular endothelial cells, which secrete the chemokine CCL21 (first panel).
+naive T cells recirculate through peripheral lymphoid organs, such as a lymph node (shown here), entering from the arterial blood via the specialized vascular endothelium of high endothelial venules (hevs).
+naive T cells are induced to roll along the surface of a high endothelial venule (hev) by the interactions of selectins expressed by the T cells with vascular addressins on the endothelial cell membranes.
+Chemokines present at the hev surface activate receptors on the T cell, and chemokine receptor signaling leads to an increase in the affinity of integrins on the T cell for the adhesion molecules expressed on the hev.
+This induces strong adhesion.
+L-selectin (CD62L) is expressed on leukocytes, whereas P-selectin (CD62P) and E-selectin (CD62E) are expressed on vascular endothelium (see Section 3-18).
+P-selectin and E-selectin are expressed on the vascular endothelium at sites of infection, and serve to recruit effector cells into the infected tissue.
+Selectins are cell-surface molecules with a common core structure and are distinguished from each other by the presence of different lectin-like domains in their extracellular portion.
+The lectin domains bind to particular sugar groups, and each selectin binds to a cell-surface carbohydrate.
+L-selectin binds to the carbohydrate moiety—sulfated sialyl-LewisX—of mucin-like molecules called vascular addressins, which are expressed on the surface of vascular endothelial cells.
+Two of these addressins, CD34 and GlyCAM-1 (see Fig.
+A third, MAdCAM-1, is expressed on endothelium in mucosae, and guides lymphocyte entry into mucosal lymphoid tissue such as the Peyer’s patches in the gut.
+The interaction between L-selectin and the vascular addressins is responsible for the specific homing of naive T cells to lymphoid organs.
+Naive T cells rolling on the endothelium of HEVs via selectins require two additional types of cell-adhesion molecules to enter secondary lymphoid organs— integrins, and members of the immunoglobulin superfamily.
+Integrins bind tightly to their ligands after receiving signals that induce a change in their conformation.
+Signaling by chemokines activates integrins on leukocytes to bind tightly to the vascular wall in preparation for the migration of the leukocytes into sites of inflammation (see Section 3-18).
+9.7 L-selectin binds to mucinlike vascular addressins.
+L-selectin is expressed on naive T cells and recognizes carbohydrate motifs.
+Its binding to sulfated sialyl-LewisX moieties on the vascular addressins Cd34 and GlyCaM-1 on hevs binds the lymphocyte weakly to the endothelium.
+The addressin MadCaM-1 is expressed on mucosal endothelium and guides lymphocytes to mucosal lymphoid tissue.
+The configuration shown represents mouse MadCaM-1, which contains an Iga-like domain closest to the cell membrane; human MadCaM-1 has an elongated mucin-like domain and lacks the Iga-like domain.
+Fig.
+Lymphocyte peyer’s patch adhesion molecule (LpaM-1, or integrin α4:β7) is expressed by a subset of naive T cells and contributes to lymphocyte entry into mucosal lymphoid tissues by supporting adhesive interactions with vascular addressin MadCaM-1.
+vLa-4 (integrin α4:β1) is expressed strongly after T-cell activation.
+It binds to vCaM-1 on activated endothelium and is important for recruiting effector T cells into sites of infection.
+Fig.
+ICAM-1 and ICAM-2 are expressed on endothelium as well as on antigen-presenting cells, and binding to these molecules enables lymphocytes to migrate through blood vessel walls.
+The extravasation of naive T cells is prompted by the chemokine CCL21, which is expressed by vascular high endothelial cells and the stromal cells of lymphoid tissues, as well as by dendritic cells that reside in T-cell zones.
+It binds to the chemokine receptor CCR7 on naive T cells, stimulating activation of the intracellular receptor-associated G-protein subunit Gαi.
+The resulting intracellular signaling rapidly increases the affinity of integrin binding (see Section 3-18).
+Fig.
+The first step is to ICaM-1 on the endothelial cell, allowing migration across the the binding of L-selectin on the lymphocyte to sulfated carbohydrates endothelium.
+as in the case of neutrophil migration (see Fig.
+3.31), (sulfated sialyl-LewisX) of GlyCaM-1 and Cd34 on the hev.
+FTY720 inhibits T-cell egression by downmodulating expression of s1pr1 by ligand-induced internalization and by s1pr1-mediated closure of egress ports on the endothelium by enhancement of junctional contacts (not shown).
+The migration of naive T cells into lymphoid organs is guided by the chemokine receptor CCR7, which binds CCL21 that is produced by stromal cells in the T-cell zones of secondary lymphoid tissues and is displayed on the specialized endothelium of HEVs.
+L-selectin expressed by naive T cells initiates their rolling along the specialized surfaces of high endothelial venules, where contact with CCL21 induces a switch in the integrin LFA-1 expressed by T cells to a configuration with affinity for the ICAM-1 expressed on the venule endothelium.
+This initiates strong adhesion, diapedesis, and migration of the T cells into the T-cell zone.
+Instead, they express glycans that serve as ligands for Pand E-selectins (for example, P-selectin glycoprotein-1, or PSGL-1), which are upregulated on inflamed vascular endothelial cells and
+
+Fig.
+9.26 Effector T cells can respond to their target cells effector cell status (central panel).
+once the cells have differentiated without co-stimulation.
+They also express higher levels of LFA-1 and CD2 than do naive T cells, as well as the integrin VLA-4, which allows them to bind to vascular endothelium bearing the adhesion molecule VCAM-1, which is also expressed on the inflamed endothelium.
+upon activation, expression of L-selectin ceases and, instead, expression of ligands for pand e-selectins are induced (e.g., psGL-1), which allow the activated T cells to roll on pand e-selectins expressed on endothelium at sites of inflammation.
+Increased amounts of the integrin LFa-1 are also produced, which is activated to bind its ligands, ICaM-1 and ICaM-2.
+a newly expressed integrin called vLa-4, which allows T cells to arrest on inflamed vascular endothelium, ensures that activated T cells enter peripheral tissues at sites where they are likely to encounter infection.
+activated T cells also have on their surface a higher density of the adhesion molecule Cd2, increasing the avidity of their interaction with potential target cells, as well as a higher density of the adhesion molecule Cd44.
+By alternative splicing of the rna transcript of the Cd45 gene, a change occurs in the isoform of Cd45 that is expressed, with activated T cells expressing the Cd45ro isoform, which associates with the T-cell receptor and Cd4.
+This change makes the T cell more sensitive to stimulation by low concentrations of peptide:MhC complexes.
+They are guided to these sites by changes in the adhesion molecules expressed on the endothelium of the local blood vessels as a result of infection, and by local chemotactic factors, as will be discussed further in Chapter 11.
+They are found in particularly high concentrations in vascularized connective tissues just beneath epithelial surfaces, including the submucosal tissues of the gastrointestinal and respiratory tracts and the dermis of the skin.
+Degranulation also releases stored histamine, which increases local blood flow and vascular permeability; this quickly leads to an accumulation
+
+Resting mast cell has granules that contain histamine and other infammatory mediators Multivalent antigen cross-links bound IgE antibody, causing release of granule contents Fc˜RI IgE antibody Resting mast cell Activated mast cell
+
+Fig.
+The inflammatory response is induced through activation of the endothelium of local post-capillary venules (see Fig.
+3.31).
+Leakiness of the inflamed endothelium also leads to the influx of serum proteins, including complement, activation of which in a primary infection occurs mainly via the alternative and lectin pathways (see Fig.
+2.15).
+This results in the production of the anaphylatoxins C3a and C5a, which further activate the vascular endothelium; and C3b, which opsonizes microbes for more effective clearance by recruited phagocytes.
+These bind to VCAM-1 and ICAM-1, respectively, on peripheral vascular endothelium at sites of inflammation (lower panel).
+On differentiating into effector cells, T cells also alter their splicing of the mRNA encoding the cell-surface protein CD45.
+Thus, chemokines activate VCAM-1 to bind VLA-4 on vascular endothelial cells near sites of inflammation, allowing extravasation of effector T cells.
+Although both VCAM-1 and ICAM-1 are expressed on activated endothelial cell surfaces, there appears to be preferential utilization of one of the two adhesion pairs in some inflamed tissue vascular beds: recruitment of effector T cells is more dependent on VLA-4 in some tissues, and more dependent on LFA-1 in others.
+As we shall see in Chapter 12, dendritic cells that prime T cells in the gut-associated lymphoid tissues (GALT) induce expression of the α4:β7 integrin, which binds to the mucosal vascular addressin MAdCAM-1 that is constitutively expressed by endothelial cells of blood vessels within the gut mucosa (see Fig.
+11.7, lower left panel).
+T cells primed in the GALT also express specific chemokine receptors that bind chemokines produced constitutively—and specifically—by the gut epithelium.
+Thus, at homeostasis CCR9 expressed on T cells primed in lymphoid
+
+Intestinal epithelial cells express CCL25, which binds CCR9 on gut-homing effector T cell CCL25CCR9˜4:°7integrinCCL25bloodvesselLymphocytes homing to the small intestine bind MAdCAM-1 and the chemokine CCL25 on vascular endothelium laminapropriaintestinalepitheliumCCR9MAdCAM-1˜4:°7
+
+Fig.
+α4β7 expressed on circulating lymphocytes primed in gut-associated lymphoid tissues initally binds MAdCAM-1 (upper left panel), then uses CCR9 to move along a CCL25 chemokine gradient to traverse the endothelium and migrate to the intestinal epothelium (upper right panel).
+Similarly, circulating lymphocytes primed in lymph nodes draining the skin bind to the endothelium lining a cutaneous blood vessel by interactions between cutaneous lymphocyte antigen (CLA) and constitutively expressed E-selectin on the endothelial cells (lower left panel).
+Once through the endothelium, effector T lymphocytes are attracted to keratinocytes of the epidermis by the chemokine CCL27, which binds to the receptor CCR10 on lymphocytes (lower right panel).
+They are induced to express the adhesion molecule cutaneous lymphocyte antigen (CLA), an isoform of PSGL-1 that differs in its pattern of glycosylation and binds to E-selectin on cutaneous vascular endothelium (see Fig.
+11.7, lower panels).
+They are analogous to chemokines produced constitutively in lymphoid tissues at steady state, such as CCL19 and CCL21, that direct CCR7-bearing naive T cells along a gradient from the endothelium of HEVs to T-cell zones (Fig.
+11.8).
+This is because activation of the endothelium of local blood vessels by inflammatory cytokines induces expression of selectins, integrin ligands, and chemokines that can recruit any circulating effector or memory T cell that expresses the appropriate trafficking receptors, irrespective of its antigenic specificity.
+Chemokines such as CCL2, which are induced by TH1 cells at inflammatory sites, direct the migration of monocytes through the vascular endothelium and into the infected tissue, where they differentiate into macrophages (see Section 3-17).
+IFN-γ and CD40 ligand synergize in TNF-α, LT-α, and other cytokines on vascular endothelium, which activating the macrophage, which allows it to kill engulfed pathogens.
+Together, the mast-cell-derived mediators increase vascular and epithelial permeability, increase intestinal motility, stimulate the production of mucus by goblet cells, and induce leukocyte recruitment, all of which contribute to the ‘weep and sweep’ response that helps to expel parasites from the host.
+For example, expression of a glycosylated form of PSGL-1, ______, binds ________ on cutaneous vascular endothelium.
+11.5 Multiple Choice: Which of the following statements incorrectly describes TH1 macrophage activation?
+A.
+CD40 ligand sensitizes the macrophage to respond to IFN-γ
+
+B.
+LT-α can substitute for CD40 ligand in macrophage activation
+
+C.
+TNFR-I activation is antagonized by activated TH1 cells
+
+D.
+Macrophages are sensitized to IFN-γ by small amounts of bacterial LPS 11.6 Short Answer: How do M2 macrophages stimulate collagen production in order to promote tissue repair?
+11.7 Multiple Choice: Which of the following is not true concerning type 3 responses?
+A.
+The primary innate effector cells are neutrophils, which are recruited by CXCL8 and CXCL2 and have an increased output due to G-CSF and GM-CSF
+
+B.
+At homeostasis, TH17 cells are present almost exclusively in the intestinal mucosa
+
+C.
+IL-17 is the central cytokine D.
+IL-22 is produced to induce antimicrobial peptide production and epithelial cell proliferation and shedding of natural killer cells
+
+E.
+Baize, S., Leroy, E.M., Georges-Courbot, M.C., Capron, M., Lansoud-Soukate, J., Debre, P., Fisher-Hoch, S.P., McCormick, J.B., and Georges, A.J.: Defective humoral responses and extensive intravascular apoptosis are associated with fatal outcome in Ebola virus-infected patients.
+Nat.
+Med.
+1999, 5:423–426.
+bloodvessellaminapropriaCCR10CCR9MAdCAM-1˜4:°7Gut-homing effector T cells bind MAdCAM-1 on endothelium largeintestinesmallintestineendotheliumepitheliumCCL25E-cadherin˜E:°7CCL28Gut epithelial cells express chemokines specifc for gut-homing T cells
+
+Fig.
+In the Peyer’s patches, this is assisted by binding of the mucosal vascular addressin MAdCAM-1 on HEVs to the L-selectin expressed on naive T cells.
+The lymphocytes express the integrin α4:β7, which binds specifically to MAdCAM‑1 expressed selectively on the endothelium of blood vessels in mucosal tissues.
+This provides the adhesion signal needed for the emigration of cells into the lamina propria.
+This binds to the mucosal vascular addressin MAdCAM-1, found on the endothelial cells that line the blood vessels within the gut wall (see Fig.
+12.9).
+Dimeric IgA that has not bound pIgR is taken up into venules in the lamina propria, which drain intestinal blood to the liver via the portal vein.
+In the liver these small veins (sinusoids) are lined by an endothelium that allows the antibodies access to underlying hepatocytes, which have pIgR on their surface.
+The composition of the microbiota influences susceptibility to many different immunological diseases, metabolic disorders such as obesity, cancer, cardiovascular disease, and even psychiatric disorders.
+Defects in the migration of phagocytic cells to extravascular sites of infection can cause serious immunodeficiency.
+Deficiency in the leukocyte integrin common β2 subunit CD18, which is a component of LFA1, MAC1, and p150:95, prevents the migration of leukocytes into an infected site by abolishing the cells’ ability to adhere tightly to the endothelium.
+Because it was the first LAD to be characterized, it is now referred to as type 1 LAD, or LAD1, and is the most common LAD variant.
+Reduced rolling of leukocytes on the endothelium has been described in rare patients who lack the sialylLewisX antigen owing to a deficiency in the GDPfucosespecific transporter that is involved in the biosynthesis of sialylLewisX and other fucosylated ligands for the selectins.
+This is referred to as type 2 LAD or LAD2.
+LAD3 results from deficiency of Kindlin3, a protein involved in the induction of the highaffinity binding state of β integrins required for firm adhesion.
+Systemic reactions can be limited to a single distant organ, causing hives (also called urticaria) when they target the skin, wheezing (or bronchospasms) when they involve the lungs, and life-threatening lowering of the blood pressure when they target the vascular system.
+Serious systemic reactions are designated by the term anaphylaxis.
+It is not known why sensitization with a particular allergen in one individual leads to local reactions at the time of allergen challenge, whereas sensitization with the same allergen can yield anaphylaxis in another individual.
+In fact, even in a single individual, a challenge that usually yields only a mild local reaction can be followed at the time of another challenge by a severe systemic reaction.
+In the dermis, a perivascular infiltrate is evident.
+The lipid mediators, in particular, can act both rapidly and persistently to cause smooth muscle contraction, increased vascular permeability, and the secretion of mucus, as well as induce the influx and activation of leukocytes, which contribute to allergic inflammation.
+Eicosanoids derive mainly from the membrane-associated fatty acid arachidonic acid.
+These mediators cause a rapid increase in vascular permeability, resulting in visible edema and reddening of the skin (in a skin response) and airway narrowing as result of edema and the constriction of smooth muscle (in an airway response).
+In the skin, histamine acting on H1 receptors on local blood vessels causes an immediate increase in vascular permeability, which leads to extravasation of fluid and edema.
+The late-phase reaction is caused by the continued synthesis and release of inflammatory mediators by mast cells, especially vasoactive mediators such as calcitonin gene-related peptide (CGRP) and vascular endothelial growth factor (VEGF), which cause vasodilation and vascular leakage that result in edema and the recruitment of eosinophils, basophils, monocytes, and lymphocytes.
+The importance of this cellular influx is shown by the ability of glucocorticoid medications to block the late-phase response through their inhibition of cell recruitment, whereas glucocorticoids do not block the immediate response.
+A late-phase reaction can also occur after aerosol exposure to allergen, and is characterized by a second phase of airway narrowing with sustained edema and cellular infiltration into the peribronchial spaces (see Fig.
+14.11, left panel).
+In patients with a clinical history of allergic disease, allergists use the immediate response to help assess and confirm sensitization, and to determine which allergens are responsible.
+In long-standing asthma, for example, the cytokines released by TH2 cells and vasoactive mediators such as calcitonin gene-related peptide and vascular endothelial growth factor result in persistent edema, which results in persistent narrowing of the airways.
+There are two main anatomical distributions of mast cells: those associated with vascularized connective tissues and called connective tissue mast cells (MCCT), and those found in submucosal layers of the gut and respiratory tract and called mucosal mast cells (MCC).
+In an allergic individual, all of these mast cells are coated through their cell-surface Fcε receptors with IgE directed against specific allergens.
+The response to an allergen then depends on which mast cells are activated.
+In anaphylactic shock, a widespread increase in vascular permeability and smooth muscle contraction results from a massive release of histamine and other mast celland basophil-derived mediators such as leukotrienes.
+Severe anaphylactic shock can be rapidly fatal if untreated, but can usually be controlled by the immediate injection of epinephrine, which via stimulation of β-adrenergic receptors causes relaxation of airway smooth muscles, and via stimulation of α-adrenergic receptors reverses the life-threatening cardiovascular effects.
+Systemic allergic reactions can occur following repeated treatment with many classes of drugs.
+A relatively common inducer of IgE-mediated allergic reaction is penicillin and other drugs that share aspects of its structure and immunological reactivity.
+In people who have developed IgE antibodies against penicillin, injection of the drug can cause anaphylaxis and even death.
+While administration of oral penicillin to an allergic individual can also cause anaphylaxis, the symptoms after oral ingestion are usually less severe and very rarely result in death.
+One of the reasons that penicillin is particularly prone to inducing allergic reactions is that it acts as a hapten (see Appendix I, Section A-1); it is a small molecule with a highly reactive β-lactam ring that is crucial for its antibacterial activity.
+This ring reacts with amino groups on host proteins to form covalent conjugates.
+Food allergens that subsequently reach the bloodstream can lead to urticaria, asthma, and, in the most severe cases, systemic anaphylaxis that can lead to cardiovascular collapse (see Section 14-10).
+Certain foods, most importantly peanuts, tree nuts, and shellfish, are particularly associated with severe anaphylaxis.
+The immune complexes bind Fc receptors such as FcγRIII on mast cells and other leukocytes, generating a local inflammatory response and increased vascular permeability.
+These stimulate the expression of adhesion molecules on endothelium and increase local blood vessel permeability, allowing plasma and accessory cells to enter the site, thus causing a visible swelling (Fig.
+14.20).
+24–72 hours A TH1 effector cell recognizes antigen and releases cytokines, which act on vascular endothelium Recruitment of phagocytes and plasma to site of antigen injection causes visible lesion Antigen is injected into subcutaneous tissue and processed by local antigen-presenting cells
+
+Fig.
+14.19 Cellular hypersensitivity reactions.
+These responses are mediated by T cells and require 3–5 days or more to develop.
+TNF-˜ and LT Chemokines lL-3/GM-CSFIFN-˛ Stimulate monocyte production by bone marrow stem cells Recruit macrophages and other leukocytes to site of antigen deposition Induces expression of vascular adhesion molecules.
+Activates macrophages, increasing release of infammatory mediators Cause local tissue destruction.
+Because antibody-mediated injury can target a specific cell or tissue type (for example, autoimmune thyroiditis), or it can result in immune complexes that are deposited in specific vascular beds (for example, rheumatoid arthritis), disease can be organ-specific or systemic.
+The binding of certain rare autoantibodies that fix complement extremely efficiently causes the formation of the membrane‑attack complex on the red cells, leading to intravascular hemolysis (lower right panel).
+Fig.
+Normally, few lymphocytes cross the blood–brain barrier, but if this barrier breaks down, activated CD4 T cells specific for myelin antigens and expressing α4:β1 integrin can bind vascular cell adhesion molecules (VCAMs) on activated endothelium (see Section 11-3), enabling the T cells to migrate out of the blood vessel.
+Inflammation causes increased vascular permeability, and the site becomes heavily infiltrated by TH17 and TH1 effector CD4 T cells, which produce IL-17, IFN-γ, and GM-CSF.
+Graft failure dead graft Antibodies against donor blood group antigens bind vascular endothelium of graft, initiating an in˜ammatory response that occludes blood vessels Graft becomes engorged and purple-colored because of hemorrhage
+
+Fig.
+When the donor organ is grafted into such a recipient, these antibodies bind to the vascular endothelium in the graft, initiating the complement and clotting cascades.
+15-33 Antibodies that react with endothelium cause hyperacute graft rejection.
+Most grafts that are transplanted routinely in clinical medicine are vascularized organ grafts linked directly to the recipient’s circulation.
+All such preexisting antibodies can cause rapid rejection of vascularized grafts because they react with antigens on the vascular endothelial cells of the graft and initiate the complement and blood clotting cascades.
+The vessels of the graft become blocked, or thrombosed, causing its rapid destruction.
+A major component of late failure of vascularized transplanted organs is a chronic reaction called chronic allograft vasculopathy, which is a prominent cause of injury in heart and kidney allografts.
+Multiple mechanisms may contribute to this form of vascular injury, although the major cause is thought to be recurring, subclinical acute rejection events, whether due to the development of allospecific antibodies reactive to the vascular endothelium of the graft (so-called donor-specific antibodies), or to allograft-reactive effector T cells, or both.
+Some forms of immunosuppressive therapy (for example, calcineurin inhibitors such as cyclosporin) also cause vascular injury, although this is typically more limited to very small arteries and causes a different pattern of injury, referred to as arteriolar hyalinosis, that is marked by proteinaceous deposits that narrow the vascular lumen.
+Third, the use of powerful immunosuppressive drugs Endothelial injury enables immune effectors to enter the wall of the artery and to in˜ict increasing damage
+
+Fig.
+Transplantation of the cornea is even more frequent; this tissue is a special case because it is not vascularized, and corneal grafts between unrelated people are usually successful without immunosuppression.
+Many problems other than graft rejection are associated with organ transplantation.
+First, donor organs are difficult to obtain.
+Lakkis, F.G., Arakelov, A., Konieczny, B.T., and Inoue, Y.: Immunologic ignorance of vascularized organ transplants in the absence of secondary lymphoid tissue.
+Nat.
+Med.
+2000, 6:686–688.
+15-33 Antibodies that react with endothelium cause hyperacute graft rejection.
+Griesemer, A., Yamada, K., and Sykes, M.: Xenotransplantation: immunological hurdles and progress toward tolerance.
+Immunol.
+Rev.
+2014, 258:241–258.
+Effector lymphocytes expressing the integrin α4:β1 (VLA-4) bind to VCAM-1 on endothelium in the central nervous system, while those expressing integrin α4:β7 (lamina propria-associated molecule 1) bind to MAdCAM-1 on the endothelium in the gut.
+Certain existing medications, such as the statins and angiotensin-converting enzyme (ACE) inhibitors widely used in the prevention and treatment of cardiovascular disease, can also modulate the immune response in experimental animals.
+Statins are very widely prescribed drugs that block the enzyme 3-hydroxy-3-methylglutaryl-co-enzyme A (HMG-CoA) reductase, thereby reducing cholesterol levels.
+Left panel: interaction between α4:β1 integrin (VLA-4) on lymphocytes and macrophages and VCAM-1 expressed on endothelial cells permits the adhesion of these cells to brain endothelium.
+This facilitates the migration of these cells into the plaques of inflammation in multiple sclerosis.
+Cancer is one of the three leading causes of death in industrialized nations, the others being infectious disease and cardiovascular disease.
+As treatments for infectious diseases and the prevention of cardiovascular disease continue to improve, and the average life expectancy increases, cancer is likely to become the most common fatal disease in these countries.
+Cancers are caused by the uncontrolled growth of the progeny of transformed cells.
+A major problem in treating cancer is controlling metastasis, or the spread of cancerous cells from one part of the body to unconnected parts.
+Curing cancer therefore requires that all the malignant cells be removed or destroyed without killing the patient.
+disseminated intravascular coagulation (DIC) Blood clotting occurring simultaneously in small vessels throughout the body in response to disseminated TNF-α, which leads to the massive consumption of clotting proteins, so that the patient’s blood cannot clot appropriately.
+Seen in septic shock.
+diversion colitis   Inﬂammation and necrosis of intestinal enterocytes following surgical diversion of normal ﬂow of fecal contents due to impaired metabolism resulting from loss of short-chain fatty acids derived from microbiota.
+endothelial cell   Cell type that forms the endothelium, the epithelium of a blood vessel wall.
+endothelium The epithelium that forms the walls of blood capillaries and the lining of larger blood vessels.
+endotoxins Toxins derived from bacterial cell walls released by damaged cells.
+They can potently induce cytokine synthesis and in large amounts can cause a systemic reaction called septic shock or endotoxic shock.
+enteroadherent Escherichia coli Referring to multiple strains of E.
+hepatobiliary route Route whereby mucosally produced dimeric IgA enters the portal veins in the lamina propria, is transported to the liver, and reaches the bile duct by transcytosis.
+This pathway is not of great significance in humans.
+heptamer The conserved seven-nucleotide DNA sequence in the recombination signal sequences (RSSs) ﬂanking gene segments in the immunoglobulin and T-cell receptor loci.
+The antibodies bind to endothelium and trigger the blood-clotting cascade, leading to an engorged, ischemic graft and rapid death of the organ.
+hypereosinophilic syndrome Disease associated with an overproduction of eosinophils.
+hypervariable regions See complementarity-determining regions.
+hypomorphic mutations Applied to mutations that result in reduced gene function.
+IκB A cytoplasmic protein that constitutively associates with the NFκB homodimer, composed of p50 and p65 subunits.
+When IκB is phosphorylated by activated IKK (IκB kinase), IκB becomes degraded and allows the NFκB dimer to be released as an active transcription factor.
+IκB kinase (IKK) See IKK.
+iC3b Inactive complement fragment produced by cleavage of C3b.
+ICAMs   ICAM-1, ICAM-2, ICAM-3.
+IL-1β A cytokine produced by active macrophages that has many effects in the immune response, including the activation of vascular endothelium, activation of lymphocytes, and the induction of fever.
+marginal sinus A blood-filled vascular network that branches from the central arteriole and demarcates each area of white pulp in the spleen.
+It blocks lymphocytes' adhesion to endothelium, impairing their migration into tissues.
+patrolling monocyte A form of circulating monocyte that adheres to and surveys the vascular endothelium, distinguished from classical monocytes by its low expression of Ly6C.
+shear-resistant rolling The capacity of neutrophils to maintain attached to the vascular endothelium under high rates of ﬂow—or shear—enabled by specialized plasma membrane extensions called slings.
+shingles Disease caused when herpes zoster virus (the virus that causes chickenpox) is reactivated later in life in a person who has had chickenpox.
+SHIP (SH2-containing inositol phosphatase) An SH2-containing inositol phosphatase that removes the phosphate from PIP3 to produce PIP2.
+shock The potentially fatal circulatory collapse caused by the systemic actions of cytokines such as TNF-α.
+SHP (SH2-containing phosphatase) An SH2-containing protein phosphatase.
+signal joint The noncoding joint formed in DNA by the recombination of RSSs during V(D)J recombination.
+Cf.
+coding joint.
+signal peptide The short N-terminal peptide sequence responsible for directing newly synthesized proteins into the secretory pathway.
+signal transducers and activators of transcription (STATs) See Janus kinase (JAK) family.
+signaling scaffold A configuration of proteins and modifications, such as phosphorylation or ubiquitination, that facilitates signaling by binding various enzymes and their substrates.
+sulfated sialyl-LewisX A sulfated tetrasaccharide carbohydrate structure attached to many cell surface proteins, it binds the P-selectin and E-selectin molecules on the surface of cells, such as neutrophils, that mediate interactions with the endothelium.
+superoxide dismutase (SOD) An enzyme that converts the superoxide ion produced in the phagolysosome into hydrogen peroxide, a substrate for further reactive antimicrobial metabolites.
+suppressor of cytokine signaling (SOCS)   Regulatory protein that interacts with JAK kinases to inhibit signaling by activated receptors.
+talin An intracellular protein involved in the linkage of activated integrins, such as LFA-1, to the cytoskeleton to allow changes in cellular motility and migration, such as in the diapedesis of neutrophils across the vascular endothelium.
+VCAM-1 An adhesion molecule expressed by vascular endothelium at sites of inﬂammation; it binds the integrin VLA-4, which allows effector T cells to enter sites of infection.
+V(D)J recombinase A multiprotein complex containing RAG-1 and RAG-2, as well as other proteins involved in cellular DNA repair.

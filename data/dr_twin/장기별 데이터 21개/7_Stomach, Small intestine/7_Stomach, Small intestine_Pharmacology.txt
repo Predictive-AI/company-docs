@@ -1,0 +1,395 @@
+Other body fluids in which pH differences from blood pH may cause trapping or reabsorption are the contents of the stomach (normal pH 1.9–3) and small intestine (pH 7.5–8), breast milk (pH 6.4–7.6), aqueous humor (pH 6.4–7.5), and vaginal and prostatic secretions (pH 3.5–7).
+As indicated by Table 1–3, a large number of drugs are weak bases.
+Most of these bases are amine-containing molecules.
+The nitrogen of a neutral amine has three atoms associated with it plus a pair of unshared electrons (see the display that follows).
+The three atoms may consist of one carbon or a chain of carbon atoms (designated “R”) and two hydrogens (a primary amine), two carbons and one hydrogen (a secondary amine), or three carbon atoms (a tertiary amine).
+Each of these three forms may reversibly bind a proton with the unshared electrons.
+Some drugs have a fourth carbon-nitrogen bond; these are quaternary amines.
+However, the quaternary amine is permanently charged and has no unshared electrons with which to reversibly bind a proton.
+Therefore, primary, secondary, and tertiary amines may undergo reversible protonation and vary their lipid solubility with
+
+TABLE 1–3 Ionization constants of some common drugs.
+1The pKa is that pH at which the concentrations of the ionized and nonionized forms are equal.
+2More than one ionizable group.
+3Isoelectric point.
+pH, but quaternary amines are always in the poorly lipid-soluble charged form.
+Placebo adverse effects and “toxicity” also occur but usually involve subjective effects: stomach upset, insomnia, sedation, and so on.
+Subject bias effects can be quantitated—and minimized relative to the response measured during active therapy—by the single-blind design.
+This involves use of a placebo as described above, administered to the same subjects in a crossover design, if possible, or to a separate control group of well-matched subjects.
+Observer bias can be taken into account by disguising the identity of the medication being used—placebo or active form—from both the subjects and the personnel evaluating the subjects’ responses (double-blind design).
+In this design, a third party holds the code identifying each medication packet, and the code is not broken until all the clinical data have been collected.
+Drug effects seen in clinical trials are obviously affected by the patient taking the drugs at the dose and frequency prescribed.
+After oral administration, many drugs (eg, isoproterenol, meperidine, pentazocine, morphine) are absorbed intact from the small intestine and transported first
+
+FIGURE 4–1 Phase I and phase II reactions, and direct elimination, in drug biodisposition.
+Phase II reactions may also precede phase I reactions.
+In the small intestine, for example, these neurons contain one or more of the following: nitric oxide synthase (which produces nitric oxide, NO), calcitonin gene-related peptide, cholecystokinin, dynorphin, enkephalins, gastrin-releasing peptide, 5-hydroxytryptamine (5-HT, serotonin), neuropeptide Y, somatostatin, substance P, and vasoactive intestinal peptide (VIP).
+Muscarinic agonists do not cause contraction of the ileum in mutant mice lacking M2 and M3 receptors.
+These disorders include postoperative ileus (atony or paralysis of the stomach or bowel following surgical manipulation) and congenital megacolon.
+This was thought to result from a selective blockade of excitatory M1 muscarinic receptors on vagal ganglion cells innervating the stomach, as suggested by their high ratio of M1 to M3 affinity (Table 8–1).
+However, carbachol was found to stimulate gastric acid secretion in animals with M1 receptors knocked out; M3 receptors were implicated and pirenzepine opposed this effect of carbachol, an indication that pirenzepine is selective but not specific for M1 receptors.
+Gastrointestinal smooth muscle motility is affected from the stomach to the colon.
+In general, antimuscarinic drugs diminish the tone and propulsive movements; the walls of the viscera are relaxed.
+Therefore, gastric emptying time is prolonged, and intestinal transit time is lengthened.
+Diarrhea due to overdosage with parasympathomimetic agents is readily stopped, and even diarrhea caused by nonautonomic agents can usually be temporarily controlled.
+However, intestinal “paralysis” induced by antimuscarinic drugs is temporary; local mechanisms within the enteric nervous system usually reestablish at least some peristalsis after 1–3 days of antimuscarinic drug therapy.
+6.
+Some of these produce simple upset stomach; others can have disulfiram-like effects; some cause hallucinations; and a few mushrooms (eg, Inocybe species) can produce signs of muscarinic excess: nausea, vomiting, diarrhea, urinary urgency, sweating, salivation, and sometimes bronchoconstriction.
+Parenteral atropine, 1–2 mg, is effective treatment in such intoxications.
+Despite its name, Amanita muscaria contains not only muscarine (the alkaloid was named after the mushroom), but also numerous other alkaloids, including antimuscarinic agents, and ingestion of A muscaria often causes signs of atropine poisoning, not muscarine excess.
+Delayed-onset mushroom poisoning, usually caused by Amanita phalloides, Amanita virosa, Galerina autumnalis, or Galerina marginata, manifests its first symptoms 6–12 hours after ingestion.
+A second important nonneuronal site of histamine storage and release is the enterochromaffin-like (ECL) cells of the fundus of the stomach.
+ECL cells release histamine, one of the primary gastric acid secretagogues, to activate the acid-producing parietal cells of the mucosa (see Chapter 62).
+Storage & Release of Histamine
+
+The stores of histamine in mast cells can be released through several mechanisms.
+A.
+Immunologic Release
+
+Immunologic processes account for the most important pathophysiologic mechanism of mast cell and basophil histamine release.
+Tissue and Organ System Effects of Histamine
+
+Histamine exerts powerful effects on smooth and cardiac muscle, on certain endothelial and nerve cells, on the secretory cells of the stomach, and on inflammatory cells.
+However, sensitivity to histamine varies greatly among species.
+Guinea pigs are exquisitely sensitive; humans, dogs, and cats somewhat less so; and mice and rats very much less so.
+1.
+Nervous system—Histamine is a powerful stimulant of sensory nerve endings, especially those mediating pain and itching.
+This H1-mediated effect is an important component of the urticarial response and reactions to insect and nettle stings.
+Some evidence suggests that local high concentrations can also depolarize efferent (axonal) nerve endings (see Triple Response, item 8 in this list).
+Gastrointestinal tract smooth muscle—Histamine causes contraction of intestinal smooth muscle, and histamine-induced contraction of guinea pig ileum is a standard bioassay for this amine.
+The human gut is not as sensitive as that of the guinea pig, but large doses of histamine may cause diarrhea, partly as a result of this effect.
+This action of histamine is mediated by H1 receptors.
+3.
+The development of H2-receptor antagonists was based on the observation that H1 antagonists had no effect on histamine-induced acid secretion in the stomach.
+Molecular manipulation of the histamine molecule resulted in drugs that blocked acid secretion and had no H1 agonist or antagonist effects.
+Like the other histamine receptors, the H2 receptor displays constitutive activity, and some H2 blockers are inverse agonists.
+The high prevalence of peptic ulcer disease created great interest in the therapeutic potential of the H2-receptor antagonists when first discovered.
+Although these agents are not the most efficacious available, their ability to reduce gastric acid secretion with very low toxicity has made them extremely popular as over-the-counter preparations.
+These drugs are discussed in more detail in Chapter 62.
+Although no selective H3 or H4 ligands are presently available for general clinical use, there is great interest in their therapeutic potential.
+H3-selective ligands may be of value in sleep disorders, narcolepsy, obesity, and cognitive and psychiatric disorders.
+Tiprolisant, an inverse H3-receptor agonist, has been shown to reduce sleep cycles in mutant mice and in humans with narcolepsy.
+Increased obesity has been demonstrated in both H1and H3-receptor knockout mice; however, H3 inverse agonists decrease feeding in obese mouse models.
+As noted in Chapter 29, several atypical antipsychotic drugs have significant affinity for H3 receptors (and cause weight gain).
+Because of the homology between the H3 and H4 receptors, some H3 ligands also have affinity for the H4 receptor.
+H4 blockers have potential in chronic inflammatory conditions such as asthma, in which eosinophils and mast cells play a prominent role.
+Furthermore, surgery that bypasses the stomach and upper small intestine (but not simple restrictive banding) rapidly reverses some aspects of the metabolic syndrome even before significant loss of weight.
+It is of some value in serotonin syndrome, but because it is available only in tablet form, cyproheptadine must be crushed and administered by stomach tube in unconscious patients.
+Clorazepate, a prodrug, is converted to its active form, desmethyldiazepam (nordiazepam), by acid hydrolysis in the stomach.
+Two upperclassmen carried him to a bedroom, placed him on his stomach, and positioned a trash can nearby.
+Approximately 10 minutes later, the freshman was found unconscious and covered with vomit.
+There was a delay in treatment because the upperclassmen called the college police instead of calling 911.
+After the call was transferred to 911, emergency medical technicians responded quickly and discovered that the young man was not breathing and that he had choked on his vomit.
+He was rushed to the hospital, where he remained in a coma for 2 days before ultimately being pronounced dead.
+The presence of food in the stomach delays absorption by slowing gastric emptying.
+These enzymes are located mainly in the liver, but small amounts are found in other organs such as the brain and stomach.
+Some metabolism of ethanol by ADH occurs in the stomach in men, but a smaller amount occurs in women, who appear to have lower levels of the gastric enzyme.
+Alcohol also injures the small intestine, leading to diarrhea, weight loss, and multiple vitamin deficiencies.
+Malnutrition from dietary deficiency and vitamin deficiencies due to malabsorption are common in alcoholism.
+Malabsorption of water-soluble vitamins is especially severe.
+B.
+Nervous System 1.
+Tolerance and dependence—The consumption of alcohol in high doses over a long period results in tolerance and in physical and psychological dependence.
+Both drugs are absorbed by the l-amino acid transport system, which is found only in the upper small intestine.
+The oral bioavailability of gabapentin decreases with increasing dose because of saturation of this transport system.
+Levodopa is rapidly absorbed from the small intestine, but its absorption depends on the rate of gastric emptying and the pH of the gastric contents.
+Finally, therapy by infusion of carbidopa-levodopa into the duodenum or upper jejunum appears to be safe and is superior to a number of oral combination therapies in patients with advanced levodopa-responsive parkinsonism with response fluctuations.
+This action is due to dopamine-receptor blockade, both centrally (in the chemoreceptor trigger zone of the medulla) and peripherally (on receptors in the stomach).
+Some drugs, such as prochlorperazine and benzquinamide, are promoted solely as antiemetics.
+Phenothiazines with shorter side chains have considerable H1-receptor-blocking action and have been used for relief of pruritus or, in the case of promethazine, as preoperative sedatives.
+CYP3A4 is also present in the mucosa of the small intestine and contributes to the first-pass metabolism of fentanyl when it is taken orally.
+In the stomach, motility (rhythmic contraction and relaxation) may decrease but tone (persistent contraction) may increase—particularly in the central portion; gastric secretion of hydrochloric acid is decreased.
+Small intestine resting tone is increased, with periodic spasms, but the amplitude of nonpropulsive contractions is markedly decreased.
+Iron is absorbed in the duodenum and proximal jejunum, although the more distal small intestine can absorb iron if necessary.
+Iron absorption increases in response to low iron stores or increased iron requirements.
+Total iron absorption increases to 1–2 mg/d in menstruating women and may be as high as 3–4 mg/d in pregnant women.
+Iron is available in a wide variety of foods but is especially abundant in meat.
+The iron in meat protein can be efficiently absorbed, because heme iron in meat hemoglobin and myoglobin can be absorbed intact without first having to be dissociated into elemental iron (Figure 33–1).
+Iron in other foods, especially vegetables and grains, is often tightly bound to organic compounds and is much less available for absorption.
+Nonheme iron in foods and iron in inorganic iron salts and complexes must be reduced by a ferrireductase to ferrous iron (Fe2+) before it can be absorbed by intestinal mucosal cells.
+Iron crosses the luminal membrane of the intestinal mucosal cell by two mechanisms: active transport of ferrous iron by the divalent metal transporter DMT1, and absorption of iron complexed with heme (Figure 33–1).
+Together with iron split
+
+TABLE 33–1 Iron distribution in normal adults.1 1Values are based on data from various sources and assume that normal men weigh 80 kg and have a hemoglobin level of 16 g/dL and that normal women weigh 55 kg and have a hemoglobin level of 14 g/dL.
+Adapted, with permission, from Kushner JP: Hypochromic anemias.
+In: Wyngaarden JB, Smith LH (editors).
+Cecil Textbook of Medicine, 18th ed.
+Saunders, 1988.
+Copyright Elsevier.
+Vitamin B12 is sometimes called extrinsic factor to differentiate it from intrinsic factor, a protein secreted by the stomach that is required for gastrointestinal uptake of dietary vitamin B12.
+The average American diet contains 5–30 mcg of vitamin B12 daily, 1–5 mcg of which is usually absorbed.
+Intrinsic factor combines with the vitamin B12 that is liberated from dietary sources in the stomach and duodenum, and the intrinsic factor–vitamin B12 complex is subsequently absorbed in the distal ileum by a highly selective receptor-mediated transport system.
+Vitamin B12 deficiency in humans most often results from malabsorption of vitamin B12 due either to lack of intrinsic factor or to loss or malfunction of the absorptive mechanism in the distal ileum.
+The most common causes of vitamin B12 deficiency are pernicious anemia, partial or total gastrectomy, and conditions that affect the distal ileum, such as malabsorption syndromes, inflammatory bowel disease, or small bowel resection.
+Strict vegans eating a diet free of meat and dairy products may become B12 deficient.
+Pernicious anemia results from defective secretion of intrinsic factor by the gastric mucosal cells.
+Patients with pernicious anemia have gastric atrophy and fail to secrete intrinsic factor (as well as hydrochloric acid).
+These patients frequently have autoantibodies to intrinsic factor.
+Historically, the Schilling test demonstrated diminished absorption of radioactively labeled vitamin B12, which is corrected when intrinsic factor is administered with radioactive B12, since the vitamin can then be normally absorbed.
+This test is now rarely performed due to use of radioactivity in the assay.
+Vitamin B12 deficiency also occurs when the region of the distal ileum that absorbs the vitamin B12–intrinsic factor complex is damaged, as when the ileum is involved with inflammatory bowel disease or when the ileum is surgically resected.
+In these situations, radioactively labeled vitamin B12 is not absorbed in the Schilling test, even when intrinsic factor is added.
+Rare cases of vitamin B12 deficiency in children have been found to be secondary to congenital deficiency of intrinsic factor or to defects of the receptor sites for vitamin B12–intrinsic factor complex located in the distal ileum.
+Alternatives to the Schilling test include testing for intrinsic factor antibodies and testing for elevated homocysteine and methylmalonic acid levels (Figure 33–2) to make a diagnosis of pernicious anemia with high sensitivity and specificity.
+Almost all cases of vitamin B12 deficiency are caused by malabsorption of the vitamin; therefore, parenteral injections of vitamin B12 are required for therapy.
+For patients with potentially reversible diseases, the underlying disease should be treated after initial treatment with parenteral vitamin B12.
+Most patients, however, do not have curable deficiency syndromes and require lifelong treatment with vitamin B12.
+Vitamin B12 for parenteral injection is available as cyanocobalamin or hydroxocobalamin.
+Hydroxocobalamin is preferred because it is more highly protein-bound and therefore remains longer in the circulation.
+Initial therapy should consist of 100–1000 mcg of vitamin B12 intramuscularly daily or every other day for 1–2 weeks to replenish body stores.
+Maintenance therapy consists of 100–1000 mcg intramuscularly once a month for life.
+Unaltered folic acid is readily and completely absorbed in the proximal jejunum.
+Dietary folates, however, consist primarily of polyglutamate forms of N 5-methyltetrahydrofolate.
+Before absorption, all but one of the glutamyl residues of the polyglutamates must be hydrolyzed by the enzyme α-1-glutamyl transferase (“conjugase”) within the brush border of the intestinal mucosa.
+Mechanism of Action
+
+Bile acids, metabolites of cholesterol, are normally efficiently reabsorbed in the jejunum and ileum (Figure 35–2).
+Its properties are very similar to those of other NSAIDs, though it may be less damaging to the stomach.
+Unfortunately, higher dosages (eg, 1500–2000 mg/d) are often needed, and this is a very expensive NSAID.
+Naproxen is a naphthylpropionic acid derivative.
+It is the only NSAID presently marketed as a single enantiomer.
+Naproxen’s free fraction is significantly higher in women than in men, but half-life is similar in both sexes (Table 36–1).
+Naproxen is effective for the usual rheumatologic indications and is available in a slow-release formulation, as an oral suspension, and over the counter.
+A topical preparation and an ophthalmic solution are also available.
+The incidence of upper GI bleeding in over-the-counter use is low but still double that of over-the-counter ibuprofen (perhaps due to a dose effect).
+Rare cases of allergic pneumonitis, leukocytoclastic vasculitis, and pseudoporphyria as well as the common NSAID-associated adverse effects have been noted.
+Oxaprozin is another propionic acid derivative NSAID.
+Thyroxine is absorbed best in the duodenum and ileum; absorption is modified by intraluminal factors such as food, drugs, gastric acidity, and intestinal flora.
+Oral bioavailability of current preparations of l-thyroxine averages 70 to 80% (Table 38–1).
+In contrast, T3 is almost completely absorbed (95%).
+Since interactions with certain foods (eg, bran, soy, coffee) and drugs (Table 38–3) can impair its absorption, thyroxine should be administered on an empty stomach (eg, 60 minutes before meals, 4 hours after meals, or at bedtime) to maintain TSH within an optimal range of 0.5–2.5 mIU/L.
+Its long half-life of 7 days permits once-daily dosing.
+Children should be monitored for normal growth and development.
+Serum TSH and free thyroxine should always be measured before a change in dosage to avoid transient serum alterations.
+For optimal absorption, levothyroxine should be taken orally 60 minutes before meals on an empty stomach or at bedtime, and separated by 4 hours from her calcium administration.
+Lower thyroxine doses may also be sufficient if her omeprazole is stopped.
+Once weekly thyroxine injections may be effective in those with ongoing nonadherence.
+Metformin interferes with the calcium-dependent absorption of vitamin B12–intrinsic factor complex in the terminal ileum, and vitamin B12 deficiency can occur after many years of metformin use.
+These adverse effects tend to diminish with ongoing use because chronic expo sure to carbohydrate induces the expression of α-glucosidase in the jejunum and ileum, increasing distal small intestine glucose absorption and minimizing the passage of carbohydrate into the colon.
+Although not a problem with monotherapy or combina tion therapy with a biguanide, hypoglycemia may occur with con current sulfonylurea treatment.
+Hypoglycemia should be treated with glucose (dextrose) and not sucrose, whose breakdown may be blocked.
+This amount represents net absorption, because both absorption (principally in the duodenum and upper jejunum) and secretion (principally in the ileum) occur.
+The quantity of phosphorus in the American diet is about the same as that of calcium.
+However, the efficiency of absorption (principally in the jejunum) is greater, ranging from 70% to 90%, depending on intake.
+Food reduces absorption even further, necessitating their administration on an empty stomach.
+A major adverse effect of oral forms of the bisphosphonates (risedronate, alendronate, ibandronate) is esophageal and gastric irritation, which limits the use of this route by patients with upper gastrointestinal disorders.
+This complication can be circumvented with infusions of pamidronate, zoledronate, and ibandronate.
+Bisphosphonates are poorly absorbed and must be given on an empty stomach or infused intravenously.
+At the higher oral doses used in the treatment of Paget’s disease, alendronate causes gastric irrita-tion, but this is not a significant problem at the doses recom-mended for osteoporosis when patients are instructed to take the drug with a glass of water and remain upright.
+The malabsorption of vitamin D is probably not limited to exogenous vitamin D as the liver secretes into bile a substantial number of vitamin D metabolites and conjugates that are normally reabsorbed in (presumably) the distal jejunum and ileum.
+Interference with this process could deplete the body of endogenous vitamin D metabolites in addition to limiting absorption of dietary vitamin D.
+In mild forms of malabsorption, high doses of vitamin D (25,000–50,000 IU one to three times per week) should suffice to raise serum levels of 25(OH)D into the normal range.
+Many patients with severe disease do not respond to vitamin D.
+Absorption occurs mainly in the upper small intestine and is impaired by multivalent cations (Ca2+, Mg2+, Fe2+, Al3+); by dairy products and antacids, which contain multivalent cations; and by alkaline pH.
+Tetracycline and demeclocycline should be administered on an empty stomach, while doxycycline and minocycline absorption is not impaired by food.
+Specially buffered doxycycline and minocycline solutions are formulated for intravenous administration.
+Tetracyclines are 40–80% bound by serum proteins.
+Erythromycin base is destroyed by stomach acid and must be administered with enteric coating.
+Food interferes with absorption.
+Oral absorbable sulfonamides are absorbed from the stomach and small intestine and distributed widely to tissues and body fluids (including the central nervous system and cerebrospinal fluid), placenta, and fetus.
+Protein binding varies from 20% to over 90%.
+Isoniazid is readily absorbed from the gastrointestinal tract, optimally on an empty stomach; peak concentrations may be decreased by up to 50% when taken with a fatty meal.
+Didanosine NRTI1 Tablets, 400 mg qd or 200 mg bid3 Take on an empty stomach.
+↑ liver enzymes prenavir/ritonavir, tipranavir/ritonavir, or rifampin or if certain INSTI mutations: 50 mg bid
+
+Efavirenz NNRTI 600 mg qd Take on an empty stomach, Neuropsychiatric symptoms, See footnote 4.
+Avoid elvitegravir/ at bedtime.
+Rash, nausea, diarrhea
+
+Fosamprenavir PI2 1400 mg bid or 700 mg bid with ritonavir Rash, diarrhea, nausea, head100 mg bid or 1400 mg daily with ritonavir ache, ↑ liver enzymes
+
+Indinavir PI2 800 mg tid or 800 mg bid with ritonavir Best on an empty stomach.
+Nephrolithiasis, nausea, 100–200 mg bid; adjust dose in cirrhosis Drink at least 48 oz liquid indirect hyperbilirubinemia, daily.
+Separate dosing from headache, diarrhea; posddI by ≥1 h.
+sible increase in myocardial infarction
+
+See footnote 4.
+Avoid atazanavir, efavirenz, elvitegravir/cobicistat, fosamprenavir, indinavir, tipranavir.
+See footnote 4.
+Avoid elvitegravir/ cobicistat, etravirine, lopinavir/ritonavir, nevirapine.
+Since toxicity may increase owing to increased bioavailability after a high-fat meal, efavirenz should be taken on an empty stomach.
+Efavirenz is principally metabolized by CYP3A4 and CYP2B6 to inactive hydroxylated metabolites; the remainder is eliminated in the feces as unchanged drug.
+Indinavir requires an acidic environment for optimum solubility and therefore must be consumed on an empty stomach or with a small, low-fat, low-protein meal for maximal absorption (60–65%).
+The serum half-life is 1.5–2 hours, protein binding is ~60%, and the drug has a high level of cerebrospinal fluid penetration (up to 76% of serum levels).
+Excretion is primarily fecal.
+Oral bioavailability approaches 100% but is decreased by food; therefore, entecavir should be taken on an empty stomach.
+It infrequently causes nausea, epigastric pain, abdominal cramps, and headache, and these symptoms are more common with higher dosages and when the drug is taken on an empty stomach.
+Albendazole is administered on an empty stomach when used These treatments typically achieve good cure rates and marked against intraluminal parasites but with a fatty meal when used reduction in egg counts in those not cured.
+For hookworm against tissue parasites.
+Onchocerciasis—Treatment is with a single oral dose of ivermectin, 150 mcg/kg, with water on an empty stomach.
+Doses are repeated; regimens vary from monthly to less frequent (every 6–12 months) dosing schedules.
+The adult dose of niclosamide is 2 g once, given in the morning on an empty stomach.
+The tablets must be chewed thoroughly and then swallowed with water.
+1.
+Taenia saginata (beef tapeworm), Taenia solium (pork tapeworm), and Diphyllobothrium latum (fish tapeworm)—A single 2-g dose of niclosamide results in cure rates of over 85% for D latum and about 95% for T saginata.
+It is probably equally effective against T solium.
+It also has activity against a wide range of solid tumors, including cancers of the breast, stomach, pancreas, esophagus, liver, head and neck, and anus.
+Doxorubicin is one of the most important anti-cancer drugs in clinical practice, with major clinical activity in cancers of the breast, endometrium, ovary, testicle, thyroid, stomach, bladder, liver, and lung; in soft tissue sarcomas; and in several childhood cancers, including neuroblastoma, Ewing’s sarcoma, osteosarcoma, and rhabdomyosarcoma.
+Gastric lavage is not recommended as it may promote aspiration from the stomach into the lungs.
+Once the paraquat is absorbed, treatment is successful in less than 50% of cases.
+Other cancers (colon, laryngeal, stomach, and perhaps even lymphoma) are increased in asbestos-exposed patients.
+The mechanism for asbestos-caused cancer is not yet delineated.
+Arguments that chrysotile asbestos does not cause mesothelioma are contradicted by many epidemiologic studies of worker populations.
+Recognition that all forms of asbestos are dangerous and carcinogenic has led many countries to ban all uses of asbestos.
+Countries such as Canada, Zimbabwe, Russia, Brazil, and others that still produce asbestos argue that asbestos can be used safely with careful workplace environmental controls.
+However, studies of industrial practice make the “safe use” of asbestos highly improbable.
+Recent attempts to limit international trade in asbestos have been thwarted by heavy pressure from the asbestos industry and the producing countries.
+Information on countries that currently ban asbestos and the International Ban Asbestos movement may be found at http://ibasecretariat.org/ alpha_ban_list.php.
+Occupational and environmental poisoning with metals, metalloids, and metal compounds is a major health problem.
+Toxic metal exposure occurs in many industries, in the home, and elsewhere in the nonoccupational environment.
+The classic metal poisons (arsenic, lead, and mercury) continue to be widely used.
+(Treatment of their toxicities is discussed in Chapter 57.) Occupational exposure and poisoning due to beryllium, cadmium, manganese, and uranium are relatively new occupational problems.
+In 2016, cobalt and cobalt-releasing compounds were listed by the National Institute of Environmental Health Sciences as “reasonably anticipated to be” human carcinogens.
+Beryllium (Be) is a light alkaline metal that confers special properties on the alloys and ceramics in which it is incorporated.
+Low dietary calcium, iron deficiency, and ingestion on an empty stomach all have been associated with increased lead absorption.
+Therefore, drugs that are absorbed primarily in the stomach may be absorbed more completely than anticipated.
+In the case of drugs absorbed in the small intestine, therapeutic effect may be delayed.
+Peristalsis in the neonate is irregular and may be slow.
+The fraction of drug absorbed in the small intestine may therefore be unpredictable; more than the usual amount of drug may be absorbed if peristalsis is slowed, and this could result in toxicity from an otherwise standard dose.
+Table 59–3 summarizes data on oral bioavailability of various drugs in neonates compared with older children and adults.
+An increase in peristalsis, as in diarrheal conditions, tends to decrease the extent of absorption, because contact time with the large absorptive surface of the intestine is decreased.
+Gastrointestinal enzyme activities tend to be lower in the newborn than in the adult.
+Activities of α-amylase and other pancreatic enzymes in the duodenum are low in infants up to 4 months of age.
+She was diag-nosed with Crohn’s disease 2 years ago, and it involves her terminal ileum and proximal colon, as confirmed by colonoscopy and small bowel radiography.
+She was initially treated with mesalamine and budesonide with good response, but over the last 2 months, she has had a relapse of her symptoms.
+When acetylcholine (from vagal postganglionic nerves) and gastrin (released from antral G cells into the blood) bind to the parietal
+
+Antrum of stomach Fundus of stomach
+
+FIGURE 62–1 Schematic model for physiologic control of hydrogen ion (acid) secretion by the parietal cells of the gastric fundic glands.
+Parietal cells are stimulated to secrete acid (H+) by gastrin (acting on gastrin/CCK-B receptor), acetylcholine (M3 receptor), and histamine (H2 receptor).
+Acid is secreted across the parietal cell canalicular membrane by the H+/K+-ATPase proton pump into the gastric lumen.
+After passing through the stomach into the alkaline intestinal lumen, the enteric coatings dissolve and the prodrug is absorbed.
+For children or patients with dysphagia or enteral feeding tubes, capsule formulations (but not tablets) may be opened and the microgranules mixed with apple or orange juice or mixed with soft foods (eg, applesauce).
+Esomeprazole, omeprazole, and pantoprazole are also available as oral suspensions.
+Lansoprazole is available as a tablet formulation that disintegrates in the mouth, and rabeprazole is available in a formulation that may be sprinkled on food.
+Omeprazole is also available as a powder formulation (capsule or packet) that contains sodium bicarbonate (1100–1680 mg NaHCO3; 304–460 mg of sodium) to protect the naked (non-enteric-coated) drug from acid degradation.
+When administered on an empty stomach by
+
+FIGURE 62–3 Molecular structure of the proton-pump inhibitors: omeprazole, lansoprazole, pantoprazole, and the sodium salt of rabeprazole.
+Omeprazole and esomeprazole have the same chemical structure (see text).
+mouth or enteral tube, this “immediate-release” suspension results in rapid omeprazole absorption (Tmax < 30 minutes) and onset of acid inhibition.
+The PPIs are lipophilic weak bases (pKa 4–5) and, after intestinal absorption, diffuse readily across lipid membranes into acidified compartments (eg, the parietal cell canaliculus).
+The prodrug rapidly becomes protonated within the canaliculus and is concentrated more than 1000-fold by Henderson-Hasselbalch trapping (see Chapter 1).
+There, it rapidly undergoes a molecular conversion to the active form, a reactive thiophilic sulfenamide cation, which forms a covalent disulfide bond with the H+/K+-ATPase, irreversibly inactivating the enzyme.
+The pharmacokinetics of available PPIs are shown in Table 62–2.
+Immediate-release omeprazole has a faster onset of acid inhibition than other oral formulations.
+Although differences in pharmacokinetic profiles may affect speed of onset and duration of acid inhibition in the first few days of therapy, they are of little clinical importance with continued daily administration.
+The bioavailability of all agents is decreased approximately 50% by food; hence, the drugs should be administered on an empty stomach.
+In a fasting state, only 10% of proton pumps are actively secreting acid and susceptible to inhibition.
+PPIs should be administered approximately 1 hour before a meal (usually breakfast), so that the peak serum concentration coincides with the maximal activity of proton-pump secretion.
+The drugs have a short serum half-life of about 1.5 hours, but acid inhibition lasts up to 24 hours owing to the irreversible inactivation of the proton pump.
+At least 18 hours are required for synthesis of new H+/K+-ATPase pump molecules.
+Because not all proton pumps are inactivated with the first dose of medication, up to 3–4 days of daily medication are required before the full acid-inhibiting potential is reached.
+Similarly, after stopping the drug, it takes 3–4 days for full acid secretion to return.
+Respiratory and enteric infections—Gastric acid is an important barrier to colonization and infection of the stomach and intestine from ingested bacteria.
+Increases in gastric bacterial concentrations are detected in patients taking PPIs, which is of unknown clinical significance.
+Sucralfate is administered in a dosage of 1 g four times daily on an empty stomach (at least 1 hour before meals).
+At present, its clinical uses are limited.
+Sucralfate (administered as a slurry through a nasogastric tube) reduces the incidence of clinically significant upper gastrointestinal bleeding in critically ill patients hospitalized in the intensive care unit, although it is slightly less effective than intravenous H2 antagonists.
+Sucralfate is still used by many clinicians for prevention of stress-related bleeding because of concerns that acid inhibitory therapies (antacids, H2 antagonists, and PPIs) may increase the risk of nosocomial pneumonia.
+Because it is not absorbed, sucralfate is virtually devoid of systemic adverse effects.
+Constipation occurs in 2% of patients due to the aluminum salt.
+Bismuth subsalicylate undergoes rapid dissociation within the stomach, allowing absorption of salicylate.
+Agents that stimulate the small intestine may be beneficial for postoperative ileus or chronic intestinal pseudo-obstruction.
+The acetylcholinesterase inhibitor neostigmine can enhance gastric, small intestine, and colonic emptying.
+These agents increase esophageal peristaltic amplitude, increase lower esophageal sphincter pressure, and enhance gastric emptying but have no effect on small intestine or colonic motility.
+Metoclopramide and domperidone also block dopamine D2 receptors in the chemoreceptor trigger zone of the medulla (area postrema), resulting in potent antinausea and antiemetic action.
+1.
+Gastroesophageal reflux disease—Metoclopramide is available for clinical use in the USA; domperidone is available in many other countries.
+These agents are sometimes used in the treatment of symptomatic GERD but are not effective in patients with erosive esophagitis.
+Metoclopramide is sometimes administered in hospitalized patients to promote advancement of nasoenteric feeding tubes from the stomach into the duodenum.
+3.
+Nonulcer dyspepsia—These agents lead to symptomatic improvement in a small number of patients with chronic dyspepsia.
+4.
+Prevention of vomiting—Because of their potent antiemetic action, metoclopramide and domperidone are used for the prevention and treatment of emesis.
+5.
+Postpartum lactation stimulation—Domperidone is sometimes recommended to promote postpartum lactation (see also Adverse Effects).
+It acts by stimulating the type 2 chloride channel (ClC-2) in the small intestine.
+This increases chloride-rich fluid secretion into the intestine, which stimulates intestinal motility and shortens intestinal transit time.
+Over 50% of patients experience a bowel movement within 24 hours of taking one dose.
+A dose of 24 mcg orally twice daily is the recommended dose for treatment of chronic constipation.
+Conjugated bile salts are normally absorbed in the terminal ileum.
+Disease of the terminal ileum (eg, Crohn’s disease) or surgical resection leads to malabsorption of bile salts, which may cause colonic secretory diarrhea.
+As discussed previously, lubiprostone is a prostanoic acid derivative that stimulates the type 2 chloride channel (ClC-2) in the small intestine.
+Lubiprostone is approved for the treatment of women with IBS with predominant constipation.
+Its efficacy for men with IBS is unproven.
+The approved dose for IBS is 8 mcg twice daily (compared with 24 mcg twice daily for chronic constipation).
+In clinical trials, lubiprostone resulted in modest clinical benefit—only 8% more patients than with placebo.
+Also discussed previously, linaclotide is a guanylyl cyclase-C agonist that leads to activation of the CFTR in the small intestine with stimulation of chloride-rich intestinal secretion.
+It is approved for treatment of adults with IBS with constipation at an approved dose of 290 mcg once daily (compared with 145 mcg once daily for chronic constipation).
+In clinical trials, up to 25% more patients treated with linaclotide than with placebo demonstrated significant clinical improvement.
+Linaclotide is listed as category C for pregnancy and is contraindicated for pediatric patients.
+Due to their high cost and lack of information about long-term safety and efficacy, the role of these agents in the treatment of IBS with constipation is uncertain.
+Neither agent has been compared with other less expensive laxatives (eg, milk of magnesia).
+Up to 80% of unformulated, aqueous 5-ASA is absorbed from the small intestine and does not reach the distal small bowel or colon in appreciable quantities.
+To overcome the rapid absorption of 5-ASA from the proximal small intestine, a number of formulations have been designed to deliver 5-ASA to various distal segments of the small bowel or the colon.
+These include sulfasalazine, olsalazine, balsalazide, and various forms of mesalamine.
+1.
+Azo compounds—Sulfasalazine, balsalazide, and olsalazine contain 5-ASA bound by an azo (N=N) bond to an inert compound or to another 5-ASA molecule (Figure 62–8).
+In sulfasalazine, 5-ASA is bound to sulfapyridine; in balsalazide, 5-ASA is bound to 4-aminobenzoyl-β-alanine; and in olsalazine, two 5-ASA molecules are bound together.
+The azo structure markedly reduces absorption of the parent drug from the small intestine.
+In the terminal ileum and colon, resident bacteria cleave the azo bond by means of an azoreductase enzyme, releasing the active 5-ASA.
+Consequently, high concentrations of active drug are made available in the terminal ileum or colon.
+2.
+Pentasa is a mesalamine formulation that contains timed-release microgranules that release 5-ASA throughout the small intestine (Figure 62–9).
+Asacol and Apriso have 5-ASA coated in a pH-sensitive resin that dissolves at pH 6–7 (the pH of the distal ileum and proximal colon).
+Lialda also uses a pH-dependent resin that encases a multimatrix core.
+Although unformulated 5-ASA is readily absorbed from the small intestine, absorption of 5-ASA from the colon is extremely low.
+In contrast, approximately 20–30% of 5-ASA from current oral mesalamine formulations is systemically absorbed in the small intestine.
+Their efficacy in Crohn’s disease is unproven, although many clinicians use 5-ASA agents as first-line therapy for mild to moderate disease involving the colon or distal ileum.
+The effectiveness of 5-ASA therapy depends in part on achieving high drug concentration at the site of active disease.
+For the treatment of Crohn’s disease involving the small bowel, mesalamine compounds, which release 5-ASA in the small intestine, have a theoretic advantage over the azo compounds.
+Sulfasalazine has a high incidence of adverse effects, most of which are attributable to systemic effects of the sulfapyridine molecule.
+Slow acetylators of sulfapyridine have more frequent and more severe adverse effects than fast acetylators.
+Up to 40% of patients cannot tolerate therapeutic doses of sulfasalazine.
+Two pH-controlled delayed-release oral formulations of budesonide are available that release the drug either in the distal ileum and colon (pH > 5.5, Entocort) or in the colon (pH > 7, Uceris), where it is absorbed.
+The bioavailability of controlled-release budesonide capsules is approximately 10%.
+As in other tissues, glucocorticoids inhibit production of inflammatory cytokines (tumor necrosis factor [TNF]-α, interleukin [IL]-1) and chemokines (IL-8); reduce expression of inflammatory cell adhesion molecules; and inhibit gene transcription of nitric oxide synthase, phospholipase A2, cyclooxygenase-2, and NF-κB.
+Glucocorticoids are commonly used in the treatment of patients with moderate to severe active IBD.
+Active disease is commonly treated with an initial oral dosage of 40–60 mg/d of prednisone or prednisolone.
+Higher doses have not been shown to be more efficacious but have significantly greater adverse effects.
+Once a patient responds to initial therapy (usually within 1–2 weeks), the dosage is tapered to minimize development of adverse effects.
+In severely ill patients, the drugs are usually administered intravenously.
+The oral controlled-release budesonide (9 mg/d) formulations described above are used in the treatment of mild to moderate Crohn’s disease involving the ileum and proximal colon (Entocort) and ulcerative colitis (Uceris).
+They are slightly less effective than prednisolone in achieving clinical remission but have significantly less adverse systemic effects.
+Corticosteroids are not useful for maintaining disease remission.
+Other medications such as aminosalicylates or immunosuppressive agents should be used for this purpose.
+Viokace is a non-enteric-coated tablet that should be given concomitantly with acid suppression therapy (PPI or H2 antagonist) to reduce acid-mediated destruction within the stomach.
+Enteric-coated formulations are more commonly used because they do not require concomitant acid suppression therapy.
+At present, five enteric-coasted, delayed-release formulations are approved for use (Creon, Pancreaze, Zenpep, Ultresa, and Pertyze).
+Pancrelipase preparations are administered with each meal and snack.
+Enzyme activity may be listed in international units (IU) or USP units.
+One IU is equal to 2–3 USP units.
+Extensive surgical resection or disease of the small intestine may result in short-bowel syndrome with malabsorption of nutrients and fluids.
+Patients with less than 200 cm of small intestine (with or without colon resection) usually are dependent on partial or complete parenteral nutritional support to maintain hydration and nutrition.
+(Continued)
+
+Temporary relief of upset stomach with heartburn, acid indigestion, and sour stomach.
+Products containing simethicone are used for relief of bloating, pressure, or gas symptoms.
+To control symptoms of diarrhea (including traveler’s diarrhea).
+Bismuth-containing products are also used to relieve upset stomach symptoms (indigestion, heartburn, nausea, gas, belching).
+Adverse effects include: nausea, vomiting, stomach pain, and dizziness.
+Avoid use in patients with difficulty swallowing.
+Dried powdered formulations are often enteric-coated to protect the enzyme allinase (the enzyme that converts alliin to allicin) from degradation by stomach acid.
+Aged garlic extract (AGE) has also been studied in clinical trials but to a lesser degree than dried, powdered garlic (GP).
+AGE contains no alliin or allicin and is odor-free.
+Its primary constituents are water-soluble organosulfur compounds, and packages may carry standardization to the compound S-allylcysteine.
+1.
+Antineoplastic effects—In rodent studies, garlic inhibits procarcinogens for colon, esophageal, lung, breast, and stomach cancer, possibly by detoxification of carcinogens and reduced carcinogen activation.
+Several epidemiologic case-control studies demonstrate a reduced incidence of stomach, esophageal, and colorectal cancers in persons with high dietary garlic consumption.
+Current anticancer studies are focused on specific organosulfur garlic compounds in in vivo animal models of cancer and in vitro effects on human cancer cell lines.
+Following oral ingestion, adverse effects of garlic products may include nausea (6%), hypotension (1.3%), allergy (1.1%), and bleeding (rare).
+Breath and body odor have been reported with an incidence of 20–40% at recommended doses using enteric-coated powdered garlic formulations.
+Contact dermatitis may occur with the handling of raw garlic.
+These include nausea, headache, stomach upset, diarrhea, allergy, anxiety, and insomnia.
+A few case reports noted bleeding complications in patients using ginkgo.
+In some of these cases, the patients were also using either aspirin or warfarin.
+Drug metabolism primarily occurs in the liver and the wall of the small intestine, but other sites include plasma, lung, and kidney.
+Induction of cytochrome P450 isozymes in the liver and small intestine can be caused by drugs such as barbiturates, bosentan, carbamazepine, efavirenz, nevirapine, phenytoin, primidone, rifampin, rifabutin, and St.
+John’s wort.
+Enzyme inducers can also increase the activity of phase II metabolism such as glucuronidation.
+Enzyme induction does not take place quickly; maximal effects usually occur after 7–14 days and require an equal or longer time to dissipate after the enzyme inducer is stopped.
+Inhibition of metabolism generally takes place more quickly than enzyme induction and may begin as soon as the tissue concentration of the inhibitor is sufficient to cause reduced enzyme activity.
+However, if the half-life of the affected (object) drug is long, it may take a week or more (3–4 half-lives) to reach a new steady-state serum concentration.
+Drugs that may inhibit the cytochrome P450 metabolism of other drugs include amiodarone, androgens, atazanavir, chloramphenicol, cimetidine, ciprofloxacin, clarithromycin, cyclosporine, delavirdine, diltiazem, diphenhydramine, disulfiram, enoxacin, erythromycin, fluconazole, fluoxetine, fluvoxamine, furanocoumarins (substances in grapefruit juice), indinavir, isoniazid, itraconazole, ketoconazole, metronidazole, mexiletine, miconazole, omeprazole, paroxetine, quinidine, ritonavir, sulfamethizole, sulfamethoxazole, verapamil, voriconazole, zafirlukast, and zileuton.

@@ -1,0 +1,512 @@
+Epithelial cells in the lungs, gastrointestinal tract, and kidneys are responsible for maintaining the volume and composition of the ECF, while the skin plays a major role in temperature regulation.
+On a daily basis, H2O and food are ingested, and essential components are absorbed across the epithelial cells of the gastrointestinal tract.
+This daily intake of solutes and water must be matched by excretion from the body, thus maintaining steady-state balance.
+Depending on their location, epithelial cells serve many important functions, such as establishing a barrier to microorganisms (lungs, gastrointestinal tract, and skin), prevention of the loss of water from the body (skin), and maintenance of a constant internal environment (lungs, gastrointestinal tract, and kidneys).
+This latter function is a result of the ability of epithelial cells to carry out regulated vectorial transport (i.e., transport from one side of the epithelial cell sheet to the opposite side).
+In this section, the principles of epithelial transport are reviewed.
+The transport functions of specific epithelial cells are discussed in the appropriate chapters throughout this book.
+Fig.
+2.8 shows a schematic representation of an epithelial cell.
+The free surface of the epithelial layer is referred to as the apical membrane.
+Certainvirusesandtoxinscanbeconveyedbyaxonaltransportalongperipheralnerves.Forexample,herpeszoster,thevirusofchickenpox,invadesdorsalrootganglioncells.Thevirusmaybeharboredbytheseneuronsformanyyears.However,eventuallythevirusmaybecomeactivebecauseofachangeinimmunestatus.Thevirusmaythenbetransportedalongthesensoryaxonstotheskin,causingshingles,averypainfuldisease.Anotherexampleistheaxonaltransportoftetanustoxin.Clostridium tetani bacteriamaygrowinadirtywound,andifthepersonhadnotbeenvaccinatedagainsttetanustoxin,thetoxincanbetransportedretrogradelyintheaxonsofmotorneurons.Thetoxincanescapeintotheextracellularspaceofthespinalcordventralhornandblockthesynapticreceptorsforinhibitoryaminoacids.Thisprocesscanresultintetanicconvulsions.
+A primary afferent neuron is shown with its cell body in the dorsal root ganglion and its central and peripheral processes distributed, respectively, to the spinal cord gray matter and to a sensory receptor in the skin.
+Investigatorscanrecordanactionpotentialwithamicroelectrodewithoutpenetratingtheaxonbyplacingtwospacedelectrodesonitssurfaceandcomparingtheelectricalchargeateachpoint.Anelectrodelocatedwherethereisanactionpotentialwouldyieldasomewhatnegativesignalincomparisontoanelectrodewherethereisnoactionpotential.Astheactionpotentialisconductedtothesecondelectrode,thepolarityoftherecordingreverses.Thistechniqueisusedclinicallytoassessnervefunction.Peripheralnervesandmanycentralpathwaysconsistofapopulationofaxons ofvariousdiameters(Fig.5.12 );someoftheaxonsaremyelinated,andsomearenot.Consequently,actionpotentialstravelatdifferentvelocitiesintheindividualaxons.Asaresult,arecordingfromsuchanervewithexternalelectrodesdoesnotshowasinglesynchronouspeakbutaseriesofpeaksthatvaryintime(whichreflectstheconductionvelocityofgroupsofaxons)andinmagnitude(whichreflectsthenumberofaxonsineachvelocitygroup).Thisiscalledacompound action potential.Theclinicalvalueofsucharecordingisitsability,incertaindiseasestates,torevealthedysfunctionofaparticulargroupofaxonsassociatedwithspecificfunctions,aswellasthenoninvasivenatureofthetechniquebecauseitcanbeperformedwithskinsurfaceelectrodes( receptor or generator potentials.
+The receptor potentials can then be transformed into patterns of action potentials that are conducted over one or more axons into the CNS.
+In order for this to happen, the stimulus must produce receptor potentials that are large enough to change the spiking levels of one or more primary afferent fibers that are connected to the receptor.
+5.12 Thedistributionofaxons,bysizeandconductionvelocity,inamixed(muscle)nerve(A) andacutaneousnerve(B).
+Notetheincreasednumberofsmall-diameterfibersandtheabsenceofAα fibersinthecutaneousnerve.(FromHainesDE[ed].Fundamental Neuroscience for Basic and Clinical Applications.
+3rded.Philadelphia:ChurchillLivingstone;2006.) chemical stimulant to the receptor molecule opens an ion channel, which enables the influx of an ionic current that depolarizes the sensory receptor cell.
+(This is similar to what is described for ligand-gated channels in
+
+Chapter 6.)
+
+Fig.
+5.13B, the ion channel of a mechanoreceptor, such as those in the skin, opens in response to the application of a mechanical force along the membrane, and this allows an influx of current to depolarize the sensory receptor.
+In
+
+Fig.
+For example, a mechanical stimulus, such as pressure on the skin of a finger, can distort the membrane of an axon that forms part of a mechanoreceptor, as shown in
+
+Fig.
+5.14A .
+This distortion causes inward current flow at the end of the axon and longitudinal and outward current flow along the neighboring parts of the axon.
+The outward current produces a depolarization (the receptor potential) that might exceed the threshold for an action potential (see
+
+Fig.
+5.14B ).
+If so, one or more action potentials are evoked and then travel along this primary afferent fiber to the CNS and thereby convey information about the mechanical stimulus.
+In many other cases, the receptor is composed of more than one cell.
+In this situation, transduction occurs in one cell, but spikes are generated in other cells that are •Fig.
+5.14 A, Currentflow(thin arrows) producedbystimulation(thick arrow) ofamechanoreceptoratthetipofanaxon.AnintracellularrecordingelectrodeisplacedatthefirstnodeofRanvier.B, ThereceptorpotentialproducedbythecurrentandanactionpotentialthatwouldbesuperimposedonthereceptorpotentialifitweretoexceedthresholdatthefirstnodeofRanvier.
+synaptically connected to it (see ).
+For example, a sensory receptor might be activated by indentation of only a small area of skin.
+That area is the excitatory receptive field of the sensory receptor.
+For example, the force of a mechanical stimulus to the skin can be encoded in the firing rate of the primary afferent neuron that innervates the skin; the greater the force applied to the skin, the larger the resulting receptor potential in the primary afferent neuron will be and, as a consequence, the faster the rate of action potentials triggered by the receptor potential will be.
+For example, sustained mechanical stimuli applied to the skin result in sensations of touch or pressure, and transient mechanical stimuli may evoke sensations of flutter or vibration.
+Other cutaneous modalities include cold, warmth, and pain.
+Vision, audition, taste, and smell are examples of noncutaneous sensory modalities.
+The specific sensory receptors define the normal energy associated with the modality of a sensory pathway.
+5.15 Responses of Slowly and Rapidly Adapting Mechanoreceptors to Displacement of the Skin.
+A toC arethedischargesofprimaryafferentfibersduringaramp-and-holdstimulusshowninD.
+A, Theresponseofaslowlyadaptingreceptorthatsignalsthemagnitudeanddurationofdisplacement.B, Theresponseofarapidlyadaptingreceptorwhoseoutputsignalsthevelocityofdisplacement.C, Theresponseofadifferentrapidlyadaptingreceptorthatrespondstoacceleration.p,displacement;R,response;t,time.
+to that of a low-frequency vibration).
+For example, slowly adapting receptors in the skin produce a repetitive discharge throughout a prolonged stimulus.
+However, rapidly adapting receptors produce spikes at the onset (or offset) of the same stimulus.
+Fig.
+5.15 shows the responses of three types of receptors to the slow deflection of the skin, which is depicted in the graph at the bottom of the figure.
+The functional implication is that different temporal features of a stimulus can be signaled by receptors with different adaptation rates.
+1.
+Ion channels are integral membrane proteins that have ion-selective pores.
+An ion channel typically has two states: high conductance (open) and zero conductance (closed).
+Different regions of an ion channel protein act as gates to open and close the channel.
+The channel flips spontaneously between the open and closed states.
+2.
+For a voltage-dependent channel, the fraction of time that the channel spends in the open state is a function of the transmembrane potential difference.
+3.
+The action potential is generated by the rapid opening and subsequent voltage inactivation of voltage-dependent Na+ channels and by the delayed opening and closing of voltage-dependent K+ channels.
+4.
+The absolute and relative refractory periods result from voltage inactivation of Na+ channels and the delayed closure of K+ channels in response to membrane repolarization.
+These refractory periods limit the firing rate of action potentials.
+5.
+Subthreshold signals and action potentials are conducted along the length of a cell by local circuit currents.
+Subthreshold signals are conducted only electrotonically, and thus decrease with distance.
+6.
+The action potential is propagated rather than merely conducted; it is regenerated as it moves along the axon.
+In this way, an action potential retains the same size and shape as it travels along the axon.
+7.
+A large-diameter axon has greater propagation velocity because increased axon diameter lowers axial resistance and allows greater amounts of current to flow farther down the axon.
+8.
+Myelination dramatically increases the conduction velocity of a nerve axon because myelin increases membrane resistance and lowers membrane capacitance.
+Myelination allows an action potential to
+
+Fain GL.
+Its exteroceptive division is responsible for providing information about contact of the skin with objects in the external world, and a variety of cutaneous mechanoceptive, nociceptive (pain), and thermal receptors are used for this purpose.
+Understanding this division will be the main focus of this chapter.
+A, First-, second-, and third-order neurons are shown for the two main pathways conveying cutaneous information from the body to the cerebral cortex: the dorsal column/medial lemniscal and the spinothalamic pathways.
+Thesensoryfunctionsofvariouscutaneoussensoryreceptorshavebeenstudiedinhumansubjectswithatechniqueknownasmicroneurography, inwhichafinemetalmicroelectrodeisinsertedintoanervetrunkinthearmorlegtorecordtheactionpotentialsfromsinglesensoryaxons.Whenarecordingcanbemadefromasinglesensoryaxon,thereceptivefieldofthefiberismapped.Mostofthevarioustypesofsensoryreceptorsthathavebeenstudiedinexperimentalanimalshavealsobeenfoundinhumanswiththistechnique.
+Afterthereceptivefieldofasensoryaxonhasbeencharacterized,theelectrodecanbeusedtostimulatethesamesensoryaxon.Intheseexperimentsthesubjectisaskedtolocatetheperceivedreceptivefieldofthesensoryaxon,whichturnsouttobeidenticaltothemappedreceptivefield.
+Of great importance experimentally, the afferent fibers that convey these somatosensory submodalities to the CNS are different sizes.
+Recall that the compound action potential recorded from a peripheral nerve (see 5.1 ) consists of a series of peaks, thus implying that the diameters of axons in a nerve are grouped rather than being uniformly distributed.
+Information about tactile sensations is carried primarily by large-diameter myelinated fibers in the Aβ class, whereas pain and temperature information travels via small-diameter, lightly myelinated (Aδ) and unmyelinated (C) fibers.
+It is possible to block or stimulate selectively a class of axons of particular size, thereby allowing study of the different somatosensory submodalities in isolation.
+Innervation of the Skin
+
+The skin is an important sensory organ and not surprisingly is richly innervated with a variety of afferents.
+We first consider the afferent types related to fine or discriminatory touch sensations.
+These afferents are related to what are called low-threshold mechanoreceptors.
+Nociceptor and thermoceptor innervation will be considered separately in a later section of this chapter.
+To study the responsiveness of tactile receptors, a small-diameter rod or wire is used to press on a localized region of skin.
+With this technique, two basic types of responses may be seen when recording sensory afferent fibers: fast-adapting (FA) and slow-adapting (SA) responses (
+
+Fig.
+7.2).
+They are present in similar quantities.
+FA fibers will show a short burst of action potentials when the rod first pushes down on the skin, but then they will cease firing despite continued application of the rod.
+They may also burst at the cessation of the stimulus (i.e., when the rod is lifted off).
+In contrast, SA units will start firing action potentials (or increase their firing rate) at the onset of the stimulus and continue to fire until the stimulus ends.
+Both the FA and SA afferent classes can be subdivided on the basis of other aspects of their receptive fields, where receptive field is defined as the region of skin from which stimuli can evoke a response (i.e., change the firing of the afferent axon).
+Type 1 units have small receptive fields with well-defined borders.
+Particularly for glabrous skin (i.e., hairless skin, such as on the palms of the hands and soles of the feet), the receptive field has a circular or ovoid shape within which there is relatively uniform and high sensitivity to stimuli that decreases sharply at the border (
+
+Fig.
+7.3).
+Type 1 units, particularly SA1 units, respond best to edges.
+That is, a larger response is elicited from them when the edge of a stimulus cuts through their receptive field than when the entire receptive field is indented by the stimulus.
+Type 2 units have wider receptive fields with poorly defined borders and only a single point of maximal sensitivity, from which there is a gradual reduction in sensitivity with distance (see
+
+Fig.
+7.3 ).
+For comparison a type 1 unit’s receptive field typically will cover approximately four papillary ridges in the fingertip, whereas a type 2 unit will have a receptive field that covers most or all of a finger.
+For glabrous skin the four afferent classes have been associated with four specific types of histologically identified receptor structures whose locations and physical
+
+CHAPTER 7 The Somatosensory System •Fig.
+7.2 Cutaneousmechanoreceptorsandtheresponsepatternsofassociatedafferentfibers.A,Schematicviewsofglabrous(hairless)andhairyskinshowingthearrangementofthevariousmajormechanoreceptors.B,Firingpatternsofthedifferentcutaneouslow-thresholdmechanosensitiveafferentfibersthatinnervatethevariousencapsulatedreceptorsoftheskin.(TracesinBarebasedondatafromJohanssonRS,VallboÅB.Trends Neurosci 1983;6:27.) •Fig.
+In both cases the receptor is located relatively superficially, either in the basal epidermis (Merkel) or just below the epidermis (Meissner) (see
+
+Fig.
+7.2 ).
+These receptors are small and oriented to detect stimuli pressing down on the skin surface just above them, thus allowing SA1 and FA1 afferents to have small receptive fields.
+For glabrous skin, SA2 afferents terminate in Ruffini endings and FA2 afferents end in Pacinian corpuscles.
+Both of these receptors lie deeper in the dermis and connective tissue and therefore are sensitive to stimuli applied over much larger territory.
+The capsules of both Pacinian and Meissner receptors act to filter out slowly changing or steady stimuli, thus making these afferents selectively sensitive to changing stimuli.
+For hairy skin, the relationship between receptors and afferent classes is similar to that of glabrous skin.
+SA1 and SA2 fibers connect to Merkel and Ruffini endings, the same as for glabrous skin.
+Pacinian corpuscles also underlie the properties of FA2 afferents; however, they are not found in hairy skin but instead are located in deep tissues surrounding muscles and blood vessels.
+There is not an exact analogue to the FA1 afferents.
+Rather there are hair units, which are afferents whose free endings wrap around hair follicles (see
+
+Fig.
+7.2 ).
+Each such hair unit will connect with about 20 hairs to produce a large ovoid or irregularly shaped receptive field.
+These units are extremely sensitive to movement of even a single hair.
+There are also field units that respond to touch of the skin, but unlike FA1 units, they have large receptive fields.
+Several psychophysical and neural coding questions can be related to the receptive field properties and sensitivities of the various categories of afferents.
+For example, is the threshold of perception of tactile stimuli due to the sensitivity of the peripheral receptors or to central processes?
+In fact, by using microneurography it is possible to show that a single spike in an FA1 afferent from the finger can be perceived, thus indicating that the receptors limit the sensitivity; however, for other skin regions, perception is more dependent on central factors such as attention.
+An important behavioral and clinical measure of somatosensory function is spatial acuity or two-point discrimination.
+Clinically a doctor will apply two needle-like points simultaneously to the skin of a patient.
+The patient will generally perceive the points as two distinct stimuli as long as they are farther apart than some threshold distance, which varies across the body.
+The best discrimination (shortest threshold distance) is at the fingertips.
+Type 1 units underlie spatial acuity, which is not surprising given the smaller receptive fields of type 1 units than type 2 units.
+Moreover, the threshold distance for a region of skin is most closely related to its density of type 1 units because these units have similarly sized receptive fields throughout the glabrous skin, but their density falls off from fingertip to palm to forearm, and this fall-off correlates with the rise in threshold distance.
+Note that this variation in innervation density also matches the overall sensitivity of different skin regions to cutaneous stimuli.
+In adults a given dorsal root ganglion supplies a specific cutaneous region called a dermatome.
+Many dermatomes become distorted during development, chiefly because of rotation of the upper and lower extremities as they are formed, but also because humans maintain an upright posture.
+However, the sequence of dermatomes can readily be understood if depicted on the body of a person in a quadrupedal position (
+
+Fig.
+7.4).
+Clinically, one may test for impaired graphesthesia, or the ability to recognize letters or numbers traced on the skin, or for loss of the ability to tell the direction of a line drawn across the skin.
+Importantly, some tactile function remains even after complete loss of the dorsal columns, and awareness and localization of nonnoxious tactile stimuli can still occur.
+In contrast to the severe deficits in discriminatory touch sensation, cutaneous pain and temperature sensations are unaffected by lesions of the dorsal columns.
+However, visceral pain is substantially diminished by damage to the dorsal columns.
+These pathways carry both cutaneous and proprioceptive information to the cerebellum.
+For example, VPL and VPM nuclei have cells whose receptive fields typically reflect input either from one type of cutaneous receptor (FA or SA) or from proprioceptive receptors, as expected from their medial lemniscal input.
+In contrast, cells of the VPI and posterior nuclei show responses to activation of nociceptors, the main input to the spinothalamic pathway.
+In addition, the cutaneous receptors appear to drive cells located in a central “core” region of the VPL-VPM complex, whereas proprioceptive information is directed to cells that form a “shell” (VPS) around this core.
+This parallel flow of information into thalamus and then onto the cortex is diagramed in
+
+Fig.
+7.5
+
+The spinothalamic tract also projects to other thalamic regions, including the posterior nucleus and the central lateral nucleus of the intralaminar complex of the thalamus.
+Cutaneous input dominates in areas 3b and 1, whereas muscle and joint input (proprioceptive) dominates in areas 3a and 2.
+Thus separate cortical zones are specialized for processing tactile and proprioceptive information (see
+
+Fig.
+For example, the cutaneous information that reaches one cortical column in area 3b may come from FA mechanoreceptors, whereas the information that reaches a neighboring column might originate from SA mechanoreceptors.
+Besides being responsible for the initial processing of somatosensory information, the S-I cortex also begins higher-order processing such as feature extraction.
+Thus there is quite a variety of afferent types; however, the most common afferent type is the C polymodal fiber, which accounts for nearly half of the cutaneous C fibers.
+Surprisingly the second most common type is the mechanoheatinsensitive afferent (i.e., an afferent that is not sensitive to noxious stimuli until sensitized—see later).
+7.5
+
+Most spinothalamic tract cells receive excitatory input from nociceptors in the skin, but many can also be excited by noxious stimulation of muscle, joints, or viscera.
+Few receive input only from viscera.
+Effective cutaneous stimuli include noxious mechanical, thermal (hot or cold), and chemical stimuli.
+Thus different spinothalamic tract cells respond in a manner appropriate for signaling noxious, thermal, or mechanical events.
+A
+
+Some nociceptive spinothalamic tract cells receive convergent excitatory input from several different classes of cutaneous sensory receptors.
+For example, a given spino
+
+Fig.
+7.7A ).
+7.7B
+
+Because cells signaling visceral input also typically convey information from cutaneous receptors, the brain may misidentify the source of the pain.
+This phenomenon is called referred pain.
+7.7 A,Responsesofawide–dynamicrangeormultireceptivespinothalamictractcell.B,Responsesofahigh-thresholdspinothalamictractcell.Graphsshowresponsestogradedintensitiesofmechanicalstimulation.Brushstimulusisacamel’shairbrushrepeatedlystrokedacrossthereceptivefield.Pressureisappliedbyattachmentofanarterialcliptotheskin.Thisisamarginallypainfulstimulustoahuman.Pinchisachievedbyattachmentofastiffarterialcliptotheskinandisdistinctlypainful.Squeezeisappliedbycompressingafoldofskinwithforcepsandisdamagingtotheskin.
+are noxious ones.
+The nociceptive inhibitory receptive fields may be very large and may include most of the body and face.
+Such receptive fields may account for the ability of various physical manipulations, including transcutaneous electrical nerve stimulation and acupuncture, to suppress pain.
+Until recently, ASIC (acid-sensing ion channel) proteins, which belong to the DEG/ENaC family, had been thought to be the channel proteins underlying the cutaneous mechanoactivated currents, because homologs of these proteins underlie the touch sensation in invertebrates such as Caenorhabditis elegans, and because some ASIC proteins are highly expressed in dorsal root ganglion cells.
+However, the mechanoactivated currents in dorsal root ganglion cells are not affected by knockdown of the ASIC proteins, indicating that they are not the channel underlying cutaneous mechanotransduction.
+Nevertheless, touch and pain sensitivity is altered in such knockdown mutants, so they may still play a modulatory role in the transduction process.
+Currently, Piezo2 is thought to be channel protein underlying the transduction for cutaneous mechanical rapidly adapting responses, because it forms a nonselective cation pore that opens in response to mechanical stimuli.
+Moreover, the activation and inactivation kinetics of this channel are consistent with its causing the rapidly adapting mechanoactivated current, and it is blocked by agents (gadolinium, ruthenium red) that block these rapidly adapting currents.
+Furthermore, transfection of ganglion cells with small interfering (si)RNA for Piezo2 blocks the rapid mechanoactivated current in these cells.
+Lastly, messenger (m)RNA expression of Piezo2 has been shown in dorsal root ganglion cells.
+Both low-threshold (light touch) and nociceptive-type ganglion cells have been found to express Piezo2, indicating that it plays a role in both innocuous and painful touch sensation.
+The Piezo proteins (Piezo1 and Piezo2) are both found in a variety of organs and thus may underlie visceral sensation as well.
+These substances and others released from the damaged cells cause neurogenic inflammation (edema and redness of the surrounding skin).
+Skin contains low-threshold mechanoreceptors, thermoreceptors, and nociceptors.
+TheWeber test isusedtoevaluatethemagnitudeofconductionhearingloss.Inthistest,thebaseofavibratingtuningforkisplacedagainstthemiddleoftheperson’sforehead,andthepersonisaskedtolocalizethesound.Normally,thesoundisnotlocalizedtoaparticularear.However,ifthepersonhasconductivehearingloss(e.g.,duetoapuncturedtympanicmembrane,fluidinthemiddleear,otosclerosis,orlossofcontinuityoftheossicularchain),thesoundislocalizedtothedeafearbecauseitisconductedtothecochleathroughbone.Thesoundisalsoconductedtothecochleaoftheundamagedear,butbone-conductedsounddoesnotactivatetheorganofCortiaswellasdoessoundconductednormallythroughthetympanicmembraneandossiclechain.OnereasonwhythesoundintheWebertestisnotlocalizedtothenormalearmaybethathearinginthenormalearisinhibitedbytheambientsoundlevel(auditory masking).
+As another example, if the small afferent fibers of a cutaneous nerve are stimulated to evoke a flexion reflex, the responses to group Ia stimulation of the α motor neurons that innervate the extensor muscles are inhibited (and those of α motor neurons that innervate flexor muscles are potentiated).
+As a final example, stimulation of a ventral root causes inhibition of group Ia responses and inhibits the reciprocal group Ia inhibition.
+The deficits seen in the various basal ganglia diseases include abnormal movement (dyskinesia), increased muscle tone (cogwheel rigidity), and slowness in initiating movement (bradykinesia).
+Abnormal movement includes tremor, athetosis, chorea, ballism, and dystonia.
+The tremor of basal ganglion disease is a 3-Hz “pill-rolling” tremor that occurs when the limb is at rest.
+For example, the smooth muscles and glands in the skin and most of the blood vessels in the body receive sympathetic innervation exclusively; only a small fraction of the blood vessels have parasympathetic innervation.
+Indeed, the parasympathetic nervous system innervates not the body wall but only structures in the head and in the thoracic, abdominal, and pelvic cavities.
+9thed.Philadelphia:Williams&Wilkins;1996:295.)White ramus Gray ramus Blood vessel Paravertebral ganglion Prevertebral ganglion Visceral sensory fiber Postganglionic fiber Postganglionic fibers Hair glands Skin Arrector pili muscle Preganglionic fibers Lateral horn Spinal ganglion Peripheral nerve Visceral afferent fiber Digestive tube Sympathetic trunk or prevertebral ganglia.
+Postganglionic axons are distributed through the peripheral nerves to effectors, such as piloerector muscles, blood vessels, and sweat glands, located in the skin, muscle, and joints.
+Postganglionic axons are generally unmyelinated (C fibers), although some exceptions exist.
+The names white and gray rami reflect the relative contents of myelinated and unmyelinated axons in these rami.
+This ability rests on information from three main groups of thermoreceptors located in the skin, CNS, and viscera.
+Information about the external temperature is provided by thermoreceptors in the skin.
+Changes in environmental temperature evoke more rapid and much larger changes in the temperature of the skin than in the body core, and so cutaneous receptors are probably the initial and most often used mechanism for compensating for external changes in temperature.
+Central thermoreceptors are more important for situations with internal causes of temperature change, such as during exercise, or in which external changes temperature are so severe or prolonged that core body temperature starts to change despite the signals from peripheral thermoreceptors.
+Last, alteration of body temperature by ingestion of hot or cold food or liquids is detected by the visceral thermoreceptors.
+Error signals (i.e., cooling and warming of the body), which represent a deviation from the set point of the servomechanism, evoke responses that tend to restore body temperature toward the set point.
+Heat loss is reduced by cutaneous vasoconstriction and by piloerection.
+Piloerection is effective in animals with fur but not in humans; in the latter, the result is only goose bumps.
+Heat loss is increased by sweating, salivation (in some animals but not humans), and cutaneous vasodilation (because of decreased sympathetic activity).
+However, again tachycardia occurs, this time presumably to allow optimal perfusion of the cutaneous circulation for heat dissipation.
+For example, lesions in the preoptic region prevent sweating and cutaneous vasodilation, and if an individual with a lesion in this region is placed in a warm environment, hyperthermia occurs.
+Conversely, electrical stimulation of the heat loss center causes cutaneous vasodilation and inhibits shivering.
+In contrast, lesions in the area dorsolateral to the mammillary body interfere with heat production and conservation and can cause hypothermia when the person is in a cold environment.
+Cutaneous temperature information is conveyed by thermosensitive primary afferents that synapse in the dorsal horn of the spinal cord onto neurons that project up to and excite the parabrachial nucleus in the caudal midbrain.
+Information from visceral afferents is relayed by the solitary nucleus to the parabrachial nucleus as well.
+The rostral medulla has spinally projecting neurons that project to the lateral horn of the spinal cord, where the preganglionic sympathetic neurons are located, and the activity of these neurons regulates BAT thermogenesis and modulates cutaneous vasomotor tone.
+Fever,whichaccompaniessomeinfections,canbethoughtofasanelevationofthesetpointforbodytemperature.Thiselevationcanbecausedbythereleaseofpyrogens bymicroorganismsorbycellsmediatingtheinflammatoryresponse.Thepyrogen’seffecttoraisethesetpointismediatedprimarilybytheactionofprostaglandinPGE2’sbindingtoEP3receptorsonneuronsinthepreopticarea.PGE2isreleasedbyperipheraltissuesandbybloodvesselssupplyingthepreopticarea.ThebindingofPGE2toEP3receptorscausesareductionintheactivityofpreopticneurons.ThisreductioninneuronalactivityleadstoincreasedheatproductionthroughshiveringandBATthermogenesisandtoheatconservationbycutaneousvasoconstriction,thecombinedeffectofwhichistoraisebodytemperature.EvidenceofthismechanismoffeverproductionincludesstudiesinwhichinjectionofPGE2intothepreopticareainducedfeverandothersinwhichselectivedeletionoftheEP3receptorfrompreopticneuronsabolishedtheabilityofPGE2injectionstoinducefever.
+Regulation of Feeding and Body Weight
+
+Energy homeostasis is crucial for the survival of the animal.
+The challenge is that most cells need a continuous supply of nutrients to function, but most animals do not constantly eat; instead, they have periodic meals.
+Thus to achieve energy homeostasis, feeding behavior is controlled by many factors, which operate both on a short-term basis to control ingestion and on a long-term basis to control body weight in order to ensure sufficient energy stores.
+Both hedonic and homeostatic factors are involved; however, in this chapter, the focus is on the latter because of the central role that the hypothalamus plays in energy homeostasis.
+In the short run, eating is controlled by a number of mechanisms.
+In electrocardiography, a lead is the electrical connection from the patient’s skin to a recording device (electrocardiograph) that measures the electrical activity of the heart.
+The system of leads used to record routine ECGs is oriented in certain planes of the body.
+Hence, a recording of changes in the difference in potential between two points on the skin surface over time is called a scalar ECG.
+A scalar ECG detects temporal changes in the electrical potential between some point on the surface of the skin and an indifferent electrode or between pairs of points on the skin surface.
+A useful way to
+
+Implantablecardioverter-defibrillator(ICD)deviceshavebeendevelopedtopreventdeathinpatientsinwhomeitherventricularfibrillationorparoxysmalventriculartachycardiahassuddenlydeveloped.Theformerislethalunlessitistreatedimmediately,andthelatteroftenleadstoventricularfibrillationandsuddendeath.TheICDdeviceisimplantedsubcutaneouslyintheleftsubclavicularregionofthechestwall.Atrialandventricularleadsenablerecordingoftherightatrialandrightventricularelectrocardiogramsandprovidetheabilityforrightatrialorrightventricularpacing,orboth.Thedefibrillationcoilintherightventricleenablestheapplicationofastrongelectricalcurrenttotheventricleandtherebyusuallyterminatesthelethalarrhythmia.
+Electrical stimulation at the Z line or the application of Ca++ to the Z lines in a skinned cardiac fiber (whose sarcolemma is removed) elicits localized contraction of the adjacent myofibrils.
+During the plateau (phase 2) of the action potential, permeability of the sarcolemma by Ca++ increases.
+Ca++ flows down its electrochemical gradient and enters the cell through calcium channels in the sarcolemma and in the T tubules.
+During the action potential, Ca++ enters the cell via calcium channels (L-type).
+However, the amount of Ca++ that enters the cell interior from the extracellular/ interstitial fluid is not sufficient to induce contraction of the myofibrils.
+Instead, it acts as a trigger (trigger Ca++) to release Ca++ from the sarcoplasmic reticulum, where the intracellular Ca++ is stored (see
+
+Fig.
+13.2 ).
+Ca++ leaves the sarcoplasmic reticulum through Ca++ release channels, which are called ryanodine receptors because the channel protein binds ryanodine avidly.
+Cytoplasmic [Ca++] increases from a resting level of approximately 10−7 mol to levels of approximately 10−5 mol during excitation.
+This Ca++ then binds to the protein troponin C.
+The Ca++–troponin C complex interacts with tropomyosin to unblock active sites between the actin and myosin filaments.
+This unblocking initiates cross-bridge cycling and hence contraction of the myofibrils.
+Mechanisms that raise cytosolic [Ca++] increase the force developed, and those that lower cytosolic [Ca++] decrease the force developed.
+For example, catecholamines increase the movement of Ca++ into the cell by phosphorylation of the sarcolemmal calcium channels via a cAMP-dependent protein kinase (see
+
+Fig.
+13.4).
+This in turn causes the release of more Ca++ from the sarcoplasmic reticulum, and as a result, contractile force increases.
+Increasing extracellular [Ca++] increases the amount of Ca++ that enters the cell via the calcium channels and thereby increases contractile force as just described.
+Reducing the Na+ gradient across the sarcolemma also increases contractile force, an effect mediated by the 3Na+-Ca++ antiporter that normally extrudes Ca++ from the cell (see
+
+Fig.
+13.2 ).
+For example, reducing extracellular [Na+] causes less Na+ to enter the cell in exchange for Ca++ , which results in an increase in intracellular [Ca++] and thus contractile force.
+Raising intracellular [Na+] has a similar effect.
+The practitioner listens with a stethoscope applied to the skin of the antecubital space over the brachial artery.
+In less active tissues, such as subcutaneous tissue or cartilage, capillary density is low.
+Average values, obtained from direct measurements in human skin, are approximately 32 mm Hg at the arterial end of capillaries and approximately 15 mm Hg at the venous end of capillaries at the level of the heart (see
+
+Fig.
+17.28 ).
+As discussed previously, when a person stands, hydrostatic pressure increases in the legs and decreases in the head.
+Loose tissues, such as the subcutaneous tissue around the eyes or in the scrotum, are more prone than firm tissues, as in a muscle, or encapsulated structures, as in a kidney, to collect larger quantities of interstitial fluid.
+Pinocytosis.
+17.32 A, Unmaskingoftherestrictingeffectofventricularsystoleonmeancoronarybloodflowbyinductionofventricularfibrillationduringperfusionoftheleftcoronaryarteryatconstantpressure.Withtheonsetofventricularfibrillation,coronarybloodflowincreasesabruptlybecauseextravascularcompressionisremoved.Flowthengraduallyreturnstowardandoftenfallsbelowtheprefibrillationlevel.Thisincreaseincoronaryresistancethatoccursdespitetheremovalofextravascularcompressiondemonstratestheheart’sabilitytoadjustitsbloodflowtomeetitsenergyrequirements.B, EffectofcardiacsympatheticnervestimulationoncoronarybloodflowandonbloodO2tension(PO2)inthecoronarysinusinafibrillatingheartduringperfusionoftheleftcoronaryarteryatconstantpressure.(BerneRM.Unpublishedobservations.)
+
+The extent to which extravascular compression restricts coronary inflow can be readily observed when the heart is suddenly arrested in diastole or with the induction of ventricular fibrillation.
+Fig.
+The O2 and nutrient requirements of the skin are relatively small.
+Unlike other body tissues, the supply of O2 and nutrients is not the chief factor in the regulation of cutaneous blood flow.
+The primary function of the cutaneous circulation is to maintain a constant body temperature.
+Thus the skin undergoes wide fluctuations in blood flow, depending on whether the body needs to lose or conserve heat.
+Changes in ambient and internal body temperature activate mechanisms responsible for alterations in skin blood flow.
+Regulation of Skin Blood Flow
+
+The skin contains essentially two types of resistance vessels: arterioles and arteriovenous anastomoses.
+Most of the resistance vessels in the skin exhibit some basal tone and are under dual control of the sympathetic nervous system and local regulatory factors.
+However, neural control predominates.
+Stimulation of sympathetic nerve fibers
+
+Thefingersandtoesofsomeindividualsareverysensitivetocold.Onexposuretocold,thearteriolestothefingersandtoesconstrict.Theconsequentischemiaresultsinlocalizedblanchingoftheskinassociatedwithtingling,numbness,andpain.Theblanchingisfollowedbycyanosis(adarkbluecoloroftheskin)andlaterbyrednessasthearterialspasmsubsides.Thecauseofthiscondition,calledRaynaud’sdisease,isunknown.
+induces vasoconstriction, and cutting of the sympathetic nerves induces vasodilation.
+After chronic denervation of the cutaneous blood vessels, the degree of tone that existed before denervation is gradually regained over a period of several weeks.
+This restoration of tone is accomplished by an enhancement of basal tone.
+Denervation of the skin vessels results in enhanced sensitivity to catecholamines in circulation (denervation hypersensitivity).
+Parasympathetic vasodilator nerve fibers do not innervate cutaneous blood vessels.
+However, stimulation of the sweat glands, which are innervated by sympathetic cholinergic fibers, dilates the skin resistance vessels.
+Sweat contains an enzyme that lyses a protein (kallidin) in the tissue fluid to produce bradykinin, a polypeptide with potent vasodilator properties.
+Bradykinin, formed locally, dilates the arterioles and increases blood flow to the skin.
+Certain skin vessels, particularly those in the head, neck, shoulders, and upper part of the chest, are regulated by higher centers in the brain.
+Blushing, in response to embarrassment or anger, and blanching, in response to fear or anxiety, are examples of cerebral inhibition and stimulation, respectively, of the sympathetic nerve fibers to the affected cutaneous regions.
+In contrast to AV anastomoses in the skin, the resistance vessels display autoregulation of blood flow and reactive hyperemia.
+If the arterial inflow to a limb is stopped briefly by inflation of a blood pressure cuff, the skin becomes bright red below the point of vascular occlusion when the cuff is subsequently deflated.
+The increased cutaneous blood flow (reactive hyperemia) is also manifested by distention of the superficial veins in the affected extremity.
+The Role of Temperature in the Regulation of Skin Blood Flow
+
+The primary function of the skin is to maintain a constant internal environment and protect the body from adverse changes.
+Ambient temperature is one of the most important external variables with which the body must contend.
+Exposure to cold elicits a generalized cutaneous vasoconstriction that is especially pronounced in the hands and feet.
+This response is chiefly mediated by the nervous system.
+Arrest of the circulation to a hand by a pressure cuff plus immersion of that hand in cold water induces vasoconstriction in the skin of the other extremities that are exposed to room temperature.
+This returned blood then stimulates the temperature-regulating center in the anterior hypothalamus, which then activates heat preservation centers in the posterior hypothalamus to evoke cutaneous vasoconstriction.
+The skin vessels of the cooled hand also respond directly to cold.
+Moderate cooling or a brief exposure to severe cold (0°C to 15°C) constricts the resistance and capacitance vessels, including the AV anastomoses.
+Prolonged exposure to severe cold evokes a secondary vasodilator response.
+Prompt vasoconstriction and severe pain are elicited by immersion of the hand in ice water.
+However, this response is soon followed by dilation of the skin vessels, with reddening of the immersed part and alleviation of the pain.
+With continued immersion of the hand, alternating periods of constriction and dilation occur, but the skin temperature rarely drops as much as it did in response to the initial vasoconstriction.
+Prolonged severe cold, of course, damages tissue.
+The rosy faces of people exposed to a cold environment are examples of cold-induced vasodilation.
+However, blood flow through the skin of the face may be greatly reduced despite the flushed appearance.
+The red color of the slowly flowing blood is mainly caused by reduced O2 uptake by the cold skin and the cold-induced shift of the oxyhemoglobin dissociation curve to the left (see
+
+Direct application of heat to the skin not only dilates the local resistance and capacitance vessels and the AV anastomoses but also reflexively dilates blood vessels in other parts of the body.
+The local effect is independent of the vascular nerve supply, whereas the reflex vasodilation is a combined response to stimulation of the anterior hypothalamus by the returning warmed blood and stimulation of cutaneous heat receptors in the heated regions of the skin.
+Skin Color: Relationship to Skin Blood Volume, Oxyhemoglobin, and Blood Flow
+
+Skin color is determined mainly by the pigment content.
+However, the degree of pallor or ruddiness is mainly a function of the amount of blood in the skin, except when the skin is very dark.
+With little blood in the venous plexus, the skin appears pale, whereas with moderate to large quantities of blood in the venous plexus, the skin displays a color.
+A combination of vasoconstriction and reduced hemoglobin can impart an ashen gray color to the skin.
+A combination of venous engorgement and reduced hemoglobin content can impart a dark purple hue.
+Skin color provides little information about the rate of cutaneous blood flow.
+Rapid blood flow may be accompanied by skin pallor when the AV anastomoses are open, and slow blood flow may be associated with skin ruddiness when the skin is exposed to cold.
+A comparison of the sympathetic neural effects on the blood vessels of muscle and skin is summarized in
+
+Fig.
+17.39.
+Note that the lower the basal tone of the skin vessels, the greater their constrictor response; also note the absence of active cutaneous vasodilation.
+17.39 Basaltoneandtherangeofresponseofresistancevesselsinmuscle(dashed lines) andskin(shaded areas) tostimulationandsectionofsympatheticnerves.Peripheralresistanceisplottedonalogarithmicscale.(RedrawnfromCelanderO,FolkowB.Acta Physiol Scand.
+1953;29:241.) internal carotid arteries, forms the circle of Willis.
+Most of the resistance vessels in the skin are under dual control of the sympathetic nervous system and local vasodilator metabolites.
+The AV anastomoses found in the hands, feet, and face, however, are solely under neural control.
+The main function of skin blood vessels is to aid in the regulation of body temperature by constricting to conserve heat and by dilating to lose heat.
+Skin blood vessels dilate directly and reflexively in response to heat, and they constrict directly and reflexively in response to cold.
+14.
+More blood can be mobilized from the capacitance vessels in the skin than from those in the muscle.
+This disparity depends in part on the greater sensitivity of the skin vessels to sympathetic stimulation, but it also occurs because basal tone is lower in skin vessels than in muscle vessels.
+Therefore, in the absence of a neural influence, skin capacitance vessels contain more blood than do muscle capacitance vessels.
+Skeletal muscle and skin do not receive parasympathetic innervation.
+Its presence in sweat may be partly responsible for the dilation of cutaneous blood vessels.
+Areas of the cerebral medulla that mediate sympathetic and vagal effects are under the influence of neural impulses that originate in the baroreceptors, chemoreceptors, hypothalamus, cerebral cortex, and skin.
+The hypothalamus also contains a temperature-regulating center that affects blood vessels in the skin.
+Stimulation by the application of cold to the skin or by cooling of the blood perfusing the hypothalamus results in constriction of the skin vessels and heat conservation, whereas warm stimuli to the skin result in cutaneous vasodilation and enhanced heat loss.
+For instance, massive discharge of the vasoconstrictor region via the sympathetic nerves, which might occur in severe, acute hemorrhage, has negligible effects on the cerebral and cardiac resistance vessels, whereas the cutaneous, renal, and splanchnic blood vessels become greatly constricted.
+In the skin, extrinsic vascular control is dominant.
+The cutaneous vessels not only participate strongly in a general vasoconstrictor discharge but also respond selectively via hypothalamic pathways to subserve the functions of heat loss and heat conservation required for regulation of body temperature.
+Parasympathetic fibers innervate the head, viscera, and genitalia; they do not innervate the skin and muscle.
+6.
+Peripheral resistance and hence blood pressure are affected by stimuli that arise in the skin, viscera, lungs, and brain.
+The skin’s vascular bed is one of the major blood reservoirs in humans.
+Blood loss evokes profound subcutaneous venoconstriction, which gives rise to the characteristically pale appearance of the skin in response to hemorrhage.
+Diversion of blood away from the skin frees several hundred milliliters of blood that can be perfused through more vital regions of the body.
+Sympathetic nervous system–mediated vasoconstriction increases vascular resistance and thereby diverts blood away from the skin, kidneys, splanchnic regions, and inactive
+
+Cardiac output (L/min) 22 18 14 10 6 2 0.25 1 2 3 4 O2 uptake (L/min) Skin Heart and brain Viscera Muscle Maximum Vo2 .
+•Fig.
+Blood flow in the skin initially decreases during exercise, then increases as body temperature rises with increments in the duration and intensity of exercise, and finally decreases when the skin vessels constrict as total body O2 consumption nears its maximal value (see
+
+Fig.
+As body temperature rises during exercise, the skin vessels dilate in response to thermal stimulation of the heat-regulating center in the hypothalamus, and TPR decreases further.
+Sympathetic vasoconstrictor activity supersedes the vasodilator influence on vessels of the skin so that the rate of heat loss is decreased.
+Body temperature is normally elevated during exercise.
+A reduction in heat loss through cutaneous vasoconstriction can lead to very high body temperatures and to acute distress during severe exercise.
+The cutaneous veins collapse, and they fill slowly when compressed centrally.
+The skin is pale, moist, and slightly cyanotic.
+Respiration is rapid but may be shallow or deep.
+In humans, the cutaneous, pulmonary, and hepatic branches of the vasculature constitute the principal blood reservoirs.
+Generalized arteriolar constriction is a prominent response to the reduced baroreceptor stimulation during hemorrhage.
+Vasoconstriction is most pronounced in the cutaneous, skeletal muscle, and splanchnic vascular beds, and it is slight or absent in the cerebral and coronary circulations in response to hemorrhage.
+In addition, vascular resistance increases in the skin, kidneys, splanchnic regions, and inactive muscles and decreases markedly in the active muscles.
+The overall effect is a pronounced reduction in total peripheral resistance,
+
+Eijsvogels TMH, Fernandez AB, Thompson PD.
+As body temperature rises during exercise, the skin blood vessels dilate.
+However, when the heart rate becomes maximal during severe exercise, the skin vessels constrict.
+This is known as expiratory flow limitation and can be demonstrated by asking an individual to perform three forced expiratory maneuvers with increasing effort.
+Fig.
+22.4 shows the results of these three maneuvers.
+As effort increases, peak expiratory flow increases.
+CD3+ T lymphocytes with TCRs expressing γ and δ chains (TCRγδ T cells) also mature in the thymus, but the majority of these cells egress to mucosal tissues (i.e., lung, intestines, and skin) and represent only a minority of T cells in the peripheral blood and systemic lymphoid tissues.
+By far the most common pathological conditions associated with mucosal tissue are allergic responses (e.g., allergic asthma, allergic rhinitis, and food and skin allergies).
+Some common human allergens include components of inhaled house dust mites, cockroaches, and cat dander, as well as bee stings and ingestion of peanuts.
+By the same token, when bilirubin accumulates in the circulation as a result of liver disease, it is responsible for the common symptom of jaundice, or yellowing of the skin and conjunctiva.
+Bilirubin is synthesized from heme by a two-stage reaction that takes place in phagocytic cells of the reticuloendothelial system, including Kupffer cells and cells in the spleen (
+
+Fig.
+32.13 ).
+Finally, imaging tests and histological examination of biopsy specimens of liver parenchyma, usually obtained percutaneously, are also important in evaluating and monitoring patients with suspected or proven liver disease.
+1.
+AQPs are also expressed in many other organs in the body, including the lung, eye, skin, secretory glands, and brain, where they play key physiological roles.
+Other routes of water loss from the body include evaporation from cells of the skin and respiratory passages.
+Collectively, water loss by these routes is termed insensible water loss because the individual is unaware of its occurrence.
+Production of sweat accounts for the loss of additional water.
+Water loss by this mechanism can increase dramatically in a hot environment, with exercise, or in the presence of fever ( 35.2 ).
+Finally, water can be lost from the gastrointestinal tract.
+Fecal water loss is normally small (≈100 mL/day) but can increase dramatically with diarrhea (e.g., 20 L/ day with cholera).
+Vomiting can also cause gastrointestinal water losses.
+Although water loss from sweating, defecation, and evaporation from the lungs and skin can vary depending on the environmental conditions or during pathological conditions, loss of water by these routes cannot be regulated.
+38.4
+
+Hormones Produced to a Significant Degree by Peripheral Conversion
+
+LungsAngiotensinIIKidney1,25-DihydroxyvitaminD(vitaminD)Adipose,mammaryglands,otherorgansEstradiol-17β Liver,sebaceousgland,otherorgansTestosteroneGenitalskin,prostate,otherorgans5-Dihydrotestosterone(DHT)ManyorgansTriiodothyronine •Fig.
+WAT tissue is divided into subcutaneous and intraabdominal (visceral) depots.
+Intraabdominal WAT refers primarily to omental and mesenteric fat and is the smaller of the two depots.
+Thus intraabdominally derived FFAs are mostly cleared by the liver, whereas subcutaneous fat is the primary site for providing FFAs to muscle during exercise or fasting.
+Regulation of intraabdominal and subcutaneous adipose tissue also differs.
+Men tend to gain fat in the intraabdominal depot (android [apple-shaped] adiposity), whereas women tend to gain fat in the subcutaneous depot, particularly in the thighs and buttocks (gynecoid [pear-shaped] adiposity).
+Parathyroid hormone–related peptide (PTHrP) isapeptideparacrinehormoneproducedbyseveraladulttissues(skin,hair,breast),whereitmayregulateproliferationanddifferentiation.Italsoplaysaroleinrelaxationofsmoothmuscleinresponsetostretchinbloodvessels,uterus,andbladder.Duringlactation,PTHrPpromotesmaternalboneresorptionandthetransportofcalciumintomilk.Duringdevelopment,PTHrPregulatescalciumtransportacrosstheplacentaandisakeyregulatorofchondrocyteproliferationanddifferentiationinthegrowthplateoflongbones.The30aminoacidsattheN-terminusofPTHrPhavesignificantstructuralhomologywithPTH.PTHrPisnotregulatedbycirculatingCa++ andnormallydoesnotplayaroleinCa/Pihomeostasisinadults.However,certaintumorssecretehighlevelsofPTHrP,whichcauseshypercalcemia of malignancy andsymptomsthatresemblehyperparathyroidism.
+Hormonal Regulation of Calcium and Phosphate Metabolism 1,25-(OH)2D3 24,25-(OH)2D3 •Fig.
+1˜-Hydroxylase (UVB) light in the more basal layers of the skin (Fig.
+40.6 ).
+Chemically, vitamin D3 is a secosteroid in which one of the cholesterol rings is opened (see
+
+Fig.
+40.5 ).
+Vitamin D2 (ergocalciferol) is produced in plants.
+Vitamin D3 and to a lesser extent vitamin D2 are absorbed from the diet and are equally effective after conversion to active hydroxylated forms.
+The balance between UVB-dependent endogenously synthesized vitamin D3 and absorption of the dietary forms of vitamin D becomes important in certain situations.
+Individuals with higher melanin content in skin who live at higher latitudes convert less 7-dehydrocholesterol to vitamin D3 and thus are more dependent on vitamin supplements or dietary sources of vitamin D (natural or fortified, e.g., milk).
+Institutionalized elderly patients who stay indoors and avoid dairy products are particularly at risk for development of vitamin D deficiency.
+Vitamin D is transported in blood from the skin to the liver.
+Vitamin D is synthesized from 7-dehydrocholesterol in skin in the presence of UVB light or acquired in the diet.
+ACTH secretion has a pronounced diurnal pattern, with a peak in early morning and a nadir
+
+Atsupraphysiologicallevels,ACTH causesdarkeningoftheskin(e.g.,inCushing’sdisease).KeratinocytesinthebasallayeroftheepidermisalsoexpressthePOMCgenebutprocessittoα-MSH insteadofACTH.Keratinocytessecreteα-MSHinresponsetoultravioletlight,andα-MSHactsasaparacrinefactoronneighboringmelanocytestodarkentheskin.α-MSHbindstotheMC1R onmelanocytes.Atveryhighlevels,ACTHcancross-reactwiththeMC1Rreceptoronskinmelanocytes(see
+
+Fig.41.9 ).ThusincreasedskinpigmentationisoneindicatorofexcesscirculatingACTH.
+Fig.
+41.10).
+In addition, secretion of CRH—and hence secretion of ACTH—is pulsatile.
+There are multiple regulators of the HPA axis, and many of them are mediated through the CNS (
+
+Fig.
+41.11).
+41.9 NormallevelsofACTHactontheMC2Rtoincreasecortisol.SupraphysiologicallevelsofACTHduetodecreasedcortisolproductionactonboththeMC2RandtheMC1Ronmelanocytesandcauseskindarkening.(ModifiedfromPorterfieldSP,WhiteBA.Endocrine Physiology.
+3rded.Philadelphia:Mosby;2007.)UV light Keratinocytes in skin Melanocytes in skin PKA Pituitary corticotrope POMC expression ACTH secretion ACTH (physiological levels) Cortisol Diverse physiological effects ACTH (supraphysiological levels) In particular ° Blood glucose ˛ Inflammatory response High affinity binding to MC2R Low affinity binding to MC1R • Loss of feedback in Addison’s disease Physiological, high affinity PKA Steroidogenesis Cell growth ˝-MSH ° POMC expression Skin darkening Release of CRH at median eminence CRH neurons Cortisol (−) Cortisol (−) CRH CRH-R1 Adrenal cortex PKA ° Melanin synthesis and dispersal (e.g., infection), stimulate ACTH.
+The stress effects are mediated through CRH and ADH via the CNS.
+41.20 BiologicaleffectsofGHandIGF-I.Anabolicgrowth-promotingeffectsthatoccurwhennutritionalstatusisfavorableareindicatedbygreenarrowheads.MetaboliceffectsofGHthatmobilizefatwhilesparingglucoseandproteinduringfastingaredenotedbyredarrowheads.IGFBP,insulinlikegrowthfactor–bindingprotein.Adipose tissue GH Liver Muscle ˜ Lean body mass ˛ Adiposity ˛ Glucose uptake ˜ Lipolysis ˜ RNA synthesis ˜ Protein synthesis ˜ Gluconeogenesis ˜ IGFBP ˜ IGFs ˛ Glucose uptake ˜ Amino acid uptake ˜ Protein synthesis IGF-I fed state fasted state Kidney Pancreas Intestine Islets Parathyroids Skin Connective tissue Bone, heart, lung ˜ Protein synthesis ˜ RNA synthesis ˜ DNA synthesis ˜ Cell size and number ˜ Amino acid uptake ˜ Protein synthesis ˜ RNA synthesis ˜ DNA synthesis ˜ Collagen ˜ Chondroitin sulfate ˜ Cell size and number ˜ Linear growth Chondrocytes ˜ Organ size ˜ Organ function ˜ Caloric mobilization (e.g., lipids) •Fig.
+Describe the effects of thyroid hormone on basal metabolic rate and thermogenesis, on the cardiovascular system (heart rate, cardiac output, systemic vascular resistance), and on other organ systems (skin, skeletal muscle, digestive tract).
+The resultant widened pulse pressure reflects the combined effects of the increased stroke volume and the reduction in systemic vascular resistance secondary to blood vessel dilation in skin, muscle, and heart.
+Effects on Bone, Hard Tissue, and Dermis
+
+Thyroid hormone promotes endochondral ossification, linear bone growth, and maturation of the epiphyseal bone centers.
+The progression of tooth development and eruption depends on thyroid hormone, as does the normal cycle of growth and maturation of the epidermis, its hair follicles, and nails.
+Thyroid hormone regulates the structure of subcutaneous tissue by inhibiting synthesis and increasing degradation of mucopolysaccharides (glycosaminoglycans) and fibronectin in the extracellular connective tissue (see later description of myxedema).
+42.12 A,Normal6-year-oldchild(left) andacongenitallyhypothyroid17-year-old(right) fromthesamevillageinanareaofendemichypothyroidism.Notetheshortstature,obesity,malformedlegs,anddullexpressionoftheintellectuallydisabledhypothyroidchild.Otherfeaturesareaprominentabdomen,aflatbroadnose,ahypoplasticmandible,dryscalyskin,delayedpuberty,andmuscleweakness.Radiographsofthehandcomparinganormal13-year-old(B)tothatofa13-year-oldsufferingfromhypothyroidism(C).Notethatthepatientwithhypothyroidismhasamarkeddelayindevelopmentofthesmallbonesofthehands,ingrowthplatesateitherendofthefingers,andinthegrowthplateofthedistalradius.(A,FromDelangeFM.In:BravermanLE,UtigerRD[eds].Werner and Ingbar’s The Thyroid.
+7thed.Philadelphia:Lippincott-Raven;1996.B,FromTannerJMetal.
+Theclinicalpictureofhypothyroidisminadultsisinmanyrespectstheexactoppositeofthatseeninhyperthyroidism.Thelower-than-normalmetabolicrateleadstoweightgainwithoutanappreciableincreaseincaloricintake.Thedecreasedthermogenesislowersbodytemperatureandcausesintolerancetocold,decreasedsweating,anddryskin.Adrenergicactivityisdecreased,andthereforebradycardiamayoccur.Movement,speech,andthoughtareallslowed,andlethargy,sleepiness,andloweringoftheuppereyelids(ptosis)occur.Accumulationofnegativelychargedmucopolysaccharidesinconnectivetissuesattractssodiumandfluid.Theresultingnonpittingmyxedema producespuffyfeatures,anenlargedtongue,hoarseness,jointstiffness,effusionsinthepleural,pericardial,andperitonealspaces,andpressureonperipheralandcranialnervesentrappedbyexcessgroundsubstance.Constipation,lossofhair,menstrualdysfunction,andanemiaareothersigns.Inadultslackingthyroidhormone,positronemissiontomographydemonstratesageneralizedreductionincerebralbloodflowandglucosemetabolism.Thisabnormalitymayexplainthepsychomotorimpairmentanddepressedaffectofhypothyroidindividuals.
+In adults, thyroid hormone supports bone remodeling and degradation of skin and hair.
+12.
+Arteriolardilation:↓ BP↑ Arteriolarvasoconstriction; (β2)(muscle)↑ BP(α1)(splanchnic,renal,cutaneous,genital)
+
+BP,bloodpressure.
+This conversion occurs in tissues expressing the glucocorticoid receptor (GR), including liver, adipose tissue, and the CNS, as well as in skin.
+As stated later, cortisol has several other effects on bone, skin, connective tissue, the GI tract, and the developing fetus that are independent of its stress-related functions.
+In the presence of excessive amounts of cortisol, the skin thins and is more readily damaged.
+Effects of Cortisol During Fetal Development
+
+Cortisol is required for normal development of the CNS, retina, skin, GI tract, and lungs.
+Cortisone can be converted back to cortisol by 11β-HSD1, which is expressed in several glucocorticoidresponsive tissues, including the liver and skin.
+Becauseofthecortisoldeficiency,ACTHsecretionincreases.ElevatedlevelsofACTHcancompeteforMC1Rinmelanocytesandcauseanincreaseinskinpigmentation,particularlyinskincreases,scars,andgums(see
+
+Fig.43.14 ).Thelossofmineralocorticoidsresultsincontractionofextracellularvolume,whichproducescirculatoryhypovolemiaandthereforeadropinbloodpressure.Becauselossofcortisoldecreasesthevasopressiveresponsetocatecholamines,peripheralvascularresistancedrops,therebyfacilitatingthedevelopmentofhypotension.IndividualswithAddison’sdiseasearealsopronetohypoglycemiawhenstressedorfasting,andwaterintoxicationcandevelopifexcesswaterisingested.Becausecortisolisimportantformusclefunction,muscleweaknessalsooccursincortisoldeficiency.Lossofcortisolresultsinanemia,decreasedGImotilityandsecretion,andreducedironandvitaminB12absorption.Appetitedecreaseswithcortisoldeficiency,andthisdecreasedappetitecoupledwiththeGIdysfunctionpredisposestheseindividualstoweightloss.Thesepatientsoftenhavedisturbancesinmoodandbehaviorandaremoresusceptibletodepression.
+•Fig.
+ThefourthmostcommoncauseofCushing’ssyndromeisprimary hypercortisolism resultingfromafunctionaladrenaltumor.Ifthedisorderisprimaryorifitisaresultofcorticosteroidtreatment,secretionofACTHwillbesuppressedandincreasedskinpigmentationwillnotoccur.However,ifhypersecretionoftheadrenalistheresultofanACTH-secretingnonpituitarytumor,ACTHlevelssometimesbecomehighenoughtoincreaseskinpigmentation.
+Increasedcortisolsecretioncausesweightgainwithacharacteristiccentripetalfatdistributionanda“buffalohump.”
+
+Thefaceappearsrounded(fatdeposition),andthecheeksmaybereddened,inpartbecauseofthepolycythemia.Thelimbsarethinowingtoskeletalmusclewasting(fromincreasedproteolysis),andmuscleweaknessisevident(frommuscleproteolysisandhypokalemia).Proximalmuscleweaknessisapparent,sothepatientmayhavedifficultyclimbingstairsorrisingfromasittingposition.Theabdominalfataccumulationcoupledwithatrophyoftheabdominalmusclesandthinningoftheskinproducesalargeprotrudingabdomen.Purpleabdominalstriaeareseenasaresultofdamagetotheskinbytheprolongedproteolysis,increasedintraabdominalfat,andlossofabdominalmuscletone.Capillaryfragilityoccursbecauseofdamagetotheconnectivetissuesupportingthecapillaries.Patientsarelikelytoshowsignsofosteoporosisandpoorwoundhealing.Theyhavemetabolicdisturbancesthatincludeglucoseintolerance,hyperglycemia,andinsulinresistance(see
+
+Fig.43.10 ).Prolongedhypercortisolismcanleadtomanifestationsofdiabetesmellitus.Becauseofsuppressionoftheimmunesystemcausedbyglucocorticoids,patientsaremoresusceptibletoinfection.Themineralocorticoidactivitiesofglucocorticoidsandthepossibleincreaseinaldosteronesecretionproducesaltretentionandsubsequentwaterretentionthatresultinhypertension.Excessiveandrogensecretioninwomencanproducehirsutism,malepatternbaldness,andclitoralenlargement(adrenogenitalsyndrome).
+Common symptoms of Cushing’s syndrome include centripetal fat distribution, muscle wasting, proximal muscle weakness, thin skin with abdominal striae, capillary fragility, insulin resistance, and polycythemia.
+14.
+Major sites of 5α-reductase 2 expression are the male urogenital tract, genital skin, hair follicles, and liver.
+This isozyme is expressed primarily in the skin and contributes to sebaceous gland activity and the acne associated with puberty.
+Because DHT has strong growth-promoting (i.e., trophic) effects on its target organs, development of selective 5α-reductase 2 inhibitors has benefited the treatment of prostatic hypertrophy and prostatic cancer.
+The AR resides in the cytoplasm bound to chaperone proteins in the absence of ligand.Testosterone-AR
+
+HO 3˜-HSD CYP17 (17-hydroxylase) CH3 CH3 CH3 C O CH3 OH Pregnenolone OH CH3 CH3 CH3 O C O CH3 CH3 CH3 O H C O Progesterone 17(OH) Progesterone Type III 17˜-HSD Into seminiferous tubule T + ABP T • ABP (predominantly as T) SHBG + T CH3 CH3 O O Androstenedione CH3 CH3 O OH Testosterone (T) CH3 CH3 O OH Dihydrotestosterone (DHT) Into peripheral circulation CYP19 (adipose tissue) 5°-Reductase (genital skin, prostate) Estradiol-17˜Leydig cell HO SHBG • T •Fig.
+Integument: Estrogen and progesterone maintain healthy smooth skin with normal epidermal and dermal thickness.
+In the dermis, estrogen and progesterone increase collagen synthesis and inhibit breakdown of collagen by suppressing matrix metalloproteinases.
+Estrogen also increases glycosaminoglycan production and deposition in the dermis and promotes wound healing.
+The baby boy has a skin disorder of varying degrees of severity that is called ichthyosis (scaly skin), owing to buildup of layers of shed cells within the stratum corneum.
+This form of ichthyosis is readily treatable by topical creams.

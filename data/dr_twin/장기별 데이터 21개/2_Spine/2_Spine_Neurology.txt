@@ -1,0 +1,1372 @@
+For example, when vertigo, cerebellar ataxia, unilateral Horner syndrome, paralysis of a vocal cord, and analgesia of the face occur with acute onset, the cause is an occlusion of the vertebral artery, because all the involved structures lie in the lateral medulla, within the territory of this artery.
+Thus, the anatomic diagnosis determines and limits the etiologic possibilities.
+Some signs themselves are almost specific for a particular disease.
+Nonetheless, one is cautious in calling any single sign pathognomonic as exceptions are found regularly.
+Ascertaining the cause of a clinical syndrome (etiologic diagnosis) requires knowledge of an entirely different order.
+Here one must be conversant with the clinical details, including the speed of onset, course, laboratory and imaging characteristics, and natural history of a multiplicity of diseases.
+When confronted with a constellation of clinical features that do not lend themselves to a simple or sequential analysis, one resorts to considering the broad division of diseases in all branches of medicine, as summarized in Table 1-2.
+Irrespective of the intellectual process that one utilizes in solving a particular clinical problem, the fundamental steps in diagnosis always involve the accurate elicitation of symptoms and signs and their correct interpretation in terms of disordered function of the nervous system.
+Most often when there is uncertainty or disagreement as to diagnosis, it is found later that the symptoms or signs were incorrectly interpreted in the first place.
+Repeated examinations may be necessary to establish the fundamental clinical findings beyond doubt.
+The neurologist should also be familiar with the proper application of surgical treatment when it is an integral part of the amelioration or cure of disease, as it is for brain tumor, degenerative and neoplastic diseases of the spine, cerebral aneurysm, extracranial arterial stenosis, and some congenital disease of the brain and spinal cord.
+The analysis, from WHO, includes communicable and noncommunicable diseases, but does not include traumatic brain injury or spine disease.
+Only a few decades ago, the only laboratory tests available to the neurologist were examination of a sample of cerebrospinal fluid, radiography of the skull and spinal column, contrast myelography, pneumoencephalography, and electrophysiologic tests.
+Hypercarotenemia and hemoglobinemia (through hemoglobin breakdown products, particularly oxyhemoglobin) also impart a yellow tint to the CSF, as do blood clots in the subdural or epidural space of the cranium or spinal column.
+Plain films of the spine are able to demonstrate destructive lesions resulting from degenerative processes as well neoplastic, dysplastic, and infectious diseases.
+It also detects fracture dislocations, spondylolistheses, and spinal instability, utilizing images acquired during flexion and extension maneuvers.
+However, refinements of imaging techniques have greatly increased the yield of valuable information.
+Other appealing aspects are its broader availability, lower cost, larger aperture of the machine that reduces patient claustrophobia, and equivalent or superior visualization of calcium, fat, and bone, particularly of the skull base and vertebrae (see Fig.
+2-1D).
+If constant monitoring and use of life support equipment is required during the imaging procedure, it is accomplished more readily by CT than by MRI.
+CT also demonstrates the bony structures of the vertebral column in greater detail than is available with conventional x-ray.
+MRI provides even sharper visualization of the spinal canal and its contents as well as the vertebrae and intervertebral discs as discussed further on.
+As mentioned earlier, MRI of the spine provides clear images of the vertebral bodies, intervertebral discs, spinal cord, and cauda equina (Fig.
+2-2D–F).
+Abnormalities such as syringomyelia, herniated discs, tumors, epidural or subdural hemorrhages, areas of demyelination, and abscesses are well delineated (see Modic).
+Additional radiofrequency pulses can be applied to T1and T2-weighted images in order to selectively suppress signal from fluid or fat.
+The FLAIR (fluid-attenuated inversion recovery) sequence is a T2-weighted sequence in which the bright signal of fluid that is not contained within tissues is suppressed.
+Fat suppression, which can be applied to T1 or T2 sequences, can be used to improve the demonstration of inflammation of the optic nerve, visualize pathologic inflammation within the vertebral bodies, and show thrombus within the false lumen of a cervical dissection.
+Diffusion-weighted imaging (DWI) is a technique that measures the free diffusion of water molecules within tissue.
+Preferential movement of water molecules along a particular direction, for example, parallel to white matter tracts, is referred to as anisotropy (i.e., nonisotropic movement).
+Many abnormal processes can produce anisotropy as well.
+In acute ischemic stroke, failure of the sodium-potassium ATPase pump leads to cellular swelling and reduced intercellular space, thus limiting the free movement of water and producing hyperintensity on DWI.
+In this way, a contrast agent is injected to visualize the arch of the aorta, the origins of the carotid and vertebral systems, and the extensions of these systems through the neck and into the cranial cavity and the vasculature in and surrounding the spinal cord.
+A cervical myelopathy is a rare but disastrous complication of vertebral artery contrast injection; the problem is heralded by pain in the back of the neck immediately after injection.
+An ultrasound technique may be used to insonate the cervical carotid and vertebral arteries, and the temporal arteries for the study of cerebrovascular disease.
+The technique consists of applying 5-per-second painless transcutaneous electrical stimuli to the median, peroneal, or tibial nerves and recording the evoked potentials (for the upper limb) sequentially as they pass the brachial plexus over the Erb point above the clavicle, over the C2 vertebra, and over the opposite parietal cortex, and (for the lower limb) over the lumbar roots of the cauda equina, the nuclei over the cervical spine, and the opposite parietal cortex.
+The impulses generated in large touch fibers by 500 or more stimuli and averaged by computer can be traced through the corresponding peripheral nerves, spinal roots, and posterior columns to the cuneate and gracile nuclei in the lower medulla, through the medial lemniscus to the contralateral thalamus, and thence to the sensory cortex of the parietal lobe.
+Delay between the stimulus site and the Erb point or the lumbar spine indicates peripheral nerve disease; delay from the Erb point (or lumbar spine) to C2 implies an abnormality in the appropriate nerve roots or, more frequently, in the posterior columns; the presence of lesions in the medial lemniscus and thalamoparietal pathway can be inferred from delays of subsequent waves recorded from the parietal cortex (Fig.
+2-10).
+The normal waveforms are designated by the symbols P (positive) and N (negative), with a number indicating the interval of time in milliseconds from stimulus to recording (e.g., N11, N13, P13, P22, etc.).
+As shorthand for the polarity and approximate latency, the summated wave that is recorded at the cervicomedullary junction is termed N/P13, and the cortical potential from median nerve stimulation seen in two contiguous waves of opposite polarity is called N19–P22.
+The corresponding cortical wave after tibial or peroneal nerve stimulation is called N/P37.
+Each trace is the averaged response to 1,024 stimuli; the superimposed trace represents a repetition to demonstrate waveform consistency.
+For purposes of clinical interpretation, the generators of the SEP waves are assumed to be linked in series, so that an interwave prolongation in latency indicates a conduction defect between the generators of the two peaks involved (Chiappa and Ropper).
+Normal values are shown in Table 2-4.
+Recordings with pathologically verified lesions at these levels are to be found in the monograph by Chiappa.
+Magnetic Stimulation of the Motor System
+
+It is possible, by using single-pulse high-amplitude magnetic stimulation, to directly activate the motor cortex (transcranial magnetic stimulation) and cervical spine segments, and to detect delays or lack of conduction in descending motor pathways.
+Modic MT, Masaryk TJ, Ross JS, et al: Magnetic Resonance Imaging of the Spine, 2nd ed.
+St.
+CT myelogram and MRI of the lumbosacral spine.
+Sagittal (A) and axial (B–C) CT images of the lumbosacral spine obtained after the intrathecal administration of radiopaque contrast material.
+The vertebral bodies are separated by intervertebral discs and the spinous processes are seen posteriorly.
+The conus medullaris terminates at the L2 vertebral level (A–B) and the nerve roots of the cauda equina are clearly seen within the posterior thecal sac (A–C).
+Sagittal (D) and axial (E–F) T2-weighted MRI of the lumbosacral spine shows hyperintense CSF surrounding the conus medullaris, which terminates at the L1 vertebral level (A–B).
+The nerve roots of the cauda equina are seen within the posterior thecal sac (A–C).
+In C and F, traversing nerve roots within the lateral recess of the spinal canal are seen.
+Figure 2-3.
+The clivus and upper cervical vertebrae are noted as well.
+D.
+Coronal MR angiogram of the neck showing the aortic arch, the origins and cervical courses of the carotid and vertebral arteries, and the vertebrobasilar junction.
+Recording electrode locations are as follows: FZ, midfrontal; EP, the Erb point (the shoulder); C2, the middle back of the neck over the C2 cervical vertebra; and Cc, the scalp overlying the sensoriparietal cortex contralateral to the stimulated limb.
+Relative negativity at the second electrode caused an upward trace deflection.
+Amplitude calibration marks denote 2 mV.
+(Reproduced by permission from Chiappa and Ropper.)
+
+AA˜B˜C˜Ref.11˜2˜2BC
+
+Figure 2-11.
+The location of the lesion (in nerves, spinal roots, or spinal cord) can usually be determined by the pattern of weakness, by the associated neurologic symptoms and signs, and by special tests—MRI of the spine, examination of the cerebrospinal fluid (CSF), and electrical studies of nerve and muscle.
+If the limb is partially denervated, the EMG shows reduced numbers of motor unit potentials (often of large size) as well as fasciculations and fibrillations.
+A complete atrophic brachial monoplegia is uncommon; more often, only parts of a limb are affected.
+A prolapsed intervertebral disc and several varieties of mononeuropathy almost never paralyze all or most of the muscles of a limb.
+This is the most frequent form of paralysis.
+With rare exceptions this pattern of paralysis is a result of involvement of the corticospinal pathways.
+The most common cause of acute paraplegia (or quadriplegia if the cervical cord is involved) is spinal cord trauma, usually associated with fracture–dislocation of the spine.
+Bilateral infarction of the medullary pyramids from occlusion of the vertebral arteries or their anterior spinal branches is a rare cause of quadriplegia.
+Repeated strokes affecting both hemispheres may lead to bilateral hemiplegia, usually accompanied by pseudobulbar palsy (see Chap.
+22 on spastic dysarthria and
+
+Chap.
+24 on pseudobulbar laughing and crying).
+Dystonia may take the form of an overextension or overflexion of the hand, inversion of the foot, lateral flexion or retroflexion of the head, torsion of the spine with arching and twisting of the back, forceful closure of the eyes, or a fixed grimace (Fig.
+4-5).
+Dystonia, like athetosis, may vary considerably in severity and may show striking fluctuations in individual patients.
+The facial, lingual, eyelid, and bulbar muscles are most often involved but neck, shoulder, and spine muscles with arching of the back may be implicated in individual cases as noted below.
+Another unusual disorder affecting the body position during walking is camptocormia, a severe forward bending of the trunk at the waist that is symptomatic of either a dystonia, Parkinson disease, or one of several muscle diseases that focally weaken the extensors of the spine.
+Kyphosis due to spinal deformities does the same and all of these conditions cause the patient to walk while looking at the ground beneath the feet, but they rarely cause falling.
+Headache and the pain derived from disorders of the spinal column and roots occupy a distinctive place in clinical practice and are elaborated in their own chapters.
+To deal effectively with problems of pain and altered sensation requires familiarity with the anatomy of sensory pathways and the sensory innervation of body segments as well as insight into the psychological factors that influence the perception of and reaction to pain.
+The problems of pain localized to the head and to the back (spine) represent special problems in neurology, as mentioned, because of the relationship of the dura, spinal nerve roots, and blood vessels, each of which can generate pain signals as a result of disease in the proximate structures of the brain, spinal cord, and vertebral column.
+These sclerotomatous projections are useful to neurologists in analyzing the origins of unusual pains of the cranium, spine, and limbs (see Chaps.
+9 and 10).
+Tumors in the hilum of the lung or mediastinum; in the retropharyngeal, retroperitoneal, and paravertebral spaces; or in the uterus, testicle, kidney, or prostate pose a special difficulty in diagnosis and are often undetected for many months.
+This segmental innervation has been amply demonstrated in humans and animals by observing the effects of lesions that involve one or two spinal nerves, such as (1) herpes zoster, which also causes visible vesicles in the corresponding area of skin; (2) the effects of a prolapsed intervertebral disc, which causes hypalgesia in a single root zone; and (3) surgical section of several roots on each side of an intact root.
+Maps of the dermatomes derived from these several types of data are shown in Figs.
+8-1, 8-3 and 8-4.
+It should be noted that there is considerable overlap between adjacent dermatomal segments, more so for touch than for pain.
+By contrast, there is less overlap between adjacent peripheral nerves and almost none between the divisions of the trigeminal nerve.
+Also, the maps differ somewhat according to the methods used in constructing them.
+In contrast to most dermatomal charts, those of Keegan and Garrett (based on the injection of local anesthetic into single dorsal root ganglia) show bands of hypalgesia to be continuous longitudinally from the periphery to the spine (see Fig.
+8-4).
+The perception of vibration at the patella after it has disappeared at the ankle or at the anterior iliac spine after it has disappeared at the knee is indicative of a length-dependent peripheral neuropathy.
+The approximate level of pinprick loss from a spinal cord lesion can be corroborated by testing vibratory sensation over the iliac crests and successive dorsal vertebral spines.
+As with thermal and pain testing, there are mechanical devices that are able to quantitate vibration sense.
+Testing of Discriminative (Parietal Lobe Cortical) Sensation
+
+Damage to the parietal lobe sensory cortex or to the thalamocortical projections results in a particular type of disturbance—namely, an inability to make sensory discriminations and to integrate spatial and temporal sensory information (see further under “Sensory Loss Caused by Lesions of the Parietal Lobe” and Chap.
+21).
+Lesions in these structures usually disturb complex sensory perception but leave the primary modalities (touch, pain, temperature, and vibration sense) relatively less affected.
+The integrity of discriminative sensory functions can be assessed only if it is first established that the primary sensory modalities on which they depend (mainly touch) are largely normal.
+However, compression of a single sensory cervical or lumbar root (e.g., by a herniated intervertebral disc) can cause a segmental impairment of cutaneous sensation.
+When two or more contiguous roots have been completely divided, there may be a zone of sensory loss, which is surrounded by a narrow zone in which there is a raised threshold accompanied by excessive sensitivity (hyperpathia).
+Lesions of the paranasal sinuses, teeth, eyes, and upper cervical vertebrae induce a less sharply localized pain but still one that is referred to a certain region, usually the forehead or maxilla or around the eyes.
+Intracranial lesions in the posterior fossa generally cause pain in the occipitonuchal region and usually are homolateral if the lesion is one-sided.
+Supratentorial lesions induce frontotemporal pain, or approximate the site of the lesion.
+Localization, however, may also be deceiving.
+Pain in the frontal regions may be caused by such diverse lesions and mechanisms as glaucoma, sinusitis, thrombosis of the vertebral or basilar artery, pressure on the tentorium, and increased intracranial pressure.
+Similarly, ear pain may signify disease of the ear itself, but as often, it is referred from other regions, such as the throat, cervical muscles, spine, or structures in the posterior fossa.
+Headaches that have their origin in cervical spine disease are most typically intense after a period of inactivity, such as a night’s sleep, and the first movements of the neck are stiff and painful.
+With the exception of the cervical portion of the internal carotid artery, from which pain is referred to the eyebrow and supraorbital region, and the upper cervical spine, from which pain may be referred to the occiput, pain from disease in extracranial parts of the body is not referred to the head.
+There are, however, rare instances of angina pectoris that may produce discomfort at the cranial vertex or adjacent sites and, of course, in the jaw.
+Mechanisms of Cranial Pain
+
+The studies of Ray and Wolff demonstrated that relatively few mechanisms are operative in the genesis of cranial pain.
+However, with occlusion or dissection of the vertebral artery, there may be pain in the upper neck or postauricular area; basilar artery thrombosis causes pain to be projected to the occiput and sometimes to the forehead; and the ipsilateral eye and brow, and the forehead above it are the most common sites of projected pain from dissection of the carotid artery and occlusion of the stem of the middle cerebral arteries.
+Headaches that accompany disease of ligaments, muscles, and apophysial joints in the upper part of the cervical spine are referred to the occiput and nape of the neck on the same side and sometimes to the temple and forehead.
+Such pains are especially frequent in late life because of the prevalence of degenerative changes in the cervical spine and tend also to occur after whiplash injuries or other forms of sudden flexion, extension, or torsion of the head on the neck.
+If the pain is arthritic in origin, the first movements after the individual has been still for some hours are stiff and painful.
+Among them are a type of diffuse cerebrovascular spasm, spontaneous or the result of sympathomimetic drugs, extracranial vascular dissection of the carotid or vertebral arteries, and cerebral venous thrombosis.
+There are also varieties of exertional headaches, noted below, that cause the thunderclap pattern.
+Lumbar puncture (LP) and spontaneous low CSF pressure headache, as elaborated in Chap.
+2, is characterized by a steady occipitonuchal and frontal pain coming on within a few minutes after arising from a recumbent position (orthostatic headache) and is relieved within a minute or two by lying down.
+Much less frequently, cervical intervertebral discs and nerve roots are involved.
+Headache Related to Diseases of the Cervical Spine
+
+Headaches that accompany diseases of the upper cervical spine are well recognized, but their mechanism is obscure and their frequency possibly overestimated.
+In otalgic cases, one is also prompted to search for a nasopharyngeal tumor, vertebral artery aneurysm or dissection or to anticipate an outbreak of zoster as mentioned.
+Although most pain of carotid or vertebral artery dissection is localized to the site of injury in the anterior or posterior neck, Arnold and colleagues have emphasized the frequency with which ipsilateral headache, and not neck pain, was the sole feature.
+Some had a paroxysmal (“thunderclap”) onset but most had throbbing and progressive pain over days, sometimes bilaterally.
+One task is to determine whether a disease of the spine has compressed the spinal cord or the spinal roots.
+In addition to bending, twisting, and other voluntary movements, many actions of the spine are reflexive in nature and are the basis of erect posture.
+As pains in the lower part of the spine and legs are caused by different types of disease than those in the neck, shoulder, and arms, they are considered separately in this chapter.
+The bony spine is a complex structure, roughly divisible into an anterior and a posterior part.
+The anterior component consists of cylindric vertebral bodies, articulated by the intervertebral discs and held together by the anterior and posterior longitudinal ligaments.
+The posterior elements are more delicate and extend from the bodies as pedicles and laminae, which form the spinal canal by joining with the posterior aspects of the vertebral bodies and ligaments.
+Large transverse and spinous processes project laterally and posteriorly, respectively, and serve as the origins and insertions of the muscles that support and protect the spinal column.
+The posterior longitudinal ligament lies opposite it on the dorsal surfaces of the vertebral bodies.
+The posterior parts of the vertebrae articulate with one another at the diarthrodial facet joints (also called apophyseal or zygapophyseal joints), each of which is composed of the inferior facet of the vertebra above and the superior facet of the one below.
+The facet and sacroiliac joints, which are covered by synovia, the compressible intervertebral discs, and the collagenous and elastic ligaments, permit a limited degree of flexion, extension, rotation, and lateral motion of the spine.
+Figure 10-1 illustrates these anatomic features in representative sections of the lumbar spine.
+The size and shape of thoracic and cervical vertebrae and their posterior elements differ but the essential relationships between adjacent vertebral bodies are similar.
+Although the ligamentous structures are quite strong, neither they nor the vertebral body–disc complexes have sufficient integral strength to resist some of the enormous forces that may act on the spinal column.
+The vertebral and paravertebral structures derive their innervation from the meningeal branches of the spinal nerves (also known as recurrent meningeal or sinuvertebral nerves).
+These meningeal branches spring from the posterior divisions of the spinal nerves just distal to the dorsal root ganglia, reenter the spinal canal through the intervertebral foramina, and supply pain fibers to the intraspinal ligaments, periosteum of bone, outer layers of the annulus fibrosus (which enclose the disc), and capsule of the articular facets.
+Coppes and associates have found A-δ and C pain fibers extending into the inner layers of the annulus, and even into the nucleus pulposus.
+The spinal roots in the lumbar region (cauda equina) angulate sharply to exit horizontally through the intervertebral foramina.
+Prior to entering the short foraminal canal, the lumbar spinal root lies in a shallow furrow along the inner surface of the pedicle, the lateral recess.
+This is a common site of root entrapment by disc fragments and bony overgrowth.
+Because the thoracic and cervical discs do not have to travel downward and laterally to their points of exit at the foramina, they exit horizontally from their points of formation in the spinal subarachnoid space.
+Degeneration in the intervertebral discs and ligaments is a consequence of aging and the succession of inevitable minor traumas to the spine.
+The problem of degenerative spinal disease has been conceptualized as having its genesis in shrinkage of the disc that subsequently alters the alignment of the articular facets and vertebral bodies, leading to facet arthropathy and bony spur formation across the disc space (a spondylitic “bar”).
+These reactive changes create stenosis of the spinal canal and compromise the lateral recesses and the intervertebral foramina, where they impinge on lumbar nerve roots and, at higher levels, on the spinal cord.
+Osteoporosis, especially in older women, is a further important cause of vertebral flattening or collapse, additionally narrowing the spinal canal.
+The lower parts of the spine and pelvis, with their massive muscular attachments, are relatively inaccessible to palpation and inspection.
+Although some physical signs and imaging studies are helpful, diagnosis often depends on the patient’s description of the pain and his behavior during the execution of certain maneuvers.
+Seasoned clinicians appreciate the need for a systematic inquiry and method of examination.
+Clinical Features of Low Back Pain
+
+Of the symptoms of spinal disease (pain, stiffness, limitation of movement, and deformity), pain is foremost.
+Four types of pain may be distinguished: local, referred, radicular, and that arising from secondary muscular spasm.
+The origin of pain can often be discerned from the patient’s description, reliance being placed mainly on the character of the pain, its location, and conditions that modify it.
+Local pain is steady and aching, but it may be intermittent and sharp, and, although not well circumscribed, is felt in or near the affected part of the spine.
+Local pain is caused by any pathologic process that impinges on structures containing sensory endings, including the periosteum of the vertebral body, capsule of apophyseal joints, annulus fibrosus, and ligaments.
+Destruction of the nucleus pulposus alone produces little or no pain but the annulus is innervated with small nerve fibers and, when disrupted, may produce considerable pain in the immediate region of the affected disc.
+Such local discomfort often accompanies the moment of disc rupture through the annulus, before the subsequent pain of nerve root compression arises.
+Pathologic change arising in spinal structures may also evoke discomfort in regions that share common innervation and thereby vaguely simulate the pain of radicular disease.
+These areas of referred projection may be considered similarly to the referred pain of the “sclerotomes” discussed in Chap.
+7 and below.
+Referred pain in reference to the spine may be projected from the spine to viscera and other structures lying within the territory of the lumbar and upper sacral dermatomes, or conversely, projected from pelvic and abdominal viscera to the spine.
+For example, pain caused by disease of the upper part of the lumbar spine may be referred to the medial flank, lateral hip, groin, and anterior thigh.
+This has been attributed to irritation of the superior cluneal nerves, which are derived from the posterior divisions of the first three lumbar spinal nerves and innervate the superior portions of the buttocks.
+Pain from the lower part of the lumbar spine is usually referred to the lower buttocks and posterior thighs and is a result of irritation of lower spinal nerves, which activate the same pool of intraspinal neurons as the nerves that innervate the posterior thighs.
+Pain of this type is usually diffuse and has a deep, aching quality, but it tends to be more superficially projected.
+In general, the intensity of referred pain parallels that of local pain and maneuvers that alter local pain have a similar effect on referred pain.
+McCall and colleagues and Kellgren have verified these areas of reference by the injection of hypertonic saline into the facet joints and the sclerotomes they determined are discussed in Chap.
+7; however, as Sinclair and coworkers have pointed out, the sites of reference are inexact and cannot be relied on for precise anatomic localization.
+The opposite situation, in which pain from visceral diseases is referred to the lumbar spine, is usually modified by the state of activity of the viscera and sometimes by assuming an upright or supine posture.
+What is notable in comparison to pain referred from the spine to the viscera is that the character and temporal relationship of the pain have little relationship to movement of the back.
+Radicular or “root” pain has some of the characteristics of referred pain but differs in its greater intensity, distal radiation along the course of the nerve containing the affected root, and factors that excite it.
+The mechanism is stretching, irritation, or compression of a spinal root at any site within or central to the intervertebral foramen.
+The pain is sharp, often intense, and usually superimposed on the dull ache of referred pain; it nearly always radiates from a paracentral position near the spine to some part of the lower limb.
+Coughing, sneezing, and straining characteristically evoke this sharp radiating pain, although each of these actions may also jar or move the spine and enhance local pain.
+Any maneuver that stretches the nerve root—for example, “straight-leg raising” or bending at the waist in cases of sciatica—evokes radicular pain.
+Examination of the Lower Back
+
+The main goals of the examination of the back are to differentiate pain that is caused by nerve root compression from musculoskeletal strains, metastatic spinal tumor, and infectious and inflammatory diseases of the spine and hips.
+Some information may be gained by inspection of the back, buttocks, and lower limbs in various positions.
+The normal spine shows a thoracic kyphosis and lumbar lordosis in the sagittal plane, which in some individuals may be exaggerated.
+In the coronal plane, the spine is normally straight or shows a slight curvature, particularly in women.
+One should observe the spine for excessive curvature, a list, flattening of the normal lumbar lordosis, presence of a gibbus (a sharp, kyphotic angulation usually indicative of a fracture), pelvic tilt or obliquity (Trendelenburg sign), and asymmetry of the paravertebral or gluteal musculature.
+A sagging gluteal fold suggests involvement of the S1 root.
+In sciatica one may observe a flexed posture of the affected leg, presumably to reduce tension on the irritated nerve.
+Or, patients in whom a free fragment of lumbar disc material has migrated posterolaterally may be unable to lie down and extend the spine.
+The next step in the examination is observation of the spine, hips, and legs during certain motions.
+No advantage accrues from determining how much pain the patient can tolerate.
+More important is to determine when and under what conditions the pain begins or worsens.
+As a consequence, the sacrospinalis muscles remain taut and prevent motion in the lumbar part of the spine.
+In the sitting position, flexion of the spine can be performed more easily, even to the point of bringing the knees in contact with the chest.
+With vertebral disease, passive flexion of the hips is free, whereas flexion of the lumbar spine may be impeded and painful.
+The most helpful signs in detecting nerve root compression are passive straight-leg raising (possible up to almost 90° in normal individuals) with the patient supine and variations of this test.
+Raising the straight leg places the sciatic nerve and its roots under tension, thereby producing radicular, radiating pain from the buttock through the posterior thigh if there is compression of these neural structures.
+This maneuver is the usual way in which compression of the L5 or S1 nerve root is detected (Lasègue sign), however, it may also cause an anterior rotation of the pelvis around a transverse axis, increasing stress on the lumbosacral joint and causing milder radiating pain if this joint is arthritic or otherwise diseased.
+Straight raising of the opposite leg (“crossed straight-leg raising,” Fajersztajn sign) may also cause pain on the affected side and is a more specific sign of prolapsed disc than is the Lasègue sign but far less sensitive.
+The many derivatives of the straight-leg raising sign are discussed in the section on lumbar disc disease further on and summarized in the review by Ropper and Zafonte.
+A patient with lumbosacral strain or disc disease (except in the acute phase or if the disc fragment has migrated laterally) can usually extend or hyperextend the spine with little or no aggravation of pain.
+If there is an active inflammatory process or fracture of the vertebral body or posterior elements, hyperextension may be markedly limited.
+Gentle palpation and percussion of the spine are the last steps in the examination.
+It is preferable to first palpate the regions that are the least likely to evoke pain.
+At all times the examiner should know what structures are being palpated (Fig.
+10-2).
+Localized tenderness is seldom pronounced in disease of the spine because the involved structures are so deep.
+Tenderness over the interspinous ligaments or over the region of the articular facets between the fifth lumbar and first sacral vertebrae is consistent with lumbosacral disc disease (see Fig.
+10-2, sites 2 and 3).
+Tenderness in this region and in the sacroiliac joints is also a frequent manifestation of ankylosing spondylitis.
+Arthritic changes at a facet may cause the same tenderness.
+Tenderness over the costovertebral angle often indicates genitourinary disease, adrenal disease, or an injury to the transverse process of the first or second lumbar vertebra (see Fig.
+10-2, site 1).
+Tenderness on palpation of the paraspinal muscles may signify a strain of muscle attachments or injury to the underlying transverse processes of the lumbar vertebrae.
+Focal pain in the same parasagittal line along the thoracic spine points to inflammation of the costotransverse articulation between spine and rib (costotransversitis).
+Other sites of tenderness and the structures implicated by disease are shown in the figure.
+In palpating the spinous processes, one notes any deviation in the lateral plane (this may be indicative of fracture or arthritis) or in the anteroposterior plane.
+A “step-off” forward displacement of the spinous process and exaggerated lordosis are important clues to the presence of spondylolisthesis (see further on).
+Abdominal, rectal, and pelvic examinations may lead to the discovery of neoplastic or inflammatory diseases in these body parts that are referred to the lower part of the spine.
+On completion of the examination of the back and legs, one turns to a search for motor, reflex, and sensory changes in the lower extremities (see “Herniation of Lumbar Intervertebral Discs,” further on in this chapter).
+Conventional radiographs of the lumbar spine in the anteroposterior, lateral, and oblique planes (preferably with the patient standing) are not very useful in the routine evaluation of low back pain and sciatica but they can disclose some information.
+Readily demonstrable in plain films are narrowing of the intervertebral disc spaces, bony facetal or vertebral overgrowth, displacement of vertebral bodies (spondylolisthesis), compression and other fractures of the spine, and most importantly, unsuspected infiltration of bone by cancer or myeloma.
+However, in cases of suspected disc herniation or tumor infiltration of the spinal canal, one generally proceeds directly to MRI if subsequent action is to be taken.
+As mentioned at different points in this chapter, there is a high rate of inconsequential lumbar spine abnormalities in the general population who have no back or radicular symptoms but it is interesting that disc herniation is found on MRI in under 1 percent (Jensen and colleagues).
+Administration of gadolinium at the time of MRI enhances regions of inflammation and tumor but is not particularly helpful in cases of degenerative and disc disease of the spine.
+However, if the posterior stomach wall is involved, particularly if there is retroperitoneal extension, the pain may be felt in the thoracic spine, centrally or to one or both sides.
+If intense, it may seem to encircle the body.
+Diseases of the pancreas are apt to cause pain in the back, being more to the right of the spine if the head of the pancreas is involved and to the left if the body and tail are implicated.
+Retroperitoneal neoplasms—for example, lymphomas, renal cell tumors, sarcomas, and other malignancies—may evoke pain in the lower thoracic or lumbar spine with a tendency to radiate to the lower part of the abdomen, groins, anterior thighs, or flank.
+A tumor in the iliopsoas region often produces a unilateral lumbar ache with radiation toward the groin and labia or testicle; there may also be signs of involvement of the upper lumbar spinal roots.
+An aneurysm of the abdominal aorta may induce pain localized to an analogous region of the spine.
+If the patient complains of pain in the back immediately after impact and cannot move the legs, the spine may have been fractured and the cord or cauda equina compressed or crushed.
+The neck should not be manipulated, and the patient should not be allowed to sit up.
+(See Chap.
+The pain is usually confined to the lower part of the back, in the midline, across the posterior waist, or just to one side of the spine.
+The diagnosis of lumbosacral strain is dependent on the biomechanics of the injury or activity that precipitated the pain.
+The injured structures are identified by the localized tenderness, augmentation of pain by postural changes—for example, bending forward, twisting, or standing up from a sitting position, and by the absence of signs of radicular involvement.
+In more than 80 percent of cases of acute low back strain of this type, the pain resolves in a matter of several days or a week, even with no specific treatment.
+Sacroiliac joint and ligamentous strain is the most likely diagnosis when there is tenderness over the sacroiliac joint and pain radiating to the buttock and posterior thigh, but this needs to be distinguished from the sciatica of a ruptured intervertebral disc (see further on).
+Strain is characteristically worsened by abduction of the thigh against resistance and may produce pain that is also felt in the symphysis pubis or groin.
+It, too, responds within days or a week or two to conservative management.
+With strains of the sacrospinalis muscles and sacroiliac ligaments, the optimal position is mild hyperextension, which is effected by having the patient lie with a small pillow under the lumbar portion of the spine or by lying prone.
+Local physical measures—such as application of ice in the acute phase and, later, heat and massage—may relieve pain temporarily.
+Nonsteroidal anti-inflammatory drugs (NSAIDs) may be given liberally during the first few days.
+It should be emphasized, however, the use of NSAIDs or narcotic analgesics for many months is hazardous and should also be avoided.
+When the supporting elements of the spine (pedicles, facets, and ligaments) are not disrupted, chiropractic manipulation of the lumbar spine has undoubtedly provided acute relief to a number of our patients with low back strain or facet pain.
+At issue is the durability of the effect, particularly the need for repeated spinal adjustments.
+One randomized British trial has shown manipulation to be superior to analgesics and bed rest in returning patients to work after minor back injury (Meade et al).
+Some other trials have corroborated this finding (Hadler et al), whereas others have not, or, often, the results have been ambiguous.
+In the study by Cherkin and colleagues comparing chiropractic, physical therapy (McKenzie method), and simple instruction to the patient from a booklet, manipulation yielded a slightly better outcome at the end of a month.
+Despite hypotheses offered by practitioners of spinal manipulation, the mechanism of pain relief is not known.
+The popping sound created by rapid and forceful distraction of the facet joints (and attributed to nitrogen coming out of solution in the joint fluid) seems not to be necessary for pain relief.
+It seems unlikely that mundane low back pain represents minor subluxation, as claimed by chiropractors.
+In the authors’ clinical experience, chronic low back pain, discussed below, has been less successfully treated by manipulative procedures, but there are some patients who testify to improvement in their clinical state and admittedly the medical profession has little to offer in most cases and the rate of spontaneous improvement is high.
+The results for acute and chronic back pain with another popular approach, acupuncture, have been even less beneficial, most studies showing it to be no more effective than sham needle treatment (Tudler et al).
+Chronic and recurrent low back syndrome Often the symptoms of low back strain are recurrent and more chronic in nature, being regularly exacerbated by bending or lifting, suggesting that postural, muscular, and arthritic factors play a role.
+This is the most common syndrome seen in spine clinics, more often in men than in women.
+Insidiously, or after some unusual activity, raising the question of trauma, especially if it happens in the work-place, the patient develops aching pain in the low back, increased by certain movements and attended by stiffness.
+The pain may additionally have a restricted radiation into the buttocks and posterior thigh, thereby simulating root compression.
+There are no motor, sensory, or reflex abnormalities.
+Imaging usually reveals some combination of osteoarthropathy, changes in vertebral discs, osteoarthritic changes in apophyseal joints, and sometimes osteoporosis or slight spondylosis, or they may be entirely normal.
+Treatment with short-duration bed rest, analgesics, and physiotherapy, as outlined for acute strains, helps to relieve the symptoms, and the majority of patients recover within a few weeks, only to have a recurrence of similar pains in the future.
+Recurrent attacks are typical of degenerative spine disease that affects the vertebrae and facet joints.
+Chiropractic manipulation has the same uncertain effect as for acute low back symptoms.
+Usually the origin of the pain cannot be assigned with certainty to spinal, joint, or muscular injury, but direct percussion tenderness of one vertebral segment always raises concern of metastatic disease as noted above.
+Quite often, changing the firmness of the mattress (in either direction) is helpful.
+Compensation relating to injuries at work or to an accident and related legal matters often prolong and intensify the reported disability, but there are, of course, many legitimate injuries that occur in these circumstances.
+Vertebral fractures Fractures of lumbar vertebral bodies are usually the result of flexion injuries.
+Such trauma may occur in a fall or jump from a height (if the patient lands on his feet, the calcanei may also be fractured) or as a result of an auto accident or other violent impact.
+If the injury is severe, it may cause a fracture dislocation, a “burst” fracture of one or more vertebral bodies, or an asymmetrical fracture of a pedicle, lamina, or spinous process; most often, however, there is asymmetrical loss of height of a vertebral body (compression fracture), which may be extremely painful at the onset.
+Spasm of the lower lumbar muscles, limitation of all movements of the lumbar section of the spine, and the radiographic appearance of the damaged lumbar portion (with or without neurologic abnormalities) are the basis of clinical diagnosis.
+The pain is usually immediate, although occasionally it may be delayed for hours or exceptionally, days after injury.
+A fractured transverse process, which is almost always the result of high-impact rotary injury of the spine, causes tearing of the paravertebral muscles and a local hematoma, producing deep tenderness at the site of the injury and limitation of all movements that stretch the lumbar muscles.
+The imaging findings, particularly MRI, confirm the diagnosis.
+In some circumstances, tears of the paravertebral musculature may be associated with extensive bleeding into the retroperitoneal space; this produces paraspinal or groin pain and proximal leg weakness with loss of the patellar reflex on the affected side.
+The injection of various materials directly into the fracture site within the vertebral body (vertebroplasty) attained popularity because of reports of marked pain relief.
+Several large trials have addressed the use of vertebroplasty and given conflicting results.
+Herniation of Lumbar Intervertebral Discs (Table 10-1)
+
+This condition is a major cause of severe and chronic or recurrent low back and leg pain.
+It occurs mainly during the third and fourth decades of life when the nucleus pulposus is still gelatinous.
+The disc between the fifth lumbar or first sacral vertebrae (L5-S1) is most often involved, and, with decreasing frequency, that between the fourth and fifth (L4-L5), third and fourth (L3-L4), second and third (L2-L3), and—quite infrequently—the first and second (L1-L2) lumbar vertebrae.
+Disc disease is relatively rare but well described in the thoracic portion of the spine.
+It is frequent in the cervical spine, especially at the fifth and sixth and the sixth and seventh cervical vertebrae (see further on).
+The likely cause of a herniated lumbar disc is a flexion injury, but a considerable proportion of patients do not recall a traumatic episode.
+Clinical syndrome of lumbar disc herniation The fully developed syndrome of the common herniated (the terms ruptured and prolapsed are used equivalently) intervertebral lower lumbar disc consists of (1) pain in the sacroiliac region, radiating into the buttock, thigh, and the calf, a symptom termed sciatica; (2) a stiff or unnatural spinal posture; and often (3) some combination of paresthesia, weakness, and reflex impairment.
+The pain of herniated intervertebral disc varies in severity from a mild aching discomfort to severe knife-like stabs that radiate the length of the leg and are superimposed on a constant intense ache.
+Sciatic pain is perceived by the patient as originating deep in the buttock and radiating to the posterolateral thigh; it may progress to the calf and ankle—to the medial malleolus (L4), lateral malleolus (L5), or heel (S1).
+Distal radiation to the foot is infrequent and should raise concern of an alternative process.
+Abortive forms of sciatica may produce aching discomfort only in the lower buttock or proximal thigh and occasionally only in the lower hamstring or upper calf.
+With the most severe pain, the patient is forced to stay in bed, avoiding the slightest movement; a cough, sneeze, or strain is intolerable.
+The most comfortable position is lying on the back with legs flexed at the knees and hips and the shoulders raised on pillows to obliterate the lumbar lordosis.
+For some patients, a lateral decubitus position is more comfortable.
+Free fragments of disc that find their way to a lateral and posterior position in the spinal canal may produce the opposite situation, one whereby the patient is unable to extend the spine and lie supine.
+Sitting and standing up from a sitting position are particularly painful.
+It is surprising to patients that a lumbar disc protrusion may cause little or no back pain.
+As emphasized earlier, herniations of the intervertebral lumbar discs occur most often between the fifth lumbar and first sacral vertebrae (compressing the S1 root;
+
+Fig.
+10-3) and between the fourth and fifth lumbar vertebrae (compressing the L5 root).
+Lesions of the fifth lumbar root (L5) produce pain in the region of the hip and posterolateral thigh (i.e., sciatica) and, in more than half such cases, lateral calf (to the lateral malleolus), and less often, the dorsal surface of the foot and the first or second and third toes.
+Pain is elicited by the straight-leg raising test or one of its variants, and protective nocifensive reflexes come into play, limiting further elevation of the leg.
+Paresthesia may be felt in the entire territory or only in its distal parts.
+Much has been made of a distinctive syndrome associated with extreme lateral disc protrusions, particularly those situated within the proximal portion of the intervertebral spinal foramina.
+Unremitting radicular pain without back pain and a tendency to worsen with extension of the back and torsion toward the side of the herniation are characteristic.
+Also, in rare instances of lumbar intradural disc rupture, there may not be sciatic pain because the free fragment in the subarachnoid space does not impinge on the roots of the cauda equina.
+Both of these configurations may confound clinical and radiologic diagnosis and make surgery more difficult.
+Rarer still, and often clinically obscure, are protrusions of thoracic intervertebral discs (0.5 percent of all surgically verified disc protrusions, according to Love and Schorn).
+The four lowermost thoracic interspaces are the most frequently involved.
+Trauma, particularly hard falls on the heels or buttocks, is an important causative factor.
+Deep boring spine pain; root pain circling the body or projected to the abdomen or thorax (sometimes simulating visceral disease); paresthesia below the level of the lesion; loss of sensation; both deep and superficial; and paraparesis or paraplegia are the usual clinical manifestations.
+A herniated lumbar disc at one interspace may compress more than one root (see Fig.
+10-3), and it follows that the symptoms reflect this.
+Furthermore, the above descriptions of single root compression refer mainly to signs and symptoms of typical posterolateral disc protrusion.
+Herniation may occur directly into the adjacent vertebral body, giving rise to a Schmorl nodule.
+In such cases there are no signs of nerve root involvement although back pain may be present, sometimes recurrent and referred to the thigh.
+Most often, these circular radiographic densities adjacent to the endplate of the vertebral body are found incidentally on CT or MRI.
+Diagnosis When all components of the lumbar disc syndrome are present, diagnosis is virtually assured.
+With persistent symptoms, many neurologists prefer to corroborate their clinical impression with MRI of the spine from L3 to S1 (Fig.
+10-4).
+This, of course, is not necessary if the pain is manageable and surgery is not contemplated (see further on).
+MRI is favored over CT because of the advantages of the sagittal image and the clarity of the anatomic relationships between discs and nerve roots (Epstein).
+MRI also excludes herniations at other sites or an unsuspected tumor.
+At the lumbosacral junction there is a wide gap between the posterior margins of the vertebrae and the dural sac, so that a lateral or central protrusion of the L5-S1 disc may fail to distort the dural margin and remain undetected on myelography.
+Jensen and colleagues, in an MRI study of the lumbar spine in 98 asymptomatic adults, found that in more than half there was a symmetrical extension of a disc (or discs) beyond the margins of the interspace (bulging).
+In 27 percent, there was a focal or asymmetrical extension of the disc beyond the margin of the interspace (protrusion), and in only 1 percent was there more extreme extension of the disc (extrusion).
+These findings emphasize the importance of using precise terms in describing the imaging abnormalities and evaluating them strictly in the context of the patient’s symptoms.
+Useful information regarding surgery and its timing can be ascertained from a recent randomized Dutch trial conducted by Peul and colleagues and from the Spine Patients Outcomes Research Trial (SPORT) conducted by Weinstein and coworkers (2006).
+In the first mentioned trial, a large proportion of patients assigned to treatment with physical therapy and pain medications nonetheless had enough pain that they required surgery after several months.
+Congenital Anomalies of the Lumbar Spine
+
+Anatomic variations of the spine are frequent and, though infrequently themselves the source of pain and functional derangement, they predispose an individual to discogenic and spondylotic complications by virtue of altering the mechanics and alignment of the vertebrae, joints, or size of the spinal canal or by giving rise to traumatic fractures of the pedicles.
+It is not therefore discussed here except to point out that there is no obligatory relationship between mild degrees of scoliosis that carries over into adulthood and back derangements, and further that some instances of scoliosis occur in parallel with congenital anomalies of the spine and base of the brain such as Chiari malformation and syringomyelia.
+A common anomaly is fusion of the fifth lumbar vertebral body to the sacrum (“sacralization”) or, conversely, separation of the first sacral segment, giving rise to 6, rather than the usual 5 lumbar vertebrae (“lumbarization”).
+However, neither of these is consistently associated with any type of back derangement.
+Another less-common finding is a lack of fusion of the laminae of one or several of the lumbar vertebrae or of the sacrum (spina bifida).
+The anomaly may be accompanied by malformation of vertebral joints and usually induces pain only when aggravated by injury.
+The neurologic aspects of defective fusion of the spine (dysraphism) are discussed in Chap.
+37, with other developmental abnormalities of the nervous system.
+Many other congenital anomalies affect the lower lumbar vertebrae: asymmetrical facet joints, abnormalities of the transverse processes, are seen occasionally in patients with low back symptoms, but apparently with no greater frequency than in asymptomatic individuals.
+Spondylolysis consists of a congenital and probably genetic bony defect in the pars interarticularis (the segment at the junction of pedicle and lamina) of the lower lumbar vertebrae.
+In the usual bilateral form, small fractures at the pars interarticularis allow the vertebral body, pedicles and superior articular facets to move anteriorly, leaving the posterior elements behind.
+This leads to an anterior displacement of one vertebral body in relation to the adjacent one, namely spondylolisthesis.
+(The main cause of spondylolisthesis in older adults is degenerative arthritic disease of the spine as discussed further on.) Patients with progressive vertebral displacement and neurologic deficits require surgery.
+Reduction of displaced vertebral bodies before fusion and direct repair of pars defects are possible in special cases and back pain is usually reduced or relieved.
+Operations became widely practiced, not only for frank disc protrusion but also for “hard discs” (unruptured) and related pathologies of the spine.
+In large referral centers the surgical results became decreasingly satisfactory until recently, as many patients were being seen with unrelieved postlaminectomy pain as with unoperated ruptured discs.
+To explain these cases of chronic sciatic pain, a number of pathologic entities have been described.
+Entrapment of lumbar roots may be the consequence not only of disc rupture but also of spondylotic spurs with stenosis of the lateral recess, cysts of the synovium derived from degenerative disease of the facet joint, hypertrophy of facets, and, rarely, arachnoiditis.
+Lateral recess stenosis in particular may be a cause of sciatica not relieved by disc surgery (see later, under “Lumbar Stenosis”).
+Synovial cysts arising from a facet joint are not uncommon, and even very small ones may be situated in the proximal portion of the foramen, thereby causing sciatica.
+If pain is intractable, surgical removal of the cyst is indicated.
+Another surprising finding in the course of imaging the spinal canal is a cyst-like dilatation of the perineural sheath (Tarlov cysts).
+One or more sacral roots may be involved at points where they penetrate the dura and may be associated with radicular symptoms.
+There are reports of relief from opening the cysts and freeing the roots, but the results seem more uncertain to us.
+Sciatica that is temporally linked to the premenstrual period is almost always a result of endometriosis involving the nerve at the sciatic notch (“catamenial sciatica”).
+We have also observed cases of sciatica that occurred with each pregnancy, presumably from uterine traction on the nerve.
+The roots are typically compressed between the posterior surface of the vertebral body anteriorly, the facet joint laterally, and the ligamentum flavum posteriorly.
+Lateral recess stenosis, which is a common feature of spondylotic change (as mentioned above in relation to disc disease), also contributes to root compression and may be the main cause of compression in some patients.
+Even slight subluxation (spondylolistheses, as discussed below) may also contribute to the stenosis in the anteroposterior dimension.
+Later, the canal is also narrowed from side to side (reduced interpedicular distance).
+The typical features are of fluctuating aching and sharp pain in the low back, buttock and sciatic distribution, occasionally including femoral areas, and generally elicited by prolonged sitting, standing, or walking and relieved by rest.
+Some patients have virtually constant pain in these areas but still have relief with rest in one or another body position.
+The ankle tendon reflexes may disappear after walking a distance, only to return on flexing the spine.
+Pain in the low back and glutei is variable.
+Disturbances of micturition and impotence are infrequent unless there has been an additional more acute disc herniation.
+The process is distinguished from vascular claudication of the legs by its appearance in the standing position, the prominence of numbness in some cases, relief by bending forward at the waist and elongating the lumbar spine, and, of course, by the preservation of distal leg pulses and loss of ankle reflexes.
+This “claudication of the cauda equina” was known to Dejerine and described by van Gelderen in 1948, and it was shown by Verbiest to be caused not by ischemia but by encroachment on the cauda, for which reason his name has been attached to the claudication syndrome.
+A prominent feature of many cases of the degenerative spinal disorder is spondylolisthesis.
+This displacement and malalignment of one vertebral body in relation to the adjacent one may cause little difficulty at first but eventually the patient complains of limitation of motion and pain in the low back radiating into the thighs.
+Compression of the corresponding spinal roots by the displaced vertebrae causes paresthesia and sensory loss, muscle weakness, and reflex impairment.
+When spondylolisthesis is unstable, meaning the slippage between adjacent vertebrae increases with lumbar flexion or extension, or with standing, new symptoms may appear abruptly in the form of foot drop, urinary retention, or overflow incontinence.
+The instability is evidenced on conventional radiographs by a change in the diameter of the spinal canal as the patient moves between the flexed and extended position of the back.
+A striking syndrome that has been attributed to lumbar stenosis consists of painful legs–moving toes, described by Spillane.
+There is burning leg pain and continuous and complex rhythmic movements of the toes, as the name implies.
+Symptoms may begin on one side but become bilateral.
+Lumbar nerve root compression, most often from stenosis, but sometimes from other types of peripheral damage, underlie most cases.
+It is worth comment from our own experience that certain symptoms are sometimes incorrectly attributable to lumbar stenosis; these include imbalance and falling, isolated Romberg sign, and painless progressive foot or leg weakness.
+Issues pertaining to the methodology of operation, particularly the need for fusion of the lumbar spine to limit mobility are of interest because of their increased cost over simple decompression but also because patients may query the neurologist about these matters.
+Degenerative Osteoarthritis of the Spine
+
+Chronic and recurring back pain caused by degenerative arthritic disease is among the most common disorders in general practice.
+It occurs in later life and may involve all or any part of the spine but is most prevalent in the cervical and lumbar regions.
+The pain is described as a stiffness that is centered in the affected part of the spine.
+It is increased initially by movement and is associated with limitation of motion but is often worse on arising in the morning.
+In contrast to the spinal claudicatory syndrome of lumbar stenosis, warming up and progressive mobilization make the pain better.
+There is a notable absence of systemic symptoms such as fatigue, malaise, or fever, and, more importantly, there are usually no features of radicular compression although vague aching may be felt in a sciatic distribution.
+In contrast to conventional lumbar root compression, the straight-leg raising tests do not elicit pain.
+The sitting position is usually comfortable, although stiffness and discomfort are accentuated when the erect posture is resumed.
+The severity of the symptoms often bears little relation to the radiologic changes; pain may be present despite minimal radiographic findings; conversely, marked osteophytic overgrowth with spur formation, ridging, bridging of vertebrae, narrowing of disc spaces, subluxation of posterior joints on flexion, and air in the disc spaces can be seen in both symptomatic and asymptomatic persons.
+At operation, the spinal root is compressed against the floor of the intervertebral canal by overgrowth of an inferior or superior facet.
+Foraminotomy and facetectomy, after exploration of the root from the dural sac to the pedicle, have relieved the pain in some operated cases.
+Limitation of chest expansion, tenderness over the sternum, decreased motion and tendency to progressive flexion of the hips, and the characteristic immobility and flexion deformity of the spine (“poker spine”) may be present early in the course of the disease.
+The typical imaging hallmarks are destruction and subsequent obliteration of the sacroiliac joints, followed by bony bridging of the vertebral bodies to produce the characteristic “bamboo spine.” When this change becomes apparent, the pain usually subsides, but the patient by then has little motion of the back and neck.
+An unusual additional feature, almost unique to this condition, is an extreme dilatation of the lumbar thecal sac.
+Ankylosing spondylitis may also be accompanied by the Reiter syndrome, psoriasis, and inflammatory diseases of the intestine (see also Chap.
+42).
+The great risk in this disease is fracture dislocation of the spine from relatively minor trauma, particularly flexion–extension injuries.
+Occasionally ankylosing spondylitis is complicated by destructive vertebral lesions.
+This complication should be suspected whenever the pain returns after a period of quiescence or becomes localized.
+The cause of these lesions is not known, but they may represent a response to nonunion of fractures, taking the form of an excessive production of fibrous inflammatory tissue.
+When it is severe, ankylosing spondylitis may involve both hips, greatly accentuating the back deformity and disability.
+Rheumatoid arthritis of the spine may be confined to the cervical region and creates risk of fracture–dislocation; it is considered again further on in this chapter.
+Neoplastic and Infectious Diseases of the Spine (See Also Chap.
+42)
+
+Metastatic carcinoma (breast, bronchus, prostate, thyroid, kidney, stomach, uterus), multiple myeloma, and lymphoma are the common malignant tumors that involve the spine.
+The primary lesion may be small and asymptomatic, and the first manifestation of the tumor may be pain in the back caused by metastatic deposits.
+The pain is constant and dull; it is often unrelieved by rest and is generally worse at night, interrupting sleep.
+Radicular pain may be added if the metastasis extends laterally.
+A fracture of a vertebral body in an otherwise healthy young or middle-aged person should alert the physician to the possibility of an underlying metastasis.
+At the time of onset of the back pain, there may be no radiographic changes on plain radiographs; when such changes do appear, they usually take the form of destructive lesions in one or several vertebral bodies with little or no involvement of the disc space, even in the face of a compression fracture.
+However, the changes are evident on CT and MRI or radioactive isotope scan that detects areas of osteoblastic activity caused by neoplastic or inflammatory disease.
+Infection of the vertebral column, osteomyelitis, is usually caused by staphylococci and less often by coliforms and mycobacteria.
+The patient complains of subacute or chronic pain in the back, which is exacerbated by movement but not materially relieved by rest.
+Motion becomes limited, and there is percussion-induced tenderness over the spine in the involved segments and pain with jarring of the spine, as occurs when the heels strike the floor.
+Often these patients are afebrile and do not have a leukocytosis.
+CT and MRI characteristically demonstrate involvement of both the vertebral body and the adjacent intervertebral disc, and the finding of a breached disc space with involvement of two adjacent vertebral bodies is one of the features that differentiates infectious from neoplastic diseases of the spine.
+A paravertebral mass is often found, indicating an abscess, which may, particularly in the case of tuberculosis, drain spontaneously at sites quite remote from the vertebral column.
+We have also encountered a number of patients with subacute bacterial endocarditis who complained of severe midline thoracic and lumbar back pain but had no evident infection of the spine.
+The main symptoms are low-grade fever, leukocytosis, and persistent and severe localized pain that is intensified by percussion and pressure over the vertebral spines.
+Additionally the pain may radiate in a radicular distribution.
+These symptoms mandate immediate investigation by MRI or CT myelography and surgical intervention, preferably before the signs of paraplegia, sphincter dysfunction, and sensory loss become manifest.
+Small abscesses and granulomas that are the residua of previous and partially treated abscesses can be sometimes treated successfully with antibiotics alone as discussed further on and in Chap.
+It is a safe clinical rule that most patients who complain of low back pain have some type of primary or secondary disease of the spine and its supporting structures or of the abdominal or pelvic viscera.
+However, even after careful examination, there remains a sizable group of patients in whom no basis for the back pain can be found.
+Two categories can be recognized: one with postural back pain and pain after injury, and another with aggravating psychiatric illness, but there are always cases where the diagnosis remains obscure.
+Low back pain may be a major symptom in patients with hysteria, malingering, anxiety, depression, and hypochondriasis as well as in many persons whose symptoms do not conform to any of these psychiatric illnesses.
+It is good practice to assume that pain in the back in such patients may signify disease of the spine or adjacent structures, and this should always be carefully sought.
+However, even when some organic factors are found, the pain may be exaggerated, prolonged, or woven into a pattern of invalidism because of coexistent primary or secondary factors.
+This is especially true when there is the possibility of secondary gain (notably workers’ compensation or settlement of personal injury claims).
+Patients seeking compensation for protracted low back pain without obvious structural disease tend, after a time, to become suspicious, uncooperative, and hostile toward their physicians or anyone who might question the authenticity of their illness.
+One notes in them a tendency to describe their pain vaguely and a preference to discuss the degree of their disability and their mistreatment at the hands of the medical profession.
+The description of the pain may vary considerably from one examination to other.
+Often also, the region(s) in which pain is experienced and its radiation are nonphysiologic, and the condition fails to respond to rest and inactivity.
+These features and a negative examination of the back should lead one to suspect a psychologic factor.
+A few patients, usually frank malingerers, adopt bizarre gaits and attitudes, such as walking with the trunk flexed at almost a right angle (camptocormia), and are unable to straighten up.
+One would suppose that these patients with chronic pain could be subdivided into a group with continued radicular pain and another with referred pain from disease of the spine.
+However, once the pain becomes chronic, the separation is not easy.
+Pressure over the spine, buttock, or thigh may cause pain to be projected into the leg.
+Lidocaine blocks of nerve roots have yielded inconsistent results.
+PAIN IN THE NECK, SHOULDER, AND ARM
+
+It is useful to distinguish three major categories of painful disease of the neck and arms—that originating in the cervical spine, in the brachial plexus, and in the shoulder.
+Although the distribution of pain from each of these sources may overlap, the patient can usually indicate its site of origin.
+Pain arising from the cervical part of the spine is felt in the neck or back of the head and is projected to the shoulder and upper arm; it is evoked or enhanced by certain movements or positions of the neck and is accompanied by limitation of motion of the neck and by tenderness to palpation over the cervical spine.
+Pain of brachial plexus origin is experienced in the supraclavicular region, or in the axilla and around the shoulder; it may be worsened by certain maneuvers and positions of the arm and neck (extreme rotation).
+Shoulder pain, like spine and plexus pain, may radiate vaguely into the arm and rarely into the hand, but sensorimotor and reflex changes—which always indicate disease of nerve roots, plexus, or nerves—are absent.
+Shoulder pain of this type is very common in middle and late adult life.
+It may arise spontaneously or after unusual or vigorous use of the arm.
+Local tenderness over the greater tuberosity of the humerus is characteristic.
+Plain radiographs of the shoulder may be normal or show a calcium deposit in the supraspinatus tendon or subacromial bursa.
+Osteoarthritis and osteophytic spur formation of the cervical spine may cause pain that radiates into the back of the head, shoulders, and arm on one or both sides.
+Coincident compression of nerve roots is manifest by paresthesia, sensory loss, weakness and atrophy, and tendon reflex changes in the arms and hands.
+Should bony ridges form in the spinal canal, as described in detail in Chap.
+In contrast to ankylosing spondylitis, rheumatoid arthritis is rarely confined to the spine.
+Because of evident disease of other joints, the diagnosis is relatively easy to make, but significant involvement of the cervical spine may be overlooked.
+In the advanced stages, one or several of the vertebrae may become displaced anteriorly, or a synovitis of the atlantoaxial joint may damage the transverse ligament of the atlas, resulting in forward displacement of the atlas on the axis (atlantoaxial subluxation).
+The injury ranges from a minor sprain of muscles and ligaments to severe tearing of these structures, to avulsion of muscle and tendon from vertebral body, and even to vertebral and intervertebral disc damage.
+When the protruded disc lies between the sixth and seventh vertebrae, there is involvement of the seventh cervical root as outlined in Table 10-1.
+The pain is then in the region of the shoulder blade, or spine of the scapula, and posterolateral upper arm; it may project to the elbow and dorsal forearm, index and middle fingers, or all the fingers.
+Occasionally discomfort is felt in the pectoral or axillary region.
+Tenderness is most pronounced over the medial aspect of the shoulder blade opposite the third to fourth thoracic spinous processes and in the supraclavicular area and triceps region.
+Paresthesia and sensory loss are most evident in the index and middle fingers.
+With a laterally situated disc herniation between the fifth and sixth cervical vertebrae, the symptoms and signs are referred to the sixth cervical root.
+There may also be paresthesia and sensory impairment in the same regions; tenderness in the area above the spine of the scapula and in the supraclavicular and biceps regions; weakness in flexion of the forearm (biceps) and in contraction of the deltoid when sustaining arm abduction; and diminished or absent biceps and supinator reflexes (the triceps reflex is retained or sometimes has the appearance of being slightly exaggerated because of flaccidity of the biceps).
+The fifth cervical root syndrome, produced by disc herniation between the fourth and fifth vertebral bodies, is characterized by pain in the shoulder and trapezius region and by supraand infraspinatus weakness, manifest by an inability to abduct the arm and rotate it externally with the shoulder adducted (weakness of the supraand infraspinatus muscles).
+There may be a slight degree of weakness of the biceps and a corresponding reduction in the reflex, but these are inconsistent findings.
+Most often the surgeon tackles this problem through an anterior approach (transdiscally), which leaves the posterior elements intact and allows for remaining stability of the spine but, if there is concern for future instability, a fusion of various types is added.
+Cervical Spondylosis (See Also Chap.
+42)
+
+This is a chronic degenerative disease of the mid-and lower cervical spine that narrows the spinal canal and intervertebral foramina, causing compressive injury of the spinal cord and roots.
+The problem of central disc protrusion, discussed above, often contributes as one component of the narrowing of the canal.
+Because the main effects of cervical spondylosis are on the cord, this process is discussed in detail in Chap.
+Thus, the sites of potential neurovascular compression extend all the way from the intervertebral foramina and superior mediastinum to the axilla.
+An anomalous cervical rib, which arises from the seventh cervical vertebra and extends laterally between the anterior and medial scalene muscles and then under the brachial plexus and subclavian artery to attach to the first rib, obviously disturbs the anatomic relationships of these structures and may compress them (Fig.
+10-7).
+Metastases to the cervical region of the spine are less common than to other parts of the vertebral column.
+They are, however, frequently painful and may cause root compression.
+Posterior extension of the tumor from the vertebral bodies or compression fractures may lead to the rapid development of quadriplegia.
+The Pancoast tumor, usually a squamous cell carcinoma in the superior sulcus of the lung, may implicate the lower cervical and upper thoracic (T1 and T2) spinal nerves as they exit the spine.
+A confusing problem in the differential diagnosis of neck and limb pain is posed by the patient with pains that are clearly musculoskeletal in origin but are not attributable to a disease of the spine, articular structures, or nerves.
+Buchbinder R, Osborne RH, Ebling PR, et al: A randomized trial of vertebroplasty for painful osteoporotic vertebral fractures.
+N Engl J Med 361:557, 2009.
+Carette S, Leclaire R, Marcoux S, et al: Epidural corticosteroid injections for sciatica due to herniated nucleus pulposus.
+N Engl J Med 336:1634, 1997.
+Carette S, Marcoux S, Truchon R, et al: A controlled trial of corticosteroid injections into facet joints for chronic low back pain.
+N Engl J Med 325:1002, 1991.
+Cherkin DC, Devo RA, Battié M: A comparison of physical therapy, chiropractic manipulation, and provision of an educational booklet for the treatment of patients with low back pain.
+N Engl J Med 339:1021, 1998.
+Coppes MH, Marani E, Thomeer RTWM: Innervation of annulus fibrosus in low back pain.
+Lancet 1:189, 1990.
+Cuckler JM, Bernini PA, Wiesel SW, et al: The use of epidural steroids in the treatment of lumbar radicular pain.
+Ensrud KE, Schousboe JT: Clinical practice; Vertebral fractures.
+New Engl J Med 364:1643, 2011.
+Epstein NE, Epstein JA, Carras R, Hyman RA: Far lateral lumbar disc herniations and associated structural abnormalities: an evaluation in 60 patients of the comparative value of CT, MRI and myelo-CT in diagnosis and management.
+Spine 15:534, 1990.
+Spine 12:703, 1987.
+Hagen KD, Hilde G, Jamtveldt G, Winnem MF: The Cochrane review of bed rest for acute low back pain.
+Spine 25:2932, 2000.
+Hassler O: The human intervertebral disc: a micro-angiographical study on its vascular supply at various ages.
+Acta Orthop Scand 40:765, 1970.
+Hudgkins WR: The crossed straight leg raising sign (of Fajersztajn).
+N Engl J Med 297:1127, 1977.
+Jensen MC, Brant-Zawadzki MN, Obuchowski N, et al: Magnetic resonance imaging of the lumbar spine in people without back pain.
+N Engl J Med 331:69, 1994.
+Kallmes DE, Comstock BA, Heagarty PJ, et al: A randomized trial of vertebroplasty for osteoporotic spinal fractures.
+New Engl J Med 361:69, 2009.
+Kellgren JH: On the distribution of pain arising from deep somatic structures with charts of segmental pain areas.
+Clin Sci 4:35, 1939.
+Kelsey JL, White AA: Epidemiology and impact of low back pain.
+Spine 5:133, 1980.
+Kristoff FV, Odom GL: Ruptured intervertebral disc in the cervical region.
+Arch Surg 54:287, 1947.
+Spine 4:441, 1979.
+Meade TW, Dyer S, Browne W, et al: Low back pain of mechanical origin: randomised comparison of chiropractic and hospital out-patient treatment.
+BMJ 300:1431, 1990.
+Mixter WJ, Barr JS: Rupture of the intervertebral disc with involvement of the spinal canal.
+N Engl J Med 211:210, 1934.
+Spine 3:45, 1978.
+Reynolds AF, Weinstein PR, Wachter RD: Lumbar monoradiculopathy due to unilateral facet hypertrophy.
+Sinclair DC, Feindel WH, Weddell G, et al: The intervertebral ligaments as a source of segmental pain.
+Verbiest H: A radicular syndrome from developmental narrowing of the lumbar vertebral canal.
+The spine patients outcomes research trial (SPORT): a randomized trial.
+JAMA 296:2441, 2006.
+Weir BKA, Jacobs GA: Reoperation rate following lumbar discectomy.
+Spine 5:366, 1980.
+White AH, Derby R, Wynne G: Epidural injections for the diagnosis and treatment of low-back pain.
+Spine 5:78, 1980.
+The lumbar vertebrae viewed from above B.
+from the side and C.
+mid-sagittally.
+A and B show the bony structures and their relationships to the disc space, facet joints and intervertebral foramina.
+C demonstrates in a cutaway mid-sagittal view, the main ligamentous structures of the spine in relation to the bones and discs.
+The ligaments and articulations are critical to the mechanical integrity of the spinal column.
+Figure 10-2.
+(1) Costovertebral angle.
+(7) Spinous processes of fifth lumbar and first sacral vertebrae (tenderness = faulty posture or occasionally spina bifida occulta).
+(8) Region between posterior superior and posteroinferior spines.
+Axial T2-weighted image at the L3 vertebral level showing clumping of the nerve roots.
+C.
+Axial T2-weighted image at the L5 vertebral level showing lateral displacement of nerve roots by acquired arachnoid cysts.
+There are bilateral metallic pedicle screws.
+Figure 10-6.
+Cervical disc herniation as visualized with T2-weighted MRI.
+A.
+Parasagittal view of a large posterior disc extrusion at C6-C7.
+Smaller broad-based posterior disc bulges are seen at C4-C5 and C5-C6.
+B.
+Axial view of the large right posterolateral disc extrusion shown in (A) at C6-C7 (arrow) causing severe narrowing of the right neural foramen and compression of the exiting C7 nerve root.
+C.
+In certain vertebrates the olfactory system is remarkably well developed, rivaling the sensitivity of the visual system.
+Though humans were thought to be capable of discriminating as many as 10,000 different odorants based on work by Reed and others, recent experimental studies by Bushdid and colleagues have shown that this may be a vast underestimation.
+Disorders of taste and smell can be persistently unpleasant, but only rarely is the loss of either of these modalities a serious handicap.
+The sense of smell: genomics of vertebrate odorant receptors.
+Hum Mol Genet 11:1153, 2002.
+Zilstorff W: Parosmia.
+J Laryngol Otol 80:1102, 1966.
+Figure 11-1.
+A proportion of patients with acute optic neuritis are found at the time of an acute attack to have characteristic subclinical radiographic features of multiple sclerosis on MRI of the cerebrum and spine.
+The treatment of optic neuritis is taken up with multiple sclerosis in Chap.
+35.
+Lee LA, Roth S, Cheney FW, et al: The American Society of Anesthesiologists Postoperative Visual Loss Registry: Analysis of 93 spine surgery cases with postoperative visual loss.
+Anesthesiology 105:652, 2006.
+The same holds for diseases of the vertebral artery.
+In 100 consecutive cases of pulsatile tinnitus collected by Sismanis and Smoker, the most common causes were intracranial hypertension, glomus tumors, and carotid disease.
+The topic of vertigo with fluctuating ischemia in the territory of the basilar and vertebral arteries (transient ischemic attack [TIA]) and the problem of subclavian steal syndrome are discussed further on under “Vertigo of Brainstem Origin” and in Chap.
+33.
+Also common in practice is vertigo caused by the demyelinating lesions of multiple sclerosis, as noted in the later section.
+It follows that isolated vertigo may be the result of occlusion of the posterior inferior cerebellar artery or its parent vertebral artery although most often, there are additional features related to damage to the lateral medulla.
+The convulsive contractions, if violent enough, may crush a vertebral body or result in a serious injury; a fracture, periorbital hemorrhages, subdural hematoma, posterior shoulder dislocation, or burn may have been sustained in the fall.
+Each of these phases of the generalized tonic-clonic seizure has characteristic EEG accompaniments.
+Initially, movement artifacts obscure the EEG tracing; sometimes there are repetitive spikes or spike-wave discharges lasting a few seconds, followed by an approximately 10-s period of 10-Hz spikes.
+As the clonic phase asserts itself, the spikes become mixed with slow waves and then the EEG slowly assumes a polyspike-and-wave pattern.
+The Scheibels’ Golgi studies of neurons from epileptic foci in the temporal lobe showed distortions of dendrites, loss of dendritic spines, and disorientation of neurons near the scars, but these findings have dubious status because they were not usually compared with similar nonepileptic lesions.
+Once a gliotic focus of whatever cause becomes epileptogenic, it may remain so throughout the patient’s lifetime.
+False-negative tests are possible if a small amount of filling of the intracranial vertebral arteries with angiography or nuclide uptake in the inferior cerebellum is demonstrated.
+The patient with a head injury may also have suffered a fracture of the cervical vertebrae, in which case caution must be exercised in moving the head and neck as well as in intubation lest the spinal cord be inadvertently damaged.
+These matters are discussed in detail further on, under “Management of the Acutely Comatose Patient.”
+
+An inquiry is then made as to the circumstances in which the person was found and their previous health, whether there was a history of diabetes, a head injury, a convulsion, alcohol or drug use, or a prior episode of coma or attempted suicide.
+Persons who accompany the comatose patient to the hospital should be encouraged to remain until they have been questioned.
+In addition to the basic laboratory tests that apply to coma, a toxicology screen is usually appropriate.
+In assessing confusion, stupor, or coma in an already hospitalized patient, it is usually instructive to review the patient’s medications carefully.
+Resistance to movement of the neck in all directions may be part of generalized muscular rigidity or dystonia or indicate disease of the cervical spine.
+In the infant, bulging of the anterior fontanel is at times a more reliable sign of meningitis than is a stiff neck.
+A temporal lobe or cerebellar herniation or decerebrate rigidity may also create resistance to passive flexion of the neck and be confused with meningeal irritation.
+The main examples are found in patients with the aortic-arch syndrome (Takayasu disease) in which the brachiocephalic, common carotid, and vertebral arteries have become narrowed.
+Stenosis or occlusion of vertebral arteries and the “subclavian steal syndrome” are other examples of cerebrovascular diseases that may cause syncope under the special circumstance of overuse of an arm (see Chap.
+33).
+Fainting also occurs occasionally in patients with congenital anomalies of the upper cervical spine (Klippel-Feil syndrome) or cervical spondylosis, in which the vertebral circulation is compromised.
+Head turning may then cause vertigo, nausea and vomiting, visual scotomas and, finally, unconsciousness.
+The onset of a subarachnoid hemorrhage may be signaled by a syncopal episode, often with transient apnea.
+Of the medical disorders conducive to abnormal wakefulness, certain ones stand out—pain in the joints or in the spine, abdominal discomfort from peptic ulcer and carcinoma, pulmonary and cardiovascular insufficiency, and the nocturia engendered by prostatism.
+The “restless legs” syndrome and periodic leg movements of sleep are not considered in this category and have their own physiology, phenomenology, and treatment as noted below.
+Other Causes of Secondary Insomnia
+
+Among the secondary insomnias, those caused by some type of psychologic disturbance are particularly common.
+Domestic or business worries may keep the patient’s mind in turmoil (situational insomnia).
+A strange bed or unfamiliar surroundings may prevent drowsiness and sleep.
+Under these circumstances, the main difficulty is in falling asleep, with a tendency to sleep late in the morning.
+Among the most perplexing cases of this type have been healthy older persons we have observed who acquired an agitated delirium following spinal column infection after surgery.
+The delirium ceased within hours of drainage of an abscess.
+Blanke O, Landis T, Spinelli L, et al: Out-of-body experience and autoscopy of neurological origin.
+Polyak SL: The Vertebrate Visual System.
+Chicago, University of Chicago Press, 1957.
+Ramachandran VS, Altschuler EL, Stone L, et al: Can mirrors alleviate visual hemineglect?
+Med Hypotheses.
+52:303, 1999.
+Hoarseness and raspiness of the voice is also a result of structural changes in the vocal cords, the result of cigarette smoking, acute or chronic laryngitis, polyps, and laryngeal edema after extubation.
+Alexander MP, Naeser MA, Palumbo CL: Correlation of subcortical CT lesion sites and aphasia profiles.
+Preganglionic neurons are part of CNS, forming a central autonomic network, which consists of reciprocally connected structures located at the cortex, hypothalamus, brainstem, and spine.
+Systems differ architecturally in that the ganglion in the sympathetic nervous system is located in a contiguous and interconnected, longitudinal chain (sympathetic chain) paravertebrally, whereas the parasympathetic ganglia are distributed in proximity to the structures they innervate.
+These preganglionic fibers synapse with the cell bodies of the postganglionic neurons, which are collected into two large ganglionated chains or cords, one on each side of the vertebral column (paravertebral ganglia), and several single prevertebral ganglia.
+These constitute the sympathetic ganglia.
+Axons of the sympathetic ganglion cells are also of small caliber but are unmyelinated.
+The postganglionic fibers of the prevertebral ganglia (located in the retroperitoneal posterior abdomen rather than paravertebrally, along the sides of the spinal column) form the hypogastric, splanchnic, and mesenteric plexuses, which innervate the glands, smooth muscle, and blood vessels of the abdominal and pelvic viscera (see Fig.
+25-3).
+The main cellular element of the gland, the pinealocyte, is thought to derive from neural photoreceptors in lower vertebrates.
+Not to be minimized are the limitations of movement and gait that result from degenerative orthopedic conditions that accompany aging, foremost limitations in the range of motion of the hips, knees, and spine.
+The primary function of the CSF appears to be a mechanical one; it serves as a kind of water jacket for the spinal cord and brain, protecting them from potentially injurious blows to the spinal column and skull and acute changes in venous pressure.
+The valsalva maneuver, as well as coughing, sneezing, and straining, causes an increased intrathoracic pressure, which is transmitted to the jugular and then to the cerebral and spinal veins, and directly to the CSF compartment through the intervertebral foramina.
+DISTURBANCES OF CEREBROSPINAL FLUID PRESSURE, VOLUME, AND CIRCULATION
+
+The intact cranium and vertebral canal, together with the relatively inelastic dura, form a rigid container, such that an increase in the volume of any of its contents—brain, blood, or CSF—will elevate the ICP.
+Furthermore, an increase in any one of these components must be at the expense of the other two, a relationship that is known as the Monro-Kellie model.
+9)
+
+After lumbar puncture, this syndrome is usually attributable to a lowering of ICP by leakage of CSF through the needle track into the paravertebral muscles.
+The headache may last for days or, rarely, weeks.
+Most characteristic is the relation of the cranial pain to upright posture, and its relief within moments after assuming the recumbent position.
+Actually, the syndrome includes more than headache.
+There may be pain at the base of the skull posteriorly and in the back of the neck and upper thoracic spine, mild stiffness of the neck and shoulders, and nausea and vomiting.
+At times, the signs of meningeal irritation are so prominent as to raise the question of postlumbar puncture meningitis, although lack of fever usually excludes this possibility.
+In addition to a low or unmeasurable CSF pressure if another spinal tap is performed (the CSF pressure is found to be in the range of 0 to 60 mm H2O), there are occasionally a few to a dozen white cells in the CSF, which may further raise concern of meningitis.
+In the infant or young child, stiffness of the neck may be accompanied by irritability, unwillingness to move, and refusal of food.
+If the headache is protracted, recumbency still reduces it, but a feeling of dull pressure may remain, which the patient continues to report as pain.
+Many patients also report that shaking the head produces a cephalic pain.
+Occasionally, there will be unilateral or bilateral sixth nerve palsy or a self-audible bruit from turbulence in the intracranial venous system.
+29-6), a phenomenon attributed by Fishman and Dillon to dural venous dilatation; this finding may extend to the pachymeninges of the posterior fossa and the cervical spine.
+As common as intracranial metastases are metastases to the vertebral column, which eventually cause compression of the spinal cord and nerve roots are more frequent.
+This separate problem is discussed in Chap.
+42.
+Secondary deposits usually occur without metastases to the brain itself and reach the skull either via the systemic circulation (as in carcinoma of the breast) or via the Batson vertebral venous plexus—a valveless system of veins that runs the length of the vertebral column from the pelvic veins to the large venous sinuses of the skull, bypassing the systemic circulation (the route presumably taken by carcinoma of the prostate).
+Metastatic tumors of the convexity of the skull are usually asymptomatic but those at the base may implicate the cranial nerve roots or the pituitary gland.
+Bony metastases are readily recognized on various imaging techniques.
+Neoplastic meningitis presents a characteristic pattern on imaging studies, particularly with gadolinium enhanced MRI of the brain or spine.
+Treatment and outcome of malignant meningitis
+
+This consists mainly of radiation therapy to the symptomatic areas (cranium, posterior fossa, or spine) followed in selected cases by the intraventricular administration of methotrexate, but these measures rarely stabilize neurologic symptoms for more than a few weeks or months.
+Involvement of the Nervous System in Systemic Lymphoma
+
+Extradural compression of the spinal cord or cauda equina is the most common neurologic complication of all types of lymphoma, the result of extension from vertebrae or paravertebral lymph nodes.
+Treatment is with radiation to the affected portion of the neuraxis or, if the compression is very acute and causing serious myelopathy, surgical decompression.
+Approximately 40 percent of chordomas occur at each of these two ends of the neuraxis; the rest are found at any point in the vertebral bodies in between.
+The tumor is made up of cords or masses of large cells with granules of glycogen in their cytoplasm and often with multiple nuclei and intracellular mucoid material.
+For uncertain reasons, the pain may radiate down the back, even to the lower spine.
+Both spine and root pain can be recognized, the latter because of involvement of either the C2 or C3 root or both.
+One pattern is weakness of a shoulder and arm progressing to the ipsilateral leg and then to the opposite leg and arm (“around-the-clock” paralysis) as discussed in Chap.
+3.
+Another configuration is triplegia that is a characteristic but not invariable sequence of events, caused by the encroachment of tumor upon the decussating corticospinal tracts at the foramen magnum.
+Segmental bibrachial sensory loss has been demonstrated in a few of the cases and a Lhermitte sign (really a symptom) of electric-like sensations down the spine and limbs upon flexing the neck has been reported frequently.
+The cranial nerve signs most frequently conjoined and indicative of intracranial extension of a foramen magnum tumor are dysphagia, dysphonia, dysarthria, and drooping shoulder (because of vagal, hypoglossal, and spinal accessory involvement); included less often are nystagmus and episodic diplopia, sensory loss over the face and unilateral or bilateral facial weakness, and a Horner syndrome.
+Selective left vertebral angiogram (right) defines a hypervascular nodule with dilated draining veins.
+Figure 30-15.
+Pineal tumor.
+The CT scan is particularly useful in detecting lesions that erode the skull or spine and provide a route for bacterial invasion, such as tumors or sinus wall defects, as well as in demonstrating a brain abscess or subdural empyema.
+MRI with gadolinium enhancement may display the meningeal exudate and cortical reaction, and both types of imaging, with appropriate techniques, will demonstrate venous occlusions and adjacent infarctions.
+Bacteriologic relapse after treatment is discontinued requires reinstitution of therapy and exploration for a persistent parameningeal focus of infection, such as in the spinal column.
+Corticosteroids Controlled studies several decades ago were unable to demonstrate beneficial effects of corticosteroids in the treatment of bacterial meningitis.
+More recent studies have given another perspective of the therapeutic value of dexamethasone in children and adults with meningitis.
+42 with other diseases of the spinal column and spinal cord.
+INTRACRANIAL SEPTIC THROMBOPHLEBITIS (SEE ALSO CHAP.
+Spinal cord symptoms may also accompany tuberculous osteomyelitis of the spine with compression of the cord by an epidural abscess, a mass of granulation tissue (Pott disease, “Pott paraplegia”), or, less frequently, by the mechanical effects of angulation of the vertebral column.
+Pott disease, a tuberculous osteomyelitis of the spine that leads to compression of vertebral bodies and a highly characteristic kyphotic deformity at the thoracic or upper lumbar level, is discussed in Chap.
+42.
+We have, however, dealt successfully with tuberculous osteomyelitis of the cervical spine (without significant abscess or cord compression) by immobilizing our patient in a hard collar and administering triple-drug therapy (at the suggestion of the patient’s father, who was a physician in India), once it was established that the spinal column was stable, the collar could be removed.
+Thus, flexion–extension x-rays can be valuable if they can be obtained safely.
+The overall mortality of patients with CNS tuberculosis is still significant (approximately 10 percent), infants and the elderly being at greatest risk.
+Among HIV-infected patients, the mortality from tuberculous meningitis is considerably higher (21 percent in the series of Berenguer et al)—the result of delays in diagnosis and, more importantly, of resistance to antituberculous drugs in some patients (Snider and Roper).
+Most resistant tuberculosis in developed countries is a result of intermittent, ineffective therapy.
+Therefore, directly observed therapy for at least 2 months–“short course” (DOTS) has become routine for patients in many areas.
+(See also “Tuberculous Myelitis” in Chap.
+Most often the hips, knees, and ankles are affected, but occasionally also the lumbar spine or upper limbs are affected.
+The process generally begins as an osteoarthritis, which, with repeated injury to the insensitive joint, progresses to destruction of the articular surfaces.
+Osseous architecture disintegrates, with fractures, dislocations, and subluxations, only some of which occasion discomfort.
+The arthropathy has been observed to occur as frequently in the burned-out as in the active phase of tabes; hence it is only indirectly related to the syphilitic process.
+Stiffness of the neck and spine on forward bending attests to the presence of meningeal irritation (meningismus), but at first it may be so slight as to pass unnoticed.
+There are alternating cycles of viral infection in mosquitoes and vertebrate hosts; the mosquito becomes infected by taking a blood meal from a viremic host (horse or bird) and injects virus into the host, including humans.
+Or there is severe localized or radicular pain that may be mistaken for pleurisy, appendicitis, cholecystitis, muscle strain, or, quite often, ruptured intervertebral disc, until the diagnosis is clarified by the appearance of vesicles (nearly always within 72 to 96 h).
+Somewhat less frequently, the source is intraarterial from the distal end of a thrombus within the lumen of an occluded or severely stenotic carotid or vertebral artery (“artery-to-artery embolus”), or a clot that originates in the systemic venous system and passes through an aperture in the heart walls, for example, patent foramen ovale, or the origin of an embolus may be from large atheromatous plaques in the aorta.
+Another source of embolism is the carotid or vertebral artery, where clot forming on an ulcerated atheromatous plaque may be detached and carried to an intracranial branch (artery-to-artery embolism).
+A similar phenomenon occurs with arterial dissections, discussed in a later section, “Less-Common Causes of Ischemic Cerebrovascular Disease,” and sometimes with fibromuscular disease of the carotid or vertebral arteries.
+Atheromatous plaques in the ascending aorta have been recognized to be a more frequent source of embolism than had been previously appreciated.
+Amarenco and colleagues reported that as many as 38 percent of a group of patients with no discernible cause for embolic stroke had echogenic atherosclerotic plaques in the aortic arch that were greater than 4 mm in thickness, a size found to be associated on a statistical basis with strokes.
+This migrating or traveling embolus syndrome is most evident in cases of posterior cerebral artery occlusion, either from a cardiogenic source or from a thrombus in the proximal vertebral artery (“artery-to-artery” embolism; see Koroshetz and Ropper).
+The basilar artery is singularly susceptible to this syndrome because the vertebral arteries are smaller in caliber than the basilar, allowing a clot to slowly traverse the larger vessel; furthermore, a clot in the basilar artery is prone to occlude the small orifices of arteries that supply blood to the brainstem.
+During cerebral arteriography, emboli may arise from the tip of the catheter, or manipulation of the catheter may dislodge atheromatous material from the aorta or carotid or vertebral arteries and account for some of the strokes during this procedure.
+The evolution of clinical phenomena in cerebral thrombosis, both of large intracranial (basilar, carotid) or extracranial (carotid, vertebral) and small vessels (lacunes), is more variable than that of embolism and hemorrhage.
+The most frequent sites are (1) in the internal carotid artery at its origin from the common carotid; (2) in the cervical part of the vertebral arteries or at their origins at the subclavian vessels, and at their junction to form the basilar artery; (3) in the stem or at the main bifurcation of the middle cerebral arteries; (4) in the proximal posterior cerebral arteries as they wind around the midbrain; and (5) in the proximal anterior cerebral arteries as they pass anteriorly and curve over the corpus callosum.
+The last two sites are far less frequent than the first three.
+The common carotid and vertebral arteries at their origins are additional frequent sites of atheromatous deposits, but because of abundant collateral arterial pathways, occlusions at these sites are less commonly associated with cerebral ischemia as discussed further on.
+There is tendency for persons of Asian origin to have intracranial atherosclerosis in contrast to the extracranial variety.
+These episodes can reflect the involvement of virtually any cerebral artery: common or internal carotid; middle, posterior, or anterior cerebral; ophthalmic; vertebral, basilar, or cerebellar; or a penetrating branch to the internal capsule, thalamus, or brainstem.
+Thus, TIAs may present themselves as transient spells of hemiparesis, aphasia, numbness, or tingling on one side of the body, dysarthria, diplopia, ataxia, obscuration of a visual field, or combinations thereof that replicate the stroke syndromes.
+Even limb shaking can represent a TIA (Yanagihara et al).
+Although there is little doubt that TIAs are caused by transient focal ischemia, their mechanism is not fully understood.
+The issue of the uncertainty regarding vertigo alone as a manifestation of a TIA referable to the basilar or vertebral artery was addressed in Chap.
+14.
+With blockage of the vertebral artery, the anastomotic flow may be via the deep cervical, thyrocervical, or occipital arteries or retrograde from the other vertebral artery and again through the posterior communicating arteries.
+Rarely, stenosis in vertebral arteries or vascular malformations at the base of the brain produces bruits that are heard posteriorly in the neck.
+The vertebral arteries are the chief arteries of the medulla; each supplies the lower three-fourths of the pyramid, the medial lemniscus, all or nearly all of the retroolivary (lateral medullary) region, the restiform body, and the posteroinferior part of the cerebellar hemisphere through the posterior inferior cerebellar arteries (Figs.
+33-2 and 33-12).
+The relative sizes of the vertebral arteries vary considerably and in approximately 10 percent of cases, one vessel is so small that the other is essentially the only artery of supply to the brainstem.
+The dominant vertebral artery can usually be identified by the convexity of the basilar artery, which swings in a direction away from the dominant vertebral artery.
+This may be helpful to the clinician in identifying that the dominant vertebral artery is occluded.
+If there is no collateral flow from the carotid system via the circle of Willis, occlusion of one functional vertebral artery is equivalent to occlusion of the basilar artery (see below).
+The posteroinferior cerebellar artery (PICA) is usually a branch of the vertebral artery but can have a common origin and form a loop with the anteroinferior cerebellar artery (AICA) from the basilar artery.
+It is necessary to keep these anatomic variations in mind in considering the effects of vertebral artery occlusion.
+The vertebral artery is assigned four numerical segments for convenience of explication.
+They are: V1, from the origin to the first entry into the cervical transverse foramen (usually C6 as noted); V2, from the transverse foramen to the uppermost foramen (at C1); V3 from this site to the dural penetration at the foramen magnum; and V4 from the dural entry to the junction with the opposite vertebral artery and the origin of the basilar artery.
+The vertebral arteries may be occluded by atherothrombosis in their intracranial portion or at their origin at the subclavian artery or the arch of the aorta.
+Because the vertebral arteries have a long extracranial course and pass through the transverse processes of the cervical vertebrae, entering at C6 to proceeding rostrally to the C1 vertebrae before entering the cranial cavity, they are subject to trauma, spondylotic compression, and a variety of other vertebral diseases.
+Extreme extension of the neck, as experienced by people who are having their hair washed in salons, or during yoga positions, may give rise to transient symptoms in the territory of the vertebral artery.
+Dissection of the vertebral artery declares itself by cervicooccipital pain ipsilateral to the dissection and deficits of brainstem function.
+One’s attention is drawn to the diagnosis of vertebral dissection where there have been vigorous and protracted bouts of coughing or trauma to the neck or head.
+Dissection of the extracranial vessels is discussed in more detail further on.
+Examples of posterior circulation stroke in children have been reported in association with odontoid hypoplasia and other atlantoaxial dislocations, causing the vertebral arteries to be stretched or kinked in their course through the transverse processes of C1-C2 (Phillips et al).
+The results of acute vertebral artery occlusion are quite variable and there may be no symptoms if an artery is occluded extracranially and there is adequate flow from the opposite vertebral artery or other collateral supply.
+Occlusion of a vertebral artery low in the neck is usually compensated by anastomotic flow to the upper part of the artery via the thyrocervical, deep cervical, and occipital arteries or by reflux from the circle of Willis.
+In a configuration in which one vertebral artery is occluded just proximal to the origin of its PICA branch, and the opposite vertebral artery is open and sufficient in size, there may be no symptoms because the PICA is still filled by retrograde flow through its vertebral artery.
+If the subclavian artery is blocked proximal to the origin of the left vertebral artery, exercise of the arm on that side may draw blood from the right vertebral and basilar arteries, retrograde down the left vertebral and into the distal left subclavian artery—sometimes resulting in the symptoms of basilar insufficiency.
+This phenomenon, described in 1961 by Reivich and colleagues, was referred to by Fisher (1961) as the subclavian steal.
+Less often, occlusion of the vertebral artery or one of its medial branches produces an infarct that involves the medullary pyramid, the medial lemniscus, and the emergent hypoglossal fibers; the resultant syndrome consists of a contralateral paralysis of arm and leg (with sparing of the face), contralateral loss of position and vibration sense, and ipsilateral paralysis and later atrophy of the tongue.
+This is the medial medullary syndrome (Fig.
+33-13).
+A more limited lesion, from occlusion of one spinal artery arising from the vertebral artery, gives rise to a contralateral hemiplegia (rarely a quadriplegia) that spares the face.
+When the vertebral branch to the anterior spinal artery is blocked, flow from the other (corresponding) branch is usually sufficient to prevent infarction of the cervical cord, but we and others have described solely pyramidal infarction with hemiplegia or quadriplegia that spares the face (Ropper et al).
+Known also as the Wallenberg syndrome (who described a case in 1895), this common stroke is produced by infarction of a wedge of lateral medulla lying posterior to the inferior olivary nucleus (see Figs.
+33-2, 33-12, and 33-13).
+Although it has traditionally been attributed to occlusion of the PICA, as mentioned earlier, careful studies have shown that most cases are due to vertebral artery occlusion by atherothrombosis; in the remainder, either the posterior inferior cerebellar artery or one of the lateral medullary arteries is occluded by atherothrombosis.
+Embolism to the PICA is a less-frequent cause.
+The related and important issue of cerebellar swelling after vertebral artery or PICA occlusion and the need for surgical decompression is discussed later in the chapter.
+Basilar artery occlusion, typically because of local thrombosis that is superimposed on a preexisting atherosclerotic plaque, can arise in several ways: (1) occlusion of the basilar artery itself, usually in the lower or middle third at the site of an atherosclerotic plaque; (2) occlusion of both vertebral arteries as mentioned earlier, which produces the equivalent of basilar artery occlusion if the circle of Willis is inadequate; and (3) occlusion of a single vertebral artery when it is the only one of adequate size.
+When there is embolism, the clot usually lodges at the terminal bifurcation of the basilar (“top-of-the-basilar syndrome” as detailed by Caplan 1980) or in one of the posterior cerebral arteries, as the clot, if small enough to pass through the vertebral artery, easily traverses the length of the basilar artery, which is of greater diameter than either vertebral artery.
+To recapitulate, the principal syndromes to be recognized are the full basilar, vertebral–PICA, posteroinferior cerebellar, anteroinferior cerebellar, superior cerebellar, pontomedullary, and medial medullary.
+Figures 33-12 through 33-16, supplied originally by C.M.
+Fisher and used in previous editions of this book.
+Other syndromes can usually be identified as fragments or combinations of the major ones.
+In the special case of large cerebellar infarctions, usually from occlusion of a vertebral artery, swelling may compress the lower brainstem within hours or days.
+In one early trial reported by the CAVATAS investigators (Carotid and Vertebral Artery Transluminal Angioplasty Study), the incidence of minor (nonstroke) complications was lower in patients who had angioplasty and stenting than for surgery.
+Otherwise, the recurrent stroke rates were similar, 10 percent for both groups.
+A useful comparison between angioplasty and surgical endarterectomy has been made in the trial reported by Mas and associates (2006) and in the “SPACE” trial.
+While the first of these favored a surgical approach for severe symptomatic stenosis, the second gave equivalent results of approximately 6 percent combined stroke and death rates with either procedure.
+Subsequent trials, such as CREST (Brott et al, 2010), and SAPPHIRE (Yadav et al), both of which had approximately half of patients with asymptomatic carotid stenosis, gave similar results, namely that recurrent stroke rates are alike for endarterectomy and stenting.
+The internal carotid artery is involved most frequently, followed by the vertebral and cerebral arteries.
+Less often the dissection is confined to the midcervical region, and occasionally it extends into the intracranial carotid or even the middle cerebral artery or involves the opposite carotid artery or the vertebral and basilar arteries.
+Axial images of the T-1 and of fat-saturated MRI shows the false lumen well and is often depended on for diagnosis of small dissections.
+Rapid and extreme rotational movement of the neck is the most common identifiable cause of vertebral artery dissection, as in turning the head to back up a car or with chiropractic manipulation.
+Extending the neck to have one’s hair washed, swinging a golf club, and direct neck trauma have also been precipitants.
+Forceful coughing may also cause dissection, as it may in the carotid vessels.
+Dissection of the vertebral artery was a more common association with RCVS than was carotid artery dissection.
+The diagnosis of vertebral dissection should be suspected if persistent occipitonuchal pain and vertigo or related medullary symptoms arise following one of the known precipitants—such as chiropractic manipulation of the neck, head trauma, or Valsalva straining or coughing activities—but it may otherwise escape detection until the full-blown medullary or cerebellar stroke is established.
+The stroke may follow the inciting event by several days or weeks or even longer, obscuring the relationship.
+Subarachnoid hemorrhage from transmural rupture is mostly a complication of vertebral artery dissection discussed below.
+Dissections of intracranial arteries are far less common than extracranial ones and they present in several unusual ways.
+The typical picture is of fluctuating symptoms referable to the affected circulation and severe cranial pain on the side of the occlusion—retroorbital in the case of middle cerebral dissection, occipital in the case of basilar dissection, occipital combined with supraorbital in the case of vertebral dissection (see above).
+A few patients have had sudden strokes that suggested embolic infarction, and a small number present with subarachnoid hemorrhage.
+There has been very little pathological verification of these cases and the diagnosis is presumed from the luminal configuration on imaging studies but is hard to prove.
+In vertebral dissection, this question arises when the false lumen extends into the foramen magnum, beyond the dural entry of the vessel.
+Overall, in children and young adults with ischemic stroke, the main diagnoses to be considered are carotid and vertebral dissection, drug abuse (mainly cocaine), thrombosis induced by contraceptive estrogens (see below), antiphospholipid antibody syndrome, and cardiac disease including patent foramen ovale (PFO).
+Migraine might be added to this list, but it is a diagnosis by exclusion in these circumstances and CADASIL, albeit rare, should also be considered if migraine headaches and TIAs precede a stroke.
+Inherited prothrombotic states—such as those caused by the various clotting factor deficiencies discussed above, Fabry disease, moyamoya, and Takayasu arteritis—arise in the younger age group and require exploration if clinical circumstances suggest one of these processes on the basis of unusual TIAs (orthostatic, hyperventilation, or fever induced), Down syndrome, or strong family history of strokes in youth.
+The others are named for their predominant morphologic characteristics and consist of enlargement or dilatation of the entire circumference of the involved vessels, usually the internal carotid, vertebral, or basilar arteries.
+Fusiform deformities are also referred to as arteriosclerotic aneurysms, as they frequently show atheromatous deposition in their walls, but it is likely that they are at least partly developmental in nature.
+Some are very large (so-called giant aneurysms) and press on neighboring structures or become occluded by thrombus, but they rupture only infrequently (as discussed further on).
+Digital subtraction angiography with bilateral carotid and vertebral contrast injections is the most sensitive means of demonstrating an aneurysm.
+In addition to other causes of subarachnoid hemorrhage, approximately 5 to 10 percent of patients with apparent aneurysmal rupture will not have an aneurysm evident.
+Some of these instances may be the result of the obliteration of the lesion in the process of rupture.
+Patients with the typical clinical picture of spontaneous subarachnoid hemorrhage in whom an aneurysm or arteriovenous malformation cannot be demonstrated angiographically have a better prognosis than those in whom the lesion is visualized (Nishioka et al).
+Digital subtraction angiography with bilateral carotid and vertebral artery contrast injections is the most sensitive means of demonstrating an aneurysm.
+In addition to other causes of subarachnoid hemorrhage, approximately 5 to 10 percent of patients with subarachnoid hemorrhage due to aneurysmal rupture will not have an aneurysm evident.
+Some of these instances may be the result of obliteration of the lesion in the process of rupture.
+Patients with the typical clinical picture of spontaneous subarachnoid hemorrhage in whom an aneurysm or arteriovenous malformation cannot be demonstrated angiographically have a better prognosis than those in whom the lesion is visualized (Nishioka et al).
+Most are located on a carotid, basilar, anterior, or middle cerebral artery, but also are found on the vertebral artery (Fig.
+33-29).
+Treatment of saccular aneurysms is surgical if the lesion is symptomatic and it is accessible; endovascular techniques have been employed if the lesion is in the vertebral or midbasilar artery.
+The lesion is usually fed by dural arterial vessels derived from the internal cranial circulation and often, more prolifically, from the external cranial circulation (external carotid artery and muscular branches of the vertebral artery).
+Angiographic study of the radicular spinal vessels and the origins of the anterior spinal arteries from the vertebral arteries may disclose the source of bleeding.
+Extradural and subdural spinal extravasations may be spontaneous (sometimes in relation to rheumatoid arthritis) but are far more often a result of trauma, anticoagulants, or both.
+Extradural spinal hemorrhage causes the rapid evolution of paraplegia or quadriplegia; diagnosis must be prompt if function is to be salvaged by surgical drainage of the hematoma.
+These entities are discussed further in Chap.
+42.
+This angiopathy consists of the deposition of amyloid in the media and adventitia of small vessels, predominantly in the meninges, cortex, and cortical penetrating vessels.
+The disease is included in this chapter because it uncommonly affects the extracranial internal and vertebral arteries and may result in stroke on the basis of ischemic occlusion or secondary embolus.
+However, significant inflammatory involvement of intracranial arteries from temporal arteritis is uncommon, perhaps because of a relative lack of elastic tissue.
+Later there is evidence of occlusion of the brachiocephalic, subclavian, carotid, vertebral, and other arteries that may be asymptomatic or cause neurologic ischemic symptoms.
+The affected arteries no longer pulsate, hence the descriptive term pulseless disease.
+Botterell EH, Lougheed WM, Scott JW, Vandewater SL: Hypothermia, and interruption of carotid or carotid and vertebral circulation, in the surgical management of intracranial aneurysms.
+CAVATAS Investigators: Endovascular versus surgical treatment in patients with carotid stenosis in the carotid and vertebral artery transluminal angioplasty study (CAVATAS): A randomised trial.
+Lancet 357:1729, 2001.
+Chajek T, Fainaru M: Behçet’s disease: Report of 41 cases and a review of the literature.
+Medicine (Baltimore) 54:179, 1975.
+Mokri B, Houser W, Sandok BA, Piepgras DG: Spontaneous dissections of the vertebral arteries.
+Reivich M, Holling HE, Roberts B, Toole JF: Reversal of blood flow through the vertebral artery and its effect on cerebral circulation.
+N Engl J Med 265:878, 1961.
+Rice GPA, Boughner DR, Stiller C, Ebers GC: Familial stroke syndrome associated with mitral valve prolapse.
+Ueda K, Toole JF, McHenry LC: Carotid and vertebral transient ischemic attacks: Clinical and angiographic correlation.
+Lacrimal AAngular ANasal ASupraorbital AOphthalmic APersistenttrigeminal ACommoncarotid ABasilar AExt.carotid AAscendingcervical AVertebral AR.
+subclavian AInnominate AAortic archThyrocervical ADeepcervical AInt.carotid AVertebral AAngular APost.
+parietal ARolandic APost.
+Wholly extracranial anastomoses from muscular branches of the cervical arteries to vertebral and external carotid arteries are indicated in inset D.
+spinal AVertebral AA   4 mm below upperborder of ponsC   2 mm above ponto-medullary junctionD   6 mm below ponto-medullary junctionB   Mid-pontineSuperior cerebellar A3rd N
+
+Figure 33-2.
+(1) Posterior cerebral artery; (2) superior cerebellar artery; (3) basilar artery and superior cerebellar artery; (4) posterior inferior cerebellar artery; (5) vertebral artery (posterior inferior cerebellar artery, anterior spinal artery, posterior spinal artery).
+B.
+(1) Posterior cerebral artery; (2) superior cerebellar artery; (3) paramedian branches of the basilar artery and spinal artery; (4) posterior inferior cerebellar artery; (5) vertebral artery; (6) anterior inferior cerebellar artery; (7) dorsal spinal artery.
+(Reproduced by permission from Krayenbühl and Yasargil.)
+
+Figure 33-13.
+Transverse section through the upper medulla, reflecting regions supplied by the vertebral arteries and their branches.
+Figure 33-14.
+The lower images show a left vertebral artery dissection (arrows).
+The T1 hyperintensity that is shown in the left upper and lower images is due to thrombus within the false lumen of the vessel.
+Figure 33-21.
+Moyamoya disease.
+The combined use of standard cervical spine films and cervical CT scanning detected all cervical injuries.
+After severe head or neck injury, even without direct impact to the neck, it is advisable under supervision to obtain standard anteroposterior, lateral, and oblique neck films, with additional gentle flexion (20 degrees) and extension (30 degrees) views of the neck and a neck CT scan.
+If these are normal and there is little or no neck pain, the cervical collar is no longer required.
+A search for other injuries must be made, particularly of the abdomen, chest, spine, and long bones.
+Demetriades D, Charalambides K, Chahwan S, et al: Non-skeletal cervical spine injuries: Epidemiology and diagnostic pitfalls.
+J Trauma 48:724, 2000.
+The lesions infrequently extend longitudinally beyond three contiguous vertebral segments (see Fig.
+35-1), in contrast to those of NMO as discussed in the following text.
+As described above, acute lesions may cause focal expansion of the cord and enhance with contrast, while chronic lesions tend to produce atrophy.
+It should be stressed that foci of periventricular T2 hyperintensity are observed with a variety of pathologic processes and even in normal persons, particularly older ones.
+Pain in the neck, restricted mobility of the cervical spine, and severe muscle wasting as a result of spinal root involvement, as is sometimes seen in spondylosis, are almost unknown in MS.
+Laryngeal stridor and trismus, diminished reaction to stimuli, smallness of the head, rare seizures, normal optic fundi, enlarged spleen and slightly enlarged liver, poor nutrition, yellowish skin and scleral pigmentation, osteoporosis, vertebral collapse and kyphoscoliosis, and sometimes lymphadenopathy complete the clinical picture.
+The CSF is normal; the EEG is abnormal, but nonspecifically so.
+Radiographic abnormalities include subperiosteal bone formation, midshaft widening and demineralization of long bones, and hypoplasia and beaking of the thoracolumbar vertebrae.
+The differentiation of the inherited metabolic diseases of infancy rests essentially upon four types of data: (1) a few highly characteristic neurologic and ophthalmic signs; (2) the presence of an enlarged liver and/or spleen; (3) dysmorphic features of the face; and (4) the results of several relatively simple laboratory tests, such as images of the thoracolumbar spine, hips, and long bones; smears of the peripheral blood and bone marrow; CSF examination; and certain urinary tests and other biochemical estimations (serum lactate, glucose, ammonia, and urinary ketones, amino acids, and organic acids).
+For purposes of differential diagnosis, we have found the flowcharts constructed by our colleague, E.H.
+Kolodny, to be very useful.
+One such schematic, illustrated in Fig.
+Beaking of vertebral bodies in radiographs: GM1 gangliosidosis (and, at a more advanced age, the mucopolysaccharidoses, fucosidosis, mannosidosis, and the mucolipidoses) 5.
+Multiple arthropathies and raucous dysphonia: Farber disease 6.
+Deafness, hepatic enlargement, ichthyosis, and beaking of lumbar vertebrae are additional findings in some cases.
+Important laboratory findings are hypoplasia of the thoracolumbar vertebral bodies, mild hypoplasia of the acetabula, and the presence in the bone marrow of histiocytes with clear vacuoles or wrinkled cytoplasm.
+Maroteaux-Lamy Disease (MPS VI, ARSB Mutation)
+
+This syndrome, MPS VI, includes severe skeletal deformities (short stature, anteriorly beaked vertebrae) but normal intelligence.
+Radiographs show beaking of the vertebral bodies and poor trabeculation of long bones.
+Hepatomegaly, splenomegaly, enlarged salivary glands, thickened skin, excessive sweating, normal or typical gargoyle facies, beaking of the vertebral bodies, and vacuolated lymphocytes are the main features.
+A variant of this disease has been described with slower progression and survival into late childhood and adolescence and even into adult life (Ikeda et al).
+Radiographs show minimal beaking of the vertebral bodies, and the blood lymphocytes are vacuolated.
+The pattern of inheritance in this entire group of diseases, as already stated, is probably autosomal recessive.
+Dwarfism, spine deformities, arthropathies—Hurler, Morquio, and other mucopolysaccharidoses, Cockayne 6.
+Beaked thoracolumbar vertebrae—all mucopolysaccharidoses, mucolipidoses, mannosidosis, fucosidosis; aspartylglycosaminuria, multiple sulfatase deficiencies 9.
+Deafness—mucopolysaccharidoses, mannosidosis, Cockayne syndrome 10.
+Hypertrophied gums—mucolipidoses, mannosidosis 11.
+In addition to the macular lesions, polymyoclonia, and cerebellar ataxia, there were gargoyle-like facial features, corneal opacities, and vertebral dysplasia.
+These patients also had a neuraminidase (partial beta-galactosidase) deficiency.
+This progressive degeneration of the cerebellar-dental efferent system was originally described by Ramsay Hunt under the title of dyssynergia cerebellaris myoclonica but no has an uncertain meaning.
+It was classified as Ramsay Hunt syndrome type 1 to distinguish from the more common herpes zoster oticus syndrome that also carries his name.
+It probably should be considered a rare form of spinocerebellar ataxia.
+The onset is in late childhood; both sexes are vulnerable, and it probably has more than one cause.
+In Hunt’s case, a progressive ataxia was accompanied by a striking degree of action myoclonus.
+Seizures are infrequent, and the intellect is relatively preserved.
+First, the abnormality of the nervous system is frequently accompanied by an abnormality of some other structure or organ (eye, nose, cranium, spine, ear, and heart), which relates them chronologically to a certain period of embryogenesis.
+Conversely, the presence of these malformations of nonnervous tissues suggests that an associated abnormality of the nervous system is developmental in nature.
+Represented here are the common problems that lead families to seek consultation with the pediatric neurologist: (1) structural defects of the cranium, spine, and limbs, and of eyes, nose, ears, jaws, and skin; (2) disturbed motor function, taking the form of retarded development or abnormal movements; (3) epilepsy; and (4) developmental delay—mental retardation.
+The following discussion focuses on each of these clinical states.
+A majority of the disorders in this group is the result of a genetic error, including those with a specific chromosomal abnormality.
+One has only to walk through an institution for the developmentally delayed to appreciate the remarkable number and diversity of dysmorphisms that attend abnormalities of the nervous system.
+Smith, in the third edition of his monograph on the patterns of human malformations, listed 345 distinctive syndromes; in the fourth edition (edited by KL Jones [1988]), many new ones were added.
+In embryonic life the most rapidly growing parts of the neural tube induce unique changes in, and at the same time are influenced by, the overlying mesoderm (a process termed induction); hence abnormalities in the formation of skull, orbits, nose, and spine are regularly associated with anomalies of the brain and spinal cord.
+During early fetal life the cranial bones and vertebral arches enclose and protect the developing brain and spinal cord.
+Thus disorders of craniovertebral development assume importance not merely because of the physical disfigurement but also because they often reflect an abnormality of the underlying brain and spinal cord, whereby they become the main diagnostic signs of the maldevelopment.
+Prominent forehead; flat nose; widely separated eyes; short neck and trunk with kyphoscoliosis; dry, scaly, atrophic skin; cicatricial alopecia; irregularly deformed vertebral bodies; cognitive impairment infrequent.
+Severe shortening of limbs is seen in some cases.
+4.
+Orofaciodigital syndrome.
+All the patients are female; they have pseudoclefts involving the mandible, tongue, maxilla, and palate; hypertrophied buccal frenula; hamartomas of tongue; sparse scalp hair; cognitive impairment in one-half of cases.
+5.
+Pyknodysostosis.
+Oculoauriculovertebral dysplasia (Goldenhar syndrome) 3.
+Oculomandibulodyscephaly with hypotrichosis
+
+Dwarfism can refer to either proportional or to non-proportional short stature.
+Even more frequent are abnormalities of closure of the vertebral arches.
+These take the form of a spina bifida occulta, meningocele, and meningomyelocele of the lumbosacral or other regions.
+In meningocele, there is a protrusion of only the dura and arachnoid through the defect in the vertebral laminae, forming a cystic swelling usually in the lumbosacral region; the cord remains in the canal, however.
+In meningomyelocele, which is 10 times as frequent as meningocele, the cord (more often the cauda equina) is extruded also and is closely applied to the fundus of the cystic swelling.
+The incidence of spinal dysraphism (myeloschisis), like that of anencephaly, varies widely from one locale to another, and the disorder is more likely to occur in a second child if one child has already been affected (the incidence then rises from 1 per 1,000 to 40 to 50 per 1,000).
+Etiology Exogenous factors (e.g., potato blight in
+
+Ireland) were many times implicated in an increased rate of both myeloschisis and anencephaly, but the effects of starvation and vitamin deficiency could never be separated from the potential effect of a toxic factor.
+Another well-recognized anomaly is agenesis of the sacrum and sometimes the lower lumbar vertebrae (caudal regression syndrome).
+Interestingly, in 15 percent of such cases, the mother is diabetic (Lyon and Evrard).
+Progressive symptoms and signs are produced as the spine elongates during development, thereby stretching the caudally fixed cord (Fig.
+37-3).
+Here a bony spicule or fibrous band protrudes into the spinal canal from the body of one of the thoracic or upper lumbar vertebrae and divides the spinal cord into halves for a variable vertical extent.
+In extreme examples, the division of the cord may be complete, each half with its own dural sac and complete set of nerve roots.
+This longitudinal fissuring and doubling of the cord are spoken of as diplomyelia.
+There are a variety of other neurodevelopmental spinal abnormalities in the high cervical region, such as fusion of atlas and occiput or of cervical vertebrae (Klippel-Feil syndrome), congenital dislocation of the odontoid process and atlas, platybasia, and basilar impression.
+These abnormalities are discussed in Chap.
+Often the base of the skull is flattened or infolded by the cervical spine (basilar impression).
+In the less common but more consequential type II Chiari malformation (with meningomyelocele), the problem becomes one of progressive hydrocephalus.
+Cerebellar signs cannot be discerned in the first few months of life.
+However, lower cranial-nerve abnormalities—laryngeal stridor, fasciculations of the tongue, sternomastoid paralysis (causing head lag when the child is pulled from lying to sitting), facial weakness, deafness, bilateral abducens palsies—may be present in varying combinations.
+If the patient survives to later childhood or adolescence, one of the syndromes that are more typical of the type I malformation may become manifest.
+Exceptionally, a neurofibroma of a cranial nerve or a spinal root (sometimes with compression of the cord), disclosed during imaging of the spine or a neurosurgical intervention, may be the initial manifestation of the disease.
+Because of the many potentially dangerous conditions that accompany classic NF, the initial clinical evaluation should be supplemented by a number of ancillary examinations that may include measurement of IQ, EEG, slit-lamp examination of irides, visual and auditory evoked responses, and CT or MRI of the cranium and, sometimes, of the spine and mediastinum.
+In the infant, this is usually the result of a fracture dislocation of the cervical spine incurred during a difficult breech delivery.
+The observations of Huttenlocher, who found a sparsity of dendritic arborization in Golgi-Cox preparations, and of Purpura, who found an absence of short, thick spines on dendrites of cortical neurons and other abnormalities of dendritic spines, are first steps in this direction but require confirmation.
+Genetic Aspects of Nonsyndromic
+
+Sex linkage is a notable feature of some types of mild developmental delay.
+The fragile X syndrome, discussed later, is the most important of this group, predominating in males and accounting for approximately 10 percent of all cases of male developmental delay.
+These individuals may be physically normal except for large testicles.
+Lower panel: Axial T1 MRI with gadolinium of the thoracic spine showing a large left paraspinal schwannoma emanating from the neural foramen in a patient with schwannomatosis.
+Note the expansion and remodeling of the vertebral bones surrounding the lesion.
+(Images courtesy of Dr.
+Scott R.
+Plotkin.)
+
+Figure 37-12.
+Sturge-Weber.
+Of the 6 cell types in the striatum (a differentiation based on size, dendritic arborizations, spines, and axon trajectories), the smaller neurons are affected before the larger ones.
+A special problem of camptocormia occurs in some Parkinson patients wherein an extreme forward flexion of the spine and correspondingly severe stooping occur.
+Only the paravertebral, cervical, or cranial muscles may be involved (focal dystonia including torticollis and writer’s cramp), with little change from year to year.
+The clinical classification of the predominantly adult-onset dystonias is made more complex by the fact that both the restricted and generalized forms may be sporadic or genetic.
+Genetic aspects Molecular genetic studies, although still incomplete, hold the promise of clarifying the classification of the heritable dystonias.
+Six genes have been identified as causing primary dystonias and a number of others cause what might called “dystonia-plus” as they encompass tremor, parkinsonism or myoclonus.
+The most important of these is an abnormal gene (DYT1, also known as TOR1A) on chromosome 9q, which codes for the protein, torsin A in both Jewish and non-Jewish families.
+The most common mutation in DYT1 is a deletion of a single glutamate from the torsin A peptide and accounts for most cases of dystonia musculorum deformans.
+This disease is inherited in an autosomal dominant pattern.
+Soon the muscles of the spine and shoulder or pelvic girdle become implicated in involuntary spasmodic twisting movements.
+The kyphoscoliosis is probably a result of imbalance of the paravertebral muscles during development.
+The tabetic aspects of the disease are explained by the degeneration of large cells in the dorsal root ganglia and the large sensory fibers in nerves, dorsal roots, and the columns of Goll and Burdach.
+Trauma, particularly traction injury of an arm, but also repetitive head and spine injury has been reported occasionally as an antecedent event in patients with ALS, but a causative relationship has not been established.
+Younger and coworkers have found a higher incidence of paraproteinemia in patients with motor system disease than can be accounted for by chance.
+The vagus and phrenic nerves and paravertebral sympathetic trunks may be affected in advanced cases.
+Anterior horn and dorsal root ganglion cells undergo chromatolysis, indicating axonal damage.
+Secondary changes in the posterior columns are seen in some cases.
+The Lhermitte phenomenon (paresthesia down the spine or across the shoulders induced by rapid flexion of the neck) may be reported by some patients but is more often allied with multiple sclerosis.
+The nervous system involvement in SCD is roughly symmetrical and distal, and sensory disturbances precede the motor ones; predominantly motor involvement from the beginning and a definite asymmetry of motor or sensory findings maintained over a period of weeks or months or prominent truncal or facial symptoms should always cast doubt on the diagnosis.
+Cognitive symptoms and signs are frequent, ranging from irritability, apathy, somnolence, suspiciousness, and emotional instability to a marked confusional or depressive psychosis or dementia.
+Sagittal (left image) and axial (right image) T2 MRI of the cervical spine in subacute combined degeneration (SCD) showing abnormal hyperintensity in the posterior columns.
+The patient had markedly reduced vibration and position sense and a Romberg sign; the tendon reflexes were preserved and there were no corticospinal tract or peripheral nerve signs.
+Figure 40-4.
+Local tetanus occurs most often in relation to a wound of the hand or forearm, rarely in the abdominal or paravertebral muscles.
+Gradually, some degree of continuous involuntary spasm becomes evident.
+These relate to the special anatomic features of the cord, such as its prominent function in sensorimotor conduction and relatively primitive reflex activity; its long, cylindrical shape; its small cross-sectional size; the peripheral location of myelinated fibers next to the pia; the special arrangement of its blood vessels; and its intimate relationship to the vertebral column.
+Some of the anatomic and physiologic considerations pertinent to an understanding of disorders of the cord and of the spine can be found in Chaps.
+3, 8 (Figs.
+8-5 and 8-7), and Chap.
+10, on motor paralysis, somatic sensation, and back pain, respectively.
+The typical spinal cord syndromes are represented most accurately by traumatic lesions of the spine and by tumor compression that originates in an adjacent vertebral body; these important processes are therefore described as models in the introductory section and again in a later part of the chapter.
+This syndrome is best considered in relation to trauma, its most frequent cause, but it occurs also as a result of other acute damage including infarction or hemorrhage and with rapidly advancing compressive, necrotizing, demyelinative, or inflammatory lesions.
+Traumatic Injuries of the Spine and Spinal Cord
+
+Throughout recorded medical history, advances in the understanding of spinal cord disease have coincided largely with periods of warfare.
+The first thoroughly documented study of the effects of sudden total cord transection was by Theodor Kocher in 1896, based on his observations of 15 patients.
+During World War I, Riddoch, and later Head and Riddoch, gave what are now considered the classic descriptions of spinal transection in humans; Lhermitte and Guillain and Barré are credited with refining those observations.
+The essential problem in most traumatic spinal cord injuries is that the surrounding vertebral spinal column is disrupted and through fracture, dislocation or disc protrusion, the spinal canal is narrowed, thereby compressing the cord (see review by Ropper and Ropper).
+Although trauma may involve the spinal cord alone, the vertebral column is almost invariably injured at the same time and often, there is an associated cranial injury as pointed out in Chap.
+34.
+A useful classification of vertebral column injuries divides them into fracture–dislocations, pure fractures, and pure dislocations.
+Except for bullet, shrapnel, and stab wounds, a direct blow to the spine is a relatively uncommon cause of serious spinal cord injury.
+In general medical practice, most fractures and dislocations of the spinal column are the result of force applied at a distance from the site of the disruption of the spinal column.
+Specifically, all three types of spinal injury are typically produced by a vertical compression of the spinal column, to which either anteroflexion or retroflexion (hyperextension) is added.
+The most important variables in the mechanics of vertebral injury are the structure of the bones and ligaments at the level of the injury and the intensity, direction, and point of impact of the force.
+The main elements of the spine are illustrated in Chap.
+10.
+Approximately 20 percent of spinal column injuries affect more than one level and the cervical spine is most vulnerable because it does not have the support of the thoracic cage.
+Blows to the head may result in cervical spinal injuries.
+The cranium itself constitutes a load on the fulcrum of the neck; forceful rotation about the neck can cause transient or persistent dislocation of vertebral bodies or fracture of elements of the vertebrae that destabilize the neck or cause disc protrusion that narrows the spinal canal.
+This the so-called “whiplash” injury is discussed further on and in Chap.
+10.
+If a hard object at high velocity strikes the cranium, a skull fracture occurs, the force of the injury being absorbed mainly by the elastic quality of the skull.
+If the traumatizing force is relatively soft yet unyielding, or is applied more slowly, the spine, and particularly its most mobile (cervical) portion, will be the part injured.
+If the neck happens to be rigid and straight and the force is applied quickly to the head, the atlas and the odontoid process of the axis may fracture.
+In the case of cervical flexion injury, the head has usually been bent sharply forward when the force is applied.
+The cervical vertebrae are forced together at the level of maximum stress, driving the anteroinferior edge of the upper vertebral body into the one below, sometimes splitting it in two.
+The posterior part of the fractured body is displaced backward and compresses the cord.
+Less severe degrees of anteroflexion injury produce only dislocation of adjacent cervical vertebrae at one of several levels.
+Stress is mainly on the posterior elements (the laminae and pedicles) of the midcervical vertebrae (C4 to C6), or sometimes at higher levels (see the named fractures detailed further on), which may be fractured unilaterally or bilaterally, and on the anterior ligaments.
+This dual disruption in the spinal architecture allows for displacement of one vertebral body upon the adjacent one and compresses the cord between the laminae of the lower vertebra and the body of the one above.
+However, spinal cord trauma may also occur from hyperextension injury without apparent damage or misalignment of the vertebrae.
+In these instances, the spinal cord damage, which can be minor or profound and permanent, is considered to be caused by a sudden inward bulge of the ligamentum flavum or by transient dislocation at the time of injury  which, is permitted because of ligamentous disruption; when viewed with imaging studies, the vertebral bodies are found to have spontaneously realigned.
+In such cases, rupture of the supporting ligamentous elements and spinal instability can be revealed by gentle flexion and extension of the neck under radiologic observation, which demonstrates movement of the vertebra in relation to an adjacent one.
+CT and plain lateral spine films are satisfactory means of demonstrating the vertebral injury but the tearing and bulging of ligaments from vertebral dislocation are more dependably demonstrated by MRI.
+The exact mechanism of neural injury in these circumstances is not clear; perhaps there is a transient posterior dislocation of a vertebral body, a momentary buckling of the ligamentum flavum, or retropulsion of the intervertebral disc into the spinal canal.
+Other ostensible results of whiplash, such as dizziness, are controversial and are discussed in Chap.
+10.
+There are in addition examples of spinal cord compression that result from prolonged static hyperextension of the cervical spine during a protracted period of stupor.
+This accounts for some cases of quadriplegia following a period of sustained unresponsiveness due to opiate or sedative drug overdose (Ell et al).
+Arterial hypotension may be an added factor in some instances.
+A special type of spinal cord injury, occurring most often in wartime, is one in which a high-velocity missile penetrates the vertebral canal and damages the spinal cord directly.
+In some cases the missile strikes the vertebral column without entering the spinal canal but due to the shock wave, disrupts and virtually shatters the intradural contents or produces lesser degrees of spinal cord dysfunction.
+Or, the transmitted shock wave from a bullet passing nearby the vertebral column causes paralysis of spinal cord function that is largely reversible in a day or two (spinal cord concussion, which is described further on).
+Acute traumatic paralysis may also be the indirect consequence of a vascular mechanism, mainly through infarction from fibrocartilaginous emboli arising in an intervertebral disc that has ruptured into a radicular artery or vein of the cord.
+One striking variant of this type of vascular injury is infarction of the upper cervical cord, resulting in hemi-, tri-, or tetraplegia, from dissection of one or both vertebral arteries and occlusion of their tributary anterior spinal arteries at the cervicomedullary junction.
+Vertebral fracture and dislocation An analysis from a long-past but still instructive era, by jefferson of 2,000 cases of spinal injury collected from the medical literature up to 1927 showed that most vertebral injuries occurred at the levels of the first and second cervical, fourth to sixth cervical, and eleventh thoracic to second lumbar vertebrae.
+Industrial accidents most often involved the thoracolumbar vertebrae.
+These are not only the most mobile portions of the vertebral column but also the regions in which the cervical and lumbar enlargements of the cord greatly reduce the space between neural and bony structures.
+The thoracic cord is relatively small and its spinal canal is capacious; additional protection is provided by the high and overlapping articular facets, making dislocation difficult, and by limitations in anterior displacement of vertebral bodies imposed by the thoracic cage.
+Several configurations of vertebral fractures are common enough that they are designated by eponyms or descriptive terms.
+The knowledgeable clinician has some familiarity with them.
+They are summarized in Table 42-1.
+They include the Jefferson fracture, hangman’s fracture, the Chance fracture, atlanto-axial (C1-C2) and the more common atlanto-occipital fracture–dislocation, including fracture of the dens of C2.
+Regarding hangman’s fracture, contrary to the popular notion, most penal hangings do not cause vertebral bony disruption and death is instead by strangulation; a more common mechanism for hangman’s fracture is an elderly person who falls and strikes the chin, causing hyperextension of the neck.
+The majority of fatal cases of cervical spine injury are from fracture–dislocations of the upper cervical spine (C1 to C3 vertebrae, thus encompassing atlanto-occipital and atlanto-axis dislocations with sudden respiratory paralysis).
+Acute Evaluation of the Spine-Injured Patient
+
+The level of the spinal cord damage and, by implication, the level of disruption of the spinal column, can be determined from clinical findings.
+Complete paralysis of the arms and legs usually indicates a fracture or dislocation at the fourth to fifth cervical vertebrae.
+If the legs are paralyzed and the arms can still be abducted and flexed, the lesion is likely to be at the fifth to sixth cervical vertebrae.
+Paralysis of the legs and only the hands but not the proximal arms indicates a lesion at the sixth to seventh cervical level.
+Below the cervical region, the spinal cord segments and roots are not directly opposite their similarly numbered vertebrae (Fig.
+42-1).
+The spinal cord ends at the first lumbar vertebra, usually at its rostral border.
+Vertebral column lesions below this point give rise predominantly to cauda equina syndromes; these carry a better prognosis than injuries to the lower thoracic vertebrae, which involve both cord and multiple roots.
+The level of sensory loss on the trunk, as determined by perception of pinprick, is an accurate guide to the level of the lesion, with a few qualifications.
+(See Figs.
+If the spinal column can be examined safely, it should be inspected and palpated for angulations or irregularities and gently percussed to detect underlying bony injury.
+In cases of suspected spinal injury, the immediate concern is that movement (especially flexion) of the cervical spine be avoided.
+If moving the patient is not feasible, the neck may be immobilized in place with a form collar or an equivalent device that is contrived at the scene, or even the examiner’s hands held firmly along the cervical spine.
+The patient should ideally be transported by an ambulance equipped with spine boards, to which the head is fixed by straps.
+This provides a more effective means of immobilization than sandbags or similar objects placed on each side of the head and neck.
+On arrival at the hospital, it is prudent to have the cervical spine remain immobilized until a lateral film or a CT or MRI of the cervical spine can been obtained, with the qualifications below.
+Several schemes have been devised for determining which patients may require imaging; these are comparable to “rules” for the use of imaging in head injury that are discussed in Chap.
+34.
+The two more widely cited ones for spinal injury are those of the NEXUS group (Hoffman et al) and the “Canadian C-spine Rule” (Stiell et al).
+The former identifies those at low risk for spinal cord injury on the basis of the absence of posterior midline cervical-spine tenderness, no evidence of intoxication, a normal level of alertness (thereby allowing accurate reporting of the circumstances of injury and the presence of neck pain, and suggesting there has not been serious brain injury), no focal neurologic deficit, and no other painful injuries that distract the patient from reporting neck pain.
+The Canadian rule has been found to be slightly more sensitive and specific (this has been disputed); it is based on three high-risk criteria: age older than 65 years, a dangerous mechanism of injury, and limb paresthesias; and on any of six features that are associated with low-risk of cord injury: simple rear-end motor vehicle collision, sitting position in the emergency department, being ambulatory at any time after injury, delayed (not immediate) onset of neck pain, absence of midline cervical-spine tenderness, coupled with the ability to turn the head 45 degrees in both directions without pain.
+It is assumed that the cord undergoes some form of elastic deformation when the cervical spine is compressed or hyperextended; however, the same effects can be produced by direct blows to the spine or forceful falls flat on the back and occasionally, by a sharp fall on the tip of the coccyx.
+Little is known of the physiologic mechanisms that underlie these reversible syndromes.
+Retroflexion injuries of the head and neck are the ones most often associated with the central cord syndrome, but other causes include hematomyelia, fibrocartilaginous embolism, and infarction from dissection of the vertebral artery in the medullary-cervical region as mentioned earlier in the chapter.
+According to Dickman and colleagues, approximately 4 percent of patients who survive injuries of the very rostral cervical cord demonstrate a very limited form of the central cord syndrome, recognized by Nielson and named by Bell, “cruciate paralysis.” The weakness is very selective, being practically limited to the arms, a feature that is attributable to the segregation within the pyramidal decussation of corticospinal fibers to the arms (being rostral) and to the legs (more caudally situated).
+The arm weakness may be asymmetrical or even unilateral and sensory loss is inconsistent.
+The patients described have had contusions of the C1-C2 region.
+Imaging examinations are undertaken to determine the alignment of vertebrae and pedicles, fracture of the pedicle or vertebral body, compression of the spinal cord or cauda equina as a consequence of malalignment, or bone debris in the spinal canal, and the presence of tissue damage within the cord.
+CT is favored to show bony injury and displacement and MRI is suited to displaying the cord injury but if neither is available, myelography with CT scanning is an alternative.
+Instability of the spinal elements can often be inferred from dislocations or from certain fractures of the pedicles, pars articularis, or transverse processes, but gentle flexion and extension of the injured areas must sometimes be undertaken and plain films obtained in each position to determine if there is instability of the spinal column.
+If a cervical spinal cord injury is associated with vertebral dislocation, traction on the neck may be necessary to secure proper alignment and maintain immobilization.
+Depending on the nature of the injury, this can be accomplished by use of a halo brace, which provides the rigid external fixation of the cervical spine.
+This type of fixation is usually continued for 4 to 6 weeks, after which a rigid collar may be substituted.
+However, modern techniques of internal fixation and realignment of the spinal column (“instrumentation”) have been move often used is possible because they liberate the patient from an external and uncomfortable device.
+One, advocated reduction and alignment of the dislocated vertebrae by traction and immobilization until skeletal fixation is obtained, and then rehabilitation.
+The other approach, represented by Munro and later by Collins and Chehrazi, proposed early surgical decompression, correction of bony displacements, and removal of herniated disc tissue and intraand extramedullary hemorrhage; often the spine is fixed at the same time by a bone graft or other form of stabilization.
+These procedures are detailed in the review by Ropper and Ropper.
+The issue of acute decompressive surgery remains contentious to the present day.
+Collins, a participant in the National Institutes of Health (NIH) study of acute management of spinal cord injury 20 years ago, concluded that the survival rate was increased as a result of early surgical stabilization of fractures and fixation of the spine.
+The location of the lesion corresponds to the irradiated portal, which can be identified by the radiation effect on the marrow of the overlying vertebral bodies.
+Pott disease of the spine with secondary cord compression 2.
+Tuberculous meningomyelitis 3.
+Vertebral osteomyelitis is addressed further on in relation to epidural abscess.
+Sarcoid Myelitis (See Also Sarcoidosis in Chap.
+An injury to the back, often trivial at the time, furunculosis or other skin or wound infection, or a bacteremia may permit seeding of the spinal epidural space or of a vertebral body.
+This gives rise to osteomyelitis with extension to the epidural space.
+Occasionally, the spread is from an infected disc.
+Diabetes and recently treated cancer may be risk factors.
+Another source is bacteremia following the use of nonsterile needles or the injection of contaminated drugs.
+The thoracic spine is the most frequently affected, perhaps simply because of its greater length compared to the other portions of the spine.
+Organisms may be introduced into the epidural space during spinal surgery or rarely via a lumbar puncture needle during epidural or spinal anesthesia or from epidural injections of steroid or other therapeutic agents; the localization is then over the lumbar and sacral roots.
+Percussion of the spine usually elicits tenderness over the site of the infection.
+A distinction is often made between this typical acute to subacute form of abscess and a more indolent type that is due to a partially granulomatous lesion over several segment of the spine.
+This form does not always require surgical treatment, as detailed below.
+Diagnosis The diagnosis can usually be ascertained from MRI (Fig.
+42-2) but care must be taken to obtain images from levels rostral and caudal enough to detect the infected collection.
+There may be enhancement of the margins of the purulent collection after several days.
+When osteomyelitis of a vertebral body is the primary abnormality, the epidural extension may implicate only a few spinal sensory and motor roots, leaving long tracts and other intramedullary structures intact.
+As with other forms of osteomyelitis, vertebral infection is typically due to hematogenous implantation of bacteria during episodes of bacteremia or, it is associated with the exogenous introduction of bacteria during spinal surgery, particularly if catheters or other devices, including for spinal stabilization, are incorporated.
+The lumbar spine is the region most affected (in contrast to the frequent thoracic distribution of epidural abscess).
+Several types of imaging studies may be used to demonstrate the infection, however, MRI more dependably than CT shows edema within the bone marrow and, if there is destruction of the disc adjacent to an effective vertebral body, infection is almost certain.
+A well-known adage is that neoplasms affecting the vertebral body do not cross the disc space whereas infections do so.
+This procedure is generally suggested although extension of the infection from the vertebral body to the paravertebral or epidural spaces may also be performed under CT guidance.
+Initiating therapy with oral fluoroquinolones, with or without rifampin, has been suggested as a broad approach while the specific infecting bacteria are identified.
+In some instances, the patient was known to have had systemic bacterial infection, septicemia, or endocarditis; in others, there was a contiguous abscess in the skin or subcutaneous tissues with a fistula to the spinal cord through an intervertebral foramen.
+Tuberculous osteomyelitis of the spine with kyphosis (Pott disease) is well known in regions of endemic tuberculosis.
+Children and young adults are most often affected.
+The osteomyelitis is the result of reactivation of tuberculosis at a site previously established by hematogenous spread.
+An infectious endarteritis causes bone necrosis and collapse of a thoracic or upper lumbar (less often cervical) vertebral body resulting in a characteristic angulated kyphotic deformity (Fig.
+42-3); any degree of additional rotary instability allows the emergence of a gibbus deformity.
+What is surprising to us about Pott disease is the excellent result that may be obtained by external stabilization of the spine and long-term antituberculous medication.
+A recent young patient of ours was saved from an operation by the intercession by telephone of his father, a physician from India.
+Although there is some controversy regarding spinal surgery, it is certainly required in the presence of severe deformities or a compressive myelopathy as noted in Chap.
+31.
+More often, pus or caseous granulation tissue extrudes from an infected vertebra and gives rise to an epidural compression of the cord (Pott paraplegia, as distinct from Pott disease).
+Actinomyces, Blastomyces, Coccidioides, and Aspergillus may invade the spinal epidural space via intervertebral foramina or by extension from a vertebral osteomyelitic focus.
+Occasionally an echinococcal infection of the posterior mediastinum may extend to the spinal canal (epidural space) via intervertebral foramina and compress the spinal cord.
+Schistosomiasis (bilharziasis) is a recognized cause of myelitis in the Asia, Africa, and South America.
+A similar syndrome in a few cases has followed vertebral or spinal artery angiography (see later).
+The most important branches of the subclavian are the vertebral arteries, small branches of which give rise to the rostral origin of the anterior spinal artery and to smaller posterolateral spinal arteries that together constitute the major blood supply to the cervical cord.
+The thoracic and lumbar cord is nourished by segmental arteries arising from the aorta and internal iliac arteries.
+Segmental branches of the lateral sacral arteries supply the sacral cord.
+Each posterior ramus gives rise to a spinal artery, which enters the vertebral foramen, pierces the dura, and supplies the spinal ganglion and roots through its anterior and posterior radicular branches.
+Tributaries of the radicular arteries supply blood to the vertebral bodies and surrounding ligaments.
+Lazorthes, in his thorough review of the circulation of the spinal cord, divides the radiculomedullary arteries into three groups: (1) upper or cervicothoracic, which are derived from the anterior spinal arteries and branches of the thyrocervical and costovertebral arteries; (2) intermediate or middle thoracic (T3 to T8 cord segments), usually from a single T7 radicular artery; and (3) lower or thoracolumbar, from a large T10 or L1 anterior radicular artery, better known as the artery of Adamkiewicz.
+The junction between the vertebral spinal and aortic circulations typically lies at the T2-T3 spinal segment, but most ischemic lesions lie well below this level.
+In addition, a network of valveless veins extends along the vertebral column from the pelvic venous plexuses to the intracranial venous sinuses without passing through the lungs (Batson plexus) and is considered a route for metastatic disease from the pelvis.
+Atherosclerosis and thrombotic occlusion of the anterior spinal artery is quite uncommon, as noted, and infarction in the territory of this artery is more often secondary to disease of the extravertebral collateral artery or to disease of the aorta, either advanced atherosclerosis, a dissecting aneurysm, or intraoperative surgical occlusion—which compromises the important segmental spinal arteries at their origins.
+An ischemic myelopathy has been reported in cocaine users, preceded sometimes by episodes of cord dysfunction resembling transient ischemic attacks.
+Among the most curious causes of cervical cord infarction is dissection of the extracranial vertebral arteries, either unilateral or bilateral.
+The resultant ischemia in the territories of the anterior spinal arteries causes anterior and central cervical cord ischemia.
+In two cases of this nature that have been brought to our attention, there were an asymmetric brachial diplegia and a suspended sensory loss, preceded by intense radicular and neck pain.
+The patients reported by Weidauer and colleagues are representative, and there are numerous other case reports although the cause of the vertebral artery dissections has not always been clear.
+A few patients have vertigo at the onset, directing attention to the vertebral artery damage.
+We have also encountered instances of myelomalacia in adolescents and young adults in whom no aortic or spinal arterial disease could be demonstrated.
+Possibly, some of these were because of embolization of disc material (nucleus pulposus) into the local vasculature (see further on).
+It may occur with surgery or trauma of the spine or rarely with vertebral artery dissections.
+The most striking examples, fortunately rare, are now the result of complications of vertebral angiography, resulting in high cervical infarction, similar in most ways to the aforementioned spinal infarction from extracranial dissection of the vertebral artery.
+The onset of sensorimotor paralysis is immediate, and the effects are often permanent.
+These procedures make it possible to distinguish among the several types of vascular malformations, arteriovenous fistulas, and vascular tumors, such as hemangioblastomas, and to localize them accurately to the spinal cord, epidural or subdural space, or vertebral bodies.
+This subject is discussed further on.
+A more useful categorization reflects the appearance and location of the malformation: (1) arteriovenous malformations that are strictly intramedullary or that also involve the meninges and surrounding structures, such as the vertebral bodies, to a limited extent; (2) a variety of intradural perimedullary fistulas that lie on the pial and subpial surface of the cord (these probably conform most closely to the lesion described by Foix and Alajouanine discussed in the earlier section “Foix-Alajouanine Myelopathy”); and (3) dural fistulas.
+There is insufficient pathologic material to determine whether these represent distinct pathologic entities or simply differing degrees and configurations of a common developmental process but, as mentioned, the last of these types may be acquired from local venous occlusions and the other types do not originate in this way.
+A ruptured disc of the usual type is usually not found in these patients, but high-resolution radiographs have exposed a discontinuity of the cortical bone of the vertebral body adjacent to a collapsed disc and herniation of disc tissue into a vertebral body in a few instances (Tosi et al).
+The explanation suggested by Yogananden and colleagues is that the high intravertebral pressure forces nucleus pulposus material into venules and arteries of the marrow of the vertebral body, and thence into the adjacent radicular vessels.
+This mechanism has probably been overlooked in some otherwise unexplained cases of acute ischemic myelopathy.
+Caisson Disease (Decompression Sickness, “Bends”)
+
+This extraordinary myelopathy, which is well known to the scuba diving community, is observed in persons who are subjected to high underwater pressure and then ascend too rapidly.
+It is a degenerative disease of the spine involving the lower and midcervical vertebrae that narrows the spinal canal and intervertebral foramina and causes progressive injury of the spinal cord, roots, or both.
+Historical note Key, in 1838, probably gave the first description of a spondylotic bar, or ossified protrusion into the spinal canal.
+In 2 cases of compressive myelopathy with paraplegia, he found “a projection of the inter-vertebral substance and posterior ligament of the spine, which was thickened and presented as a firm ridge that had lessened the diameter of the canal by nearly a third.” The ligament, where it passes over the posterior surface of the intervertebral substance, was found to be “ossified.” In 1892, Horsley performed a cervical laminectomy on such a patient, removing a “transverse ridge of bone” compressing the spinal cord at the level of the sixth cervical vertebra.
+But this idea never gained wide credence until the publication, in the same year, of the classic article on the ruptured intervertebral disc by Mixter and Barr.
+Although their names are associated with the lumbar disc syndrome, 4 of their original 19 cases were instances of cervical disc disease.
+It was C.S.
+Kubik who identified the extruded material as nucleus pulposus from surgical specimens obtained by Mixter and Barr at operation.
+Also of importance is Gowers’ account, in 1892, of vertebral exostoses, in which he described osteophytes that protrude from the posterior surfaces of the vertebral bodies and encroach upon the spinal canal, causing slow compression of the cord as well as bony overgrowth in the intervertebral foramina, giving rise to radicular pain.
+Gowers correctly predicted that these lesions would offer a more promising field for the surgeon than would other kinds of vertebral tumors.
+Pallis and colleagues, in a survey of 50 patients, all of them older than 50 years of age and none with neurologic complaints, found that 75 percent showed radiologic evidence of narrowing of the cervical spinal canal as a result of osteophytosis of the posterior vertebral bodies or of narrowing of the intervertebral foramina because of osteoarthropathy at the apophyseal joints; thickening of the ligaments (both the ligamentum flavum posteriorly and the posterior longitudinal ligament anteriorly) adds to the narrowing of the canal.
+However, only half of the patients with radiologic abnormalities showed physical signs of root or cord involvement such as changes in the tendon reflexes in the arms, briskness of reflexes and impairment of vibratory sense in the legs, and sometimes Babinski signs.
+Discomfort may be elicited by coughing, Valsalva maneuver, or neck extension, or neck flexion may induce electrical feelings down the spine (Lhermitte symptom).
+Rarely, the pain is referred substernally.
+As to the sensory features (which may occasionally be absent), numbness, tingling, and prickling of the hands and soles of the feet and around the ankles are the most frequent complaints.
+The fundamental lesion of the spinal column is probably generated initially by a fraying of the annulus fibrosus with extrusion of disc material into the spinal canal.
+The vulnerability of the cervical spine to degenerative change has no ready explanation.
+Most likely it is related in some way to the high degree of mobility of the lower cervical vertebrae, which is accentuated by their location next to the relatively immobile thoracic spine.
+Because posterior vertebral osteophytes and other bony alterations are frequent in the sixth and seventh decades of life, the question that must be answered in any given case is whether the vertebral changes are adequately severe to cause the neurologic abnormality.
+The finding of some degree of sensorimotor or reflex change corresponding only to the level of the spinal abnormalities is a point that always favors spondylotic myelopathy.
+This condition of the spine is a result of inflammation at the sites of ligamentous insertions into bone that leads to an intense calcification.
+The sacroiliac joints and lumbar spine are most affected, as discussed in Chap.
+10, but as the disease advances, the entire spine becomes fused and rigid.
+The biomechanics of the rigid spine make it susceptible to fracture.
+The most common complication is a spinal stenosis and cauda equina syndrome.
+The most hazardous complication of ankylosing spondylitis is compression of the cord from seemingly minor trauma that has resulted in fracture–dislocation of the cervical (or lumbar) vertebrae.
+The instability at the upper spinal levels may be difficult to detect radiologically, and caution should be observed in allowing patients to resume full activity after a neck injury if the cervical spine is involved by ankylosing spondylitis.
+Careful flexion and extension radiograph views usually, but not always, demonstrate the instability.
+Rheumatoid Arthritis of the Spine
+
+The spinal changes of rheumatoid arthritis differ somewhat from those of ankylosing spondylitis although the latter too may be a cause of atlantoaxial dislocation (see further on under “Anomalies at the Craniocervical Junction”).
+Other levels of the spine are less frequently affected.
+Ossification of the Posterior Longitudinal
+
+Compressive cervical myelopathy caused by this process occurs almost exclusively in patients of Japanese extraction and has been demonstrated to us as an almost mundane finding by colleagues in Hawaii.
+Paget Disease of the Spine (Osteitis Deformans)
+
+Enlargement of the vertebral bodies, pedicles, and laminae in Paget disease may result in narrowing of the spinal canal.
+The clinical picture is one of cord compression.
+Usually, several adjacent vertebrae of the thoracic spine are affected but other parts of the skeleton are also involved (see later), which facilitates diagnosis.
+Posterior surgical decompression leaving the pedicles intact is indicated if there is sufficient stability of the vertebral bodies to prevent collapse.
+The spinal cord is obviously vulnerable to any vertebral maldevelopment or disease that encroaches upon the spinal canal or compresses its nutrient arteries.
+Some well-known abnormalities are listed here.
+Fusion of the second and third cervical vertebrae is a common associated anomaly but does not seem to be of clinical significance.
+There is considerable crossover with the foreshortened neck of the Klippel-Feil syndrome mentioned below.
+Abnormalities of the odontoid process These were found in 17 cases of McCrae’s series.
+There may be complete separation of the odontoid from the axis or chronic atlantoaxial dislocation (atlas displaced anteriorly in relation to the axis).
+In all the congenital anomalies of the foramen magnum and the upper cervical spine there is a high incidence of syringomyelia.
+McCrae found that 38 percent of all patients with syringomyelia and syringobulbia showed such bony anomalies, but this is considerably higher than in our experience.
+All patients whose symptoms might be explained by a lesion in the cervicocranial region (particularly patients in whom MS and foramen magnum tumor are suspected) require careful radiologic examination.
+In mucopolysaccharidosis IV, or the Morquio syndrome (Chap.
+36), a typical feature is the absence or severe hypoplasia of the odontoid process.
+It occasionally results in great thickening of the vertebral bodies, neural arches, laminae, and pedicles because of increased periosteal bone formation.
+Basilar impression or invagination has a somewhat different meaning, namely, an upward bulging of the occipital condyles; if the condyles, which bear the thrust of the spine, are displaced above the plane of the foramen magnum, basilar invagination is present.
+In the Klippel-Feil syndrome there is fusion of the upper cervical vertebrae or of the atlas to the occiput.
+The anomaly is easily identified by substantial foreshortening of the neck.
+Affected individuals are susceptible to compression of the cervical cord after minor trauma.
+Compression of the spinal cord by a metastatic tumor in the vertebral column is a common occurrence in many types of cancers.
+30)
+
+Neoplasms and other space-occupying lesions within the spinal canal can be divided into two groups: (1) those that arise within the substance of the spinal cord, either as a primary neural neoplasm or as a metastasis, and invade and destroy tracts and central gray structures (intramedullary) and (2) those arising outside the spinal cord (extramedullary), either from vertebral bodies and epidural tissues (extradural) or in the leptomeninges or roots (intradural).
+In a general hospital, the relative frequency of spinal tumors in these different locations is approximately 5 percent intramedullary, 40 percent intradural–extramedullary, and 55 percent extradural, the majority of the latter being metastatic cancers, as already mentioned.
+Extradural metastases arise from hematogenous deposits or extend from tumors of the vertebral bodies or from a paraspinal tumor extending via the intervertebral foramina (Fig.
+42-12).
+Secondary extramedullary tumor growths are far more often extradural than intradural.
+In children, severe back pain associated with spasm of paravertebral muscles is often prominent initially; scoliosis and spastic weakness of the legs come later.
+The discomfort is described as knife-like or as a dull ache with superimposed sharp stabs of pain, which radiate in a distal direction, that is, away from the spine, and are intensified by coughing, sneezing, or straining.
+Segmental sensory changes (paresthesias, impaired perception of pinprick and touch) or motor disturbances (cramp, atrophy, fascicular twitching, and loss of tendon reflexes) and an ache in the spine, in addition to the radicular pain, are the usual manifestations.
+Tenderness of the spinous processes over the tumor is found by percussion in about half the patients.
+Lesions at the level of the lowermost thoracic and the first lumbar vertebrae may result in mixed cauda equina and spinal cord symptoms.
+Once vertebral and segmental levels of the lesion are settled, there remains the necessity of determining whether the lesion is extradural, intradural–extramedullary, or intramedullary and whether it is neoplastic.
+If there is a visible or palpable spinal deformity or radiographic evidence of vertebral destruction, one may confidently assume an extradural localization.
+Even without these changes, one still suspects an extradural lesion if root pain developed early and is bilateral, if pain and aching in the spine are prominent and percussion tenderness is marked, if motor symptoms below the lesion preceded sensory ones, and if sphincter disturbances were late.
+However, to distinguish between intradural–extramedullary lesions and intramedullary lesions on clinical grounds alone is often difficult.
+The findings of segmental amyotrophy and sensory loss of dissociated type (loss of pain and temperature and preservation of tactile sensation) point to an intramedullary lesion.
+Extradural tumors, both primary and secondary, must be differentiated from cervical spondylosis, tuberculous granuloma, sarcoidosis, arteriovenous malformations of the cord, spinal dural fistulas, and certain chronic pyogenic or fungal granulomatous lesions, as well as from lipomas in patients receiving corticosteroids for prolonged periods and from the necrotizing myelopathy associated with occult tumors or occurring independently of them.
+A number of rarer conditions of the vertebral bodies such as bone cysts, chondromas, eosinophilic granuloma, chordomas, and giant cell tumors must also be considered; these are summarized by Ropper and coworkers (2011).
+In the region of the lower back, that is, over the cauda equina, one must also distinguish between tumor and protruded inter-vertebral disc.
+Here, an extradural tumor may produce mainly sciatic and low back pain with little or no motor, sensory, reflex, or sphincteric disturbances.
+Epidural growths of carcinoma and lymphoma have been typically managed by administration of high to moderate doses of corticosteroids and radiation of the region of tumor although surgical options exist and provide faster decompression and the opportunity for stabilization of the spinal column.
+The choice of surgery or stereotactic radiation is complex, partly stylistic, and dependent on the likelihood of survival as noted below, and possibly by the radiosensitivity of the tumor and as summarized by Ropper and Ropper.
+If the maximal safe radiation dosage had previously been applied to the spinal column, or the diagnosis can only be made from tissue obtained from the site of spinal compression, surgical palliation is usually undertaken.
+Intradural–extramedullary tumors should generally be removed if this can be accomplished safely, and this applies to benign extradural tumors that are symptomatic as well.
+Laminectomy, decompression, excision in isolated cases, and radiotherapy constitute the treatment of intramedullary gliomas.
+Such patients may improve and lead useful lives for a decade or longer.
+Constantini and colleagues, based on a large experience with intramedullary lesions, mainly gliomas in children and young adults, recommend a radical excision of the tumor, but this approach has not been subjected to a trial.
+Solitary osteochondromas of vertebral bodies and multiple exostoses of hereditary type are other reported causes of spinal cord compression.
+In the case reported by Buur and Morch, the clinical syndrome was one of pure spastic paraparesis of several months’ progression.
+Lathyrism (See Also Chap.
+Frequently, there are associated developmental abnormalities of the vertebral column (thoracic scoliosis, fusion of vertebrae, or Klippel-Feil anomaly), of the base of the skull (platybasia and basilar invagination), and there is a special relationship to developmental deformations of the cerebellum and brainstem (particularly type I Chiari malformation).
+A large proportion of cases of developmental syringomyelia have type I Chiari malformation, consisting of a descent of cerebellar tonsils below the foramen magnum as discussed in
+
+Chap.
+37.
+Kyphoscoliosis is added in many of the cases and in nearly one-quarter of them there is an overt cervicooccipital malformation (short neck, low hairline, odd posture of the head and neck, fused or missing cervical vertebrae, that is, Klippel-Feil abnormality).
+In this view, a relationship exists between basal cranial, cervical spine, the cerebellospinal Chiari malformation, syringomyelia, and disturbed hydrodynamics of perispinal CSF.
+Logue and Edwards documented several cases of syringomyelia in which the foramen magnum was obstructed by a lesion other than a Chiari formation, for example, by dural cyst, localized arachnoiditis, atlantoaxial fusion, simple cerebellar cyst, and basilar invagination (see Williams for a review of the numerous hypotheses of causation).
+Schurch and coworkers obtained improvement of pain and motor weakness in 5 of their 7 cases by stabilization of the spine and syringotomy with placement of a T-tube within the syrinx.
+Allen AR: Surgery of experimental lesions of the spinal cord equivalent to crush injury of fracture dislocation of the spinal column: A preliminary report.
+JAMA 57:878, 1911.
+Brain WR: Discussion on rupture of the intervertebral disc in the cervical region.
+Proc R Soc Med 41:509, 1948.
+Clark K: Injuries to the cervical spine and spinal cord.
+Dickman CA, Hadley NM, Pappas CTE, et al: Cruciate paralysis: A clinical and radiologic analysis of injuries to the cervicomedullary spine.
+In: Cervical Spine Research Society (ed): The Cervical Spine.
+Philadelphia, Lippincott, 1989, pp 625–669.
+Gerszten PC, Mendel E, Yamada Y: Radiotherapy and radiosurgery for metastatic spine disease.
+Spine 34:S78, 2009.
+Hoffman JR, Mower WR, Wolfson AB, et al: Validity of a set of clinical criteria to rule out injury to the cervical spine in patients with blunt trauma.
+N Engl J Med 343:94, 2000.
+Holmes G: On the spinal injuries of warfare: Goulstonian lectures.
+Br Med J 2:769, 1915.
+Mixter WJ, Barr JS: Rupture of the intervertebral disc with involvement of the spinal canal.
+N Engl J Med 211:210, 1934.
+Payne EE, Spillane JD: The cervical spine: An anatomicopathological study of 70 specimens (using a special technique) with particular reference to the problem of cervical spondylosis.
+Ropper AE, Cahill KS, Hanna JW, et al: Primary vertebral tumors: A review of epidemiologic, histologic, and imaging findings, Part I: Benign tumors.
+Stiell IG, Clement CM, McKnight RD, et al: The Canadian C-spine rule versus the NEXUS low-risk criteria in patients with trauma.
+N Engl J Med 349:2510, 2003.
+Symon L, Kuyama H, Kendall B: Dural arteriovenous malformations of the spine: Clinical features and surgical results in 55 cases.
+Spine 29:E353, 2004.
+Toossi S, Josephson SA, Hetts SW, et al: Utility of MRI in spinal arteriovenous fistula.
+Yogananden N, Larson SJ, Gallagher M: Correlation of microtrauma in the spine with intraosseous pressure.
+Spine 19:435, 1994.
+Zimmerli W: Vertebral osteomyelitis.
+N Engl J Med 362:1022, 2010.
+The relationship of spinal segments and roots to the vertebral bodies and spinous processes.
+The cervical roots (except C8) exit through foramina above their respective vertebral bodies, and the other roots issue below these bodies.
+(From Haymaker W, Woodhall B: Peripheral Nerve Injuries, 2nd ed.
+Philadelphia, Saunders, 1953, by permission.)
+
+Figure 42-2.
+Sagittal (left) and axial (right) T1 gadolinium-enhanced images show the peripherally enhancing pyogenic collection (arrows) which extends over several vertebral segments.
+Figure 42-3.
+Sagittal T2-weighted MRI in Pott tuberculous spine disease.
+The angulated deformity of the thoracic spine is highly characteristic.
+(Courtesy of Dr.
+Randall Edgell, New York University Medical Center.)
+
+Figure 42-4.
+T2-weighted MRI of acute postinfectious myelitis in the sagittal (A) and axial (B) planes.
+Cord edema (T2 hyperintensity at the conus medullaris) and multiple vascular flow voids surrounding the spinal cord and extending up to the mid-thoracic vertebral levels are seen, both the result of the arteriovenous fistula.
+B.
+The spinal cord is severely compressed at the C5-C6 intervertebral disc space.
+The expansile lesion is at the T2 vertebral level (arrow) and the adjacent edema extends superiorly and inferiorly over a great length of the spinal cord.
+Figure 42-14.
+Sagittal T2-weighted MRI showing a developmental syringomyelia without Chiari malformation.
+The nerves traverse narrow foramina (intervertebral and cranial) and a few pass through tight channels peripherally in the limbs (e.g., the median nerve between the carpal ligament and tendon sheaths of flexor forearm muscles that make up the carpal tunnel; the ulnar nerve in the cubital tunnel).
+These anatomic features explain the sites of susceptibility of certain nerves to compression and entrapment and also to ischemic damage.
+In a few of the chronic polyneuropathies, the feet, hands, and even the spine may become progressively deformed.
+This is most likely to occur when the disease begins during childhood.
+Austin pointed out that foot deformity is found in 30 percent of patients with hereditary polyneuropathy, and spine curvature is found in 20 percent.
+Unequal weakening of the paravertebral muscles on the 2 sides of the spine during early development leads to kyphoscoliosis.
+The common single radiculopathy, most often the result of root compression by disease of the spinal column, is identified by pain, sensory, motor, and reflex change solely in the distribution of one nerve root.
+They can be grouped into three broad categories: (1) diseases of the spinal column that compress adjacent roots; (2) infiltrative diseases of the meninges that secondarily involve the roots as they course through the subarachnoid space, mainly neoplastic of granulomatous infiltrations such as sarcoid; and (3) intrinsic neuropathies, inflammatory, infectious, or diabetic, that have a predilection for the radicular portion of the nerves.
+An elevated CSF protein and a pleocytosis usually accompany neoplastic or inflammatory meningeal diseases; the others show variable formulas in the spinal fluid.
+Diseases of the spine, exemplified by lumbar and cervical spondylosis, commonly impinge on nerve roots, as discussed in Chap.
+10.
+Metastatic carcinoma of the vertebral bodies may compress one or several adjacent roots by encroaching on posterolateral recesses of the canal and proximal neural foramina.
+Among rare causes of polyradiculopathy is a chronic lumbosacral syndrome associated with dural eventrations surrounding nerve roots, which may complicate ankylosing spondylitis.
+However, one is often confronted by a pattern of subacute or chronic polyradiculopathy and abnormal CSF formula for which extensive examination fails to identify any of the diseases enumerated above.
+The diagnosis requires the demonstration of one or more osteosclerotic lesions by a radiographic survey of the long bones, pelvis, spine, and skull as well as a PET study, which usually shows the osteosclerotic lesions as highly active (a bone scan is insensitive) and a bone marrow examination, which shows a moderate increase in the number of well-differentiated plasma cells.
+In most of our patients there have been several discrete bone lesions concentrated in the ribs and spine; the skull and long bones may harbor such lesions as well, or there may be a single lesion, which is often situated in the spinal column.
+Dissection of the vertebral artery may rarely simulate the pain and weakness of brachial neuritis (Berroir et al).
+Testicular, uterine, ovarian, and colonic tumors or retroperitoneal lymphomas, by extending along the paravertebral gutter, implicate various parts of the lumbosacral plexus.
+Instances of endometriosis that involve the plexus have also been reported, in which case pain fluctuates in parallel with the menstrual cycle (a similar condition exists that implicates only the sciatic nerve).
+Protrusion of an intervertebral disc may also occur during delivery and simulate plexus injury.
+The nerve penetrates the psoas muscle, crosses the iliacus, and passes into the thigh by coursing between the attachments of the lateral part of the inguinal ligament to just anterior to the anterior superior iliac spine.
+Rupture of one of the lower lumbar intervertebral discs is the most common cause of sciatica, although it does, of course, not directly involve the sciatic nerve.
+The associated motor and sensory findings allow localization of the root compression (L4-L5 disc compressing L5 root: pain in posterolateral thigh and leg with numbness over the inner foot and weakness of dorsiflexion of the foot and toes; L5-S1 disc compressing S1 root: pain in posterior thigh and leg, numbness of lateral foot, weakness of foot plantar flexion and loss of ankle jerk), as discussed in Chap.
+10.
+The sciatic nerve is commonly injured by fractures of the pelvis or femur, fracture/dislocation of the hip, gunshot wounds of the buttock and thigh, and the injection of toxic substances into the lower gluteal region.
+Total hip arthroplasty is another cause.
+Tumors of the pelvis (sarcomas, lipomas) or gluteal region may compress the nerve.
+Sitting for a long period with legs flexed and abducted (lotus position) under the influence of narcotics or barbiturates or lying flat on a hard surface in a sustained stupor may severely injure one or both sciatic nerves or branches thereof.
+Berroir S, Sarazin M, Amarenco P: Vertebral artery dissection presenting as neuralgic amyotrophy.
+Acoustic neuromas, neurofibromas, glomus jugulare tumors, and aneurysmal dilatations of the vertebral or basilar artery may involve the facial nerve.
+One may occasionally observe glossopharyngeal palsy in conjunction with vagus and accessory nerve involvement because of a tumor in the posterior fossa or an aneurysm or intracranial dissection of the vertebral artery, or thrombosis of the sigmoid sinus or internal jugular vein.
+The nerves may be compressed as they pass through the jugular foramen.
+(Originally from Ramon y Cajal S: La Textura del Sistema Nervista del Hombre y los Vertebrados, Madrid, Moya, as adapted from Carpenter MB, Sutin J: Human Neuroanatomy, 8th ed.
+Baltimore, Williams & Wilkins, 1982, by permission.)
+
+Figure 44-2.
+Left-sided facial sensory loss due to demyelination of the trigeminal root entry zone in a patient with multiple sclerosis.
+Abnormal enhancement of the nerve root is seen on T1 postgadolinium MRI.
+One may relate simply to fiber size; consider, for example, the large diameter and length of the fibers of the glutei and paravertebral muscles in comparison with the smallness of the ocular muscle fibers.
+It also accounts for the rigidity and kyphoscoliosis of the spine, which are so frequently a part of myopathic diseases.
+The rigid spine syndrome (RSS) in children is yet another form of fibrous contracture, presumably the result of an unusual axial muscular dystrophy.
+A pattern of neck and spine extensor weakness also occurs in advanced Parkinson disease.
+A common error in all these cases is to attribute the problem to structural disease of the cervical spine.
+What has been referred to as a bent spine syndrome (for which the term camptocormia is also used) is probably the same entity and may follow after years of the condition affecting the neck, or it may surface independently.
+These conditions of cervical weakness are reviewed by Umapathi and colleagues and by Azher and Jankovic.
+Several recent series have suggested that mutations in RYR1 that encode for ryanodine receptor may be a common cause of late onset axial myopathy and neck extensor weakness-bent spine syndrome (Løseth et al).
+Hydatids infest the paravertebral and lumbar girdle muscles in 5 percent of cases and may lead to their enlargement.
+Muscles of the pelvic girdle, lumbosacral spine, and shoulders become weak and wasted, accounting for certain clinical peculiarities.
+Weakness of abdominal and paravertebral muscles accounts for a lordotic posture and protuberant abdomen when standing and the rounded back when sitting.
+Weakness of the extensors of the knees and hips interferes with equilibrium and with activities such as climbing stairs or rising from a chair or from a stooped posture.
+In standing and walking, the patient places his feet wide apart so as to increase his base of support.
+To rise from a sitting position, he first flexes his trunk at the hips, puts his hands on his knees, and pushes the trunk upward by working the hands up the thighs.
+In rising from the ground, the child first assumes a four-point position by extending the arms and legs to the fullest possible extent and then works each hand alternately up the corresponding thigh (the sign traditionally attached to Gowers’ name).
+In getting up from a recumbent position, the patient turns his head and trunk and pushes himself sideways to a sitting position.
+S.A.K.
+Wilson used an alliterative phrase to describe the characteristic abnormalities of stance and gait: The patient “straddles as he stands and waddles as he walks.” The waddle is the result of bilateral weakness of the gluteus medius.
+Scoliosis, as a result of unequal weakening of the paravertebral muscles, and flexion contractures of the forearms appear, usually after walking is no longer possible.
+Congenital Muscular Dystrophy (Fukuyama, Walker-Warburg, Merosin Deficient, Rigid Spine, and Other Types) (Table 45-4)
+
+Early in the twentieth century there were scattered reports of congenital myopathy, but the status of this condition was difficult to evaluate.
+Also unlike Emery-Dreifuss dystrophy, contractures of the neck and spine were not present.
+Uniformity of clinical expression, slow progression with long periods of arrest, and normal longevity are other important features of the illness.
+Mohire and coworkers have proposed the designation Bethlem myopathy.
+A milder form that is allelic with the Bethlehem type is termed Ulrich myopathy; many of these patients survive into their fifties because of the slow progression of disease.
+An additional member of the group of merosin-positive congenital muscular dystrophies is termed rigid spine syndrome (RSS).
+The first symptom is often a firm swelling and tenderness in a paravertebral or cervical muscle.
+Calcified bridges between adjacent muscles and across joints lead to rigidity of the spine, jaw, and limbs; scoliosis; and limited expansion of the thorax.
+Ultimately, the patient is virtually “changed to stone.” A genetic basis for one type, fibrodysplasia ossificans progressiva, has been determined.
+The principal problem in diagnosis is to differentiate generalized myositis ossificans from calcinosis universalis.
+Aleksic S, Budzilovich C, Choy A: Congenital ophthalmoplegia in oculoauriculovertebral dysplasia hemifacial microsomia (Golden-har-Gorlin syndrome).
+Dubowitz V: Rigid spine syndrome: A muscle syndrome in search of a name.
+Proc R Soc Med 66:219, 1973.
+Emery AEH, Dreifuss FE: Unusual type of benign X-linked muscular dystrophy.
+Flanigan KM, Kerr L, Bromberg MB, et al: Congenital muscular dystrophy with rigid spine syndrome: A clinical, pathological, and genetic study.
+A syndrome characterized by continuous muscle fiber activity with stiffness and blepharospasm, accompanied by obvious dysmorphic features (dwarfism, pinched face with low-set ears, blepharophimosis, high-arched palate, receding chin, diffuse metaphyseal and epiphyseal bone dysplasia with flattened vertebrae), was described by Schwartz and Jampel in 1962.
+It has been reported under other names including myotonic chondrodystrophy.
+There may be percussion myotonia.
+Intelligence is usually preserved.
+Such patients are to be found among those disabled after multiple operations for ruptured intervertebral disc or arthritic hips or those with atypical facial pain.
+2.
+Depression and alcoholism.
+These are commonly associated, and it is important to determine which is primary and which is secondary.
+A depressive syndrome developing for the first time on a background of alcoholism is a common clinical occurrence.
+Capricious methods such as the rapid Golgi stain indicate that density of dendritic spines is decreased in the frontal and temporal cortex of chronic schizophrenic patients.

@@ -1,0 +1,1368 @@
+[Note: The inhibitor was originally named AAT because it inhibits the activity of trypsin, a proteolytic enzyme synthesized as trypsinogen by the pancreas (see p.
+248).] AAT has the important physiologic role of inhibiting neutrophil elastase, a powerful protease that is released into the extracellular space and degrades elastin of alveolar walls as well as other structural proteins in a variety of tissues (Fig.
+4.14).
+For example, elevated levels of insulin as a result of high blood glucose levels cause an increase in the synthesis of key enzymes involved in glucose metabolism (see p.
+105).
+In contrast, enzymes that are in constant use are usually not regulated by altering the rate of enzyme synthesis.
+Alterations in enzyme levels as a result of induction or repression of protein synthesis are slow (hours to days), compared with allosterically or covalently regulated changes in enzyme activity, which occur in seconds to minutes.
+Figure 5.19 summarizes the common ways that enzyme activity is regulated.
+IX.
+Pancreatic α-amylase
+
+When the acidic stomach contents reach the small intestine, they are neutralized by bicarbonate secreted by the pancreas, and pancreatic αamylase continues the process of starch digestion.
+C.
+Pancreatic α-amylase continues the process.
+pancreatic α-amylase.
+D.
+salivary α-amylase.
+E.
+sucrase.
+Correct answer = B.
+The physical symptoms suggest a deficiency in an enzyme responsible for carbohydrate degradation.
+The symptoms observed following the ingestion of dairy products suggest that the patient is deficient in lactase as a result of the age-dependent reduction in expression of the enzyme.
+.3.
+Routine examination of the urine of an asymptomatic pediatric patient showed a positive reaction with Clinitest (a copper reduction method of detecting reducing sugars) but a negative reaction with the glucose oxidase test for detecting glucose.
+Using these data, show on the chart below which of the sugars could (YES) or could not (NO) be present in the urine of this individual.
+Each of the listed sugars, except for sucrose and glucose, could be present in the urine of this individual.
+Clinitest is a nonspecific test that produces a change in color if urine is positive for reducing substances such as reducing sugars (fructose, galactose, glucose, lactose, xylulose).
+Because sucrose is not a reducing sugar, it is not detected by Clinitest.
+The glucose oxidase test will detect only glucose, and it cannot detect other sugars.
+The negative glucose oxidase test coupled with a positive reducing sugar test means that glucose cannot be the reducing sugar in the patient’s urine.
+.4.
+Why are α-glucosidase inhibitors that are taken with meals, such as acarbose and miglitol, used in the treatment of diabetes?
+What effect should these drugs have on the digestion of lactose?
+[Note: Insulin, another key regulator of metabolism, binds a membrane tyrosine kinase receptor (see p.
+311) and not a GPCR.]
+
+D.
+Adenylyl cyclase
+
+The recognition of a chemical signal by some GPCR, such as the β-and α2adrenergic receptors, triggers either an increase or a decrease in the activity of adenylyl cyclase (AC).
+This is a membrane-bound enzyme that converts
+
+ATP to 3ʹ,5ʹ-adenosine monophosphate (cyclic AMP, or cAMP).
+[Note: The number of GLUT-4 transporters active in these tissues is increased by insulin.
+(See p.
+311 for a discussion of insulin and glucose transport.)] GLUT-2 is abundant in the liver, kidneys, and pancreatic β cells.
+The other GLUT isoforms also have tissue-specific distributions.
+2.
+Specialized functions: In facilitated diffusion, transporter-mediated glucose movement is down a concentration gradient (that is, from a high concentration to a lower one, therefore requiring no energy).
+Hexokinase IV: In liver parenchymal cells and pancreatic β cells, glucokinase (the hexokinase IV isozyme) is the predominant enzyme responsible for glucose phosphorylation.
+In β cells, glucokinase functions as a glucose sensor, determining the threshold for insulin secretion (see p.
+309).
+Inactivating mutations of glucokinase are the cause of a rare form of diabetes, maturity onset diabetes of the young type 2 (MODY 2) that is characterized by impaired insulin secretion and hyperglycemia.
+B.
+Glucose 6-phosphate isomerization
+
+The isomerization of glucose 6-phosphate to fructose 6-phosphate is catalyzed by phosphoglucose isomerase (Fig.
+8.15).
+The reaction is readily reversible and is not a rate-limiting or regulated step.
+C.
+Fructose 6-phosphate phosphorylation
+
+The irreversible phosphorylation reaction catalyzed by phosphofructokinase-1 (PFK-1) is the most important control point and the rate-limiting and committed step of glycolysis (Fig.
+8.16).
+PFK-1 is controlled by the available concentrations of the substrates ATP and fructose 6-phosphate as well as by other regulatory molecules.
+1.
+Regulation by intracellular energy levels: PFK-1 is inhibited allosterically by elevated levels of ATP, which act as an energy-rich signal indicating an abundance of high-energy compounds.
+Elevated levels of citrate, an intermediate in the TCA cycle (see p.
+111), also inhibit PFK-1.
+[Note: Inhibition by citrate favors the use of glucose for glycogen synthesis (see p.
+126).] Conversely, PFK-1 is activated allosterically by high concentrations of AMP, which signal that the cell’s energy stores are depleted.
+2.
+Regulation by fructose 2,6-bisphosphate: Fructose 2,6-bisphosphate is the most potent activator of PFK-1 (see Fig.
+8.16) and is able to activate the enzyme even when ATP levels are high.
+It is formed from fructose 6phosphate by phosphofructokinase-2 (PFK-2).
+Unlike PFK-1, PFK-2 is a bifunctional protein that has both the kinase activity that produces fructose 2,6-bisphosphate and the phosphatase activity that dephosphorylates fructose 2,6-bisphosphate to fructose 6-phosphate.
+During the well-fed state: Decreased levels of glucagon and elevated levels of insulin (such as occur following a carbohydrate-rich meal) cause an increase in hepatic fructose 2,6-bisphos-phate (PFK-2 is dephosphorylated) and, thus, in the rate of glycolysis (see Fig.
+8.17).
+Therefore, fructose 2,6-bisphosphate acts as an intracellular signal of glucose abundance.
+b.
+During fasting: By contrast, the elevated levels of glucagon and low levels of insulin that occur during fasting (see p.
+Regular consumption of meals rich in carbohydrate or administration of insulin initiates an increase in the amount of glucokinase, PFK-1, and PK in the liver (Fig.
+8.23).
+The change reflects an increase in gene transcription, resulting in increased enzyme synthesis.
+Increased availability of these three enzymes favors the conversion of glucose to pyruvate, a characteristic of the absorptive state (see p.
+321).
+[Note: The transcriptional effects of insulin and carbohydrate (specifically glucose) are mediated by the transcription factors sterol regulatory element–binding protein-1c and carbohydrate response element–binding protein, respectively.
+These factors also regulate transcription of genes involved in fatty acid synthesis (see p.
+184).] Conversely, gene expression of the three enzymes is decreased when plasma glucagon is high and insulin is low (for example, as seen in fasting or diabetes).
+VII.
+ALTERNATE FATES OF PYRUVATE
+
+Pyruvate can be metabolized to products other than lactate.
+A.
+GLUT-1 is abundant in RBC and the brain, GLUT-4 (which is insulin dependent) in muscle and adipose tissue, and GLUT-2 in the liver, kidneys, and pancreatic β cells.
+The oxidation of glucose to pyruvate (glycolysis, see Fig.
+8.25) occurs through an energy-investment phase in which phosphorylated intermediates are synthesized at the expense of ATP and an energy-generation phase in which ATP is produced by substrate-level phosphorylation.
+In the energy-investment phase, glucose is phosphorylated by hexokinase (found in most tissues) or glucokinase (a hexokinase found in liver cells and pancreatic β cells).
+Hexokinase has a high affinity (low Km) and a low maximal velocity (Vmax) for glucose and is inhibited by glucose 6-phosphate.
+Glucokinase has a high Km and a high Vmax for glucose.
+It is regulated indirectly by fructose 6-phosphate (inhibits) and glucose (activates) via glucokinase regulatory protein.
+Glucose 6-phosphate is isomerized to fructose 6phosphate, which is phosphorylated to fructose 1,6-bisphosphate by phosphofructokinase-1 (PFK-1).
+This enzyme is allosterically inhibited by ATP and citrate and activated by AMP.
+Fructose 2,6-bisphosphate, whose synthesis by bifunctional phosphofructokinase-2 (PFK-2) is increased in the liver by insulin and decreased by glucagon, is the most potent allosteric activator of PFK-1.
+A total of two ATP are used during this phase of glycolysis.
+Fructose 1,6-bisphosphate is cleaved to form two trioses that are further metabolized by the glycolytic pathway, forming pyruvate.
+During this phase, four ATP and two nicotinamide adenine dinucleotide (NADH) are produced per glucose molecule.
+The final step in pyruvate synthesis from phosphoenolpyruvate is catalyzed by pyruvate kinase (PK).
+Glycolytic gene transcription is enhanced by insulin and glucose.
+In anaerobic glycolysis, NADH is reoxidized to NAD+ by the reduction of pyruvate to lactate via lactate dehydrogenase.
+In response to the rise in blood glucose, the insulin/glucagon ratio increases.
+As a result, the kinase domain of PFK-2 is dephosphorylated and active.
+Its product, fructose 2,6-bisphosphate, allosterically activates PFK-1.
+(PFK-1 is not covalently regulated.) Active PFK-1 produces fructose 1,6-bisphosphate that is a feedforward activator of pyruvate kinase.
+Hepatic pyruvate kinase is covalently regulated, and the rise in insulin favors dephosphorylation and activation.
+.2.
+Which of the following statements is true for anabolic pathways only?
+A.
+Their irreversible (nonequilibrium) reactions are regulated.
+B.
+They are called cycles if they regenerate an intermediate.
+C.
+They are convergent and generate a few simple products.
+D.
+They are synthetic and require energy.
+E.
+They typically require oxidized coenzymes.
+Correct answer = D.
+Anabolic processes are synthetic and energy requiring (endergonic).
+Statements A and B apply to both anabolic and catabolic processes, whereas C and E apply only to catabolic processes.
+.3.
+intestinal mucosal cells requires insulin.
+C.
+In adipose and muscle tissues, insulin is required for glucose uptake.
+Moving glucose against a concentration gradient requires energy and is seen with the sodium-dependent glucose cotransporter 1 (SGLT1) of intestinal mucosal cells.
+.5.
+Regulation by fructose 2,6-bisphosphate: Fructose 1,6-bisphosphatase is inhibited by fructose 2,6-bisphosphate, an allosteric effector whose concentration is influenced by the insulin/glucagon ratio.
+[Note: Hormonal control of the glucoregulatory system is presented in Chapter 23.]
+
+This peptide hormone from pancreatic islet α cells (see p.
+313) stimulates gluconeogenesis by three mechanisms.
+1.
+[Note: Cortisol (a glucocorticoid) also increases expression of the gene, whereas insulin decreases expression.]
+
+B.
+Substrate availability
+
+The availability of gluconeogenic precursors, particularly glucogenic amino acids, significantly influences the rate of glucose synthesis.
+Decreased insulin levels favor mobilization of amino acids from muscle protein to provide the carbon skeletons for gluconeogenesis.
+The ATP and NADH coenzymes required for gluconeogenesis are primarily provided by FA oxidation.
+C.
+Transcription of its gene is increased by glucagon and cortisol and decreased by insulin.
+Fructose 1,6-bisphosphate is converted to fructose 6phosphate by fructose 1,6-bisphosphatase.
+This enzyme is inhibited by a high adenosine monophosphate (AMP)/ATP ratio.
+It is also inhibited by fructose 2,6-bisphosphate, the primary allosteric activator of glycolysis.
+Glucose 6-phosphate is dephosphorylated to glucose by glucose 6phosphatase.
+This enzyme of the endoplasmic reticular membrane catalyzes the final step in gluconeogenesis and in glycogen degradation.
+Its deficiency results in severe, fasting hypoglycemia.
+dioxide.
+Choose the ONE best answer.
+0.1.
+Which one of the following statements concerning gluconeogenesis is correct?
+A.
+It is an energy-producing (exergonic) process.
+B.
+It is inhibited by a fall in the insulin/glucagon ratio.
+D.
+Gluconeogenesis uses both mitochondrial and cytosolic enzymes and is stimulated by a fall in the insulin/glucagon ratio.
+Fatty acid degradation yields acetyl coenzyme A (CoA), which cannot be converted to glucose.
+This is because there is no net gain of carbons from acetyl CoA in the tricarboxylic acid cycle, and the pyruvate dehydrogenase complex is physiologically irreversible.
+It is the carbon skeletons of most amino acids that are glucogenic.
+0.2.
+Which reaction in the diagram below would be inhibited in the presence of large amounts of avidin, an egg white protein that binds and sequesters biotin?
+Correct answer = C.
+Pyruvate is carboxylated to oxaloacetate by pyruvate carboxylase, a biotin-requiring enzyme.
+B (pyruvate dehydrogenase complex) requires thiamine pyrophosphate, lipoic acid, flavin and nicotinamide adenine dinucleotides (FAD and NAD+), and coenzyme A; D (transaminase) requires pyridoxal phosphate; E (lactate dehydrogenase) requires NADH.
+0.3.
+Which one of the following reactions is unique to gluconeogenesis?
+A.
+1,3-Bisphosphoglycerate → 3-phosphoglycerate
+
+B.
+Lactate → pyruvate
+
+C.
+Oxaloacetate → phosphoenolpyruvate
+
+D.
+Phosphoenolpyruvate → pyruvate
+
+Correct answer = C.
+The other reactions are common to both gluconeogenesis and glycolysis.
+0.4.
+Use the chart below to show the effect of adenosine monophosphate (AMP) and fructose 2,6-bisphosphate on the listed enzymes of gluconeogenesis and glycolysis.
+Both fructose 2,6-bisphosphate and adenosine monophosphate inhibit fructose 1,6-bisphosphatase of gluconeogenesis and activate phosphofructokinase-1 of glycolysis.
+This results in reciprocal regulation of the two pathways.
+0.5.
+The metabolism of ethanol by alcohol dehydrogenase produces reduced nicotinamide adenine dinucleotide (NADH) from the oxidized (NAD+) form.
+What effect is the fall in the NAD+/NADH ratio expected to have on gluconeogenesis?
+Explain.
+The increase in NADH as ethanol is oxidized decreases the availability of oxaloacetate (OAA) because the reversible oxidation of malate to OAA by malate dehydrogenase of the tricarboxylic acid cycle is driven in the reverse direction by NADH.
+Additionally, the reversible reduction of pyruvate to lactate by lactate dehydrogenase is driven to lactate by NADH.
+Thus, two important gluconeogenic substrates, OAA and pyruvate, decrease as a result of the increase in NADH during ethanol metabolism.
+Consequently, gluconeogenesis decreases.
+0.6.
+Given that acetyl coenzyme A cannot be a substrate for gluconeogenesis, why is its production in fatty acid oxidation essential for gluconeogenesis?
+Acetyl coenzyme A inhibits the pyruvate dehydrogenase complex and activates pyruvate carboxylase, pushing pyruvate to gluconeogenesis and away from oxidation.
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+[Note: PP1 is activated by a signal cascade initiated by insulin (see Fig.
+27.7 on p.
+311).
+Because insulin also activates the phosphodiesterase that degrades cAMP, it opposes the effects of glucagon and epinephrine.]
+
+B.
+Covalent inhibition of glycogenesis
+
+The regulated enzyme in glycogenesis, glycogen synthase, also exists in two forms, the active “a” form and the inactive “b” form.
+However, in contrast to phosphorylase kinase and phosphorylase, the active form of glycogen synthase is dephosphorylated, whereas the inactive form is phosphorylated at several sites on the enzyme, with the level of inactivation proportional to the degree of phosphorylation (Fig.
+11.10).
+Phosphorylation is catalyzed by several different protein kinases in response to cAMP (for example, PKA and phosphorylase kinase) or other signaling mechanisms (see C.
+below).
+Glycogen synthase b can be reconverted to the “a” form by PP1.
+Figure 11.11 summarizes the covalent regulation of glycogen metabolism.
+= regulatory subunit; C = catalytic subunit; ADP = adenosine diphosphate.
+C.
+Allosteric regulation of glycogenesis and glycogenolysis
+
+In addition to hormonal signals, glycogen synthase and glycogen phosphorylase respond to the levels of metabolites and energy needs of the cell.
+Glycogenesis is stimulated when glucose and energy levels are high, whereas glycogenolysis is increased when glucose and energy levels are low.
+Glycogen synthesis and degradation are reciprocally regulated to meet whole-body needs by the same hormonal signals (namely, an elevated insulin level results in overall increased glycogenesis and decreased glycogenolysis, whereas an elevated glucagon, or epinephrine, level causes the opposite effects).
+Key enzymes are phosphorylated by a family of protein kinases, some of which are dependent on cyclic adenosine monophosphate (cAMP), a compound increased by glucagon and epinephrine.
+Phosphate groups are removed by protein phosphatase-1 (active when its inhibitor is inactive in response to elevated insulin levels).
+In addition to this covalent regulation, glycogen synthase, phosphorylase kinase, and phosphorylase are allosterically regulated to meet tissues’ needs.
+In the well-fed state, glycogen synthase is activated by glucose 6-phosphate, but glycogen phosphorylase is inhibited by glucose 6-phosphate as well as by ATP.
+Fructose transport into cells is not insulin dependent (unlike that of glucose into certain tissues; see p.
+97), and, in contrast to glucose, fructose does not promote the secretion of insulin.
+A.
+Phosphorylation
+
+For fructose to enter the pathways of intermediary metabolism, it must first be phosphorylated (Fig.
+12.2).
+This can be accomplished by either hexokinase or fructokinase.
+Hexokinase phosphorylates glucose in most cells of the body (see p.
+98), and several additional hexoses can serve as substrates for this enzyme.
+However, it has a low affinity (that is, a high Michaelis constant [Km]; see p.
+59) for fructose.
+Therefore, unless the intracellular concentration of fructose becomes unusually high, the normal presence of saturating concentrations of glucose means that little fructose is phosphorylated by hexokinase.
+Fructokinase provides the primary mechanism for fructose phosphorylation (see Fig.
+12.2).
+The enzyme has a low Km for fructose and a high Vmax ([maximal velocity] see p.
+57).
+Hyperglycemia and sorbitol metabolism: Because insulin is not required for the entry of glucose into cells of the retina, lens, kidneys, and peripheral nerves, large amounts of glucose may enter these cells during times of hyperglycemia (for example, in uncontrolled diabetes).
+Elevated intracellular glucose concentrations and an adequate supply of reduced nicotinamide adenine dinucleotide phosphate (NADPH) cause aldose reductase to produce a significant increase in the amount of sorbitol, which cannot pass efficiently through cell membranes and, therefore, remains trapped inside the cell (see Fig.
+12.4).
+Like fructose (and mannose), the transport of galactose into cells is not insulin dependent.
+A.
+Phosphorylation
+
+Like fructose, galactose must be phosphorylated before it can be further metabolized.
+Most tissues have a specific enzyme for this purpose, galactokinase, which produces galactose 1-phosphate (Fig.
+12.5).
+As with other kinases, ATP is the phosphate donor.
+B.
+Uridine diphosphate–galactose formation
+
+Galactose 1-phosphate cannot enter the glycolytic pathway unless it is first converted to uridine diphosphate (UDP)-galactose (Fig.
+12.6).
+This occurs in an exchange reaction, in which UDP-glucose reacts with galactose 1phosphate, producing UDP-galactose and glucose 1-phosphate (see Fig.
+12.5).
+The reaction is catalyzed by galactose 1-phosphate uridylyltransferase (GALT).
+[Note: The glucose 1-phosphate product can be isomerized to glucose 6-phosphate, which can enter glycolysis or be dephosphorylated.]
+
+C.
+UDP-galactose conversion to UDP-glucose
+
+For UDP-galactose to enter the mainstream of glucose metabolism, it must first be isomerized to its C-4 epimer, UDP-glucose, by UDP-hexose 4epimerase.
+This “new” UDP-glucose (produced from the original UDPgalactose) can participate in biosynthetic reactions (for example, glycogenesis) as well as in the GALT reaction.
+[Note: See Fig.
+12.5 for a summary of the interconversions.]
+
+D.
+UDP-galactose in biosynthetic reactions
+
+UDP-galactose can serve as the donor of galactose units in a number of synthetic pathways, including synthesis of lactose (see IV.
+below), glycoproteins (see p.
+166), glycolipids (see p.
+210), and glycosaminoglycans (see p.
+158).
+[Note: If galactose is not provided by the diet (for example, when it cannot be released from lactose owing to a lack of β-galactosidase in people who are lactose intolerant), all tissue requirements for UDP-galactose can be met by the action of UDP-hexose 4-epimerase on UDP-glucose, which is efficiently produced from glucose 1-phosphate and uridine triphosphate (see Fig.
+12.5).]
+
+E.
+Disorders
+
+GALT is severely deficient in individuals with classic galactosemia (see Fig.
+12.5).
+In this disorder, galactose 1-phosphate and, therefore, galactose accumulate.
+Physiologic consequences are similar to those found in HFI (see p.
+138), but a broader spectrum of tissues is affected.
+The accumulated galactose is shunted into side pathways such as that of galactitol production.
+This reaction is catalyzed by aldose reductase, the same enzyme that reduces glucose to sorbitol (see p.
+139).
+GALT deficiency is part of the newborn screening panel.
+Treatment of galactosemia requires removal of galactose and lactose from the diet.
+[Note: Deficiencies in galactokinase and the epimerase result in less severe disorders of galactose metabolism, although cataracts are common (see Fig.
+12.5).]
+
+IV.
+LACTOSE SYNTHESIS
+
+Lactose is a disaccharide that consists of a molecule of β-galactose attached by a β(1→4) linkage to glucose.
+Therefore, lactose is galactosyl β(1→4)-glucose.
+Transport of fructose into cells is insulin independent.
+Fructose is first phosphorylated to fructose 1-phosphate by fructokinase and then cleaved by aldolase B to dihydroxyacetone phosphate and glyceraldehyde.
+The transport of galactose into cells is insulin independent.
+Galactose is first phosphorylated by galactokinase (a deficiency results in cataracts) to galactose 1phosphate.
+This compound is converted to uridine diphosphate (UDP)galactose by galactose 1-phosphate uridylyltransferase (GALT), with the nucleotide supplied by UDP-glucose.
+A deficiency of this enzyme causes classic galactosemia.
+Galactose 1-phosphate accumulates, and excess galactose is converted to galactitol by aldose reductase.
+[Note: Insulin upregulates expression of the gene for G6PD, and flux through the pathway increases in the absorptive state (see p.
+323).]
+
+B.
+Ribulose 5-phosphate formation 6-Phosphogluconolactone is hydrolyzed by 6-phosphogluconolactone hydrolase in the second step.
+The oxidative decarboxylation of the product, 6-phosphogluconate, is catalyzed by 6-phosphogluconate dehydrogenase.
+This third irreversible step produces ribulose 5-phosphate (a pentose sugar– phosphate), CO2 (from carbon 1 of glucose), and a second molecule of
+
+NADPH (see Fig.
+13.2).
+III.
+REVERSIBLE NONOXIDATIVE REACTIONS
+
+The nonoxidative reactions of the pentose phosphate pathway occur in all cell types synthesizing nucleotides and nucleic acids.
+These reactions catalyze the interconversion of sugars containing three to seven carbons (see Fig.
+13.2).
+These reversible reactions permit ribulose 5-phosphate (produced by the oxidative portion of the pathway) to be converted either to ribose 5-phosphate (needed for nucleotide synthesis; see p.
+293) or to intermediates of glycolysis (that is, fructose 6-phosphate and glyceraldehyde 3-phosphate).
+For example, many cells that carry out reductive biosynthetic reactions have a greater need for NADPH than for ribose 5-phosphate.
+In this case, transketolase (which transfers two-carbon units in a thiamine pyrophosphate [TPP]-requiring reaction) and transaldolase (which transfers three-carbon units) convert the ribulose 5phosphate produced as an end product of the oxidative phase to glyceraldehyde 3-phosphate and fructose 6-phosphate, which are glycolytic intermediates.
+In contrast, when the demand for ribose for nucleotides and nucleic acids is greater than the need for NADPH, the nonoxidative reactions can provide the ribose 5phosphate from glyceraldehyde 3-phosphate and fructose 6-phosphate in the absence of the oxidative steps (Fig.
+13.3).
+In addition to transketolase, TPP is required by the multienzyme complexes pyruvate dehydrogenase (see p.
+110), α-ketoglutarate dehydrogenase of the tricarboxylic acid cycle (see p.
+112), and branched-chain α-keto acid dehydrogenase of branched-chain amino acid catabolism (see p.
+266).
+IV.
+NADPH USES
+
+The coenzyme NADPH differs from nicotinamide adenine dinucleotide (NADH) only by the presence of a phosphate group on one of the ribose units (Fig.
+13.4).
+This seemingly small change in structure allows NADPH to interact with NADPH-specific enzymes that have unique roles in the cell.
+For example, in the cytosol of hepatocytes, the steady-state NADP+/NADPH ratio is ~0.1, which favors the use of NADPH in reductive biosynthetic reactions.
+This contrasts with the high NAD+/NADH ratio (~1,000), which favors an oxidative role for NAD+.
+This section summarizes some important NADPH-specific functions in reductive biosynthesis and detoxification reactions.
+A.
+Reductive biosynthesis
+
+Like NADH, NADPH can be thought of as a high-energy molecule.
+However, the electrons of NADPH are used for reductive biosynthesis, rather than for transfer to the electron transport chain as is seen with NADH (see p.
+74).
+Thus, in the metabolic transformations of the pentose phosphate pathway, part of the energy of glucose 6-phosphate is conserved in NADPH, a molecule with a negative reduction potential (see p.
+76), that, therefore, can be used in reactions requiring an electron donor, such as fatty acid (see p.
+186), cholesterol (see p.
+They also become important digestive enzymes in individuals with pancreatic insufficiency such as those with cystic fibrosis (CF).
+Lingual and gastric lipases aid these patients in degrading TAG molecules (especially those with short-to medium-chain FA) despite a near or complete absence of pancreatic lipase (see Section D.1.
+below).
+B.
+Cystic fibrosis
+
+CF is the most common lethal genetic disease in Caucasians of Northern European ancestry and has a prevalence of ~1:3,300 births in the United States.
+CF is an autosomal-recessive disorder caused by mutations to the gene for the CF transmembrane conductance regulator (CFTR) protein that functions as a chloride channel on epithelium in the pancreas, lungs, testes, and sweat glands.
+Defective CFTR results in decreased secretion of chloride and increased uptake of sodium and water.
+In the pancreas, the depletion of water on the cell surface results in thickened mucus that clogs the pancreatic ducts, preventing pancreatic enzymes from reaching the intestine, thereby leading to pancreatic insufficiency.
+Treatment includes replacement of these enzymes and supplementation with fat-soluble vitamins.
+Degradation by pancreatic enzymes
+
+The dietary TAG, cholesteryl esters, and phospholipids are enzymatically degraded (digested) in the small intestine by pancreatic enzymes, whose secretion is hormonally controlled.
+1.
+Triacylglycerol degradation: TAG molecules are too large to be taken up efficiently by the mucosal cells (enterocytes) of the intestinal villi.
+Therefore, they are hydrolyzed by an esterase, pancreatic lipase, which preferentially removes the FA at carbons 1 and 3.
+The primary products of hydrolysis are, thus, a mixture of 2-monoacylglycerol (2-MAG) and FFA (see Fig.
+15.2).
+[Note: Pancreatic lipase is found in high concentrations in pancreatic secretions (2%–3% of the total protein present), and it is highly efficient catalytically, thus insuring that only severe pancreatic deficiency, such as that seen in CF, results in significant malabsorption of fat.] A second protein, colipase, also secreted by the pancreas, binds the lipase at a ratio of 1:1 and anchors it at the lipid–aqueous interface.
+[Note: Colipase is secreted as the zymogen, procolipase, which is activated in the intestine by trypsin.] Orlistat, an antiobesity drug, inhibits gastric and pancreatic lipases, thereby decreasing fat absorption, resulting in weight loss.
+2.
+Cholesteryl ester degradation: Most dietary cholesterol is present in the free (nonesterified) form, with 10%–15% present in the esterified form.
+Cholesteryl esters are hydrolyzed by pancreatic cholesteryl ester hydrolase (cholesterol esterase), which produces cholesterol plus FFA (see Fig.
+15.2).
+Phospholipid degradation: Pancreatic juice is rich in the proenzyme of phospholipase A2 that, like procolipase, is activated by trypsin and, like cholesteryl ester hydrolase, requires bile salts for optimum activity.
+Phospholipase A2 removes one FA from carbon 2 of a phospholipid, leaving a lysophospholipid.
+For example, phosphatidylcholine (the predominant phospholipid of digestion) becomes lysophosphatidylcholine.
+The remaining FA at carbon 1 can be removed by lysophospholipase, leaving a glycerylphosphoryl base (for example, glycerylphosphorylcholine, see Fig.
+15.2) that may be excreted in the feces, further degraded, or absorbed.
+4.
+Control: Pancreatic secretion of the hydrolytic enzymes that degrade dietary lipids in the small intestine is hormonally controlled (Fig.
+15.4).
+CCK acts on the gallbladder (causing it to contract and release bile, a mixture of bile salts, phospholipids, and free cholesterol) and on the exocrine cells of the pancreas (causing them to release digestive enzymes).
+Secretin causes the pancreas to release a solution rich in bicarbonate that helps neutralize the pH of the intestinal contents, bringing them to the appropriate pH for digestive activity by pancreatic enzymes.
+E.
+Cholesteryl esters, phospholipids, and triacylglycerols (TAG) containing long-chain-length fatty acids (FA) are degraded in the small intestine by pancreatic enzymes.
+The most important of these enzymes are cholesterol esterase, phospholipase A2, and pancreatic lipase.
+In cystic fibrosis, thickened mucus prevents these enzymes reaching the intestine.
+The enzyme colipase facilitates the binding of bile salts to mixed micelles, maximizing the activity of pancreatic lipase.
+C.
+Patients with cystic fibrosis have difficulties with digestion because their pancreatic secretions are less able to reach the small intestine, the primary site of lipid digestion.
+E.
+Formation of triacylglycerol-rich chylomicrons is independent of protein synthesis in the intestinal mucosa.
+Correct answer = D.
+Patients with cystic fibrosis, a genetic disease resulting in a deficiency of a functional chloride transporter, have thickened mucus that impedes the flow of pancreatic enzymes into the duodenum.
+Colipase restores activity to pancreatic lipase in the presence of inhibitory bile salts that bind the micelles.
+In the presence of insulin, ACC is dephosphorylated and active.
+[Note: This is analogous to the regulation of glycogen synthase (see p.
+131).] itself is regulated both covalently and allosterically.
+CoA = coenzyme A; ADP phosphate.
+2.
+Acetyl CoA carboxylase long-term regulation: Prolonged consumption of a diet containing excess calories (particularly high-carbohydrate, low-fat diets) causes an increase in ACC synthesis, thereby increasing fatty acid synthesis.
+A low-calorie or a high-fat, low-carbohydrate diet has the opposite effect.
+[Note: ACC synthesis is upregulated by carbohydrate (specifically glucose) via the transcription factor carbohydrate response element–binding protein (ChREBP) and by insulin via the transcription factor sterol regulatory element–binding protein-1c (SREBP-1c).
+Fatty acid synthase (see C.
+below) is similarly regulated.
+The function and regulation of SREBP are described on p.
+[Note: The glucose transporter in adipocytes (GLUT-4) is insulin dependent (see p.
+312).
+16.8), fatty acid synthesis is turned off and TAG degradation is turned on.] In the presence of high plasma levels of insulin, HSL is dephosphorylated and inactivated.
+Insulin also suppresses expression of ATGL.
+[Note: Fat droplets are coated by a protein (perilipin) that limits access of HSL.
+Phosphorylation of perilipin by PKA allows translocation and binding of phosphorylated HSL to the droplet.] pyrophosphate; ADP = adenosine diphosphate; = phosphate.
+2.
+Fate of glycerol: The glycerol released during TAG degradation cannot be metabolized by adipocytes because they lack glycerol kinase.
+The process decreases plasma FFA, molecules associated with insulin resistance in type 2 diabetes and obesity (see p.
+343).]
+
+B.
+Fatty acid β-oxidation
+
+The major pathway for catabolism of fatty acids is a mitochondrial pathway called β-oxidation, in which two-carbon fragments are successively removed from the carboxyl end of the fatty acyl CoA, producing acetyl CoA, NADH, and FADH2.
+1.
+Long-chain fatty acid transport into mitochondria: After a LCFA enters a cell, it is converted in the cytosol to its CoA derivative by long-chain fatty acyl CoA synthetase (thiokinase), an enzyme of the outer mitochondrial membrane.
+Because β-oxidation occurs in the mitochondrial matrix, the fatty acid must be transported across the inner mitochondrial membrane that is impermeable to CoA.
+Therefore, a specialized carrier transports the long-chain acyl group from the cytosol into the mitochondrial matrix.
+This carrier is carnitine, and this rate-limiting transport process is called the carnitine shuttle (Fig.
+16.16).
+a.
+Translocation steps: First, the acyl group is transferred from CoA to carnitine by carnitine palmitoyltransferase I (CPT-I), an enzyme of the outer mitochondrial membrane.
+[Note: CPT-I is also known as CAT-I for carnitine acyltransferase I.] This reaction forms an acylcarnitine and regenerates free CoA.
+Second, the acylcarnitine is transported into the mitochondrial matrix in exchange for free carnitine by carnitine–acylcarnitine translocase.
+Carnitine palmitoyltransferase 2 (CPT-II, or CAT-II), an enzyme of the inner mitochondrial membrane, catalyzes the transfer of the acyl group from carnitine to CoA in the mitochondrial matrix, thus regenerating free carnitine.
+b.
+Carnitine shuttle inhibitor: Malonyl CoA inhibits CPT-I, thus preventing the entry of long-chain acyl groups into the mitochondrial matrix.
+Therefore, when fatty acid synthesis is occurring in the cytosol (as indicated by the presence of malonyl CoA), the newly made palmitate cannot be transferred into mitochondria and degraded.
+ACC can also be activated by insulin and inactivated by adenosine monophosphate–activated protein kinase (AMPK) in response to epinephrine, glucagon, or a rise in AMP.
+The remaining steps in fatty acid synthesis are catalyzed by the multifunctional enzyme, fatty acid synthase, which produces palmitoyl CoA by adding two-carbon units from malonyl CoA to a series of acyl acceptors.
+Fatty acids can be elongated and desaturated in the smooth endoplasmic reticulum (SER).
+When fatty acids are required for energy, hormone-sensitive lipase (activated by epinephrine, and inhibited by insulin), along with other lipases, degrades triacylglycerol (TAG) stored in adipocytes.
+PHOSPHOLIPID DEGRADATION
+
+The degradation of phosphoglycerides is performed by phospholipases found in all tissues and pancreatic juice.
+[Note: For a discussion of phospholipid digestion, see p.
+The degradation of phosphoglycerides is performed by phospholipases found in all tissues and pancreatic juice.
+Sphingomyelin is degraded to a ceramide plus phosphorylcholine by the lysosomal enzyme sphingomyelinase, a deficiency of which causes Niemann-Pick (A and B) disease.
+Glycosphingolipids are derivatives of ceramides to which carbohydrates have been attached.
+Adding one sugar molecule to the ceramide produces a cerebroside, adding an oligosaccharide produces a globoside, and adding an acidic N-acetylneuraminic acid molecule produces a ganglioside.
+However, if sterols are abundant, they bind SCAP at its sterolsensing domain and induce the binding of SCAP to yet other ER membrane proteins, the insulin-induced gene proteins (INSIG).
+This results in the retention of the SCAP–SREBP complex in the SER, thereby preventing the activation of SREBP-2 and leading to downregulation of cholesterol synthesis.
+[Note: SREBP-1c upregulates expression of enzymes involved in FA synthesis in response to insulin (see p.
+184).] 2.
+Sterol-accelerated enzyme degradation: The reductase itself is a sterolsensing integral protein of the SER membrane.
+When sterol levels in the SER are high, the enzyme binds to INSIG proteins.
+Binding leads to cytosolic transfer, ubiquitination, and proteasomal degradation of the reductase (see p.
+247).
+3.
+Sterol-independent phosphorylation/dephosphorylation: HMG CoA reductase activity is controlled covalently through the actions of adenosine monophosphate (AMP)–activated protein kinase ([AMPK] see p.
+183) and a phosphoprotein phosphatase (see Fig.
+18.6).
+The phosphorylated form of the enzyme is inactive, whereas the dephosphorylated form is active.
+[Note: Because AMPK is activated by AMP, cholesterol synthesis, like FA synthesis, is decreased when ATP availability is decreased.] 4.
+Hormonal regulation: The activity of HMG CoA reductase is controlled hormonally.
+An increase in insulin favors dephosphorylation (activation) of the reductase, whereas an increase in glucagon and epinephrine has the opposite effect.
+5.
+Drug inhibition: The statin drugs (atorvastatin, fluvastatin, lovastatin, pravastatin, rosuvastatin, and simvastatin) are structural analogs of HMG CoA and are (or are metabolized to) reversible, competitive inhibitors of HMG CoA reductase (Fig.
+18.7).
+Therefore, the molecules have both a polar and a nonpolar surface and can act as emulsifying agents in the intestine, helping prepare dietary fat (triacylglycerol [TAG]) and other complex lipids for degradation by pancreatic digestive enzymes.
+B.
+For example, in the fed state (elevated insulin levels), LPL synthesis is increased in adipose but decreased in muscle tissue.
+Fasting (decreased insulin) favors LPL synthesis in muscle.
+The enzyme is regulated by a number of mechanisms: 1) increased expression of the reductase gene when cholesterol levels are low, via the transcription factor, sterol regulatory element–binding protein-2 (SREBP-2), bound to a sterol regulatory element (SRE), resulting in increased enzyme and, therefore, cholesterol, synthesis; 2) accelerated degradation of the reductase protein when cholesterol levels are high; 3) phosphorylation (causing inactivation of reductase activity) by adenosine monophosphate–activated protein kinase [AMPK] and dephosphorylation (activation) by a phosphoprotein phosphatase; and 4) hormonal regulation by insulin and glucagon.
+Statins are competitive inhibitors of HMG CoA reductase.
+Proteolytic enzymes responsible for degrading proteins are produced by three different organs: the stomach, the pancreas, and the small intestine (Fig.
+19.4).
+A.
+Digestion by pancreatic enzymes
+
+On entering the small intestine, the polypeptides produced in the stomach by the action of pepsin are further cleaved to oligopeptides and amino acids by a group of pancreatic proteases that include both endopeptidases (that cleave within) and exopeptidases (that cut at an end).
+[Note: Bicarbonate (HCO3−), secreted by the pancreas in response to the intestinal hormone secretin, raises the intestinal pH.] 1.
+Specificity: Each of these enzymes has a different specificity for the amino acid R-groups adjacent to the susceptible peptide bond (Fig.
+19.5).
+For example, trypsin cleaves only when the carbonyl group of the peptide bond is contributed by arginine or lysine.
+These enzymes, like pepsin described above, are synthesized and secreted as inactive zymogens.
+2.
+Zymogen release: The release and activation of the pancreatic zymogens are mediated by the secretion of cholecystokinin, a polypeptide hormone of the small intestine (see p.
+176).
+3.
+Zymogen activation: Enteropeptidase (also called enterokinase), a serine protease synthesized by and present on the luminal (apical) surface of intestinal mucosal cells (enterocytes) of the brush border, converts the pancreatic zymogen trypsinogen to trypsin by removal of a hexapeptide from the N-terminus of trypsinogen.
+Trypsin subsequently converts other trypsinogen molecules to trypsin by cleaving a limited number of specific peptide bonds in the zymogen.
+Thus, enteropeptidase unleashes a cascade of proteolytic activity because trypsin is the common activator of all the pancreatic zymogens (see Fig.
+19.5).
+4.
+Digestion abnormalities: In individuals with a deficiency in pancreatic secretion (for example, because of chronic pancreatitis, cystic fibrosis, or surgical removal of the pancreas), the digestion and absorption of fat and protein are incomplete.
+PURINE NUCLEOTIDE DEGRADATION
+
+Degradation of dietary nucleic acids occurs in the small intestine, where pancreatic nucleases hydrolyze them to nucleotides.
+The nucleotides are sequentially degraded by intestinal enzymes to nucleosides, phosphorylated sugars, and free bases.
+Uric acid is the end product of intestinal purine degradation.
+Degradation in the small intestine
+
+Ribonucleases and deoxyribonucleases, secreted by the pancreas, hydrolyze dietary RNA and DNA to oligonucleotides that are further hydrolyzed by pancreatic phosphodiesterases, producing a mixture of 3′and 5′-mononucleotides.
+At the intestinal mucosal surface, nucleotidases remove the phosphate groups hydrolytically, releasing nucleosides that are taken into enterocytes by sodium-dependent transporters and degraded by nucleosidases (nucleoside phosphorylases) to free bases plus (deoxy) ribose 1-phosphate.
+Dietary purine bases are not used to any appreciable extent for the synthesis of tissue nucleic acids.
+Instead, they are degraded to uric acid in the enterocytes.
+UNIT V Integration of Metabolism Metabolic Effects of Insulin and Glucagon 23
+
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+The integration of energy metabolism is controlled primarily by the actions of two peptide hormones, insulin and glucagon (secreted in response to changing substrate levels in the blood), with the catecholamines epinephrine and norepinephrine (secreted in response to neural signals) playing a supporting role.
+INSULIN
+
+Insulin is a peptide hormone produced by the β cells of the islets of Langerhans, which are clusters of cells embedded in the endocrine portion of the pancreas (Fig.
+23.2).
+[Note: “Insulin” is from the Latin for island.] The islets make up only about 1%–2% of the total cells of the pancreas.
+Insulin is the most important hormone coordinating the use of fuels by tissues.
+Its metabolic effects are anabolic, favoring, for example, synthesis of glycogen, triacylglycerol (TAG), and protein.
+A.
+Structure
+
+Insulin is composed of 51 amino acids arranged in two polypeptide chains, designated A (21 amino acids) and B, which are linked together by two disulfide bonds (Fig.
+23.3A).
+The insulin molecule also contains an intramolecular disulfide bond between amino acid residues of the A chain.
+[Note: Insulin was the first peptide for which the primary structure was determined and the first therapeutic molecule made by recombinant DNA technology (see p.
+486).]
+
+B.
+Synthesis
+
+The processing and transport of intermediates that occur during the synthesis of insulin are shown in Figures 23.3B and 23.4.
+Biosynthesis involves production of two inactive precursors, preproinsulin and proinsulin, which are sequentially cleaved to form the active hormone plus the connecting or C-peptide in a 1:1 ratio (see Fig.
+23.4).
+[Note: The C-peptide is essential for proper insulin folding.
+Also, because its half-life in plasma is longer than that of insulin, the C-peptide level is a good indicator of insulin production and secretion.] Insulin is stored in cytosolic granules that, given the proper stimulus (see C.1.
+below), are released by exocytosis.
+(See p.
+459 for a discussion of the synthesis of secreted proteins.) Insulin is degraded by insulin-degrading enzyme, which is present in the liver and, to a lesser extent, in the kidneys.
+Insulin has a plasma half-life of ~6 minutes.
+Secretion regulation
+
+Secretion of insulin is regulated by bloodborne fuels and hormones.
+1.
+Increased secretion: Insulin secretion by the pancreatic β cells is closely coordinated with the secretion of glucagon by pancreatic α cells (Fig.
+23.5).
+The relative amounts of glucagon and insulin released are normally regulated such that the rate of hepatic glucose production is kept equal to the use of glucose by peripheral tissues.
+In particular, insulin secretion is increased by glucose, amino acids, and gastrointestinal peptide hormones.
+a.
+Glucose: Ingestion of a carbohydrate-rich meal leads to a rise in blood glucose, the primary stimulus for insulin secretion (see Fig.
+23.5).
+The β cells are the most important glucose-sensing cells in the body.
+Metabolism of glucose 6-phosphate generates ATP, leading to insulin secretion (see blue box below).
+b.
+Amino acids: Ingestion of protein causes a transient rise in plasma amino acid levels (for example, arginine) that enhances the glucose-stimulated secretion of insulin.
+[Note: Fatty acids have a similar effect.] c.
+Gastrointestinal peptide hormones: The intestinal peptides glucagonlike peptide-1 (GLP-1) and gastric inhibitory polypeptide ([GIP] also called glucose-dependent insulinotropic peptide) increase the sensitivity of β cells to glucose.
+They are released from the small intestine after the ingestion of food, causing an anticipatory rise in insulin levels and, thus, are referred to as incretins.
+Their action may account for the fact that the same amount of glucose given orally induces a much greater secretion of insulin than if given intravenously (IV).
+Glucose-dependent release of insulin into blood is mediated through a rise in calcium (Ca2+) concentration in the β cell.
+Glucose taken into β cells by GLUT-2 is phosphorylated and metabolized, with subsequent production of ATP.
+Ca2+ causes vesicles containing insulin to be exocytosed from the β cell.
+Sulfonylureas, oral agents used to treat type 2 diabetes, increase insulin secretion by closing ATP-sensitive K+ channels.
+2.
+Decreased secretion: The synthesis and release of insulin are decreased when there is a scarcity of dietary fuels and also during periods of physiologic stress (for example, infection, hypoxia, and vigorous exercise), thereby preventing hypoglycemia.
+In addition, these biogenic amines can override the normal glucose-stimulated release of insulin.
+The regulation of insulin secretion is summarized in Figure 23.6.
+D.
+Metabolic effects
+
+Insulin promotes the storage of nutrients as glycogen, TAG, and protein and inhibits their mobilization.
+1.
+Effects on carbohydrate metabolism: The effects of insulin on glucose metabolism promote its storage and are most prominent in three tissues: liver, muscle, and adipose.
+In liver and muscle, insulin increases glycogen synthesis.
+In muscle and adipose, insulin increases glucose uptake by increasing the number of glucose transporters (GLUT-4; see p.
+97) in the cell membrane.
+Thus, the IV administration of insulin causes an immediate decrease in blood glucose level.
+In the liver, insulin decreases the production of glucose through the inhibition of glycogenolysis and gluconeogenesis.
+[Note: The effects of insulin are due not just to changes in enzyme activity but also in enzyme amount insofar as insulin alters gene transcription.] 2.
+Effects on lipid metabolism: A rise in insulin rapidly causes a significant reduction in the release of FA from adipose tissue by inhibiting the activity of hormone-sensitive lipase, a key enzyme of TAG degradation in adipocytes.
+Insulin acts by promoting the dephosphorylation and, hence, inactivation of the enzyme (see p.
+190).
+Insulin also increases the transport and metabolism of glucose into adipocytes, providing the glycerol 3-phosphate substrate for TAG synthesis (see p.
+188).
+Expression of the gene for lipoprotein lipase, which degrades TAG in circulating chylomicrons and very-low-density lipoproteins ([VLDL] see p.
+229), is increased by insulin in adipose, thereby providing FA for esterification to the glycerol.
+[Note: Insulin also promotes the conversion of glucose to TAG in the liver.
+The TAG are secreted in VLDL.] 3.
+Effects on protein synthesis: In most tissues, insulin stimulates both the entry of amino acids into cells and protein synthesis (translation).
+[Note: Insulin stimulates protein synthesis through covalent activation of factors required for translation initiation.]
+
+E.
+Mechanism
+
+Insulin binds to specific, high-affinity receptors in the cell membrane of most tissues, including liver, muscle, and adipose.
+This is the first step in a cascade of reactions ultimately leading to a diverse array of biologic actions (Fig.
+23.7).
+1.
+Insulin receptor: The insulin receptor is synthesized as a single polypeptide that is glycosylated and cleaved into α and β subunits, which are then assembled into a tetramer linked by disulfide bonds (see Fig.
+23.7).
+The extracellular α subunits contain the insulin-binding site.
+The cytosolic domain of the β subunit is a tyrosine kinase, which is activated by insulin.
+As a result, the insulin receptor is classified as a tyrosine kinase receptor.
+2.
+Signal transduction: The binding of insulin to the α subunits of the insulin receptor induces conformational changes that are transmitted to the β subunits.
+This promotes a rapid autophosphorylation of specific tyrosine residues on each β subunit (see Fig.
+23.7).
+Autophosphorylation initiates a cascade of cell-signaling responses, including phosphorylation of a family of proteins called insulin receptor substrates (IRS).
+At least four IRS have been identified that show similar structures but different tissue distributions.
+Phosphorylated IRS proteins interact with other signaling molecules through specific domains (known as SH2), activating a number of pathways that affect gene expression, cell metabolism, and growth.
+The actions of insulin are terminated by dephosphorylation of the receptor.
+3.
+Membrane effects: Glucose transport in some tissues, such as muscle and adipose, increases in the presence of insulin (Fig.
+23.8).
+Insulin promotes movement of insulin-sensitive glucose transporters (GLUT-4) from a pool located in intracellular vesicles to the cell membrane.
+[Note: Movement is the result of a signaling cascade in which an IRS binds to and activates a kinase (phosphoinositide 3-kinase), leading to phosphorylation of the membrane phospholipid phosphatidylinositol 4,5bisphosphate (PIP2) to the 3,4,5-trisphosphate form (PIP3) that binds to and activates phosphoinositide-dependent kinase 1.
+This kinase, in turn, activates Akt (or protein kinase B), resulting in GLUT-4 movement.] In contrast, other tissues have insulin-insensitive systems for glucose transport (Fig.
+23.9).
+For example, hepatocytes, erythrocytes, and cells of the nervous system, intestinal mucosa, renal tubules, and cornea do not require insulin for glucose uptake.
+4.
+Receptor regulation: Binding of insulin is followed by internalization of the hormone–receptor complex.
+Once inside the cell, insulin is degraded in the lysosomes.
+The receptors may be degraded, but most are recycled to the cell surface.
+[Note: Elevated levels of insulin promote the degradation of receptors, thereby decreasing the number of surface receptors.
+This is one type of downregulation.] 5.
+Time course: The binding of insulin provokes a wide range of actions.
+The most immediate response is an increase in glucose transport into adipocytes and skeletal and cardiac muscle cells that occurs within seconds of insulin binding to its membrane receptor.
+Insulin-induced changes in enzymic activity in many cell types occur over minutes to hours and reflect changes in the phosphorylation states of existing proteins.
+Insulin-induced increase in the amount of many enzymes, such as glucokinase, liver pyruvate kinase, acetyl coenzyme A (CoA) carboxylase (ACC), and fatty acid synthase, requires hours to days.
+These changes reflect an increase in gene expression through increased transcription (mediated by sterol regulatory element–binding protein-1c; see p.
+184) and translation.
+III.
+GLUCAGON
+
+Glucagon is a peptide hormone secreted by the α cells of the pancreatic islets of Langerhans.
+Glucagon, along with epinephrine, norepinephrine, cortisol, and growth hormone (the counterregulatory hormones), opposes many of the actions of insulin (Fig.
+23.10).
+[Note: Unlike insulin, the amino acid sequence of glucagon is the same in all mammalian species examined to date.] Glucagon is synthesized as a large precursor molecule (preproglucagon) that is converted to glucagon through a series of selective proteolytic cleavages, similar to those described for insulin biosynthesis (see Fig.
+23.3).
+In contrast to insulin, preproglucagon is processed to different products in different tissues, for example, GLP-1 in intestinal L cells.
+Like insulin, glucagon has a short half-life.
+A.
+Increased secretion
+
+The α cell is responsive to a variety of stimuli that signal actual or potential hypoglycemia (Fig.
+23.11).
+The glucagon effectively prevents the hypoglycemia that would otherwise occur as a result of the increased insulin secretion that also occurs after a protein meal.
+3.
+Catecholamines: Elevated levels of circulating epinephrine (from the adrenal medulla), norepinephrine (from sympathetic innervation of the pancreas), or both stimulate the release of glucagon.
+Thus, during periods of physiologic stress, the elevated catecholamine levels can override the effect on the α cell of circulating substrates.
+In contrast, insulin levels are depressed.
+B.
+Decreased secretion
+
+Glucagon secretion is significantly decreased by elevated blood glucose and by insulin.
+Both substances are increased following ingestion of glucose or a carbohydrate-rich meal (see Fig.
+23.5).
+The regulation of glucagon secretion is summarized in Figure 23.11.
+C.
+[Note: Glucagon, like insulin, affects gene transcription.
+For example, glucagon induces expression of phosphoenolpyruvate carboxykinase (see p.
+122).]
+
+IV.
+The most important hormone changes in combating hypoglycemia are increased secretion of glucagon and the catecholamines, combined with decreased insulin secretion.
+A.
+Symptoms
+
+The symptoms of hypoglycemia can be divided into two categories.
+Glucoregulatory systems
+
+Humans have two overlapping glucose-regulating systems that are activated by hypoglycemia: 1) the pancreatic α cells, which release glucagon, and 2) receptors in the hypothalamus, which respond to abnormally low concentrations of blood glucose.
+239).] Glucagon, the catecholamines, cortisol, and growth hormone are sometimes called the counterregulatory hormones because each opposes the action of insulin on glucose use.
+1.
+It inhibits insulin secretion, thereby preventing GLUT-4–mediated uptake of glucose by muscle and adipose tissues.
+Epinephrine assumes a critical role in hypoglycemia when glucagon secretion is deficient, for example, in the late stages of type 1 diabetes mellitus (see p.
+340).
+The prevention or correction of hypoglycemia fails when the secretion of both glucagon and epinephrine is deficient.
+2.
+Types
+
+Hypoglycemia may be divided into four types: 1) insulin induced, 2) postprandial (sometimes called reactive hypoglycemia), 3) fasting hypoglycemia, and 4) alcohol related.
+1.
+Insulin-induced hypoglycemia: Hypoglycemia occurs frequently in patients with diabetes who are receiving insulin treatment, particularly those striving to achieve tight control of blood glucose levels.
+Mild hypoglycemia in fully conscious patients is treated by oral administration of carbohydrate.
+It is caused by an exaggerated insulin release following a meal, prompting transient hypoglycemia with mild adrenergic symptoms.
+Alternately, fasting hypoglycemia may be the result of an increased rate of glucose use by the peripheral tissues because of overproduction of insulin by rare pancreatic tumors.
+If left untreated, a patient with fasting hypoglycemia may lose consciousness and experience convulsions and coma.
+[Note: Certain inborn errors of metabolism, for example, defects in FA oxidation, result in fasting hypoglycemia.] 4.
+Because alcohol consumption can also increase the risk for hypoglycemia in patients using insulin, those in an intensive insulin treatment protocol (see p.
+340) are counseled about the increased risk of hypoglycemia that generally occurs many hours after alcohol ingestion.
+B.
+CHAPTER SUMMARY
+
+The integration of energy metabolism is controlled primarily by insulin and the opposing actions of glucagon and the catecholamines, particularly epinephrine (Fig.
+23.16).
+Insulin is a peptide hormone produced by the β cells of the islets of Langerhans of the pancreas.
+It consists of disulfide-linked A and B chains.
+A rise in blood glucose is the most important signal for insulin secretion.
+The catecholamines, secreted in response to stress, trauma, or extreme exercise, inhibit insulin secretion.
+Insulin increases glucose uptake (by glucose transporters (GLUT-4) in muscle and adipose tissue) and the synthesis of glycogen, protein, and triacylglycerol: It is an anabolic hormone.
+These actions are mediated by binding to its membrane tyrosine kinase receptor.
+Binding initiates a cascade of cell-signaling responses, including phosphorylation of a family of proteins called insulin receptor substrate proteins.
+Glucagon is a monomeric peptide hormone produced by the α cells of the pancreatic islets (both insulin and glucagon synthesis involve formation of inactive precursors that are cleaved to form the active hormones).
+Glucagon, along with epinephrine, norepinephrine, cortisol, and growth hormone (the counterregulatory hormones), opposes many of the actions of insulin.
+Its secretion is inhibited by elevated blood glucose and by insulin.
+Glucagon binds to high-affinity G protein–coupled receptors on the cell membrane of hepatocytes.
+Binding results in the activation of adenylyl cyclase, which produces the second messenger cyclic adenosine monophosphate (cAMP).
+Subsequent activation of cAMPdependent protein kinase A results in the phosphorylation-mediated activation or inhibition of key regulatory enzymes involved in carbohydrate and lipid metabolism.
+Both insulin and glucagon affect gene transcription.
+Insulin-induced, postprandial, and fasting hypoglycemia result in release of glucagon and epinephrine.
+The rise in nicotinamide adenine dinucleotide (NADH) that accompanies ethanol metabolism inhibits gluconeogenesis, leading to hypoglycemia in individuals with depleted stores.
+Alcohol consumption also increases the risk for hypoglycemia in patients using insulin.
+Which of the following statements is true for insulin but not for glucagon?
+A.
+It is a peptide hormone secreted by pancreatic cells.
+B.
+Secretion of insulin by pancreatic β cells is inhibited by the catecholamines, whereas glucagon secretion by the α cells is stimulated by them.
+All of the other statements are true for both insulin and glucagon.
+3.2.
+In which one of the following tissues is glucose transport into the cell insulin dependent?
+A.
+Adipose
+
+B.
+The glucose transporter (GLUT-4) in adipose (and muscle) tissue is dependent on insulin.
+Insulin results in movement of GLUT-4 from intracellular vesicles to the cell membrane.
+The other tissues in the list contain GLUT that are independent of insulin because they are always located on the cell membrane.
+3.3.
+A patient is diagnosed with an insulinoma, a rare neuroendocrine tumor, the cells of which are derived primarily from pancreatic β cells.
+Which of the following would logically be characteristic of an insulinoma?
+A.
+Decreased body weight
+
+B.
+Decreased insulin in the blood
+
+Correct answer = C.
+Insulinomas are characterized by constant production of insulin (and, therefore, of C-peptide) by the tumor cells.
+The increase in insulin drives glucose uptake by tissues such as muscle and adipose that have insulin-dependent glucose transporters, resulting in hypoglycemia.
+However, the hypoglycemia is insufficient to suppress insulin production and secretion.
+Insulinomas, then, are characterized by increased blood insulin and decreased blood glucose.
+Insulin, as an anabolic hormone, results in weight gain.
+3.5.
+In a patient with an even rarer glucagon-secreting tumor derived from the α cells of the pancreas, how would the presentation be expected to differ relative to the patient in Question 23.4?
+A glucagon-secreting tumor of the pancreas (glucagonoma) would result in hyperglycemia, not hypoglycemia.
+The constant production of glucagon would result in constant gluconeogenesis, using amino acids from proteolysis as substrates.
+This results in loss of body weight.
+The Feed–Fast Cycle 24
+
+The absorptive (well-fed) state is the 2-to 4-hour period after ingestion of a normal meal.
+Islet tissue of the pancreas responds to the elevated level of glucose with increased secretion of insulin and decreased secretion of glucagon.
+The elevated insulin/glucagon ratio and the ready availability of circulating substrates make the absorptive state an anabolic period characterized by increased synthesis of TAG and glycogen to replenish fuel stores as well as increased synthesis of protein.
+For example, in the well-fed state, elevated insulin levels result in an increase in the synthesis of key enzymes, such as acetyl coenzyme A (CoA) carboxylase (ACC) and fatty acid synthase (see p.
+313), involved in anabolic metabolism.
+In the fasted state, glucagon induces expression of phosphoenolpyruvate carboxykinase (PEPCK) of gluconeogenesis (see p.
+314).
+LIVER: NUTRIENT DISTRIBUTION CENTER
+
+The liver is uniquely situated to process and distribute dietary nutrients because the venous drainage of the gut and pancreas passes through the hepatic portal vein before entry into the general circulation.
+Thus, after a meal, the liver is bathed in blood containing absorbed nutrients and elevated levels of insulin secreted by the pancreas.
+Their insulin-independent glucose transporter (GLUT 2) has a low affinity (high Km [Michaelis constant]) for glucose and, therefore, takes up glucose only when blood glucose is high (see p.
+98).
+The conversion of glucose to pyruvate is stimulated by the elevated insulin/glucagon ratio that results in increased amounts of the regulated enzymes of glycolysis: glucokinase, PFK-1, and pyruvate kinase ([PK] see p.
+105).
+Additionally, PFK-1 is allosterically activated by fructose 2,6bisphosphate generated by the active (dephosphorylated) kinase domain of bifunctional PFK-2.
+PK is dephosphorylated and active.
+Pyruvate dehydrogenase (PDH), which converts pyruvate to acetyl CoA, is active (dephosphorylated) because pyruvate inhibits
+
+PDH kinase (see Fig.
+24.3, ).
+The acetyl CoA either is used as a substrate for fatty acid (FA) synthesis or is oxidized for energy in the tricarboxylic acid (TCA) cycle.
+(See Fig.
+24.4 for the central role of glucose 6-phosphate.) 5.
+[Note: The acetyl CoA is being used for FA synthesis.] The high insulin/glucagon ratio also favors inactivation of other gluconeogenic enzymes such as fructose 1,6-bisphosphatase (see Fig.
+8.17, p.
+100).
+Glycogenolysis is inhibited by dephosphorylation of glycogen phosphorylase and phosphorylase kinase.
+Citrate is cleaved by ATP citrate lyase (induced by insulin), producing the acetyl CoA substrate of ACC plus OAA.
+b.
+Additional source of NADPH: The OAA is reduced to malate, which is oxidatively decarboxylated to pyruvate by malic enzyme as NADPH is formed (see Fig.
+16.11 on p.
+187).
+2.
+Increased glucose transport: Circulating insulin levels are elevated in the absorptive state, resulting in an influx of glucose into adipocytes via insulin-sensitive GLUT-4 recruited to the cell surface from intracellular vesicles (Fig.
+24.6, ).
+The glucose is phosphorylated by hexokinase.
+2.
+Increased glycolysis: The increased intracellular availability of glucose results in an enhanced rate of glycolysis (see Fig.
+24.6, ).
+In adipose tissue, glycolysis serves a synthetic function by supplying glycerol 3phosphate for TAG synthesis (see p.
+188).
+[Note: Adipose tissue lacks glycerol kinase.] 3.
+Increased pentose phosphate pathway activity: Adipose tissue can metabolize glucose by means of the pentose phosphate pathway, thereby producing NADPH, which is essential for FA synthesis (see p.
+186 and Fig.
+24.6, ).
+However, in humans, de novo synthesis is not a major source of FA in adipose tissue, except when refeeding a previously fasted individual (see Fig.
+24.6, ).
+B.
+In adipose tissue, LPL is upregulated by insulin.
+Thus, in the fed state, elevated levels of glucose and insulin favor storage of TAG (see Fig.
+24.6, ), all the carbons of which are supplied by glucose.
+[Note: Elevated insulin favors the dephosphorylated (inactive) form of HSL (see p.
+189), thereby inhibiting lipolysis in the well-fed state.]
+
+V.
+Increased glucose transport: The transient increase in plasma glucose and insulin after a carbohydrate-rich meal leads to an increase in glucose transport into muscle cells (myocytes) by GLUT-4 (see p.
+97 and Fig.
+Increased glycogenesis: The increased insulin/glucagon ratio and the availability of glucose 6-phosphate favor glycogen synthesis, particularly if glycogen stores have been depleted as a result of exercise (see p.
+126 and Fig.
+24.7, ).
+B.
+Fat metabolism
+
+FA are released from chylomicrons and VLDL by the action of LPL (see pp.
+228 and 231).
+In the fed state, the brain exclusively uses glucose as a fuel (GLUT-1 of the BBB is insulin independent), completely oxidizing ~140 g/day to carbon dioxide and water.
+In the absence of food, plasma levels of glucose, amino acids, and TAG fall, triggering a decline in insulin secretion and an increase in glucagon, epinephrine, and cortisol secretion.
+The decreased insulin/counterregulatory hormone ratio and the decreased availability of circulating substrates make the postabsorptive period of nutrient deprivation a catabolic period characterized by degradation of TAG, glycogen, and protein.
+Several hours later, blood glucose levels have declined sufficiently to cause increased secretion of glucagon and decreased secretion of insulin.
+The increased glucagon/insulin ratio causes a rapid mobilization of liver glycogen stores (which contain ~80 g of glycogen in the fed state) because of PKA-mediated phosphorylation (and activation) of glycogen phosphorylase kinase that phosphorylates (and activates) glycogen phosphorylase (see p.
+132).
+Glucose transport by insulin-sensitive GLUT-4 into the adipocyte and its subsequent metabolism are decreased because of low levels of circulating insulin.
+This results in decreased TAG synthesis.
+B.
+Fat metabolism 1.
+Increased fat degradation: The PKA-mediated phosphorylation and activation of HSL (see p.
+189) and subsequent hydrolysis of stored fat (TAG) are enhanced by the elevated catecholamines norepinephrine and epinephrine.
+97) and subsequent glucose metabolism are decreased because circulating insulin levels are low.
+Because muscle does not have glucagon receptors, muscle proteolysis is initiated by a fall in insulin and sustained by a rise in glucocorticoids.
+The pancreas responds to the elevated levels of glucose with an increased secretion of insulin and a decreased secretion of glucagon.
+The elevated insulin/glucagon ratio and the ready availability of circulating substrates make the absorptive state an anabolic period during which virtually all tissues use glucose as a fuel.
+In fasting, plasma levels of glucose, amino acids, and TAG fall, triggering a decline in insulin secretion and an increase in glucagon and epinephrine secretion.
+The decreased insulin/counterregulatory hormone ratio and the decreased availability of circulating substrates make the fasting state a catabolic period.
+Insulin stimulates the uptake of glucose.
+C.
+Most enzymes that are regulated by covalent modification are in the phosphorylated state.
+D.
+The oxidation of acetyl coenzyme A is increased.
+E.
+The synthesis of glucokinase is repressed.
+Correct answer = A.
+The increased insulin and decreased glucagon levels characteristic of the absorptive state promote the synthesis of fructose 2,6bisphosphate, which allosterically activates phosphofructokinase-1 of glycolysis.
+Most covalently modified enzymes are in the dephosphorylated state and are active.
+Acetyl coenzyme A is not oxidized in the well-fed state because it is being used in fatty acid synthesis.
+Uptake of glucose (by glucose transporter-2) into the liver is insulin independent.
+Synthesis of glucokinase is induced by insulin in the well-fed state.
+4.3.
+Which one of the following enzymes is phosphorylated and active in an individual who has been fasting for 12 hours?
+A.
+Arginase
+
+B.
+Carnitine palmitoyltransferase-I
+
+C.
+Fatty acid synthase
+
+D.
+Glycogen synthase
+
+E.
+OVERVIEW
+
+Diabetes mellitus (diabetes) is not one disease but rather is a heterogeneous group of multifactorial, primarily polygenic syndromes characterized by an elevated fasting blood glucose (FBG) caused by a relative or absolute deficiency in insulin.
+Over 29 million people in the United States (~9% of the population) have diabetes.
+25.1), type 1 ([T1D] formerly called insulin-dependent diabetes mellitus) and type 2 ([T2D] formerly called non– insulin-dependent diabetes mellitus).
+The incidence and prevalence of T2D is increasing because of the aging of the U.S.
+population and the increasing prevalence of obesity and sedentary lifestyles (see p.
+349).
+The increase in children with T2D is particularly disturbing.
+II.
+TYPE 1
+
+T1D constitutes <10% of the ~21 million known cases of diabetes in the United States.
+The disease is characterized by an absolute deficiency of insulin caused by an autoimmune attack on the islet β cells of the pancreas.
+At this point, the pancreas fails to respond adequately to ingestion of glucose, and insulin therapy is required to restore metabolic control and prevent life-threatening ketoacidosis.
+Metabolic changes
+
+The metabolic abnormalities of T1D result from a deficiency of insulin that profoundly affects metabolism in three tissues: liver, skeletal muscle, and white adipose (Fig.
+25.3).
+1.
+Hyperglycemia is caused by increased hepatic production of glucose via gluconeogenesis, combined with diminished peripheral utilization (muscle and adipose tissue have the insulin-regulated glucose transporter GLUT-4; see p.
+97).
+DKA is treated by replacing fluid and electrolytes and administering short-acting insulin to gradually correct hyperglycemia without precipitating hypoglycemia.
+2.
+228) is low in diabetes (synthesis of the enzyme is decreased when insulin levels are low), the plasma chylomicron and VLDL levels are elevated, resulting in hypertriacylglycerolemia (see Fig.
+25.3).
+C.
+Treatment
+
+Individuals with T1D must rely on exogenous insulin delivered subcutaneously (subq) either by periodic injection or by continuous pump-assisted infusion to control the hyperglycemia and ketonemia.
+Two types of therapeutic injection regimens are currently used, standard and intensive.
+Standard versus intensive treatment: Standard treatment is typically two to three daily injections of recombinant human insulin.
+Thus, HbA1c provides a measure of how well treatment has normalized blood glucose over that time in a patient with diabetes.] In contrast to standard therapy, intensive treatment seeks to more closely normalize blood glucose through more frequent monitoring and subsequent injections of insulin, typically ≥4 times a day.
+However, appropriate dosage of insulin is difficult to achieve.
+Hypoglycemia caused by excess insulin is the most common complication of insulin therapy, occurring in >90% of patients.
+Because exercise promotes glucose uptake into muscle and decreases the need for exogenous insulin, patients are advised to check blood glucose levels before or after intensive exercise to prevent or abort hypoglycemia.
+3.
+Patients with T2D have a combination of insulin resistance and dysfunctional β cells (Fig.
+25.6) but do not require insulin to sustain life.
+However, in >90% of these patients, insulin eventually will be required to control hyperglycemia and keep HbA1c <7%.
+The metabolic alterations observed in T2D are milder than those described for type 1, in part because insulin secretion in T2D, although inadequate, does restrain ketogenesis and blunts the development of DKA.
+[Note: Insulin suppresses the release of glucagon (see p.
+314).] Diagnosis is based on the presence of hyperglycemia as described above.
+[Note: An acute complication of T2D in the elderly is a hyperosmolar hyperglycemic state characterized by severe hyperglycemia and dehydration and altered mental status.]
+
+T2D is characterized by hyperglycemia, insulin resistance, impaired insulin secretion, and, ultimately, β-cell failure.
+The eventual need for insulin therapy has eliminated the designation of T2D as non–insulin-dependent diabetes.
+A.
+Insulin resistance
+
+Insulin resistance is the decreased ability of target tissues, such as the liver, white adipose, and skeletal muscle, to respond properly to normal (or elevated) circulating concentrations of insulin.
+For example, insulin resistance is characterized by increased hepatic glucose production, decreased glucose uptake by muscle and adipose tissue, and increased adipose lipolysis with production of free fatty acids (FFA).
+1.
+Insulin resistance and obesity: Although obesity is the most common cause of insulin resistance and increases the risk of T2D, most people with obesity and insulin resistance do not develop diabetes.
+In the absence of a defect in β-cell function, obese individuals can compensate for insulin resistance with elevated levels of insulin.
+For example, Figure 25.7A shows that insulin secretion is two to three times higher in obese subjects than it is in lean individuals.
+This higher insulin concentration compensates for the diminished effect of the hormone (as a result of insulin resistance) and produces blood glucose levels similar to those observed in lean individuals (Fig.
+25.7B).
+2.
+Insulin resistance and type 2 diabetes: Insulin resistance alone will not lead to T2D.
+Rather, T2D develops in insulin-resistant individuals who also show impaired β-cell function.
+Insulin resistance and subsequent risk for the development of T2D is commonly observed in individuals who are obese, physically inactive, or elderly and in the 3%–5% of pregnant women who develop gestational diabetes.
+These patients are unable to sufficiently compensate for insulin resistance with increased insulin release.
+Figure 25.8 shows the time course for the development of hyperglycemia and the loss of β-cell function.
+3.
+Causes of insulin resistance: Insulin resistance increases with weight gain and decreases with weight loss, and excess adipose tissue (particularly in the abdomen) is key in the development of insulin resistance.
+Adipose is not simply an energy storage tissue, but also a secretory tissue.
+With obesity, there are changes in adipose secretions that result in insulin resistance (Fig.
+25.9).
+These include secretion of proinflammatory cytokines such as interleukin 6 and tumor necrosis factor-α by activated macrophages (inflammation is associated with insulin resistance); increased synthesis of leptin, a protein with proinflammatory effects (see p.
+353 for additional effects of leptin); and decreased secretion of adiponectin (see p.
+350), a protein with anti-inflammatory effects.
+The net result is chronic, low-grade inflammation.
+One effect of insulin resistance is increased lipolysis and production of FFA (see Fig.
+25.9).
+In the long term, FFA impair insulin signaling.
+[Note: Adiponectin increases FA β-oxidation (see p.
+349).
+Consequently, a decrease in this adipocyte protein contributes to FFA availability.]
+
+B.
+Dysfunctional β cells
+
+In T2D, the pancreas initially retains β-cell capacity, resulting in insulin levels that vary from above normal to below normal.
+However, with time, the β cell becomes increasingly dysfunctional and fails to secrete enough insulin to correct the prevailing hyperglycemia.
+For example, insulin levels are high in typical, obese, T2D patients but not as high as in similarly obese individuals who do not have diabetes.
+Thus, the natural progression of the disease results in a declining ability to control hyperglycemia with endogenous secretion of insulin (Fig.
+25.10).
+Deterioration of β-cell function may be accelerated by the toxic effects of sustained hyperglycemia and elevated FFA and a proinflammatory environment.
+C.
+Metabolic changes
+
+The abnormalities of glucose and TAG metabolism in T2D are the result of insulin resistance expressed primarily in liver, skeletal muscle, and white adipose tissue (Fig.
+25.11).
+1.
+Ketonemia is usually minimal or absent in patients with T2D because the presence of insulin, even in the presence of insulin resistance, restrains hepatic ketogenesis.
+2.
+Oral hypoglycemic agents, such as metformin (decreases hepatic gluconeogenesis), sulfonylureas (increase insulin secretion; see p.
+310), thiazolidinediones (decrease FFA levels and increase peripheral insulin sensitivity), α-glucosidase inhibitors (decrease absorption of dietary carbohydrate), and SGLT inhibitors (decrease renal reabsorption of glucose), or subq insulin therapy may be required to achieve satisfactory plasma glucose levels.
+[Note: Bariatric surgery in morbidly obese individuals with T2D has been shown to result in disease remission in most patients.
+Remission may not be permanent.]
+
+IV.
+CHRONIC EFFECTS AND PREVENTION
+
+As noted previously, available therapies moderate the hyperglycemia of diabetes but fail to completely normalize metabolism.
+Intensive insulin treatment (see p.
+340) delays the onset and slows the progression of some long-term complications.
+In cells in which glucose uptake is not dependent on insulin, elevated blood glucose leads to increased intracellular glucose and its metabolites.
+For example, increased intracellular sorbitol contributes to cataract formation (see p.
+140) in diabetes.
+Additionally, hyperglycemia promotes glycation of cellular proteins in a reaction analogous to the formation of HbA1c.
+CHAPTER SUMMARY
+
+Diabetes mellitus is a heterogeneous group of syndromes characterized by an elevation of fasting blood glucose that is caused by a relative or absolute deficiency of insulin (Fig.
+25.14).
+The disease is characterized by an absolute deficiency of insulin caused by an autoimmune attack on the pancreatic β cells.
+This destruction requires an environmental stimulus (such as a viral infection) and a genetic determinant that causes the β cell to be mistakenly identified as “nonself.” The metabolic abnormalities of T1D include hyperglycemia, diabetic ketoacidosis (DKA), and hypertriacylglycerolemia that result from a deficiency of insulin.
+Those with T1D must rely on exogenous insulin delivered subcutaneously to control hyperglycemia and ketoacidosis.
+T2D has a strong genetic component.
+It results from a combination of insulin resistance and dysfunctional β cells.
+Insulin resistance is the decreased ability of target tissues, such as liver, white adipose, and skeletal muscle, to respond properly to normal (or elevated) circulating concentrations of insulin.
+Obesity is the most common cause of insulin resistance.
+However, most people with obesity and insulin resistance do not develop diabetes.
+In the absence of a defect in β-cell function, obese individuals without diabetes can compensate for insulin resistance with elevated levels of insulin.
+Insulin resistance alone will not lead to T2D.
+Rather, T2D develops in insulin-resistant individuals who also show impaired β-cell function.
+The acute metabolic alterations observed in T2D are milder than those described for the insulin-dependent form of the disease, in part because insulin secretion in T2D, although inadequate, does restrain ketogenesis and blunts the development of DKA.
+Available treatments for diabetes moderate the hyperglycemia but fail to completely normalize metabolism.
+Relative or absolute lack of insulin in humans would result in which one of the following reactions in the liver?
+A.
+Low insulin levels favor the liver producing ketone bodies, using acetyl coenzyme A generated by β-oxidation of the fatty acids provided by hormone-sensitive lipase (HSL) in adipose tissue (not liver).
+Low insulin also causes activation of HSL, decreased glycogen synthesis, and increased gluconeogenesis and glycogenolysis.
+5.3.
+Which one of the following is characteristic of untreated diabetes regardless of the type?
+A.
+Hyperglycemia
+
+B.
+Ketoacidosis
+
+C.
+Low levels of hemoglobin A1c
+
+D.
+Normal levels of C-peptide
+
+E.
+Obesity
+
+F.
+Simple inheritance pattern
+
+Correct answer = A.
+Elevated blood glucose occurs in type 1 diabetes (T1D) as a result of a lack of insulin.
+In type 2 diabetes (T2D), hyperglycemia is due to a defect in β-cell function and insulin resistance.
+The hyperglycemia results in elevated hemoglobin A1c levels.
+Ketoacidosis is rare in T2D, whereas obesity is rare in T1D.
+C (connecting)-peptide is a measure of insulin synthesis.
+It would be virtually absent in T1D and initially increased then decreased in T2D.
+Both forms of the disease show complex genetics.
+5.4.
+An obese individual with type 2 diabetes typically:
+
+A.
+benefits from receiving insulin about 6 hours after a meal.
+B.
+has a lower plasma level of insulin than does a normal individual early in the disease process.
+D.
+shows improvement in glucose tolerance if body weight is reduced.
+E.
+shows sudden onset of symptoms.
+Correct answer = D.
+These patients have elevated insulin levels and usually do not require insulin (certainly not 6 hours after a meal) until late in the disease.
+Glucagon levels are typically normal.
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+OVERVIEW
+
+Obesity is a disorder of body weight regulatory systems characterized by an accumulation of excess body fat.
+In primitive societies, in which daily life required a high level of physical activity and food was only available intermittently, a genetic tendency favoring storage of excess calories as fat may have had a survival value.
+Today, however, the sedentary lifestyle and abundance and wide variety of palatable, inexpensive foods in industrialized societies has undoubtedly contributed to an obesity epidemic.
+[Note: FFA impair insulin signaling and are proinflammatory (see p.
+343).] 1.
+Adiponectin reduces FFA levels in the blood (by increasing FA oxidation in muscles) and has been associated with improved lipid profiles, increased insulin sensitivity resulting in better glycemic control, and reduced inflammation in patients with diabetes.
+[Note: Adiponectin levels decrease as body weight increases, whereas leptin levels increase.] 2.
+Importance of portal circulation: With obesity, there is increased release of FFA and secretion of proinflammatory cytokines, such as interleukin 6 (IL-6) and tumor necrosis factor-α (TNF-α), from adipose tissue.
+In the liver, they may lead to insulin resistance (see p.
+The amount of this ectopic fat is strongly associated with insulin resistance.
+With weight loss in an obese individual, the size of the fat cells is reduced, but the number is not usually affected.
+Thus, a normal amount of body fat is achieved by decreasing the size of the fat cell below normal.
+However, small fat cells are very efficient at reaccumulating fat, and this may drive appetite and weight regain.
+III.
+BODY WEIGHT REGULATION
+
+The body weight of most individuals tends to be relatively stable over time.
+This observation prompted the hypothesis that each individual has a biologically predetermined “set point” for body weight.
+The body attempts to add to adipose stores when the body weight falls below the set point and to lose adipose from stores when the body weight rises above the set point.
+Thus, the body defends the set point.
+For example, with weight loss, appetite increases and energy expenditure falls, whereas with overfeeding, appetite falls and energy expenditure may slightly increase (Fig.
+26.4).
+However, a strict set point model explains neither why some individuals fail to revert to their starting weight after a period of overeating nor the current epidemic of obesity.
+A.
+Genetic contributions
+
+It is now evident that genetic mechanisms play a major role in determining body weight.
+1.
+Biologic origin: The importance of genetics as a determinant of obesity is indicated by the observation that children who are adopted usually show a body weight that correlates with their biologic rather than adoptive parents.
+Furthermore, identical twins have very similar BMI (Fig.
+Insulin: Obese individuals are also hyperinsulinemic.
+Like leptin, insulin acts on hypothalamic neurons to dampen appetite.
+(See Chapter 23 for the effects of insulin on metabolism.) [Note: Obesity is associated with insulin resistance (see p.
+342).]
+
+B.
+Short-term signals
+
+Short-term signals from the gastrointestinal (GI) tract control hunger and satiety, which affect the size and number of meals over a time course of minutes to hours.
+METABOLIC EFFECTS
+
+The primary metabolic effects of obesity include dyslipidemias, glucose intolerance, and insulin resistance expressed primarily in the liver, skeletal muscle, and adipose tissue.
+These metabolic abnormalities reflect molecular signals originating from the increased mass of adipocytes (see Fig.
+25.9, p.
+343, and Fig.
+26.7).
+[Note: About 30% of obese individuals do not show these metabolic abnormalities.]
+
+A.
+Metabolic syndrome
+
+Abdominal obesity is associated with a cluster of metabolic abnormalities (hyperglycemia, insulin resistance, hyperinsulinemia, dyslipidemia [low levels of high-density lipoprotein (HDL) and elevated TAG], and hypertension) that is referred to as the metabolic syndrome (Fig.
+26.8).
+It is a risk factor for CVD and T2D.
+The low-grade, chronic, systemic inflammation seen with obesity contributes to the pathogenesis of insulin resistance and T2D and likely plays a role in metabolic syndrome.
+In obesity, adipocytes release proinflammatory mediators such as IL-6 and TNF-α.
+Additionally, levels of adiponectin, which normally dampens inflammation and sensitizes tissues to insulin, are low.
+B.
+Excess fat located in the abdomen (upper body, apple shape), as reflected in waist size, is associated with greater risk for hypertension, insulin resistance, diabetes, dyslipidemia, and coronary heart disease as compared to fat located in the hips and thighs (lower body, pear shape).
+A person’s weight is determined by genetic and environmental factors.
+[Note: Elevated plasma triacylglycerol (TAG) is associated with CHD, but a causative relationship has yet to be demonstrated.] Abnormal levels of plasma lipids (dyslipidemias) act in combination with smoking, obesity, sedentary lifestyle, insulin resistance, and other risk factors to increase the risk of CHD.
+2.
+Most studies have shown no significant difference between sucrose and HFCS meals in either postprandial glucose or insulin responses.
+[Note: The rise in the use of HFCS parallels the rise in obesity, but a causal relationship has not been demonstrated.] (B) leads to absorption of glucose plus fructose.
+2.
+Disaccharides: The most abundant disaccharides are sucrose (glucose + fructose), lactose (glucose + galactose), and maltose (glucose + glucose).
+Sucrose is ordinary table sugar and is abundant in molasses and maple syrup.
+Lactose is the principal sugar found in milk.
+Maltose is a product of enzymic digestion of polysaccharides.
+It is also found in significant quantities in beer and malt liquors.
+The term “sugar” refers to monosaccharides and disaccharides.
+“Added sugars” are those sugars and syrups (such as HFCS) added to foods during processing or preparation.
+3.
+Polysaccharides: Complex carbohydrates are polysaccharides (most often polymers of glucose) that do not have a sweet taste.
+Starch is an example of a complex carbohydrate that is found in abundance in plants.
+Common sources include wheat and other grains, potatoes, dried peas and beans (legumes), and vegetables.
+4.
+Fiber: Dietary fiber is defined as the nondigestible, nonstarch carbohydrates and lignin (a noncarbohydrate polymer of aromatic alcohols) present intact in plants.
+[Note: Because caloric intake from carbohydrates may be adequate, insulin levels suppress lipolysis and proteolysis.
+Kwashiorkor is, therefore, nonadapted malnutrition.] 2.
+Marasmus: Marasmus occurs when calorie deprivation is relatively greater than the reduction in protein.
+B12 is released from the R-protein by pancreatic enzymes and binds another glycoprotein, intrinsic factor (IF).
+Hyperpigmentation with hyperglycemia (“bronze diabetes”) and damage to the liver (a major storage site for Fe), pancreas, and heart may be seen.
+In HH, serum Fe and Tf saturation are elevated.
+Treatment is phlebotomy or use of Fe chelators.
+[Note: Fe overload is seen with mutations to proteins of Fe metabolism that result in inappropriately low levels of hepcidin.
+It can result in hemosiderosis (the deposition of hemosiderin, an intracellular, insoluble storage form of Fe).]
+
+C.
+Manganese
+
+Mn is important for the function of several enzymes (Fig.
+29.10).
+Whole grains, legumes (for example, beans and peas), nuts, and tea (especially green tea) are good sources of the mineral.
+Consequently, Mn deficiency in humans is rare.
+Toxicity from foods and/or supplements is also rare (UL = 11 mg/day for adults).
+D.
+Zinc
+
+Zn plays important structural and catalytic functions in the body.
+Zinc fingers are supersecondary structures (motifs, see p.
+18) in proteins (for example, transcription factors) that bind to DNA and regulate gene expression (Fig.
+29.11).
+Hundreds of enzymes require Zn for activity.
+Examples include alcohol dehydrogenase, which oxidizes ethanol to acetaldehyde (see p.
+317); carbonic anhydrase, which is important in the bicarbonate buffer system (see p.
+30); porphobilinogen synthase of heme synthesis, which is inhibited by lead (lead replaces the zinc; see p.
+279); and the nonmitochondrial isoform of superoxide dismutase (SOD), which also requires Cu (see Fig.
+29.5).
+Dietary sources of Zn include meat, fish, eggs, and dairy products.
+Phytates (phosphate storage molecules in some plant products) irreversibly bind Zn in the intestine, decreasing its absorption, and can result in a deficiency.
+[Note: Phytates may also bind Ca2+ and nonheme Fe.] Several drugs (for example, penicillamine) chelate metals, and their use may cause Zn deficiency.
+[Note: Severe deficiency is seen with a defect in the intestinal transporter for Zn that results in the malabsorption disorder acrodermatitis enteropathica.
+Cr potentiates the action of insulin by an unknown mechanism.
+It is found in fruits, vegetables, dairy products, and meat.
+F (as fluoride [F−]) is added to water in many parts of the world to reduce the incidence of dental caries (Fig.
+29.12).
+F− replaces the hydroxyl group of hydroxylapatite, forming fluoroapatite that is more resistant to the enamel-dissolving acid produced by mouth bacteria.
+IV.
+ULTRATRACE MINERALS
+
+The ultratrace minerals include iodine (I), selenium (Se), and molybdenum (Mo).
+They are required by adults in amounts <1 mg/day.
+A.
+CFTR normally functions as a chloride channel in epithelial cells, and its loss results in the production of thick, sticky secretions in the lungs and pancreas, leading to lung damage and digestive deficiencies (see p.
+174).
+The incidence of CF is highest (1 in 3,300) in those of Northern European origin.
+In >70% of individuals with CF, the ∆F508 mutation is the cause of the disease.
+= guanine; U = uracil.
+III.
+COMPONENTS REQUIRED FOR TRANSLATION
+
+A large number of components are required for the synthesis of a protein.
+These include all the amino acids that are found in the finished product, the mRNA to be translated, transfer RNA (tRNA) for each of the amino acids, functional ribosomes, energy sources, and enzymes as well as noncatalytic protein factors needed for the initiation, elongation, and termination steps of polypeptide chain synthesis.
+A.
+Some precursor proteins are cleaved in the RER or the Golgi; others are cleaved in developing secretory vesicles (for example, insulin; see Fig.
+23.4, p.
+309); and still others, such as collagen (see p.
+47), are cleaved after secretion.
+B.
+Covalent attachments
+
+Protein function can be affected by the covalent attachment of a variety of chemical groups (Fig.
+32.16).
+Examples include the following.
+1.
+Phosphorylation: Phosphorylation occurs on the hydroxyl groups of serine, threonine, or, less frequently, tyrosine residues in a protein.
+It is catalyzed by one of a family of protein kinases and may be reversed by the action of protein phosphatases.
+The phosphorylation may increase or decrease the functional activity of the protein.
+Several examples of phosphorylation reactions have been previously discussed (for example, see Chapter 11, p.
+132, for the regulation of glycogen synthesis and degradation).
+2.
+Glycosylation: Many of the proteins that are destined to become part of a membrane or to be secreted from a cell have carbohydrate chains added en bloc to the amide nitrogen of an asparagine (N-linked) or built sequentially on the hydroxyl groups of a serine, threonine, or hydroxylysine (O-linked).
+N-glycosylation occurs in the RER and Oglycosylation in the Golgi.
+(The process of producing such glycoproteins was discussed on p.
+Cell-surface receptors: These receptors include those for insulin, epinephrine, and glucagon.
+[Note: Therapeutic human insulin is made in bacteria through this technology.
+the decrease in the insulin/glucagon ratio upregulates glucose transporters in the liver and kidneys, resulting in increased uptake of blood glucose.
+RQ2.
+The rise in the insulin/glucagon ratio favors glycogenesis.
+RQ4.
+Glucose 6-phosphatase is an integral protein of the ER membrane.
+Which of the following statements about such proteins is correct?
+A.
+If glycosylated, the carbohydrate is on the portion of the protein that extends into the cytosol.
+B.
+They are synthesized on ribosomes that are free in the cytosol.
+C.
+The membrane-spanning domain consists of hydrophilic amino acids.
+D.
+The initial targeting signal is an amino terminal hydrophobic signal sequence.
+TQ1.
+What is the likely reason for JS’s twitching movements?
+TQ2.
+She also was given insulin IV.
+Genetics Gem: Autoimmune destruction of pancreatic β cells is characteristic of T1D.
+The characteristic metabolic abnormalities seen in T1D result from insensitivity to both insulin and glucagon.
+E.
+Treatment with exogenous insulin allows normalization of blood glucose (euglycemia).
+RQ2.
+DKA occurs when the rate of ketone body production is greater than the rate of utilization.
+Which of the following statements concerning ketone body metabolism is correct?
+Ketone bodies:
+
+A.
+are made in mitochondria from acetyl coenzyme A (CoA) primarily produced by the oxidation of glucose.
+B.
+Production of FA from adipose lipolysis is upregulated by insulin.
+C.
+The acetyl CoA product of FA β-oxidation favors the use of pyruvate for gluconeogenesis by activating the pyruvate dehydrogenase complex.
+D.
+The β-oxidation of FA utilizes reducing equivalents generated by gluconeogenesis.
+E.
+At admission, MW was hypoinsulinemic, and she was given insulin.
+Why did MW’s hypoinsulinemia result in hyperglycemia?
+Hint: What is the role of insulin in glucose metabolism?
+TQ2.
+Why is there glucose in MW’s urine (glucosuria)?
+How is the glucosuria related to her dehydrated state?
+TQ3.
+Why is the majority of the acetyl CoA from FA β-oxidation being used for ketogenesis rather than being oxidized in the tricarboxylic acid cycle?
+TQ4.
+Was MW in positive or negative nitrogen balance when she was brought to the hospital?
+TQ5.
+What response to the DKA is apparent in MW?
+Chronic, excessive consumption of alcohol is a leading cause of acute pancreatitis, a painful inflammatory condition that results from autodigestion of the gland by premature activation of pancreatic enzymes.
+Which of the following statements concerning the pancreas is correct?
+A.
+Autodigestion of the pancreas would be expected to result in a decrease in pancreatic proteins in the blood.
+B.
+In individuals who progress from acute to chronic pancreatitis, with the characteristic structural changes that result in decreased pancreatic function, diabetes and steatorrhea are expected findings.
+C.
+In response to secretin, the exocrine pancreas secretes protons to lower the pH in the intestinal lumen.
+D.
+Pancreatitis may also be seen in individuals with hypercholesterolemia.
+TQ1.
+A.
+What effect does the rise in cytosolic NADH seen with ethanol metabolism have on glycolysis?
+Hint: What coenzyme is required in glycolysis?
+B.
+The glucose transporters in the liver and kidneys are insulin insensitive.
+RQ2.Answer = C.
+In hypoglycemia, the insulin/glucagon ratio is low, not high.
+RQ4.Answer = D.
+Membrane proteins are initially targeted to the endoplasmic reticulum (ER) by an amino terminal hydrophobic signal sequence.
+Glycosylation is the most common posttranslational modification found in proteins.
+The glycosylated portion of membrane proteins is found on the extracellular face of the membrane.
+The membrane-spanning domain consists of ~22 hydrophobic amino acids.
+Proteins destined for secretion or for membranes, the ER lumen, Golgi, or lysosomes are synthesized on ribosomes associated with the ER.
+Case 2: Answers to Thought Questions
+
+TQ1.The twitching is the result of the adrenergic response to hypoglycemia and is mediated by the rise in epinephrine.
+The adrenergic response includes tremor and sweating.
+TQ3.Glucagon, a peptide hormone released from pancreatic α cells in hypoglycemia, binds its plasma membrane G protein–coupled receptor on hepatocytes.
+The αs subunit of the associated trimeric G protein is activated (guanosine diphosphate is replaced by guanosine triphosphate), separates from the β and γ subunits, and activates adenylyl cyclase that generates cyclic adenosine monophosphate (cAMP) from ATP.
+cAMP activates protein kinase A (PKA) that phosphorylates and activates glycogen phosphorylase kinase, which phosphorylates and activates glycogen phosphorylase.
+The phosphorylase degrades glycogen, generating glucose 1-phosphate that is converted to glucose 6-phosphate.
+With glucose 6-phosphatase deficiency, the degradative process stops here (see figure below).
+It is type 2 diabetes (T2D) that is associated with obesity and a sedentary lifestyle and is caused by insensitivity to insulin (insulin resistance).
+T1D is caused by lack of insulin as a result of the autoimmune destruction of pancreatic β cells.
+Even individuals on a program of tight glycemic control do not achieve euglycemia.
+RQ2.Correct answer = E.
+The ketone bodies 3-hydroxybutyrate and acetoacetate are organic acids, and their ionization contributes to the proton load of the body.
+Lipolysis occurs when the insulin/counterregulatory hormone ratio decreases.
+Acetyl CoA, the product of FA β-oxidation, inhibits the pyruvate dehydrogenase (PDH) complex through activation of PDH kinase and activates pyruvate carboxylase.
+Acetyl CoA, then, pushes pyruvate to gluconeogenesis.
+β-Oxidation generates reduced nicotinamide adenine dinucleotide (NADH), the reducing equivalent required for gluconeogenesis.
+Case 3: Answers to Thought Questions
+
+TQ1.Hypoinsulinemia results in hyperglycemia because insulin is required for the uptake of blood glucose by muscle and adipose tissue.
+Their glucose transporter (GLUT-4) is insulin dependent in that insulin is required for movement of the transporter to the cell surface from intracellular storage sites.
+Insulin is also required to suppress hepatic gluconeogenesis.
+Insulin suppresses the release of glucagon from pancreatic α cells.
+The resulting rise in the insulin/glucagon ratio results in the dephosphorylation and activation of the kinase domain of bifunctional phosphofructokinase-2 (PFK-2).
+The fructose 2,6bisphosphate produced by PFK-2 activates phosphofructokinase-1 of glycolysis (see figure below).
+It also inhibits fructose 1,6-bisphosphatase (FBP-2), thereby inhibiting gluconeogenesis.
+With hypoinsulinemia, the failure to take up glucose from the blood while simultaneously sending it out into the blood results in hyperglycemia.
+[Note: The BUN value also reflects dehydration.] Muscle proteolysis and amino acid catabolism are occurring as a result of the fall in insulin.
+Lipolysis is activated in fasting as a consequence of the fall in insulin and the rise in catecholamines that result in activation of hormone-sensitive lipase.
+RQ2.Answer = E.
+The irreversible, oxidative portion of the pentose phosphate pathway provides the nicotinamide adenine dinucleotide phosphate (NADPH) that supplies the reducing equivalents needed for activity of cytochrome P450 (CYP) proteins and for the regeneration of functional (reduced) glutathione.
+It is also an important source of NADPH for reductive biosynthetic processes in the cytosol, such as FA and cholesterol synthesis.
+[Note: Malic enzyme is another source.] CYP proteins are monooxygenases (mixed-function oxidases).
+They incorporate one O atom from O2 into the substrate as the other is reduced to water.
+It is the CYP proteins of the smooth endoplasmic reticular membrane that are involved in detoxification reactions.
+The exocrine pancreas secretes enzymes required for the digestion of dietary carbohydrate, protein, and fat.
+The endocrine pancreas secretes the peptide hormones insulin and glucagon.
+Damage that affects the functions of the pancreas would lead to diabetes (decreased insulin) and steatorrhea (fatty stool), with the latter the consequence of maldigestion of dietary fat.
+As was seen with the rise of troponins in a myocardial infarction and transaminases in liver damage, loss of cellular integrity (as would be seen in autodigestion of the pancreas) results in proteins that normally are intracellular being found in higher-than-normal concentrations in the blood.
+Secretin causes the pancreas to release bicarbonate to raise the pH of the chyme coming to the intestine from the stomach.
+Pancreatic enzymes work best at neutral or slightly alkaline pH.
+Pancreatitis is seen in individuals with hypertriglyceridemia as a result of a deficiency in lipoprotein lipase or its coenzyme, apolipoprotein C-II.
+Case 4: Answers to Thought Questions
+
+TQ1.A.
+The rise in cytosolic NADH seen with ethanol metabolism inhibits glycolysis.
+The glyceraldehyde 3-phosphate dehydrogenase step requires NAD+, which gets reduced as glyceraldehyde 3-phosphate gets oxidized.
+With the rise in NADH, glyceraldehyde 3-phosphate accumulates.
+B.
+Glyceraldehyde 3-phosphate from glycolysis is converted to glycerol 3phosphate, the initial acceptor of FA in triacylglycerol (TAG) synthesis (see figure at right).
+FA are available because of increased synthesis (from acetyl CoA, which is increased as a result of both increased production from the acetate product of acetaldehyde oxidation and decreased use in the TCA cycle), increased availability from lipolysis in adipose tissue, and decreased degradation.
+Excessive pancreatic secretion of insulin in CF commonly results in hypoglycemia.
+C.
+Genetic testing for CF may involve the use of a set of probes for the most common mutations, a technique known as restriction fragment length polymorphism analysis.
+D.
+Some mutations result in premature degradation of the CFTR protein through tagging with ubiquinone followed by proteasome-mediated proteolysis.
+E.
+The most common mutation, ∆F508, results in the loss of a codon for phenylalanine (F) and is classified as a frameshift mutation.
+Q2.
+Insulin
+
+E.
+These actions are mediated by the binding of NE to adrenergic receptors, which are G protein–coupled receptors of the plasma membrane, and not to nuclear receptors like those of steroid hormones or membrane tyrosine kinase receptors like that of insulin.
+The result is pulmonary and gastrointestinal problems such as respiratory infection and impaired exocrine and endocrine pancreatic functions (pancreatic insufficiency).
+Impaired endocrine pancreatic function can result in diabetes with associated hyperglycemia.
+The genetic testing technique described, and one used in the diagnosis of CF, is the use of allele-specific oligonucleotides (ASO).
+Some mutations do result in increased degradation of the CF transmembrane conductance regulator (CFTR) protein, but degradation is initiated by tagging the protein with ubiquitin.
+Frameshift mutations alter the reading frame through the addition or deletion of nucleotides by a number not divisible by three.
+Because the ∆F509 mutation is caused by the loss of three nucleotides that code for phenylalanine (F) at position 509 in the CFTR protein, it is not a frameshift mutation.
+Answer = A.
+The pancreatic insufficiency seen in some patients with CF results in a decreased ability to digest food, and digestion is required for absorption.
+Dietary fats move through the intestine and are excreted in the stool (see figure at right), which is foul-smelling and bulky and may float.
+Patients are at risk for malnutrition and deficiencies in fat-soluble vitamins.
+Oral supplementation of pancreatic enzymes is the treatment.
+Case 9: Hyperammonemia with a Urea Cycle Defect
+
+Answer = B.
+Argininosuccinate lyase (ASL) cleaves argininosuccinate to arginine (Arg) and fumarate.
+The increase in argininosuccinate and citrulline and the decrease in Arg seen in RL indicate a deficiency in ASL (see figure below).
+With arginase deficiency, Arg would be increased, not decreased.
+Additionally, with arginase deficiency, the hyperammonemia would be less severe because two nitrogens are excreted.
+Deficiency of argininosuccinate synthetase (ASS) would also cause an increase in citrulline, but argininosuccinate would be low to absent.
+Deficiency of carbamoyl phosphate synthetase (CPS) I is characterized by low levels of Arg and citrulline.
+In individuals with milder (partial) deficiencies in the enzymes of the urea cycle, hyperammonemia may be triggered by physiologic stress (for example, an illness or prolonged fasting) that decreases the insulin/counterregulatory hormone ratio.

@@ -1,0 +1,897 @@
+Fat cells, skin cells, bone cells, nerve cells—they seem as dissimilar as any cells could be (Figure 1–33).
+Yet all these cell types are the descendants of a single fertilized egg cell, and all (with minor exceptions) contain identical copies of the genome of the species.
+The differences result from the way in which the cells make selective use of their genetic instructions according to the cues they get from their surroundings in the developing embryo.
+The DNA is not just a shopping list specifying the molecules that every cell must have, and the cell is not an assembly of all the items on the list.
+Rather, the cell behaves as a multipurpose machine, with sensors to receive environmental signals and with highly developed abilities to call different sets of genes into action according to the sequences of signals to which the cell has been exposed.
+The genome in each cell is big enough to accommodate the
+
+Figure 1–33 Cell types can vary enormously in size and shape.
+skinner Jl (2010) following the motions of water molecules in aqueous solutions.
+Science 328, 985–986.
+Taylor me & Drickamer K (2011) introduction to Glycobiology, 3rd ed.
+new York: oxford University press.
+Vance De & Vance Je (2008) Biochemistry of lipids, lipoproteins and membranes, 5th ed.
+amsterdam: elsevier.
+Catalysis and the Use of energy by Cells atkins pW (1994) The second law: energy, Chaos and form.
+new York: scientific american Books.
+atkins pW & De paula JD (2011) physical Chemistry for the life sciences, 2nd ed.
+oxford: oxford University press.
+Baldwin Je & Krebs h (1981) The evolution of metabolic cycles.
+Nature 291, 381–382.
+Berg hC (1983) Random Walks in Biology.
+princeton, nJ: princeton University press.
+Dill Ka & Bromberg s (2010) molecular Driving forces: statistical Thermodynamics in Biology, Chemistry, physics, and nanoscience, 2nd ed.
+new York: Garland science.
+einstein a (1956) investigations on the Theory of the Brownian movement.
+new York: Dover.
+fruton Js (1999) proteins, enzymes, Genes: The interplay of Chemistry and Biology.
+new haven, CT: Yale University press.
+hohmann-marriott mf & Blankenship Re (2011) evolution of photosynthesis.
+Annu.
+Rev.
+Plant Biol.
+62, 515–548.
+Karplus m & petsko Ga (1990) molecular dynamics simulations in biology.
+Nature 347, 631–639.
+Kauzmann W (1967) Thermodynamics and statistics: with applications to Gases.
+in Thermal properties of matter, Vol 2.
+new York: Wa Benjamin, inc.
+Kornberg a (1989) for the love of enzymes.
+Cambridge, ma: harvard University press.
+lipmann f (1941) metabolic generation and utilization of phosphate bond energy.
+Adv.
+Enzymol.
+1, 99–162.
+lipmann f (1971) Wanderings of a Biochemist.
+new York: Wiley.
+The first folding pattern to be discovered, called the α helix, was found in the protein α-keratin, which is abundant in skin and its derivatives—such as hair, nails, and horns.
+Examples are α-keratin, which forms the intracellular fibers that reinforce the outer layer of the skin and its appendages, and the myosin molecules responsible for muscle contraction.
+Even a small protein molecule is built from thousands of atoms linked together by precisely oriented covalent and noncovalent bonds.
+Biologists are aided in visualizing these extremely complicated structures by various graphic and computer-based three-dimensional displays.
+The student resource site that accompanies this book contains computer-generated images of selected proteins, displayed and rotated on the screen in a variety of formats.
+Scientists distinguish four levels of organization in the structure of a protein.
+The amino acid sequence is known as the primary structure.
+Stretches of polypeptide chain that form α helices and β sheets constitute the protein’s secondary structure.
+The full three-dimensional organization of a polypeptide chain is sometimes referred to as the tertiary structure, and if a particular protein molecule is formed as a complex of more than one polypeptide chain, the complete structure is designated as the quaternary structure.
+Studies of the conformation, function, and evolution of proteins have also revealed the central importance of a unit of organization distinct from these four.
+This is the protein domain, a substructure produced by any contiguous part of a polypeptide chain that can fold independently of the rest of the protein into a compact, stable structure.
+A domain usually contains between 40 and 350 amino acids, and it is the modular unit from which many larger proteins are constructed.
+The different domains of a protein are often associated with different functions.
+The elastic fibers that result enable skin and other tissues, such as arteries and lungs, to stretch and recoil without tearing.
+Intrinsically disordered regions of proteins are frequent in nature, and they have important functions in the interior of cells.
+As we have already seen, proteins often have loops of polypeptide chain that protrude from the core region of a protein domain to bind other molecules.
+Some of these loops remain largely unstructured until they bind to a target molecule, adopting a specific folded conformation only when this other molecule is bound.
+Many proteins were also known to have intrinsically disordered tails at one or the other end of a structured domain (see, for example, the histones in Figure 4–24).
+They also develop lung scarring and liver cirrhosis and show abnormalities in various epidermal structures including skin, hair follicles, and nails.
+The above observations demonstrate that controlling cell proliferation by telomere shortening poses a risk to an organism, because not all of the cells that begin losing the ends of their chromosomes will stop dividing.
+Some apparently become genetically unstable, but continue to divide, giving rise to variant cells that can lead to cancer.
+This repair defect results in an increased mutation rate that leads to serious skin lesions and an increased susceptibility to skin cancers.
+Incontinentia pigmenti is a disease of the skin, hair, nails, teeth, and eyes.
+With permission from Elsevier.)
+
+N phosphorylation unmasking by creation of destabilizing by protein kinase protein dissociation N-terminus
+
+How is such a regulated destruction of a protein controlled?
+Several general mechanisms are illustrated in Figure 6–86.
+Specific examples of each mechanism are discussed in later chapters.
+In one general class of mechanism (Figure 6–86A), the activity of a ubiquitin ligase is turned on either by E3 phosphorylation or by an allosteric transition in an E3 protein caused by its binding to a specific small or large molecule.
+For example, the anaphase-promoting complex (APC) is a multi-subunit ubiquitin ligase that is activated by a cell-cycle-timed subunit addition at mitosis.
+The activated APC then causes the degradation of mitotic cyclins and several other regulators of the metaphase–anaphase transition (see Figure 17–15A).
+Alternatively, in response either to intracellular signals or to signals from the environment, a degradation signal can be created in a protein, causing its rapid ubiquitylation and destruction by the proteasome (Figure 6–86B).
+One common way to create such a signal is to phosphorylate a specific site on a protein that unmasks a normally hidden degradation signal.
+Another way to unmask such a signal is by the regulated dissociation of a protein subunit.
+Finally, powerful degradation signals can be created by cleaving a single peptide bond, provided that this cleavage creates a new N-terminus that is recognized by a specific E3 protein as a “destabilizing” N-terminal residue.
+This E3 protein recognizes only certain amino acids at the N-terminus of a protein; thus not all protein-cleavage events will lead to degradation of the C-terminal fragment produced.
+Ruskin B, Krainer AR, Maniatis T et al.
+(1984) Excision of an intact intron as a novel lariat structure during pre-mRNA splicing in vitro.
+Cell 38, 317–331.
+Schneider C & Tollervey D (2013) Threading the barrel of the RNA exosome.
+Trends Biochem.
+Sci.
+38, 485–493.
+Semlow DR & Staley JP (2012) Staying on message: ensuring fidelity in pre-mRNA splicing.
+Trends Biochem.
+Sci.
+37, 263–273.
+From RNA to Protein
+
+Anfinsen CB (1973) Principles that govern the folding of protein chains.
+Science 181, 223–230.
+Crick FHC (1966) The genetic code: III.
+Sci.
+Am.
+215, 55–62.
+Forster F, Unverdorben P, Sledz P et al.
+(2013) Unveiling the long-held secrets of the 26S proteasome.
+Structure 21, 1551–1562.
+Hershko A, Ciechanover A & Varshavsky A (2000) The ubiquitin system.
+Nat.
+Med.
+6, 1073–1081.
+Horwich AL, Fenton WA, Chapman E et al.
+(2007) Two families of chaperonin: physiology and mechanism.
+Annu.
+Rev.
+Cell Dev.
+Biol.
+23, 115–145.
+Ling J, Reynolds N & Ibba M (2009) Aminoacyl-tRNA synthesis and translational quality control.
+Annu Rev.
+Microbiol.
+63, 61–78.
+Moore PB (2012) How should we think about the ribosome?
+Annu.
+Rev.
+Biophys.
+41, 1–19.
+Noller HF (2005) RNA structure: reading the ribosome.
+Science 309, 1508–1514.
+Popp MW & Maquat LE (2013) Organizing principles of mammalian nonsense-mediated mRNA decay.
+Annu.
+Rev.
+Genet.
+47, 139–165.
+Saibil H (2013) Chaperone machines for protein folding, unfolding and disaggregation.
+Nature 14, 630–642.
+Schmidt M & Finley D (2013) Regulation of proteasome activity in health and disease.
+Biochim.
+Biophys.
+Acta 1843, 13–25.
+Steitz TA (2008) A structural understanding of the dynamic ribosome machine.
+Nature 9, 242–253.
+Varshavsky A (2012) The ubiquitin system, an immense realm.
+Annu.
+Rev.
+Biochem.
+81, 167–176.
+Voorhees RM & Ramakrishnan V (2013) Structural basis of the translational elongation cycle.
+Annu.
+Rev.
+Biochem.
+82, 203–236.
+Wilson DN (2014) Ribosome-targeting antibiotics and mechanisms of bacterial resistance.
+Nat.
+Rev.
+Microbiol.
+12, 35–48.
+Zaher HS & Green R (2009) Fidelity at the molecular level: Lessons from protein synthesis.
+Cell 136, 746–762.
+The RNA World and the Origins of life
+
+Blain JC & Szostak JW (2014) Progress Towards Synthetic Cells.
+Annu.
+Rev.
+Biochem.
+83, 615–640.
+Cech TR (2009) Crawling out of the RNA world.
+Cell 136, 599–602.
+Kruger K, Grabowski P, Zaug P et al.
+(1982) Self-splicing RNA: Autoexcision and autocyclization of the ribosomal RNA intervening seuence of Tetrahymena.
+Cell 31, 147–157.
+Orgel L (2000) Origin of life.
+A simpler nucleic acid.
+Science 290, 1306–1307.
+Robertson MP& Joyce GF (2012) The origins of the RNA world.
+Cold Spring Harb.
+Perspect.
+Biol.
+4, a003608.
+Control of Gene expression 7
+
+An organism’s DNA encodes all of the RNA and protein molecules required to construct its cells.
+(A) the nucleus of a skin cell from an adult frog transplanted into an enucleated egg can give rise to an entire tadpole.
+recruitment of chromatin masking the activation surface for activator for repressor binding site recruitment of with the general transcription factors recruitment of TATA histone methyl transferase histone methylation proteins that bind to methylated histones
+
+Figure 7–23 Six ways in which eukaryotic repressor proteins can operate.
+(A) Activator proteins and repressor proteins compete for binding to the same regulatory DnA sequence.
+(B) Both proteins bind DnA, but the repressor prevents the activator from carrying out its functions.
+(C) the repressor blocks assembly of the general transcription factors.
+(D) the repressor recruits a chromatin remodeling complex, which returns the nucleosomal state of the promoter region to its pre-transcriptional form.
+(e) the repressor attracts a histone deacetylase to the promoter.
+As we have seen, histone acetylation can stimulate transcription initiation (see figure 7–20), and the repressor simply reverses this modification.
+(f) the repressor attracts a histone methyl transferase, which modifies certain positions on histones by attaching methyl groups; the methylated histones, in turn, are bound by proteins that maintain the chromatin in a transcriptionally silent form.
+repress the transcription of genes.
+These transcription repressors can both depress the rate of transcription below the default value and rapidly shut off genes that were previously activated.
+We saw in Chapter 4 that large regions of the genome can be shut down by the packaging of DNA into especially resistant forms of chromatin.
+However, eukaryotic genes are rarely organized along the genome according to function, and this strategy is not generally applicable for shutting off a set of genes that work together.
+Instead, most eukaryotic repressors work on a geneby-gene basis.
+Unlike bacterial repressors, eukaryotic repressors do not directly compete with the RNA polymerase for access to the DNA; rather, they use a variety of other mechanisms, some of which are illustrated in Figure 7–23.
+Although all of these mechanisms ultimately block transcription by RNA polymerase, eukaryotic transcription repressors typically act by bringing co-repressors to DNA.
+Like transcription activation, transcription repression can act through more than one mechanism at a given target gene, thereby ensuring especially efficient repression.
+Gene repression is especially important to animals and plants whose growth depends on elaborate and complex developmental programs.
+Misexpression of a single gene at a critical time can have disastrous consequences for the individual.
+For this reason, many of the genes encoding the most important developmental regulatory proteins are kept tightly repressed when they are not needed.
+sequence domain of actively
+
+Figure 7–24 Schematic diagram summarizing the properties of insulators and barrier sequences.
+(A) insulators directionally block the action of cis-regulatory sequences, whereas barrier sequences prevent the spread of heterochromatin.
+how barrier sequences likely function is depicted in figure 4–41.
+(B) insulator-binding proteins (purple) hold chromatin in loops, thereby favoring “correct” cis-regulatory sequence–gene associations.
+thus, gene B is properly regulated, and gene B’s cisregulatory sequences are prevented from influencing the transcription of gene A.
+We have seen that all genes have control regions, which dictate at which times, under what conditions, and in what tissues the gene will be expressed.
+We have also seen that eukaryotic transcription regulators can act across very long stretches of DNA, with the intervening DNA looped out.
+How, then, are control regions of different genes kept from interfering with one another?
+For example, what keeps a transcription regulator bound on the control region of one gene from looping in the wrong direction and inappropriately influencing the transcription of an adjacent gene?
+To avoid such cross-talk, several types of DNA elements compartmentalize the genome into discrete regulatory domains.
+In Chapter 4, we discussed barrier sequences that prevent the spread of heterochromatin into genes that need to be expressed.
+A second type of DNA element, called an insulator, prevents cis-regulatory sequences from running amok and activating inappropriate genes (Figure 7–24).
+Insulators function by forming loops of chromatin, an effect mediated by specialized proteins that bind them (see Figures 4–48 and 7–24B).
+The loops hold a gene and its control region in rough proximity and help to prevent the control region from “spilling over” to adjacent genes.
+Importantly, these loops can be in different in different cell types, depending on the particular proteins and chromatin structures that are present.
+The distribution of insulators and barrier sequences in a genome is thought to divide it into independent domains of gene regulation and chromatin structure (see pp.
+207–208).
+Aspects of this organization can be visualized by staining whole chromosomes for the specialized proteins that bind these DNA elements (Figure 7–25).
+Figure 7–25 Localization of a Drosophila insulator-binding protein on polytene chromosomes.
+For example, when the gene encoding the transcription regulator MyoD is artificially introduced into fibroblasts cultured from skin connective tissue, the fibroblasts form muscle-like cells.
+Unmasking of an activation domain by the phosphorylation of an inhibitor protein.
+Other antisense lncRNAs base-pair with pre-mRNAs as they are synthesized and change the pattern of RNA splicing by masking splice-site sequences.
+Still others act as “sponges,” base-pairing with miRNAs and thereby reducing their effects.
+Finally, we note that some lncRNAs can act only in cis; that is, they affect only the chromosome from which they are transcribed.
+This readily occurs when the transcribed RNA has not yet been released from RNA polymerases (Figure 7–79C).
+Many lncRNAs, however, diffuse from their site of synthesis and act in trans.
+Although the best understood lncRNAs work in the nucleus, many are found in the cytosol.
+The functions—if any—of the great majority of these cytosolic lncRNAs remain undiscovered.
+RNA molecules have many uses in the cell besides carrying the information needed to specify the order of amino acids during protein synthesis.
+Although we have encountered noncoding RNAs in other chapters (tRNAs, rRNAs, snoRNAs, for example), the sheer number of noncoding RNAs produced by cells has surprised scientists.
+One well understood use of noncoding RNAs occurs in RNA interference, where guide RNAs (miRNAs, siRNAs, piRNAs) base-pair with mRNAs.
+RNA interference can cause mRNAs to be either destroyed or translationally repressed.
+It can also cause specific genes to be packaged into heterochromatin suppressing their transcription.
+each diagram shows an image magnified by a factor of ten in an imaginary progression from a thumb, through skin cells, to a ribosome, to a cluster of atoms forming part of one of the many protein molecules in our body.
+atomic details of biological macromolecules, as shown in the last two panels, are usually beyond the power of the electron microscope.
+While color has been used here in all the panels, it is not a feature of objects much smaller than the wavelength of light, so the last five panels should really be in black and white.
+limit of limit of super-conventional 0.1 nm(1 A)
+
+Figure 9–2 Resolving power.
+Some of these synapses transmit signals from the brain or spinal cord; others bring sensory information from muscles or from the skin.
+After the N-terminal signal sequence has been used to import the protein into the stroma, a stromal signal peptidase removes it, unmasking the thylakoid signal sequence that initiates transport
+
+Figure 12–26 Translocation of chloroplast precursor proteins into the thylakoid space.
+(a) The precursor protein contains an n-terminal chloroplast signal sequence (red), followed immediately by a thylakoid signal sequence (brown).
+The chloroplast signal sequence initiates translocation into the stroma by a mechanism similar to that used for the translocation of mitochondrial precursor proteins into the matrix space, although the translocator complexes, ToC and TiC, are different.
+The signal sequence is then cleaved off, unmasking the thylakoid signal sequence, which initiates translocation across the thylakoid membrane.
+Melanocytes in the skin, for example, produce and store pigments in their lysosomes.
+These pigment-containing melanosomes release their pigment into the extracellular space of the epidermis by exocytosis.
+The pigment is then taken up by keratinocytes, leading to normal skin pigmentation.
+In some genetic disorders, defects in melanosome exocytosis block this transfer process, leading to forms of hypopigmentation (albinism).
+Various cells such as skin and hair cells then take up the pigment, which accounts for their characteristic pigmentation.
+Mouse mutants that have defective melanosomes often have pale or unusual coat colors.
+One such light-colored mouse, the Mocha mouse (Figure Q13–3), has a defect in the gene for one of the subunits of the adaptor protein complex AP3, which is associated with coated vesicles budding from the trans Golgi network.
+How might the loss of AP3 cause a defect in melanosomes?
+Figure Q13–3 A normal mouse and the Mocha mouse (problem 13–11).
+In addition to its light coat color, the Mocha mouse has a poor sense of balance.
+(Courtesy of
+
+Margit Burmeister.) harrison sc & kirchhausen T (2010) structural biology: conservation in vesicle coats.
+nature 466, 1048–1049.
+pfeffer sr (2013) a prize for membrane magic.
+Cell 155, 1203–1206.
+Thor f, gautschi M, geiger r & helenius a (2009) bulk flow revisited: transport of a soluble protein in the secretory pathway.
+Traffic 10, 1819–1830.
+The Molecular Mechanisms of Membrane Transport and the Maintenance of Compartmental Diversity antonny b (2011) Mechanisms of membrane curvature sensing.
+annu.
+rev.
+Biochem.
+80, 101–123.
+ferguson sM & de camilli p (2012) dynamin, a membrane-remodelling gTpase.
+nat.
+rev.
+Mol.
+Cell Biol.
+13, 75–88.
+frost a, unger vM & de camilli p (2009) The bar domain superfamily: membrane-molding macromolecules.
+Cell 137, 191–196.
+grosshans bl, ortiz d & novick p (2006) rabs and their effectors: achieving specificity in membrane traffic.
+Proc.
+natl acad.
+sci.
+Usa 103, 11821–11827.
+hughson fM (2010) copy coats: copI mimics clathrin and copII.
+Cell 142, 19–21.
+Jackson lp, kelly bT, Mccoy aJ et al.
+(2010) a large-scale conformational change couples membrane recruitment to cargo binding in the ap2 clathrin adaptor complex.
+Cell 141, 1220–1229.
+Jahn r & scheller rh (2006) snares—engines for membrane fusion.
+nat.
+rev.
+Mol.
+Cell Biol.
+7, 631–643.
+Jean s & kiger aa (2012) coordination between rab gTpase and phosphoinositide regulation and functions.
+nat.
+rev.
+Mol.
+Cell Biol.
+13, 463–470.
+Jin l, pahuja kb, wickliffe ke et al.
+(2012) ubiquitin-dependent regulation of copII coat size and function.
+nature 482, 495–500.
+Martens s & McMahon hT (2008) Mechanisms of membrane fusion: disparate players and common principles.
+nat.
+rev.
+Mol.
+Cell Biol.
+9, 543–556.
+Mcnew Ja, parlati f, fukuda r et al.
+(2000) compartmental specificity of cellular membrane fusion encoded in snare proteins.
+nature 407, 153–159.
+Miller ea & schekman r (2013) copII – a flexible vesicle formation system.
+Curr.
+Opin.
+Cell Biol.
+25, 420–427.
+pfeffer sr (2013) rab gTpase regulation of membrane identity.
+Curr.
+Opin.
+Cell Biol.
+25, 414–419.
+saito k, chen M, bard f et al.
+(2009) Tango1 facilitates cargo loading at endoplasmic reticulum exit sites.
+Cell 136, 891–902.
+seaman Mn (2005) recycle your receptors with retromer.
+Trends Cell Biol.
+15, 68–75.
+Transport from the ER Through the Golgi Apparatus ellgaard l & helenius a (2003) Quality control in the endoplasmic reticulum.
+nat.
+rev.
+Mol.
+Cell Biol.
+4, 181–191.
+emr s, glick bs, linstedt ad et al.
+(2009) Journeys through the golgi— taking stock in a new era.
+J.
+Cell Biol.
+187, 449–453.
+During this electron-transport process, H+ is pumped across the thylakoid membrane, and the resulting LEAF upper epidermis lower epidermis nucleus cytosol vacuole air space cell wall mitochondrion (B) (C)(A) 10 mm chloroplast chloroplast (D) 5 µm 0.5 µm
+
+Figure 14–37 Chloroplasts in the cell.
+Schematic cross section through the leaf of a green plant.
+(B) Light microscopy of a plant leaf cell—here, a mesophyll cell from Zinnia elegans—shows chloroplasts as bright green bodies, measuring several micrometers across, in the transparent cell interior.
+(C) the electron micrograph of a thin, stained section through a wheat leaf cell shows a thin rim of cytoplasm— containing chloroplasts, the nucleus, and mitochondria—surrounding a large, water-filled vacuole.
+(D) at higher magnification, electron microscopy reveals the chloroplast envelope membrane and the thylakoid membrane within the chloroplast that  is highly folded into grana stacks (Movie 14.9).
+(B, courtesy of John Innes Foundation; C and D, courtesy of
+
+K.
+plaskitt.)
+
+Figure 14–38 A mitochondrion and chloroplast compared.
+Chloroplasts are generally larger than mitochondria.
+In addition to an outer and inner envelope membrane, they contain the thylakoid membrane with its internal thylakoid space.
+the chloroplast thylakoid membrane, which is the site of solar energy conversion in plants and algae, corresponds to the mitochondrial cristae, which are the sites of energy conversion by cellular respiration.
+Unlike the crista membrane, which is continuous with the inner mitochondrial membrane at cristae junctions, the thylakoid membrane is not connected to the inner chloroplast membrane at any point.
+electrochemical proton gradient drives the synthesis of ATP in the stroma.
+As the final step in this series of reactions, electrons are loaded (together with H+) onto NADP+, converting it to the energy-rich NADPH molecule.
+Because the positively charged chlorophyll in the first reaction center quickly regains its electrons from water (H2O), O2 gas is produced as a by-product.
+All of these reactions are confined to the chloroplast.
+2.
+The carbon-fixation reactions do not require sunlight.
+Here the ATP and NADPH generated by the light reactions serve as the source of energy and reducing power, respectively, to drive the conversion of CO2 to carbohydrate.
+These carbon-fixation reactions begin in the chloroplast stroma, where they generate the three-carbon sugar glyceraldehyde 3-phosphate.
+This simple sugar is exported to the cytosol, where it is used to produce sucrose and many other organic metabolites in the leaves of the plant.
+The sucrose is then exported to meet the metabolic needs of the nonphotosynthetic plant tissues, serving as a source of both carbon skeletons and energy for growth.
+Thus, the formation of ATP, NADPH, and O2 (which requires light energy directly) and the conversion of CO2 to carbohydrate (which requires light energy only indirectly) are separate processes (Figure 14–39).
+However, they are linked by elaborate feedback mechanisms that allow a plant to manufacture sugars only when it is appropriate to do so.
+Several of the chloroplast enzymes required for carbon fixation, for example, are inactive in the dark and reactivated by light-stimulated electron-transport processes.
+Inactivating mutations in one of the two human Patched genes, for example, which lead to excessive Hedgehog signaling, occur frequently in basal cell carcinoma of the skin, the most common form of cancer in Caucasians.
+A small molecule called cyclopamine, made by a meadow lily, is being used to treat cancers associated with excessive Hedgehog signaling.
+It blocks Hedgehog signaling by binding tightly to Smoothened and inhibiting its activity.
+Vitamin D is synthesized in the skin in response to sunlight; after it has been converted to its active form in the liver or kidneys, it regulates Ca2+ metabolism, promoting Ca2+ uptake in the gut and reducing its excretion in the kidneys.
+blood cell, chases and engulfs bacterial and fungal cells that accidentally gain access to the normally sterile parts of the body, as through a cut in the skin.
+Like most crawling cells, neutrophils advance by extending a protrusive structure filled with newly polymerized actin filaments.
+When the elusive bacterial prey moves in a different direction, the neutrophil is poised to reorganize its polarized protrusive structures within seconds (Figure 16–3).
+These giant cells, which are responsible for rapid changes in skin coloration in several species of fish, contain large pigment granules that can alter their location in response to neuronal or hormonal stimulation (Figure 16–61).
+The pigment granules aggregate or disperse by moving along an extensive network of microtubules that are anchored at the centrosome by their minus ends.
+The tracking of individual pigment granules reveals that the inward movement is rapid and smooth, while the outward movement is jerky, with frequent backward steps.
+Both dynein and kinesin microtubule motors are associated with the pigment granules.
+The
+
+Figure 16–60 Dynactin mediates the attachment of dynein to a membrane-enclosed organelle.
+Dynein requires the presence of a large number of accessory proteins to associate with membrane-enclosed organelles.
+Dynactin is a large complex that includes components that bind weakly to microtubules, components that bind to dynein itself, and components that form a small, actin-like filament made of the actin-related protein Arp1.
+jerky outward movements may result from a tug-of-war between the two opposing microtubule motor proteins, with the stronger kinesin winning out overall.
+When intracellular cyclic AMP levels decrease, kinesin is inactivated, leaving dynein free to drag the pigment granules rapidly toward the cell center, changing the fish’s color.
+In a similar way, the movement of other membrane organelles coated with particular motor proteins is controlled by a complex balance of competing signals that regulate both motor protein attachment and activity.
+These giant cells, which are responsible for changes in skin coloration in several species of fish, contain large pigment granules, or melanosomes (brown).
+In humans, hereditary defects in axonemal dynein cause a condition called primary ciliary dyskinesia or Kartagener’s syndrome.
+Cross-linked keratin networks held together by disulfide bonds can survive even the death of their cells, forming tough coverings for animals, as in the outer layer of skin and in hair, nails, claws, and scales.
+The diversity in keratins is clinically useful in the diagnosis of epithelial cancers (carcinomas), as the particular set of keratins expressed gives an indication of the epithelial tissue in which the cancer originated and thus can help to guide the choice of treatment.
+A single epithelial cell may produce multiple types of keratins, and these copolymerize into a single network (Figure 16–68).
+Keratin filaments impart mechanical strength to epithelial tissues in part by anchoring the intermediate filaments at sites of cell–cell contact, called desmosomes, or cell–matrix contact, called hemidesmosomes (see Figure 16–4).
+We discuss these important adhesive structures in Chapter 19.
+Accessory proteins, such as filaggrin, bundle keratin filaments in differentiating cells of the epidermis to give the outermost layers of the
+
+Figure 16–68 Keratin filaments in epithelial cells.
+Immunofluorescence micrograph of the network of keratin filaments (blue) in a sheet of epithelial cells in culture.
+The filaments in each cell are indirectly connected to those of its neighbors by desmosomes (discussed in Chapter 19).
+A second protein (red) has been stained to reveal the location of the cell boundaries.
+(Courtesy of Kathleen Green and Evangeline Amargo.) skin their special toughness.
+Individuals with mutations in the gene encoding filaggrin are strongly predisposed to dry skin diseases such as eczema.
+Mutations in keratin genes cause several human genetic diseases.
+For example, when defective keratins are expressed in the basal cell layer of the epidermis, they produce a disorder called epidermolysis bullosa simplex, in which the skin blisters in response to even very slight mechanical stress, which ruptures the basal cells (Figure 16–69).
+basal cell of epidermis
+
+Figure 16–69 blistering of the skin caused by a mutant keratin gene.
+A mutant gene encoding a truncated keratin protein (lacking both the Nand C-terminal domains) was expressed in a transgenic mouse.
+The defective protein assembles with the normal keratins and thereby disrupts the keratin filament network in the basal cells of the skin.
+Light micrographs of cross sections of (A) normal and (B) mutant skin show that the blistering results from the rupturing of cells in the basal layer of the mutant epidermis (short red arrows).
+(C) A sketch of three cells in the basal layer of the mutant epidermis, as observed by electron microscopy.
+As indicated by the red arrow, the cells rupture between the nucleus and the hemidesmosomes (discussed in Chapter 19), which connect the keratin filaments to the underlying basal lamina.
+(From P.A.
+Coulombe et al., J.
+Cell Biol.
+115:1661–1674, 1991.
+With permission from The Rockefeller University Press.)
+
+The vimentin-like filaments are a third family of intermediate filaments.
+Mutations in the gene for plectin cause a devastating human disease that combines epidermolysis bullosa (caused by disruption of skin keratin filaments), muscular dystrophy (caused by disruption of desmin filaments), and neurodegeneration (caused by disruption of neurofilaments).
+Mice lacking a functional plectin gene die within a few days of birth, with blistered skin and abnormal skeletal and heart muscles.
+In some crawling cells, such as keratocytes from the fish epidermis, these activities occur simultaneously, and the cells seem to glide forward smoothly without changing shape.
+In other cells, such as fibroblasts, these activities are more independent, and the locomotion is jerky and irregular.
+Lamellipodia Contain All of the Machinery Required for Cell Motility
+
+Lamellipodia have been particularly well studied in the epithelial cells of the epidermis of fish and frogs; these epithelial cells are known as keratocytes because of their abundant keratin filaments.
+These cells normally cover the animal by forming an epithelial sheet, and they are specialized to close wounds very rapidly, moving at rates of up to 30 μm/min.
+When cultured as individual cells, keratocytes assume a distinctive shape with a very large lamellipodium and a small, trailing cell body that is not attached to the substratum (Figure 16–77).
+Fragments of this lamellipodium can be sliced off with a micropipette.
+Although the fragments generally lack microtubules and membrane-enclosed organelles, they continue to crawl normally, looking like tiny keratocytes.
+The dynamic behavior of actin filaments in keratocyte lamellipodia can be studied by labeling a small patch of actin and examining its fate.
+This reveals that, while the lamellipodia crawl forward, the actin filaments remain stationary with respect to the substratum.
+The actin filaments in the meshwork are mostly oriented with their plus ends facing forward.
+The minus ends are frequently attached to the sides of other actin filaments by Arp 2/3 complexes (see Figure 16–16), helping to form the two-dimensional web (Figure 16–78).
+The web as a whole is undergoing treadmilling, assembling at the front and disassembling at the back, reminiscent of the treadmilling that occurs in individual actin filaments discussed previously (see Figure 16–14).
+Figure 16–78 Actin filament nucleation and web formation by the Arp 2/3 complex in lamellipodia.
+With permission from the authors.)
+
+Figure 16–77 Migratory keratocytes from a fish epidermis.
+(A) Light micrographs of a keratocyte in culture, taken about  15 seconds apart.
+This cell is moving at about 15 μm/min (Movie 16.13 and see Movie 1.1).
+In the image shown here, this technique was used in a tissue section of a developing chick leg bud; this cross section through the skin and underlying tissue is from a region between two developing digits, as indicated in the underlying drawing.
+the procedure is called the tUNEL (tdt-mediated dUtpnick end labeling) technique because the enzyme terminal deoxynucleotidyl transferase (tdt) adds chains of labeled deoxynucleotide (dUtp) to the 3ʹ-Oh ends of DNA fragments.
+the presence of large numbers of DNA fragments therefore results in bright fluorescent dots in apoptotic cells.
+(B, from D.
+McIlroy et al., Genes Dev.
+14:549–558, 2000.
+With permission from Cold Spring harbor Laboratory press; C, from V.
+Zuzarte-Luís and J.M.
+hurlé, Int.
+J.
+Dev.
+Biol.
+46:871–876, 2002.
+With permission from UBC press.)
+
+Cell-Surface Death receptors Activate the Extrinsic pathway of Apoptosis
+
+Extracellular signal proteins binding to cell-surface death receptors trigger the extrinsic pathway of apoptosis.
+Death receptors are transmembrane proteins containing an extracellular ligand-binding domain, a single transmembrane domain, and an intracellular death domain, which is required for the receptors to activate the apoptotic program.
+The receptors are homotrimers and belong to the tumor necrosis factor (TNF) receptor family, which includes a receptor for TNF itself and the Fas death receptor.
+The ligands that activate the death receptors are also homotrimers; they are structurally related to one another and belong to the TNF family of signal proteins.
+In epithelial tissues, such as the lining of the gut or the epidermal covering of the skin, cells are tightly bound together into sheets called epithelia.
+The extracellular matrix is less pronounced, consisting mainly of a thin mat called the basal lamina (or basement membrane) underlying the sheet.
+The epithelial cells of your skin, for example, must remain tightly linked when they are stretched, pinched, or poked.
+The first three cadherins to be discovered were named according to the main tissues in which they were found: E-cadherin is present on many types of epithelial cells; N-cadherin on nerve, muscle, and lens cells; and P-cadherin on cells in the placenta and epidermis.
+All are also found in other tissues.
+These and other classical cadherins are closely related in sequence throughout their extracellular and intracellular domains.
+they sort out into an arrangement reminiscent of a normal embryo, with a “neural tube” internally, epidermis externally, and mesoderm in between.
+(Modified from p.L.
+townes and
+
+J.
+holtfreter, J.
+Exp.
+Zool.
+128:53–120, 1955.
+With permission from Wiley-Liss.)
+
+Cadherins play a crucial part in these cell-sorting processes during development.
+(C) an electron micrograph of desmosome junctions between three epidermal cells in the skin of a baby mouse.
+(D) part of the same tissue at higher magnification, showing a single desmosome, with intermediate filaments attached to it.
+(C and D, from W.
+he, p.
+Cowin and D.L.
+Stokes, Science 302:109–113, 2003.
+They are present in most mature vertebrate epithelia and are particularly plentiful in tissues that are subject to high levels of mechanical stress, such as heart muscle and the epidermis, the epithelium that forms the outer layer of the skin.
+Figure 19–16A shows the general structure of a desmosome, and Figure 19–16B shows some of the proteins that form it.
+The importance of desmosomes is demonstrated by some forms of the potentially fatal skin disease pemphigus.
+Affected individuals make antibodies against one of their own desmosomal cadherin proteins.
+These antibodies bind to and disrupt the desmosomes that hold their epidermal cells (keratinocytes) together.
+This results in a severe blistering of the skin, with leakage of body fluids into the loosened epithelium.
+Sheets of epithelial cells enclose and partition the animal body, lining all its surfaces and cavities, and creating internal compartments where specialized processes occur.
+The epithelial sheet seems to be one of the inventions that lie at the origin of animal evolution, diversifying in a huge variety of ways but retaining an organization based on a set of conserved molecular mechanisms.
+Essentially all epithelia are anchored to other tissue on one side—the basal side—and free of such attachment on their opposite side—the apical side.
+A basal lamina lies at the interface with the underlying tissue, mediating the attachment, while the apical surface of the epithelium is generally bathed by extracellular fluid.
+Thus, all epithelia are structurally polarized, and so are their individual cells: the basal end of a cell, adherent to the basal lamina below, differs from the apical end, exposed to the medium above.
+Correspondingly, all epithelia have at least one function in common: they serve as selective permeability barriers, separating the fluid that permeates the tissue on their basal side from fluid with a different chemical composition on their apical side.
+This barrier function requires that the adjacent cells be sealed together by tight junctions, so that molecules cannot leak freely across the cell sheet.
+Mice that lack the claudin-1 gene, for example, fail to make tight junctions between the cells in the epidermal layer of the skin; as a result, the baby mice lose water rapidly by evaporation through the skin and die within a day after birth.
+Conversely, if nonepithelial cells such as fibroblasts are artificially caused to express claudin genes, they (A) (B) 0.5 µm 0.5 µm
+
+Figure 19–18 The role of tight junctions in transcellular transport.
+For clarity, only the tight junctions are shown.
+The affected individuals have a short stature, a prematurely aged appearance, and generalized defects in their skin, joints, muscles, and bones.
+Figure 19–31 The comparative shapes and sizes of some of the major extracellular matrix macromolecules.
+protein is shown in green, and glycosaminoglycan (GaG) in red.
+Figure 19–32 The repeating disaccharide sequence of a heparan sulfate glycosaminoglycan (GAG) chain.
+these chains can consist of as many as 200 disaccharide units, but are typically less than half that size.
+there is a high density of negative charges along the chain due to the presence of both carboxyl and sulfate groups.
+the molecule is shown here with its maximal number of sulfate groups.
+In vivo, the proportion of sulfated and nonsulfated groups is variable.
+heparin typically has >70% sulfation, while heparan sulfate has <50%.
+hyaluronan acts as a Space Filler During tissue Morphogenesis and repair
+
+Hyaluronan (also called hyaluronic acid or hyaluronate) is the simplest of the GAGs (Figure 19–34).
+Decorin binds to collagen fibrils and regulates fibril assembly and fibril diameter; mice that cannot make decorin have fragile skin that has reduced tensile strength.
+The GAGs and proteoglycans of these various types can associate to form even larger polymeric complexes in the extracellular matrix.
+As a major component of skin and bone, collagens are the most abundant proteins in mammals, where they constitute 25% of the total protein mass.
+The primary feature of a typical collagen molecule is its long, stiff, triple-stranded helical structure, in which three collagen polypeptide chains, called α chains, are wound around one another in a ropelike superhelix (Figure 19–39).
+Type I is by far the most common, being the principal collagen of skin and bone.
+Anchoring fibrils help attach the basal lamina of multilayered epithelia to the underlying connective tissue and therefore are especially abundant in the skin.
+There are also a number of “collagen-like” proteins containing short collagen-like segments.
+These include collagen type XVII, which has a transmembrane domain and is found in hemidesmosomes, and type XVIII, the core protein of a proteoglycan in basal laminae.
+Most of 1.5 nm
+
+Figure 19–40 A fibroblast surrounded by collagen fibrils in the connective tissue of embryonic chick skin.
+In this electron micrograph, the fibrils are organized into bundles that run approximately at right angles to one another.
+therefore, some bundles are oriented longitudinally, whereas others are seen in cross section.
+the collagen fibrils are produced by fibroblasts.
+(From C.
+ploetz, E.I.
+Zycband and
+
+D.E.
+Birk, J.
+Struct.
+Biol.
+106:73–81, 1991.
+With permission from Elsevier.) the exons are 54, or multiples of 54, nucleotides long, suggesting that these collagens originated through multiple duplications of a primordial gene containing 54 nucleotides and encoding exactly six Gly-X-Y repeats (see Figure 19–39).
+Table 19–2 provides additional details for some of the collagen types discussed in this chapter.
+Secreted Fibril-associated Collagens help Organize the Fibrils
+
+In contrast to GAGs, which resist compressive forces, collagen fibrils form structures that resist tensile forces.
+The fibrils have various diameters and are organized in different ways in different tissues.
+In mammalian skin, for example, they are woven in a wickerwork pattern so that they resist tensile stress in multiple directions; leather consists of this material, suitably preserved.
+In tendons, collagen fibrils are organized in parallel bundles aligned along the major axis of tension.
+The same arrangement occurs in tadpole skin (Figure 19–41).
+The connective-tissue cells themselves determine the size and arrangement of the collagen fibrils.
+The cells can express one or more genes for the different types of fibrillar collagen molecules.
+But even fibrils composed of the same mixture of collagens have different arrangements in different tissues.
+How is this achieved?
+Part of the answer is that cells can regulate the disposition of the collagen
+
+Figure 19–41 Collagen fibrils in the tadpole skin.
+With permission from academic press.)
+
+Many vertebrate tissues, such as skin, blood vessels, and lungs, need to be both strong and elastic in order to function.
+A network of elastic fibers in the extracellular matrix of these tissues gives them the resilience to recoil after transient stretch (Figure 19–44).
+Elastic fibers are at least five times more extensible than a rubber band of the same cross-sectional area.
+In the skin, for example, the epithelial outer layer—the epidermis—depends on the strength of the basal lamina to keep it attached to the underlying connective tissue—the dermis.
+In people with genetic defects in certain basal lamina proteins or in a special type of collagen that anchors the basal lamina to the underlying connective tissue, the epidermis becomes detached from the dermis.
+This causes a blistering disease called junctional epidermolysis bullosa, a severe and sometimes lethal condition.
+Laminin and type IV Collagen are Major Components of the Basal Lamina
+
+The basal lamina is synthesized by the cells on each side of it: the epithelial cells contribute one set of basal lamina components, while cells of the underlying bed of connective tissue (called the stroma, Greek for “bedding”) contribute another set (Figure 19–51).
+Although the precise composition of the mature basal lamina varies from tissue to tissue and even from region to region in the same lamina, it
+
+Figure 19–50 Three ways in which basal laminae are organized.
+Each isoform tends to have a specific tissue distribution: laminin-332 is found in skin, laminin-211 in muscle, and laminin-411 in endothelial cells of blood vessels.
+through their binding sites for other proteins, laminin molecules play a central part in organizing basal laminae and anchoring them to cells.
+(B) Electron micrographs of laminin molecules shadowed with platinum.
+(B, from J.
+Engel et al., J.
+Mol.
+Biol.
+150:97–120, 1981.
+With permission  from academic press.) the basal lamina is important for this function: when its GAG chains are removed by specific enzymes, the filtering properties of the lamina are destroyed.
+Defects in any of these components can give rise to a blistering disease of the skin.
+Thus, for example, the cells of a basal-cell carcinoma, derived from a keratinocyte stem cell in the skin, generally continue to synthesize cytokeratin intermediate filaments, whereas the cells of a melanoma, derived from a pigment cell in the skin, will often (but not always) continue to make pigment granules.
+Cancers originating from different cell types are, in general, very different diseases.
+Basal-cell carcinomas of the skin, for example, are only locally invasive and rarely metastasize, whereas melanomas can become much more malignant and often form metastases.
+Basal-cell carcinomas are readily cured by surgery or local irradiation, whereas malignant melanomas, once they have metastasized widely, are usually fatal.
+Later, we shall see that there is also a different way to classify cancers, one that cuts across the traditional classification by site of origin: we can classify them in terms of the mutations that make the tumor cells cancerous.
+The final section of the chapter will show how this information can be crucial to the design and choice of treatments.
+Figure 20–1 Metastasis.
+Malignant tumors typically give rise to metastases, making the cancer hard to eradicate.
+Skin cancers other than melanomas are not included in these figures, since almost all are cured easily and many are unrecorded.
+The data for the United Kingdom are similar.
+however, incidences are different in some other parts of the world, reflecting widespread exposures to different infectious agents and environmental toxins.
+(Data from American Cancer Society, Cancer Facts and Figures, 2014.)
+
+Figure 20–3 Benign versus malignant tumors.
+A benign glandular tumor (pink cells; an adenoma) remains inside the basal lamina (yellow) that marks the boundary of the normal structure (a duct, in this example).
+In contrast, a malignant glandular tumor (red cells; an adenocarcinoma) can develop from a benign tumor cell, and it destroys the integrity of the tissue, as shown.
+There are many different forms that such tumors may take.
+Those with the disease xeroderma pigmentosum, for example, have defects in the system that repairs DNA damage induced by UV light, and they have a greatly increased incidence of skin cancers.
+A Single Mutation Is Not Enough to Change a Normal Cell into a Cancer Cell
+
+An estimated 1016 cell divisions occur in a normal human body in the course of a typical lifetime; in a mouse, with its smaller number of cells and its shorter lifespan, the number is about 1012.
+Even in an environment that is free of mutagens, mutations would occur spontaneously at an estimated rate of about 10–6 mutations per gene per cell division—a value set by fundamental limitations on the accuracy of DNA replication and repair (see pp.
+237–238).
+Thus, in a typical lifetime, every single gene is likely to have undergone mutation on about 1010 separate occasions in a human, or on about 106 occasions in a mouse.
+Among the resulting mutant cells, we might expect a large number that have sustained deleterious mutations in genes that regulate cell growth and division, causing the cells to disobey the normal restrictions on cell proliferation.
+From this point of view, the problem of cancer seems to be not why it occurs, but why it occurs so infrequently.
+They include the epidermis
+
+Figure 20–31 The barriers to metastasis.
+Studies of labeled tumor cells leaving a tumor site, entering the circulation, and establishing metastases show which steps in the metastatic process, outlined in Figure 20–16, are difficult or “inefficient,” in the sense that they are steps in which large numbers of cells fail and are lost.
+It is in these difficult steps that cells from highly metastatic tumors are observed to have much greater success than cells from a nonmetastatic source.
+It seems that the ability to escape from the parent tissue, and an ability to survive and grow in the foreign tissue, are key properties that cells must acquire to become metastatic.
+(Adapted from A.F.
+With permission from BioMed Central Ltd.) (the outer epithelial layer of the skin), the lining of the digestive and reproductive tracts, and the bone marrow, where blood cells are generated (see Chapter 22).
+In almost all these tissues, renewal depends on the presence of stem cells, which divide to give rise to terminally differentiated cells, which do not divide.
+This creates a mixture of cells that are genetically identical and closely related by lineage, but are in different states of differentiation.
+Many tumors seem likewise to consist of cells in varied states of differentiation, with different capacities for cell division and self-renewal.
+To see the implications, it is helpful to consider how normal stem-cell systems operate.
+When a normal stem cell divides, each daughter cell has a choice—it can remain a stem cell, or it can commit to a pathway leading to differentiation.
+A stem-cell daughter remains in place to generate more cells in the future.
+A committed daughter typically undergoes some rounds of cell proliferation (as a so-called transit amplifying cell) but then stops dividing, terminally differentiates, and eventually is discarded and replaced (it may die by apoptosis, with recycling of its materials, or be shed from the body).
+On average, the two fates—stem cell or differentiating cell—normally occur with equal probability, so that half the daughters of stem-cell divisions take the one path and half take the other.
+In a healthy body, feedback controls regulate the process, adjusting this balance of cell-fate choices to correct for any departure from the proper cell population numbers.
+Thus, the number of stem cells remains approximately constant, and the terminally differentiated cells are continually replaced at a steady rate.
+Because of the divisions undergone by the transit amplifying cells, the stem cells may be vastly outnumbered by the cells that are committed to terminal differentiation and have lost the capacity for self-renewal.
+But the stem cells, though few and far between and often relatively slowly dividing, carry the whole responsibility for maintenance of the tissue in the long term.
+Some cancers seem to be organized in a similar way: they consist of rare cancer stem cells capable of dividing indefinitely, together with much larger numbers of dividing transit amplifying cells that are derived from the cancer stem cells but have a limited capacity for self-renewal (Figure 20–32).
+Many quite disparate chemicals are carcinogenic when they are fed to experimental animals or painted repeatedly on their skin.
+Chronic infection  VINYL CHLORIDE:  BENZENE:  ARSENIC: skin carcinomas, bladder cancer  ASBESTOS:  RADIUM:
+
+Figure 20–39 Age-adjusted cancer death rates, United States, 1930–2008.
+Selected death rates, adjusted to the age distribution of the US population, are plotted for (A) females and (B) males.
+20–1 The chemical carcinogen dimethylbenz[a]anthra-20–4 The main environmental causes of cancer are the cene (DMBA) must be an extraordinarily specific mutagen products of our highly industrialized way of life such as since 90% of the skin tumors it causes have an A-to-T alter-pollution and food additives.
+ation at exactly the same site in the mutant Ras gene.
+Discuss the following problems.
+These diverse cell types are organized into tissues and organs, forming a sheet of skin covering the exterior, a mouth for feeding, and an internal gut tube to digest food—with muscles, nerves, and other tissues arranged in the space between the skin and the gut tube.
+Some cells of the blastula remain external, constituting the ectoderm, which will give rise to the epidermis and the nervous system; other cells invaginate, forming the endoderm, which will give rise to the gut tube and its appendages, such as lung, pancreas, and liver.
+the mesoderm gives rise to the connective tissues—at first, to the loose mesh of cells in the embryo known as mesenchyme, and ultimately to cartilage, bone, and fibrous tissue, including the dermis (the inner layer of the skin).
+the ectoderm will form the epidermis (the outer, epithelial layer of the skin) and epidermal appendages such as hair, sweat glands, and mammary glands.
+The cells of our body—the muscle cells, the neurons, the skin cells, the gut cells, and so on—maintain their specialized characters largely because they retain a record of the extracellular signals their ancestors received during development, rather than because they continually receive such instructions from their surroundings.
+Despite their radically different phenotypes, they retain the same complete genome that was present in the zygote; their differences arise instead from differential gene expression.
+We have discussed the molecular mechanisms of gene regulation, cell memory, cell division, cell signaling, and cell movement in previous chapters.
+In this chapter, we shall see how these basic processes are collectively deployed to create an animal.
+The anatomical features that animals share have undergone many extreme modifications in the course of evolution.
+the genome is the same in a muscle cell as in a skin cell, but different genes are active because these cells express different transcription regulators that bind to gene regulatory elements.
+For example, transcription regulators in skin cells recognize a regulatory element in gene 1, leading to its activation, whereas a different set of regulators is present in muscle cells, binding to and activating gene 3.
+transcriptional regulators that activate the expression of gene 2 are present in both cell types.
+Small Numbers of conserved cell–cell Signaling pathways coordinate Spatial patterning
+
+Spatial patterning of a developing animal requires that cells become different according to their positions in the embryo, which means that cells must respond to extracellular signals produced by other cells, especially their neighbors.
+In what is probably the commonest mode of spatial patterning, a group of cells starts out with the same developmental potential, and a signal from cells outside the group then induces one or more members of the group to change their character.
+This process is called inductive signaling.
+Generally, the inductive signal is limited in time and space so that only a subset of the cells capable of responding—the cells close to the source of the signal—take on the induced character (Figure 21–6).
+In Chapter 22, we shall consider how other developmental mechanisms operate in the normal adult body, especially in tissues that are continually renewed by means of stem cells—including the gut, skin, and the hematopoietic system.
+(The A-P axis of the embryo will only become clear later, in the process of gastrulation.)
+
+Although different animal species use a variety of different mechanisms to specify their axes, the outcome has been relatively well conserved in evolution: head is distinguished from tail, back from belly, and gut from skin.
+It seems that it does not much matter what tricks the embryo uses to break the initial symmetry and set up this basic body plan.
+Studies in Drosophila have revealed the Genetic control Mechanisms Underlying Development
+
+It is the fly Drosophila, more than any other organism, that has provided the key to our present understanding of how genes govern development.
+Intermediate levels cause development of dorsal epidermis; and the absence of Dpp activity allows the development of neurogenic ectoderm (Figure 21–27B).
+The pro-neural genes Achaete and Scute mentioned earlier mark the patches of epidermis within which bristles will form.
+Mutations that eliminate the expression of these genes at some of their usual sites block development of bristles at just those sites, and mutations that cause expression in abnormal sites cause bristles to develop there.
+They arise from the border region between the part of the ectoderm that will form epidermis and the part that will form the central nervous system.
+As the neural ectoderm rolls up to form the neural tube, the neural crest cells break loose from the epithelial sheet along this border region and set out on their long migrations (see Figure 19–8 and Movie 21.5).
+They settle ultimately in many sites and give rise to a surprising diversity of cell types.
+Some lodge in the skin and specialize as pigment cells; still others form skeletal tissue in the face.
+The neural crest cells that give rise to the pigment cells of the skin and those that develop into the nerve cells of the gut depend on a secreted peptide called endothelin-3, which is produced by tissues along the migration pathways and acts as a survival factor for the migrating crest cells.
+In mutants with a defect in the gene for endothelin-3 or its receptor, many of these migrating crest cells die.
+As a result, the mutant individuals have nonpigmented (albino) patches of skin and a deficit of nerve cells in the intestine, especially its lower end, the large bowel, which becomes abnormally distended for lack of proper neural control—a potentially lethal condition called megacolon.
+Figure 21–46 Directional migration by local blebbing.
+Germ cells migrate via protrusions that define the leading edge of the cell.
+the persistence and site of the protrusions are biased toward higher levels of cXcL12.
+thus, germ cells migrate up the cXcL12 gradient.
+Figure 21–47 Effect of mutations in the Kit gene.
+Both the baby and the mouse are heterozygous for a loss-of-function mutation that leaves them with only half the normal quantity of Kit gene product.
+In  both cases, pigmentation is defective because pigment cells depend on the gene product as a receptor for a survival factor.
+(courtesy of r.a.
+Fleischman, from r.a.
+Fleischman et al., Proc.
+Natl Acad.
+Sci.
+they sort out into an arrangement reminiscent of a normal embryo, with a “neural tube” internally, epidermis externally, and mesoderm in between.
+(Modified from p.L.
+townes and J.
+holtfreter, J.
+Exp.
+Zool.
+128:53– 120, 1955.
+With permission from Wiley-Liss.) the cadherin pattern.
+These originate from the epidermis covering the surface of the body and extend inward to invade the underlying tissues, branching and narrowing as they go (Figure 21–54).
+The FGF acts on cells at the tips of the advancing tracheae, causing them to extend filopodia and migrate toward the source of the FGF signal.
+Because the tip cells remain connected to the remainder of the tracheal epithelium, the pulling force that they generate elongates the tracheal tube.
+A similar proportion of the sensory neurons that innervate the skin die after their growth cones have arrived there.
+DiNardo S, heemskerk J, Dougan S & O’Farrrell ph (1994) the making of a maggot: patterning the Drosophila embryonic epidermis.
+Curr.
+Opin.
+Genet.
+Dev.
+4, 529–534.
+Driever W & Nüsslein-Volhard c (1988) a gradient of bicoid protein in Drosophila embryos.
+Cell 54, 83–93.
+Fowlkes cc, Luengo cL, Keränen Ve et al.
+(2008) a quantitative spatiotemporal atlas of gene expression in the Drosophila blastoderm.
+Cell 133, 364–74.
+Furman Dp & Bukharina ta (2008) how Drosophila Melanogaster forms its mechanoreceptors.
+Curr.
+Genomics 9, 312–323.
+Gaudet J & Mango Se (2002) regulation of organogenesis by the Caenorhabditis elegans Foxa protein pha-4.
+Science 295, 821–825.
+Stem cells are of many types, specialized for the genesis of different classes of terminally differentiated cells—intestinal stem cells for intestinal epithelium, epidermal stem cells for epidermis, hematopoietic stem cells for blood, and so on.
+Each stem-cell system nevertheless raises similar fundamental questions.
+What are the distinguishing features of the stem cell in molecular terms?
+What conditions serve to keep the stem cell in its proper place and to maintain its stem-cell character?
+What decides whether a given daughter cell commits to differentiation or remains a stem cell?
+In a tissue where several distinct types of differentiated cells must be produced, are they all derived from a single type of stem cell, or is there a distinct type of stem cell for each one?
+Consider the epidermis, for example—the outer, epithelial covering of the body.
+The epidermis undergoes continual renewal, but, unlike the lining of the gut, it is multilayered or stratified.
+Stem cells are located in the basal layer, and their progeny move outward toward the exposed surface, differentiating as they go.
+They end up as lifeless scales or squames, which are eventually shed from the surface of the skin (Figure 22–10).
+Even though the architecture of this tissue is very different from that of the intestine, many of the same basic principles apply.
+The stem cells depend for their existence on signals from a specific niche, in this case the basal lamina and underlying connective tissue.
+The daughters of stem cells that are committed to differentiation undergo several divisions as transit amplifying cells (while still in the basal layer) before differentiating.
+Finally, a stochastic independent-choice mechanism dictates the fates of the daughters of a stem-cell division, allowing for increase in the number of stem cells when needed for growth or wound healing.
+Most of the same signaling pathways that organize the intestinal stem-cell system are also involved in regulating the epidermal stem-cell system, although with different individual roles.
+Figure 22–9 How Notch signaling, in combination with Wnt, maintains stem cells and drives cell diversification in the intestine.
+wnt signaling leads to expression of notch and delta in the cells of the crypt, and delta-notch signaling in the crypt mediates lateral inhibition between adjacent cells.
+Cells expressing higher levels of delta eventually activate notch in their neighbors, adopt a secretory fate, and stop dividing; their neighbors, with activated notch, are prevented from differentiating and keep on dividing.
+essentially the same process operates at the crypt base, where the paneth cells express higher levels of delta to prevent stem cells from differentiating, and in the transit amplifying population, where nascent secretory cells express higher levels of delta.
+division continues in the notch-activated cells as they move up the crypt, until they escape from the influence of wnt and emerge onto the villi to become absorptive cells.
+squame about to fake off from surface keratin flaments connective tissue of basal cell basal cell dividing
+
+Figure 22–10 The multilayered structure of the epidermis, as seen in thin skin of a mouse.
+(a) the epidermis forms the outer covering of the skin, creating a waterproof barrier that is self-repairing and continually renewed.
+beneath this lies a relatively thick layer of connective tissue, which includes the tough, collagen-rich dermis (from which leather is made) and the underlying fatty subcutaneous layer or hypodermis.
+the cells of the epidermis are called keratinocytes, because their characteristic differentiated activity is the synthesis of keratin intermediate filament proteins, which give the epidermis its toughness.
+beyond the prickle cells lies the thin, darkly staining granular cell layer, where the cells are sealed together to form a waterproof barrier; this marks the boundary between the inner, metabolically active strata and the outermost layer of the epidermis, consisting of dead cells whose intracellular organelles have disappeared.
+these outermost cells are reduced to flattened scales, or squames, filled with densely packed keratin, which are eventually shed from the surface of the skin.
+the time from exit of a cell from the basal layer to its loss by shedding at the surface is a week or two, depending on body region and species.
+in addition to the cells destined for keratinization, the deep layers of the epidermis include small numbers of cells (not shown) that invade this tissue and have quite different origins and functions.
+these immigrants include dendritic cells, called langerhans cells, derived from bone marrow and belonging to the immune system; melanocytes (pigment cells) derived from the neural crest; and merkel cells, which are associated with nerve endings in the epidermis.
+(b, from R.v.
+krsti´c, ultrastructure of the mammalian Cell: an atlas.
+These three sensory structures, which like the epidermis develop from the ectodermal layer of the early embryo, differ radically in their self-renewal capabilities.
+But unlike the epidermis, these differentiated cells (the olfactory receptor cells) are neurons, with cell bodies lying in the olfactory epithelium and axons that extend back to the olfactory lobes in the brain.
+Other self-renewing epithelia, such as the epidermis with its multilayered (stratified) architecture, have stem cells and their differentiating progeny arranged in different ways but are governed by similar basic principles.
+However, tissue renewal and repair does not always have to depend on stem cells.
+Dendritic cells in the epidermis (called Langerhans cells), for example, ingest foreign antigens and carry these trophies back from the skin to present to lymphocytes in lymph nodes.
+It has an epidermis, a gut, 0.2 mm pharynx a brain, a pair of primitive eyes, a peripheral nervous system, musculature, and excretory and reproductive organs—most of the basic body parts familiar in other animals, although all relatively simple by vertebrate standards and built from about 20–25 distinct differentiated cell types.
+For more than a century, planarians such as Schmidtea have intrigued biologists because of their extraordinary capacity for regeneration: a small tissue fragment taken from almost any part of the body will reorganize itself and grow to form a complete new animal.
+This property goes with another: when the animal is starved, it gets smaller and smaller, by reducing its cell numbers while maintaining essentially normal body proportions.
+This behavior is called degrowth, and it can continue until the animal is as little as one-twentieth or even a smaller fraction of its full size.
+Supplied with food, it will grow back to full size again.
+Cycles of degrowth and growth can be repeated indefinitely, without impairing survival or fertility.
+Underlying this behavior is a process of continual cell turnover.
+Along with the differentiated cells, which do not divide, there is a population of small, apparently undifferentiated dividing cells called neoblasts.
+The neoblasts constitute about 20% of the cells in the body and are widely distributed within it; by cell division, they serve as stem cells for the production of new differentiated cells.
+Differentiated cells, meanwhile, are continually dying by apoptosis, allowing their corpses to be phagocytosed and digested by neighboring cells.
+Through this cell cannibalism, the constituents of the dying cells can be efficiently recycled.
+Cell birth continues in a dynamic balance with cell death and cell cannibalism, no matter whether the animal is fed or starved.
+In conditions of starvation, the balance is evidently tilted toward cell cannibalism, and in conditions of plenty, toward cell birth.
+A high dose of x-rays halts all cell division, puts a stop to cell turnover, and destroys the capacity for regeneration.
+The result is death after a delay of several weeks.
+The animal can be rescued, however, by injecting into it a single neoblast isolated from an unirradiated donor (Figure 22–36).
+In a certain proportion of cases, the injected cell divides to form a clone of progeny that eventually repopulate the entire body, creating a healthy regenerative individual with an apparently complete set of differentiated cell types as well as dividing neoblasts.
+Genetic markers prove that these are all derived from the single neoblast that was injected.
+It follows that at least some neoblasts are totipotent (or at least highly pluripotent) stem cells; that is, cells able to give rise to all (or at least almost all) of the cell types that make up the body of a flatworm, including more neoblasts like themselves.
+One might think that such powers of regeneration would be a prerogative of small, simple, primitive animals.
+Stem Cells Can be used artificially to Replace Cells that are diseased or lost: therapy for blood and epidermis
+
+Earlier in this chapter, we saw how mice can be irradiated to kill off their hematopoietic cells, and then rescued by a transfusion of new stem cells, which repopulate the bone marrow and restore blood cell production (see Figure 22–30).
+with permission from elsevier.)
+
+Another example of the use of stem cells is in the repair of the skin after extensive burns.
+By culturing cells from undamaged regions of the burned patient’s skin, it is possible to obtain epidermal stem cells quite rapidly in large numbers.
+These can then be used (through rather long and complicated procedures) to repopulate the damaged body surface.
+neural Stem Cells Can be manipulated in Culture and used to Repopulate the Central nervous System
+
+The central nervous system (the CNS) is the most complex tissue in the body, at an opposite extreme from the epidermis.
+Newts can regenerate limbs and other large body parts after amputation, but the cells remain restricted according to their origins: muscle cells in the regenerate derive from muscle, epidermis from epidermis, and so on.
+In mammals, regeneration is more limited.
+Nevertheless, it is becoming possible to go beyond the natural limits of wound healing by exploiting stem-cell biology.
+To study the underlying pathology, researchers took skin fibroblasts from patients with the disorder, generated iPS cells from the fibroblasts, and drove the iPS cells to differentiate into heart muscle cells.
+The microbiota is usually confined to the skin, mouth, digestive tract, and vagina.
+With the exception of microbes colonizing the skin, it consists primarily of anaerobic bacteria, with distinct communities of species inhabiting each body part.
+These communities vary considerably between individual humans, even between close relatives or identical twins.
+Although the microbiota of an individual is generally consistent over time, it is influenced by a variety of factors, including age, diet, health status, and antibiotic use.
+There are various ecological relationships that these microbes have with their host.
+In mutualism, both the microbe and host benefit.
+Borrelia burgdorferi causes Lyme disease, which is characterized by a bull’s-eye-shaped skin rash and fever; if the infection is left untreated, various complications can result, including arthritis and neurological abnormalities.
+The idea that parasites have their own parasites was noted by Jonathan Swift in 1733: “So, naturalists observe, a flea Has smaller fleas that on him prey; And these have smaller still to bite ‘em; And so proceed ad infinitum.” (A, from Acorn, White-Footed Mice and Tick Cycle Augment Risks of Lyme Disease in 2012.
+March 14, 2012.
+Reprinted with permission of Anita Sil; B, courtesy of
+
+M.
+If inhaled, ingested, or rubbed into breaks in the skin, spores can germinate and the bacteria replicate.
+The bacteria secrete two toxins with identical B subunits but different A subunits.
+The B subunits bind to a host cell-surface receptor protein to transfer the two different A subunits into
+
+Figure 23–6 Bacterial toxin entry into host cells.
+Bacterial toxins are often composed of A and B protein subunits.
+The B (binding) subunit of the toxin interacts with host-cell toxin receptors, enabling endocytosis and intracellular trafficking of B subunit as well as its associated and enzymatically active A subunit(s).
+In the case of Bacillus anthracis, the B subunit changes conformation in the low pH environment of the endosome to form a pore through which two different A subunits, lethal factor and edema factor, are transported across the membrane of the endosome in an unfolded conformation.
+In the cases of Vibrio cholerae toxin and Bordetella pertussis toxin, the B and A subunits are transported to the Golgi apparatus and then to the endoplasmic reticulum (ER), where the A subunits are then translocated into the cytosol in an unfolded conformation through a proteintranslocation channel.
+host cells (see Figure 23–6).
+The A subunits are called lethal factor and edema factor.
+The A subunit of edema toxin is an adenylyl cyclase that catalyzes the production of cyclic AMP (see Figure 15–25), leading to an ion imbalance that can cause an accumulation of extracellular fluid (edema) in the skin or lung.
+A thick covering of skin protects most parts of the human body from the environment.
+Staphylococci from the skin and nose, or Streptococci from the throat and mouth, are two examples of opportunistic bacterial pathogens that are responsible for many serious infections resulting from breaches in epithelial barriers.
+The recent emergence of bacterial strains of Staphylococcus that are resistant to the antibiotics commonly used for treatment (for example, methicillin-resistant Staphylococcus aureus, or MRSA, which infects up to 50,000,000 people worldwide) is of particular concern.
+Papillomaviruses, which cause warts and cervical cancer, also take advantage of breaches in epithelial barriers.
+One efficient way for such a pathogen to cross the skin is to catch a ride in the saliva of a biting arthropod.
+A diverse group of bacteria, viruses, and protozoa has developed the ability to survive in insects and then use them as vectors to spread from one mammalian host to another.
+Whereas many epithelial barriers such as the skin and the lining of the mouth and large intestine are densely populated by normal flora, others, including the lining of the lower lung and the bladder, are normally kept nearly sterile.
+epithelial Surfaces Serve as Barriers to Infection
+
+In vertebrates, the first encounters with infectious organisms are typically at the epithelial surfaces that form the skin and line the respiratory, digestive, urinary, and reproductive tracts.
+The keratinized epithelial cells of the skin, for example, form a thick physical barrier, and the sebaceous glands in the skin secrete fatty acids and lactic acid, which inhibit bacterial growth.
+Moreover, as we discuss in Chapter 23, healthy skin and gut are populated by enormous numbers of harmless (and often helpful) commensal microbes, collectively called the normal flora, which compete for nutrients with pathogens; some also produce antimicrobial peptides that actively inhibit pathogen proliferation.
+They are also concentrated in lymphoid organs, such as the thymus, lymph nodes, and spleen (Figure 24–12), and many are also found in other organs, including skin, lung, and gut.
+Only some of the peripheral lymphoid organs (blue) and lymphatic vessels (green) are shown; many lymphocytes, for example, are found in the skin and respiratory tract.
+Others, however, mature and migrate via the blood to the peripheral (secondary) lymphoid organs—mainly the lymph nodes, spleen, and epithelium-associated lymphoid tissues in the gastrointestinal tract, respiratory tract, and skin.
+Pathogens generally enter the body through an epithelial surface, usually through the skin, gut, or respiratory tract.
+Lymphatic vessels carry antigens that enter through the skin or respiratory tract to local lymph nodes; antigens that enter through the gut end up in gut-associated peripheral lymphoid organs such as Peyer’s patches; and the spleen filters out antigens that enter the blood (see Figure 24–12).
+Although these γ/δ T cells normally make up only 5–10% of the T cells in human blood, they can be the dominant T cell population in epithelia (in the skin and gut, for example).
+Immature dendritic cells are located in most tissues—underlying epithelial layers of the skin and gut, for example—where they are constantly sampling and processing proteins in their environment.
+These effector cells secrete IL17, which recruits neutrophils and stimulates epithelial cells and fibroblasts in the skin and gut to produce pro-inflammatory cytokines.
+Gallo RL & Hooper LV (2012) epithelial antimicrobial defence of the skin and intestine.
+Nat.
+Rev.
+Immunol.
+12, 503–516.
+chemical carcinogens   Disparate chemicals that are carcinogenic—due to the ability to cause mutations—when fed to experimental animals or painted repeatedly on their skin.
+chemical group Certain combinations of atoms—such as methyl (–CH3), hydroxyl (–OH), carboxyl (–COOH), carbonyl  (–C=O), phosphate (–PO32–), sulfhydryl (–SH), and amino (–NH2) groups—that have distinct chemical and physical properties and influence the behavior of the molecule in which the group occurs.
+chemiosmotic coupling (chemiosmosis) Mechanism in which an electrochemical proton gradient across a membrane  (composed of a pH gradient plus a membrane potential) is used to drive an energy-requiring process, such as ATP production or the rotation of bacterial flagella.
+chemotaxis   Movement of a cell toward or away from some diffusible chemical.
+chiasma (plural chiasmata) X-shaped connection visible between paired homologous chromosomes during meiosis.
+Represents a site of chromosomal crossing-over, a form of genetic recombination.
+chlorophyll   Light-absorbing green pigment that plays a central part in photosynthesis in bacteria, plants, and algae.
+chloroplast   Organelle in green algae and plants that contains chlorophyll and carries out photosynthesis.
+cholera toxin   Secreted toxic protein of Vibrio cholerae responsible for causing the watery diarrhea associated with cholera.
+Comprises an A subunit with enzymatic activity and a B subunit that binds to host-cell receptors to direct subunit A to the host-cell cytosol.
+cholesterol An abundant lipid molecule with a characteristic four-ring steroid structure.
+Exists in many forms: type I, the most common, is found in skin, tendon, and bone; type II is found in cartilage; type IV is present in basal laminae.
+(Figures 3–23 and 19–40) collagen fibril   A higher-order collagen polymer of fibrillar collagens that assemble into thin structures (10–300 nm in diameter) many hundreds of micrometers long in mature tissues.
+ectoderm   Embryonic epithelial tissue that is the precursor of the epidermis and nervous system.
+edema factor One of the two A subunits of anthrax toxin; an adenylyl cyclase that catalyzes production of cAMP, leading to ion imbalance and consequent edema in the skin or lung.
+effector Bcl2 family proteins   Pro-apoptotic proteins of the intrinsic pathway of apoptosis that in response to an apoptotic stimulus become activated and aggregate to form oligomers in the mitochondrial outer membrane, inducing the release of cytochrome c and other intermembrane proteins.
+Bax and Bak are the main effector Bcl2 family proteins in mammalian cells.
+effector cell   Cell that carries out the final response or function in a particular process.
+elastic fiber   Extensible fiber formed by the protein elastin in many animal connective tissues, such as in skin, blood vessels, and lungs, which gives them their stretchability and resilience.
+elastin   Extracellular protein that forms extensible fibers (elastic fibers) in connective tissues.
+electrochemical gradient Combined influence of a difference in the concentration of an ion on two sides of a membrane and the electrical charge difference across the membrane (membrane potential).
+Ions or charged molecules can move passively only down their electrochemical gradient.
+electron microscope   Microscope that uses a beam of electrons to create the image.
+electron microscope (EM) tomography   Technique for viewing three-dimensional specimens in the electron microscope in which multiple views are taken from different directions by tilting the specimen holder.
+The views are combined computationally to give a three-dimensional image.
+electron-transport chain   Series of reactions in which electron carrier molecules pass electrons “down the chain” from higher to successively lower energy levels.
+The energy released during such electron movement can be used to power various processes.
+epidermis Epithelial layer covering the outer surface of the body.
+Has different structures in different animal groups.
+The outer layer of plant tissue is also called the epidermis.
+epigenetic inheritance Inheritance of phenotypic changes in a cell or organism that do not result from changes in the nucleotide sequence of DNA.
+Can be due to positive feedback loops of transcription regulators or to heritable modifications in chromatin such as DNA methylation or histone modifications.
+(Figure 7–53) epistasis analysis   Analysis to discover the order in which the genes act, by investigating if a mutation in one gene can mask the effect of a mutation in another gene when both mutations are present in the same organism or cell.
+epithelial tissues   Tissues, such as the lining of the gut or the epidermal covering of the skin, in which cells are closely bound together into sheets called epithelia.
+epithelium (plural epithelia) Sheet of cells covering the outer surface of a structure or lining a cavity.
+equilibrium   State in a chemical reaction where there is no net change in free energy to drive the reaction in either direction.
+The ratio of product to substrate reaches a constant value at chemical equilibrium.
+(Figure 2–30) equilibrium constant (K) The ratio of forward and reverse rate constants for a reaction.
+Equal to the association or affinity constant (Ka) for a simple binding reaction (A + B
+
+AB).
+See also affinity constant, dissociation constant.
+(See page 62)
+
+ER lumen Space enclosed by the membrane of the endoplasmic reticulum (ER).
+ER resident protein   Protein that remains in the endoplasmic reticulum (ER) or its membranes and carries out its function there, as opposed to proteins that are present in the ER only in transit.
+ER retention signal   Short amino acid sequence on a protein that prevents it from moving out of the endoplasmic reticulum (ER).
+Found on proteins that are resident in the ER and function there.
+ER signal sequence   N-terminal signal sequence that directs proteins to enter the endoplasmic reticulum (ER).
+Cleaved off by signal peptidase after entry.
+ER tail-anchored proteins   Membrane proteins anchored in the endoplasmic reticulum (ER) membrane by a single transmembrane α helix contained at their C-terminus.
+fibrillar collagen Class of fibril-forming collagens (including type I collagen, the most common type and the principal collagen of skin and bone) that have long ropelike structures with few or no interruptions and which assemble into collagen fibrils.
+fibroblast Common cell type found in connective tissue.
+Secretes an extracellular matrix rich in collagen and other extracellular matrix macromolecules.
+Migrates and proliferates readily in wounded tissue and in tissue culture.
+fibronectin   Extracellular matrix protein involved in adhesion of cells to the matrix and guidance of migrating cells during embryogenesis.
+Integrins on the cell surface are receptors for fibronectin.
+filopodium (plural filopodia) (microspike) Thin, spike-like protrusion with an actin filament core, generated on the leading edge of a crawling animal cell.
+neural crest   Collection of cells located along the line where the neural tube pinches off from the surrounding epidermis in the vertebrate embryo.
+Neural crest cells migrate to give rise to a variety of tissues, including neurons and glia of the peripheral nervous system, pigment cells of the skin, and the bones of the face and jaws.

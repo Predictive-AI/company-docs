@@ -1,0 +1,704 @@
+The facts are organized according to subject matter, whether medical specialty (e.g., Cardiovascular, Renal) or high-yield topic (e.g., Ethics) in medicine.
+Each subject is then divided into smaller subsections of related facts.
+Individual facts are generally presented in a logical approach, from basic definitions and epidemiology to History/Physical Exam, Diagnosis, and Treatment.
+Lists, mnemonics, and tables are used when helpful in forming key associations.
+Risk factors include coronary artery disease (CAD), hypertension, cardiomyopathy, valvular heart disease, and diabetes.
+Bradyarrhythmias and Conduction Abnormalities
+
+Sinus bradycardia Normal response to cardiovascular conditioning; can also result from sinus node dysfunction or from β-blocker or calcium channel blocker (CCB) excess.
+May be asymptomatic, but may also present with lightheadedness, syncope, chest pain, or hypotension.
+Ventricular rate < 60 bpm; normal P wave before every QRS complex.
+ACEIs can be used in patients with atherosclerotic vascular disease, DM, or hypertension.
+CXR: Cardiomegaly, cephalization of pulmonary vessels, pleural effusions, vascular plumpness, and prominent hila.
+Echocardiogram: ↓ EF and ventricular dilation.
+Lab abnormalities: BNP > 500, ↑ creatinine, ↓ sodium.
+ECG: Usually nondiagnostic, but MI or AF may precipitate acute exacerbations.
+Patients with chest pain refractory to medical therapy, a TIMI score of ≥ 3, a troponin elevation, or ST changes > 1 mm should be given heparin and scheduled for angiography and possible revascularization (percutaneous coronary intervention [PCI] or CABG).
+Think unstable angina if chest pain is new onset, accelerating, or occurring at rest.
+T AB LE 2.1 -1 0.
+TIMI Risk Score for Unstable Angina/NSTEMI
+
+DEATH, MI, OR URGENT CHARACTERISTICS POINT RISK SCORE DEATH OR MI REVASCULARIZATION
+
+History Age ≥ 65 years 1 0/1 3 5 ≥ 3 CAD risk factors (family history, DM, tobacco, hypertension, ↑ cholesterol) 1 2 3 8 Known CAD (stenosis > 50%) 1 3 5 13 ASA use in past seven days 1 4 7 20 Presentation 5 12 26 Severe angina (≥ 2 episodes within 24 hours) 1 6/7 19 41 ST deviation ≥ 0.5 mm 1 + cardiac marker 1 Risk score—total points (0–7)
+
+Higher-risk patients (risk score ≥ 3) beneft more from enoxaparin (vs.
+In the setting of three-vessel disease, left main coronary artery disease, discrete lesions not amenable to PCI, or diffuse disease with good target vessels, PCI should be attempted immediately for the lesion thought to be responsible for STEMI; the patient is a candidate for CABG afterward.
+Long-term treatment includes ASA, ACEIs, β-blockers, high-dose statins, and clopidogrel (if PCI was performed).
+Modify risk factors with dietary changes, exercise, and tobacco cessation.
+Arrhythmia is the most common complication and cause of death following acute MI; lethal arrhythmia is the most common cause of death following acute MI.
+Unable to perform PCI (diffuse disease)
+
+Stenosis of left main coronary artery Triple-vessel disease
+
+Total cholesterol > 200 mg/dL, LDL > 130 mg/dL, triglycerides > 500 mg/ dL, and HDL < 40 mg/dL are risk factors for CAD.
+ATP III Guidelines for Risk Stratifcation of Hypercholesterolemia
+
+CAD or CAD risk equivalentsa < 100 mg/dL (or < 70) > 100 mg/dL > 130 mg/dL 2+ risk factorsb < 130 mg/dL > 130 mg/dL > 160 mg/dL 0–1 risk factorb < 160 mg/dL > 160 mg/dL > 190 mg/dL a CAD risk equivalents = symptomatic carotid artery disease, peripheral arterial disease, abdominal aortic aneurysm, diabetes.
+The first intervention should be a 12-week trial of diet and exercise in a patient with no known atherosclerotic vascular disease.
+Commonly used lipid-lowering agents are listed in Table 2.1-12.
+The BP goal in uncomplicated hypertension is < 140/< 90.
+Renal bruits may signify renal artery stenosis as the cause of hypertension.
+Conduct cardiovascular, neurologic, ophthalmologic, and abdominal exams.
+Obtain a UA, BUN/creatinine, CBC, and electrolytes to assess the extent of end-organ damage.
+T AB LE 2.1 -1 2.
+Lipid-Lowering Agents
+
+HMG-CoA reductase inhibitors (statins) Atorvastatin, simvastatin, lovastatin, pravastatin, rosuvastatin Inhibit the rate-limiting step in cholesterol synthesis.
+↓ LDL, ↓ triglycerides ↑ LFTs, myositis, warfarin potentiation.
+Lipoprotein lipase stimulators (f brates) Gemf brozil ↑ lipoprotein lipase, leading to ↑ VLDL and triglyceride catabolism.
+↓ triglycerides, ↑ HDL GI upset, cholelithiasis, myositis, ↑ LFTs.
+Renal artery stenosis Especially common in patients < 25 and > 50 years of age with recent-onset hypertension.
+Etiologies include f bromuscular dysplasia (usually in younger patients) and atherosclerosis (usually in older patients).
+Diagnose with MRA or renal artery Doppler ultrasound.
+May be treated with angioplasty or stenting.
+Consider ACEIs as adjunctive or temporary therapy in unilateral disease.
+Major Classes of Antihypertensive Agents
+
+Diuretics Thiazide, loop, K+ sparing ↓ extracellular fuid volume and thereby ↓ vascular resistance.
+Hypokalemia (not with K+ sparing), hyperglycemia, hyperlipidemia, hyperuricemia, azotemia.
+α1-adrenergic blockers Prazosin, terazosin, phenoxybenzamine Cause vasodilation by blocking actions of norepinephrine on vascular smooth muscle.
+Orthostatic hypotension.
+Risk factors include hypertension, high cholesterol, other vascular disease, a family history, smoking, gender (males > females), and age.
+Exam demonstrates a pulsatile abdominal mass or abdominal bruits.
+The most common sites of origin are above the aortic valve and distal to the left subclavian artery.
+Clot formation in the large veins of the extremities or pelvis.
+The classic Virchow’s triad of risk factors includes venous stasis (e.g., from plane ﬂ ights, bed rest, or incompetent venous valves in the lower extremities), endothelial trauma (injury to the lower extremities), and hypercoagulable states (e.g., malignancy, pregnancy, OCP use).
+Presents with unilateral lower extremity pain, erythema, and swelling.
+Homans’ sign is calf tenderness with passive foot dorsiﬂexion (poor sensitivity and specificity for DVT).
+Femoropopliteal disease: Calf claudication; pulses below the femoral artery are absent.
+Wheal (or hive) An area of localized edema that follows vascular leakage and usually disappears within hours.
+Biopsy demonstrates perivascular edema.
+It can often be difficult to determine the cause.
+Treat with systemic antihistamines.
+Topical medications are of no benefit.
+SJS: Biopsy shows degeneration of the basal layer of the epidermis and perivascular mononuclear infiltrate with some eosinophils in the papillary dermis.
+Subepidermal blisters may also be seen.
+TEN: Biopsy shows full-thickness eosinophilic epidermal necrosis with cell-poor infiltrate; there is a sparse perivascular lymphocytic infiltrate.
+TEN vs.
+SSSS: On biopsy, TEN demonstrates full-thickness epidermal damage, whereas SSSS shows only superficial damage.
+The most important signs are tissue necrosis, a putrid discharge, bullae, severe pain, gas production, rapid burrowing through fascial planes, lack of classical tissue inﬂammatory signs, and intravascular volume loss.
+Local radiographs or CT scans show air in tissue.
+Biopsy from the edge of the lesion can be diagnostic.
+A surgical emergency.
+A vascular proliferative disease that has been attributed to a herpesvirus, HHV8, which is also called Kaposi’s sarcoma–associated herpesvirus (KSHV).
+There are several types of KS:
+
+The classic variant is characterized by multicentric vascular macules and coalescent papules and plaques on the lower extremities.
+It usually occurs in the elderly, with a preponderance of cases in patients of Ashkenazi Jewish or Mediterranean descent.
+More disseminated cases occur in African KS (endemic KS) and in immunocompromised patients.
+Epidemic HIV-associated KS is an aggressive form of the disease, and although less common since the advent of HAART, it remains the most common HIV-associated malignancy.
+Chronic complications Retinopathy (nonproliferative, proliferative) Diabetic nephropathy Neuropathy Macrovascular complications Appears when diabetes has been present for at least 3–5 years.
+Preventive measures include control of hyperglycemia and hypertension, annual eye exams, and laser photocoagulation therapy for retinal neovascularization.
+Characterized by glomerular hyperfltration followed by microalbuminuria.
+Preventive measures include ACEIs or ARBs and BP/glucose control.
+Cardiovascular, cerebrovascular, and peripheral vascular disease.
+Cardiovascular disease is the most common cause of death in diabetic patients.
+The goal BP is < 130/< 75; ↓ LDL to < 100 mg/dL; ↓ triglycerides to < 150 mg/dL.
+Patients should also be started on low-dose ASA.
+Antiplatelet agents (ASA) for patients at risk of cardiovascular disease or for those > 40 years of age.
+Regular screening for cardiovascular disease, nephropathy, retinopathy, neuropathy, and smoking cessation.
+See Table 2.3-2 for an outline of the complications of DM.
+Note that the presence of diabetes is equivalent to the highest risk for cardiovascular disease regardless of all other risk factors.
+Associated with an ↑ risk of CAD and mortality from a cardiovascular event.
+Presents with abdominal obesity, high BP, impaired glycemic control, and dyslipidemia.
+Three out of five of the following criteria must be met:
+
+Abdominal obesity (↑ waist girth): > 40 inches in men and > 35 inches in women.
+Triglycerides ≥ 150 mg/dL.
+HDL < 40 mg/dL in men and < 50 mg/dL in women.
+BP ≥ 130/85 mmHg or administration of antihypertensive drugs.
+Fasting glucose ≥ 100 mg/dL.
+Intensive weight loss, aggressive cholesterol lowering, and BP control.
+Metformin has been shown to slow the onset of diabetes in this high-risk population.
+Medullary Responsible for 6–8% of thyroid cancers; found in calcitonin-producing C cells; the prognosis is related to degree of vascular invasion.
+Hemorrhage (posterior ulcers that erode into the gastroduodenal artery), gastric outlet obstruction, perforation (usually anterior ulcers), intractable pain.
+Surgery is required in cases of complete SBO, vascular compromise (necrotic bowel), or symptoms lasting > 3 days without resolution.
+Exploratory laparotomy may be performed with lysis of adhesions, resection of necrotic bowel, and evaluation for stricture, IBD, and hernias.
+There is a 2% mortality risk for a nonstrangulated SBO; strangulated SBO is associated with up to a 25% mortality rate depending on the time between diagnosis and treatment.
+A second-look laparotomy or laparoscopy may be performed 18–36 hours after initial surgical treatment to reevaluate bowel viability if ischemia is a concern.
+Loss of peristalsis without structural obstruction.
+Angioplasty and thrombectomy +/– endovascular stenting for acute arterial thrombosis.
+Embolectomy for acute arterial embolism.
+Resection of infarcted bowel.
+Sepsis/septic shock, multisystem organ failure, death.
+See the Emergency Medicine chapter.
+Ischemic colitis is a known complication of AAA repair due to sacrifice of the inferior mesenteric artery.
+One unit of PRBCs should ↑ hemoglobin by 1 unit and hematocrit by 3–4 units.
+Surgical resection of the 1° cancer is the treatment of choice.
+Hesselbach’s triangle is an area bounded by the inguinal ligament, the inferior epigastric artery, and the rectus abdominis.
+Colic results from transient cystic duct blockage from impacted stones.
+Although risk factors include the 4 F’s—Female, Fat, Fertile, and Forty—the disorder is common and can occur in any patient.
+Flatulence can be thought of as a “5th F.” Other risk factors include OCP use, rapid weight loss, a family history, chronic hemolysis (pigment stones in sickle cell disease), small bowel resection, and TPN.
+Patients present with postprandial abdominal pain (usually in the RUQ) that radiates to the right subscapular area or the epigastrium.
+Pain is abrupt; is followed by gradual relief; and is often associated with nausea and vomiting, fatty food intolerance, dyspepsia, and ﬂ atulence.
+Gallstones may be asymptomatic in up to 80% of patients.
+Differential Diagnosis of Biliary Disease
+
+The cystic artery usually passes through the anatomic triangle of Calot, comprising the common hepatic duct, the cystic duct, and the inferior border of the liver.
+In patients with significant medical problems (including DM), delay cholecystectomy until acute inﬂ ammation resolves.
+Recurrent biliary colic, acute cholecystitis, choledocholithiasis, ascending cholangitis, gallstone ileus, gallstone pancreatitis.
+Etiologies include causes of chronic hepatitis, biliary tract disease (e.g., primary biliary cirrhosis, primary sclerosing cholangitis), right-sided heart failure, constrictive pericarditis, and Budd-Chiari syndrome (hepatic vein thrombosis 2° to hypercoagulability).
+Abdominal ultrasound with Doppler can assess liver size, the presence of ascites, and the patency of splenic and hepatic veins.
+The etiology of ascites can be established through measurement of the serum-ascites albumin gradient (SAAG = serum albumin – ascites albumin); see Table 2.6-9.
+right heart failure, splenic
+
+Spontaneous bacterial peritonitis: vein thrombosis, and
+
+Presents with fever, abdominal pain, and altered mental status.
+schistosomiasis.
+Serum-Ascites Albumin Gradient
+
+SAAG > 1.1 SAAG < 1.1
+
+Ascites is due to protein leakage: ■Nephrotic syndrome ■Tuberculosis ■Malignancy (e.g., ovarian cancer)
+
+Ascites is related to portal hypertension:
+
+Presinusoidal: Splenic or portal vein thrombosis, schistosomiasis
+
+Sinusoidal: Cirrhosis, massive hepatic metastases
+
+Postsinusoidal: Right heart failure, constrictive pericarditis, Budd-Chiari syndrome
+
+Spontaneous bacterial peritonitis is diagnosed by > 250 PMNs/mL or > 500 WBCs in the ascitic ﬂ uid.
+Use CT to detect a pancreatic mass, dilated pancreatic and bile ducts, the extent of vascular involvement (particularly the SMA, SMV, and portal vein), and metastases (hepatic).
+If a mass is not visualized, use ERCP or endoscopic ultrasound for better visualization.
+CA-19-9 is often elevated, but this measure lacks sensitivity and specificity.
+Most patients present with metastatic disease, and treatment is palliative.
+Intrinsic pathway—measured by PTT            (initiated by exposure of             collagen following vascular             trauma)
+
+Hemophilia B is characterized by factor IX deficiency.
+2 Hemophilia A is characterized by factor VIII deficiency.
+3 Thrombin is inactivated by antithrombin III.
+The rate of inactivation increases in the presence of heparin.
+* Vitamin K–dependent clotting factors (II, VII, IX, X).
+Their synthesis is inhibited by warfarin.
+FIGURE 2.7-1.
+Coagulation cascade.
+A defciency of a clotting factor that leads to a bleeding diathesis.
+Subtypes are distinguished on the basis of which factor is lacking (see Table 2.7-1).
+creatitis, intravascular hemolysis, vascular disorders (e.g., aortic aneurysm), massive tissue injury and trauma, drug reactions, acidosis, and ARDS.
+■Presentation varies according to whether the disease is acute or chronic:
+
+Acute: Presents with generalized bleeding out of venipuncture sites into organs, with ecchymoses and petechiae.
+Patients who are in shock may have acral cyanosis.
+They are also at ↑ risk of avascular necrosis of the hip.
+Serum immunologic evaluation, ANA levels, and a workup for collagen vascular disease may be merited.
+T AB LE 2.7 -1 0.
+Acquired vs.
+Intrinsic Neutropenia
+
+HEMATOLOGY/ONCOLOGY Acquired Drug induced (e.g., chemotherapy, ethanol, antibiotics, NSAIDs), usually by marrow suppression.
+Marrow-inf ltrating disorders.
+Postinfectious.
+Collagen vascular diseases (e.g., dermatomyositis, PAN).
+Drug induced (e.g., sulfonamides, iodides, ASA, phenytoin).
+Tissue fndings Vascular thrombi; tissue ischemia.
+Laboratory evidence of tissue destruction such as ↑ GGT, alkaline phosphatase, LDH, BUN, or creatinine.
+Gradual loss of organ function.
+Prevention Check ABO compatibility.
+N/A N/A Treatment Cytotoxic agents.
+Nonsuppurative: Acute rheumatic fever (see the Cardiovascular chapter), poststreptococcal glomerulonephritis.
+Suppurative: Cervical lymphadenitis, mastoiditis, sinusitis, otitis media, retropharyngeal or peritonsillar abscess, and, rarely, thrombophlebitis of the jugular vein (Lemierre’s syndrome) due to Fusobacterium, an oral anaerobe.
+Peritonsillar abscess may present with odynophagia, trismus (“lockjaw”), a muffed voice, unilateral tonsillar enlargement, and erythema, with the uvula and soft palate deviated away from the affected side.
+Culture abscess fuid and localize the abscess via intraoral ultrasound or CT.
+Treat with antibiotics and surgical drainage.
+Cardiovascular fndings include dilated aortic root, aortitis, aortic root aneurysms, and aortic regurgitation.
+■See Table 2.8-7.
+VDRL false positives are seen with Viruses (mononucleosis, HSV, HIV, hepatitis), Drugs/IV drug use, Rheumatic fever/Rheumatoid arthritis, and SLE/Leprosy.
+TABLE 2.8-7.
+Dark-f eld microscopy Identifes motile spirochetes (only 1° and 2° lesions).
+VDRL/RPR Rapid and cheap, but sensitivity is only 60–75% in 1° disease.
+Many false positives.
+FTA-ABS Sensitive and specifc.
+Used as a 2° diagnostic test.
+TPPAa Sensitivity and specifcity similar to FTA-ABS but easier to use.
+Becoming the 2° test of choice.
+a TPPA = T.
+pallidum particle agglutination test.
+Vascular phenomena: Septic emboli, septic infarcts, mycotic aneurysm,
+
+Janeway lesions.
+Immunologic phenomena: Glomerulonephritis, Osler’s nodes.
+Roth’s spots.
+Microbiological evidence that does not meet major criteria.
+prognosis for prosthetic valve endocarditis is poor.
+See the mnemonic PUS RIVER for indications for surgery.
+■Give antibiotic prophylaxis before dental work in patients with high-risk valvular disease (e.g., those with previous endocarditis or a prosthetic valve).
+Caused by the spore-forming gram-bacterium Bacillus anthracis.
+Osteomyelitis is associated with peripheral vascular disease, diabetes, penetrating soft tissue injuries, chronic decubitus ulcers, and IV drug abuse.
+Most people S.
+aureus IV drug user S.
+aureus or Pseudomonas Sickle cell disease Salmonella Hip replacement S.
+epidermidis Foot puncture wound Pseudomonas Chronic S.
+aureus, Pseudomonas, Enterobacteriaceae Diabetic Polymicrobial, Pseudomonas, S.
+aureus, streptococci, anaerobes
+
+Diabetic osteomyelitis should be treated with antibiotics targeting gramorganisms and anaerobes.
+Common Adult Orthopedic Injuries
+
+Shoulder dislocation Anterior dislocation: Most common; the axillary artery and nerve are at risk.
+Patients hold the arm in slight abduction and external rotation.
+Posterior dislocation: Rare; associated with seizure and electrocutions; can injure the radial artery.
+Patients hold the arm in adduction and internal rotation.
+Reduction followed by a sling and swath.
+Recurrent dislocations may need surgical repair.
+Hip dislocation Posterior dislocation: Most common (> 90%); occurs via a posteriorly directed force on an internally rotated, fexed, adducted hip (“dashboard injury”).
+Associated with a risk of sciatic nerve injury and avascular necrosis (AVN).
+Anterior dislocation: Can injure the obturator nerve.
+Closed reduction followed by abduction pillow/ bracing.
+Evaluate with CT scan after reduction.
+Colles’ fracture Involves the distal radius.
+Often results from a fall onto an outstretched hand, leading to a dorsally displaced, dorsally angulated fracture.
+Commonly seen in the elderly (osteoporosis) and children.
+Closed reduction followed by application of a long-arm cast; open reduction if the fracture is intra-articular.
+Commonly manifests as CREST syndrome (limited form), but can also occur in a diffuse form involving the skin as well as the GI, GU, renal, pulmonary, and cardiovascular systems.
+Risk factors include female gender and age 35–50.
+The most feared manifestation is blindness 2° to occlusion of the central retinal artery (a branch of the internal carotid artery).
+Risk factors include polymyalgia rheumatica (affects almost half of TA patients), age > 50, and female gender.
+Presents with new headache (unilateral or bilateral); scalp pain and temporal tenderness; and jaw claudication.
+Temporal artery biopsy: Look for thrombosis; necrosis of the media; and lymphocytes, plasma cells, and giant cells.
+Proximity to the brachial artery ↑ the risk of Volkmann’s contracture (results from compartment syndrome of the forearm).
+Symptoms are dependent on the vascular territory affected:
+
+Middle cerebral artery (MCA): Aphasia (dominant hemisphere), neglect (nondominant hemisphere), contralateral paresis and sensory loss in the face and arm, gaze preference toward the side of the lesion, homonymous hemianopia.
+Anterior cerebral artery (ACA): Contralateral paresis and sensory loss in the leg; cognitive or personality changes.
+Posterior cerebral artery (PCA): Homonymous hemianopia, memory deficits, dyslexia/alexia.
+Basilar artery: Coma, “locked-in” syndrome, cranial nerve palsies (e.g., diplopia), apnea, visual symptoms, drop attacks, dysphagia, dysarthria, vertigo, “crossed” weakness and sensory loss affecting the ipsilateral face and contralateral body.
+Lacunar: Pure motor or sensory stroke, dysarthria–clumsy hand syndrome, ataxic hemiparesis.
+Vascular studies of intracranial and extracranial disease include carotid ultrasound, transcranial Doppler, MRA, and angiography (see Figure 2.10-3).
+T AB LE 2.1 0-6.
+Modifiable and Nonmodifiable Risk Factors for Stroke
+
+FAME: Family history of MI or stroke Age > 60 Male gender Ethnicity (African-American, Hispanic, Asian) “Live the way a COACH SHoulDD”: CAD Obesity Atrial f brillation Carotid stenosis Hypercholesterolemia Smoking Hypertension Diabetes Drug use (cocaine or IV drugs)
+
+F IGU R E 2.1 0-2.
+CT/MRI findings in ischemic stroke in the right MCA territory.
+Vascular studies preand postendarterectomy.
+Contraindications to tPA therapy—
+
+Stroke or head trauma within the last three months
+
+Anticoagulation with INR > 1.7 or prolonged PTT
+
+Low platelet count (< 100,000/mm3)
+
+Elevated BP: Systolic > 185 or diastolic BP > 110
+
+Surgery in the past 14 days
+
+TIA (mild symptoms or rapid improvement of symptoms)
+
+GI or urinary bleeding in the past 21 days
+
+Seizures present at the onset of stroke (A) Carotid arteriogram showing stenosis of the proximal internal carotid artery.
+(B) Postop erative arteriogram with restoration of the normal luminal size following endarterectomy.
+(Reproduced, with permission, from Way LW.
+Current Surgical Diagnosis & Treatment, 10th ed.
+Endovascular coiling is an option for poor surgical candidates.
+Risk factors include hypertension, tumor, amyloid angiopathy (in the elderly), anticoagulation, and vascular malformations (AVMs, cavernous hemangiomas).
+Hx/PE: Presents with focal motor and sensory defcits that often worsen as the hematoma expands.
+Severe headache of sudden onset, nausea/ vomiting, seizures, lethargy, or obtundation may also be seen.
+Dx: Immediate noncontrast head CT (see Figure 2.10-5).
+Look for mass effect or edema that may predict herniation.
+Tx: Similar to that of SAH.
+Elevate the head of the bed and institute anti-seizure prophylaxis.
+Surgical evacuation may be necessary if mass effect is present.
+Several types of herniation may occur, including central, uncal, subfalcine, and tonsillar (see Figure 2.10-6 and Table 2.10-7).
+Typically occurs following head trauma (usually falls or assaults), leading to rupture of bridging veins and accumulation of blood between the dura and arachnoid membranes.
+Common in the elderly and alcoholics.
+Hx/PE: Presents with headache, changes in mental status, and contra-lateral hemiparesis.
+Changes may be subacute or chronic.
+May present as pseudodementia in the elderly.
+F IGU R E 2.1 0-5.
+Intraparenchymal hematoma.
+Head CT without contrast reveals the irregularly shaped hyperdensity with midline shift of the choroid plexus.
+(Reproduced, with permission, from Saunders CE.
+Current Emergency Diagno sis & Treatment, 4th ed.
+Stamford, CT: Appleton & Lange, 1992: 248.)
+
+Dx: CT demonstrates a crescent-shaped, concave hyperdensity acutely (isodense subacutely, hypodense chronically) that does not cross the mid-line (see Figure 2.10-7A).
+Tx: Surgical evacuation if symptomatic.
+Usually a result of a lateral skull fracture leading to a tear of the middle meningeal artery.
+Hx/PE: Obvious, severe trauma induces an immediate loss of consciousness followed by a lucid interval (minutes to hours).
+Uncal herniation
+
+F IGU R E 2.1 0-7.
+Subdural vs.
+epidural hematoma.
+(A) Subdural hematoma.
+Note the crescent shape and the mass effect with midline shift.
+(B) Epidural hematoma with classic biconvex lens shape.
+(Reproduced, with permission, from Aminoff MJ.
+Associated with vascular and brain neurotransmitter (serotonin) changes.
+First episodes require a workup to exclude disorders associated with Horner’s syndrome (e.g., carotid artery dissection or cavernous sinus infection).
+Tx:
+
+Acute therapy: High-ﬂ ow O2 (100% non-rebreather), dihydroergotamine, octreotide, sumatriptan or zolmitriptan.
+Prophylactic therapy: Transitional (prednisone, ergotamine), maintenance (verapamil, methysergide, lithium, valproic acid, topiramate).
+Considered by some to be a milder form of migraine headache.
+More common in females than in males.
+Hx/PE: Presents with tight, bandlike pain that is not associated with sensory phobia, nausea/vomiting, or auras and is brought on by fatigue or stress.
+Nonspecific symptoms (e.g., anxiety, poor concentration, difficulty sleeping) may also be seen.
+May be generalized or most intense in the frontal, occipital, and neck regions.
+Usually occurs at the end of the day.
+Dx: A diagnosis of exclusion.
+Be particularly aware of giant cell arteritis in patients > 50 years of age with new headaches; always obtain an ESR even if headaches are mild and unassociated with constitutional or vascular symptoms.
+A brain
+
+MRI with vascular imaging (e.g., MRA) may help assess potential intracranial pathology, particularly cerebrovascular disease.
+■ Tx: Classically, a low-sodium diet and diuretic therapy were first-line treatments.
+In patients < 50 years of age, a history of recent trauma or of severe, abrupt-onset, or persistent pain (> 72 hours) should raise concern for vertebral artery dissection with TIAs.
+A brain MRI with vascular imaging (e.g., MRA) is sometimes indicated to assess potential intracranial pathology, particularly cerebrovascular disease.
+Episodic ataxia type 2 can be corroborated by genetic testing.
+Tx: Can usually be prevented through migraine medication, diet, or lifestyle changes.
+Benzodiazepines or antiemetics may be tried.
+Surgical therapies are not indicated.
+Rule out vertebral artery dissection in those with persistent head or neck pain and intermittent isolated dizziness or vertigo.
+■Typically follows a prodrome of lightheadedness or dizziness, muff ed sounds, constricting vision, diffuse weakness, diaphoresis, or pallor.
+Consider an echocardiogram, a tilt-table test, or neuroimaging, especially vascular.
+Tx: Treat the underlying cause; avoid triggers.
+MRI or CT may show atrophy and can rule out other causes, particularly vascular dementia, normal pressure hydrocephalus, and chronic subdural hematoma.
+PET imaging shows nonspecific bilateral temporoparietal hypometabolism.
+CSF is normal.
+Dementia associated with a history of stroke and cerebrovascular disease is the second most common type of dementia.
+Risk factors include age, hypertension, diabetes, embolic sources, and a history of stroke.
+Criteria for the diagnosis of vascular dementia include the presence of dementia and two or more of the following:
+
+Focal neurologic signs on exam.
+Symptom onset that was abrupt, stepwise, or related to stroke.
+Protocols for the prevention and treatment of vascular dementia are the same as those for stroke.
+A rare, progressive form of dementia characterized by atrophy of the frontal and temporal lobes.
+If a patient shows abrupt changes in symptoms over time rather than a steady decline, think vascular dementia.
+If a patient presents with rapid cognitive decline over the course of weeks to months, think CJD.
+The diagnosis is suggested by clinical features.
+The gait is classically described as “magnetic” or with “feet glued to the ﬂoor,” as the forefoot is not completely dorsally extended.
+LP or continuous lumbar CSF drainage for several days reveals normal pressure but may cause clinically significant improvement of the patient’s symptoms.
+CT or MRI shows ventricular enlargement out of proportion to sulcal atrophy.
+Surgical CSF shunting is the treatment of choice.
+Although it is the most common prion disease, CJD remains an extremely rare form of dementia.
+It is often caused by disorders other than idiopathic Parkinson’s disease, most commonly multiple subcortical infarcts (“vascular parkinsonism”).
+They occur at the gray-white junction; may be multiple discrete nodules; and are characterized by rapid growth, invasiveness, necrosis, and neovascularization.
+More common in males than in females, except for meningiomas.
+Gadolinium-enhanced MRI is generally better for visualizing soft tissue tumors and vascularity, but CT is better for
+
+TABLE 2.10-10.
+a Associated with ↑ homocysteine and ↑ risk of vascular events.
+Exudative or neovascular (“wet”) macular degeneration: Much less common, but associated with more rapid and severe vision damage.
+Funduscopy by an ophthalmologist reveals drusen and/or pigmentary changes in patients with atrophic AMD.
+Hx/PE:
+
+Central retinal artery occlusion: Presents with sudden, painless, unilateral blindness.
+Central retinal vein occlusion: Characterized by rapid, painless vision loss of variable severity.
+Tx:
+
+Central retinal artery occlusion: Intra-arterial thrombolysis of the ophthalmic artery within eight hours of onset of symptoms may produce benefit in some patients, although evidence remains controversial.
+Central retinal vein occlusion: Laser photocoagulation has variable results.
+distention
+
+Peripheral vascular Progressive decrease to term.
+Vitamin A and derivatives ↑ SAB rate, microtia, thymic agenesis, cardiovascular defects, craniofacial dysmorphism, microphthalmia, cleft lip or cleft palate, mental retardation.
+Umbilical artery pH was 7.05 and PO2 was 11 mmHg.
+(Reproduced, with permission, from Cunningham FG et al.
+Williams Obstetrics, 22nd ed.
+New York: McGraw-Hill, 2005: Fig.
+18-17.)
+
+Accelerations: Onset of an ↑ in FHR to a peak in < 30 seconds.
+Reassuring because they indicate fetal ability to appropriately respond to the environment.
+Decelerations: See Table 2.11-10.
+In general, antepartum fetal surveillance is used in pregnancies in which the risk of antepartum fetal demise is ↑.
+Testing is initiated in most at-risk patients
+
+TABLE 2.11-10.
+Umbilical artery Doppler velocimetry: With IUGR, there is reduction and even reversal of umbilical artery diastolic fow.
+The test is of benef t only when IUGR is suspected.
+Oligohydramnios (AFI < 5 cm) always warrants further workup.
+Uterine contractions and cervical dilation result in visceral pain (T10–L1).
+Descent of the fetal head and pressure on the vagina and perineum result in somatic pain (pudendal nerve, S2–S4).
+In the absence of a medical contraindication, maternal request is a suffcient medical indication for pain relief during labor.
+Then: Perform fetal monitoring with NST, CST, BPP, and umbilical artery Doppler velocimetry.
+a For all uterine causes, when bleeding persists after conventional therapy, uterine/internal iliac artery ligation or hysterectomy can be lifesaving.
+For persistent postpartum fever that is not responsive to broad-spectrum antibiotics, think septic pelvic thrombophlebitis, in which pelvic infection leads to infection of the vein wall and intimal damage, leading in turn to thrombogenesis.
+The clot is then invaded by microorganisms.
+Suppuration follows, with liquefaction, fragmentation, and, finally, septic embolization.
+Presents with abdominal and back pain and a picket-fence fever curve (“hectic” fevers) with wide swings from normal to as high as 41°C (105.8°F).
+■ Vasomotor symptoms: ■HRT (combination estrogen and progestin):
+
+HRT has been shown to ↑ cardiovascular morbidity and mortality and may ↑ the incidence of breast and endometrial cancers.
+For this reason, clinicians should thoroughly review the risks and benef ts of HRT before initiating treatment.
+Posthysterectomy patients do not need progestin.
+Cardiovascular risk factors and lipid levels: Diet, weight loss, and exercise plus potentially lipid-controlling medication (e.g., statins).
+GnRH analogs (leuprolide or nafarelin) to ↓ the size of myomas, suppress further growth, and ↓ surrounding vascularity.
+Also used prior to surgery.
+Surgery: Emergent surgery is indicated for torsion of a pedunculated myoma.
+Uterine artery embolization (~ 25% will need further invasive treatment).
+Infertility may be due to a myoma that distorts the uterine cavity and plays a role similar to that of an IUD.
+Risk factors include HPV (types 16, 18, and 31), lichen sclerosus, infrequent medical exams, diabetes, obesity, hypertension, cardiovascular disease, and immunosuppression.
+Presents with pruritus, pain, or ulceration of the mass.
+CXR may show ↑ pulmonary vascular markings.
+Most small VSDs close spontaneously; patients should be monitored via echocardiography.
+CXR reveals cardiomegaly and ↑ pulmonary vascular markings.
+Most lesions are small defects that may close spontaneously and do not require treatment.
+Failure of the ductus arteriosus to close in the first few days of life, leading to a left-to-right shunt from the aorta to the pulmonary artery.
+A color ﬂow Doppler demonstrating blood ﬂow from the aorta into the pulmonary artery is diagnostic.
+With larger PDAs, echocardiography shows left atrial and left ventricular enlargement.
+ECG may show LVH, and CXR may show cardiomegaly if large lesions.
+Occurs just below the left subclavian artery in 98% of patients.
+The condition is associated with Turner’s syndrome, berry aneurysms, and male gender.
+More than two-thirds of patients have a bicuspid aortic valve.
+Often presents in childhood with asymptomatic hypertension.
+Lower extremity claudication, syncope, epistaxis, and headache may be present.
+The classic physical exam finding is a systolic BP that is higher in the upper extremities; the difference in BP between the left and right arm can indicate the point of coarctation.
+Additional findings include weak femoral pulses, radiofemoral delay, a short systolic murmur in the left axilla, and a forceful apical impulse.
+In infancy, critical coarctation requires a patent PDA for survival.
+Such infants may present in the first few weeks of life in a shocklike state when the PDA closes.
+Differential cyanosis may be seen with lower oxygen saturation in the left arm and lower extremities (postductal areas) as compared to the right arm (preductal area).
+Echocardiography and color ﬂow Doppler are diagnostic.
+In this condition, the aorta is connected to the right ventricle and the pulmonary artery to the left ventricle, creating parallel pulmonary and systemic circulations.
+Without a septal defect or a PDA, it is incompatible with life.
+Risk factors include diabetic mothers and, rarely, DiGeorge syndrome (see the mnemonic CATCH 22).
+■Critical illness and cyanosis typically occur immediately after birth.
+Reverse differential cyanosis may be seen if left ventricular outﬂow tract obstruction (e.g., coarctation, aortic stenosis) is also present.
+■Exam reveals tachypnea, progressive hypoxemia, and extreme cyanosis.
+Some patients have signs of CHF, and a single loud S2 is often present.
+There may not be a murmur if no VSD is present.
+Echocardiography.
+CXR may show a narrow heart base, absence of the main pulmonary artery segment (“egg-shaped silhouette”), and ↑ pulmonary vascular markings.
+Start IV PGE1 to maintain or open the PDA.
+If surgery is not feasible within the first few days of life or if the PDA cannot be maintained with prostaglandin, perform balloon atrial septostomy to create or enlarge an ASD.
+Surgical correction (arterial or atrial switch).
+Children often squat for relief (↑ systemic vascular resistance) during hypoxemic episodes (“tet spells”).
+Hypoxemia may lead to FTT or mental status changes.
+Exam reveals a systolic ejection murmur at the left upper sternal border (right ventricular outﬂow obstruction), a right ventricular heave, and a single S2.
+Echocardiography and catheterization.
+CXR shows a “boot-shaped” heart with ↓ pulmonary vascular markings.
+Remember that a VSD may result in ↑ pulmonary vascular markings.
+ECG shows right-axis deviation and RVH.
+Untreated children may begin to develop coronary artery aneurysms (40%); all patients should be assessed by echocardiography at diagnosis.
+Referral to a pediatric cardiologist and routine follow-up echocardiograms to assess for progression of coronary artery aneurysms are important parts of ongoing management.
+Dementia
+
+Causes of dementia—
+
+Degenerative diseases (Parkinson’s, Huntington’s)
+
+Endocrine (thyroid, parathyroid, pituitary, adrenal)
+
+Metabolic (alcohol, electrolytes, vitamin B12 def ciency, glucose, hepatic, renal, Wilson’s disease)
+
+Exogenous (heavy metals, carbon monoxide, drugs)
+
+Infection (meningitis, encephalitis, endocarditis, syphilis, HIV, prion diseases, Lyme disease)
+
+Stroke/Structure (vascular dementia, ischemia, vasculitis, normal pressure hydrocephalus)
+
+Level of attention Impaired (f uctuating).
+Usually alert.
+Onset Acute.
+Gradual.
+Course Fluctuating from hour to hour.
+Progressive deterioration.
+Consciousness Clouded.
+Intact.
+Hallucinations Present (often visual or tactile).
+Occur in approximately 30% of patients in highly advanced disease.
+Prognosis Reversible.
+Largely irreversible, but up to 15% of cases are due to treatable causes and are reversible.
+Major causes of delirium—
+
+It is common for delirium to be superimposed on dementia.
+MDEs can be present in major depressive disorder or in bipolar disorder types I and II.
+Provide environmental cues and a rigid structure for the patient’s daily life.
+Cholinesterase inhibitors are used to treat.
+Low-dose antipsychotics may be used for agitation.
+Avoid benzodiazepines, which may worsen disinhibition and confusion.
+Family, caregiver, and patient education and support are imperative.
+An acute disturbance of consciousness with altered cognition that develops over a short period of time (usually hours to days).
+Children, the elderly, and hospitalized patients (e.g., ICU psychosis) are particularly susceptible.
+Major causes are outlined in the mnemonic I WATCH DEATH.
+Symptoms are potentially reversible if the underlying cause can be treated.
+Presents with acute onset of waxing and waning consciousness with lucid intervals and perceptual disturbances (hallucinations, illusions, delusions).
+Patients may be combative, anxious, paranoid, or stuporous.
+Also characterized by a ↓ attention span and short-term memory, a reversed sleep-wake cycle, and ↑ symptoms at night (sundowning).
+Serotonin syndrome (fever, myoclonus, mental status changes, cardiovascular collapse) can occur if SSRIs are used with MAOIs.
+Anxiety, seizures, delirium, life-threatening cardiovascular collapse.
+CXR: ↑ bronchovascular markings; tram lines (parallel lines outlining dilated bronchi as a result of peribronchial inf ammation and f brosis); areas of honeycombing.
+Causes include idiopathic interstitial pneumonias, collagen vascular disease, granulomatous disorders, drugs, hypersensitivity disorders, pneumoconiosis, and eosinophilic pulmonary syndromes.
+Presents with shallow, rapid breathing; dyspnea with exercise; and a nonproductive cough.
+Vascular shunt within lungs 1.
+Airways disease (asthma, COPD) 2.
+Pulmonary vascular disease V/Q mismatch 1.
+No evidence of cardiac origin (capillary wedge pressure < 18 mmHg or no clinical evidence of elevated left atrial pressure).
+There is no standard treatment.
+Treat the underlying disease and maintain adequate perfusion to prevent end organ damage.
+Minimize injury induced by mechanical ventilation by ventilating with low tidal volumes.
+Causes of pulmonary hypertension include left heart failure, mitral valve disease, and ↑ resistance in the pulmonary veins, including hypoxic vasoconstriction.
+Ninety-f ve percent of emboli originate from DVTs in the deep leg veins.
+A large flling defect in the pulmonary artery is evident on pulmonary angiogram.
+Classifed as follows:
+
+Transudate: 2° to ↑ pulmonary capillary wedge pressure (PCWP) or ↓ oncotic pressure.
+Exudate: 2° to ↑ pleural vascular permeability.
+Table 2.15-8 lists the possible causes of both transudates and exudates.
+Presents with dyspnea, pleuritic chest pain, and/or cough.
+Exam reveals dullness to percussion and ↓breath sounds over the effusion.
+A pleural friction rub may be present.
+TABLE 2.15-8.
+Causes of Pleural Effusions
+
+CHF Cirrhosis Nephrotic syndrome Pneumonia (parapneumonic effusion) TB Malignancy Pulmonary embolism Collagen vascular disease (rheumatoid arthritis, SLE) Pancreatitis Trauma
+
+Complicated parapneumonic effusions necessitate chest tube drainage.
+Presentation of pneumothorax:
+
+CXR shows costophrenic angle blunting.
+Thoracentesis is indicated for new effusions > 1 cm in decubitus view, except with bilateral effusions and other clinical evidence of CHF.
+The effusion is an exudate if it meets Light’s criteria:
+
+The ratio of pleural to serum protein is > 0.5 or
+
+The ratio of pleural to serum LDH is > 0.6 or
+
+Pleural fuid LDH is more than two-thirds the upper normal limit of serum LDH
+
+A parapneumonic effusion is classifed as complicated in the setting of a  Gram stain or culture or a pH < 7.2 (normal is 7.6) or a glucose level of < 60.
+The presence of pus indicates an empyema.
+Treatment is directed toward the underlying condition causing the effusion.
+Complicated parapneumonic effusions and empyemas require chest tube drainage in addition to antibiotic therapy.
+■Suspect tension pneumothorax in the presence of tracheal deviation, respiratory distress, falling O2 saturation, hypotension, and distended neck veins.
+Causes of Acute Renal Failure
+
+Acute tubular necrosis (ATN) Acute/allergic interstitial nephritis Glomerulonephritis Thromboembolism Renovascular disease (HUS/TTP, scleroderma) Prostatic disease Nephrolithiasis Pelvic tumors Recent pelvic surgery Retroperitoneal f brosis
+
+Hypovolemia (hemorrhage, dehydration, burns) Cardiogenic shock (↓ CO) Systemic vasodilation (sepsis, burns) Anaphylaxis Drugs (ACEIs, ARBs, NSAIDs) Renal artery stenosis Cirrhosis with ascites
+
+T AB LE 2.1 6-4.
+Microscopic hematuria; biopsy shows sclerosis in capillary tufts.
+Prednisone, cytotoxic therapy, ACEIs/ARBs to ↓ proteinuria.
+Membranous nephropathy The most common nephropathy in Caucasian adults.
+Ask about risk factors (diabetes, peripheral vascular disease), medication use, recent life changes, and psychological stressors.
+Tumors can spread along the renal vein to the IVC and can metastasize to lung and bone.
+Left-sided varicocele may seen in males (due to tumor blockage of the left gonadal vein, which empties into the left renal vein; the right gonadal vein empties directly into the IVC).
+Anemia is common at presentation, but polycythemia due to ↑ erythropoietin production may be seen in 5–10% of patients.
+■Complete neurovascular assessment is critical; check pulses, motor function, and sensory function.
+Arteriography and surgical management are required for patients with suspected vascular injuries.
+Nerve injuries generally require surgical repair.
+Bleed is from the medial meningeal artery (the higher arterial pressure is able to push the dura away from the skull, causing the lens shape on imaging).
+These bleeds cannot cross suture lines but can expand rapidly and cause herniation and death.
+Patients classically have loss of consciousness immediately after the injury and then have a “lucid interval” after which they become comatose.
+Subdural hematomas: Follow the curve of the skull and result from shearing of the dural bridging veins.
+These bleeds can cross suture lines.
+Rising intraluminal pressure leads to vascular compromise of the appendix, ischemia, necrosis, and possible perforation.
+The area is painful and erythematous, but blisters are not present, and capillary refill is intact.
+Looks like a sunburn.
+a PCWP = pulmonary capillary wedge pressure.
+b PVR = peripheral vascular resistance.
+Remove the patient from the cold or windy environment and remove wet clothing.
+In mild cases, rewarm the patient with blankets or warm water.
+In more severe cases, the patient may need a heating blanket, warmed oxygen, or warm IV ﬂuids.
+Vitamin B2 (ribofavin) Angular stomatitis, cheilosis, corneal vascularization.
+Vitamin B3 (niacin) Pellagra (diarrhea, dermatitis, dementia).
+Renal artery stenosis, coarctation of the aorta, pheochromocytoma, Conn’s syndrome, Cushing’s syndrome, unilateral renal parenchymal disease, hyperthyroidism, hyperparathyroidism.
+Evaluation of a pulsatile abdominal mass and bruit.
+Indications for surgical repair of abdominal aortic aneurysm.
+Treatment for acute coronary syndrome.
+What is metabolic syndrome?
+Appropriate diagnostic test?
+The 6 P’s of ischemia due to peripheral vascular disease.
+Virchow’s triad.
+The most common cause of hypertension in young women.
+The most common cause of hypertension in young men.
+Abdominal ultrasound and CT.
+> 5.5 cm, rapidly enlarging, symptomatic, or ruptured.
+Morphine, O2, sublingual nitroglycerin, ASA, IV β-blockers, heparin.
+Avascular necrosis.
+Wrist drop, loss of thumb abduction.
+Duchenne muscular dystrophy.
+Developmental dysplasia of the hip.
+If severe, consider a Pavlik harness to maintain abduction.
+Slipped capital femoral epiphysis.
+AP and frog-leg lateral view.
+Multiple myeloma.
+What lobe and vascular distribution?
+The most common cause of SAH.
+A crescent-shaped hyperdensity on CT that does not cross the midline.
+A history significant for initial altered mental status with an intervening lucid interval.
+Diagnosis?
+Most likely source?
+Treatment?
+CSF findings with SAH.
+Cluster headache.
+Antihypertensives, antidepressants, anticonvulsants.
+Prolactinoma.
+Dopamine agonists (e.g., bromocriptine).
+Broca’s aphasia.
+Frontal lobe, left MCA distribution.
+Trauma; the second most common is berry aneurysm.
+Subdural hematoma—bridging veins torn.
+Epidural hematoma.
+Middle meningeal artery.
+High-dose aspirin for inﬂammation and fever; IVIG to prevent coronary artery aneurysms.
+Phototherapy (mild) or exchange transfusion (severe).
+Hypoxemia and pulmonary edema with normal pulmonary capillary wedge pressure.
+Sequelae of asbestos exposure.
+Cardiomegaly, prominent pulmonary vessels, Kerley B lines, “bat’s-wing” appearance of hilar shadows, and perivascular and peribronchial cuffing.
+CO, ↓ pulmonary capillary wedge pressure (PCWP), peripheral vascular resistance (PVR).
+CO, ↑ PCWP, ↑ PVR.
+CO, ↓ PCWP, ↓ PVR.
+Treatment of septic shock.
+Treatment of cardiogenic shock.
+Treatment of hypovolemic shock.
+Treatment of anaphylactic shock.
+Supportive treatment for ARDS.
+Signs of air embolism.
+Trauma series.
+Pseudomonas.
+Parkland formula.
+50 cc/hr.
+30 cc/hr.
+Box 31479 Palm Beach Gardens, FL 33420 (800) 645-3985 Fax: (561) 622-4858 info@youelsprep.com www.youelsprep.com
+
+A-a alveolar-arterial (oxygen gradient) AAA abdominal aortic aneurysm AAMC Association of American Medical
+
+Colleges ABG arterial blood gas ABI ankle-brachial index ABVD Adriamycin (doxorubicin), bleomycin, vinblastine, dacarbazine AC abdominal circumference ACA anterior cerebral artery ACC American College of Cardiology ACE angiotensin-converting enzyme ACEI angiotensin-converting enzyme (protocol) ACTH adrenocorticotropic hormone AD Alzheimer’s disease ADA American Diabetes Association,
+
+Americans with Disabilities Act ADH antidiuretic hormone ADHD attention-defcit hyperactivity disorder ADPKD autosomal-dominant polycystic disease 5-aminosalicylic acid acetylsalicylic acid atypical squamous cells atypical squamous cells suspicious of high-grade dysplasia atypical squamous cells of tachycardia abdominal x-ray British anti-Lewisite (dimercaprol), cytoplasmic antibody CBC complete blood count CBT cognitive-behavioral therapy, computer-based testing CCB calcium channel blocker CCS computer-based case simulation CD cluster of differentiation CEA carcinoembryonic antigen CF cystic f brosis CFU colony-forming unit CGD chronic granulomatous disease cGMP cyclic guanosine monophosphate CHF congestive heart failure CHOP cyclophosphamide (Cytoxan), hydroxydaunorubicin (Adriamycin), Oncovin (vincristine), prednisone
+
+CI conf dence interval CIN candidate identif cation number, cervical intraepithelial neoplasia CJD Creutzfeldt-Jakob disease CK clinical knowledge, creatine kinase CKD chronic kidney disease CK-MB creatine kinase, MB fraction CLL chronic lymphocytic leukemia CML chronic myelogenous leukemia CMP comprehensive metabolic panel CMV cytomegalovirus CN cranial nerve CNS central nervous system CO carbon monoxide COGME Council on Graduate Medical disease continuous positive airway pressure cardiopulmonary resuscitation child protective services creatinine crown-rump length C-reactive protein clinical skills central sleep apnea combined system disease cerebrospinal f uid contraction stress test computed tomography carpal tunnel syndrome cerebrovascular accident central venous pressure chorionic villus sampling chest x-ray dilation and curettage dilation and evacuation developmental age diastolic blood pressure desmopressin acetate diethylstilbestrol dual-energy x-ray absorptiometry direct f uorescent antibody dehydroepiandrosterone dehydroepiandrosterone sulfate Department of Homeland Security diabetes insipidus disseminated intravascular coagulation distal interphalangeal (joint) diabetic ketoacidosis diffusion capacity of carbon monoxide diabetes mellitus disease-modifying antirheumatic drug Duchenne muscular dystrophy dimercaptosuccinic acid deoxyribonucleic acid do not intubate do not resuscitate durable power of attorney for health acid Diagnostic and Statistical Manual (of mental disorders) diphtheria, tetanus, acellular pertussis (vaccine) deep tendon ref exes
+
+ENT ear, nose, and throat
+
+ER emergency room, estrogen receptor
+
+FeNa fractional excretion of sodium
+
+FiO2 fraction of inspired oxygen
+
+FSMB Federation of State Medical Boards
+
+FTT failure to thrive
+
+HHV 5-HIAA Hib 5-f uorouracil fever of unknown origin forced vital capacity glucose-6-phosphate dehydrogenase gestational age gamma-aminobutyric acid global assessment of functioning group A streptococcus glioblastoma multiforme, glomerular basement membrane group B streptococcus, Guillain- stimulating factor gram-negative rod gonadotropin-releasing hormone gestational trophoblastic disease genitourinary graft-versus-host disease hematoxylin and eosin highly active antiretroviral therapy hepatitis A virus hemoglobin A1c hepatitis B core antibody hepatitis B core antigen hepatitis B surface antibody hepatitis B surface antigen hepatitis B virus human chorionic gonadotropin hairy cell leukemia hydrochlorothiazide hepatitis C virus Huntington’s disease, Hodgkin’s nonketotic (coma) hyperosmolar hyperglycemic state,
+
+Joint National Committee on Prevention, Detection, Evaluation, and Treatment of High Blood Pressure juvenile rheumatoid arthritis jugular venous distention jugular venous pulse potassium hydroxide Kaposi’s sarcoma Kaposi’s sarcoma–related herpesvirus kidney, ureter, bladder left anterior descending (artery) left atrial enlargement left bundle branch block large bowel obstruction low back pain lateral collateral ligament lactate dehydrogenase low-density lipoprotein loop electrosurgical excision procedure lower esophageal sphincter liver function test lymphogranuloma venereum luteinizing hormone left lower quadrant lower motor neuron last menstrual period low-molecular-weight heparin lumbar puncture lactated Ringer’s, likelihood ratio low-grade squamous intraepithelial lesion latent tuberculosis infection left upper quadrant left ventricular hypertrophy membrane attack complex, concentration medial collateral ligament metacarpophalangeal (joint) mean corpuscular volume,
+
+MgSO4 magnesium sulfate MGUS monoclonal gammopathy of undetermined signif cance MHPSA Mental Health Professional Shortage
+
+Area MI myocardial infarction MIBG metaiodobenzylguanidine (scan) MMA methylmalonic acid MMF mycophenolate mofetil MMR measles, mumps, rubella (vaccine) MoM multiple of the median MOPP mechlorethamine, Oncovin (vincristine), procarbazine, prednisone MPTP 1-methyl-4-phenyl-1,2,3,6 cholangiopancreatography MRI magnetic resonance imaging MRSA methicillin-resistant S.
+aureus MS multiple sclerosis MSAFP maternal serum α-fetoprotein MSSA methicillin-susceptible S.
+aureus MTP metatarsophalangeal (joint) MUA manual uterine aspiration MUA/P Medically Underserved Area and
+
+Population MuSK muscle-specif c kinase MVA motor vehicle accident NaHCO3 sodium bicarbonate NBME National Board of Medical disorder oral contraceptive pills overdose operating room open reduction and internal f xation obstructive sleep apnea over the counter partial pressure of carbon dioxide in cytoplasmic antibody partial pressure of oxygen in arterial blood pregnancy-associated plasma protein A period acid–Schiff posterior cerebral artery percutaneous coronary intervention polycystic kidney disease posterior cruciate ligament partial pressure of carbon dioxide polycystic ovarian syndrome phencyclidine hydrochloride polymerase chain reaction polycythemia vera, pneumococcal vaccine pulmonary capillary wedge pressure patent ductus arteriosus phosphodiesterase pulseless electrical activity positive end-expiratory pressure positron emission tomography pulmonary function test prostaglandin protease inhibitor posterior inferior cerebellar artery pelvic inf ammatory disease proximal interphalangeal (joint) polycystic kidney disease phenylketonuria point of maximal impulse promyelocytic leukemia polymorphonuclear (leukocyte) paroxysmal nocturnal dyspnea per os (by mouth) partial pressure of oxygen product of conception tuberculin) PPI proton pump inhibitor PPROM preterm premature rupture of vaccine, positive predictive value PR per rectum, progesterone receptor PRBC packed red blood cell PRN pro re nata (as needed) PROM premature rupture of membranes PSA prostate-specif c antigen PT prothrombin time PTCA percutaneous transluminal coronary angioplasty PTH parathyroid hormone PTHrP parathyroid hormone–related protein PTSD post-traumatic stress disorder PTT partial thromboplastin time PUD peptic ulcer disease PUVA psoralen plus ultraviolet A PVC premature ventricular contraction PVR peripheral vascular resistance PVS persistent vegetative state QD once a day RA rheumatoid arthritis RAIU radioactive iodine uptake RBBB right bundle branch block RBC red blood cell RDS respiratory distress syndrome RDW red cell distribution width REM rapid eye movement RF rheumatoid factor RLQ right lower quadrant ROM range of motion, rupture of
+
+Information System Student and Exchange Visitor Program syndrome of inappropriate secretion
+
+TMJ temporomandibular joint TMP-SMX trimethoprim-sulfamethoxazole TMS transcranial magnetic stimulation TNF tumor necrosis factor TNM tumor, node, metastasis (staging) TOEFL Test of English as a Foreign
+
+Language tPA tissue plasminogen activator TPN total parenteral nutrition TPO thyroid peroxidase TPPA  T.
+pallidum particle agglutination purpura TURP transurethral resection of the prostate TV tidal volume UA urinalysis UMN upper motor neuron URI upper respiratory infection USDA United States Department of
+
+Examination urinary tract infection ultraviolet Department of Veterans Affairs vital capacity voiding cystourethrography Venereal Disease Research
+
+Laboratory vascular endothelial growth factor ventricular f brillation vulvar intraepithelial neoplasia very low density lipoprotein vanillylmandelic acid vaso-occlusive crisis vestibulo-ocular ref ex ventriculoperitoneal ventilation/perfusion (scan) vancomycin-resistant S.

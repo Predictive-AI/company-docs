@@ -1,0 +1,660 @@
+Variolation—the inhalation or transfer into superficial skin wounds of material from smallpox pustules—had been practiced since at least the 1400s in the Middle East and China as a form of protection against that disease and was known to Jenner.
+Jenner had observed that the relatively mild disease of cowpox, or vaccinia, seemed to confer protection against the often fatal disease of smallpox, and in 1796, he demonstrated that inoculation with cowpox protected the recipient against smallpox.
+His scientific proof relied on the deliberate exposure of the inoculated individual to infectious smallpox material two months after inoculation.
+This scientific test was his original contribution.
+Jenner called the procedure vaccination.
+This term is still used to describe the inoculation of healthy individuals with weakened or attenuated strains of disease-causing agents in order to provide protection from disease.
+Although Jenner’s bold experiment was successful, it took almost two centuries for smallpox vaccination to become universal.
+This advance enabled the World Health Organization to announce in 1979 that smallpox had been eradicated (Fig.
+1.2), arguably the greatest triumph of modern medicine.
+Jenner’s strategy of vaccination was extended in the late 19th century by the discoveries of many great microbiologists.
+Robert Koch proved that infectious diseases are caused by specific microorganisms.
+Many tissues, especially the skin, oral mucosa, conjunctiva, and gastrointestinal tract, are constantly colonized by microbial communities—called the microbiome—that consist of archaea, bacteria, and fungi but cause no damage to the host.
+These are also called commensal microorganisms, since they can have a symbiotic relationship with the host.
+The skin and mucosal surfaces represent a kind of avoidance strategy that prevents exposure of internal tissues to microbes.
+At most anatomic barriers, additional resistance mechanisms further strengthen host defenses.
+For example, mucosal surfaces produce a variety of antimicrobial proteins that act as natural antibiotics to prevent microbes from entering the body.
+Mast cells begin development in the bone marrow, but migrate as immature precursors that mature in peripheral tissues, especially skin, intestines, and airway mucosa.
+When an infection occurs in a tissue such as the skin, free antigen and antigen-bearing dendritic cells travel from the site of infection through the afferent lymphatic vessels into the draining lymph nodes (Fig.
+Such sites include the liver and the lamina propria of the gut, as well as the base of the epithelial lining of the gut, reproductive epithelia, and, in mice but not in humans, the epidermis.
+The human MHC molecules were first discovered during the Second World War, when attempts were made to use skin grafts from donors to repair badly burned pilots and bomb victims.
+Yellow fever Lyme disease Malaria Minor skin abrasions Puncture wounds Handling infected animals Cutaneous anthrax Tetanus Tularemia Route of entry Mode of transmission Pathogen Disease External epithelia Mucosal surfaces Routes of infection for pathogens Mouth and respiratory tract Contaminated water or food Sexual transmission/ infected blood Sexual transmission Neisseria meningitidis Bacillus anthracis Meningococcal meningitis Inhalation anthrax Fungus Virus Bacterium (spirochete) Protozoan Gram-positive bacterium Gram-positive bacterium Gram-negative bacterium Type of pathogen Hepatitis B virus Hepatitis B Hepadnavirus Neisseria gonorrhoeae Gonorrhea Gram-negative bacterium Human immunodefciency virus (HIV) Acquired immunodefciency syndrome (AIDS) Retrovirus Gram-negative bacterium Gram-positive bacterium Wounds and abrasions Insect bites Gastrointestinal tract Reproductive tract and other routes External surface Resident microbiota Candida albicans Candidiasis, thrush Opportunistic infections Fungus Resident lung microbiota Pneumocystis jirovecii Pneumonia Fungus Measles virus Measles Paramyxovirus Infuenza virus Infuenza Orthomyxovirus Varicella-zoster Chickenpox Herpesvirus Epstein–Barr virus Mononucleosis Herpesvirus Streptococcus pyogenes Tonsillitis Gram-positive bacterium Haemophilus infuenzae Pneumonia, meningitis Gram-negative bacterium Rotavirus Diarrhea Rotavirus Hepatitis A Jaundice Picornavirus Salmonella enteritidis, Food poisoning Gram-negative bacteriumS.
+typhimurium Vibrio cholerae Cholera Gram-negative bacterium Inhalation or ingestion of infective material (e.g., saliva droplets) Salmonella typhi Trichuris trichiura Typhoid fever Trichuriasis Gram-negative bacterium Helminth Treponema pallidum Syphilis Bacterium (spirochete) Spores
+
+Fig.
+2.2 A variety of microorganisms can cause disease.
+Epithelia comprise the skin and the linings of the body’s tubular structures— the respiratory, urogenital, and gastrointestinal tracts.
+Epithelia in these locations are specialized for their particular functions and possess unique innate defense strategies against the microbes they typically encounter (Fig.
+2.5 and Fig.
+2.6).
+Epithelial cells are held together by tight junctions, which effectively form a seal against the external environment.
+The internal epithelia are known as mucosal epithelia because they secrete a viscous fluid called mucus, which contains many glycoproteins called mucins.
+Mucus has a number of protective functions.
+Skin Gut Lungs Eyes/nose/oral cavity Mechanical Epithelial cells joined by tight junctions Longitudinal fow of air or fuid Longitudinal fow of air or fuid Normal microbiota Movement of mucus by cilia Fatty acids Low pH Pulmonary surfactant Enzymes (pepsin) Enzymes in tears and saliva (lysozyme) Microbiological Chemical ˜-defensins Lamellar bodies Cathelicidin Histatins ˜-defensins °-defensins Cathelicidin Tears Nasal cilia °-defensins (cryptdins) RegIII (lecticidins) Cathelicidin
+
+Anatomic barriers and initial chemical defenses.
+Fig.
+2.6 Epithelia form specialized physical and chemical barriers that provide innate defenses in different locations.
+Top panel: the epidermis has multiple layers of keratinocytes in different stages of differentiation arising from the basal layer of stem cells.
+Differentiated keratinocytes in the stratum spinosum produce β-defensins and cathelicidins, which are incorporated into secretory organelles called lamellar bodies (yellow) and secreted into the intercellular space to form a waterproof lipid layer (the stratum corneum) containing antimicrobial activity.
+Insect bites and wounds allow microorganisms to penetrate the skin, and direct contact between individuals offers opportunities for infection through the skin, the gut, and the reproductive tract (see Fig.
+2.2).
+In spite of this exposure, infectious disease is fortunately quite infrequent.
+These are illustrated here for an infectious and also delivers the infectious agent, carried in lymph and inside microorganism entering through a wound in the skin.
+β-Defensins (and some α-defensins) are made by epithelia outside the gut, primarily in the respiratory and urogenital tracts, skin, and tongue.
+β-Defensins made by keratinocytes in the epidermis and by type II pneumocytes in the lungs are packaged into lamellar bodies (see Fig.
+2.6), lipid-rich secretory organelles that release their contents into the extracellular space to form a watertight lipid sheet in the epidermis and the pulmonary surfactant layer in the lung.
+The θ-defensins arose in the primates, but the single human θ-defensin gene has been inactivated by a mutation.
+The antimicrobial peptides belonging to the cathelicidin family lack the disulfide bonds that stabilize the defensins.
+Humans and mice have one cathelicidin gene, but some other mammals, including cattle and sheep, have several.
+Cathelicidins are made constitutively by neutrophils and macrophages, and are made in response to infection by keratinocytes in the skin and epithelial cells in the lungs and intestine.
+They are made as inactive pro-peptides composed of two linked domains and are processed before secretion (see Fig.
+2.11).
+In neutrophils, the inactive cathelicidin propeptides are stored in another type of specialized cytoplasmic granule called secondary granules.
+Cathelicidin is activated by proteolytic cleavage only when primary and secondary granules are induced to fuse with phagosomes, where it is cleaved by neutrophil elastase that has been stored in primary granules.
+Cleavage separates the two domains, and the cleavage products either remain in the phagosome or are released from the neutrophil by exocytosis.
+The carboxyterminal peptide is a cationic amphipathic peptide that disrupts membranes and is toxic to a wide range of microorganisms.
+Gallo, R.L., and Hooper, L.V.: Epithelial antimicrobial defense of the skin and intestine.
+Nat.
+Rev.
+Immunol.
+2012, 12:503–516.
+Because most microorganisms enter the body through the mucosa of the gut and respiratory system, skin, or urogenital tract, macrophages in the submucosal tissues are the first cells to encounter most pathogens, but they are soon reinforced by the recruitment of large numbers of neutrophils to sites of infection.
+Gain-of-function mutations in human NOD2 are associated with the inflammatory disorders early-onset sarcoidosis and Blau syndrome, which are characterized by spontaneous inflammation in tissues such as the liver, or in the joints, eyes, and skin.
+Top panel: immature dendritic cells in the skin are highly phagocytic and macropinocytic, but lack the ability to activate T lymphocytes.
+Dendritic cells residing in the skin ingest microbes and their products and degrade them.
+However, these treatments have been found to reactivate tuberculosis in some apparently well patients with evidence of previous infection (as demonstrated by skin test), which is a direct demonstration of the importance of TNF-α in keeping infection local and in check.
+3-21 Cytokines made by macrophages and dendritic cells induce a systemic reaction known as the acute-phase response.
+As well as their important local effects, the cytokines produced by macrophages and dendritic cells have long-range effects that contribute to host defense.
+Prostaglandin E2 then acts on the hypothalamus, resulting in an increase in both heat production from the catabolism of brown fat and heat retention from vasoconstriction, which decreases the loss of excess heat through the skin.
+They migrate from the bone marrow and populate lymphoid tissues and peripheral organs, notably the dermis, liver, small intestine, and lung.
+Lee, S.C., Brummet, M.E., Shahabuddin, S., Woodworth, T.G., Georas, S.N.,
+
+Leiferman, K.M., Gilman, S.C., Stellato, C., Gladue, R.P., Schleimer, R.P., et al.:
+
+Cutaneous injection of human subjects with macrophage inflammatory protein‑1α induces significant recruitment of neutrophils and monocytes.
+J.
+Immunol.
+2000, 164:3392–3401.
+Like α:β T cells, γ:δ T cells can be found in the lymphoid tissues of all vertebrates, but they are also prominent as populations of intraepithelial lymphocytes, particularly in the skin and female reproductive tracts, where their receptors display very limited diversity.
+In humans, mutations in RAG1 or RAG2 that result in partial V(D)J recombinase activity are responsible for an inherited disorder called Omenn syndrome, which is characterized by an absence of circulating B cells and an infiltration of skin by activated oligoclonal T lymphocytes.
+Mice deficient in components of ubiquitous DNA repair pathways, such as DNA-PKcs, Ku, or Artemis, are defective in double-strand break repair in general and are therefore also hypersensitive to ionizing radiation (which produces double-strand breaks).
+Defects in Artemis in humans produce a combined immunodeficiency of B and T cells that is associated with increased radiosensitivity.
+Since the early 1960s it has been known that certain jawless fishes, the hagfish and the lamprey, could mount a form of accelerated rejection of transplanted skin grafts and exhibit a kind of immunological delayed-type hypersensitivity.
+Among these activating antigens is Skint-1 (selection and upkeep of intraepithelial T cells 1), an immunoglobulin superfamily member that is expressed by thymic epithelial cells and by keratinocytes.
+Skint-1 seems to be required for the generation of a subset of Vγ5:Vδ1 T cells that develop in the thymus and home to the skin to become ‘dendritic epidermal T cells’ (DETCs).
+Some evidence suggests a direct interaction between Skint-1 and the γ:δ T-cell receptor, although structural studies are not yet available.
+Conceivably, DETCs localize to the skin due to recognition by their T-cell receptor of Skint-1 expressed by keratinocytes.
+Turchinovich, G., and Hayday, A.C.: Skint-1 identifies a common molecular mechanism for the development of interferon-γ-secreting versus interleukin-17-secreting γδ T cells.
+a defect in nemo that prevents nfκB activation causes immunodeficiency that results in susceptibility to extracellular bacterial infections, along with a skin disease known as ectodermal dysplasia.
+The dimer is held in an inactive state in the cytoplasm by binding to an inhibitory protein called inhibitor of κB (IκB).
+As described for TLR signaling (see Fig.
+3.13), TRAF-6 stimulates the degradation of IκB by first activating the kinase TAK1, which activates a complex of serine kinases, IκB kinase (IKK).
+IKK phosphorylates IκB, causing its ubiquitination and subsequent degradation, and the consequent release and entry into the nucleus of active NFκB.
+Inherited deficiency of the IKKγ subunit (also called NEMO) leads to a syndrome known as X-linked hypohidrotic ectodermal dysplasia and immunodeficiency, which is characterized by developmental defects in ectodermal structures such as skin and teeth, as well as immunodeficiency.
+PKC-θ can also activate JNK, and might be able to activate the transcription factor AP-1 by this route.
+However, T cells lacking PKC-θ have a defect in AP-1 activation in addition to their defect in NFκB activation, but no defect in JNK activation, indicating that our understanding of this pathway is still incomplete.
+7-17 PI 3-kinase activation upregulates cellular metabolic pathways via the serine/threonine kinase Akt.
+These cells populate the epidermis; the T cells become wedged among the keratinocytes and adopt a dendritic-like form that has given them the name of dendritic epidermal T cells (dETCs) (Fig.
+8.23).
+DETCs provide surveillance of the skin and respond to infection and injury by producing cytokines and chemokines.
+These factors induce inflammation to enhance pathogen clearance, and they promote wound healing to repair lesions in the skin.
+In steady-state conditions, dETCs also produce growth factors that help maintain epidermal growth and survival.
+Following the dETC cells, a second subset of γ:δ T cells develops in the fetal thymus.
+These cells home to mucosal epithelia of tissues such as the reproductive tract and the lung, and also to the dermis of the skin.
+As fetal thymocytes do not express the enzyme TdT, there are no N-nucleotides contributing additional diversity at the junctions between V, D, and J gene segments of the T-cell receptors in these two fetally derived
+
+V 2–7D1 D2 J2 C V˜4J˜1 C˜1 Stem cells in adult Starting during late fetal development ° ° ° ° ° V 2–7D1 D2 J2 C° ° ° ° ° V˜7J˜ C˜ ˜:° cells home to lymph nodes and spleen and are programmed to secrete IFN-˜ ˜:° cells home to intestinal epithelium and are programmed to secrete IFN-˜ 107 106 105 104 103 15 16 17 18 19 1 2 V1 D2 J2 C V6 J1 C1 C1 Numbers of thymocytes skin epidermis uterus skin, dermis lung spleen, lymph nodes liver intestinal epithelium Days of gestation Birth Weeks of age V1 D2 J2 C V 5 J1 V 2–7D1 D2 J2 C V˜4J˜1 C˜1 Stem cells predominant in fetus and newborn, rare in adult Starting day 17 of development Stem cells in fetus Days 14–18 of development Stem cells in fetus Days 16–19 of development V˜5 V˜6 V˜4 and V˜1 V˜1,2,4 and V˜7 ° ° ° ° ˜ ˜ ˜ ˜ ˜:° thymocytes ° ° ° °˜ ˜ ° ° ° ° ° V°6D 1D 2J 2 C V˜1J˜ C˜ ° ° ° ° ˜:° T cells become established in skin epidermis and are programmed to secrete keratinocyte growth factor, and infammatory cytokines and chemokines ˜:° T cells become established in mucosal epithelia, including reproductive tract, lung, and skin dermis, and are programmed to secrete IL-17 ˜:° cells home to lymph nodes, spleen, lung, and skin dermis and are programmed to secrete IL-17 ˜:° cells home to lymph nodes, spleen, lung, and liver and are programmed to secrete IL-4 and IFN-˜
+
+Fig.
+The Vγ5-bearing cells become established selectively in the epidermis; they are programmed to secrete keratinocyte growth factor and inflammatory cytokines and chemokines.
+In contrast, Vγ6-bearing cells become established in the lung, the dermis of the skin, and the epithelium of the reproductive tract, and are programmed to secrete IL-17.
+The next wave of γδ development begins on day 17 of gestation, and produces two different populations.
+These Vγ4-bearing cells are the second subset of Tγ:δ-17 (IL-17-secreting) cells, and home to lymph nodes, spleen, lung, and the dermis of the skin.
+This face-on view of a murine epidermal sheet shows Langerhans cells (green) and dendritic epidermal T cells (dETCs; red) forming an interdigitating network within the layers of the epidermis.
+The epidermal epithelial cells are not visible in this fluorescence image.
+The branching dendritic-like form of these γ:δ T cells is the source of their name.
+This Tγ:δ-17 subset is found in all lymphoid organs, as well as in the skin dermis and the intestinal epithelium, where the cells provide rapid inflammatory signals in response to bacterial and parasitic infections.
+In addition, γ:δ T cells using the Vγ7 region in their T-cell receptors also develop in this second phase.
+The Vγ7-positive γ:δ T cells home specifically to the intestinal epithelium.
+In that location, the cells are poised to respond to gut microbes that breach the epithelial barrier, and are important producers of antibacterial compounds as well as IFN-γ.
+In contrast to the γ:δT-cell subsets that reside in barrier tissues such as the skin and intestinal epithelium, γ:δ T cells are also found in lymphoid organs.
+Early in ontogeny, the production of γ:δ T cells predominates over α:β T cells, and these cells populate several peripheral tissues, including the skin, the intestine, and other mucosal and epithelial surfaces.
+Cells that home to the reproductive tract, lung, and dermis; upon  stimulation these can produce inflammatory cytokines
+
+C.
+Vγ6+ T cells iii.
+A population of later developing γ:δ T cells programmed to secrete IL-17 when activated, and can be found in all lymphoid organs, as well as the dermis
+
+D.
+Vγ1+ T cells iv.
+Lewis, J.M., Girardi, M., Roberts, S.J., Barbee, S.D., Hayday, A.C., and Tigelaar, R.E.: Selection of the cutaneous intraepithelial γδ+ T cell repertoire by a thymic stromal determinant.
+Nat.
+Immunol.
+2006, 7:843–850.
+Narayan, K., Sylvia, K.E., Malhotra, N., Yin, C.C., Martens, G., Vallerskog, T., Kornfeld, H., Xiong, N., Cohen, N.R., Brenner, M.B., et al.: Intrathymic programming of effector fates in three molecularly distinct gamma:delta T cell subtypes.
+Nat.
+Immunol.
+2012, 13:511–518.
+Strid, J., Tigelaar, R.E., and Hayday, A.C.: Skin immune surveillance by T cells—a new order?
+Semin.
+Immunol.
+2009, 21:110–120.
+Secondary lymphoid organs were first shown to be important in the initiation of adaptive immune responses by ingenious experiments in which a flap of skin was isolated from the body wall so that it had blood circulation but no lymphatic drainage.
+Pathogens infecting other sites, such as a skin wound, are transported in lymph via lymphatic vessels and trapped in the lymph nodes nearest
+
+Fig.
+Conventional dendritic cells are abundant at barrier tissue sites, such as the intestines, lung, and skin, where they are in close contact with surface epithelia.
+In herpes simplex infection, for example, dendritic cells residing in the skin capture antigen and transport it to the draining lymph nodes (Fig.
+9.16).
+9.16 Langerhans cells take up antigen in the skin, migrate differentiate into mature dendritic cells that can no longer ingest to the peripheral lymphoid organs, and present foreign antigen but have co-stimulatory activity.
+In the case of some viral infections, for immature dendritic cell that resides in the epidermis.
+Cytokines produced by TH17 cells, including IL-17 and IL-22, are also important in activating barrier epithelial cells in the gastrointestinal, respiratory, and urogenital tracts and the skin, to produce antimicrobial peptides that resist microbial invasion.
+Yoshino, M., Yamazaki, H., Nakano, H., Kakiuchi, T., Ryoke, K., Kunisada, T., and Hayashi, S.: Distinct antigen trafficking from skin in the steady and active states.
+Int.
+Immunol.
+2003, 15:773–779.
+Pathogens most commonly enter the body across the epithelial barriers of the mucosa lining the respiratory, digestive, and urogenital tracts, or through damaged skin.
+Finally, IgE antibody is present only at very low levels in blood or extracellular fluid, but is bound avidly by receptors on mast cells that are found just beneath the skin and mucosa and along blood vessels in connective tissue.
+IgE is found mainly associated with mast cells just beneath epithelial surfaces (especially of the respiratory tract, gastrointestinal tract, and skin).
+They are found in particularly high concentrations in vascularized connective tissues just beneath epithelial surfaces, including the submucosal tissues of the gastrointestinal and respiratory tracts and the dermis of the skin.
+Skin at the site of a tick bite has degranulated mast cells and an accumulation of degranulated basophils and eosinophils, an indicator of recent activation.
+Subsequent resistance to feeding by these ticks develops after the first exposure, suggesting a specific immunological mechanism.
+Mice deficient in mast cells show no such acquired resistance to ticks, and in guinea pigs the depletion of either basophils or eosinophils by specific polyclonal antibodies also reduces resistance to tick feeding.
+Mast cells are found principally below epithelial surfaces of the skin and beneath the basement membrane of the digestive and respiratory tracts.
+Their activation by innocuous substances is responsible for many of the symptoms of acute allergic reactions, as will be described in Chapter 14.
+Summary to Chapter 10.
+The first contact with a new host occurs through an epithelial surface, such as the skin or the mucosal surfaces of the respiratory, gastrointestinal, or urogenital tracts.
+Bites by arthropods (insects and ticks) and wounds breach the epidermal barrier and help some microorganisms gain entry through the skin.
+11.7 Skinand gut-homing T cells use particular combinations of integrins and chemokines to migrate specifically to their target tissues.
+Similarly, circulating lymphocytes primed in lymph nodes draining the skin bind to the endothelium lining a cutaneous blood vessel by interactions between cutaneous lymphocyte antigen (CLA) and constitutively expressed E-selectin on the endothelial cells (lower left panel).
+Once through the endothelium, effector T lymphocytes are attracted to keratinocytes of the epidermis by the chemokine CCL27, which binds to the receptor CCR10 on lymphocytes (lower right panel).
+In contrast, T cells primed in skin-draining lymph nodes preferentially home back to the skin.
+They are induced to express the adhesion molecule cutaneous lymphocyte antigen (CLA), an isoform of PSGL-1 that differs in its pattern of glycosylation and binds to E-selectin on cutaneous vascular endothelium (see Fig.
+11.7, lower panels).
+CLA-expressing T lymphocytes also express the chemokine receptors CCR4 and CCR10, which bind sequentially the chemokines CCL17 (TARC) and CCL27 (CTACK), respectively, which are present at highest levels in cutaneous blood vessels and the epidermis.
+Because these tissue-homing chemokines are produced at steady state, they are referred to as homeostatic chemokines.
+As for TH1 and TH2 cells, the egress of TH17 cells from secondary lymphoid tissues is associated with altered chemokine expression: primarily the induction of CCR6, the ligand for which (CCL20) is produced by activated epithelial cells in mucosal tissues and skin, as well as TH17 cells themselves and ILC3 cells (see Figs.
+11.8 and 11.9).
+in barrier tissues (e.g., intestinal or respiratory mucosa, and skin)
+
+IL-17 produced by TH17 cells activates stromal cells and myeloid cells to produce G-CSF, which stimulates neutrophil production in bone marrow IL-17IL-17 G-CSF stromal cell myeloid cell bone marrow neutrophil production
+
+Increases numbers of circulating neutrophils to sustain supply of short-lived innate effectors at infection site
+
+Fig.
+11.17 The cytokines IL-12 and IL-23 have a component in common, as do their receptors.
+The heterodimeric cytokines IL-12 and IL-23 both contain the p40 subunit, and the receptors for IL-12 and IL-23 have the IL-12Rβ1 subunit in common, which binds the p40 subunit.
+IL-12 signaling primarily activates the transcriptional activator STAT4, which increases IFN-γ production.
+IL-23 primarily activates STAT3, but also activates STAT4 weakly (not shown).
+Both cytokines augment the activity and proliferation of the CD4 subsets that express receptors for them; TH1 cells express IL-12R, and TH17 cells express primarily IL-23R, but can also express low levels of IL-12R (not shown).
+TH17 cells are integral to the clearance of extracellular bacteria and fungi, by orchestrating sustained neutrophil recruitment and production of antimicrobial peptides by epithelial cells of barrier tissues such as the intestines, lungs, and skin.
+Like TEM cells, TRM cells lack CCR7 but express other chemokine receptors (for example, CXCR3, CCR9) that allow migration into peripheral tissues such as the dermis or the lamina propria of the intestine.
+After activation and priming in lymphoid tissues, activated CD8 and CD4 T cells enter the blood and enter tissues in response to various chemokines, as shown here for entry into the dermis, guided by expression of CXCR3.
+The reexpression of CD69 by T cells caused by antigen or other unknown signals leads to decreased S1PR1 surface expression, promoting retention of these cells in the dermis.
+In response to TGF-β, some cells induce integrin αE:β7 (CD103), which binds E-cadherin expressed by epithelial cells, promoting entry and retention of T cells in the epidermis, where many CD8 TRM cells reside.
+Recent estimates indicate that TRM cells may outnumber the recirculating T cells that migrate through the body.
+and even effector memory cells are not fully committed to the TH1, TH17, or TH2 lineage, although there is some correlation between their eventual output of TH1, TH17, or TH2 cells and the chemokine receptors expressed.
+This compartmentalization capacity is not unique to the gut and can be observed in other organs such as the skin.
+For example, expression of a glycosylated form of PSGL-1, ______, binds ________ on cutaneous vascular endothelium.
+11.5 Multiple Choice: Which of the following statements incorrectly describes TH1 macrophage activation?
+A.
+CD40 ligand sensitizes the macrophage to respond to IFN-γ
+
+B.
+LT-α can substitute for CD40 ligand in macrophage activation
+
+C.
+TNFR-I activation is antagonized by activated TH1 cells
+
+D.
+Macrophages are sensitized to IFN-γ by small amounts of bacterial LPS 11.6 Short Answer: How do M2 macrophages stimulate collagen production in order to promote tissue repair?
+11.7 Multiple Choice: Which of the following is not true concerning type 3 responses?
+A.
+The primary innate effector cells are neutrophils, which are recruited by CXCL8 and CXCL2 and have an increased output due to G-CSF and GM-CSF
+
+B.
+At homeostasis, TH17 cells are present almost exclusively in the intestinal mucosa
+
+C.
+IL-17 is the central cytokine D.
+IL-22 is produced to induce antimicrobial peptide production and epithelial cell proliferation and shedding of natural killer cells
+
+E.
+MacKay, C.R., Marston, W., and Dudler, L.: Altered patterns of T-cell migration through lymph nodes and skin following antigen challenge.
+Eur.
+J.
+Immunol.
+1992, 22:2205–2210.
+Eisen, H.N., and Siskind, G.W.: Variations in affinities of antibodies during the immune response.
+Biochemistry 1964, 3:996–1008.
+Good-Jacobson, K.L., and Tarlinton, D.M.: Multiple routes to B-cell memory.
+Int.
+Immunol.
+2012, 24:403–408.
+While most internal tissues are free of active microbial growth, the skin and the various mucosae lining organs that directly contact the external world will have continuous encounters with environmental microbes.
+The human small intestine, for instance, has a surface area of almost 400 m2, which is 200 times that of the skin.
+In contrast, dendritic cells from nonmucosal lymphoid tissues induce lymphocytes to express other adhesion molecules and chemokine receptors—for example, α4:β1 integrin (VLA-4), which binds VCAM-1; cutaneous lymphocyte antigen (CLA), which binds E-selectin; and the chemokine receptor CCR4—which direct them to tissues such as the skin (see Section 11-3).
+The tissue-specific consequences of lymphocyte priming in the GALT explain why effective vaccination against intestinal infections requires immunization by a mucosal route, because other routes, such as subcutaneous or intramuscular immunization, do not involve dendritic cells with the correct imprinting properties.
+Together these properties mean that IgA can limit the penetration of microbes into the mucosa without risking inflammatory damage to these fragile tissues, something that would be potentially harmful in the intestine.
+For the same reasons, secretory IgA is crucial to the beneficial symbiosis between an individual and gut commensal bacteria (see Section 12-20).
+12-11 T-independent processes can contribute to IgA production in some species.
+In mice, unlike humans, a significant proportion of intestinal IgA is derived from T-cell-independent B-cell activation and class switching.
+When the animals are then challenged with the antigen by a nonmucosal route, such as injection into the skin, the immune response one would expect is blunted.
+Seven days later, the mice are immunized subcutaneously with ovalbumin plus an adjuvant, and after 2 weeks, the serum antibodies and T‑cell function are measured.
+Alternatively, a history of persistent fungal skin infection, such as cutaneous candidiasis, or recurrent viral infections suggests a defect in host defense mediated by T lymphocytes.
+13-2 Primary immunodeficiency diseases are caused by inherited gene defects.
+In both mice and humans this syndrome is caused by mutations in the gene FOXN1, which encodes a transcription factor selectively expressed in skin and thymus.
+FOXN1 is necessary for the differentiation of thymic epithelium and the formation of a functional thymus.
+In patients with a mutation in FOXN1, the lack of thymic function prevents normal Tcell development.
+A more limited immunodeficiency, associated with chronic respiratory bacterial infections and skin ulceration with vasculitis, has been observed in a small number of patients who have almost no cellsurface MHC class I molecules—a condition known as MHC class I deficiency.
+In contrast to those with MHC class II deficiency, affected individuals have normal levels of mRNA encoding MHC class I molecules and normal production of MHC class I proteins, but very few of the proteins reach the cell surface.
+This condition is due either to mutations in TAP1 or TAP2, which encode the subunits of the peptide transporter responsible for transporting peptides generated in the cytosol into the endoplasmic reticulum, where they are loaded into nascent MHC I molecules, or to mutations in TAPBP, which encodes tapasin, another component of the peptide transporter complex (see Section 64).
+Although the reduction in MHC class I molecules on the surface of thymic epithelial cells results in reduced numbers of CD8 T cells (see Fig.
+In view of the role of NFκB signaling in many other pathways, NEMO deficiency results in additional immune dysfunction beyond its impairment of Bcell class switching (see Section 1315), as well as nonimmune manifestations, including abnormalities of the skin.
+Other variants of hyperIgM syndrome are due to intrinsic defects in the process of Bcell classswitch recombination.
+This disease is characterized by recurrent skin and pulmonary infections caused by pyogenic bacteria, chronic mucocutaneous candidiasis (noninvasive fungal infection of the skin and mucosal surfaces), very high serum concentrations of IgE, and chronic eczematous dermatitis or skin rash.
+STAT3 signaling activated by IL6 and IL22 is also important for enhanced antimicrobial resistance of epithelial cells of the skin and mucosal barriers.
+Because differentiation of TH17 cells is deficient in these patients, the recruitment of neutrophils normally orchestrated by the TH17 response is also defective, as is production of IL22, an important cytokine in activating epithelial cell production of antimicrobial peptides.
+This is thought to underlie the impaired defense against extracellular bacteria and fungi at barrier epithelia, such as the skin and mucosae.
+The cause of the elevated IgE is not understood, but it might be due to an abnormal accentuation of skin and mucosal TH2 responses as a result of TH17 deficiency.
+However, because DOCK8 is thought to play a broader role in Tcell function, as well as NKcell function, this variant of HIES is distinguished from that caused by STAT3 defects by the additional occurrence of opportunistic infections and recurrent cutaneous viral infections (for example, herpes simplex), as well as allergic and autoimmune manifestations.
+agents are pinpointed by genetic deficiencies of cytokine pathways central to type 1/TH1 and type 3/TH17 responses.
+Inherited defects in cytokines that are involved in the development and function of different effector Tcell subsets have been defined, as have defects in the receptors or the signaling pathways through which they act.
+A similar susceptibility to chronic mucocutaneous candidiasis and pyogenic bacteria has been found in patients with autosomal dominant, gainoffunction mutations in STAT1.
+Because TH17 cell development is impaired by STAT1 signaling downstream of several cytokine receptors (for example, type I and type II IFN receptors), individuals with these mutations have impaired type 3 defenses.
+Most patients with APECED syndrome (caused by defects in the AIRE gene; see Section 137) develop chronic mucocutaneous candidiasis that is due to the development of autoantibodies against IL17A, IL17F, and/or IL22.
+Patients with neutralizing autoantibodies against IFNγ who have impaired protection against atypical mycobacteria have also been reported, although the basis for this is unknown.
+In particular, a subset of the immunodeficiencies that affect cytolytic granule function are also characterized by partial loss of skin pigmentation.
+This is due to defects in vesicular transport proteins that are also required for the formation or exocytosis of melanosomes, organelles that store the skin pigment melanin in melanocytes.
+Examples of these immunodeficiencies include Chediak–Higashi syndrome, caused by mutations in a protein, CHS1, which regulates lysosomal trafficking, and Griscelli syndrome, caused by mutations in a small GTPase, RAB27a (see Fig.
+Autosomal recessive CARD9 deficiency results in impaired TH17 cell responses to fungi, with the result that patients with this deficiency, like patients with inborn errors of IL17 immunity (for example, IL17RA deficiency and IL17F deficiency; see Section 1310), suffer chronic mucocutaneous candidiasis.
+However, in addition, these patients can suffer infections by dermatophytes, which are ubiquitous filamentous fungi that normally cause common superficial skin and nail infections, such as tinea pedis (athlete’s foot).
+Fig.
+13.14 The autoinflammatory diseases.
+Most of the other known defects in phagocytic cells affect their ability to ingest microbes and destroy them once ingested (see Fig.
+13.13).
+Mutations in NLRP3 are also associated with the autoinflammatory disorder chronic infantile neurologic cutaneous and articular syndrome (CINCA), in which short, recurrent fever episodes are common, although severe arthropathic, neurologic, and dermatologic symptoms predominate.
+While fungi and helminthic (metazoan) parasites are major causes of common skin infections and intestinal worm infestation, respectively, they do not typically cause lifethreatening infections in normal people and will not be considered further here.
+In contrast, a select number of viruses, bacteria, and protozoan parasites are the major causes of morbidity and mortality caused by infectious agents.
+In leprosy, a disease caused by skin and peripheral nerve infection with Mycobacterium leprae, effective host defense requires macrophage activation by NK and TH1 cells (Fig.
+13.20).
+In patients who mount normal type 1 immune responses, few live bacteria are found, little antibody is produced, and, although skin and peripheral nerves are damaged by the inflammatory responses associated with macrophage activation, the disease progresses slowly and the patients typically survive.
+Because of its similarities to tuberculosis, this variant is called tuberculoid leprosy.
+This is in contrast to lepromatous leprosy, in which type 1 responses to M.
+leprae are deficient and an ineffective type 2 response is mounted instead.
+This results in abundant growth of the bacterium in macrophages and gross tissue destruction that is eventually fatal, if untreated.
+the initial infection in the skin is cleared by an effective immune response, but residual infection persists in sensory neurons such as those of the trigeminal ganglion, whose axons innervate the lips.
+When the virus is reactivated, usually by some environmental stress and/or alteration in immune status, the skin in the area served by the nerve is reinfected from virus in the ganglion and a new cold sore results.
+this process can be repeated many times.
+It then spreads down the nerve and reinfects the skin to cause the disease herpes zoster, or shingles, which is marked by the reappearance of the classic varicella rash in the area of skin served by the infected dorsal root.
+Unlike herpes simplex, which reactivates frequently, herpes zoster usually reactivates only once in a lifetime in an immunocompetent host.
+Infection occurs across two types of epithelium: the stratified, or multilayered, squamous epithelium that lines the mucosae of the vagina, foreskin of the penis, ectocervix, rectum, oropharynx, and esophagus; or the singlelayered columnar epithelium lining endocervix, rectum, and upper GI tract.
+Male circumcision also reduces transmission rates, as the foreskin is a major site of viral entry in uncircumcised males.
+Additional measures that have been considered include the use of microbicidal gels or suppositories, improvements in which have led to products that show promise in recent trials.
+Puel, A., Döffinger, R., Natividad, A., Chrabieh, M., Barcenas-Morales, G., Picard, C., Cobat,A., Ouachée-Chardin, M.,Toulon,A., Bustamante, J., et al.: Autoantibodies against IL-17A, IL-17F, and IL-22 in patients with chronic mucocutaneous candidiasis and autoimmune polyendocrine syndrome type I.
+J.
+Exp.
+Med.
+2010, 207:291–297.
+Liao, H.-X., Lynch, R., Zhou, T., Gao, F., Alam, S.M., Boyd, S.D., Fire, A.Z., Roskin, K.M., Schramm, C.A., Zhang, Z., et al.: Co-evolution of a broadly neutralizing HIV-1 antibody and founder virus.
+Nature 2013, 496:469–476.
+Systemic reactions can be limited to a single distant organ, causing hives (also called urticaria) when they target the skin, wheezing (or bronchospasms) when they involve the lungs, and life-threatening lowering of the blood pressure when they target the vascular system.
+Serious systemic reactions are designated by the term anaphylaxis.
+It is not known why sensitization with a particular allergen in one individual leads to local reactions at the time of allergen challenge, whereas sensitization with the same allergen can yield anaphylaxis in another individual.
+In fact, even in a single individual, a challenge that usually yields only a mild local reaction can be followed at the time of another challenge by a severe systemic reaction.
+Immune defenses against multicellular parasites are found mainly at the sites of parasite entry, namely, under the skin and in the mucosal tissues of the airways and the gut.
+Some populations of human immature dendritic cells—for example, the Langerhans cells of the skin— express surface FcεRI in an inflammatory setting, and once anti-allergen IgE antibodies have been produced, they can bind to these receptors.
+The bound IgE forms a highly effective trap for allergen, which is then efficiently processed by the dendritic cell for presentation to naive T cells, thus maintaining and reinforcing the TH2 response to the allergen.
+Eosinophils have also been reported to express IgE receptors, but this is still controversial.
+For example, bee venom is a frequent cause of allergic sensitization, and individual bee stings result in the injection into the skin of 20–75 μg of bee venom (1 to 2 orders of magnitude more than the total dose of ragweed antigen that is inhaled into the airways).
+In the case of food allergy, ingestion of many grams of an allergenic food into the gastrointestinal tract over prolonged periods of time can lead to sensitization.
+LEKTI is expressed in the most differentiated viable layer of the skin (the granular cell layer), just internal to the cornified cell layer of the epidermis.
+Absence of LEKTI in Netherton’s syndrome results in overly active epidermal kallikreins, proteases that can cleave desmosomes in the skin, leading to keratinocyte shedding and disturbed skin barrier function.
+Overly active kallikrein 5 leads to overexpression in the skin of TNF-α, ICAM-1, IL-8, and thymic stromal lymphopoietin (TSLP).
+TSLP is a major agonist of allergic manifestations in the skin, and is essential for the development of both the eczematous skin lesions and the allergic manifestations (including food allergy) seen in Netherton’s syndrome.
+Additionally, LEKTI is thought to inhibit the proteases released by bacteria such as Staphylococcus aureus.
+This 26-year-old man with Netherton’s syndrome, caused by a deficiency in the protease inhibitor SPINK5, had persistent erythroderma (redness of the skin), recurrent infections of the skin and other tissues, and multiple food allergies associated with high serum IgE levels.
+In the top photograph, large erythematous plaques covered with scales and erosions are visible over the upper trunk.
+The lower panel shows a section through the skin of the same patient.
+Note the psoriasis-like hyperplasia of the epidermis.
+Neutrophils are also present in the epidermis.
+In the dermis, a perivascular infiltrate is evident.
+Injection of extracts of the genetically modified soybeans into the epidermis triggered an allergic skin response in people allergic to Brazil nuts.
+As there could be no guarantee that the modified soybeans could be kept out of the human food chain if they were produced on a large scale, development of this genetically modified food was abandoned.
+14-3 Genetic factors contribute to the development of IgE-mediated allergic disease.
+Susceptibility to development of allergic disease has both genetic and environmental components.
+In studies performed in Western industrialized countries, up to 40% of the test population shows an exaggerated tendency to mount IgE responses to a wide variety of common environmental allergens.
+Atopic individuals often develop two or more allergic diseases such as allergic rhinoconjunctivitis, allergic asthma, or allergic eczema.
+Individuals who manifest all three of these disorders are said to express the atopic triad.
+Genome-wide association studies (GWASs) have uncovered more than 40 susceptibility genes for the allergic skin condition atopic eczema (also known as atopic dermatitis) and for allergic asthma (Fig.
+14.6).
+Some of the susceptibility genes are common to both atopic eczema and allergic asthma, suggesting that some aspects of the atopic diathesis (that is, predisposition) are governed by similar genetic factors regardless of the organs that are the targets of the allergic response.
+For example, specific alleles at the IL-33 receptor and IL-13 loci show strong association with both allergic asthma and atopic eczema.
+This sharing of genetic risk alleles by allergic asthma and atopic eczema is consistent with the finding that these two disorders are commonly found together in atopic families, with some family members manifesting both disorders, while other family members may manifest only atopic eczema or allergic asthma, but not both.
+There are, however, alleles of many genes (especially genes that regulate skin-barrier function) that show linkage to atopic eczema without enhancing the risk for allergic asthma or allergic rhinoconjunctivitis, indicating that other genetic factors contribute importantly to the phenotype of allergic responsiveness any individual may express.
+In addition, there are many ethnic differences in the susceptibility genes for a given allergic disease.
+The immune response to this carbamazepine:peptide:HLA-B complex can lead to development of toxic epidermal necrolysis, a severe immune-mediated skin reaction in which widespread skin loss occurs due to necrosis, leaving the skin looking scalded.
+There are also likely to be genes that affect only particular aspects of allergic disease.
+In asthma, for example, there is evidence that different genes affect at least three aspects of the disease—IgE production, the inflammatory response, and clinical responses to particular treatments.
+In the skin, filaggrin importantly contributes to normal skin barrier function by binding keratin molecules into the lipid envelope of cornifying keratinocytes.
+Loss-of-function mutations in the gene encoding filaggrin lead to the development of eczema.
+Through unknown mechanisms, filaggrin mutations also can contribute to the development of asthma.
+Almost half of people in the United States who suffer from severe eczema have at least one mutated filaggrin allele.
+Between 7 and 10% of Caucasians carry a loss-of-function mutation in filaggrin, and the frequency of this mutation is considerably higher in individuals with asthma.
+14-4 Environmental factors may interact with genetic susceptibility to cause allergic disease.
+Studies of susceptibility suggest that environmental factors and genetic variation each account for about 50% of the risk of developing atopy.
+The prevalence of atopic allergic diseases, and of asthma in particular, is increasing in economically advanced regions of the world, and this is likely due to the impact of changes in certain environmental factors on individuals with genetic backgrounds that predispose them toward atopy.
+Interestingly, although the incidence of asthma is lower in economically underdeveloped regions of Africa, Americans of African ancestry show increased asthma frequency and severity compared with Americans not of African ancestry.
+The photograph shows an intradermal skin challenge with allergen resulting in a wheal-and-flare (early-phase) reaction observed 15 minutes after allergen challenge (left) and a late-phase reaction occurring 6 hours after challenge (right).
+The allergen was grass pollen extract.
+Photograph courtesy of S.R.
+Durham.
+reaction is due to IgE-mediated mast-cell activation and starts within seconds of allergen exposure.
+It is the result of the actions of histamine, prostaglandins, and other preformed or rapidly synthesized mediators released by mast cells.
+These mediators cause a rapid increase in vascular permeability, resulting in visible edema and reddening of the skin (in a skin response) and airway narrowing as result of edema and the constriction of smooth muscle (in an airway response).
+In the skin, histamine acting on H1 receptors on local blood vessels causes an immediate increase in vascular permeability, which leads to extravasation of fluid and edema.
+Histamine also acts on H1 receptors on local nerve endings, leading to reflex vasodilation of cutaneous blood vessels and local reddening of the skin.
+The resulting skin lesion is called a wheal-andflare reaction (see Fig.
+14.11, right panel).
+At doses of intradermally administered allergen that are deemed safe for skin testing of subjects with allergic asthma, for example, a late reaction occurs in about 50% of individuals who show an immediate response (see Fig.
+14.11, right panel).
+The late reaction peaks between 3 and 9 hours after antigen challenge, and in skin tests becomes obvious as a much increased area and degree of edema (see Fig.
+14.11, right panel) that can persist for 24 hours or longer.
+Minute amounts of potential allergens are introduced into the skin by a skin prick—one site for each allergen—and if the individual is sensitive to any of the allergens tested, a wheal-and-flare reaction will occur at the site within a few minutes (see Fig.
+14.11, right panel).
+Although the reaction after the administration of such small amounts of allergen is usually very localized, there is a small risk of inducing anaphylaxis.
+Acute urticaria is a response to foreign allergens that are delivered to the skin via the systemic blood circulation.
+Activation of mast cells in the skin by allergen causes them to release histamine, which in turn causes itchy, red swellings all over the body—a disseminated version of the wheal-and-flare reaction.
+Although acute urticaria is commonly caused by an IgE-mediated reaction against an allergen, the causes of chronic urticaria, in which the urticarial rash persists or recurs over long periods, remain incompletely defined.
+Some cases of chronic urticaria are caused by autoantibodies
+
+Connective tissue mast cells (MCCT) Mucosal mast cells (MCC) Route of allergen entry Intravenous Subcutaneous Inhalation Ingestion
+
+Widespread release of histamine, Local release of histamine which acts on blood vessels to causes wheal-and-fare reaction.
+increase permeability, leading to Airborne or topical allergens hives (low dose, ˜g or less) or penetrating skin can also be a anaphylactic shock (medium to high cause of atopic eczema dose, milligrams to grams)
+
+Fig.
+14.12The route of administration of allergen determines the type of IgE-mediated allergic reaction that results.
+Entry of allergen through the skin activates local connective tissue mast cells, leading to a local inflammatory reaction.
+After an experimental skin
+
+Allergic rhinitis (upper airway), Contraction of intestinal smooth muscle caused by increased mucus induces vomiting.
+In atopic individuals, airborne or topically applied allergens that penetrate the skin may lead to atopic eczema.
+Food allergens can also be disseminated in the bloodstream, causing widespread urticaria (hives) when the allergen reaches the skin, or they may cause eczema.
+As is true for individuals with sensitivity to inhalant allergens, patients with a past history of anaphylactic-type reactions to penicillin or other β-lactam antibiotics can be evaluated by skin-prick testing.
+A positive skin test, manifested by the formation of a wheal-and-flare reaction at the site of the test, is associated with a substantial risk of developing an anaphylactic reaction when treated with therapeutic doses of the drug.
+14-11 Allergen inhalation is associated with the development of rhinitis and asthma.
+In urticaria, for example, the relevant H1 receptors include those on blood vessels and unmyelinated nerve fibers in the skin.
+The antibody is administered by subcutaneous injections once every 2 to 4 weeks.
+Recent studies suggest that administration of immunotherapy via the sublingual route is equally or more effective than administration by subcutaneous injection, offering the possibility of less expensive and perhaps more effective immunotherapy in the future.
+14.17) can be triggered in the skin of sensitized individuals who possess IgG antibodies against the sensitizing antigen.
+When antigen is injected into the skin, circulating IgG antibody that has diffused into the skin forms immune complexes locally.
+As a result of mast-cell activation, inflammatory cells an antigen, the same antigen injected into the skin forms immune invade the site, and blood vessel permeability and blood flow are complexes with IgG antibody that has diffused out of the capillaries.
+increased.
+Both C5a and FcγRIII have been shown to be required for the experimental induction of an Arthus reaction in the lung by macrophages in the walls of the alveoli, and they are probably required for the same reaction induced by mast cells in the skin and the synovial linings of joints.
+The complexes are deposited in small blood vessels and activate complement and phagocytes, inducing fever and inflammatory lesions in blood vessels in the skin and connective tissues (vasculitis), in the kidney (nephritis), and in joints (arthritis).
+These are deposited within small blood vessels and result in injury in many tissues and organs, including the skin, kidneys, and nerves.
+Very similar reactions are observed in allergic contact dermatitis (also called contact hypersensitivity), which is an immune-mediated local inflammatory reaction in the skin caused by direct skin contact with certain antigens.
+It is important to note that not all contact dermatitis is immune-mediated and allergic in nature; it can also be caused by direct damage to the skin by irritant or toxic chemicals.
+24–72 hours A TH1 effector cell recognizes antigen and releases cytokines, which act on vascular endothelium Recruitment of phagocytes and plasma to site of antigen injection causes visible lesion Antigen is injected into subcutaneous tissue and processed by local antigen-presenting cells
+
+Fig.
+14.19 Cellular hypersensitivity reactions.
+These responses are mediated by T cells and require 3–5 days or more to develop.
+In delayed-type hypersensitivity the antigen is injected into the skin; in contact hypersensitivity it is absorbed into the skin; and in gluten-sensitive enteropathy it is absorbed by the gut.
+In contact hypersensitivity, vesicles commonly form.
+They represent accumulations of fluid in small blister-like lesions at the level of the basement membrane between the dermis and epidermis.
+Their formation at this location is probably the result of antigen penetrating the epidermis, accumulating at the basement membrane, and inducing a local inflammatory response with edema fluid.
+DNFB (dinitrofluorobenzene) is a sensitizing agent that can cause contact hypersensitivity.
+MOVIE 14.1
+
+Fig.
+14.20 The stages of a delayed-type hypersensitivity reaction.
+Typical antigens that cause allergic contact dermatitis are highly reactive small molecules that can easily penetrate intact skin, especially if they cause itching that leads to scratching and its consequent injury to the skin barrier.
+As with other allergic responses, there are two phases to a cutaneous allergic response: sensitization and elicitation.
+During the sensitization phase, Langerhans cells in the epidermis and dendritic cells in the dermis take up and process antigen, and migrate to regional lymph nodes, where they activate T cells (see Fig.
+9.13) with the consequent production of memory T cells, which localize in the dermis.
+In the elicitation phase, a subsequent exposure to the sensitizing chemical leads to antigen presentation to memory T cells in the dermis, with the release of T-cell cytokines such as IFN-γ and IL-17.
+This stimulates the keratinocytes of the epidermis to release IL-1, IL-6, TNF-α, GM-CSF, the chemokine CXCL8, and the interferon-inducible chemokines CXCL11 (IP-9), CXCL10 (IP-10), and CXCL9 (Mig, a monokine induced by IFN-γ).
+These cytokines and chemokines enhance the inflammatory response by inducing the migration of monocytes into the lesion and their maturation into macrophages, and by attracting more T cells (Fig.
+14.22).
+The rash produced by contact with the poison ivy plant (Fig.
+14.23) is a common example of allergic contact dermatitis in the United States and is caused by a CD8 T-cell response to urushiol oil (a mixture of pentadecacatechols) in the plant.
+These chemicals are lipid-soluble and so can cross the cell membrane and attach to intracellular proteins.
+The activated TH1 cells then secrete cytokines agent is a small, highly reactive molecule that can penetrate intact such as IFN-γ that stimulate keratinocytes to secrete additional skin.
+These induce their maturation into activated tissue macrophages, further modified proteins are internalized, processed by Langerhans cells contributing to inflammatory lesions like those caused by poison ivy (the major antigen-presenting cells of skin), and presented to effector (see Fig.
+14.23).
+NO, nitric oxide.
+The ability of CD4 T cells to mediate contact hypersensitivity responses is established by experimental exposure to the strong sensitizing chemical picryl chloride.
+Picryl chloride modifies extracellular self proteins by haptenation.
+These haptenated proteins can then be proteolytically processed by APCs, yielding haptenated peptides that bind to self-MHC class II molecules and are recognized by TH1 cells.
+When sensitized TH1 cells recognize these complexes, they produce extensive inflammation by activating macrophages (see Fig.
+14.22).
+Common clinical features of allergic contact hypersensitivity responses are erythema of the affected skin; development of a dermal and epidermal infiltrate consisting of monocytes, macrophages, lymphocytes, scant neutrophils, and mast cells; formation of intraepidermal abscesses; and vesicles (blisterlike collections of edema fluid between the dermis and epidermis).
+Some insect proteins also elicit a delayed-type hypersensitivity response.
+One example of this in the skin is a severe reaction to mosquito bites.
+Instead of a small itchy bump, people allergic to proteins in mosquito saliva can develop an immediate hypersensitivity reaction such as urticaria and swelling or, much more rarely, anaphylactic shock (see Section 14-10).
+Some allergic individuals subsequently develop a delayed reaction (consisting of a late-phase response) that can include profound swelling that can involve an entire limb.
+Contact hypersensitivity responses to divalent cations such as nickel have also been observed.
+These divalent cations can alter the conformation or the peptide binding of MHC class II molecules, and thus provoke a T-cell response.
+In humans, nickel can also bind to the receptor TLR-4 and produce a pro-inflammatory signal.
+Sensitization to nickel is widespread as a result of prolonged contact with nickel-containing items such as jewelry, buttons, and clothing fasteners, but some countries now have standards that specify that such products must have non-nickel coatings, and this is reducing the prevalence of nickel allergy in those countries.
+14.23 Blistering skin lesions on the hand of a patient with allergic contact dermatitis caused by poison ivy.
+Photograph courtesy of R.
+Geha.
+Fig.
+14.24 The pathological features of celiac disease.
+The TH1-mediated hypersensitivity reaction in the skin provoked by mycobacterial tuberculin is used to diagnose previous exposure to Mycobacterium tuberculosis.
+The allergic reaction to poison ivy is due to the recognition and destruction by cytotoxic T cells of skin cells modified by a plant molecule, and to cytotoxic T-cell cytokines.
+These T-cell-mediated responses require the induced synthesis of effector molecules and develop over 1–10 days.
+Summary to Chapter 14.
+14.8 Fill-in-the-Blanks: There are two phases to a cutaneous allergic response: ______ and ______.
+The first phase is characterized by activation of T cells by skin antigen-presenting cells called _________, while the second phase invokes release of chemokines and cytokines by __________ upon subsequent antigen exposure.
+Peiser, M.: Role of TH17 cells in skin inflammation of allergic contact dermatitis.
+Clin.
+Dev.
+Immunol.
+2013, doi:10.1155/2013/261037.
+Thyssen, J.P., Carlsen, B.C., Menné, T., Linneberg, A., Nielsen, N.H., Meldgaard, M., Szecsi, P.B., Stender, S., and Johansen, J.D.: Filaggrin null-mutations increase the risk and persistence of hand eczema in subjects with atopic dermatitis: results from a general population study.
+Br.
+J.
+Dermatol.
+2010, 163:115–120.
+Van den Oord, R.A.H.M., and Sheikh, A.: Filaggrin gene defects and risk of developing allergic sensitisation and allergic disorders: systematic review and meta-analysis.
+BMJ 2009, 339:b2433.
+Van Eerdewegh, P., Little, R.D., Dupuis, J., Del Mastro, R.G., Falls, K., Simon, J., Torrey, D., Pandit, S., McKenny, J., Braunschweiger, K., et al.: Association of the ADAM33 gene with asthma and bronchial hyperresponsiveness.
+Nature 2002, 418:426–430.
+Weiss, S.T., Raby, B.A., and Rogers, A.: Asthma genetics and genomics.
+Curr.
+Opin.
+Genet.
+Dev.
+2009, 19:279–282.
+14-4 Environmental factors may interact with genetic susceptibility to cause allergic disease.
+Sicherer, S.H., and Leung, D.Y.: Advances in allergic skin disease, anaphylaxis, and hypersensitivity reactions to foods, drugs, and insects in 2014.
+J.
+Allergy Clin.
+Immunol.
+2015, 35:357–367.
+Weltzien, H.U., and Padovan, E.: Molecular features of penicillin allergy.
+J.
+Invest.
+Dermatol.
+1998, 110:203–206.
+14-11 Allergen inhalation is associated with the development of rhinitis and asthma.
+Bousquet, J., Jeffery, P.K., Busse, W.W., Johnson, M., and Vignola, A.M.: Asthma.
+From bronchoconstriction to airways inflammation and remodeling.
+Am.
+J.
+Respir.
+Crit.
+Care Med.
+2000, 161:1720–1745.
+Boxall, C., Holgate, S.T., and Davies, D.E.: The contribution of transforming growth factor-β and epidermal growth factor signalling to airway remodelling in chronic asthma.
+Eur.
+Respir.
+J.
+2006, 27:208–229.
+Nearly all cells in the body become senescent and die, and many cells routinely undergo turnover at steady state (for example, hematopoietic cells and epithelial cells of the intestines and skin).
+Typically, this occurs by programmed cell death, or apoptosis.
+15.1) depend on TH1 cells to cause disease, whereas others, such as psoriasis (an autoimmune disease of the skin), depend on TH17 cells.
+Fig.
+15.6 Elimination of autoreactive B cells in germinal centers.
+During somatic hypermutation in germinal centers (top panel), B cells with autoreactive B‑cell receptors can arise.
+Examples of systemic autoimmune disease are SLE and primary Sjögren’s syndrome, in which tissues as diverse as the skin, kidneys, and brain may all be affected (Fig.
+15.10).
+Another autoimmune disease in which epitope spreading is linked to the progression of disease is pemphigus vulgaris, which is characterized by severe blistering of the skin and mucosal membranes.
+It is caused by autoantibodies against desmogleins, a type of cadherin present in cell junctions (desmosomes) that hold cells of the epidermis together (Fig.
+15.18).
+Binding of
+
+Fig.
+Pemphigus vulgaris usually starts with lesions in the oral and genital mucosa; only later does the skin become involved.
+In the mucosal stage, only autoantibodies against certain epitopes on desmoglein Dsg-3 are found, and these antibodies seem unable to cause skin blistering.
+Progression to the skin disease is associated both with intramolecular epitope spreading within Dsg-3, which gives rise to autoantibodies that can cause deep skin blistering, and with intermolecular epitope spreading to another desmoglein, Dsg-1, which is more abundant in the epidermis.
+Antibodies made against Dsg-1 and Dsg-3 unzip the adhesive interactions in desmosomes EC1EC2EC3EC4EC5Dsg-3 EC1EC2EC3EC4EC5Dsg-1 keratinocyte extracellular matrix early epitope targeted in mucosal stage of disease late epitope targeted in skin stage of disease Different B-cell epitopes on desmogleins are targeted by autoantibodies
+
+Fig.
+15.18 Pemphigus vulgaris is a skin-blistering disease caused by autoantibodies specific for desmoglein.
+An adhesion molecule in the cell junctions that hold keratinocytes together, desmoglein is a cell‑surface protein with five extracellular domains (EC1–EC5; upper panel).
+These autoantibodies can inhibit adhesion of desmoglein in desmosomes (lower panel), and thereby interfere with the physiological adhesive interactions of desmoglein that are necessary for maintaining skin integrity.
+Consequently, the antibodies cause the outer layers of the skin to separate, producing blisters.
+The persistent release of bacterial antigens from the valve infection in the presence of a strong antibacterial antibody response causes widespread immune-complex injury to small blood vessels in organs such as the kidney and the skin.
+Animal models for SLE cannot be initiated without the help of T cells, and T cells can also be directly pathogenic, forming part of the cellular infiltrates in the skin and kidney.
+Underexpression speciÿcally in T cells leads to SLE IL-3 Demyelinating syndrome IFN-˛Overexpression in skin leads to SLE SLE IL-1 receptor agonist Arthritis Overexpression Underexpression
+
+Fig.
+Mutations in the same gene are also the cause of a dominantly inherited granulomatous disease named Blau syndrome, in which granulomas typically develop in the skin, eyes, and joints.
+Whereas CD results from a loss of function of NOD2, it is thought that Blau syndrome results from a gain of function.
+goblet cell intestinal epithelial cells homeostatic dendritic cell TregTH17TH1 anti-infammatory activated phagocytic cell macrophage auto-phagosome (ATG16L1 IRGM) Paneth cell antimicrobial peptides NOD2 bacteriaintestinal lumen mucus layer intestinal lamina propria pro-infammatory IL-6, TGF-˜IL-1˜, IL-23 TGF-˜RAIL-12
+
+NOD2 is an intracellular receptor for the muramyl dipeptide derived from bacterial peptidoglycan, and its stimulation activates the transcription factor NFκB and the expression of genes encoding pro-inflammatory cytokines and chemokines (see Section 3-8 and Fig.
+12.15).
+The active form of vitamin D is formed in the skin in response to sunlight—which is less intense and less available in northern latitudes—and has numerous immunoregulatory functions that affect cells of the innate and adaptive immune systems, including suppression of TH17 cell development.
+15.44), which occasionally follows a sore throat, scarlet fever, or local skin infections (impetigo)
+
+Streptococcal cell wall stimulates antibody response Some antibodies cross-react with heart valve tissue, causing rheumatic fever plasma cell heart antibodies in blood bacteria
+
+Fig.
+The basic rules of tissue grafting were first elucidated by skin transplantation between inbred strains of mice.
+Skin can be grafted with 100% success between different sites on the same animal or person (an autograft), or between genetically identical animals or people (a syngeneic graft).
+However, when skin is grafted between unrelated or allogeneic individuals (an allograft), the graft initially survives but is then rejected about 10–13 days after grafting
+
+Fig.
+15.45 Skin graft rejection is the result of a T-cell-mediated a second‑set rejection, and the accelerated response is MHC‑anti-graft response.
+Grafts that are syngeneic are permanently specific; skin from a second donor of the same MHC type is rejected accepted (first panels), but grafts differing at the MHC are rejected equally fast, whereas skin from an MHC‑different donor is rejected about 10–13 days after grafting (first‑set rejection, second panels).
+in a first‑set pattern (not shown).
+Naive mice that are given T cells When a mouse is grafted for a second time with skin from the same from a sensitized donor behave as if they had already been grafted donor, it rejects the second graft faster (third panels).
+This is called (final panels).
+(Fig.
+15.45).
+This response is called an acute rejection, and it depends on a T-cell response, because skin grafted onto nude mice, which lack T cells, is not rejected.
+The ability to reject skin can be restored to nude mice by the adoptive transfer of normal T cells.
+When a recipient that has previously rejected a graft is regrafted with skin from the same donor, the second graft is rejected more rapidly (6–8 days) in an accelerated rejection (see Fig.
+15.45).
+Skin from a third-party donor grafted onto the same recipient at the same time does not show this faster response but follows a first-set rejection course.
+The rapid course of second-set rejection can also be transferred to new recipients by T cells from the initial recipient, showing that second-set rejection is caused by a memory-type response (see Chapter 11) from clonally expanded and primed T cells specific for the donor skin.
+One of the major complications of allogeneic HSC transplantation is graftversus-host disease (GVHD), in which mature donor T cells present in preparations of HSCs recognize the tissues of the recipient as foreign, causing a severe inflammatory disease in multiple tissues, but particularly involving the skin, intestines, and liver and characterized by rashes, diarrhea, and liver dysfunction (Fig.
+15.54).
+Alloreactive cells interact with dendritic cells and proliferate efferentlymphskinlymphnodebloodvesselAllogeneic hematopoietic cell transplant contains mature and memory T cells
+
+Fig.
+15.54 Graft-versus-host disease is due to donor T cells in the graft that attack the recipient’s tissues.
+Effector CD4 and CD8 T cells move into the circulation and preferentially enter and attack tissues of the graft recipient, particularly epithelial cells of the skin, intestines, and liver that have been damaged by the conditioning regimen of chemotherapy and irradiation prior to transplantation.
+Fig.
+A syngeneic skin graft from a young mouse is rejected by an adult mouse.
+B.
+An allogeneic skin graft from a male mouse is not rejected by a female mouse.
+C.
+A syngeneic skin graft from a male mouse is rejected by a female mouse.
+D.
+A skin autograft is rejected 3 weeks after transplantation.
+15.5 Short Answer: How can graft‑versus‑host disease (GVHD) be of benefit to patients with leukemia?
+15.6 Multiple Choice: Which of the following options incorrectly describes a mechanism used to prevent fetal rejection?
+A.
+High expression of 2,3‑dioxygenase (IDO), which starves T cells of tryptophan
+
+B.
+Absence of MHC class II expression and low levels of MHC class I expression by the trophoblast
+
+C.
+Downregulation of HLA‑G expression by the trophoblast
+
+D.
+Secretion of TGF‑β and IL‑10 by the uterine epithelium and the trophoblast.
+15.7 Multiple Choice: Which of the following is not a mechanism by which immunologically privileged sites maintain tolerance?
+A.
+Adverse effects include fluid retention, weight gain, diabetes, bone mineral loss, and thinning of the skin, requiring a careful balance to be maintained between beneficial and harmful effects.
+These drugs can also decrease in effectiveness over time.
+Despite these drawbacks, inhaled corticosteroids have proven highly beneficial in the treatment of chronic asthma (see Section 14-13).
+The use of these compounds is, however, limited by their toxic effects on all tissues in which cells are dividing, such as the skin, gut lining, and bone marrow.
+Thus, patients treated with azathioprine have the longterm side-effect of increased risk of skin cancer.
+Azathioprine also generates 6-thioguanine triphosphate (6-thio-GTP), which in T cells binds to the small GTPase Rac1 in place of GTP and suppresses its activity.
+Signaling from CD28 co-stimulation requires Rac1, and T cells therefore do not receive the anti-apoptotic signals from co-stimulation and instead undergo apoptosis.
+Mycophenolate mofetil, the 2-morpholinoethyl ester of mycophenolic acid, is the newest addition to the family of cytotoxic immunosuppressive drugs; it works in a similar fashion to azathioprine.
+It is metabolized to mycophenolic acid, which inhibits the enzyme inosine monophosphate dehydrogenase, thus blocking the de novo synthesis of guanosine monophosphate.
+Azathioprine and mycophenolate are less toxic than cyclophosphamide, which is metabolized to phosphoramide mustard, which alkylates DNA.
+Cyclophosphamide is a member of the nitrogen mustard family of compounds, which were originally developed as chemical weapons.
+A similar problem with multifocal leukoencephalopathy led to the withdrawal from the market in the United States and Europe in 2009 of another anti-integrin antibody, efalizumab; this drug targets the αL subunit CD11a and had shown promise in treating psoriasis, an inflammatory skin disease driven primarily by T cells that produce pro-inflammatory cytokines.
+When CTLA-4–Ig was given to patients with psoriasis, there was an improvement in the psoriatic rash and histological evidence of loss of activation of keratinocytes, T cells, and dendritic cells within the damaged skin.
+Mice lacking T lymphocytes expressing γ:δ receptors show markedly increased susceptibility to skin tumors induced by the topical application of carcinogens, illustrating a role for intraepithelial γ:δ T cells (see Section 6-20) in surveying and killing abnormal epithelial cells.
+Both IFN-γ and IFN-α/β are important in the elimination of tumor cells, either directly or indirectly through their actions on other cells.
+For instance, strategies to induce immunity to the relevant antigens in melanoma patients can induce vitiligo, an autoimmune destruction of pigmented cells in healthy skin.
+Humans are not a natural host of cowpox, which establishes only a brief and limited subcutaneous infection.
+In one, DNA coated onto minute metal particles can be administered by a gene gun, so that particles penetrate the skin and potentially some underlying muscle, but other approaches, such as electroporation, are also possible.
+Because of DNA’s stability, DNA vaccination is suitable for mass immunization.
+One problem with DNA-based vaccines, however, is that they are comparatively weak.
+In DNA vaccination, the antigen is produced by cells that are directly transfected, such as skin or muscle, but CD8 T-cell activation requires cross-presentation of the antigen by dendritic cells.
+Current approaches are identifying how best to transfect DNA into these dendritic cell populations.
+Girardi, M., Oppenheim, D.E., Steele, C.R., Lewis, J.M., Glusac, E., Filler, R., Hobby, P., Sutton, B., Tigelaar, R.E., and Hayday, A.C.: Regulation of cutaneous malignancy by γδT cells.
+Science 2001, 294:605–609.
+The most common routes by which antigen is introduced experimentally or as a vaccine into the body are into tissue by subcutaneous (s.c.) injection into the fatty layer just below the dermis or by intradermal (i.d.) or intramuscular (i.m.) injection; directly into the bloodstream by intravenous (i.v.) injection or transfusion; into the gastrointestinal tract by oral administration; and into the respiratory tract by intranasal (i.n.) administration or inhalation.
+Antigens injected subcutaneously generally elicit strong responses, most probably because the antigen is taken up by resident dendritic cells in the skin and efficiently presented in local lymph nodes, and so this is the method most commonly used when the object of the experiment is to elicit specific antibodies or T cells against a given antigen.
+Peter Medawar (1915–1987) used skin grafts to show that tolerance is an acquired characteristic of lymphoid cells, a key feature of clonal selection theory.
+Èlie Metchnikoff (1845–1916) was the first champion of cellular immunology, focusing his studies on the central role of phagocytes in host defense.
+1.34 photographs from Kaplan, G., et al.: Efficacy of a cell-mediated reaction to the purified protein derivative of tuberculin in the disposal of Mycobacterium leprae from human skin.
+PNAS 1988, 85:5210–5214.
+Chapter 2 Fig.
+allergic contact dermatitis A largely T-cell-mediated immunological hypersensitivity reaction manifested by a skin rash at the site of contact with the allergen.
+Often the stimulus is a chemical agent, for example urushiol oil from the leaves of the poison ivy plant, which can haptenate normal host molecules to render them allergenic.
+Arthus reaction A local skin reaction that occurs when a sensitized individual with IgG antibodies against a particular antigen is challenged by injection of the antigen into the dermis.
+Immune complexes of the antigen with IgG antibodies in the extracellular spaces in the dermis activate complement and phagocytic cells to produce a local inﬂammatory response.
+aryl hydrocarbon receptor (AhR) A basic helix-loop-helix transcription factor that is activated by various aromatic ligands including, famously, dioxin.
+In mammals they are produced by the epithelia of the respiratory and urogenital tracts, skin, and tongue.
+β sandwich A secondary protein structure composed of two β sheets that fold such that one lies over the other, as in an immunoglobulin fold.
+Deficiency in C1INH causes hereditary angioedema through production of vasoactive peptides that cause subcutaneous and laryngeal swelling.
+C2 Complement protein of the classical and lectin pathways that is cleaved by the C1 complex to yield C2b and C2a.
+C2a is an active protease that forms part of the classical C3 convertase C4bC2a.
+C3 Complement protein on which all complement activation pathways converge.
+C3 cleavage forms C3b, which can bind covalently to microbial surfaces, where it promotes destruction by phagocytes.
+cutaneous lymphocyte antigen (CLA) A cell-surface molecule that is involved in lymphocyte homing to the skin in humans.
+CVIDs See common variable immunodeficiencies.
+CX3CR1   Chemokine receptor expressed by monocytes, macrophages, NK cells, and activated T cells that binds CXCL1 (Fractalkine).
+delayed-type hypersensitivity reactions A form of cell-mediated immunity elicited by antigen in the skin stimulating sensitized Th1 CD4 lymphocytes and CD8 lymphocytes.
+dendritic epidermal T cells (dETCs) A specialized class of γ:δ T cells found in the skin of mice and some other species, but not humans.
+They express Vγ5:Vδ1 and may interact with ligands such as Skint-1 expressed by keratinocytes.
+dephosphorylation The removal of a phosphate group from a molecule, usually a protein.
+DNA vaccination Vaccination by introduction into skin and muscle of DNA encoding the desired antigen; the expressed protein can then elicit antibody and T-cell responses.
+A disease characterized by recurrent skin and pulmonary infections and high serum concentrations of IgE.
+Induration, firm swelling caused by infiltration into the skin of inﬂammatory cells, can indicate previous exposure to Tb, either prior vaccination or current infection of M.
+tuberculosis.
+mast cells A large granule-rich cell found in connective tissues throughout the body, most abundantly in the submucosal tissues and the dermis.
+The granules store bioactive molecules including the vasoactive amine histamine, which are released on mast-cell activation.
+Mast cells are thought to be involved in defenses against parasites and they have a crucial role in allergic reactions.
+mastocytosis The overproduction of mast cells.
+pemphigus vulgaris An autoimmune disease characterized by severe blistering of the skin and mucosal membranes.
+psoriasis   Chronic autoimmune disease thought to be driven by T cells manifested in skin, but which can also involve nails and joints (psoriatic arthropathy).
+psoriatic arthropathy See psoriasis.
+pTα See pre-T-cell receptor.
+purine nucleotide phosphorylase (PNP) deficiency An enzyme defect that results in severe combined immunodeficiency.
+The deficiency of PNP causes an intracellular accumulation of purine nucleosides, which are toxic to developing T cells.
+purinergic receptor P2X7 An ATP-activated ion channel that allows potassium efﬂux from cells when activated, which can trigger inﬂammasome activation in response to excessive extracellular ATP.
+Skint-1 A transmembrane immunoglobulin superfamily member expressed by thymic stromal cells and keratinocytes that is required for the development of dendritic epidermal T cells, which are a type of γ:δ T cell.
+urticaria The technical term for hives, which are red, itchy skin wheals usually brought on by an allergic reaction.
+Uve1A See TRIKA1.
+Vα Variable region from the TCRα chain.
+Vβ Variable region from the TCRβ chain.
+variolation The intentional inhalation of or skin infection with material taken from smallpox pustules of an infected person for the purpose of deriving protective immunity.
+wheal-and-flare reaction A skin reaction observed in an allergic individual when an allergen to which the individual has been sensitized is injected into the dermis.
+It consists of a raised area of skin containing edema ﬂuid, and a spreading, red, itchy inﬂammatory reaction around it.

@@ -1,0 +1,1012 @@
+Most cells of the immune system arise from the bone marrow, where many of them develop and mature.
+All the cellular elements of blood, including the red blood cells that transport oxygen, the platelets that trigger blood clotting in damaged tissues, and the white blood cells of the immune system, ultimately derive from the hematopoietic stem cells (HSCs) of the bone marrow.
+1.3 All the cellular elements of the blood, including the cells of the immune system, arise from pluripotent hematopoietic stem cells in the bone marrow.
+these pluripotent cells divide to produce two types of stem cells.
+t and B lymphocytes are distinguished from the other leukocytes by having antigen receptors and from each other by their sites of differentiation—the thymus and bone marrow, respectively.
+Many tissue-resident macrophages arise during embryonic development, but some macrophages that arise in the adult animal from the bone marrow are the mature form of monocytes, which circulate in the blood and continually migrate into tissues, where they differentiate.
+They mature in the bone marrow, and their production increases during immune responses, when they migrate to sites of infection or inflammation.
+Mast cells begin development in the bone marrow, but migrate as immature precursors that mature in peripheral tissues, especially skin, intestines, and airway mucosa.
+Immature dendritic cells migrate through the bloodstream from the bone marrow to enter tissues.
+They take up particulate matter by phagocytosis and also continually ingest large amounts of the extracellular fluid and its contents by a process known as macropinocytosis.
+The common lymphoid progenitor (CLP) in the bone marrow gives rise both to antigen-specific lymphocytes of the adaptive immune system and to several innate lineages that lack antigen-specific receptors.
+Initially, the distinction between these cells and T lymphocytes was unclear, but we now recognize that NK cells are a distinct lineage of cells that arise from the CLP in the bone marrow.
+During B-cell development in the bone marrow, these gene segments are irreversibly joined by a process of DNA recombination to form a stretch of DNA encoding a complete variable region.
+1-14 Lymphocytes mature in the bone marrow or the thymus and then congregate in lymphoid tissues throughout the body.
+The central lymphoid organs are the bone marrow and the thymus, an organ in the upper chest.
+The progenitors that give rise to B and T lymphocytes originate in the bone marrow.
+B cells complete their development within the bone marrow.
+Although the ‘B’ in B lymphocytes originally stood for the bursa of Fabricius, a lymphoid organ in young chicks in which lymphocytes mature, it is a useful mnemonic for bone marrow.
+lymphocytes arise from stem cells in bone marrow and differentiate in the central lymphoid organs (yellow)—B cells in the bone marrow and t cells in the thymus.
+Some antibody-secreting plasma cells remain in the peripheral lymphoid organs, but most plasma cells generated in the lymph nodes and spleen will migrate to the bone marrow and take up residence there, secreting large amounts of antibodies into the blood system.
+B cells mature in the bone marrow and are the source of circulating antibodies.
+ILCs develop from the same progenitor cells in the bone marrow as NK cells, and they also lack antigen-specific receptors.
+Very recent discoveries indicate that ILCs actually comprise several closely related lineages that differ in the specific cytokines that they will produce when activated.
+Remarkably, there is a striking similarity between the patterns of cytokines produced by ILC subsets and helper T-cell subsets, as mentioned above.
+Bone marrow
+
+B.
+C5a has the highest specific biological activity, but both C3a and C5a induce the contraction of smooth muscle and increase vascular permeability and act on the endothelial cells lining blood vessels to induce the synthesis of adhesion molecules.
+In addition, C3a and C5a can activate the mast cells that populate submucosal tissues to release inflammatory molecules such as histamine and the cytokine tumor necrosis factor-α (TNF-α), which cause similar effects.
+Monocytes in both mouse and human develop in the bone marrow and circulate in the blood as two main populations.
+Both types of cells arise from progenitors within the bone marrow that primarily branch from cells of myeloid potential, and they migrate via the blood to tissues throughout the body and to peripheral lymphoid organs.
+3.12 Direct recognition of pathogen-associated molecular can activate TLR1:TLR2 dimers; it has three fatty-acid chains bound patterns by TLR-1 and TLR-2 induces dimerization of the TLRs to a polypeptide backbone.
+Two fatty-acid chains bind to a pocket and signaling.
+TLR-1 and TLR-2 are located on cell surfaces (left on the convex surface of the TLR-2 ectodomain, and the third chain panel), where they can directly recognize bacterial triacyl lipoproteins associates with a hydrophobic channel in the convex binding surface (middle panel).
+The convex surfaces of their extracellular domains of TLR-1, inducing dimerization of the two TLR subunits and bringing have binding sites for the lipid side chains of triacyl lipopeptides.
+In their cytoplasmic Toll–IL-1 receptor (TIR) domains together to initiate the crystal structure (right panel), the ligand is a synthetic lipid that signaling.
+Structure courtesy of Jie-Oh Lee.
+This last lipid chain and parts of the LPS polysaccharide backbone can then bind to the convex side of a second TLR-4 ectodomain, inducing TLR-4 dimerization that activates intracellular signaling pathways.
+TLR-4 activation by LPS involves two other accessory proteins besides MD-2.
+TLR-4 polypeptide backbones are shown in green and dark blue.
+The structure shows the entire extracellular region of TLR-4, composed of the LRR region (shown in green and dark blue), but lacks the intracellular signaling domain.
+The MD-2 protein is shown in light blue.
+Five of the LPS acyl chains (shown in red) are inserted into a hydrophobic pocket within MD-2.
+The remainder of the LPS glycan and one lipid chain (orange) make contact with the convex surface of a TLR-4 monomer.
+Panel b: the top view of the structure shows that an LPS molecule makes contact with one TLR-4 subunit on its convex (outer) surface, while binding to an MD-2 molecule that is attached to the other TLR-4 subunit.
+The MD-2 protein binds off to one side of the TLR-4 LRR region.
+Panel c: schematic illustration of relative orientation of LPS binding to MD-2 and TLR-4.
+Structures courtesy of Jie-Oh Lee.
+Fig.
+3.14 Mammalian TLRs interact with different TIR-domain adaptor molecules to activate downstream signaling pathways.
+The four signaling adaptor molecules used by mammalian TLRs are MyD88 (myeloid differentiation factor 88), MAL (MyD88 adaptor-like, also known as TIRAP, for TIR-containing adaptor protein), TRIF (TIR domain-containing adaptor-inducing IFN-β), and TRAM (TRIF-related adaptor molecule).
+All TLRs interact with MyD88, except TLR-3, which interacts only with TRIF.
+The table indicates the known pattern of adaptor interactions for the known TLRs.
+TLR-3 interacts only with TRIF.
+Other TLRs use either MyD88 paired with MAL, or TRIF paired with TRAM.
+Signaling by the TLR-2 heterodimers (TLR-2/1 and TLR-2/6) requires MyD88/MAL.
+TLR-4 signaling uses both of these adaptor pairs, MyD88/MAL and TRIF/TRAM, which is used during endosomal signaling by TLR-4.
+Importantly, the choice of adaptor influences which of the several downstream signals will be activated by the TLR.
+Signaling by most TLRs activates the transcription factor NFκB (Fig.
+3.15), which is related to DIF, the factor activated by Drosophila Toll.
+Mammalian TLRs also activate several members of the interferon regulatory factor (IRF) transcription factor family through a second pathway, and they activate members of the activator protein 1 (AP-1) family, such as c-Jun, through yet another signaling pathway involving mitogen-activated protein kinases (MAPKs).
+NFκB and AP-1 act primarily to induce the expression of pro-inflammatory cytokines and chemotactic factors.
+The IRF factors IRF3 and IRF7 are particularly important for inducing antiviral type I interferons, whereas a related factor, IRF5, is involved in the production of pro-inflammatory cytokines.
+Here we will describe how TLR signaling induces the transcription of various cytokine genes; later in the chapter, we will explain how those cytokines exert their various actions.
+We consider first the signaling pathway triggered by TLRs that use MyD88.
+Two protein domains of MyD88 are responsible for its function as an adaptor.
+MyD88 has a TIR domain at its carboxy terminus that associates with the TIR domains in the TLR cytoplasmic tails.
+At its amino terminus, MyD88 has a death domain, so named because it was first identified in signaling proteins involved in apoptosis, a type of programmed cell death.
+The MyD88 death domain associates with a similar death domain present in other intracellular signaling proteins.
+IL-6 is a member of this superfamily, as is the cytokine GM-CSF, which stimulates the production of new monocytes and granulocytes in the bone marrow.
+Many of the soluble cytokines made by activated T cells are members of the hematopoietin family.
+The receptors for the hematopoietin cytokines are tyrosine kinase-associated receptors that form dimers when their cytokine ligand binds.
+Dimerization initiates intracellular signaling from the tyrosine kinases associated with the cytoplasmic domains of the receptor.
+Some types of cytokine receptors are composed of two identical subunits, but others have two different subunits.
+An important feature of cytokine signaling is the large variety of different receptor subunit combinations that occur.
+CXCL8, acting through CXCR2, mobilizes neutrophils from bone marrow and induces them to leave the blood and migrate into the surrounding tissues.
+Plasmacytoid dendritic cells (pDCs) express lower levels of CD11c, but can be distinguished from conventional dendritic cells using other markers; human pDCs express the C-type lectin BDCA-2 (blood dendritic cell antigen 2), and mouse pDCs express BST2 (bone marrow stromal antigen), neither of which is expressed by conventional dendritic cells.
+IL-1β, IL-6, and TNF-α activate hepatocytes to synthesize acute-phase proteins, and bone marrow endothelium to release neutrophils.
+The acute-phase proteins act as opsonins, whereas the disposal of opsonized pathogens is augmented by the enhanced recruitment of neutrophils from the bone marrow.
+A major effect of these cytokines is to act on the hypothalamus, altering the body’s temperature regulation, and on muscle and fat cells, altering energy mobilization to increase the body temperature.
+They are, for example, found along with macrophages in the alveolar fluid of the lung, where they are secreted by
+
+Liver Activation of complement Opsonization Bone marrow endothelium Phagocytosis Hypothalamus Decreased viral and bacterial replication Increased antigen processing Increased speciÿc immune response Fat, muscle Dendritic cells Acute-phase proteins (C-reactive protein, mannose-binding lectin) Neutrophil mobilization Increased body temperature Protein and energy mobilization to allow increased body temperature TNF-˜stimulates migration to lymph nodes and maturation Initiation of adaptive immune response IL-1˜/IL-6/TNF-°
+
+Fig.
+The neutrophils come from two sources: the bone marrow, from which mature leukocytes are released in increased numbers; and sites in blood vessels, where they are attached loosely to endothelial cells.
+ILCs develop in the bone marrow from the same common lymphocyte progenitor (CLP) that gives rise to B and T cells.
+Expression of the transcription factor Id2 (inhibitor of DNA binding 2) in the CLP represses Band T-cell fates, and is required for the development of all ILCs.
+They migrate from the bone marrow and populate lymphoid tissues and peripheral organs, notably the dermis, liver, small intestine, and lung.
+This may explain why NK cells are a barrier to bone marrow transplantation, since the NK cells of the recipient may react more strongly to donor MHC molecules than to the self MHC with which they developed.
+A similar phenomenon may occur during pregnancy, because of differences between fetal and maternal MHC molecules (see Section 15-38).
+in panel a, the X-ray crystallographic structure of an igg antibody is illustrated as a ribbon diagram of the backbones of the polypeptide chains.
+The two heavy chains are shown in yellow and purple.
+The two light chains are both shown in red.
+Three globular regions form an approximate Y shape.
+built from several β strands, which are regions of protein where several consecutive polypeptides have their peptide backbone bonds arranged in an extended, or flat, conformation.
+β strands in proteins are sometimes shown as ‘ribbons with an arrow’ to indicate the direction of the polypeptide backbone (see Fig.
+4.3).
+β strands can pack together in a side-by-side manner, being stabilized laterally by two or three backbone hydrogen bonds between adjacent strands.
+This arrangement is called a β sheet.
+The Ig domain has two β sheets that are folded onto each other, like two pieces of bread, into a structure called a β sandwich, and are covalently linked by a disulfide bond between cysteine residues from each β sheet.
+This distinctive structure is known as the immunoglobulin fold.
+The similarities and differences between V and C domains can be seen in the bottom panels of Fig.
+4.3.
+Here, the Ig domains have been opened out to show how their respective polypeptide chains fold to create each of the βsheets and how each polypeptide chain forms flexible loops between adjacent β strands as it turns to change direction.
+The main difference between the V and C domains is that the V domain is larger and contains extra β strands, called Cʹ and Cʹʹ.
+This is known as combinatorial diversity; we will encounter a second form of combinatorial diversity in Chapter 5 when we consider how the genes encoding the heavy-chain and light-chain V regions are created from smaller segments of DNA during the development of B cells in the bone marrow.
+The peptide lies in an elongated conformation along the cleft; variations in peptide length seem to be accommodated, in most cases, by a kinking in the peptide backbone.
+However, in some cases, length variation can also be accommodated in MHC class I molecules by allowing the peptide to extend out of the cleft at the carboxy terminus.
+These interactions give MHC class I molecules a broad peptide-binding specificity.
+In addition, MHC molecules are highly polymorphic.
+Mhc class i molecules interact with the backbone of a bound peptide (shown in yellow) through a series of hydrogen bonds and ionic interactions (shown as dotted blue lines) at each end of the peptide.
+The amino terminus of the peptide is to the left, the carboxy terminus to the right.
+Black circles are carbon atoms; red are oxygen; blue are nitrogen.
+The amino acid residues in the Mhc molecule that form these bonds are common to all Mhc class i molecules, and their side chains are shown in full (in gray) on a ribbon diagram of the Mhc class i groove.
+A cluster of tyrosine residues common to all Mhc class i molecules forms hydrogen bonds to the amino terminus of the bound peptide, while a second cluster of residues forms hydrogen bonds and ionic interactions with the peptide backbone at the carboxy terminus and with the carboxy terminus itself.
+Fig.
+4.21 Peptides bind to MHC molecules through structurally related anchor residues.
+Peptides eluted from two different Mhc class i molecules are shown in the upper and lower panels, respectively.
+The anchor residues (green) differ for peptides that bind different allelic variants of Mhc class i molecules but are similar for all peptides that bind to the same Mhc molecule.
+The anchor residues that bind a particular Mhc molecule need not be identical, but are always related: for example, phenylalanine (f) and tyrosine (Y) are both aromatic amino acids, whereas valine (V), leucine (L), and isoleucine (i) are all large hydrophobic amino acids.
+Peptides also bind to Mhc class i molecules through their amino (blue) and carboxy (red) termini.
+Fig.
+4.22 Peptides bind to MHC class II molecules by interactions along the length of the binding groove.
+A peptide (yellow; shown as the peptide backbone only, with the amino terminus to the left and the carboxy terminus to the right) is bound by an Mhc class ii molecule through a series of hydrogen bonds (dotted blue lines) that are distributed along the length of the peptide.
+The hydrogen bonds toward the amino terminus of the peptide are made with the backbone of the Mhc class ii polypeptide chain, whereas throughout the peptide’s length bonds are made with residues that are highly conserved in Mhc class ii molecules.
+The side chains of these residues are shown in gray on the ribbon diagram of the Mhc class ii groove.
+contains these anchor residues will bind the appropriate MHC class I molecule, and so the overall binding must also depend on the nature of the amino acids at other positions in the peptide.
+In some cases, particular amino acids are preferred in certain positions, whereas in others the presence of particular amino acids prevents binding.
+These additional amino acid positions are called ‘secondary anchors.’ These features of peptide binding enable an individual MHC class I molecule to bind a wide variety of different peptides, yet allow different MHC class I allelic variants to bind different sets of peptides.
+It is held there both by peptide side chains that protrude into shallow and deep pockets lined by polymorphic residues, and by interactions between the peptide backbone and the side chains of conserved amino acids that line the peptide-binding cleft in all MHC class II molecules (Fig.
+4.22).
+Structural data show that amino acid side chains at residues 1, 4, 6, and 9 of an MHC class II-bound peptide can be held in these binding pockets.
+The binding pockets of MHC class II molecules accommodate a greater variety of side chains than those of MHC class I molecules, making it more difficult to define anchor residues and to predict which peptides will be able to bind
+
+Fig.
+4.23 Peptides that bind MHC class II molecules are peptides can vary, and so by convention the first anchor residue variable in length and their anchor residues lie at various is denoted as residue 1.
+note that all of the peptides share a distances from the ends of the peptide.
+The sequences of a hydrophobic residue in position 1, a negatively charged residue set of peptides that bind to the mouse Mhc class ii Ak allele are [aspartic acid (D) or glutamic acid (e)] in position 4, and a tendency shown in the upper panel.
+All contain the same core sequence to have a basic residue [lysine (K), arginine (R), histidine (h), (shaded) but differ in length.
+in the lower panel, different peptides glutamine (Q), or asparagine (n)] in position 6 and a hydrophobic binding to the human Mhc class ii allele hLA-DR3 are shown.
+residue [for example, tyrosine (Y), leucine (L), phenylalanine (f)] in Anchor residues are shown as green circles.
+The lengths of these position 9.
+a particular MHC class II variant (Fig.
+4.23).
+Nevertheless, by comparing the sequences of known binding peptides it is usually possible to detect patterns of amino acids that permit binding to different MHC class II variants, and to model how the amino acids of this peptide sequence motif will interact with the amino acids of the peptide-binding cleft.
+Because the peptide is bound by its backbone and allowed to emerge from both ends of the binding groove, there is, in principle, no upper limit to the length of peptides that could bind to MHC class II molecules.
+An example of this is the protein known as invariant chain, part of which lies entirely across the peptide-binding groove of nascent MHC class II molecules during their synthesis in the endoplasmic reticulum.
+We will return in Chapter 6 to the role of the invariant chain in the loading of peptides onto MHC class II molecules.
+In most cases, long peptides bound to MHC class II molecules are trimmed by peptidases to a length of around 13–17 amino acids.
+4-17 The crystal structures of several peptide:MHC:T-cell receptor complexes show a similar orientation of the T-cell receptor over the peptide:MHC complex.
+At the time that the first X-ray crystallographic structure of a T-cell receptor was published, a structure of the same T-cell receptor bound to a peptide:MHC class I ligand was also produced.
+The orientation revealed by these structures showed that the T-cell receptor is aligned diagonally over the peptide and the peptide-binding cleft (Fig.
+4.24).
+The TCRα chain lies over the α2 domain of the MHC molecule at the amino-terminal end of the bound peptide, as seen from the side view shown in Fig.
+4.24a.
+The TCRβ chain lies over the MHC molecule’s α1 domain, closer to the carboxy-terminal end of the peptide.
+Figure 4.24b shows a view of this structure as if looking down through a transparent T-cell receptor to indicate where it contacts the MHC molecule.
+The CDR3 loops of both TCRα and TCRβ chains come together and lie over
+
+Fig.
+4.24 The T-cell receptor binds to the peptide:MHC complex.
+Panel a: the T-cell receptor binds to the top of a peptide:Mhc class i molecule, touching both the α1 and α2 domain helices.
+The cDRs of the T-cell receptor are shown in color: the cDR1 and cDR2 loops of the β chain are light and dark blue, respectively; and the cDR1 and cDR2 loops of the α chain are light and dark purple, respectively.
+The α-chain cDR3 loop is yellow, and the β-chain cDR3 loop is green.
+The β-chain hV4 loop is in red.
+The thick yellow line P1–P8 is the bound peptide.
+These two DNA segments are spliced together to form the complete exon 2 as the B cell develops in the bone marrow.
+The first 95–101 amino acids of the variable region, encoding βsheets A–F and the first two complete hypervariable regions, originate from a
+
+Fig.
+In the cleavage step, the endonuclease activity of RAG makes single-stranded cuts in the DNA backbone precisely between each coding segment and its RSS.
+At each cutting point this creates a 3ʹ-OH group, which then reacts with a phosphodiester bond on the opposite DNA strand to generate a hairpin, leaving a blunt double-stranded break at the end of the RSS.
+These two types of DNA ends are resolved in different ways.
+At the coding ends (left panels), essential repair proteins such as Ku70:Ku80 (green) bind to the hairpin.
+Ku70:80 forms a ringlike structure as a heterodimer, but the monomers do not encircle the DNA.
+The DNA-PK:Artemis complex (purple) then joins the complex, and its endonuclease activity opens the DNA hairpin at a random site, yielding either two flush-ended DNA strands or a single-strand extension.
+The cut end is then modified by terminal deoxynucleotidyl transferase (TdT, pink) and exonuclease, which randomly add and remove nucleotides, respectively (this step is shown in more detail in Fig.
+5.11).
+The two coding ends are finally ligated by DNA ligase IV in association with XRCC4 (turquoise).
+At the signal ends (right panels), Ku70:Ku80 binds to the RSS but the ends are not further modified.
+Instead, a complex of DNA ligase IV:XRCC4 joins the two ends precisely to form the signal joint.
+The other proteins in the recombinase complex are members of the ubiquitously expressed nonhomologous end joining (NHEJ) pathway of DNA repair known as double-strand break repair (DSBR).
+In all cells, this process is responsible for rejoining the two ends at the site of a double-strand break in DNA.
+The DSBR joining process is imprecise, meaning that nucleotides are frequently gained or lost at the site of joining.
+This has evolutionary relevance as in most cells it would not be advantageous to gain or lose nucleotides when repairing DSBs.
+These four modules include the activation of the serine/ threonine kinase akt, which promotes enhanced cellular metabolic activity; the activation of pLc-γ, which leads to transcription factor activation; the activation of vav, which induces actin polymerization and cytoskeletal reorganization; and the recruitment of adap, an adaptor protein that promotes enhanced integrin adhesiveness and clustering.
+Akt activation leads to increased cellular metabolic activity PIP3AktPHdomainADAP recruitment leads to enhanced integrin adhesiveness and clustering ADAPVav activation leads to actin polymerization and cytoskeletal reorganization PLC-˜activation leads to transcription factor activation PLC-˜GadsVavZAP-70LATSLP-76Activated ZAP-70 phosphorylates LAT and SLP-76, initiating four signaling modules
+
+Fig.
+7.16 The recruitment of phospholipase C-γ by LAT and SLP-76, and its phosphorylation and activation by the protein kinase Itk, are crucial steps in T-cell activation.
+Zap-70 phosphorylates the scaffold proteins LaT and SLp-76, which are brought together to form a complex at the activated T-cell receptor by the adaptor protein Gads.
+This complex also promotes the activation of pi 3-kinase, leading to the production of pip3 (formed by the phosphorylation of pip2 by pi 3-kinase).
+phospholipase c-γ (pLc-γ) is recruited to the membrane by its ph domain binding to pip3 and then binds to phosphorylated sites in LaT and to the proline-rich domain of SLp-76.
+To be activated, pLc-γ must be phosphorylated by the Tec-family kinase itk.
+itk is recruited to the membrane by interaction of its ph domain with pip3, and by interactions with phosphorylated SLp-76.
+once phosphorylated by itk, phospholipase c-γ is active.
+one of these components, and in humans lacking ZAP-70.
+A second essential event that occurs rapidly following ZAP-70 activation is the recruitment and activation of the enzyme PI 3-kinase (see Section 7.4); while the detailed mechanism linking PI 3-kinase activation to T-cell receptor stimulation is not well understood, current evidence suggests a role for the small GTPase Ras.
+In this case, Ras may be activated by recruitment of the Ras-GEF Sos to LAT via Sos binding to the small adaptor protein Grb2, forming a second three-protein complex containing LAT and Sos, bridged by Grb2.
+Following formation of the LAT:Gads:SLP-76 complex and the activation of PI 3-kinase, the T-cell receptor signaling pathway branches into several downstream modules, each of which induces cellular changes that contribute to optimal T-cell activation (see Figure 7.15).
+Each module is initiated by the recruitment of a key intermediate to the active signaling complexes, either via binding to the LAT:Gads:SLP-76 complex, to the PIP3 generated by PI 3-kinase, or to both.
+In brief, these modules lead to the activation of phospholipase C-γ (PLC-γ), which affects transcription; the activation of the serine/threonine kinase Akt, which affects metabolism, among other things; the recruitment of the adaptor protein ADAP, which upregulates cell adhesion; and the activation of the protein Vav, which initiates actin polymerization.
+Each of these modules will be described in detail in the sections below.
+7-13 Activated PLC-γ generates the second messengers diacylglycerol and inositol trisphosphate that lead to transcription factor activation.
+One important module of T-cell receptor signaling is the activation of the enzyme phospholipase C-γ (PLC-γ).
+The third signaling pathway leading from PLC-γ results in the activation of PKC-θ, an isoform of protein kinase C that is restricted to T cells and muscle.
+Mice lacking PKC-θ develop T cells in the thymus, but their mature T cells have a defect in the activation of two crucial transcription factors, NFκB and AP-1, in response to signaling by the T-cell receptor and CD28.
+These transcription factors also participate in turning on genes required for T-cell activation.
+For example, transcription of the gene for IL-2 requires NFκB in addition to NFAT and AP-1, making PKC-θ activation an important component of T-cell activation.
+PKC-θ has a C1 domain and is recruited to the membrane when DAG is generated by activated PLC-γ (see Fig.
+7.17).
+In this location, the kinase activity of PKC-θ initiates a series of steps that results in the activation of NFκB (Fig.
+7.21).
+PKC-θ phosphorylates the large membrane-localized scaffold protein CARMA1, causing it to oligomerize and form a multisubunit complex with other proteins.
+This complex recruits and activates TRAF-6, the same protein that we encountered in Chapter 3 in its role in activating NFκB in the TLR signaling pathway (see Fig.
+3.13).
+NFκB is the general name for a member of a family of homoand heterodimeric transcription factors made up of the Rel family of proteins.
+Together with cytoskeletal changes (discussed in the next section), this process promotes stability of the T cell-APC interaction and localizes active signaling complexes into a structure known as the ‘immune synapse’ described below in Section 7-19 (and see Fig.
+7.25).
+7-19 T-cell receptor signaling induces cytoskeletal reorganization by activating the small GTPase Cdc42.
+˜˜°˛˝˙˙ˆmIgMTCR Ig°Ig˛Tyrosine kinases Adaptors and scaffold proteins Phospholipases and lipid kinases GTPases, serine/threonine kinases, and phosphatases Transcription factors, cytoskeletal changes, adhesion, metabolism
+
+Fig.
+Together, these lead to transcription factor activation, cytoskeletal changes, and increases in cellular adhesion and metabolism, all of which contribute to T-and B-cell activation.
+In addition to transcription factor activation, antigen receptor signaling in both T cells and B cells leads to enhanced cell survival, metabolic activity, adhesiveness, and cytoskeletal reorganization.
+Finally, PIP3 recruits Vav, leading to cytoskeletal reorganization (see Section 7.19).
+Thus, co-stimulatory signaling through CD28 functions to amplify most of the downstream responses to T-cell receptor stimulation (see Fig.
+7.29).
+MOVIE 7.3
+
+CD28B7MHCPIP2PIP3PI3KPI3KPIP3 recruits PDK1 and Akt, allowing PDK1 to phosphorylate and activate Akt B7 binding induces CD28 phosphorylation, activating PI 3-kinase to produce PIP3 B7.1 and B7.2 are CD28 ligands expressed on specialized APCs PIP3 also recruits Itk, allowing it to phosphorylate PLC-˜PIP3 also recruits Vav, leading to Cdc24 activation SH2domainkinasedomainAktItkSLP-76LATPDK1PLC-˜activeCdc42inactiveCdc42Vav
+
+Fig.
+7-19 T-cell receptor signaling induces cytoskeletal reorganization by activating the small GTPase Cdc42.
+Burkhardt, J.K., Carrizosa, E., and Shaffer, M.H.: The actin cytoskeleton in T cell activation.
+Annu.
+Rev.
+Immunol.
+2008, 26:233–259.
+The Development of B and T Lymphocytes
+
+The production of new lymphocytes, or lymphopoiesis, takes place in specialized lymphoid tissues—the central (or primary) lymphoid tissues— which are the bone marrow for most B cells and the thymus for most T cells.
+Precursors for both populations originate in the bone marrow, but whereas B cells complete most of their development there, the precursors of most T cells migrate to the thymus, where they develop into mature T cells.
+New B cells, in contrast, are continually produced from the bone marrow, even in adults.
+This chapter will focus on the development of T cells and B cells from their uncommitted progenitors, with an emphasis on the major populations of CD4+ and CD8+ T cells and B cells.
+The development of additional subsets of T cells and B cells, such as invariant NKT (iNKT) cells, Treg cells, γ:δ TCR+ T cells, B-1 B cells, and marginal zone B cells will be briefly discussed.
+8.1 B cells develop in the bone marrow and migrate to peripheral lymphoid organs, where they can be activated by antigens.
+In the first phase of development, progenitor B cells in the bone marrow rearrange their immunoglobulin genes.
+This phase is independent of antigen but is dependent on interactions with bone marrow stromal cells (first panels).
+In this chapter we describe the different stages of the development of B cells and T cells in mice and humans from the uncommitted stem cell in the bone marrow up to the mature, functionally specialized lymphocyte with its unique antigen receptor ready to respond to a foreign antigen.
+Unlike the lymphocytes that develop from bone marrow stem cells, B and T cells that develop from these early fetal progenitors generally populate mucosal and epithelial tissues and function in innate immune responses.
+This chapter will focus on B and T cells that develop from bone marrow stem cells and that comprise the cells of the adaptive immune response (see Figs 1.7 and 1.20).
+The chapter is divided into three parts.
+The first two describe B-cell and T-cell development, respectively.
+In the third section, we discuss the positive and negative selection of T cells in the thymus.
+Generation of B-cell receptors in the bone marrow Negative selection in the bone marrow
+
+Migration of B cells through the circulatory system to lymphoid organs and B-cell activation
+
+At each step of lymphocyte development, the progress of gene rearrangement is monitored; the major recurring theme is that successful gene rearrangement leads to the production of a protein chain that serves as a signal for the cell to progress to the next stage.
+We will start by looking at how the earliest recognizable cells of the B-cell lineage develop from the multipotent hematopoietic stem cells in the bone marrow, and at what point the B-cell and T-cell lineages diverge.
+8-1 Lymphocytes derive from hematopoietic stem cells in the bone marrow.
+The specialized microenvironment of the bone marrow provides signals both for the development of lymphocyte progenitors from hematopoietic stem cells and for the subsequent differentiation of B cells.
+In the bone marrow or other hematopoietic sites, the multipotent stem cell gives rise to cells with progressively more limited potential.
+A simplified progression is shown here.
+The multipotent progenitor (MPP), for example, has lost its stem-cell properties.
+The CLP population is heterogeneous and single cells can give rise to NK cells, T cells, or B cells through successive stages of differentiation in either the bone marrow or thymus.
+There may be considerable plasticity in these pathways, in that in certain circumstances progenitor cells may switch their commitment.
+For example, a progenitor cell may give rise to either B cells or macrophages; however, for simplicity these alternative pathways are not shown.
+8.3 The early stages of B-cell development are dependent on bone marrow stromal cells.
+Interaction of B-cell progenitors with bone marrow stromal cells is required for development to the immature B-cell stage.
+The designations pro-B cell and pre-B cell refer to defined phases of B-cell development, as described in Fig.
+8.4.
+Multipotent progenitor cells express the receptor tyrosine kinase FLT3, which binds to its ligand on stromal cells.
+The chemokine CXCL12 (SDF-1) acts to retain stem cells and lymphoid progenitors at appropriate stromal cells in the bone marrow.
+The receptor for interleukin-7 (IL-7) is present at this stage, and IL-7 produced by stromal cells is required for the development of B-lineage cells.
+Progenitor cells bind to the adhesion molecule VCAM-1 on stromal cells through the integrin VLA-4 and also interact through other cell-adhesion molecules (CAMs).
+The adhesive interactions promote the binding of the receptor tyrosine kinase Kit (CD117) on the surface of the pro-B cell to stem-cell factor (SCF) on the stromal cell, which activates the kinase and induces the proliferation of B-cell progenitors.
+The actions of the listed transcription factors in B-cell development are discussed in the text.
+The pink horizontal bands denote the expression of particular proteins at the indicated stages of development.
+receptors that are required for the development of multiple hematopoietic lineages, such as the transcription factor PU.1 and the receptor c-kit.
+The cytokine IL-7, secreted by bone marrow stromal cells, is essential for the growth and survival of developing B cells in mice (but possibly not in humans).
+The IL-7 receptor is composed of two polypeptides, the IL-7 receptor α chain and the common cytokine receptor γ chain (γ-c), so called because it is also a subunit of five additional cytokine receptors.
+This family of cytokine receptors includes the receptors for IL-2, IL-4, IL-9, IL-15, and IL-21, in addition to IL-7.
+These receptors also share the tyrosine kinase Jak3, a signaling protein that binds exclusively to γ-c and is required for productive signaling by each of the receptors.
+Due to the importance of IL-7 for murine B-cell development, mice with a genetic deficiency in IL-7, IL-7 receptor α, γ-c, or Jak3 all exhibit a severe block in B-cell development.
+Another essential factor for B-cell development is stem-cell factor (SCF), a membrane-bound cytokine present on bone marrow stromal cells that stimulates the growth of hematopoietic stem cells and the earliest B-lineage progenitors.
+SCF interacts with the receptor tyrosine kinase Kit on the precursor cells (see Fig.
+8.3).
+It is produced constitutively by bone marrow stromal cells, and one of its roles may be to retain developing B-cell precursors in the marrow microenvironment.
+Despite its name, TSLP may promote B-cell development in the embryonic liver and, in the perinatal period at least, in the mouse bone marrow.
+A definitive B-cell stage, the pro-B cell, is specified by induction of the B-lineage-specific transcription factor E2A.
+The earliest stem cells lie in a region called the endosteum, which lines the inner cavity of the long bones such as the femur and tibia.
+All stages through the development of immature B cells takes place in the bone marrow; the final maturation to IgM+IgD+ mature B cells occurs in the spleen.
+Developing B cells that fail to assemble a complete surface immunoglobulin undergo apoptosis in the bone marrow, and are eliminated from the B-cell pool.
+Fig.
+8-6 Immature B cells are tested for autoreactivity before they leave the bone marrow.
+The tolerance produced at this stage of B-cell development is known as central tolerance because it arises in a central lymphoid organ, the bone marrow.
+However, B cells leaving the bone marrow are not fully mature and require additional maturation steps that take place in peripheral lymphoid organs (see Section 8-8).
+As we shall see later in the chapter and in Chapter 15, self-reactive B cells that escape central tolerance may still be removed from
+
+Fig.
+8.9 Binding to self molecules in the bone marrow can lead to the death or inactivation of immature B cells.
+First panels: immature B cells that do not encounter antigen mature normally; they migrate from the bone marrow to the peripheral lymphoid tissues, where they may become mature recirculating B cells bearing both IgM and IgD on their surface.
+Second panels: when developing B cells express receptors that recognize multivalent ligands, for example, ubiquitous cell-surface self molecules such as those of the MHC, these receptors are deleted from the repertoire.
+The B cells either undergo receptor editing (see Fig.
+8.10), thereby eliminating the self-reactive receptor, or the cells themselves undergo programmed cell death (apoptosis), resulting in clonal deletion.
+the repertoire after they have left the bone marrow, a process that takes place during the final peripheral stages of B-cell maturation, and is referred to as peripheral tolerance, described in Section 8-7.
+sIgM associates with Igα and Igβ to form a functional B-cell receptor complex, and the fate of an immature B cell in the bone marrow depends on signals delivered from this receptor complex when it interacts with ligands in the environment.
+Igα signaling is particularly important in dictating the emigration of B cells from the bone marrow and/or their survival in the periphery: mice that express Igα with a truncated cytoplasmic domain that cannot signal show a fourfold reduction in the number of immature B cells in the marrow, and a hundredfold reduction in the number of peripheral B cells.
+The release of immature B cells from the bone marrow into the circulation is also dependent on their expression of S1PR1, a G-protein-coupled receptor that binds to the lipid ligand S1P and promotes cell migration towards the high concentrations of S1P that exist in the blood (see Section 8-27).
+If, however, the newly expressed receptor encounters a strongly cross-linking antigen in the bone marrow—that is, if the B cell is strongly self-reactive—development is arrested at this stage.
+Experiments using genetically modified mice that enforce the expression of self-reactive B-cell receptors have shown that there are four possible fates for self-reactive immature B cells (see Fig.
+8.9, last three panels).
+Normal numbers of pre-B cells and immature B cells were found, but B cells expressing the anti-H-2Kb immunoglobulin as sIgM never matured to populate the spleen and lymph nodes; instead, most of these immature B cells died in the bone marrow by apoptosis.
+The HEL-specific B cells matured and emigrated from the bone marrow, but could not respond to antigen.
+The antigen may not be accessible to developing B cells in the bone marrow or spleen, or may be in low concentration, or may bind so weakly to the B-cell receptor that it does not generate an activating signal.
+Normally, however, ignorant B cells are held in check by a lack of T-cell help, the continued inaccessibility of the self antigen, or the tolerance that can be induced in mature B cells following their emigration from the bone marrow, which is described below.
+While large numbers of autoreactive B cells are purged from the population of new lymphocytes in the bone marrow, only lymphocytes specific for autoantigens that are expressed in or can reach this organ are affected.
+There is no receptor editing: B cells that encounter strongly cross-linking antigens in the periphery undergo apoptosis directly, unlike their counterparts in the bone marrow, which attempt further receptor rearrangements.
+As with immature B cells in the bone marrow, newly developed peripheral B cells that encounter and bind an abundant soluble antigen become unresponsive.
+This was demonstrated in mice by placing the HEL transgene under the control of an inducible promoter that can be regulated by changes in the diet.
+It is thus possible to induce the production of lysozyme at any time and thereby study its effects on HEL-specific B cells at different stages of maturation.
+These experiments have shown that both peripheral and immature bone marrow B cells are inactivated when they are chronically exposed to soluble antigen.
+8-8 Immature B cells arriving in the spleen turn over rapidly and require cytokines and positive signals through the B-cell receptor for maturation and long-term survival.
+Fig.
+After emigrating from the bone marrow and entering the circulation, immature B cells are known as transitional B cells.
+When B cells emerge from the bone marrow into the periphery, they are still functionally immature.
+Most immature B cells leaving the bone marrow will not survive to become fully mature B cells.
+Figure 8.12 shows the possible fates of newly produced B cells that enter the periphery.
+The daily output of new B cells from the bone marrow is roughly 5–10% of the total B-lymphocyte population in the steady-state peripheral pool.
+In unimmunized animals, the size of this pool seems to remain constant, due to homeostasis, which means that the stream of new B cells needs to be balanced by the removal of an equal number of peripheral B cells.
+However, the majority of peripheral mature B cells are long-lived, and only 1–2% of these die each day.
+Thus, most of the B cells that die are in the rapidly turning-over immature peripheral B-cell population, of which more than 50% die every 3 days.
+The failure of most newly formed B cells to survive for more than a few days in the periphery seems to be due to competition between peripheral B cells for access to the follicles in the spleen.
+If newly produced immature B cells do not enter a follicle, their passage through the periphery is halted and they eventually die.
+Transitional B cells that have left the bone marrow must complete their maturation in the B-cell follicles of the spleen, where they receive necessary maturation and survival signals (middle panel).
+One essential component is a low level of signaling through the B-cell receptor.
+A second essential factor is the expression of BAFF, a TNF-family member, on follicular dendritic cells (FDCs).
+BAFF stimulates the BAFF-R on transitional B cells, promoting B-cell survival.
+Newly emigrated transitional B cells (T1) exhibit high levels of surface IgM, little IgD, and the BAFF-R.
+In the B-cell follicles, these cells upregulate CD21 to become transitional stage 2 B cells (T2).
+Finally, the cells upregulate surface IgD, and become long-lived mature B cells.
+The majority of long-lived B cells are recirculating B cells, known as follicular B cells.
+A second, less numerous subset is the marginal zone B-cell population.
+Marginal zone B cells are thought to be weakly self-reactive and express very high levels of the complement receptor CD21.
+These cells migrate to the marginal zones of the splenic white pulp, an area at the white pulp/red pulp junctions.
+Transitional T1 B cells that are excluded from the follicles fail to receive maturation and survival signals and will die within 2–3 days of leaving the bone marrow (bottom panel).
+Self-reactive anergic B cells are also excluded from the follicles and undergo cell death.
+Micrograph courtesy of Xiaoming Wang and Jason Cyster.
+Howard Hughes Medical Institute and Department of Microbiology and Immunology, UCSF.
+Immature B cells in the spleen proceed through two distinct transitional stages, called T1 and T2, defined by the absence or presence of the B-cell co-receptor component CD21 (complement receptor 2) (see Section 2-13 and Section 7-20).
+In mice lacking BAFF, immature B cells progress to the T1 stage in the spleen but fail to express CD21, and the mice lack mature B cells.
+Signaling through the B-cell receptor is also required for immature B cells in the spleen to progress through the T1 and T2 stages and enter the long-lived peripheral B-cell pool.
+Follicular and marginal zone B cells both derive from a common lineage that develops in the bone marrow and bifurcates during the final stage of B-cell maturation in the splenic follicles.
+Experiments reconstituting the signals promoting peripheral B-cell maturation in cell culture, starting from immature B-cell precursors, indicate that follicular versus marginal zone B-cell lineages diverge at the transitional T2 stage, as cells transition to the fully mature stage.
+Like follicular B cells, marginal zone B cells are dependent on BAFF signals, and are missing in mice lacking BAFF expression.
+Marginal zone B cells can be identified by their expression of very high levels of the complement receptor CD21.
+Unlike follicular and marginal zone B cells that develop from bone marrow stem cells, the majority of B-1 B cells are generated from progenitor cells found in the fetal liver (Fig.
+8.13).
+In this section, we have followed B-cell development from the earliest progenitors in the bone marrow to the long-lived mature peripheral B-cell pool (Fig.
+8.14).
+This process begins in the bone marrow and continues for a short time after immature B cells emigrate to the periphery.
+For the majority population of B cells, the final stages of their maturation occur in the B-cell follicles of the spleen, and require the TNF family member BAFF as well as signals through the B-cell receptor.
+Fig.
+8.13 A comparison of the properties of B-1 cells, follicular B cells (B-2 cells), and marginal zone B cells.
+Like B cells, T lymphocytes derive from the multipotent hematopoietic stem cells in the bone marrow.
+However, their progenitor cells migrate from the bone marrow via the blood to the thymus, where they mature (Fig.
+8-10 T-cell progenitors originate in the bone marrow, but all the important events in their development occur in the thymus.
+This provides a unique microenvironment for T-cell development analogous to that provided for B cells by the stromal cells of the bone marrow.
+Fig.
+T-cell precursors migrate from the bone marrow to the thymus, where they commit to the T-cell lineage following Notch receptor signaling.
+Those that interact strongly with self antigen are removed from the repertoire T-cell precursor mature T cell dendritic cell macrophage Notch thymic stromal cell thymus lymph node spleen self MHC activates kills gastro-intestinal tract
+
+T-cell progenitors develop in the bone marrow and migrate to the thymus where the cells complete their development by rearranging their antigenreceptor genes and undergoing repertoire selection Mature T cells migrate to the peripheral lymphoid organs Activated T cells migrate to sites of infection
+
+Fig.
+8.16The cellular organization of the human thymus.
+The medulla consists of mature thymocytes (dark blue) and medullary epithelial cells (orange), along with macrophages (yellow) and dendritic cells (yellow) of bone marrow origin.
+Hassall’s corpuscles are probably also sites of cell degradation.
+The thymocytes in the outer cortical cell layer are proliferating immature cells, whereas the deeper cortical thymocytes are mainly immature T cells undergoing thymic selection.
+The photograph shows the equivalent section of a human thymus, stained with hematoxylin and eosin.
+The cortex is darkly stained, whereas the medulla is lightly stained.
+The large body in the medulla is a Hassall’s corpuscle.
+Photograph courtesy of C.J.
+Howe.
+Bone marrow-derived cells are differentially distributed between the thymic cortex and medulla.
+The cortex contains only immature thymocytes and scattered macrophages, whereas more mature thymocytes, along with dendritic cells, macrophages, and some B cells, are found in the medulla.
+As will be discussed below, this organization reflects the different developmental events that occur in these two compartments.
+T lymphocytes develop from a lymphoid progenitor in the bone marrow that also gives rise to B lymphocytes.
+Some of these progenitors leave the bone marrow and migrate to the thymus.
+In the thymus, the progenitor cell receives a signal from thymic epithelial cells that is transduced through a receptor called Notch1 to switch on specific genes.
+T-cell precursors arriving in the thymus from the bone marrow spend up to a week differentiating there before they enter a phase of intense proliferation.
+In a young adult mouse the thymus contains about 108 to 2 × 108 thymocytes.
+About 5 × 107 new cells are generated each day; however, only about 106 to 2 × 106 (roughly 2–4%) of these leave the thymus each day as mature T cells.
+Despite the disparity between the number of T cells generated in the thymus and the number leaving, the thymus does not continue to grow in size or cell number.
+This is because about 98% of the thymocytes that develop in the thymus also die in the thymus by apoptosis (see Section 1-14).
+Cells undergoing apoptosis are recognized and ingested by macrophages, and apoptotic bodies, which are the residual condensed chromatin of apoptotic cells, are seen inside macrophages throughout the thymic cortex (Fig.
+8.19).
+This apparently
+
+Fig.
+8.17 The epithelial cells of the thymus form a network surrounding developing thymocytes.
+In this scanning electron micrograph of the thymus, the developing thymocytes (the spherical cells) occupy the interstices of an extensive network of epithelial cells.
+Photograph courtesy of W.
+van Ewijk.
+Fig.
+When progenitor cells first enter the thymus from the bone marrow, they lack most of the surface molecules characteristic of mature T cells, and their receptor genes are not rearranged.
+These cells give rise to the major population of α:β T cells and the minor population of γ:δ T cells.
+Precursors of T cells migrate from the bone marrow to the thymus, where they interact with environmental cues, such as ligands for the Notch receptor, that drive commitment to the T lineage.
+Developing thymocytes develop along one of several T-cell lineages: the most prominent subsets in the thymus are γ:δ T cells, conventional α:β T cells, and α:β T cells with receptors of very limited diversity, such as iNKT cells.
+T-cell progenitors develop along the γ:δ or the α:β T-cell lineages.
+These subsets predominantly develop from fetal liver, rather than bone marrow, stem cells.
+Later, more than 90% of thymocytes express α:β T-cell receptors.
+Early experiments using bone marrow chimeras (see Appendix I, Section A-32) and thymic grafting provided evidence that MHC molecules in the thymus influence the MHC-restricted T-cell repertoire.
+In the thymus of normal mice (first panels), which express MHC class II molecules on epithelial cells in the thymic cortex (blue) as well as on medullary epithelial cells (orange) and bone marrow-derived cells (yellow), both CD4 (blue) and CD8 (red) T cells mature.
+Double-positive thymocytes are shown as half red and half blue.
+The second panels represent mutant mice in which MHC class II expression has been eliminated by targeted gene disruption; in these mice, few CD4 T cells develop, although CD8 T cells develop normally.
+In MHC class II-negative mice containing an MHC class II transgene engineered so that it is expressed only on the epithelial cells of the thymic cortex (third panels), normal numbers of CD4 T cells mature.
+In contrast, if a mutant MHC class II molecule with a defective CD4binding site is expressed (fourth panel), positive selection of CD4 T cells does not take place.
+This indicates that the cortical epithelial cells are the critical cell type mediating positive selection and that the MHC class II molecule needs to be able to interact with the CD4 protein.
+Mutant mice that lack MHC class II molecules do not normally produce CD4 T cells.
+To test the role of the thymic epithelium in positive selection, an MHC class II gene was placed under the control of a promoter that restricted the gene’s expression to thymic cortical epithelial cells.
+This was then introduced as a transgene into the MHC class II-mutant mice, and CD4 T-cell development was restored.
+A variant of this experiment showed that, to promote the development of CD4 T cells, the MHC class II molecule on the thymic cortical epithelium must be able to interact effectively with CD4.
+Thus, when the MHC class II transgene expressed in the thymus contains a mutation that prevents binding of the MHC to CD4, very few CD4 T cells develop.
+Equivalent studies of CD8 interaction with MHC class I molecules showed that co-receptor binding is also necessary for the positive selection of CD8 cells.
+Negative selection can also occur in the medulla when an immature CD4 or CD8 single-positive thymocyte receives strong T-cell receptor signaling following recognition of peptide:MHC complexes on medullary epithelial cells (middle panel) or on bone marrow-derived macrophages or dendritic cells (right panel).
+AIRE expression in the thymus
+
+Fig.
+8.30 AIRE is expressed in the medulla of the thymus and promotes the expression of proteins normally expressed in peripheral tissues.
+Expression of AIRE by thymic medullary cells is limited to the medullary region of the thymus, where it is expressed in a subset of epithelial-like cells.
+The expression of the thymic medullary epithelial marker MTS10 is shown in red.
+AIRE expression is shown in green by immunofluorescence, and is present in only a fraction of the medullary epithelial cells.
+Photograph courtesy of R.K.
+Chin and Y.-X.
+Fu.
+in development.
+8-24 Negative selection is driven most efficiently by bone marrow-derived antigen-presenting cells.
+At the top are bone marrow-derived dendritic cells and macrophages.
+More generally, in patients undergoing bone marrow transplantation from an unrelated donor, where all the thymic macrophages and dendritic cells are of donor type, negative selection mediated by thymic epithelial cells is of critical importance in maintaining tolerance to the recipient’s own antigens.
+8-25 The specificity and/or the strength of signals for negative and positive selection must differ.
+T cells undergo both positive selection for self MHC restriction and negative selection for self-tolerance by interacting with self peptide:self MHC complexes expressed on stromal cells in the thymus.
+An unresolved issue is how the interaction of the T-cell receptor with self peptide:self MHC complexes distinguishes between these opposite outcomes.
+First, more receptor specificities must be positively selected than are negatively selected.
+Otherwise, all the cells that were positively selected in the thymic cortex would be eliminated by negative selection, and no T cells would ever be produced.
+Second, the consequences of the interactions that lead to positive and negative selection must differ: cells that recognize self peptide:self MHC complexes on cortical epithelial cells are induced to mature, whereas those whose receptors might confer strong and potentially damaging autoreactivity are induced to die.
+Currently, the choice between positive and negative selection is thought to hinge on the strength of self peptide:self MHC binding by the T-cell receptor, an idea known as the affinity hypothesis (Fig.
+8.31).
+Low-affinity interactions rescue the cell from death by neglect, leading to positive selection; high-affinity interactions induce apoptosis and thus negative selection.
+Because more complexes are likely to bind weakly than strongly, this model explains the positive selection of a larger repertoire of cells than are negatively selected.
+T cells that react too strongly with self antigens are deleted in the thymus, a process driven by bone marrow-derived antigen-presenting cells and AIRE-expressing epithelial cells in the medullary region of the thymus.
+The outcome of positive and negative selection is the generation of a mature conventional T-cell repertoire that is both MHC-restricted and self-tolerant.
+Some non-conventional T-cell lineages undergo ‘agonist’ selection following strong T-cell receptor signaling.
+Precisely how the recognition of self peptide:self MHC ligands by the T-cell receptor leads to either positive or negative selection remains an unsolved problem.
+Summary to Chapter 8.
+The somatic gene rearrangements that generate the highly diverse repertoire of antigen receptors—immunoglobulin for B cells, and the T-cell receptor for T cells— occur in the early stages of the development of T cells and B cells from a common bone marrow-derived lymphoid progenitor.
+Mammalian B-cell development takes place in fetal liver and, after birth, in the bone marrow; T cells also originate from stem cells in the fetal liver or the bone marrow, but undergo most of their development in the thymus.
+Much of the somatic recombination machinery, including the RAG proteins that are an essential part of the V(D)J recombinase, is common to both B and T cells.
+8-1 Lymphocytes derive from hematopoietic stem cells in the bone marrow.
+Funk, P.E., Kincade, P.W., and Witte, P.L.: Native associations of early hematopoietic stem-cells and stromal cells isolated in bone-marrow cell aggregates.
+Jacobsen, K., Kravitz, J., Kincade, P.W., and Osmond, D.G.: Adhesion receptors on bone-marrow stromal cells—in vivo expression of vascular cell adhesion molecule-1 by reticular cells and sinusoidal endothelium in normal and γ-irradiated mice.
+Bone marrow-derived dendritic cells and macrophages are much more effective at mediating negative selection of thymocytes than thymic epithelial cells and thymocytes themselves.
+8.16 Short Answer: What is the affinity hypothesis for thymocyte development?
+Kiel, M.J., and Morrison, S.J.: Uncertainty in the niches that maintain haematopoietic stem cells.
+Nat.
+Rev.
+Immunol.
+2008, 8:290–301.
+Hardy, R.R., Carmack, C.E., Shinton, S.A., Kemp, J.D., and Hayakawa, K.: Resolution and characterization of pro-B and pre-pro-B cell stages in normal mouse bone marrow.
+J.
+Exp.
+Med.
+1991, 173:1213–1225.
+8-6 Immature B cells are tested for autoreactivity before they leave the bone marrow.
+8-10 T-cell progenitors originate in the bone marrow, but all the important events in their development occur in the thymus.
+Anderson, G., Moore, N.C., Owen, J.J.T., and Jenkinson, E.J.: Cellular interactions in thymocyte development.
+Annu.
+Rev.
+Immunol.
+1996, 14:73–99.
+Ernst, B.B., Surh, C.D., and Sprent, J.: Bone marrow-derived cells fail to induce positive selection in thymus reaggregation cultures.
+J.
+Exp.
+Med.
+1996, 183:1235–1240.
+Murata, S., Sasaki, K., Kishimoto, T., Niwa, S.-I., Hayashi, H., Takahama, Y., and Tanaka, K.: Regulation of CD8+ T cell development by thymus-specific proteasomes.
+Science 2007, 316:1349–1353.
+Nakagawa, T., Roth, W., Wong, P., Nelson, A., Farr, A., Deussing, J., Villadangos, J.A., Ploegh, H., Peters, C., and Rudensky, A.Y.: Cathepsin L: critical role in Ii degradation and CD4 T cell selection in the thymus.
+Science 1998, 280:450–453.
+8-24 Negative selection is driven most efficiently by bone marrow-derived antigen-presenting cells.
+Anderson, M.S., and Su, M.A.: Aire and T cell development.
+Curr.
+Opin.
+Immunol.
+2011, 23:198–206.
+McCaughtry, T.M., Baldwin, T.A., Wilken, M.S., and Hogquist, K.A.: Clonal deletion of thymocytes can occur in the cortex with no involvement of the medulla.
+J.
+Exp.
+Med.
+2008, 205:2575–2584.
+Sprent, J., and Webb, S.R.: Intrathymic and extrathymic clonal deletion of T cells.
+Curr.
+Opin.
+Immunol.
+1995, 7:196–205.
+Webb, S.R., and Sprent, J.: Tolerogenicity of thymic epithelium.
+Eur.
+J.
+Immunol.
+1990, 20:2525–2528.
+8-25 The specificity and/or the strength of signals for negative and positive selection must differ.
+Alberola-Ila, J., Hogquist, K.A., Swan, K.A., Bevan, M.J., and Perlmutter, R.M.: Positive and negative selection invoke distinct signaling pathways.
+J.
+Exp.
+Med.
+1996, 184:9–18.
+Ashton-Rickardt, P.G., Bandeira, A., Delaney, J.R., Van Kaer, L., Pircher, H.P., Zinkernagel, R.M., and Tonegawa, S.: Evidence for a differential avidity model of T-cell selection in the thymus.
+Cell 1994, 76:651–663.
+Bommhardt, U., Scheuring, Y., Bickel, C., Zamoyska, R., and Hunig, T.: MEK activity regulates negative selection of immature CD4+CD8+ thymocytes.
+J.
+Immunol.
+2000, 164:2326–2337.
+Hogquist, K.A., Jameson, S.C., Heath, W.R., Howard, J.L., Bevan, M.J., and Carbone, F.R.: T-cell receptor antagonist peptides induce positive selection.
+Cell 1994, 76:17–27.
+8-26 Self-recognizing regulatory T cells and innate T cells develop in the thymus.
+Jordan, M.S., Boesteanu, A., Reed, A.J., Petrone, A.L., Holenbeck, A.E., Lerman, M.A., Naji, A., and Caton, A.J.: Thymic selection of CD4+CD25+ regulatory T cells induced by an agonist self-peptide.
+Nat.
+Immunol.
+2001, 2:301–306.
+Moran, A.E., and Hogquist, K.A.: T-cell receptor affinity in thymic development.
+Immunology 2012, 135:261–267.
+Zheng, Y., and Rudensky, A.Y.: Foxp3 in control of the regulatory T cell lineage.
+Nat.
+Immunol.
+2007, 8:457–462.
+8-27 The final stage of T-cell maturation occurs in the thymic medulla.
+As discussed in Chapter 8, the primary lymphoid organs—the thymus and bone marrow—are the tissue sites where antigenic receptor repertoires of T and B cells, respectively, are selected.
+FDCs are a distinct type of cell from the dendritic cells we encountered previously (see Section 1-3), in that they are not leukocytes and are not derived from bone marrow precursors; in addition, they are not phagocytic and do not express MHC class II proteins.
+T-cell zones contain a network of bone marrow-derived dendritic cells, sometimes known as interdigitating dendritic cells from the way in which their processes interweave among T cells.
+There are two major subtypes of these dendritic cells, distinguished by characteristic cell-surface proteins: one expresses the α chain of CD8, whereas the other is CD8-negative but expresses CD11b:CD18, an integrin that is also expressed by macrophages.
+The B cells are able to either induce the differentiation of the nonleukocyte FdCs (which are a lineage distinct from the bone marrow-derived dendritic cells) or direct their recruitment into the lymph node.
+once present, the FdCs secrete CXCL13, a chemokine that is a chemoattractant for B cells.
+Circulating T and B cells seed secondary lymphoid tissues from the blood by a common route, but are then directed into their respective compartments under the control of distinct chemokines that are produced by both stromal cells and bone marrow-derived cells resident in the Tand B-cell zones (Fig.
+9.3).
+Dendritic cells primarily arise from myeloid progenitors within the bone marrow (see Fig.
+1.3).
+They emerge from the bone marrow to migrate via the blood to tissues throughout the body, or directly to secondary lymphoid organs.
+dendritic cells originate from bone marrow progenitors and migrate via the blood, from which they enter and populate most tissues, including peripheral lymphoid tissues, into which they can make direct entry.
+entry to particular tissues is based on the particular chemokine receptors they express: CCr1, CCr2, CCr5, CCr6, CXCr1, and CXCr2 (not all shown here, for simplicity).
+Tissue-resident dendritic cells are highly phagocytic via receptors such as dectin-1, deC 205, dC-sIGn, and langerin, and are actively macropinocytic, but they do not express co-stimulatory molecules.
+They carry most of the different types of Toll-like receptors (TLrs; see the text).
+The psMaC is enriched for the integrin LFa-1 and the cytoskeletal protein talin.
+photograph courtesy of a.
+Kupfer.
+tight binding of LFA-1 to ICAM-1 induced by ligation of the T-cell receptor creates a molecular seal that surrounds the T-cell receptor and its co-receptor (Fig.
+9.37).
+In some cases, the contact surface organizes into two zones: a central zone known as the central supramolecular activation complex (cSMAC) and an outer zone known as the peripheral supramolecular activation complex (pSMAC).
+The cSMAC contains most of the signaling proteins known to be important in T-cell activation.
+The pSMAC is notable mainly for the presence of the LFA-1 and the cytoskeletal protein talin, which connects LFA-1 to the actin cytoskeleton (see Section 3-18).
+In the cytotoxic T cell, the cytoskeletal reorientation focuses exocytosis of the preformed cytotoxic granules at the site of T-cell contact with its target cell.
+The polarization of a T cell also focuses the secretion of newly synthesized effector molecules induced by ligation of the T-cell receptor.
+For example, the secreted cytokine IL-4, which is the principal effector molecule of TH2 cells, is confined and concentrated at the site of contact with the target cell.
+9.39) are released by TH1, TH2, and TH17 cells and act on bone marrow cells to stimulate the production of macrophages and granulocytes, which are important innate effector cells in both antibodyand T-cell-mediated immunity.
+IL-3 and GM-CSF also stimulate the production of dendritic cells from bone marrow precursors.
+IL-17A and IL-17F produced by TH17 cells act primarily on stromal cells, activating them to produce G-CSF, which enhances production
+
+Fig.
+9.40 The nomenclature and functions of well-defined many effects through what is called a ‘cytokine network.’ ↑ increase; T-cell cytokines.
+of neutrophils by the bone marrow.
+TH2 cells produce IL-5, which stimulates bone marrow production of eosinophils.
+Whether a given cytokine effect is local or more distant is likely to reflect the amounts released, the degree to which this release is focused on the target cell, and the stability of the cytokine in vivo.
+9-28 T cells express several TNF-family cytokines as trimeric proteins that are usually associated with the cell surface.
+Most effector T cells express members of the TNF family as membrane-associated proteins on the cell surface.
+Physical or chemical injury, such as the deprivation of oxygen that occurs in heart muscle during a heart attack or membrane damage with antibody and complement, leads to cell disintegration or necrosis.
+This form of cell death is often accompanied by local inflammation and stimulates a wound healing response.
+The other form of cell death is known as programmed cell death, which can occur by apoptosis or autophagy.
+Cytoskeletal reorganization directs effector molecule release at the immunological synapse.
+D.
+Integrins such as LFa-1 associate in the sMaC.
+9.14 Fill-in-the-Blanks: For each of the following sentences, fill in the blanks with the best word selected from the list below.
+not all words will be used; each word should be used only once.
+Cd8 T cells can specifically mediate the destruction of infected or malignant cells.
+In order to do this, Cd8 T cells induce _______ cell death, which can be induced in two different ways.
+First, Cd8 T cells possess ligands such as _______, _______, or _______ that can induce the _______ apoptosis pathway.
+In contrast, cell death can also be induced through an intrinsic pathway.
+To initiate this mechanism, _______ are released, which allow the entrance of granzymes into the cell.
+once the granzymes have gained access to the cell’s cytoplasm, these can cleave and activate _______, which in turn cleaves _______, allowing _______ to degrade dna.
+Granzyme B also cleaves _______, and as a consequence disrupts the mitochondrial membrane, allowing for release of _______ and formation of the _______.
+General references.
+Coffman, R.L.: Origins of the TH1-TH2 model: a personal perspective.
+Nat.
+Immunol.
+2006, 7:539–541.
+Heath, W.R., and Carbone, F.R.: Dendritic cell subsets in primary and secondary T cell responses at body surfaces.
+Nat.
+Immunol.
+2009, 10:1237–1244.
+Belz, G.T., Carbone, F.R., and Heath, W.R.: Cross-presentation of antigens by dendritic cells.
+Crit.
+Rev.
+Immunol.
+2002, 22:439–448.
+Allan, R.S., Waithman, J., Bedoui, S., Jones, C.M., Villadangos, J.A., Zhan, Y., Lew, A.M., Shortman, K., Heath, W.R., and Carbone, F.R.: Migratory dendritic cells transfer antigen to a lymph node-resident dendritic cell population for efficient CTL priming.
+Subsequently, long-lived plasma cells will develop and migrate to the bone marrow, where they will continue antibody production.
+Some proliferating B cells migrate into the follicle to form a germinal center Plasma cells migrate to the bone marrow bone marrow stromal cell
+
+Recent evidence indicates that even the low level of MHC class II molecules expressed on plasma cells functions to present cognate antigen to TFH cells, and acts to suppress IL-21 production and Bcl-6 expression, thus acting as a feedback pathway to regulate ongoing B-cell responses.
+Third and fourth panels: plasma cells leave the germinal center and migrate to the medullary cords, or leave the lymph node altogether via the efferent lymphatics and migrate to the bone marrow.
+Schematic representation of a follicle Cyclic reentry of cells into the dark zone with a germinal center is dependent on reexpression of CXCR4 on centrocytes
+
+Fig.
+10.11The structure of a germinal center.
+The repair endonuclease APE1 then cuts the sugar–phosphate DNA backbone next to the abasic residue (fifth panel), thereby forming a single-strand nick in the DNA (sixth panel).
+APE1 does not excise ribose to form a single-strand nick in DNA, but rather cuts the DNA backbone to yield a 5ʹ-deoxyribosephosphate terminus that is then removed by, for example, DNA polymerase b.
+All the progeny of a particular B cell activated in an immune response will express the same VH gene that was generated during its development in the bone marrow, although the gene may be modified by somatic hypermutation.
+Some plasma cells deriving from germinal centers in lymph nodes or spleen migrate to the bone marrow, where a subset live for a long period, whereas others migrate to the medullary cords in lymph nodes or splenic red pulp.
+B cells that have been activated in germinal centers in mucosal tissues, and which are predominantly switched to IgA production, stay within the mucosal system.
+Plasma cells in bone marrow receive signals from stromal cells that are essential for their survival, and they can be very long lived, whereas plasma cells in the medullary cords or red pulp are not long lived.
+XBP1 is also required for plasma cells to colonize bone marrow successfully.
+Plasma cells in the bone marrow are the source of long-lasting high-affinity class-switched antibody.
+Other germinal center B cells differentiate into memory B cells.
+Hu, C.C., Dougan, S.K., McGehee, A.M., Love, J.C., and Ploegh, H.L.: XBP-1 regulates signal transduction, transcription factors and bone marrow colonization in B cells.
+EMBO J.
+2009, 28:1624–1636.
+Activated ILC2s rapidly produce large amounts of IL-13 and IL-5; IL-13 stimulates mucus production by goblet cells in the epithelium and mucosal smooth muscle contractions that facilitate worm expulsion; and IL-5 stimulates the production and activation of eosinophils that can kill worms.
+First, they make the hematopoietic growth factors IL-3 and GM-CSF, which stimulate the production of new monocytes in the bone marrow.
+The activation of TH1 cells and GM-CSF stimulate the production of new monocytes by acting by infected macrophages results in the synthesis of cytokines that on hematopoietic stem cells in the bone marrow.
+IL-13 directly enhances the production of mucus by goblet cells, activates smooth muscle cells in mucosal tissues for hypermotility, and increases the migration and turnover of epithelial cells in the mucosa (see Fig.
+11.15, first panel).
+Along with other factors, ornithine increases the contractility of mucosal smooth muscle and promotes tissue remodeling and repair (see Fig.
+11.15).
+in barrier tissues (e.g., intestinal or respiratory mucosa, and skin)
+
+IL-17 produced by TH17 cells activates stromal cells and myeloid cells to produce G-CSF, which stimulates neutrophil production in bone marrow IL-17IL-17 G-CSF stromal cell myeloid cell bone marrow neutrophil production
+
+Increases numbers of circulating neutrophils to sustain supply of short-lived innate effectors at infection site
+
+Fig.
+11.17 The cytokines IL-12 and IL-23 have a component in common, as do their receptors.
+The heterodimeric cytokines IL-12 and IL-23 both contain the p40 subunit, and the receptors for IL-12 and IL-23 have the IL-12Rβ1 subunit in common, which binds the p40 subunit.
+IL-12 signaling primarily activates the transcriptional activator STAT4, which increases IFN-γ production.
+IL-23 primarily activates STAT3, but also activates STAT4 weakly (not shown).
+Both cytokines augment the activity and proliferation of the CD4 subsets that express receptors for them; TH1 cells express IL-12R, and TH17 cells express primarily IL-23R, but can also express low levels of IL-12R (not shown).
+IL-17 induces these cells to secrete various cytokines, including IL-6, which amplifies the TH17 response, and the hematopoietic factor granulocyte colony-stimulating factor (G-CSF), which increases the production of neutrophils by the bone marrow.
+IL-17 also stimulates production of the chemokines CXCL8 and CXCL2, the receptors for which (CXCR1 and CXCR2) are uniquely expressed by neutrophils (see Fig.
+11.8).
+However, this disorder does not develop in mice that are mixed bone marrow chimeras harboring both wild-type and IL-2Rα-deficient cells, and these chimeras can be used to study the behavior of IL-2Rα-deficient cells.
+When these chimeric mice were infected with LCMV and their responses were tested, memory CD8 responses were found to be defective specifically in the T cells lacking IL-2Rα.
+The experiment shown in Fig.
+11.33 indicates that, distinct from their effect in programming naive CD8 T cells, CD4 T cells also provide help in maintaining the number of CD8 memory T cells.
+In this case, CD8 memory T cells that had been programmed in normal mice were transferred into immunologically naive mice that either expressed or lacked MHC class II.
+Transfer of CD8 memory cells into mice lacking MHC class II resulted in a more rapid decrease in the number of memory CD8 T cells in comparison with a similar transfer
+
+Fig.
+11.33 CD4 T cells promote the maintenance of CD8 memory cells.
+The dependence of memory CD8 T cells on CD4 T cells is shown by the different lifetimes of the memory cells after their transfer into host mice that either have normal CD4 T cells (wildtype) or lack CD4 T cells (MHC II–/–).
+In the absence of MHC class II proteins, CD4 T cells fail to develop in the thymus.
+Molecular patterns common to helminths activate IL-33 and IL-25 production, which in turn activates ILC2s to induce mucus production by goblet cells and mucosal smooth muscle contraction.
+D.
+ILC3-derived IL-22 acts on epithelial cells to induce production of antimicrobial peptides and promotes an enhanced barrier integrity.
+11.3 Matching: Match the following proteins with their effect on T-cell migration.
+A.
+CXCR5 _______ i.
+Interacts with Pand E-selectin, expressed at activated endothelial cells
+
+B.
+PSGL-1 _______ ii.
+CXCL13 binding attracts TFH cells to the B-cell follicle
+
+C.
+FucT-VII _______ iii.
+Interacts with VCAM-1 to initiate extravasation of the effector T cells
+
+D.
+VLA-4 _______ iv.
+Necessary for the production of Pand E-selectin 11.4 Fill-in-the-Blanks: Expression of selective adhesion molecules among effector T cells helps compartmentalize their distribution.
+For example, T cells that are primed in the GALT induce the expression of the __________ integrin, which binds to ___________, which is constitutively expressed by the gut mucosal endothelial cells.
+Mantovani, A., Bonecchi, R., and Locati, M.: Tuning inflammation and immunity by chemokine sequestration: decoys and more.
+Nat.
+Rev.
+Immunol.
+2006, 6:907–918.
+Mueller, S.N., Gebhardt, T., Carbone, F.R., and Heath, W.R.: Memory T cell subsets, migration patterns, and tissue residence.
+Annu.
+Rev.
+Immunol.
+2013, 31:137–161.
+Sallusto, F., Kremmer, E., Palermo, B., Hoy, A., Ponath, P., Qin, S., Forster, R., Lipp, M., and Lanzavecchia, A.: Switch in chemokine receptor expression upon TCR stimulation reveals novel homing potential for recently activated T cells.
+Eur.
+J.
+Immunol.
+1999, 29:2037–2045.
+Mueller, S.N., Gebhardt, T., Carbone, F.R., and Heath, W.R.: Memory T cell subsets, migration patterns, and tissue residence.
+Annu.
+Rev.
+Immunol.
+2012, 31:137–161.
+Sallusto, F., Geginat, J., and Lanzavecchia, A.: Central memory and effector memory T cell subsets: function, generation, and maintenance.
+Annu.
+Rev.
+Immunol.
+2004, 22:745–763.
+IgA in the blood is mainly in the form of a monomer (mIgA) that is produced in the bone marrow by plasma cells derived from B cells activated in lymph nodes.
+In mucosal tissues, IgA is produced almost exclusively as a polymer, usually as a dimer, in which the two immunoglobulin monomers are linked by a J chain (see Section 5-16).
+XSCID is known as the ‘bubble boy disease’ after a boy with XSCID who lived in a protective bubble for more than a decade before he died from complications of a bone marrow transplant.
+A clinically and immunologically indistinguishable type of SCID is associated with an inactivating mutation in the kinase Jak3 (see Section 81), which physically associates with γc and transduces signaling through γcchain cytokine receptors.
+This autosomal recessive mutation also impairs the development of T and NK cells, but the development of B cells is unaffected.
+Other immunodeficiencies in mice have pinpointed more precisely the roles of individual cytokines and their receptors in Tcell and NKcell development.
+For example, mice with targeted mutations in the βc gene (IL2RB) defined a key role for IL15 as a growth factor for the development of NK cells, as well as
+
+Fig.
+13.1 Human immunodeficiency syndromes.
+TCRpre-TCR CD8 CD4 pro-T cell pro-B cell pre-B cell immature B cell B1 B cell natural killer cell B2 B cell MZ B cell pro-NK CLPHSC pre-T cell double-positive T cell CD8 T cell thymus Bone marrow CD4 T cell CD8 T cell CD4 T cell pre-BCR BCR IgD CD3˜, CD3°, CD3˛TAP1, TAP2, tapasin CIITA, RFXANK, RFX5, RFXAP ˝H, ˙5, Igˆ, IgˇBLNK ZAP-70 AIRERAG-1, RAG-2 Artemis, DNA-PKc, DNA ligase IV CD45 BTK IL-7RˆADA Periphery ˇc, Jak3 °c SCID SCID XSCID MHC class I defciency MHC class II defciency B-cell defciency B-cell defciency SCID-like immunodefciency APECEDSCID Omenn syndrome RS-SCID SCID SCID SCID X-linked agammaglobulinemia Fig.
+13.2 Defects in T-cell and B-cell development that cause immunodeficiency.
+the pathways leading to circulating naive t cells and B cells are shown here.
+Mutations in genes that encode the proteins (indicated in red boxes) are known to cause human immunodeficiency diseases.
+After their development in the bone marrow or thymus, B and T cells require antigendriven activation and differentiation to mount effective immune responses.
+note that the defect in cytoskeletal function in Wiskott–aldrich syndrome (WaS) affects immune-cell function at many steps in this schema, and is not included in the figure for the sake of clarity.
+Fig.
+13.6 Patients with CD40 ligand deficiency are unable to activate their B cells fully.
+HIES is inherited in an autosomal recessive or dominant pattern, with the latter manifesting skeletal and dental abnormalities not found in the recessive variant.
+The inherited defect in the autosomal dominant variant of HIES is in the transcription factor STAT3, which is activated downstream of several cytokine receptors, including those for IL6, IL22, and IL23, and which is central to the differentiation of TH17 cells and activation of ILC3 cells.
+13.9), which is integral to the tethering of certain vesicles, including cytolytic granules, to cytoskeletal structures to enable their intracellular trafficking.
+13.16 Grafting of bone marrow can be used to correct immunodeficiencies caused by defects in lymphocyte maturation, but two problems can arise.
+First, if there are mature t cells in the bone marrow, they can attack cells of the host by recognizing their MHC antigens, causing graft-versus-host disease (top panel).
+this can be prevented by t-cell depletion of the donor bone marrow (center panel).
+Second, if the recipient has competent t cells, these can attack the bone marrow stem cells (bottom panel).
+this causes failure of the graft by the usual mechanism of transplant rejection (see Chapter 15).
+There is also a danger that mature, postthymic T cells that contaminate donor HSCs prepared from the peripheral blood or bone marrow might recognize the host as foreign and attack it, causing graftversushost disease (GVHD) (Fig.
+13.16, top panel).
+This can be overcome by depleting the donor graft of mature T cells.
+For immunodeficiency diseases other than SCID where there are residual T cells and NK cells in the recipient, some form of myeloablative treatment (destruction of the bone marrow, typically using cytotoxic drugs) is usually carried out before transplantation, both to generate space for engraftment of the transplanted HSCs and to minimize the threat of hostversusgraft disease (HVGD) (see Fig.
+13.16, third panel).
+The intensity of the myeloablative regimen is dependent on the nature of the immunodeficiency.
+For diseases where persistence of the patient’s cells can be tolerated, engraftment of only a fraction of donor HSCs is sufficient for cure and nonmyeloablative chemotherapy may suffice prior to HSC transplantation.
+This strategy involves the isolation of HSCs from the patient’s bone marrow or peripheral blood, introduction of a normal copy of the defective gene with the use of a viral vector, and reinfusion of the corrected stem cells into the patient.
+Initially, retroviral vectors were used for gene therapy trials, but were ceased due to severe complications in some patients.
+Although the genetic defect was corrected in patients with Xlinked SCID, CGD, and WAS who received this treatment, some patients developed leukemia due to insertion of the retrovirus within a protooncogene.
+The inability to control the site in the genome in which retrovirally encoded genes insert and the use of viral vectors with strong promoters that can transactivate neighboring genes is therefore problematic.
+More recently, the use of selfinactivating retroviral and lentiviral vectors for gene correction has shown promise as a means of avoiding this complication.
+Also, a technique for the generation of induced pluripotent stem cells (iPS cells) from a patient’s own somatic cells has been demonstrated.
+Forced expression of a set of transcription factors can reprogram somatic cells to become pluripotent progenitors that can give rise to HSCs.
+This approach offers the promise of ‘repairing’ specific defective genes in patientderived stem cells by gene targeting ex vivo before reinfusion, but is not yet established.
+Until better methods for introduction of corrected genes into selfrenewing stem cells are identified, allogeneic HSC transplantation will remain the mainstay of treatment for many primary immunodeficiencies.
+Many of these drugs kill all dividing cells, including normal cells of the bone marrow and lymphoid systems.
+They do this by hijacking the cytoskeletal protein actin, which assembles into filaments at the rear of the bacterium.
+The actin filaments drive the bacteria forward into vacuolar projections to adjacent cells; the vacuoles are then lysed by the listeria, releasing the bacteria into the cytoplasm of the adjacent cell.
+Moreover, Listeria has been shown to induce the formation of bacteriacontaining blebs on the surface of infected cells.
+These blebs which express phosphatidyl serine on the outer membrane leaflet.
+This membrane phospholipid is normally restricted to the inner membrane leaflet, and when exposed on the outer membrane leaflet is normally recognized by phagocytes as a signal for the uptake of apoptotic cell debris.
+Bone, cartilage, and diffuse nerve damage Low or absent T-cell responsiveness.
+No response to M.
+Pignata, C., Gaetaniello, L., Masci, A.M., Frank, J., Christiano, A., Matrecano, E., and Racioppi, L.: Human equivalent of the mouse Nude/SCID phenotype: longterm evaluation of immunologic reconstitution after bone marrow transplantation.
+Variation in this receptor might be associated with alteration in smooth muscle responsiveness to endogenous and pharmacological ligands.
+The detection of multiple potential susceptibility genes illustrates a common challenge in identifying the genetic basis of complex disease traits.
+Relatively small regions of the genome, identified as containing genes for altered disease susceptibility, may contain many good candidates, judging by their known physiological activities.
+Identifying the gene, or genes, that truly lead to expression of the disease may require studies of several very large populations of patients and controls.
+On chromosome 20, polymorphism of the gene encoding ADAM33, a metalloproteinase expressed by bronchial smooth muscle cells and lung fibroblasts, has been associated with asthma and bronchial hyperreactivity.
+The lipid mediators, in particular, can act both rapidly and persistently to cause smooth muscle contraction, increased vascular permeability, and the secretion of mucus, as well as induce the influx and activation of leukocytes, which contribute to allergic inflammation.
+Eicosanoids derive mainly from the membrane-associated fatty acid arachidonic acid.
+Eosinophils are granulocytic leukocytes that originate in bone marrow.
+They are so called because their granules, which contain arginine-rich basic proteins, are colored bright orange by the acidic stain eosin.
+The first level of control acts on the production of eosinophils by the bone marrow.
+But when TH2 cells are activated, cytokines they produce such as IL-5 and GM-CSF increase the production of eosinophils in the bone marrow and their release into the circulation.
+However, transgenic animals overexpressing IL-5 have increased numbers of eosinophils (eosinophilia) in the circulation but not in their tissues, indicating that the migration of eosinophils from the circulation into tissues is regulated separately, by a second set of controls.
+The key molecules in this case are the CC chemokines that have been named eotaxins because of their specificity for eosinophils: CCL11 (eotaxin 1), CCL24 (eotaxin 2), and CCL26 (eotaxin 3).
+The eotaxin receptor on eosinophils, CCR3, is quite promiscuous and binds other CC chemokines, including CCL5, CCL7, and CCL13, which also induce eosinophil chemotaxis and activation.
+Identical or similar chemokines stimulate mast cells and basophils.
+For example, eotaxins attract basophils and cause their degranulation.
+TH2 cells also carry the receptor CCR3 and migrate toward eotaxins.
+Basophils are also present at the site of an inflammatory reaction, and growth factors for basophils are very similar to those for eosinophils; they include IL-3, IL-5, and GM-CSF.
+There is evidence for reciprocal control of the maturation of the stem-cell population into basophils or eosinophils.
+For example, TGF-β in the presence of IL-3 suppresses eosinophil differentiation and enhances that of basophils.
+An asthmatic response in the lungs with narrowing of the airways caused by the constriction of bronchial smooth muscle and development of edema can be measured as a fall in the peak expiratory flow rate (PEFR).
+The immediate response is caused by the direct effects on blood vessels, nerves, and smooth muscle of rapidly metabolized mediators such as histamine and lipid mediators released by mast cells.
+These mediators cause a rapid increase in vascular permeability, resulting in visible edema and reddening of the skin (in a skin response) and airway narrowing as result of edema and the constriction of smooth muscle (in an airway response).
+They can also lead to airway tissue remodeling, which changes the bronchial tissue via smooth muscle hypertrophy (an increase in the size of the muscle cells) and hyperplasia (an increase in the number of cells), subepithelial deposition of collagen, and often goblet cell hyperplasia.
+After an experimental skin
+
+Allergic rhinitis (upper airway), Contraction of intestinal smooth muscle caused by increased mucus induces vomiting.
+Antigen diffuses
+
+Asthma (lower airway) due to into blood vessels and is widely contraction of bronchial smooth muscle disseminated, causing urticaria (hives), and increased mucus secretion anaphylaxis, or atopic eczema prick with allergen or bite from an insect to which the individual is sensitized, this manifests as a wheal-and-flare reaction.
+Inhaled allergen that penetrates respiratory mucosal epithelia activates mainly mucosal mast cells, causing increased secretion of mucus by the mucosal epithelium and irritation in the nasal mucosa, leading to allergic rhinitis—or to asthma if constriction of smooth muscle in the lower airways occurs.
+Ingested allergen penetrates the gut epithelium, causing vomiting due to intestinal smooth muscle contraction and diarrhea due to outflow of fluid across the gut epithelium.
+In anaphylactic shock, a widespread increase in vascular permeability and smooth muscle contraction results from a massive release of histamine and other mast celland basophil-derived mediators such as leukotrienes.
+Severe anaphylactic shock can be rapidly fatal if untreated, but can usually be controlled by the immediate injection of epinephrine, which via stimulation of β-adrenergic receptors causes relaxation of airway smooth muscles, and via stimulation of α-adrenergic receptors reverses the life-threatening cardiovascular effects.
+Systemic allergic reactions can occur following repeated treatment with many classes of drugs.
+A relatively common inducer of IgE-mediated allergic reaction is penicillin and other drugs that share aspects of its structure and immunological reactivity.
+In people who have developed IgE antibodies against penicillin, injection of the drug can cause anaphylaxis and even death.
+While administration of oral penicillin to an allergic individual can also cause anaphylaxis, the symptoms after oral ingestion are usually less severe and very rarely result in death.
+One of the reasons that penicillin is particularly prone to inducing allergic reactions is that it acts as a hapten (see Appendix I, Section A-1); it is a small molecule with a highly reactive β-lactam ring that is crucial for its antibacterial activity.
+This ring reacts with amino groups on host proteins to form covalent conjugates.
+The concerted actions of these cells cause airway hyperreactivity and remodeling—a thickening of the airway walls due to hyperplasia and hypertrophy of the smooth muscle layer, with the eventual development of fibrosis.
+Fibrotic remodeling leads to a permanent narrowing of the airways, and is responsible for many of the clinical manifestations of chronic allergic asthma.
+In chronic asthmatics, a general hyperreactivity of the airways to nonimmunological stimuli such as perfumes or volatile irritants also often develops.
+It has become apparent that there are many different phenotypic subtypes of asthma.
+These subtypes are being recognized because patients differ widely in responsiveness to different therapies, in the nature of the inflammatory cell infiltrates that are present in their airways, and in the molecular signature of inflammatory mediators that can be recovered from the airways.
+Many investigators refer to these subtypes as asthma ‘endotypes.’ The expectation is that classification of patients’ asthmas by endotype will elucidate differences in the underlying pathophysiology of their disease and will improve therapeutic outcomes by permitting their therapy to be matched to the underlying molecular disorder that is leading to symptoms.
+Some of the most common endotypes include common allergic asthma, exercise-induced asthma, neutrophil-predominant (as opposed to eosinophil-predominant) asthma, and steroid-resistant severe asthma.
+The direct effects of ILC2and TH2 cell-derived cytokines and chemokines on airway smooth muscle cells and fibroblasts lead to the apoptosis of epithelial cells and airway remodeling.
+The remodeling is induced in part by the production of TGF-β, which has numerous effects on the epithelium, ranging from inducing apoptosis to stimulating cell proliferation.
+The direct action of additional TH2-type cytokines such as IL-9 and IL-13 on airway epithelial cells may also have a dominant role in another major feature of chronic allergic asthma, the induction of goblet-cell metaplasia, which is the increased differentiation of epithelial cells into goblet cells, and a consequent increase in mucus secretion.
+Local gastrointestinal symptoms are due to activation of mucosal mast cells, leading to transepithelial fluid loss and smooth muscle contractions.
+tight junctions, promotes the relaxation of constricted bronchial smooth muscle, and stimulates the heart.
+Antihistamines that target the H1 receptor reduce the symptoms that follow the release of histamine from mast cells in allergic rhinoconjunctivitis and IgE-triggered urticaria.
+Antileukotriene drugs act as antagonists of leukotriene receptors on smooth muscle, endothelial cells, and mucous-gland cells, and are also used to relieve the symptoms of allergic rhinoconjunctivitis and asthma.
+Inhaled bronchodilators that act on β-adrenergic receptors to relax constricted muscle relieve acute asthma attacks.
+In chronic allergic disease it is extremely important to treat and prevent the chronic inflammatory injury to tissues, and regular use of inhaled corticosteroids is now recommended in persistent asthma to help suppress inflammation.
+Topical corticosteroids are used to suppress the chronic inflammatory changes seen in eczema.
+A new type of allergy suppressive therapy that is beginning to gain significant use is blockade of IgE function by treatment with monoclonal anti-IgE antibodies, omalizumab being an example.
+In experimental animals, the production of eosinophils in bone marrow and their exit into the circulation is reduced by blocking IL-5 action.
+TNF-˜ and LT Chemokines lL-3/GM-CSFIFN-˛ Stimulate monocyte production by bone marrow stem cells Recruit macrophages and other leukocytes to site of antigen deposition Induces expression of vascular adhesion molecules.
+Activates macrophages, increasing release of infammatory mediators Cause local tissue destruction.
+Grunstein, M.M., Veler, H., Shan, X., Larson, J., Grunstein, J.S., and Chuang, S.: Proasthmatic effects and mechanisms of action of the dust mite allergen, Der p 1, in airway smooth muscle.
+J.
+Allergy Clin.
+Immunol.
+2005, 116:94–101.
+Lambrecht, B.N., and Hammad, H.: Allergens and the airway epithelium response: gateway to allergic sensitization.
+J.
+Allergy Clin.
+Immunol.
+2014, 134:499–507.
+Nordlee, J.A., Taylor, S.L., Townsend, J.A., Thomas, L.A., and Bush, R.K.: Identification of a Brazil-nut allergen in transgenic soybeans.
+N.
+Engl.
+J.
+Med.
+1996, 334:688–692.
+Papzian, D., Wagtmann, V.R., Hansen, S., and Wurtzen, P.A.: Direct contact between dendritic cells and bronchial epithelial cells inhibits T cell recall responses towards mite and pollen allergen extracts in vitro.
+Clin.
+Exp.
+Immunol.
+2015, 181:207–218.
+Sehgal, N., Custovic, A., and Woodcock, A.: Potential roles in rhinitis for protease and other enzymatic activities of allergens.
+Curr.
+Allergy Asthma Rep.
+2005, 5:221–226.
+Bielory, L., Gascon, P., Lawley, T.J., Young, N.S., and Frank, M.M.: Human serum sickness: a prospective analysis of 35 patients treated with equine anti-thymocyte globulin for bone marrow failure.
+Medicine (Baltimore) 1988, 67:40–57.
+Indeed, this is an important mechanism of inducing self-tolerance in lymphocytes developing in the thymus and bone marrow.
+The tolerance induced at this stage is known as central tolerance (see Chapter 8).
+For a long time it was thought that many self antigens were not expressed in the thymus or bone marrow, and that peripheral mechanisms must be the only way of generating tolerance to them.
+Although B cells with strong affinity for DNA are eliminated in the bone marrow, some DNA‑specific B cells with lower affinity escape and persist in the periphery but are not normally activated.
+Under some conditions and in genetically susceptible individuals, the concentration of DNA may increase, leading to the ligation of enough B‑cell receptors to initiate activation of these B cells.
+Self-tolerance begins during lymphocyte development, when autoreactive T cells in the thymus and B cells in the bone marrow are deleted or, in the case of CD4 T cells, give rise to a subpopulation of self antigen-reactive FoxP3+ ‘natural’ or ‘thymic’ Treg cells that suppress autoimmune responses after exiting the thymus.
+Mechanisms of peripheral tolerance, such as anergy and deletion, or the extrathymic production of ‘induced’ or ‘peripheral’ Treg cells, complement these central tolerance mechanisms for antigens that are not expressed in the thymus or bone marrow.
+Weakly self-reactive lymphocytes are not removed in the primary lymphoid tissues (thymus and bone marrow), as deletion of weakly autoreactive cells would impose too great a limitation on the immune repertoire, resulting in impaired immune responses to pathogens.
+In myasthenia gravis, for example, autoantibodies produced against the acetylcholine receptor block receptor function at the neuromuscular junction, resulting in a syndrome of muscle weakness.
+Autoantibodies from the serum of patients with myasthenia gravis immunoprecipitate the acetylcholine receptor from lysates of skeletal muscle cells (right‑hand panels).
+Because the antibodies can bind to both the murine and the human acetylcholine receptor, they can transfer disease when injected into mice (bottom panel).
+In myasthenia gravis, autoantibodies against the α chain of the nicotinic acetylcholine receptor present at neuromuscular junctions in skeletal muscle cells can block stimulation of muscle contraction.
+The antibodies are believed to drive internalization and degradation of the receptor (Fig.
+15.22).
+Fig.
+15.22 Autoantibodies inhibit receptor function in myasthenia gravis.
+In normal circumstances, acetylcholine released from stimulated motor neurons at the neuromuscular junction binds to acetylcholine receptors on skeletal muscle cells, triggering muscle contraction (upper panel).
+Myasthenia gravis is caused by autoantibodies against the α subunit of the receptor for acetylcholine.
+These autoantibodies bind to the receptor without activating it and also cause receptor internalization and degradation (lower panel).
+As the number of receptors on the muscle is decreased, the muscle becomes less responsive to acetylcholine.
+Fig.
+Patients with MS may develop a variety of neurological symptoms, including muscle weakness, ataxia, blindness, and paralysis.
+As disease progresses, the inflamed synovium invades and damages the cartilage; this is followed by bone erosion (Fig.
+15.29), leading to chronic pain, loss of function, and disability.
+IL-17A, which has been found in high concentrations in the synovium and synovial fluid of RA patients, can induce expression of the ligand for receptor activator of NFκB (RANKL), which stimulates the differentiation of osteoclast precursors into mature osteoclasts that resorb bone in affected joints.
+Although we do not yet know how RA starts, mouse models have shown that both T cells and B cells are needed to initiate disease.
+Interestingly, interrupting
+
+Fig.
+osteoclast joint cartilage MMPs attack tissues.
+Activation of bone-destroying osteoclasts by RANK ligand results in joint destruction cytokines fbroblasts IL-6 RANK ligandMMP TNF-˜Cytokines induce production of MMP and RANK ligand by fbroblasts Unknown trigger sets up initial focus of infammation in synovial membrane, attracting leukocytes into the tissue Autoreactive CD4 T cells activate macrophages, resulting in production of pro-infammatory cytokines and sustained infammation
+
+Fig.
+The TNF family cytokine RANK ligand, expressed by T cells and fibroblasts in the inflamed joint, is the primary activator of bone‑destroying osteoclasts.
+Asp 57, shown in red on the backbone structure of the DQβ chain in the top panel, forms a salt bridge (shown in green in the center panel) to an arginine residue (shown in pink) in the adjacent α chain (gray).
+The change to an uncharged residue (for example, alanine, shown in yellow in the bottom panel) disrupts this salt bridge, altering the stability of the DQ molecule.
+The non‑obese diabetic (NOD) strain of mice, which develops spontaneous diabetes, shows a similar substitution of serine for aspartic acid at position 57 of the homologous I‑Aβ chain, and NOD mice transgenic for β chains with Asp 57 have a marked reduction in diabetes incidence.
+Courtesy of C.
+Thorpe.
+Fig.
+15.41 Crohn’s disease results from a breakdown of the normal homeostatic mechanisms that limit inflammatory responses to the gut microbiota.
+Today, with advances in immunosuppression, MHC matching has become largely irrelevant for most allografts, although it remains important for bone marrow transplantation, for reasons that are discussed in Section 15-36.
+Even a perfect match at the MHC locus, known as the HLA locus in humans, does not prevent rejection reactions.
+Grafts between HLA-identical siblings will invariably incite a rejection reaction, albeit more slowly than an unmatched graft, unless donor and recipient are identical twins.
+Right‑hand panel: accumulating damage leads to thickening of the internal elastic lamina and to infiltration of the underlying intima with smooth muscle cells, macrophages, granulocytes, alloreactive T cells, and antibodies.
+HSC, hematopoietic stem cells (includes bone marrow, peripheral blood HSCs, and cord blood transplants).
+Transplantation of hematopoietic stem cells (HSCs) from peripheral blood, bone marrow, or fetal cord blood is a successful therapy for some tumors derived from hematopoietic cells, such as certain leukemias and lymphomas.
+In leukemia therapy, the recipient’s bone marrow, the source of the leukemia, must first be destroyed by a combination of irradiation and aggressive cytotoxic chemotherapy.
+After bone marrow transplantation, any mature donor CD4 and CD8 T cells present in the graft that are specific for the recipient’s HLA allotypes become activated in secondary lymphoid tissues.
+These layers begin with central tolerance in the bone marrow and thymus, and include peripheral mechanisms such as anergy, cytokine deviation, and regulatory T cells.
+In _______________, autoantibodies against the _______________ receptor block its function in the neuromuscular junction, resulting in a syndrome of muscle weakness.
+Kurts, C., Sutherland, R.M., Davey, G., Li, M., Lew, A.M., Blanas, E., Carbone, F.R., Miller, J.F., and Heath, W.R.: CD8 T cell ignorance or tolerance to islet antigens depends on antigen dose.
+Proc.
+Natl Acad.
+Sci.
+USA 1999, 96:12703–12707.
+Xiang, Z., Cutler, A.J., Brownlie, R.J., Fairfax, K., Lawlor, K.E., Severinson, E., Walker, E.U., Manz, R.A., Tarlinton, D.M., and Smith, K.G.: FcgRIIb controls bone marrow plasma cell persistence and apoptosis.
+Nat.
+Immunol.
+2007, 8:419–429.
+Adverse effects include fluid retention, weight gain, diabetes, bone mineral loss, and thinning of the skin, requiring a careful balance to be maintained between beneficial and harmful effects.
+These drugs can also decrease in effectiveness over time.
+Despite these drawbacks, inhaled corticosteroids have proven highly beneficial in the treatment of chronic asthma (see Section 14-13).
+The use of these compounds is, however, limited by their toxic effects on all tissues in which cells are dividing, such as the skin, gut lining, and bone marrow.
+As a result of their toxicity, these drugs are used at high doses only when the aim is to eliminate all dividing lymphocytes, as in the treatment of lymphoma and leukemia; in these cases, treated patients require subsequent bone marrow transplantation to restore their hematopoietic function.
+Ruxolitinib inhibits JAK1 and JAK2 and has been approved for treating myelofibrosis, an abnormal proliferation of bone marrow progenitor cells that causes fibrosis.
+For example, alemtuzumab, discussed in Section 16-4, is licensed for the treatment of certain leukemias but is also used in both solid-organ and bone marrow transplantation.
+In bone marrow transplantation, alemtuzumab can be used in vitro to deplete donor bone marrow of mature T cells before its infusion into a recipient, or used in vivo to treat the recipient following infusion.
+Elimination of mature T cells from donor bone marrow is very effective at reducing the incidence of graft-versus-host disease (see Section 15-36).
+In this disease, the T lymphocytes in the donor bone marrow recognize the recipient as foreign and mount a damaging response, causing rashes, diarrhea, and hepatitis, which can occasionally be fatal.
+Bone marrow transplantation is also used as a treatment for leukemia, as T cells in the graft can have a so-called graft-versus-leukemia effect where they recognize the leukemic cells as foreign and destroy them.
+It was originally thought that elimination of mature donor
+
+Fig.
+16.8 Monoclonal antibodies developed for immunotherapy.
+A substantial fraction of pharmaceuticals currently under development are antibodies, and additions to this list, current as of this writing, are under development and in clinical trials.
+T cells during such procedures would be disadvantageous, as the antileukemic action of the donor T cells could be lost, but this seems to not be the case when alemtuzumab is used as the depleting agent.
+Specific antibodies directed against T cells have been used to treat episodes of graft rejection that occur after transplantation.
+The hormone vitamin D3, essential for bone and mineral homeostasis, also exerts immunomodulatory effects.
+It decreases IL-12 production by dendritic cells and leads to a decrease in IL-2 and IFN-γ production by CD4 T cells, and
+
+Fig.
+The major drawback of vitamin D3 is that its immunomodulatory effects are seen only at dosages that would lead to hypercalcemia and bone resorption in humans.
+After a bone marrow transplant to treat CML, mature lymphocytes from the bone marrow donor infused into the patient can help to eliminate any residual tumor.
+This response does not seem to damage the muscle tissue, is safe and effective, and, because it uses only a single microbial gene or a stretch of DNA encoding sets of antigenic peptides, does not carry the risk of active infection.
+This procedure is termed DNA vaccination, and can be carried out in various ways.
+In one, DNA coated onto minute metal particles can be administered by a gene gun, so that particles penetrate the skin and potentially some underlying muscle, but other approaches, such as electroporation, are also possible.
+Because of DNA’s stability, DNA vaccination is suitable for mass immunization.
+One problem with DNA-based vaccines, however, is that they are comparatively weak.
+In DNA vaccination, the antigen is produced by cells that are directly transfected, such as skin or muscle, but CD8 T-cell activation requires cross-presentation of the antigen by dendritic cells.
+Current approaches are identifying how best to transfect DNA into these dendritic cell populations.
+In a preliminary trial involving HIV-infected patients, dendritic cells derived from the patients’ own bone marrow were loaded with chemically inactivated HIV.
+After immunization with the loaded cells, a robust T-cell response to HIV was observed in some patients that was associated with the production of IL-2 and IFN-γ (Fig.
+16.29).
+Viral load in these patients was reduced by 80%,
+
+Fig.
+Since fragmentation occurs primarily in the peptide backbone, a mixture of fragments is generated in which the fragments each differ by one amino acid residue.
+The resultant fragments are then separated in the second mass spectrometer, the final sector.
+The sequence of the peptide can be read directly from the second mass spectrum.
+The order of amino acid residues in the peptide can be deduced because of the exquisite precision of the measurements of each ion together with knowledge of the exact mass of each possible amino acid residue.
+peptide backbone, allowing the sequence of the peptide to be read directly from the mass spectrum of the mixture of fragments.
+In place of gel electrophoresis, a liquid chromatograph can be employed upstream of the mass analyzers (LC-MS/MS), to provide additional separation of peptides prior to mass separation and allow a very complex mixture of thousands of peptides to be sequenced in a single run.
+In experimental animals, and occasionally in humans, lymphocytes are isolated from lymphoid organs, such as spleen, thymus, bone marrow, lymph nodes, or mucosal-associated lymphoid tissues—in humans, most commonly the palatine tonsils (see Fig.
+12.6).
+Adoptive transfer of immunity is used clinically in humans in experimental approaches to cancer therapy or as an adjunct to bone marrow transplantation; in these cases, the patient’s own T cells, or the T cells of the bone marrow donor, are given.
+All cells of hematopoietic origin can be eliminated by treatment with high doses of γ radiation or X rays, allowing replacement of the entire hematopoietic system, including lymphocytes, by transfusion of donor bone marrow or purified hematopoietic stem cells from another animal.
+The resulting animals are called radiation bone marrow chimeras, from the Greek word chimera, a mythical animal that had the head of a lion, the tail of a serpent, and the body of a goat.
+Essentially the same technique is used in humans to replace the hematopoietic system when it fails, as in aplastic anemia or after nuclear accidents, or to eradicate the bone marrow and replace it with normal marrow in the treatment of certain cancers.
+In humans, bone marrow is the main source of hematopoietic stem cells, but they are increasingly being obtained from peripheral blood after the donor has been treated with hematopoietic growth factors such as GM-CSF, or from umbilical cord blood, which is rich in such stem cells (see Chapter 15).
+A-33 In vivo administration of antibodies.
+airway tissue remodeling A thickening of the airway walls that occurs in chronic asthma due to hyperplasia and hypertrophy of the smooth muscle layer and mucus glands, with the eventual development of fibrosis.
+alemtuzumab Antibody to CD52 used for lymphocyte depletion, such as for T-cell depletion during bone marrow allografts used in treating chronic myeloid leukemia.
+allele A variant form of a gene; many genes occur in several (or more) different forms within the general population.
+See also heterozygous, homozygous, polymorphism.
+allelic exclusion   In a heterozygous individual, the expression of only one of the two alternative alleles of a particular gene.
+β sheets A secondary protein structure composed of β strands stabilized by noncovalent interactions between backbone amide and carbonyl groups.
+In ‘parallel’ β sheets, the adjacent strands run in the same direction; in ‘antiparallel’ β sheets, adjacent strands run in opposite directions.
+Immunoglobulin domains are made up of two antiparallel β sheets arranged in the form of a β barrel.
+β strands A secondary protein structure in which the polypeptide backbone of several consecutive amino acids is arranged in a ﬂat, or planar, conformation, and often illustrated as an arrow.
+β2-microglobulin The light chain of the MHC class I proteins, encoded outside the MHC.
+It binds noncovalently to the heavy or α chain.
+Conventional B cells have highly diverse antigen receptors and are generated in the bone marrow throughout life, emerging to populate the blood and lymphoid tissues.
+bone marrow The tissue where all the cellular elements of the blood—red blood cells, white blood cells, and platelets—are initially generated from hematopoietic stem cells.
+The bone marrow is also the site of further B-cell development in mammals and the source of stem cells that give rise to T cells on migration to the thymus.
+Thus, bone marrow transplantation can restore all the cellular elements of the blood, including the cells required for adaptive immune responses.
+booster immunization See secondary immunization.
+bradykinin A vasoactive peptide that is produced as a result of tissue damage and acts as an inﬂammatory mediator.
+central lymphoid organs, central lymphoid tissues The sites of lymphocyte development; in humans, these are the bone marrow and thymus.
+B lymphocytes develop in bone marrow, whereas T lymphocytes develop within the thymus from bone marrow-derived progenitors.
+dendritic cells   Bone marrow-derived cells found in most tissues, including lymphoid tissues.
+There are two main functional subsets.
+DNA vaccination Vaccination by introduction into skin and muscle of DNA encoding the desired antigen; the expressed protein can then elicit antibody and T-cell responses.
+donor lymphocyte infusion (DLI) Transfer of mature lymphocytes (i.e., T cells) from donor into patients during bone marrow transplantation for cancer treatment to help eliminate residual tumor.
+double-negative thymocytes   Immature T cells in the thymus that lack expression of the two co-receptors CD4 and CD8 and represent the progenitors to the remaining T cells developing in the thymus.
+In a normal thymus, these represent about 5% of thymocytes.
+double-positive thymocytes   Immature T cells in the thymus that are characterized by expression of both the CD4 and the CD8 co-receptor proteins.
+They represent the majority (about 80%) of thymocytes and are the progenitors to the mature CD4 and CD8 T cells.
+double-strand break repair (DSBR) A nonhomologous end joining pathway of DNA repair used in the completion of isotype switching.
+double-stranded RNA (dsRNA) A chemical structure that is a replicative intermediate of many viruses that is recognized by TLR-3.
+Down syndrome cell adhesion molecule (Dscam) See Dscam.
+DR4, DR5   Members of the TNFR superfamily expressed by many cell types that can be activated by the TRAIL to induce apoptosis.
+endosteum The region in bone marrow adjacent to the inner surface of the bone; hematopoietic stem cells are initially located there.
+graft-versus-host disease (GVHD) An attack on the tissues of the recipient by mature T cells in a bone marrow graft from a nonidentical donor, which can cause a variety of symptoms; sometimes these are severe.
+graft-versus-leukemia effect A beneficial side-effect of bone marrow grafts given to treat leukemia, in which mature T cells in the graft recognize minor histocompatibility antigens or tumor-specific antigens on the recipient’s leukemic cells and attack them.
+Gram-negative bacteria   Bacteria that fail to retain crystal violet stain following alcohol wash due to a thin peptidoglycan layer.
+hematopoietic stem cells (HSCs) Type of pluripotent cell in the bone marrow that can give rise to all the different blood cell types.
+Histamine released by antigen binding to IgE antibodies bound to mast cells causes the dilation of local blood vessels and the contraction of smooth muscle, producing some of the symptoms of IgE-mediated allergic reactions.
+Antihistamines are drugs that counter histamine action.
+histatins Antimicrobial peptides constitutively produced by the parotid, sublingual, and submandibular glands in the oral cavity.
+The term is used mainly in relation to bone marrow transplantation when immune cells of the host recognize and destroy transplanted bone marrow or hematopoietic stem cells (HSCs).
+The central, or primary, lymphoid organs, where lymphocytes are generated, are the thymus and bone marrow.
+Macrophages arise both embryonically and from bone marrow precursors throughout life.
+macropinocytosis A process in which large amounts of extracellular ﬂuid are taken up into an intracellular vesicle.
+The thymic medulla is the central area of each thymic lobe, rich in bone marrow-derived antigen-presenting cells and the cells of a distinctive medullary epithelium.
+multipotent progenitor cells (MPPs) Bone marrow cells that can give rise to both lymphoid and myeloid cells but are no longer self-renewing stem cells.
+muramyl dipeptide (MDP) A component of the peptidoglycan of most bacteria that is recognized by the intracellular sensor NOD2.
+myasthenia gravis An autoimmune disease in which autoantibodies against the acetylcholine receptor on skeletal muscle cells cause a block in neuromuscular junctions, leading to progressive weakness and eventually death.
+mycophenolate An inhibitor of the synthesis of guanosine monophosphate that acts as a cytotoxic immunosuppressive drug.
+myelomonocytic series Innate immune cells derived from myelomonocytic bone marrow precursors, including neutrophils, basophils, eosinophils, monocytes, and dendritic cells.
+NADPH oxidase Multicomponent enzyme complex that is assembled and activated in the phagolysosome membrane in stimulated phagocytes.
+naive lymphocytes T cells or B cells that have undergone normal development in the thymus or the bone marrow but have not yet been activated by foreign (or self) antigens.
+Autoreactive B cells undergo a similar process in bone marrow.
+NEMO See IKK.
+NEMO deficiency See X-linked hypohidrotic ectodermal dysplasia and immunodeficiency.
+They are found in the medulla of the lymph nodes, in splenic red pulp, in bone marrow, and in mucosal tissues.
+They originate in the bone marrow but undergo most of their development in the thymus.
+thymus A central lymphoid organ, in which T cells develop, situated in the upper part of the middle of the chest, just behind the breastbone.

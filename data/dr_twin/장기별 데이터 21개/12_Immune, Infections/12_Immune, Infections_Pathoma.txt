@@ -1,0 +1,1377 @@
+If superimposed infection of dead tissues occurs, then liquefactive necrosis ensues (wet gangrene).
+D.
+Caseous necrosis 1.
+Characteristic of granulomatous inflammation due to tuberculous or fungal infection
+
+Fig.
+Arises in response to infection (to eliminate pathogen) or tissue necrosis (to clear necrotic debris)
+
+C.
+Immediate response with limited specificity (innate immunity)
+
+II.
+MEDIATORS OF ACUTE INFLAMMATION
+
+A.
+Toll-like receptors (TLRs) 1.
+Present on cells of the innate immune system (e.g., macrophages and dendritic cells) 2.
+Activated by pathogen-associated molecular patterns (PAMPs) that are commonly shared by microbes i.
+CD14 (a co-receptor for TLR4) on macrophages recognizes lipopolysaccharide (a PAMP) on the outer membrane of gram-negative bacteria.
+3.
+TLR activation results in upregulation of NF-KB, a nuclear transcription factor that activates immune response genes leading to production of multiple immune mediators.
+4.
+TLRs are also present on cells of adaptive immunity (e.g., lymphocytes) and, hence, play an important role in mediating chronic inflammation.
+B.
+Arachidonic acid (AA) metabolites 1.
+AA is released from the phospholipid cell membrane by phospholipase A2 and then acted upon by cyclooxygenase or 5-lipoxygenase.
+i.
+Cyclooxygenase produces prostaglandins (PG).
+a.
+Activated by (1) tissue trauma, (2) complement proteins C3a and CSa, or (3) cross-linking of cell-surface IgE by antigen pathoma.com i.
+Classical pathway-Cl binds IgG or IgM that is bound to antigen.
+ii.
+Alternative pathway-Microbial products directly activate complement.
+iii.
+B, Chronic inflammation with lymphocytes and plasma cells.
+Inflammation, Inflammatory Disorders, and Wound Healing
+
+D.
+Fever 1.
+Clinical features include delayed separation of the umbilical cord, increased circulating neutrophils (due to impaired adhesion of marginated pool of leukocytes), and recurrent bacterial infections that lack pus formation.
+D.
+Step 4-Transmigration and Chemotaxis 1.
+Consumption of pathogens or necrotic tissue; phagocytosis is enhanced by opsonins (IgG and C3b).
+2.
+Increased risk of pyogenic infections ii.
+Neutropenia (due to intramedullary death of neutrophils) iii.
+Leads to recurrent infection and granuloma formation with catalase-positive organisms, particularly Staphylococcus aureus, Pseudomonas cepacia, Serratia marcescens, Nocardia, and Aspergillus iii.
+Nitroblue tetrazolium test is used to screen for CGD.
+Increased risk for Candida infections; however, most patients are asymptomatic.
+ii.
+Chronic inflammation-Macrophages present antigen to activate CD4+ helper T cells, which secrete cytokines that promote chronic inflammation.
+I.
+BASIC PRINCIPLES
+
+A.
+Characterized by the presence oflymphocytes and plasma cells in tissue (Fig.
+2.lB)
+
+B.
+Delayed response, but more specific (adaptive immunity) than acute inflammation
+
+C.
+Stimuli include (1) persistent infection (most common cause); (2) infection with viruses, mycobacteria, parasites, and fungi; (3) autoimmune disease; (4) foreign material; and (5) some cancers.
+II.
+T LYMPHOCYTES
+
+A.
+T cells use TCR complex (TCR and CD3) for antigen surveillance.
+Inflammation, Inflammatory Disorders, and Wound Healing 2.
+TCR complex recognizes antigen presented on MHC molecules.
+i.
+CD4+ T cells-MHC class II ii.
+CDS+ T cells-MHC class I 3.
+Activation ofT cells requires (1) binding of antigen/MHC complex and (2) an additional 2nd signal.
+C.
+CD4 + helper T-cell activation 1.
+Extracellular antigen (e.g., foreign protein) is phagocytosed, processed, and presented on MHC class II, which is expressed by antigen presenting cells (APCs).
+2.
+B7 on APC binds CD2S on CD4+ helper T cells providing 2nd activation signal.
+3.
+Activated CD4 + helper T cells secrete cytokines that "help" inflammation and are divided into two subsets.
+i.
+T Hl subset secretes IFN-y (activates macrophage, promotes B-cell class switching from IgM to IgG, promotes T1) phenotype and inhibits TH2 phenotype).
+ii.
+TH2 subset secretes IL-4 (facilitates B-cell class switching to IgE), IL-5 (eosinophil chemotaxis and activation, and class switching to IgA), and IL-13 (function similar to IL-4).
+D.
+CDs+ cytotoxic T-cell activation 1.
+Intracellular antigen (derived from proteins in the cytoplasm) is processed and presented on MHC class I, which is expressed by all nucleated cells and platelets.
+2.
+IL-2 from CD4+ THl cell provides 2nd activation signal.
+3.
+Cytotoxic T cells are activated for killing.
+4.
+1.
+Secretion of perforin and granzyme; perforin creates pores that allow granzyme to enter the target cell, activating apoptosis.
+ii.
+Expression of FasL, which binds Fas on target cells, activating apoptosis
+
+III.
+B LYMPHOCYTES
+
+A.
+Antigen binding by surface IgM or IgD; results in maturation to IgM-or IgDsecreting plasma cells 2.
+B-cell antigen presentation to CD4+ helper T cells via MHC class II.
+i.
+CD40 receptor on B cell binds CD40L on helper T cell, providing 2nd activation signal.
+ii.
+Characterized by granuloma, which is a collection of epithelioid histiocytes (macrophages with abundant pink cytoplasm), usually surrounded by giant cells and a rim of lymphocytes
+
+C.
+Divided into noncaseating and caseating subtypes 1.
+Noncaseating granulomas lack central necrosis (Fig.
+2.2A).
+Common etiologies include reaction to foreign material, sarcoidosis, beryllium exposure, Crohn disease, and cat scratch disease.
+2.
+Caseating granulomas exhibit central necrosis and are characteristic of tuberculosis and fungal infections (Fig.
+2.2B).
+D.
+Steps involved in granuloma formation 1.
+Macrophages process and present antigen via MHC class II to CD4+ helper T cells.
+2.
+Interaction leads macrophages to secrete IL-12, inducing CD4+ helper T cells to differentiate into TH 1 subtype.
+3.
+TH 1 cells secrete IFN-y, which converts macrophages to epithelioid histiocytes and giant cells.
+I.
+DIGEORGE SYNDROME
+
+A.
+Developmental failure of the third and fourth pharyngeal pouches 1.
+Due to 22qll microdeletion
+
+B.
+Defective cell-mediated and humoral immunity
+
+B.
+Etiologies include 1.
+Cytokine receptor defects-Cytokine signaling is necessary for proliferation and maturation of B and T cells.
+2.
+Adenosine deaminase (ADA) deficiency-ADA is necessary to deaminate adenosine and deoxyadenosine for excretion as waste products; buildup of adenosine and deoxyadenosine is toxic to lymphocytes.
+3.
+MHC class II deficiency-MHC class II is necessary for CD4+ helper T cell activation and cytokine production.
+C.
+Characterized by susceptibility to fungal, viral, bacterial, and protozoa!
+infections, including opportunistic infections and live vaccines
+
+D.
+Treatment is sterile isolation ('bubble baby') and stem cell transplantation.
+III.
+X-LINKED AGAMMAGLOBULINEMIA
+
+A.
+Complete lack of immunoglobulin due to disordered B-cell maturation 1.
+Pre-and pro-B cells cannot mature.
+B.
+Due to mutated Bruton tyrosine kinase; X-linked
+
+C.
+Presents after 6 months of life with recurrent bacterial, enterovirus (e.g., polio and coxsackievirus), and Giardia lamblia infections; maternal antibodies present during the first 6 months oflife are protective.
+D.
+Live vaccines (e.g., polio) must be avoided.
+IV.
+COMMON VARIABLE IMMUNODEFICIENCY (CVID)
+
+A.
+Low immunoglobulin due to B-cell or helper T-cell defects
+
+Fig.
+2.2 Granuloma.
+A, Noncaseating.
+B, Caseating.
+Fig.
+2.3 Angioedema.
+(Courtesy of James Heilman, MD, Wikipedia)
+
+Inflammation, Inflammatory Disorders, and Wound Healing
+
+B.
+Increased risk for bacterial, enterovirus, and Giardia lamblia infections, usually in late childhood
+
+C.
+Increased risk for autoimmune disease and lymphoma
+
+V.
+IgA DEFICIENCY
+
+A.
+Low serum and mucosa!
+IgA; most common immunoglobulin deficiency
+
+B.
+Increased risk for mucosa!
+infection, especially viral; however, most patients are asymptomatic.
+VI.
+HYPER-IgM SYNDROME
+
+A.
+Characterized by elevated IgM
+
+B.
+Due to mutated CD40L (on helper T cells) or CD40 receptor (on B cells) 1.
+Low IgA, IgG, and IgE result in recurrent pyogenic infections (due to poor opsonization), especially at mucosa!
+sites.
+VII.
+WISKOTT-ALDRICH SYNDROME
+
+A.
+Characterized by thrombocytopenia, eczema, and recurrent infections (defective humoral and cellular immunity); bleeding is a major cause of death
+
+B.
+Due to mutation in the WASP gene; X-linked
+
+VIII.
+COMPLEMENT DEFICIENCIES
+
+A.
+C5-C9 deficiencies-increased risk for Neisseria infection (N gonorrhoeae and N meningitidis)
+
+B.
+Characterized by immune-mediated damage of self tissues 1.
+US prevalence is 1%-2%.
+B.
+Involves loss of self-tolerance 1.
+Self-reactive lymphocytes are regularly generated but develop central (thymus and bone marrow) or peripheral tolerance.
+2.
+Central tolerance in thymus leads to T-cell (thymocyte) apoptosis or generation of regulatory T cells.
+i.
+AIRE mutations result in autoimmune polyendocrine syndrome.
+3.
+Fas apoptosis pathway mutations result in autoimmune lymphoproliferative syndrome (ALPS).
+5.
+Regulatory T cells suppress autoimmunity by blocking T-cell activation and producing anti-inflammatory cytokines (IL-10 and TGF-~).
+i.
+CD25 polymorphisms are associated with autoimmunity (MS and type 1 DM).
+ii.
+FOXP3 mutations lead to IPEX syndrome (Immune dysregulation, Polyendocrinopathy, Enteropathy, X-linked).
+C.
+Autoimmune disorders are clinically progressive with relapses and remissions and often show overlapping features; partially explained by epitope spreading
+
+II.
+SYSTEMIC LUPUS ERYTHEMATOSUS
+
+A.
+Chronic, systemic autoimmune disease 1.
+Flares and remissions are common.
+B.
+Classically arises in middle-aged females, especially African American and Hispanic women 1.
+May also arise in children and older adults (less dramatic gender bias)
+
+C.
+Antigen-antibody complexes damage multiple tissues (type III HSR).
+1.
+Poorly-cleared apoptotic debris (e.g., from UV damage) activates self-reactive lymphocytes, which then produce antibodies to host nuclear antigens.
+2.
+Antigen-antibody complexes are generated at low levels and taken up by dendritic cells.
+3.
+DNA antigens activate TLRs, amplifying immune response (IFN-a).
+4.
+Antigen-antibody complexes are subsequently generated at higher levels and deposit in multiple tissues causing disease.
+5.
+Antinuclear antibody (ANA; sensitive, but not specific) 11.
+E.
+Antiphospholipid antibody is associated with SLE (one-third of patients).
+1.
+Autoantibody directed against proteins bound to phospholipids
+
+Fig.
+2.4A Malar 'butterfly' rash, SLE.
+Fig.
+2.4B Discoid rash, SLE.
+Inflammation, Inflammatory Disorders, and Wound Healing 2.
+Important antiphospholipid antibodies include anticardiolipin (false-positive VDRL and RPR syphilis screening tests), anti-02-glycoprotein I, and lupus anticoagulant (falsely-elevated PTT).
+F.
+Antiphospholipid antibody syndrome is characterized by hypercoagulable state due to antiphospholipid antibodies (especially lupus anticoagulant).
+1.
+Antihistone antibody is characteristic of drug-induced lupus.
+1.
+Procainamide, hydralazine, and isoniazid are common causes.
+2.
+ANA is positive by definition.
+3.
+5-year survival is > 90%; renal failure, infection, and accelerated coronary atherosclerosis (occurs late) are common causes of death.
+III.
+SJOGREN SYNDROME
+
+A.
+Autoimmune destruction of lacrimal and salivary glands 1.
+Lymphocyte-mediated damage (type IV HSR) with fibrosis
+
+B.
+Can be primary (sicca syndrome) or associated with another autoimmune disorder, especially rheumatoid arthritis 1.
+Rheumatoid factor is often present even when rheumatoid arthritis is absent.
+D.
+Characterized by ANA and anti-ribonucleoprotein antibodies (anti-SSA/Ro and anti-SSB/La) 1.
+Autoimmune disorder characterized by sclerosis of skin and visceral organs 1.
+Autoimmune damage to mesenchyme is possible initiating event.
+2.
+Endothelial dysfunction leads to inflammation (increased adhesion molecules), vasoconstriction (increased endothelin and decreased NO), and secretion of growth factors (TGF-0 and PDGF).
+3.
+Autoimmune-mediated tissue damage with mixed features ofSLE, systemic sclerosis, and polymyositis
+
+B.
+Characterized by ANA along with serum antibodies to Ul ribonucleoprotein
+
+A.
+Healing is initiated when inflammation begins.
+B.
+Occurs via a combination of regeneration and repair
+
+A.
+Replacement of damaged tissue with native tissue; dependent on regenerative capacity of tissue
+
+B.
+Infection (most common cause; S aureus is the most common offender)
+
+Fig.
+Clonality ofB lymphocytes is determined by immunoglobulin (Ig) light chain phenotype.
+1.
+lg is comprised of heavy and light chains.
+2.
+Each B cell expresses light chain that is either kappa or lambda.
+3.
+Normal kappa to lambda light chain ratio is 3:1.
+4.
+This ratio is maintained in hyperplasia, which is polyclonal.
+5.
+Avoiding immune surveillance is necessary for tumor survival.
+1.
+Mutations often result in production of abnormal proteins, which are expressed on MHC class I.
+2.
+CDS+ T cells detect and destroy such mutated cells.
+3.
+Tumor cells can evade immune surveillance by downregulating expression of MHC class I.
+4.
+Immunodeficiency (both primary and secondary) increases risk for cancer.
+I.
+TUMOR INVASION AND SPREAD
+
+A.
+Accumulation of mutations eventually results in tumor invasion and spread.
+1.
+Epithelial tumor cells are normally attached to one another by cellular adhesion molecules (e.g., E-cadherin).
+2.
+Downregulation of E-cadherin leads to dissociation of attached cells.
+3.
+Cells attach to laminin and destroy basement membrane (collagen type IV) via collagenase.
+4.
+Cells attach to fibronectin in the extracellular matrix and spread locally.
+5.
+IMMUNE THROMBOCYTOPENIC PURPURA (ITP)
+
+A.
+Autoimmune production oflgG against platelet antigens (e.g., GPIIb/IIIa) 1.
+Most common cause of thrombocytopenia in children and adults
+
+B.
+Antibody-bound platelets are consumed by splenic macrophages, resulting in thrombocytopenia.
+D.
+Divided into acute and chronic forms 1.
+Acute form arises in children weeks after a viral infection or immunization; selflimited, usually resolving within weeks of presentation 2.
+Splenectomy eliminates the primary source of antibody and the site of platelet destruction (performed in refractory cases).
+IV.
+MICROANGIOPATHIC HEMOLYTIC ANEMIA
+
+A.
+Decreased ADAMTS13 is usually due to an acquired autoantibody; most commonly seen in adult females
+
+D.
+HUS is due to endothelial damage by drugs or infection.
+1.
+Classically seen in children with E coli 0157:H?
+dysentery, which results from exposure to undercooked beef 2.
+Acquired antibody against a coagulation factor resulting in impaired factor function; anti-FVIII is most common.
+1.
+Clinical and lab findings are similar to hemophilia A.
+2.
+Anemia associated with chronic inflammation (e.g., endocarditis or autoimmune conditions) or cancer; most common type of anemia in hospitalized patients
+
+B.
+5.4) and facial bones ('chipmunk facies'), (2) extramedullary hematopoiesis with hepatosplenomegaly, and (3) risk of aplastic crisis with parvovirus Bl9 infection of erythroid precursors.
+iii.
+Chronic transfusions are often necessary; leads to risk for secondary hemochromatosis iv.
+Autoimmune destruction of parietal cells (body of stomach) leads to intrinsic factor deficiency
+
+D.
+Increased risk for a plastic crisis with parvovirus Bl9 infection of erythroid precursors
+
+D.
+Risk of aplastic crisis with parvovirus B19 infection of erythroid precursors Extensive sickling leads to complications of vaso-occlusion.
+1.
+Increased risk of infection with encapsulated organisms such as Streptococcus pneumoniae and Haemophilus influenzae (most common cause of death in children); affected children should be vaccinated by 5 years of age.
+ii.
+Increased risk of Salmonella paratyphi osteomyelitis iii.
+Causes of oxidative stress include infections, drugs (e.g., primaquine, sulfa drugs, and dapsone), and fava beans.
+2.
+Heinz bodies are removed from RBCs by splenic macrophages, resulting in bite cells (Fig.
+5.11).
+3.
+IMMUNE HEMOLYTIC ANEMIA (IHA)
+
+A.
+Antibody-mediated (IgG or IgM) destruction ofRBCs
+
+B.
+IgG binds RBCs in the relatively warm temperature of the central body (warm agglutinin); membrane of antibody-coated RBC is consumed by splenic macrophages, resulting in spherocytes.
+2.
+Associated with SLE (most common cause), CLL, and certain drugs (classically, penicillin and cephalosporins) i.
+Drug may attach to RBC membrane (e.g., penicillin) with subsequent binding of antibody to drug-membrane complex ii.
+Drug may induce production of autoantibodies (e.g., a-methyldopa) that bind self antigens on RBCs 3.
+Treatment involves cessation of the offending drug, steroids, IVIG, and, if necessary, splenectomy.
+C.
+Direct Coombs test confirms the presence of antibody-or complement-coated RBCs.
+When anti-IgG/complement is added to patient RBCs, agglutination occurs if RBCs are already coated with IgG or complement.
+This is the most important test for IHA.
+2.
+Indirect Coombs test confirms the presence of antibodies in patient serum.
+AntiIgG and test RBCs are mixed with the patient serum; agglutination occurs if serum antibodies are present.
+Fig.
+5.11 Bite cell.
+Fig.
+5.12 Heinz bodies (Heinz preparation).
+Fig.
+5.13 Schistocyte.
+IV.
+A.
+Infection ofRBCs and liver with Plasmodium (Fig.
+5.14); transmitted by the female Anopheles mosquito
+
+B.
+Treatment is supportive (infection is self-limited).
+III.
+APLASTIC ANEMIA
+
+A.
+Damage to hematopoietic stem cells, resulting in pancytopenia (anemia, thrombocytopenia, and leukopenia) with low reticulocyte count
+
+B.
+Etiologies include drugs or chemicals, viral infections, and autoimmune damage.
+C.
+Biopsy reveals an empty, fatty marrow (Fig.
+5.15).
+Fig.
+Severe infection (e.g., gram-negative sepsis)-Increased movement of neutrophils into tissues results in decreased circulating neutrophils.
+3.
+As a treatment, GM-CSF or G-CSF may be used to boost granulocyte production, thereby decreasing risk of infection in neutropenic patients.
+B.
+Lymphopenia refers to a decreased number of circulating lymphocytes.
+Causes include l.
+Immunodeficiency (e.g., Di George syndrome or HIV) 2.
+High cortisol state (e.g., exogenous corticosteroids or Cushing syndrome)induces apoptosis of lymphocytes 3.
+Autoimmune destruction (e.g., systemic lupus erythematosus) 4.
+Whole body radiation-Lymphocytes are highly sensitive to radiation; lymphopenia is the earliest change to emerge after whole body radiation.
+III.
+LEUKOCYTOSIS
+
+A.
+Neutrophilic leukocytosis refers to increased circulating neutrophils.
+Causes include l.
+Bacterial infection or tissue necrosis-induces release of marginated pool and bone marrow neutrophils, including immature forms (left shift); immature cells are characterized by decreased Fe receptors (CD16).
+Fig.
+6.1 Hematopoiesis.
+pathoma.com 2.
+Causes include chronic inflammatory states (e.g., autoimmune and infectious) and malignancy.
+C.
+Eosinophilia refers to increased circulating eosinophils.
+Causes include allergic reactions (type I hypersensitivity), parasitic infections, and Hodgkin lymphoma.
+Eosinophilia is driven by increased eosinophil chemotactic factor.
+D.
+Basophilia refers to increased circulating basophils; classically seen in chronic myeloid leukemia
+
+E.
+Lymphocytic leukocytosis refers to increased circulating lymphocytes.
+Causes include 1.
+Viral infections-T lymphocytes undergo hyperplasia in response to virally infected cells.
+2.
+Bordetella pertussis infection-Bacteria produce lymphocytosis-promoting factor, which blocks circulating lymphocytes from leaving the blood to enter the lymph node.
+IV.
+INFECTIOUS MONONUCLEOSIS (IM)
+
+A.
+EBV infection that results in a lymphocytic leukocytosis comprised of reactive CDs+ T cells; CMV is a less common cause.
+1.
+EBV is transmitted by saliva ("kissing disease"); classically affects teenagers
+
+B.
+EBV primarily infects 1.
+Oropharynx, resulting in pharyngitis 2.
+High WBC count with atypical lymphocytes (reactive CDs+ T cells) in the blood (Fig.
+6.2)
+
+D.
+The monospot test is used for screening.
+1.
+Definitive diagnosis is made by serologic testing for the EBV viral capsid antigen.
+Fig.
+6.2 Atypical lymphocyte, infectious Fig.
+6.3 Splenic rupture.
+(Courtesy of K.V.
+mononucleosis.
+Santosh, MD)
+
+E.
+Complications 1.
+Increased risk for splenic rupture (Fig.
+6.3); patients are generally advised to avoid contact sports for one month.
+2.
+Rash if exposed to ampicillin 3.
+Increased blasts "crowd-out" normal hematopoiesis, resulting in an "acute" presentation with anemia (fatigue), thrombocytopenia (bleeding), or neutropenia (infection).
+C.
+TdT is absent in myeloid blasts and mature lymphocytes.
+B.
+Most patients die from infection or bleeding, though some progress to acute leukemia.
+I.
+BASIC PRINCIPLES
+
+A.
+Neoplastic proliferation of mature circulating lymphocytes; characterized by a high WBC count
+
+B.
+Usually insidious in onset and seen in older adults
+
+II.
+Increased lymphocytes and smudge cells are seen on blood smear (Fig.
+6.8).
+C.
+Hypogammaglobulinemia-Infection is the most common cause of death in CLL.
+2.
+3.
+Characteristic lymphocytes with cerebriform nuclei (Sezary cells) are seen on blood smear (Fig.
+6.10).
+Fig.
+6.9 Hairy cell leukemia.
+(Courtesy of Paulo Fig.
+6.10 Sezary cells.
+(Courtesy of Paulo Mourao, Mourao, MD) MD)
+
+I.
+BASIC PRINCIPLES
+
+A.
+Increased risk of infection, thrombosis, and bleeding
+
+I.
+BASIC PRINCIPLES
+
+A.
+Painful LAD is usually seen in lymph nodes that are draining a region of acute infection (acute lymphadenitis).
+2.
+Follicular hyperplasia (B-cell region) is seen with rheumatoid arthritis and early stages of HIV infection, for example.
+Fig.
+6.13 Myelofibrosis.
+Fig.
+Paracortex hyperplasia (T-cell region) is seen with viral infections (e.g., infectious mononucleosis).
+3.
+Treatment is reserved for patients who are symptomatic and involves low-dose chemotherapy or rituximab (anti-CD20 antibody).
+E.
+Attract reactive lymphocytes, plasma cells, macrophages, and eosinophils 3.
+May lead to fibrosis
+
+C.
+Reactive inflammatory cells make up a bulk of the tumor and form the basis for classification of HL.
+Subtypes include 1.
+2.
+3.
+4.
+D.
+Nodular sclerosis is the most common subtype of HL (70% of all cases).
+1.
+Lymphocyte-rich has the best prognosis of all types.
+Fig.
+6.18 Reed-Sternberg cell.
+Fig.
+Lymphocyte-depleted is the most aggressive of all types; usually seen in the elderly and HIV-positive individuals
+
+I.
+MULTIPLE MYELOMA
+
+A.
+Increased risk of infection-Monoclonal antibody lacks antigenic diversity; infection is the most common cause of death in multiple myeloma.
+4.
+Present antigen to nai:ve T cells
+
+B.
+Langerhans cell histiocytosis is a neoplastic proliferation of Langerhans cells.
+1.
+Characteristic Birbeck (tennis racket) granules are seen on electron microscopy (Fig.
+6.21); cells are CDla+ and S-100+ by immunohistochemistry.
+II.
+LETTERER-SIWE DISEASE
+
+A.
+Malignant proliferation of Langerhans cells
+
+B.
+Vasculitis due to IgA immune complex deposition; most common vasculitis in children 2.
+Presents with palpable purpura on buttocks and legs, GI pain and bleeding, and hematuria (IgA nephropathy); usually occurs following an upper respiratory tract infection 3.
+Disease is self-limited, but may recur; treated with steroids, if severe
+
+I.
+BASIC PRINCIPLES
+
+A.
+Pathogenesis 1.
+AIDS-tumor spreads early; treatment is antiretroviral agents (to boost immune system).
+3.
+Evidence of prior group A ~-hemolytic streptococcal infection (e.g., elevated ASO or anti-DNase B titers) with the presence of major and minor criteria 2.
+Minor criteria are nonspecific and include fever and elevated ESR.
+3.
+i.
+Migratory polyarthritis-swelling and pain in a large joint (e.g., wrist, knees, ankles) that resolves within days and "migrates" to involve another large joint 11.
+Pancarditis a.
+Endocarditis-Mitral valve is involved more commonly than the aortic valve.
+Characterized by small vegetations along lines of closure that lead to regurgitation (Fig.
+8.12A) b.
+Myocarditis with Aschoff bodies that are characterized by foci of chronic inflammation, reactive histiocytes with slender, wavy nuclei (Anitschkow cells), giant cells, and fibrinoid material (Fig.
+8.12B,C); myocarditis is the most common cause of death during the acute phase.
+c.
+Pericarditis-leads to friction rub and chest pain iii.
+Inflammation of endocardium that lines the surface of cardiac valves; usually due to bacterial infection
+
+B.
+Streptococcus viridans is the most common overall cause.
+Biopsy usually reveals pleomorphic keratin-positive epithelial cells (poorly differentiated squamous cell carcinoma) in a background of lymphocytes.
+D.
+Infection of the lung parenchyma
+
+B.
+Occurs when normal defenses are impaired (e.g., impaired cough reflex, damage to mucociliary escalator, or mucus plugging) or organism is highly virulent.
+C.
+Complications include autoimmune hemolytic anemia (IgM against I antigen on RBCs causes cold hemolytic anemia) and erythema multiforme.
+Increased risk of infection and cor pulmonale
+
+III.
+EMPHYSEMA
+
+A.
+Destruction of alveolar air sacs (Fig.
+9.8) 1.
+Loss of elastic recoil and collapse of airways during exhalation results in obstruction and air trapping.
+B.
+Due to imbalance of proteases and anti proteases 1.
+Pathogenesis (type I hypersensitivity) 1.
+Allergens induce T H2 phenotype in CD4+ T cells of genetically susceptible individuals.
+2.
+T H2 cells secrete IL-4 (mediates class switch to IgE), IL-5 (attracts eosinophils), and IL-10 (stimulates T H2 cells and inhibits T Hl).
+3.
+Reexposure to allergen leads to IgE-mediated activation of mast cells.
+i.
+Asthma may also arise from nonallergic causes (non-atopic asthma) such as exercise, viral infection, aspirin (e.g., aspirin intolerant asthma), and occupational exposures.
+V.
+A.
+Permanent dilatation of bronchi (Fig.
+9.12); loss of airway tone results in air trapping.
+B.
+Due to severe inflammation with damage to airway walls.
+Causes include 1.
+2.
+Etiology is unknown; likely due to CD4 • helper T-cell response to an unknown antigen
+
+C.
+Granulomatous reaction to inhaled organic antigens (e.g., pigeon breeder's lung)
+
+B.
+Presents with fever, cough, and dyspnea hours after exposure; resolves with removal of the exposure
+
+C.
+Chronic exposure leads to interstitial fibrosis.
+I.
+BASIC PRINCIPLES
+
+A.
+Secondary to a variety of disease processes including sepsis, infection, shock, trauma, aspiration, pancreatitis, DIC, hypersensitivity reactions, and drugs.
+Fig.
+Due to immune complex vasculitis involving small vessels
+
+C.
+Can be seen after viral infection, but etiology is unknown
+
+IV.
+A.
+Vesicles involving oral mucosa that rupture, resulting in shallow, painful, red ulcers
+
+B.
+Usually due to HSV-1
+
+C.
+Primary infection occurs in childhood; lesions heal, but virus remains dormant in ganglia of the trigeminal nerve.
+D.
+Stress and sunlight cause reactivation of the virus, leading to vesicles that often arise on the lips (cold sore, Fig.
+10.3).
+V.
+A.
+Malignant neoplasm of squamous cells lining the oral mucosa
+
+B.
+Tobacco and alcohol are major risk factors.
+C.
+Floor of mouth is the most common location.
+D.
+Oral leukoplakia and erythroplakia are precursor lesions.
+1.
+Leukoplakia is a white plaque that cannot be scraped away; often represents squamous cell dysplasia 2.
+Leukoplakia is distinct from oral candidiasis (thrush) and hairy leukoplakia.
+i.
+Oral candidiasis is a white deposit on the tongue, which is easily scraped away (Fig.
+10.4); usually seen in immunocompromised states ii.
+Hairy leukoplakia is a white, rough ('hairy') patch that arises on the lateral tongue.
+It is usually seen in immunocompromised individuals (e.g., AIDS) and is due to EBY-induced squamous cell hyperplasia; not pre-malignant 3.
+Infection with mumps virus resulting in bilateral inflamed parotid glands
+
+B.
+Orchitis, pancreatitis, and aseptic meningitis may also be present.
+1.
+Most commonly due to an obstructing stone (sialolithiasis) leading to Staphylococcus aureus infection; usually unilateral
+
+IV.
+A.
+Benign cystic tumor with abundant lymphocytes and germinal centers (lymph node-like stroma); 2nd most common tumor of the salivary gland
+
+B.
+Almost always arises in the parotid
+
+VI.
+MUCOEPIDERMOID CARCINOMA
+
+A.
+Malignant tumor composed of mucinous and squamous cells; most common malignant tumor of the salivary gland
+
+B.
+Usually arises in the parotid; commonly involves the facial nerve
+
+Fig, 10,1 Cleft lip and palate.
+(Courtesy of James Fig.
+10.2 Aphthous ulcer.
+(Reproduced from Fig, 10.3 Cold sore.
+(Courtesy of Dr.
+Herrmann, Heilman, MD, Wikipedia) wikipedia.org, CCBY-SA 3.0) CDC)
+
+I.
+TRACHEOESOPHAGEAL FISTULA
+
+A.
+Damage to ganglion cells can be idiopathic or secondary to a known insult (e.g., Trypanosoma cruzi infection in Chagas disease).
+C.
+Clinical features 1.
+2.
+3.
+4.
+'Bird-beak' sign on barium swallow study (Fig.
+10.7) 5.
+VII.
+GASTROESOPHAGEAL REFLUX DISEASE (GERD)
+
+A.
+Divided into two types based on underlying etiology: chronic autoimmune gastritis and chronic H pylori gastritis
+
+C.
+Chronic autoimmune gastritis is due to autoimmune destruction of gastric parietal cells, which are located in the stomach body and fundus.
+1.
+Associated with antibodies against parietal cells and/or intrinsic factor; useful for diagnosis, but pathogenesis is mediated by T cells (type IV hypersensitivity) 2.
+i.
+Atrophy of mucosa with intestinal metaplasia (Fig.
+10.11) ii.
+Achlorhydria with increased gastrin levels and antral G-cell hyperplasia iii.
+Megaloblastic (pernicious) anemia due to lack of intrinsic factor iv.
+Increased risk for gastric adenocarcinoma (intestinal type)
+
+D.
+Chronic H pylori gastritis is due to H pylori-induced acute and chronic inflammation; most common form of gastritis (90%) 1.
+H pylori ureases and proteases along with inflammation weaken mucosa!
+defenses; antrum is the most common site (Fig.
+10.12).
+2.
+Negative urea breath test and lack of stool antigen confirm eradication of
+
+Hpylori.
+Fig.
+10.12 H pylori.
+(Courtesy of Ed Uthman, MD) Fig.
+10.13 Gastric ulcer.
+A, Peptic ulcer disease.
+B, Carcinoma.
+(Courtesy of Aliya Husain, MD)
+
+VI.
+PEPTIC ULCER DISEASE
+
+A.
+Solitary mucosa!
+Risk factors include intestinal metaplasia (e.g., due to H pylori and autoimmune gastritis), nitrosamines in smoked foods (Japan), and blood type A.
+D.
+Diffuse type is characterized by signet ring cells that diffusely infiltrate the gastric wall (Fig.
+Deficiency may be congenital (rare autosomal recessive disorder) or acquired (often develops in late childhood); temporary deficiency is seen after small bowel infection (]actase is highly susceptible to injury).
+VII.
+CELIAC DISEASE
+
+A.
+Immune-mediated damage of small bowel villi due to gluten exposure; associated with HLA-DQ2 and DQS
+
+B.
+Gluten is present in wheat and grains; its most pathogenic component is gliadin.
+1.
+Once absorbed, gliadin is deamidated by tissue transglutaminase (tTG).
+2.
+Deamidated gliadin is presented by antigen presenting cells via MHC class II.
+3.
+Helper T cells mediate tissue damage.
+C.
+Clinical presentation 1.
+Children classically present with abdominal distension, diarrhea, and failure to thrive.
+2.
+Adults classically present with chronic diarrhea and bloating.
+3.
+Duodenal biopsy reveals flattening of villi, hyperplasia of crypts, and increased intraepithelial lymphocytes (Fig.
+10.18).
+Possibly due to abnormal immune response to enteric flora
+
+C.
+Diagnosis of exclusion; symptoms mimic other causes of bowel inflammation (e.g., infection).
+E.
+Subclassified as ulcerative colitis or Crohn disease (Table 10.1)
+
+I.
+HIRSCHSPRUNG DISEASE
+
+A.
+Risk factors include extravascular hemolysis (increased bilirubin in bile) and biliary tract infection (e.g., E coli, Ascaris lumbricoides, and Clonorchis sinensis).
+i.
+Ascaris lumbricoides is a common roundworm that infects 25% of the world's population, especially in areas with poor sanitation (fecal-oral transmission); infects the biliary tract, increasing the risk for gallstones ii.
+Bacterial infection of the bile ducts
+
+B.
+Usually due to ascending infection with enteric gram-negative bacteria
+
+C.
+Presents as sepsis (high fever and chills), jaundice, and abdominal pain
+
+D.
+Increased incidence with choledocholithiasis (stone in biliary ducts)
+
+VII.
+GALLSTONE ILEUS
+
+A.
+Gallstone enters and obstructs the small bowel
+
+B.
+Jaundice during stress (e.g., severe infection); otherwise, not clinically significant
+
+Liver is dark; otherwise, not clinically significant Rotor syndrome is similar to Dubin-Johnson syndrome, but lacks liver discoloration.
+Anti-virus IgM marks active infection.
+Antivirus IgG is protective, and its presence indicates prior infection or immunization (immunization is available for HAV).
+HEV infection in pregnant women is associated with fulminant hepatitis (liver failure with massive liver necrosis).
+Results in acute hepatitis; chronic disease occurs in 20% of cases (Table 11.3).
+Results in acute hepatitis; chronic disease occurs in most cases.
+HCV-RNA test confirms infection; decreased RNA levels indicate recovery; persistence indicates chronic disease.
+Dependent on HBV for infection; superinfection upon existing HBV is more severe than coinfection (infection with HBV and HDV at the same time) f}~,.
+,f:
+
+Fig.11 .7 Chronic hepatitis.
+Table 11.3: Serologic Markers of Hepatitis B Virus
+
+STAGE HBsAG ~!:AG AND HBV HBcAB HBsAB marker to rise) + (presence > 6 +/-; presence of
+
+Chronic months defines HBeAg or HBV DNA IgG chronic state) indicates infectivity.
+II.
+VIRAL HEPATITIS
+
+A.
+Autoimmune granulomatous destruction of intrahepatic bile ducts 1.
+Associated with other autoimmune diseases
+
+B.
+Etiology is unknown; antimitochondrial antibody is present.
+C.
+Presents with features of obstructive jaundice
+
+D.
+Cirrhosis is a late complication.
+IX.
+PRIMARY SCLEROSING CHOLANGITIS
+
+A.
+Hypogammaglobulinemia-increased risk of infection 3.
+Hypercoagulable state-due to loss of antithrombin III 4.
+II.
+MINIMAL CHANGE DISEASE (MCD)
+
+A.
+Most common cause of nephrotic syndrome in children
+
+B.
+No immune complex deposits; negative immunofluorescence (IF)
+
+F.
+Selective proteinuria (loss of albumin, but not immunoglobulin)
+
+G.
+Excellent response to steroids (damage is mediated by cytokines from T cells)
+
+III.
+FOCAL SEGMENTAL GLOMERULOSCLEROSIS (FSGS)
+
+A.
+Most common cause of nephrotic syndrome in Hispanics and African Americans
+
+B.
+Usually idiopathic; may be associated with HIV, heroin use, and sickle cell disease
+
+C.
+Focal (some glomeruli) and segmental (involving only part of the glomerulus) sclerosis on H&E stain (Fig.
+12.8)
+
+D.
+Effacement of foot processes on EM
+
+E.
+No immune complex deposits; negative IF
+
+F.
+Due to immune complex deposition (granular IF, Fig.
+Due to immune complex deposition (granular IF)
+
+C.
+Divided into two types based on location of deposits 1.
+Type I-subendothelial (Fig.
+12.10); associated with HBV and HCV 2.
+Type II (dense deposit disease)-intramembranous; associated with C3 nephritic factor (autoantibody that stabilizes C3 convertase, leading to overactivation of complement, inflammation, and low levels of circulating C3)
+
+D.
+Immune-complex deposition activates complement; CSa attracts neutrophils, which mediate damage.
+A.
+Nephritic syndrome that arises after group A 0-hemolytic streptococcal infection of the skin (impetigo) or pharynx 1.
+Occurs with nephritogenic strains 2.
+May occur after infection with nonstreptococcal organisms as well
+
+B.
+Presents 2-3 weeks after infection as hematuria (cola-colored urine), oliguria, hypertension, and periorbital edema 1.
+Usually seen in children, but may occur in adults
+
+C.
+Hypercellular, inflamed glomeruli on H&E
+
+D.
+Mediated by immune complex deposition (granular IF); subepithelial 'humps' on EM (Fig.
+12.13)
+
+E.
+Treatment is supportive.
+1.
+COMMl:N IS antibody, Fig.
+12.15) presents as hematuria and hemoptysis, classically in young, adult males
+
+Diffuse proliferative glomerulonephritis is Granular (immune complex PSGN (most common) or diffuse proliferative due to diffuse antigen-antibody complex deposition) glomerulonephritis deposition, usually sub-endothelial; most common type of renal disease in SLE
+
+Wegener granulomatosis is associated with c-ANCA; microscopic polyangiitis and Wegener granulomatosis, microscopic Churg-Strauss are associated with p-ANCA.
+polyangiitis, and Churg-Strauss syndrome Granulomatous inflammation, eosinophilia, and asthma distinguish Churg-Strauss from microscopic polyangiitis.
+Fig.
+12.13 Subepithelial 'humps,' PSGN.
+(Courtesy Fig.
+12.14 Crescent formation, rapidly ofTony Chang, MD) progressive glomerulonephritis.
+B.
+Characterized by crescents in Bowman space (of glomeruli) on H&E stain; crescents are comprised of fibrin and macrophages (Fig.
+12.14).
+C.
+Clinical picture and IF help resolve etiology (Table 12.1).
+IV.
+A.
+IgA immune complex deposition in mesangium of glomeruli; most common nephropathy worldwide
+
+B.
+Presents during childhood as episodic gross or microscopic hematuria with RBC casts, usually following mucosa!
+infections (e.g., gastroenteritis) 1.
+IgA production is increased during infection.
+C.
+IgA immune complex deposition in the mesangium is seen on IF (Fig.
+12.16).
+D.
+Infection of urethra, bladder, or kidney
+
+B.
+Most commonly arises due to ascending infection; increased incidence in females
+
+C.
+Infection of the bladder
+
+B.
+Infection of the kidney 1.
+Usually due to ascending infection; increased risk with vesicoureteral reflux
+
+B.
+Presents with fever, flank pain, WBC casts, and leukocytosis in addition to symptoms of cystitis
+
+C.
+Most common pathogens are 1.
+E coli (90%) 2.
+3.
+IV.
+CHRONIC PYELONEPHRITIS
+
+A.
+Interstitial fibrosis and atrophy of tubules due to multiple bouts of acute pyelonephritis
+
+B.
+Due to vesicoureteral reflux (children) or obstruction (e.g., BPH or cervical carcinoma)
+
+C.
+Leads to cortical scarring with blunted calyces; scarring at upper and lower poles is characteristic of vesicoureteral reflux.
+D.
+Pathogenesis involves loss of VHL (3p) tumor suppressor gene, which leads to increased IGF-1 (promotes growth) and increased HIF transcription factor (increases VEGF and PDGF).
+E.
+Tumors may be hereditary or sporadic.
+1.
+Risk factors include chronic cystitis (older woman), Schistosoma haematobium infection (Egyptian male), and long-standing nephrolithiasis.
+III.
+ADENOCARCINOMA
+
+A.
+Most commonly seen in postmenopausal women; possible autoimmune etiology
+
+D.
+Benign, but associated with a slightly increased risk for squamous cell carcinoma
+
+V.
+A.
+Characterized by hyperplasia of the vulvar squamous epithelium
+
+B.
+Infection is usually eradicated by acute inflammation; persistent infection leads to an increased risk for cervical dysplasia (cervical intraepithelial neoplasia, CIN).
+C.
+Risk of CIN depends on HPV type, which is determined by DNA sequencing.
+1.
+High-risk-HPV types 16, 18, 31, and 33 2.
+D.
+High-risk HPV produce E6 and E7 proteins which result in increased destruction of p53 and Rb, respectively.
+Loss of these tumor suppressor proteins increases the risk for CIN.
+Fig.
+13.2B Vaginal adenosis.
+Fig.
+13.3 Embryonal rhabdomyosarcoma.
+(Courtesy of hum path.corn)
+
+III.
+CERVICAL INTRAEPITHELIAL NEOPLASIA
+
+A.
+Key risk factor is high-risk HPV infection; secondary risk factors include smoking and immunodeficiency (e.g., cervical carcinoma is an AIDS-defining illness).
+E.
+Most common subtypes of cervical carcinoma are squamous cell carcinoma (80% of cases) and adenocarcinoma (15% of cases).
+Both types are related to HPV infection.
+F.
+Immunization is effective in preventing HPV infections.
+1.
+The quadrivalent vaccine covers HPV types 6, 11, 16, and 18.
+2.
+Antibodies generated against types 6 and 11 protect against condylomas.
+3.
+Antibodies generated against types 16 and 18 protect against CIN and carcinoma.
+4.
+Bacterial infection of the endometrium
+
+B.
+Usually due to retained products of conception (e.g., after delivery or miscarriage); retained products act as a nidus for infection.
+C.
+Presents as fever, abnormal uterine bleeding, and pelvic pain
+
+V.
+A.
+Chronic inflammation of the endometrium
+
+B.
+Characterized by lymphocytes and plasma cells 1.
+Plasma cells are necessary for the diagnosis of chronic endometritis given that lymphocytes are normally found in the endometrium.
+C.
+Causes include retained products of conception, chronic pelvic inflammatory disease (e.g., Chlamydia), IUD, and TB.
+D.
+Presents as abnormal uterine bleeding, pain, and infertility
+
+VI.
+ENDOMETRIAL POLYP
+
+A.
+Hyperplastic protrusion of endometrium (Fig.
+13.6)
+
+B.
+Presents as abnormal uterine bleeding
+
+C.
+Most often due to chromosomal anomalies (especially trisomy 16); other causes include hypercoagulable states (e.g., antiphospholipid syndrome), congenital infection, and exposure to teratogens (especially during the first 2 weeks of embryogenesis).
+1.
+Effect of teratogens generally depends on the dose, agent, and time of exposure (Table 12.1).
+i.
+First two weeks of gestation-spontaneous abortion ii.
+Weeks 3-8-risk of organ malformation iii.
+Months 3-9-risk of organ hypoplasia
+
+III.
+PLACENTA PREVIA
+
+A.
+Implantation of the placenta in the lower uterine segment; placenta overlies cervical os (opening).
+B.
+Presents as third-trimester bleeding
+
+C.
+Escherichia coli and Pseudomonas-Seen in older adults; urinary tract infection pathogens spread into the reproductive tract.
+3.
+Autoimmune orchitis-characterized by granulomas involving the seminiferous tubules
+
+III.
+TESTICULAR TORSION
+
+A.
+Impaired bladder emptying with increased risk for infection and hydronephrosis (Fig.
+14.10) 3.
+Fig.
+Prostate-specific antigen (PSA) is often slightly elevated (usually less than 10 ng/ mL) due to the increased number of glands; PSA is made by prostatic glands and liquefies semen.
+F.
+Treatment 1.
+Due to hypothalamic or posterior pituitary pathology (e.g., tumor, trauma, infection, or inflammation)
+
+C.
+Clinical features are based on loss of free water.
+1.
+Polyuria and polydipsia with risk oflife-threatening dehydration 2.
+3.
+D.
+Water deprivation test fails to increase urine osmolality (useful for diagnosis).
+E.
+Treatment is desmopressin (ADH analog).
+III.
+NEPHROGENIC DIABETES INSIPIDUS
+
+A.
+Most often due to ectopic production (e.g., small cell carcinoma of the lung); other causes include CNS trauma, pulmonary infection, and drugs (e.g., cyclophosphamide).
+C.
+Clinical features are based on retention of free water.
+1.
+2.
+Autoantibody (IgG) that stimulates TSH receptor (type II hypersensitivity)
+
+B.
+Autoimmune destruction of the thyroid gland; associated with HLA-DR5 1.
+Granulomatous thyroiditis that follows a viral infection
+
+B.
+Causes include autoimmune damage to the parathyroids, surgical excision, and DiGeorge syndrome
+
+C.
+Presents with symptoms related to low serum calcium 1.
+2.
+Due to autoimmune destruction of beta cells by T lymphocytes 1.
+Characterized by inflammation of islets 2.
+Associated with HLA-DR3 and HLA-DR4 3.
+Often arises with stress (e.g., infection); epinephrine stimulates glucagon secretion increasing lipolysis (along with gluconeogenesis and glycogenolysis).
+i.
+Increased lipolysis leads to increased free fatty acids (FFAs).
+ii.
+15.17), classically due to sepsis and DIC in young children with Neisseria meningitidis infection
+
+C.
+Chronic insufficiency (Addison disease) presents with vague, progressive symptoms such as hypotension, weakness, fatigue, nausea, vomiting, and weight loss.
+D.
+Common causes include autoimmune destruction (most common cause in the West), TB (most common cause in the developing world), and metastatic carcinoma (e.g., from lung).
+2.
+Autoimmune adrenalitis can be a component of autoimmune polyendocrine syndromes
+
+E.
+Addison disease may also arise with pituitary (secondary) or hypothalamic (tertiary) disease.
+1.
+Bacterial infection of the breast, usually due to Staphylococcus aureus
+
+B.
+Medullary carcinoma-characterized by large, high-grade cells growing in sheets with associated lymphocytes and plasma cells i.
+Grows as a well-circumscribed mass that can mimic fibroadenoma on mammography ii.
+Relatively good prognosis 111.
+Increased incidence in BRCAl carriers 4.
+HER2/neu amplification is associated with response to trastuzumab (Herceptin), a designer antibody directed against the HER2 receptor; HER2/neu is a growth factor receptor present on the cell surface (Fig.
+16.11).
+4.
+'Triple-negative' tumors are negative for ER, PR, and HER2/neu and have a poor prognosis; African American women have an increased propensity to develop triple-negative carcinoma.
+VII.
+Damage to the anterior motor horn due to poliovirus infection
+
+B.
+Viral meningitis-lymphocytes with normal CSF glucose 3.
+Fungal meningitis-lymphocytes with 1-CSF glucose
+
+F.
+Complications are usually seen with bacterial meningitis.
+1.
+Autoimmune destruction of CNS myelin and oligodendrocytes 1.
+Lumbar puncture shows increased lymphocytes, increased immunoglobulins with oligoclonal IgG bands on high resolution electrophoresis, and myelin basic protein.
+D.
+Due to slowly progressing, persistent infection of the brain by measles virus.
+1.
+Infection occurs in infancy; neurologic signs arise years later (during childhood).
+C.
+JC virus infection of oligodendrocytes (white matter) 1.
+Immunosuppression (e.g., AIDS or leukemia) leads to reactivation of the latent virus.
+B.
+Patients become mute and bedridden; infection is a common cause of death.
+5.
+Infection of marrow and bone 1.
+Usually occurs in children
+
+B.
+Most commonly bacterial; arises via hematogenous spread 1.
+Transient bacteremia (children) seeds metaphysis.
+2.
+Open-wound bacteremia (adults) seeds epiphysis.
+C.
+Causes include 1.
+Staphylococcus aureus-most common cause (90% of cases) 2.
+3.
+4.
+5.
+Pasteurella-associated with cat or dog bite/scratches 6.
+D.
+Clinical features 1.
+Bone pain with systemic signs of infection (e.g., fever and leukocytosis) 2.
+Biopsy reveals small, round blue cells that resemble lymphocytes (Fig.
+18.5).
+1.
+Chronic, systemic autoimmune disease 1.
+IgM autoantibody against Fe portion ofigG (rheumatoid factor); marker of tissue damage and disease activity 2.
+E.
+Complications include anemia of chronic disease and secondary amyloidosis.
+IV.
+A.
+Group ofjoint disorders characterized by 1.
+Lack of rheumatoid factor 2.
+Axial skeleton involvement 3.
+HLA-B27 association
+
+B.
+Arises in young adults (usually males) weeks after a GI or Chlamydia trachomatis infection
+
+D.
+Psoriatic arthritis is seen in 10% of cases of psoriasis.
+1.
+Involves axial and peripheral joints; DIP joints of the hands and feet are most commonly affected, leading to "sausage" fingers or toes.
+V.
+A.
+Arthritis due to an infectious agent, usually bacterial
+
+B.
+Causes include 1.
+N gonorrhoeae-young adults; most common cause 2.
+S aureus-older children and adults; 2nd most common cause
+
+C.
+Classically involves a single joint, usually the knee
+
+D.
+Presents as a warm joint with limited range of motion; fever, increased white count, and elevated ESR are often present.
+VI.
+GOUT
+
+A.
+Deposition of monosodium urate (MSU) crystals in tissues, especially the joints
+
+B.
+Due to hyperuricemia; related to overproduction or decreased excretion of uric acid 1.
+Propionibacterium acnes infection produces lipases that break down sebum, releasing proinflammatory fatty acids; results in pustule or nodule formation
+
+C.
+Treatment includes benzoyl peroxide (antimicrobial) and vitamin A derivatives (e.g., isotretinoin), which reduce keratin production.
+IV.
+PSORIASIS
+
+A.
+Well-circumscribed, salmon-colored plaques with silvery scale, usually on extensor surfaces and the scalp (Fig.
+19.2A); pitting of nails may also be present.
+B.
+Due to excessive keratinocyte proliferation pat homa.com
+
+C.
+Possible autoimmune etiology 1.
+Associated with HLA-C 2.
+Lesions often arise in areas of trauma (environmental trigger).
+D.
+Histology (Fig.
+19.2B) shows 1.
+2.
+Parakeratosis (hyperkeratosis with retention ofkeratinocyte nuclei in the stratum corneum) 3.
+Collections of neutrophils in the stratum corneum (Munro microabscesses) 4.
+Treatment involves corticosteroids, UV light with psoralen, or immune-modulating therapy.
+V.
+LICHEN PLANUS
+
+A.
+Pruritic, planar, polygonal, purple papules (Fig.
+19.3A), often with reticular white lines on their surface (Wickham striae); commonly involves wrists, elbows, and oral mucosa 1.
+Oral involvement manifests as Wickham striae.
+B.
+Etiology is unknown; associated with chronic hepatitis C virus infection
+
+I.
+PEMPHIGUS VULGARIS
+
+A.
+Autoimmune destruction of desmosomes between keratinocytes
+
+Fig.
+Due to IgG antibody against desmoglein (type II hypersensitivity)
+
+C.
+Autoimmune destruction ofhemidesmosomes between basal cells and the underlying basement membrane
+
+B.
+Due to IgG antibody against hemidesmosome components (BP180) of the basement membrane
+
+C.
+Autoimmune deposition of IgA at the tips of dermal papillae
+
+B.
+Presents as pruritic vesicles and bullae that are grouped (herpetiform, Fig.
+19.6)
+
+C.
+Strong association with celiac disease; resolves with gluten-free diet
+
+Fig.
+19.4 Pemphigus vulgaris.
+Most commonly associated with HSV infection; other associations include Mycoplasma infection, drugs (penicillin and sulfonamides), autoimmune disease (e.g., SLE), and malignancy.
+C.
+EM with oral mucosa/lip involvement and fever is termed Stevens-Johnson syndrome (SJS).
+1.
+Due to autoimmune destruction of melanocytes
+
+III.
+ALBINISM
+
+A.
+Superficial bacterial skin infection, most often due to S aureus or S pyogenes
+
+B.
+Commonly affects children
+
+C.
+Presents as erythematous macules that progress to pustules, usually on the face; rupture of pustules results in erosions and dry, crusted, honey-colored serum.
+II.
+CELLULITIS
+
+A.
+Deeper (dermal and subcutaneous) infection, usually due to S aureus or Spyogenes
+
+B.
+Presents as a red, tender, swollen rash with fever
+
+C.
+Risk factors include recent surgery, trauma, or insect bite.
+D.
+Can progress to necrotizing fasciitis with necrosis ofsubcutaneous tissues due to infection with anaerobic 'flesh-eating' bacteria 1.
+Production of CO2 leads to crepitus.
+2.
+III.
+Due to S aureus infection; exfoliative A and B toxins result in epidermolysis of the stratum granulosum.
+Fig.
+19.14 Verruca.
+(Courtesy ofVesna Petronic-Fig.
+19.15 Molluscum bodies.
+Rosie, MD)
+
+C.
+Due to HPV infection of keratinocytes; characterized by koilocytic change
+
+C.
+Hands and feet are common locations.
+V.
+A.
+Firm, pink, umbilicated papules due to poxvirus; affected keratinocytes show cytoplasmic inclusions (molluscum bodies, Fig.
+19.15)
+
+B.
+Most often arise in children; also occur in sexually active adults and immunocompromised individuals

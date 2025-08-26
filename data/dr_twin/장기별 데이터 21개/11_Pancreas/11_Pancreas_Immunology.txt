@@ -1,0 +1,95 @@
+An autoimmune response directed against pancreatic β cells is the leading cause of diabetes in the young.
+Human RegIIIα (also called HIP/PAP for hepatocarcinomaintestine-pancreas/pancreatitis-associated protein) kills bacteria directly by forming a hexameric pore in the bacterial membrane (Fig.
+2.12).
+RegIII family proteins preferentially kill Gram-positive bacteria, in which the peptidoglycan is exposed on the outer surface (see Fig.
+2.9).
+In fact, the LPS of Gram-negative bacteria inhibits the pore-forming ability of RegIIIα, further enforcing the selectivity of RegIII proteins for Gram-positive bacteria.
+Summary.
+Other antigens recognized by murine γ:δT cells are the protein phycoerythrin (PE) from algae, the inner mitochondrial membrane lipid cardiolipin, glycoprotein I of herpes simplex virus, and a peptide derived from the hormone insulin.
+One obvious problem with this scheme is that many tissue-specific proteins, such as pancreatic insulin, would not be expected to be expressed in the thymus.
+9.47) and is of crucial importance in tissues where cell regeneration does not occur, as with the neurons of the central nervous system, or is very limited, as in the pancreatic islets.
+Cytotoxic T cells can kill their targets rapidly because they store preformed cytotoxic proteins in forms that are inactive in the environment of the cytotoxic granule.
+human insulin, individuals with diabetes could develop allergy to porcine insulin, usually administered in doses of 1–2 milligrams per injection.
+In contrast, doses of penicillin-type drugs (including cephalosporins and other β-lactam-containing antibiotics) that can lead to sensitization when administered by intramuscular or intravenous injection are usually in the 1to 2-gram per injection range.
+Considerable effort has been directed toward identifying physical, chemical, or functional characteristics that might be common for all allergens, but no common characteristics of all allergens have emerged.
+When a patient is allergic to a drug that is essential for treatment of a disease (such as an antibiotic, insulin, or a chemotherapeutic agent), it is often possible to achieve a state of temporary acute desensitization by treating the individual with progressively increasing doses of the drug, starting at a very low dose that causes no allergic symptoms and increasing the dose every half hour until the therapeutic dose is reached.
+It is common for individuals undergoing drug desensitization to manifest mild to moderate allergic symptoms (itching, urticaria, mild wheezing) at some time during the procedure.
+If this occurs, the physician reduces the dose to the previous tolerated dose and then advances the dose again.
+This procedure is thought to lead to subclinical activation of mast cells and basophils that have been sensitized with IgE against the drug, inducing them to gradually release their intracellular mediators at a rate that does not cause severe symptoms; eventually all of the cell-bound IgE is consumed by this process, leaving insufficient IgE available to cause an allergic reaction when subsequent therapeutic doses are administered.
+In order to maintain the desensitized state, the patient must receive daily therapeutic doses of the drug.
+If treatment is interrupted, then newly formed mast cells and basophils can be charged with newly secreted drug-specific IgE and can accumulate at levels sufficient to yield a new anaphylactic reaction.
+An alternative, and still experimental, immunotherapy approach is a vaccination strategy using allergen coupled to oligodeoxynucleotides rich in unmethylated CpG.
+The oligonucleotide mimics the CpG motifs in bacterial DNA and strongly promotes TH1 responses while suppressing TH2 responses.
+It is now clear that many (but not all) tissue-specific antigens, such as insulin, are expressed in the thymus by either thymic epithelial cells in the medulla or a CD8α+ subset of dendritic cells, and thus self-tolerance against these antigens can be generated centrally.
+How these ‘peripheral’ genes are turned on ectopically in the thymus is not yet completely worked out, but an important clue has been found.
+The AIRE gene is defective in patients with a rare inherited form of autoimmunity—APECED (autoimmune polyendocrinopathy–candidiasis– ectodermal dystrophy), also known as autoimmune polyglandular syndrome type 1 (APS-1)—that leads to destruction of multiple endocrine tissues, including insulin-producing pancreatic islets, and to fungal infections, particularly candidiasis.
+Mice engineered to lack the AIRE gene fail to express many peripheral genes in the thymus and develop a similar syndrome.
+In some cases, potentially pathogenic T cells specific for pancreatic islet-cell components, and expressing TH2 instead of TH1 cytokines, actually suppressed disease caused by TH1 cells of the same specificity.
+Similarly, cytotoxic T cells directed at self tissues destroy them much as they would virus-infected cells; this is one way by which pancreatic β cells are destroyed in diabetes.
+However, unlike most pathogens, self proteins are not typically eliminated, so that, with rare exceptions—such as the islet cells in the pancreas—the response persists chronically.
+Examples include Hashimoto’s thyroiditis and Graves’ disease, which both predominantly affect the thyroid gland; and type 1 diabetes, which is caused by immune attack on insulin-producing pancreatic β cells.
+Thus, Graves’ disease is characterized by the production of antibodies against the thyroid-stimulating hormone (TSH) receptor, Hashimoto’s thyroiditis by antibodies against thyroid peroxidase, and type 1 diabetes by anti-insulin antibodies.
+This leads to a failure to produce sufficient insulin to maintain glucose homeostasis, resulting in the symptoms of diabetes.
+Note that different autoantibodies against the insulin receptor can either stimulate or inhibit signaling.
+Patients with myasthenia gravis develop potentially fatal progressive weakness as a result of their disease.
+Diseases caused by autoantibodies that act as agonists or antagonists on cell-surface receptors are listed in Fig.
+15.23.
+In type 1 diabetes, for example, the insulin-producing βcells of the pancreatic islets are selectively destroyed by cytotoxic T cells.
+This is borne out by the finding that in the rare cases in which patients with diabetes were transplanted with half a pancreas from an identical twin donor, the βcells in the grafted tissue were rapidly and selectively destroyed by the recipient’s T cells.
+Recurrence of disease can be prevented by the immunosuppressive drug cyclosporin A (see Chapter 16), which inhibits T-cell activation.
+For example, in type 1 diabetes, the insulin-producing β cells seem to be specifically targeted and destroyed by CD8 T cells (Fig.
+15.27).
+Studies in the NOD (non-obese diabetic) mouse model of type 1 diabetes have shown that peptides from insulin itself are recognized by pathogenic CD8 T cells, confirming insulin as one of the principal autoantigens in this model of diabetes.
+15.27 Selective destruction of pancreatic β cells in type 1 diabetes indicates that the autoantigen is produced in β cells and recognized on their surface.
+In type 1 diabetes there is highly specific destruction of insulin‑producing β cells in the pancreatic islets of Langerhans, sparing other islet cell types (α and δ).
+This is shown schematically in the upper panels.
+In the lower panels, islets from normal (left) and diabetic (right) mice are stained for insulin (brown), which shows the β cells, and for glucagon (black), which shows the α cells.
+Each cell expresses different tissue-speciÿc proteins glucagoninsulinsomatostatinGlucagon and somatostatin are still produced by the ˜and °cells, but no insulin can be made In type 1 diabetes an effector T cell recognizes peptides from a ˛-cell speciÿc protein and kills the ˛cell CTL including myelin basic protein (MBP), proteolipid protein (PLP), and myelin oligodendrocyte glycoprotein (MOG) (Fig.
+15.28).
+In each case the effector functions target autoantigens that are restricted to particular organs—insulin-producing β cells of the pancreas (type 1 diabetes), the myelin sheathing on axons in the central nervous system (multiple sclerosis), and the thyroid-stimulating hormone receptor (Graves’ disease)—or, in the case of Crohn’s disease, components of the intestinal microbiota.
+Despite mutation of the FOXP3 gene, the number of FoxP3+ Treg cells in the blood of individuals with IPEX is comparable to the number in healthy individuals; however, the
+
+Human disease Mouse mutant or knockoutGene Single-gene traits associated with autoimmunity APECED (APS-1) Knockout Mechanism of autoimmunity Decreased expression of self antigens in the thymus, resulting in defective negative selection of self-reactive T cells AIRE IPEX Knockout and mutation (scurfy) Decreased function of CD4 CD25 regulatory T cells FOXP3 ALPS lpr/lpr; gld/gld mutants Failure of apoptotic death of self-reactive B and T cells FAS SLE Knockout Defective clearance of immune complexes and apoptotic cellsC1q IBD Hypomorph Defective autophagy/clearance of bacteria by innate cells in intestines ATG16L1 IBD Knockout Defective IL-10 signaling; impaired anti-infammatory responseIL10RA, IL10RB Type 1 diabetes None Decreased expression of insulin in thymus; impaired negative selectionINS Association with Graves’ disease, type 1 diabetes, and others Knockout Failure of T-cell anergy and reduced activation threshold of self-reactive T cells CTLA4
+
+Fig.
+For type 1 insulin‑dependent diabetes mellitus, the association is in fact with the HLA‑DQ gene, which is tightly linked to the DR genes but is not detectable by serotyping.
+A model system to demonstrate molecular mimicry has been generated by using transgenic mice expressing a viral antigen in the pancreas.
+Inject LCMV into mouse.
+NP-speciÿc CD8 T cells are activated by LCMV infection Activated CD8 T cells inÿltrate islets and kill ˜ cells expressing NP; this results in diabetes Make transgenic mice that express NP only in the pancreatic ˜ cells pancreas NP is expressed only in ˜ cells and provokes no T-cell response
+
+Normally, there is no response to this virus-derived ‘self’ antigen, but upon infection with the virus that was the source of the transgenic antigen, mice develop diabetes, because the virus activates T cells that are cross-reactive with the ‘self’ viral antigen (Fig.15.43).
+15.43 Virus infection can break tolerance to a transgenic viral protein expressed in pancreatic β cells.
+Mice made transgenic for the lymphocytic choriomeningitis virus (LCMV) nucleoprotein under the control of the rat insulin promoter express the nucleoprotein in their pancreatic β cells but do not respond to this protein and therefore do not develop an autoimmune diabetes.
+However, if the transgenic mice are infected with LCMV, a potent antiviral cytotoxic T‑cell response is elicited, and this kills the β cells, leading to diabetes.
+Second, the disease that destroyed the transplant recipient’s organ might also destroy the graft, as in the destruction of pancreatic β cells in autoimmune diabetes.
+*Number of grafts includes multiple organ grafts (for example, kidney and pancreas, or heart and lung).
+†Pancreas survival listed (53.4%) is when transplanted alone; 5‑year survival when transplanted with a kidney is 73.5%.
+** Includes autologous and allogeneic transplants.
+TH1‑dependent thrombocytopenic autoimmune attack of purpura β cells in the pancreas
+
+G.
+Goodpasture’s vii.
+Autoantibodies against syndrome the α3 chain of basement membrane collagen (type IV collagen)
+
+H.
+Mixed essential viii.
+These biologics possess extraordinary specificity, and though some have been used for decades, such as the hormone insulin in patients with type 1 diabetes, recent advances in cell biology and engineering have allowed for the introduction of a broad array of new biologics that allow for very precise manipulation of the immune system.
+Similarly, no protective effect was found in a large study that examined whether giving low-dose parenteral insulin could delay the onset of diabetes in people at high risk of developing the disease.
+An example is underglycosylated mucin, MUC-1, which is expressed by several tumors, including breast and pancreatic cancers.
+The sixth category consists of novel proteins that are generated when one or more introns are retained in the mRNA transcribed from a gene, which occurs in melanoma.
+Diabetes Prevention Trial: Type 1 Diabetes Study Group: Effects of insulin in relatives of patients with type 1 diabetes mellitus.
+N.
+Engl.
+J.
+Med.
+2002, 346:1685–1691.
+Here, antibodies against the protein glutamic acid decarboxylase (GAD) coupled to a green dye are shown to stain the β cells of pancreatic islets of Langerhans.
+GAD is an important antigen in type 1 diabetes, a disease in which the insulin-secreting β cells of the islets of Langerhans are destroyed by an immune attack on self tissues (see Chapter 15).
+Photograph courtesy of M.
+Solimena and P.
+De Camilli.
+acute desensitization An immunotherapeutic technique for rapidly inducing temporary tolerance to, for example, an essential drug such as insulin or penicillin in a person who is allergic to it.
+Also called rapid desensitization.
+When performed properly, can produce symptoms of mild to moderate anaphylaxis.
+type 1 diabetes mellitus Disease in which the β cells of the pancreatic islets of Langerhans are destroyed so that no insulin is produced.
+It is also known as insulin-dependent diabetes mellitus (IDDM), because the symptoms can be ameliorated by injections of insulin.

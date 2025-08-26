@@ -1,0 +1,456 @@
+Specify if: With onset during intoxication, With onset during withdrawal _._ (7i.i) Psychotic Disorder Due to Another Medical ConditionC (115)
+
+Specify whether: 293.81 (F06.2) With delusions 293.82 (F06.0) With hallucinations 293.39 (F06.1) 293.89 (F06.1) 293.89 (F06.1) 298.8 (F28) 298.9 (F29)
+
+Catatonic Disorder Due to Another Medical Condition (120)
+
+Note: Code first 781.99 (R29.818) other symptoms involving nervous and musculoskeletal systems.
+The following specifiers apply to Bipolar and Related Disorders where indicated: aSpecify: With anxious distress (specify current severity: mild, moderate, moderatesevere, severe); catatonia (use additional code 293.89 [F06.1]); With peripartum onset; With seasonal pattern 296.41 (1:31.11) 296.42 (F31.12) 296.43 (1:31.13) 296.44 (F31.2) 296.45 (F31.73) 296.46 (1:31.74) 296.40 (F31.9) 296.40 (F31.0) 296.45 (F31.73) 296.46 (1:31.74) 296.40 (F31.9) _._ (2.2) 296.51 (1:31.31) 296.52 (1:31.32) 296.53 (F31.4) 296.54 (F31.5) 296.55 (1:31.75) 296.56 (F31.76) 296.50 (F31.9) 296.7 (F31.9) 296.89 (F31.81)
+
+Specify current or most recent episode: Hypomanic, Depressed
+
+Specify course if full criteria for a mood episode are not currently met: In partial remission, In full remission
+
+Specify severity if full criteria for a mood episode are not currently met:
+
+Mild, Moderate, Severe 301.13 (F34.0) Cyclothymic Disorder (139)
+
+Specify if: With anxious distress _._ (7.4 Substance/ Medication-Induced Bipolar and Related Disorder (142)
+
+Note: See the criteria set and corresponding recording procedures for substance-speciﬂc codes and ICD-9—CM and ICD-lO-CM coding.
+Specify if: With onset during intoxication, With onset during withdrawal, 293.84 (F06.4) Anxiety Disorder Due to Another Medical Condition (230) 300.09 (F41.8) \ Other Specified Anxiety Disorder (233) 300.00 (F41.9) Unspecified Anxiety Disorder (233)
+
+The following specifier applies to Obsessive-Compulsive and Related Disorders where indicated: aSpecz'fy if: With good or fair insight, With poor insight, With absent insight/delusional beliefs 300.3 (F42) Obsessive-Compulsive Disordera (237)
+
+Specify if: Tic-related 300.7 (F4522) Body Dysmorphic Disordera (242)
+
+Specify if: With muscle dysmorphia 300.3 (F42) Hoarding Disordera (247)
+
+Specify if: With excessive acquisition 312.39 (F632) Trichotillomania (Hair-Pulling Disorder) (251) 698.4 (L98.1) Excoriation (Skin-Picking) Disorder (254)
+
+Note: See the criteria set and corresponding recording procedures for substance-specific codes and ICD—9—CM and ICD—lO-CM coding.
+Although tics can include almost any muscle group or vocalization, certain tic symptoms, such as eye blinking or throat clearing, are common across patient populations.
+Tics are generally experienced as involuntary but can be vol- untarily suppressed for varying lengths of time.
+Tics can be either simple or complex.
+Simple vocal tics include throat clearing, sniffing, and grunting often caused by contraction of the diaphragm or muscles of the oropharynx.
+Complex motor tics are of lon- ger duration (i.e., seconds) and often include a combination of simple tics such as simul- taneous head turning and shoulder shrugging.
+Tics wax and wane in severity and change in affected muscle groups and vocalizations over time.
+As children get older, they begin to report their tics being associated with a premonitory urge—va somatic sensation that precedes the tic—and a feeling of tension reduction follow- ing the expression of the tic.
+Tics associated with a premonitory urge may be experienced as not completely ”involuntary” in that the urge and the tic can be resisted.
+An individual may also feel the need to perform a tic in a specific way or repeat it until he or she achieves the feeling that the tic has been done ”just right.”
+
+The vulnerability toward developing co-occurring conditions changes as individuals pass through the age of risk for various co-occurring conditions.
+For example, prepubertal children with tic disorders are more likely to experience attention-deficit/hyperactivity disorder (ADHD), obsessive-compulsive disorder (OCD), and separation anxiety disorder than are teenagers and adults, who are more likely to experience the new onset of major depressive disorder, substance use disorder, or bipolar disorder.
+Tem peramental.
+Tics are worsened by anxiety, excitement, and exhaustion and are better during calm, focused activities.
+Individuals may have fewer tics when engaged in schoolwork or tasks at work than when relaxing at home after school or in the evening.
+Stressful/exciting events (e.g., taking a test, participating in exciting activities) often make tics worse.
+Environmental.
+Observing a gesture or sound in another person may result in an indi- vidual with a tic disorder making a similar gesture or sound, which may be incorrectly perceived by others as purposeful.
+This can be a particular problem when the individual is interacting with authority figures (e.g., teachers, supervisors, police).
+Genetic and physiological.
+Genetic and environmental factors inﬂuence tic symptom expression and severity.
+Important risk alleles for Tourette’s disorder and rare genetic variants in families with tic disorders have been identified.
+Obstetrical complications,
+
+Older paternal age, lower birth weight, and maternal smoking during pregnancy are as- sociated with worse tic severity.
+Dys- tonia is the simultaneous sustained contracture of both agonist and antagonist muscles, resulting in a distorted posture or movement of parts of the body.
+Dystonic postures are of- ten triggered by attempts at voluntary movements and are not seen during sleep.
+Some of the medications reported to evoke psychotic symptoms include anesthetics and analgesics, anticholinergic agents, anticonvulsants, antihistamines, antihypertensive and cardiovascular medications, antimicrobial medications, antiparkinsonian medica- tions, chemotherapeutic agents (e.g., cyclosporine, procarbazine), corticosteroids, gastro- intestinal medications, muscle relaxants, nonsteroidal anti-inﬂammatory medications, other over-the-counter medications (e.g., phenylephrine, pseudoephedrine), antidepres- sant medication, and disulfiram.
+Toxins reported to induce psychotic symptoms include anticholinesterase, organophosphate insecticides, sarin and other nerve gases, carbon monoxide, carbon dioxide, and volatile substances such as fuel or paint.
+Prevalence of substance/medication—induced psychotic disorder in the general popula- tion is unknown.
+Between 7% and 25% of individuals presenting with a first episode of psychosis in different settings are reported to have substance/medication-induced psy- chotic disorder.
+The initiation of the disorder may vary considerably with the substance.
+For example, smoking a high dose of cocaine may produce psychosis within minutes, whereas days or weeks of high-dose alcohol or sedative use may be required to produce psychosis.
+Coding note: Code first 781.99 (R29.818) other symptoms involving nervous and muscu- loskeletal systems, followed by 293.89 (F06.1) unspecified catatonia.
+298.8 (F28)
+
+This category applies to presentations in which symptoms characteristic of a schizophre- pairment in social, occupational, or other important areas of functioning predominate but do not meet the full criteria for any of the disorders in the schizophrenia spectrum and other psychotic disorders diagnostic class.
+The other specified schizophrenia spectrum and oth- er psychotic disorder category is used in situations in which the clinician chooses to com- municate the specific reason that the presentation does not meet the criteria for any specific schizophrenia spectrum and other psychotic disorder.
+Physical symptoms such as breast tenderness or swelling, joint or muscle pain, a sensation of “bloating,” or weight gain.
+Obviously, these two states overlap, but they also differ, with fear more often associated with surges of au- tonomic arousal necessary for fight or ﬂight, thoughts of immediate danger, and escape behaviors, and anxiety more often associated with muscle tension and vigilance in prep— aration for future danger and cautious or avoidant behaviors.
+In addition, the individual experiences physical symptoms, centrating or mind going blank; irritability; muscle tension; and sleep disturbance.
+Substance/ medication-induced anxiety disorder involves anxiety due to substance in- toxication or withdrawal or to a medication treatment.
+In anxiety disorder due to another medical condition, anxiety symptoms are the physiological consequence of another med- ical condition.
+Disorder-specific scales are available to better characterize the severity of each anxiety disorder and to capture change in severity over time.
+For ease of use, particularly for in- dividuals with more than one anxiety disorder, these scales have been developed to have the same format (but different focus) across the anxiety disorders, with ratings of behav- ioral symptoms, cognitive ideation symptoms, and physical symptoms relevant to each disorder.
+Diagnostic Criteria 309.21 (F93.0)
+
+A.
+Muscle tension.
+Sleep disturbance (difficulty falling or staying asleep, or restless, unsatisfying sleep).
+@WPWN.‘
+
+D.
+The anxiety, worry, or physical symptoms cause clinically significant distress or impair- ment in social, occupational, or other important areas of functioning.
+E.
+The anxiety and worry are accompanied by at least three of the following additional symptoms: restlessness or feeling keyed up or on edge, being easily fatigued, difficulty concentrating or mind going blank, irritability, muscle tension, and disturbed sleep, al— though only one additional symptom is required in children.
+Associated with muscle tension, there may be trembling, twitching, feeling shaky, and muscle aches or soreness.
+Many individuals with generalized anxiety disorder also expe- rience somatic symptoms (e.g., sweating, nausea, diarrhea) and an exaggerated startle re- sponse.
+The worrying takes time and energy; the associated symp- toms of muscle tension and feeling keyed up or on edge, tiredness, difficulty concentrat- ing, and disturbed sleep contribute to the impairment.
+Importantly the excessive worrying may impair the ability of individuals with generalized anxiety disorder to encourage con- fidence in their children.
+Generalized anxiety disorder is associated with significant disability and distress that is independent of comorbid disorders, and most non-instit'utionalized adults with the disorder are moderately to seriously disabled.
+Generalized anxiety disorder accounts for 110 mil- lion disability days per annum in the US.
+population.
+Anxiety disorder due to another medical condition.
+Muscle dysmorphia is a form of body dysmorphic disorder that is character— ized by the belief that one’s body build is too small or is insufficiently muscular.
+Hoarding disorder is characterized by persistent difficulty discarding or parting with possessions, regardless of their actual value, as a result of a strong perceived need to save the items and to distress associated with discarding them.
+Hoarding disorder differs from normal collecting.
+For example, symptoms of hoarding disorder result in the accumula- tion of a large number of possessions that congest and clutter active living areas to the ex- tent that their intended use is substantially compromised.
+The excessive acquisition form of hoarding disorder, which characterizes most but not all individuals with hoarding dis- order, consists of excessive collecting, buying, or stealing of items that are not needed or for which there is no available space.
+Trichotillomania (hair-pulling disorder) is characterized by recurrent pulling out of one's hair resulting in hair loss, and repeated attempts to decrease or stop hair pulling.
+Specify it:
+
+With muscle dysmorphia: The individual is preoccupied with the idea that his or her body build is too small or insufficiently muscular.
+This specifier is used even if the indi- vidual is preoccupied with other body areas, which is often the case.
+Specify it:
+
+Indicate degree of insight regarding body dysmorphic disorder beliefs (e.g., “I look ugly" or “I look deformed").
+With good or fair insight: The individual recognizes that the body dysmorphic disor- der beliefs are definitely or probably not true or that they may or may not be true.
+With poor insight: The individual thinks that the body dysmorphic disorder beliefs are probably true.
+With absent insight/delusionai beliefs: The individual is completely convinced that the body dysmorphic disorder beliefs are true.
+Muscle dysmorphia, a form of body dysmorphic disorder occurring almost exclusively in males, consists of preoccupation with the idea that one’s body is too small or insuffi- ciently lean or muscular.
+Individuals with this form of the disorder actually have a nor- mal-looking body or are even very muscular.
+Muscle dysmorphia occurs almost exclusively in males.
+Rates of suicidal ideation and suicide attempts are high in both adults and children/ado- lescents with body dysmorphic disorder.
+Infrequent med- ical consequences of trichotillomania include digit purpura, musculoskeletal injury (e.g., carpal tunnel syndrome; back, shoulder and neck pain), blepharitis, and dental damage (e.g., worn or broken teeth due to hair biting).
+Swallowing of hair (trichophagia) may lead to trichobezoars, with subsequent anemia, abdominal pain, hematemesis, nausea and vomiting, bowel obstruction, and even perforation.
+Normative hair removal/manipulation.
+While most of the physiological distur- bances associated with malnutrition are reversible with nutritional rehabilitation, some, including loss of bone mineral density, are often not completely reversible.
+Behaviors such as self—induced vomiting and misuse of laxatives, diuretics, and enemas may cause a num- ber of disturbances that lead to abnormal laboratory findings; however, some individuals with anorexia nervosa exhibit no laboratory abnormalities.
+When seriously underweight, many individuals with anorexia nervosa have depressive signs and symptoms such as depressed mood, social withdrawal, irritability, insomnia, and diminished interest in sex.
+Because these features are also observed in individuals without anorexia nervosa who are significantly undernourished, many of the depressive features may be secondary to the physiological sequelae of semi-starvation, although they may also be sufficiently severe to warrant an additional diagnosis of major depressive disorder.
+Obsessive-compulsive features, both related and unrelated to food, are often prominent.
+Most individuals with anorexia nervosa are preoccupied with thoughts of food.
+Some col- lect recipes or hoard food.
+Observations of behaviors associated with other forms of star- vation suggest that obsessions ancl compulsions related to food may be exacerbated by undemutrition.
+When individuals with anorexia nervosa exhibit obsessions and compul- sions that are not related to food, body shape, or weight, an additional diagnosis of obses- sive-compulsive disorder (OCD) may be warranted.
+Other features sometimes associated with anorexia nervosa include concerns about eating in public, feelings of ineffectiveness, a strong desire to control one’s environment, inflexible thinking, limited social spontaneity, and overly restrained emotional ex- pression.
+Compared with individuals with anorexia nervosa, restricting type, those with binge-eating/purging type have higher rates of impulsivity and are more likely to abuse alcohol and other drugs.
+A subgroup of individuals with anorexia nervosa show excessive levels of physical ac- tivity.
+Increases in physical activity often precede onset of the disorder, and over the course of the disorder increased activity accelerates weight loss.
+During treatment, exces- sive activity may be difficult to control, thereby jeopardizing weight recovery.
+Individuals with anorexia nervosa may misuse medications, such as by manipulating dosage, in order to achieve weight loss or avoid weight gain.
+Bone mass.
+Low bone mineral density, with specific areas of osteopenia or osteoporo- sis, is often seen.
+The risk of fracture is significantly elevated.
+Electroencephalography.
+Diffuse abnormalities, reﬂecting a metabolic encephalopa- thy, may result from significant ﬂuid and electrolyte disturbances.
+Resting energy expenditure.
+There is often a significant reduction in resting energy ex— penditure.
+Physical signs and symptoms.
+Many of the physical signs and symptoms of anorexia nervosa are attributable to starvation.
+Serious cardiac and skeletal myopathies have been reported among individuals following repeated use of syrup of ipecac to induce vom- iting.
+Individuals who chronically abuse laxatives may become dependent on their use to stimulate bowel movements.
+Gastrointestinal symptoms are commonly associated with bulimia nervosa, and rectal prolapse has also been reported among individuals with this disorder.
+Twelve-month prevalence of bulimia nervosa among young females is 1%—1.5%.
+Point prevalence is highest among young adults since the disorder peaks in older adolescence and young adulthood.
+Less is known about the point prevalence of bulimia nervosa in males, but bulimia nervosa is far less common in males than it is in females, with an ap- proximately 10:1 female-to-male ratio.
+Bulimia nervosa commonly begins in adolescence or young adulthood.
+Onset before pu- berty or after age 40 is uncommon.
+The binge eating frequently begins during or after an episode of dieting to lose weight.
+Experiencing multiple stressful life events also can pre- cipitate onset of bulimia nervosa.
+clinic samples.
+The course may be chronic or intermittent, with periods of remission alternating with recurrences of binge eating.
+Serious cardiac and skeletal myopathies have been reported among individuals following repeated use of syrup of ipecac to induce vomiting.
+Suicide risk is elevated in bulimia nervosa.
+Comprehensive evaluation of individuals with this disorder should include assessment of suicide-related ideation and behaviors as well as other risk factors for suicide, including a history of suicide attempts.
+Functional Consequences of Bulimia Nervosa
+
+Individuals with bulimia nervosa may exhibit a range of functional limitations associated with the disorder.
+A minority of individuals report severe role impairment, with the so— cial-life domain most likely to be adversely affected by bulimia nervosa.
+Anorexia nervosa, binge-eating/purging type.
+Individuals whose binge-eating behav- ior occurs only during episodes of anorexia nervosa are given the diagnosis anorexia ner- vosa, binge-eating/purging type, and should not be given the additional diagnosis of bulimia nervosa.
+For individuals with an initial diagnosis of anorexia nervosa who binge and purge but whose presentation no longer meets the full criteria for anorexia nervosa, binge-eating/purging type (e.g., when weight is normal), a diagnosis of bulimia ner- 3 months.
+Binge-eating disorder.
+Some individuals binge eat but do not engage in regular inap- propriate compensatory behaviors.
+In these cases, the diagnosis of binge-eating disorder should be considered.
+Kleine-Levin syndrome.
+Prominent among these comorbidities are breathing—related sleep disorders, disorders of the heart and lungs (e.g., congestive heart failure, chronic obstructive pulmonary disease), neurodegenerative disorders (e.g.,
+
+Alzheimer’s disease), and disorders of the musculoskeletal system (e.g., osteoarthritis).
+sleep (e.g., prolonged apneas or electrocardiographic arrhythmias during REM sleep; con- fusional arousals in patients with dementing illness; seizures in persons with complex partial seizures).
+There may be an increased incidence of stress- related psychophysiological symptoms (e.g., tension headache, muscle tension or pain, gastrointestinal symptoms).
+Functional Consequences of Insomnia Disorder
+
+Interpersonal, social, and occupational problems may develop as a result of insomnia or excessive concern with sleep, increased daytime irritability, and poor concentration.
+De- creased attention and concentration are common and may be related to higher rates of ac- cidents observed in insomnia.
+Persistent insomnia is also associated with long-term consequences, including increased risks of major depressive disorder, hypertension, and quality of life; and increased economic burden.
+Normal sleep variations.
+Normal sleep duration varies considerably across individuals.
+sleep duration.
+Short sleepers differ from individuals with insomnia disorder by the lack of difficulty falling or staying asleep and by the absence of characteristic daytime symptoms (e.g., fatigue, concentration problems, irritability).
+However, some short sleepers may desire or attempt to sleep for a longer period of time and, by prolonging time in bed, may create an insomnia-like sleep pattern.
+Clinical insomnia also should be distinguished from normal, age—related sleep changes.
+Insomnia must also be distinguished from sleep deprivation due to inadequate opportunity or circumstance for sleep resulting, for example, from an emer- gency or from professional or family obligations forcing the individual to stay awake.
+Situational/acute insomnia.
+Situational/acute insomnia is a condition lasting a few days to a few weeks, often associated with life events or with changes in sleep schedules.
+These fere with social, personal, and occupational functioning.
+When such symptoms are fre- quent enough and meet all other criteria except for the 3-month duration, a diagnosis of other specified insomnia disorder or unspecified insomnia disorder is made.
+Delayed sleep phase and shift work types of circadian rhythm sleep-wake disorder.
+Individuals with the delayed sleep phase type of circadian rhythm sleep-wake disorder re- port sleep-onset insomnia only when they try to sleep at socially normal times, but they do delayed and coincide with their endogenous circadian rhythm.
+Shift work type differs from insomnia disorder by the history of recent shift work.
+Restless legs syndrome.
+Restless legs syndrome often produces difficulties initiating and maintaining sleep.
+However, an urge to move the legs and any accompanying unpleas- ant leg sensations are features that differentiate this disorder from insomnia disorder.
+Breathing-related sleep disorders.
+Most individuals with a breathing—related sleep dis- order have a history of loud snoring, breathing pauses during sleep, and excessive daytime sleepiness.
+Nonetheless, as many as 50% of individuals with sleep apnea may also report insomnia symptoms, a feature that is more common among females and older adults.
+Narcolepsy.
+Narcolepsy may cause insomnia complaints but is distinguished from in- somnia disorder by the predominance of symptoms of excessive daytime sleepiness, cat- aplexy, sleep paralysis, and sleep—related hallucinations.
+Parasomnias.
+Parasomnias are characterized by a complaint of unusual behavior or events during sleep that may lead to intermittent awakenings and difficulty resuming sleep.
+However, it is these behavioral events, rather than the insomnia per se, that dominate the clinical picture.
+Substance/medication-induced sleep disorder, insomnia type.
+Substance/medication— induced sleep disorder, insomnia type, is distinguished from insomnia disorder by the fact that a substance (i.e., a drug of abuse, a medication, or exposure to a toxin) is judged to be etiologically related to the insomnia (see ”Substance/Medication-Induced Sleep Disor- der” later in this chapter).
+In individuals with Iong-standing disease, brief (seconds to minutes) episodes of sudden bilateral loss of muscle tone with maintained consciousness that are precipitated by laughter or joking.
+b.
+In children or in individuals within 6 months of onset, spontaneous grimaces or jaw-opening episodes with tongue thrusting or a global hypotonia, without any obviods emotional triggers.
+2.
+Hypocretin deficiency, as measured using cerebrospinal fluid (CSF) hypocretin-1 immunoreactivity values (less than or equal to one-third of values obtained in healthy subjects tested using the same assay, or less than or equal to 110 pg/mL).
+Muscles affected may include those of the neck, jaw, arms, legs, or whole body, resulting in head bobbing, jaw dropping, or complete falls.
+Individuals are awake and aware during cataplexy.
+To meet
+
+Criterion B1(a), cataplexy must be triggered by laughter or joking and must occur at least a few times per month when the condition is untreated or in the past.
+Cataplexy should not be confused with ”weakness” occurring in the context of athletic activities (physiological) or exclusively after unusual emotional triggers such as stress or anxiety (suggesting possible psychopathology).
+Episodes lasting hours or days, or those not triggered by emotions, are unlikely to be cataplexy, nor is rolling on the ﬂoor while laugh- ing hysterically.
+In children close to onset, genuine cataplexy can be atypical, affecting primarily the face, causing grimaces or jaw opening with tongue thrusting (”cataplectic faces”).
+Alter- natively, cataplexy may present as low-grade continuous hypotonia, yielding a wobbling walk.
+In these cases, Criterion Bl (b) can be met in children or in individuals within 6 months of a rapid onset.
+In these conditions, the hypoventilation may be a consequence of in- creased work of breathing and / or impairment of respiratory muscle function (i.e., ”can’t breathe") or reduced respiratory drive (i.e., ”won’t breathe").
+Neuromuscular disorders inﬂuence breathing through impairment of respiratory mo- tor innervation or respiratory muscle function.
+In adults, the idiopathic variety of sleep- related hypoventilation is very uncommon and is determined by excluding the presence of lung diseases, skeletal malformations, neuromuscular disorders, and other medical and neurological disorders or medications that affect ventilation.
+Body movements and vocalizations are not characteristic because of REM sleep—related loss of skeletal muscle tone, but such behaviors may occur under situations of emotional stress or sleep fragmentation and in posttraumatic stress disorder (PTSD).
+When talking or emoting occurs, it is typically a brief event terminating the nightmare.
+Individuals with frequent nightmares are at substantially greater risk for suicidal ide- ation and suicide attempts, even when gender and mental illness are taken into account.
+Prevalence of nightmares increases through childhood into adolescence.
+From 1.3% to 3.9% of parents report that their preschool children have nightmares ”often” or "always”.
+Prevalence increases from ages 10 to 13 for both males and females but continues to in- crease to ages 20—29 for females (while decreasing for males), when it can be twice as high for females as for males.
+Prevalence decreases steadily with age for both sexes, but the gen- der difference remains.
+Among adults, prevalence of nightmares at least monthly is 6%, whereas prevalence for frequent nightmares is 1%—2%.
+Estimates often combine idio- pathic and posttraumatic nightmares indiscriminately.
+The increased muscle activity variably affects different muscle groups, mandating more extensive electromyographic monitoring than is employed in conventional sleep stud- ies.
+For this reason, it is suggested that electromyographic monitoring include the submen- talis, bilateral extensor digitorum, and bilateral anterior tibialis muscle groups.
+Continuous video monitoring is mandatory.
+Other polysomnographic findings may include very fre- (NREM) sleep.
+This polysomnography observation, termed REM sleep without atonia, is pres- ent in virtually all cases of REM sleep behavior disorder but may also be an asymptomatic polysomnographic finding.
+Clinical dream—enacting behaviors coupled with the polysom- nographic finding of REM without atonia is necessary for the diagnosis of REM sleep behav- ior disorder.
+REM sleep without atonia without a clinical history of dream-enacting behaviors is simply an asymptomatic polysomnographic observation.
+It is not known whether isolated REM sleep without atonia is a precursor to REM sleep behavior disorder.
+dividuals.
+Embarrassment concerning the episodes can impair social relationships.
+Indi- viduals may avoid situations in which others might become aware of the disturbance, visiting friends overnight, or sleeping with bed partners.
+Social isolation or occupational difficulties can result.
+Uncommonly, REM sleep behavior disorder may result in serious injury to the victim or to the bed partner.
+Other parasomnias.
+Confusional arousals, sleepwalking, and sleep terrors can easily be confused with REM sleep behavior disorder.
+In general, these disorders occur in younger individuals.
+”I(notting” of the muscle (cramps), relief with a single postural shift, limitation to joints, soreness to pal- pation (myalgias), and other abnormalities on physical examination are not characteristic of RLS.
+Unlike RLS, nocturnal leg cramps do not typically present with the desire to move the limbs nor are there frequent limb movements.
+Marked tensing or tightening of the pelvic floor muscles during attempted vaginal penetration.
+B.
+The symptoms in Criterion A have persisted for a minimum duration of approximately 6 months.
+C.
+The symptoms in Criterion A cause clinically significant distress in the individual.
+D.
+The sexual dysfunction is not better explained by a nonsexual mental disorder or as a consequence of a severe relationship distress (e.g., partner violence) or other signifi- cant stressors and is not attributable to the effects of a substance/medication or an- other medical condition.
+Specify whether:
+
+Lifelong: The disturbance has been present since the individual became sexually active.
+Acquired: The disturbance began after a period of relatively normal sexual function.
+Specify current severity:
+
+Mild: Evidence of mild distress over the symptoms in Criterion A.
+Moderate: Evidence of moderate distress over the symptoms in Criterion A.
+Severe: Evidence of severe or extreme distress over the symptoms in Criterion A.
+Genito-pelvic pain/ penetration disorder refers to four commonly comorbid symptom di- mensions: 1) difficulty having intercourse, 2) genito-pelvic pain, 3) fear of pain or vaginal penetration, and 4) tension of the pelvic ﬂoor muscles (Criterion A).
+Because major diffi- culty in any one of these symptom dimensions is often sufficient to cause clinically sig- nificant distress, a diagnosis can be made on the basis of marked difficulty in only one symptom dimension.
+However, all four symptom dimensions should be assessed even if a diagnosis can be made on the basis of only one symptom dimension.
+ability to experience vaginal penetration in any situation (e.g., intercourse, gynecological ex- aminations, tampon insertion) to the ability to easily experience penetration in one situation and but not in another.
+Although the most common clinical situation is when a woman is un- able to experience intercourse or penetration with a partner, difficulties in undergoing re- quired gynecological examinations may also be present.
+Marked vulvovaginal or pelvic pain during vaginal intercourse or penetration attempts (Criterion A2) refers to pain occurring in differ- ent locations in the genito-pelvic area.
+Location of pain as well as intensity should be assessed.
+Typically, pain can be characterized as superficial (vulvovaginal or occurring during penetra- tion) or deep (pelvic; i.e., not felt until deeper penetration).
+Marked tensing or tightening of the pelvic ﬂoor muscles during attempted vaginal penetration (Criterion A4) can vary from reﬂexive-like spasm of the pelvic floor in response to at- tempted vaginal entry to ”normal/voluntary" muscle guarding in response to the antici- pated or the repeated experience of pain or to fear or anxiety.
+In the case of ”normal/ guarding” reactions, penetration may be possible under circumstances of relaxation.
+The characterization and assessment of pelvic ﬂoor dysfunction is often best undertaken by a specialist gynecologist or by a pelvic ﬂoor physical therapist.
+Genito-pelvic pain/ penetration disorder is frequently associated with other sexual dysfunc- tions, particularly reduced sexual desire and interest (female sexual interest/arousal disor- der).
+Sometimes desire and interest are preserved in sexual situations that are not painful or do not require penetration.
+Even when individuals with genito—pelvic pain/penetration dis- order report sexual interest/motivation, there is often behavioral avoidance of sexual situ- ations and opportunities.
+Avoidance of gynecological examinations despite medical recommendations is also frequent.
+The pattern of avoidance is similar to that seen in phobic disorders.
+It is common for women who have not succeeded in having sexual intercourse to come for treatment only when they wish to conceive.
+Many women with genito-pelvic pain/ ten report that the symptoms significantly diminish their feelings of femininity.
+In addition to the subtype “lifelong/acquired,” five factors should be considered dur- ing assessment and diagnosis of genito-pelvic pain/penetration disorder because they may be relevant to etiology and/ or treatment: 1) partner factors (e.g., partner’s sexual problems, partner’s health status); 2) relationship factors (e.g., poor communication, dis- crepancies in desire for sexual activity); 3) individual vulnerability factors (e.g., poor body image, history of sexual or emotional abuse), psychiatric comorbidity (e.g., depression, anxiety), or stressors (e.g., job loss, bereavement); 4) cultural/religious factors (e.g., inhi- bitions related to prohibitions against sexual activity; attitudes toward sexuality); and 5) medical factors relevant to prognosis, course, or treatment.
+Each of these factors may contribute differently to the presenting symptoms of different women with this disorder.
+There are no valid physiological measures of any of the component symptom dimen- sions of genito-pelvic pain/penetration disorder.
+Validated psychometric inventories may be used to formally assess the pain and anxiety components related to genito-pelvic pain/ penetration disorder.
+The prevalence of genito-pelvic pain/ penetration disorder is unknown.
+However, approx- imately 15% of women in North America report recurrent pain during intercourse.
+Muscle twitching.
+9.
+Rambling flow of thought and speech.
+10.
+Symptoms that generally appear at levels of more than 1 g / day include muscle twitching, rambling flow of thought and speech, tachycardia or car- diac arrhythmia, periods of inexhaustibility, and psychomotor agitation.
+Caffeine intoxi- cation may not occur despite high caffeine intake because of the development of tolerance.
+The signs or symptoms must cause clinically significant distress or impairment in social, occupational, or other important areas of functioning (Criterion C).
+The signs or symp- toms must not be attributable to another medical condition and are not better explained by another mental disorder (e.g., an anxiety disorder) or intoxication with another substance (Criterion D).
+Flu— like symptoms (nausea vomiting, or muscle pain/stiffness).
+C.
+The signs or symptoms' In Criterion B cause clinically significant distress or impairment in social, occupational, or other important areas of functioning.
+D.
+The signs or symptoms are not associated with the physiological effects of another medical condition (e.g., migraine, viral illness) and are not better explained by another mental disorder, including intoxication or withdrawal from another substance.
+The essential feature of caffeine withdrawal is the presence of a characteristic withdrawal syndrome that develops after the abrupt cessation of (or substantial reduction in) pro- longed daily caffeine ingestion (Criterion B).
+The caffeine withdrawal syndrome is indi- cated by three or more of the following (Criterion B): headache; marked fatigue or drowsiness; dysphoric mood, depressed mood, or irritability; difficulty concentrating; and ﬂu-like symptoms (nausea, vomiting, or muscle pain/stiffness).
+The withdrawal syn- drome causes clinical significant distress or impairment in social, occupational, or other important areas of functioning (Criterion C).
+The symptoms must not be associated with the physiological effects of another medical condition and are not better explained by an- other mental disorder (Criterion D).
+Headache is the hallmark feature of caffeine withdrawal and may be diffuse, gradual in development, throbbing, severe, and sensitive to movement.
+However, other symptoms of caffeine withdrawal can occur in the absence of headache.
+Caffeine is the most widely used behaviorally active drug in the world and is present in many different types of bev- erages (e.g., coffee, tea, maté, soft drinks, energy drinks), foods, energy aids, medications, and dietary supplements.
+Because caffeine ingestion is often integrated into social customs and daily rituals (e.g., coffee break, tea time), some caffeine consumers may be unaware of their physical dependence on caffeine.
+Thus, caffeine withdrawal symptoms could be un- expected and misattributed to other causes (e.g., the ﬂu, migraine).
+Furthermore, caffeine withdrawal symptoms may occur when individuals are required to abstain from foods and beverages prior to medical procedures or when a usual caffeine dose is missed be- cause of a change in routine (e.g., during travel, weekends).
+The probability and severity of caffeine withdrawal generally increase as a function of usual daily caffeine dose.
+However, there is large variability among individuals and within individuals across different episodes in the incidence, severity, and time course of withdrawal symptoms.
+Caffeine withdrawal symptoms may occur after abrupt cessation of relatively low chronic daily doses of caffeine (i.e., 100 mg).
+Caffeine abstinence has been shown to be associated with impaired behavioral and cogni- tive performance (e.g., sustained attention).
+Electroencephalographic studies have shown that caffeine withdrawal symptoms are significantly associated with increases in theta power and decreases in beta-2 power.
+Decreased motivation to work and decreased socia- bility have also been reported during caffeine withdrawal.
+Increased analgesic use during caffeine withdrawal has been documented.
+More than 85% of adults and children in the United States regularly consume caffeine, with adult caffeine consumers ingesting about 280 mg/day on average.
+Muscle rigidity.
+Seizures or coma.
+Hyperacusis.
+D.
+The signs or symptoms are not attributable to another medical condition and are not better explained by another mental disorder, including intoxication with another substance.
+Coding note: The |CD-9-CM code is 292.89.
+The |CD-10-CM code depends on whether there is a comorbid phencyclidine use disorder.
+If a mild phencyclidine use disorder is co- morbid, the |CD-10-CM code is F16.129, and if a moderate or severe phencyclidine use disorder is comorbid, the |CD-10-CM code is F16.229.
+If there is no comorbid phencycli- dine use disorder, then the |CD-10-CM code is F16.929.
+@NQWP?’
+
+Note: In addition to the section ”Functional Consequences of Phencyclidine Intoxication,” see the corresponding section in phencyclidine use disorder.
+Phencyclidine intoxication reﬂects the clinically significant behavioral changes that occur shortly after ingestion of this substance (or a pharmacologically similar substance).
+The most common clinical presentations of phencyclidine intoxication include disorientation, confusion without hallucinations, hallucinations or delusions, a catatonic-like syndrome, and coma of varying severity.
+The intoxication typically lasts for several hours but, de- pending on the type of clinical presentation and whether other drugs besides phencycli- dine were consumed, may last for several days or longer.
+Use of phencyclidine or related substances may be taken as an estimate of the prevalence of intoxication.
+Approximately 2.5% of the population reports having ever used phency- clidine.
+Among high school students, 2.3% of 12th graders report ever using phencycli- dine, with 57% having used in the past 12 months.
+This represents an increase from prior to 2011.
+Generalized muscle weakness.
+11.
+Blurred vision or diplopia.
+12.
+Stupor or coma.
+13.
+Euphoria.
+D.
+The signs or symptoms are not attributable to another medical condition and are not bet- ter explained by another mental disorder, including intoxication with another substance.
+Coding note: The |CD-9-CM code is 292.89.
+The |CD-10-CM code depends on whether there is a comorbid inhalant use disorder.
+It a mild inhalant use disorder is comorbid, the |CD-10-CM code is F18.129, and if a moderate or severe inhalant use disorder is comor- bid, the |CD-10—CM code is F18.229.
+If there is no comorbid inhalant use disorder, then the ICD-10-CM code is F18.929.
+Note: For information on Development and Course, Risk and Prognostic Factors, Culture-
+
+Related Diagnostic Issues, and Diagnostic Markers, see the corresponding sections in in- halant use disorder.
+Inhalant intoxication is an inhalant-related, clinically significant mental disorder that de- velops during, or immediately after, intended or unintended inhalation of a volatile hy- drocarbon substance.
+Volatile hydrocarbons are toxic gases from glues, fuels, paints, and other volatile compounds.
+When it is possible to do so, the particular substance involved should be named (e.g., toluene intoxication).
+Muscle aches.
+Lacrimation or rhinorrhea.
+Pupillary dilation, piloerection, or sweating.
+91:59)!"
+
+Diarrhea.
+Yawning.
+Fever.
+Insomnia.
+509.“?
+C.
+The signs or symptoms in Criterion B cause clinically significant distress or impairment in social, occupational, or other important areas of functioning.
+D.
+The signs or symptoms are not attributable to another medical condition and are not better explained by another mental disorder, including intoxication or withdrawal from another substance.
+Coding note: The lCD-9-CM code is 292.0.
+The |CD-10-CM code for opioid withdrawal is
+
+F11.23.
+Note that the |CD-10-CM code indicates the comorbid presence of a moderate or severe opioid use disorder, reflecting the fact that opioid withdrawal can only occur in the presence of a moderate or severe opioid use disorder.
+It is not permissible to code a co- morbid mild opioid use disorder with opioid withdrawal.
+The essential feature of opioid withdrawal is the presence of a characteristic withdrawal syndrome that develops after the cessation of (or reduction in) opioid use that has been heavy and prolonged (Criterion A1).
+The withdrawal syndrome can also be precipitated by administration of an opioid antagonist (e.g., naloxone or naltrexone) after a period of opioid use (Criterion A2).
+This may also occur after administration of an opioid partial ag- onist such as buprenorphine to a person Currently using a full opioid agonist.
+Opioid withdrawal is characterized by a pattern of signs and symptoms that are oppo- site to the acute agonist effects.
+The first of these are subjective and consist of complaints of anxiety, restlessness, and an "achy feeling” that is often located in the back and legs, along with irritability and increased sensitivity to pain.
+Three or more of the following must be present to make a diagnosis of opioid withdrawal: dysphoric mood; nausea or vomiting; muscle aches; lacrimation or rhinorrhea; pupillary dilation, piloerection, or increased sweating; diarrhea; yawning; fever; and insomnia (Criterion B).
+Piloerection and fever are associated with more severe withdrawal and are not often seen in routine clinical practice because individuals with opioid use disorder usually obtain substances before with- drawal becomes that far advanced.
+These symptoms of opioid withdrawal must cause clinically significant distress or impairment in social, occupational, or other important ar- eas of functioning (Criterion C).
+The symptoms must not be attributable to another med- ical condition and are not better explained by another mental disorder (Criterion D).
+Meeting diagnostic criteria for opioid withdrawal alone is not sufficient for a diagnosis of opioid use disorder, but concurrent symptoms of craving and drug-seeking behavior are suggestive of comorbid opioid use disorder.
+ICD—10-CM codes only allow a diagnosis of opioid withdrawal in the presence of comorbid moderate to severe opioid use disorder.
+The speed and severity of withdrawal associated with opioids depend on the half-life of the opioid used.
+Most individuals who are physiologically dependent on short-acting drugs such as heroin begin to have withdrawal symptoms within 6—12 hours after the last dose.
+Symptoms may take 2—4 days to emerge in the case of longer-acting drugs such as metha- done, LAAM (L—alpha-acetylmethadol), or buprenorphine.
+Acute withdrawal symptoms for a short—acting opioid such as heroin usually peak within 1—3 days and gradually subside over a period of 5—7 days.
+Less acute withdrawal symptoms can last for weeks to months.
+These more chronic symptoms include anxiety, dysphoria, anhedonia, and insomnia.
+Males with opioid withdrawal may experience piloerection, sweating, and spontaneous ejaculations while awake.
+Opioid withdrawal is distinct from opioid use disorder and does not necessarily occur in the presence of the drug—seeking behavior associated with opioid use disorder.
+Opioid withdrawal may occur in any individual after cessation of re- peated use of an opioid, whether in the setting of medical management of pain, during opioid agonist therapy for opioid use disorder, in the context of private recreational use, or following attempts to self—treat symptoms of mental disorders with opioids.
+Among individuals from various clinical settings, opioid withdrawal occurred in 60% of individuals who had used heroin at least once in the prior 12 months.
+Opioid withdrawal is typical in the course of an opioid use disorder.
+It can be part of an es- calating pattern in which an opioid is used to reduce withdrawal symptoms, in turn lead- ing to more withdrawal at a later time.
+For persons with an established opioid use disorder, withdrawal and attempts to relieve withdrawal are typical.
+Other withdrawal disorders.
+The anxiety and restlessness associated with opioid with- drawal resemble symptoms seen in sedative-hypnotic withdrawal.
+However, opioid with- drawal is also accompanied by rhinorrhea, lacrimation, and pupillary dilation, which are not seen in sedative-type withdrawal.
+Other substance intoxication.
+Dilated pupils are also seen in hallucinogen intoxication and stimulant intoxication.
+However, other signs or symptoms of opioid withdrawal, such as nausea, vomiting, diarrhea, abdominal cramps, rhinorrhea, and lacrimation, are not present.
+Other opioid-induced disorders.
+Opioid withdrawal is distinguished from the other opioid-induced disorders (e.g., opioid-induced depressive disorder, with onset during withdrawal) because the symptoms in these latter disorders are in excess of those usually associated with opioid withdrawal and meet full criteria for the relevant disorder.
+The following opioid-induced disorders are described in other chapters of the manual with disorders with which they share phenomenology (see the substance/ medication-induced mental disorders in these chapters): opioid-induced depressive disorder (”Depressive Dis- functions”).
+Features of motor neuron disease may be present in some cases (e.g., muscle atrophy, weakness).
+A subset of individuals develop visual hallucinations.
+Individuals with neuroleptic malignant syndrome may have leukocytosis, metabolic acidosis, hypoxia, decreased serum iron concentrations, and elevations in se- rum muscle enzymes and catecholamines.
+333.72 (624.02) Medication-Induced Acute Dystonia
+
+Abnormal and prolonged contraction of the muscles of the eyes (oculogyric crisis), head, neck (torticollis or retrocollis), limbs, or trunk developing within a few days of starting or raising the dosage of a medication (such as a neuroleptic) or after reducing the dosage of a medication used to treat extrapyramidal symptoms.
+333.85 (624.01) Tardive Dyskinesia the tongue, lower face and jaw, and extremities (but sometimes involving the pharyngeal, diaphragmatic, or trunk muscles) developing in association with the use of a neuroleptic medication for at least a few months.
+Symptoms may develop after a shorter period of medication use in older persons.
+Functional Consequences of Suicidal Behavior Disorder
+
+Medical conditions (e.g., lacerations or skeletal trauma, cardiopulmonary instability, in- halation of vomit and suffocation, hepatic failure consequent to use of paracetamol) can occur as a consequence of suicidal behavior.
+Suicidal behavior is seen in the context of a variety of mental disorders, most commonly bipo— lar disorder, major depressive disorder, schizophrenia, schizoaffective disorder, anxiety dis- orders (in particular, panic disorders associated with catastrophic content and PTSD ﬂashbacks), substance use disorders (especially alcohol use disorders), borderline personality disorder, antisocial personality disorder, eating disorders, and adjustment disorders.
+It is rarely manifested by individuals with no discernible pathology, unless it is undertaken be- cause of a painful medical condition with the intention of drawing attention to martyrdom for political or religious reasons, or in partners in a suicide pact, both of which are excluded from this diagnosis, or when thiId-party informants wish to conceal the nature of the behavior.
+A.
+A ”muscle dysmorphia” specifier for body dysmorphic disorder is added to re- flect a growing literature on the diagnostic validity and clinical utility of making this 812 Highlights of Changes From DSM-IV to DSM-5 distinction in individuals with body dysmorphic disorder.
+cataplexy Episodes of sudden bilateral loss of muscle tone resulting in the individual collapsing, often occurring in association with intense emotions such as laughter, an— ger, fear, or surprise.
+circadian rhythms Cyclical variations in physiological and biochemical function, level of sleep-wake activity, and emotional state.
+Circadian rhythms have a cycle of about 24 hours, ultradian rhythms have a cycle that is shorter than 1 day, and infmdian rhythms have a cycle that may last weeks or months.
+ences, including DEPERSONALIZATION, DEREALIZATION, and DISSOCIATION; mixed sleep- wake state experiences; and thought-control experiences.
+Cognitive and perceptual dysregulation is a facet of the broad personality trait domain PSYCHOTICISM.
+coma State of complete loss of consciousness.
+Glossary of Technical Terms 819 compulsion Repetitive behaviors (e.g., hand washing, ordering, checking) or mental acts (e.g., praying, counting, repeating words silently) that the individual feels driven to perform in response to an obsession, or according to rules that must be applied rig- idly.
+Such disorders include cleft palate, muscle
+
+Glossary of Technical Terms 821 disorders, cranial nerve disorders, and cerebral palsy affecting bulbar structures (i.e., lower and upper motor neuron disorders).
+dyskinesia Distortion of voluntary movements with involuntary muscle activity.
+of depression, discontent, and in some cases indifference to the world around them.
+dyssomnias Primary disorders of sleep or wakefulness characterized by INSOMNIA or
+
+HYPERSOMNIA as the major presenting symptom.
+Dyssomnias are disorders of the amount, quality, or timing of sleep.
+Compare with PARASOMNIAS.
+dysthymia Presence, while depressed, of two or more of the following: 1) poor appetite or overeating, 2) insomnia or hypersomnia, 3) low energy or fatigue, 4) low self—esteem, 5) poor concentration or difficulty making decisions, or 6) feelings of hopelessness.
+dystonia Disordered tonicity of muscles.
+fatigue A state (also called exhaustion, tiredness, lethargy, languidness, languor, lassi- tude, and listlessness) usually associated with a weakening or depletion of one’s phys- ical and / or mental resources, ranging from a general state of lethargy to a specific, work-induced burning sensation within one’s muscles.
+Physical fatigue leads to an in- ability to continue functioning at one’s normal level of activity.
+Although widespread in everyday life, this state usually becomes particularly noticeable during heavy exer- cise.
+Mental fatigue, by contrast, most often manifests as SOMNOLENCE (sleepiness).
+PSG monitors many body functions, including brain (electroencephalography), eye movements (electro-oculog- raphy), muscle activity or skeletal muscle activation (electromyography), and heart rhythm (electrocardiography).
+posturing Spontaneous and active maintenance of a posture against gravity (as seen in
+
+CATATONIA).
+Somatic symptoms accompanying susto may include muscle aches and pains, cold in the extremities, pallor, headache, stomachache, and diarrhea.
+Precipitating events are diverse, and include natural phenomena, animals, interpersonal situations, and super- natural agents, among others.

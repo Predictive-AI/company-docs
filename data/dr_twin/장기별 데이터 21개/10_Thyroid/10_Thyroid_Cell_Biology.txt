@@ -1,0 +1,75 @@
+These signal molecules include steroid hormones, thyroid hormones, retinoids, and vitamin D.
+Although they differ greatly from one another in both
+
+Figure 15–62 The activation of the NFκb pathway by TNFα.
+Both TNFα and its receptors are trimers.
+The thyroid hormones, which are made from the amino acid tyrosine, act to increase the metabolic rate of many cell types, while the retinoids, such as retinoic acid, are made from vitamin A and have important roles as local mediators in vertebrate development.
+Some of the receptors, such as those for cortisol, are located primarily in the cytosol and enter the nucleus only after ligand binding; others, such as the thyroid and retinoid receptors, are bound to DNA in the nucleus even in the absence of ligand.
+In either case, the inactive receptors are usually bound to inhibitory protein complexes.
+Ligand binding alters the conformation of the receptor protein, causing the inhibitory complex to dissociate, while also causing the receptor to bind coactivator proteins that stimulate gene transcription (Figure 15–65).
+In other cases, however, ligand binding to a nuclear receptor inhibits transcription: some thyroid hormone receptors, for example, act as transcriptional activators in the absence of their hormone and become transcriptional repressors when hormone binds.
+Thus far, we have focused on the control of gene expression by extracellular signal molecules produced by other cells.
+Some small, hydrophobic signal molecules, including steroid and thyroid hormones, diffuse across the plasma membrane of the target cell and activate intracellular receptor proteins that directly regulate the transcription of specific genes.
+In many cell types, gene expression is governed by circadian clocks, in which delayed negative feedback produces 24-hour oscillations in the activities of transcription regulators, anticipating the cell's changing needs during the day and night.
+In plants, as in animals, cells are in constant communication with one another.
+Plant cells communicate to coordinate their activities in response to the changing conditions of light, dark, and temperature, which guide the plant’s cycle of growth, flowering, and fruiting.
+Plant cells also communicate to coordinate activities in their roots, stems, and leaves.
+In this final section, we consider how plant cells signal to one another and how they respond to light.
+Less is known about the receptors and intracellular signaling mechanisms involved in cell communication in plants than is known in animals, and we will concentrate mainly on how the receptors and intracellular signaling mechanisms differ from those used by animals.
+Other extracellular signal molecules that stimulate apoptosis are especially important during vertebrate development: a surge of thyroid hormone in the bloodstream, for example, signals cells in the tadpole tail to undergo apoptosis at metamorphosis.
+In mice, locally produced signal proteins stimulate cells between developing fingers and toes to kill themselves (see Figure 18–2).
+Here, however, we focus on extracellular signal molecules that inhibit apoptosis, which are collectively called survival factors.
+Most animal cells require continuous signaling from other cells to avoid apoptosis.
+This surprising arrangement apparently helps ensure that cells survive only when and where they are needed.
+Nerve cells, for example, are produced in excess in the developing nervous system and then compete for limited amounts of survival factors that are secreted by the target cells that they normally connect to (see Figure 21–81).
+Nerve cells that receive enough survival signals live, while the others die.
+Gambhir.) respiratorycancers of system epithelia: carcinomas breast blood: myelomas, leukemias, and lymphomas bones, connective tissue, new cases muscles, and vasculature
+
+KEY: deaths/year endocrine system, thyroid
+
+Even when a cancer has metastasized, we can usually trace its origins to a single primary tumor, arising in a specific organ.
+The primary tumor is thought to derive by cell division from a single cell that initially experienced some heritable change.
+Subsequently, additional changes accumulate in some of the descendants of this cell, allowing them to outgrow, out-divide, and often outlive their neighbors.
+This dramatic transformation is triggered by thyroid hormone, produced in the thyroid gland.
+If the gland is removed or if thyroid hormone action is blocked, metamorphosis does not occur, although growth continues, producing a giant tadpole.
+Conversely, a dose of thyroid hormone given to a tadpole by an experimenter can trigger metamorphosis prematurely.
+The thyroid hormone is distributed through the vascular system and induces changes throughout the animal by binding to intracellular nuclear hormone receptors, which regulate hundreds of genes.
+This does not mean, however, that target tissues all respond in the same way to the hormone: organs differ not only in their levels of thyroid hormone receptors and levels of extracellular proteins that locally regulate the amount of active hormone, but also in the sets of genes that respond.
+Thyroid hormone induces muscle in the limbs to grow and muscle in the tail to die.
+A surge of thyroid hormone triggers metamorphosis, but how is the timing of the surge controlled?
+One mechanism depends on coupling hormone synthesis to the size of the thyroid gland, which reflects the size of the tadpole.
+Only when the gland attains a certain size does it produce enough thyroid hormone to initiate metamorphosis.
+However, environmental cues other than nutrition also play a part: conditions such as temperature and light are sensed by the nervous system, which regulates the secretion of another tier of hormones (neurohormones) that stimulate the secretion of thyroid hormone.
+Thus, tadpole-intrinsic factors such as size combine with environmental factors to determine when metamorphosis begins.
+environmental cues Determine the time of Flowering
+
+Another striking example of environmentally controlled developmental timing is the flowering of plants.
+Flowering involves a transformation of the behavior of the cells at the growing apex of the plant shoot—the apical meristem.
+During ordinary vegetative growth, these cells behave as stem cells, generating a steady succession of new leaves and new segments of stalk.
+Global coordination of developmental timing is achieved by hormones: as a tadpole grows, for example, thyroid hormone levels surge and trigger its metamorphosis into a frog.
+Environmental control of developmental timing is especially striking in plants and reveals the presence of molecular timers that act over the long term.
+In vernalization, for example, prolonged cold induces changes in chromatin that chart the passage through winter so as to allow flowering only in the spring.
+Slow, progressive changes in chromatin structure are likely to be important timers in the long-term programming of development in animals too.
+The specialization of cells into distinct types at specific times is important, but it is only one aspect of animal development.
+Equally important are the movements and deformations that cells go through to assemble into tissues and organs with specific shapes and sizes.
+Like developmental timing, this process of morphogenesis (“form generation”) is less well understood than the processes of differential gene expression and inductive signaling that lead to cell-type specialization.
+The cell movements can be readily described, but the underlying molecular mechanisms that coordinate the movements are much harder to decipher.
+In Chapter 19, we saw how cells cohere to form epithelial sheets or surround themselves with extracellular matrix to create connective tissues.
+We also discussed how the basic features of tissues, such as the polarity of epithelia, arise from the properties of individual cells.
+retinoic acid insulin, thyroid hormone
+
+Figure 22–44 Factors that have been observed to enhance reprogramming efficiency.
+emphasized here are those factors that can alter chromatin states, with those in the top three rows having the most direct effects.
+an up arrow indicates that reprogramming is increased when the activity of the indicated factor is increased; a down arrow indicates that reprogramming is increased when the activity of the indicated factor is decreased.
+thus, for example, increased activity of histone acetyl transferases and increased activity of histone deacetylases have opposite effects, as expected from their biochemical activities (see p.
+196).
+Figure 22–45 Production of differentiated cells from eS or iPS cells in culture.
+these cells can be cultured indefinitely as pluripotent cells when attached as a monolayer to a dish.
+alternatively they can be detached and allowed to form aggregates called embryoid bodies, which causes the cells to begin to specialize.
+Cells from embryoid bodies, cultured in media with different factors added, can then be driven to differentiate in various ways.
+(based on e.
+Fuchs and J.a.
+Segre, Cell 100:143–155, 2000.
+Usually part of a gland, such as the thyroid or pituitary gland.
+(Figure 12–8) nuclear receptor superfamily   Intracellular receptors for hydrophobic signal molecules such as steroid and thyroid hormones and retinoic acid.
+The receptor-ligand complex acts as a transcription factor in the nucleus.

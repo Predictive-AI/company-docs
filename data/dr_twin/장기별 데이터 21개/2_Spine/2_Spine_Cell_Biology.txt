@@ -1,0 +1,1690 @@
+A little further away, where the temperature is lower, various invertebrate animals live by feeding on these microorganisms.
+most remarkable are these giant (2 meter) tube worms, Riftia pachyptila, which, rather than feed on the lithotrophic cells, live in symbiosis with them: specialized organs in the worms harbor huge numbers of symbiotic sulfur-oxidizing bacteria.
+These bacteria harness geochemical energy and supply nourishment to their hosts, which have no mouth, gut, or anus.
+The tube worms are thought to have evolved from more conventional animals, and to have become secondarily adapted to life at hydrothermal vents.
+This small, rod-shaped bacterial cell normally lives in the gut of humans and other vertebrates, but it can be grown easily in a simple nutrient broth in a culture bottle.
+It adapts to variable chemical conditions and reproduces rapidly, and it can evolve by mutation and selection at a remarkable speed.
+As with other bacteria, different strains of E.
+coli, though classified as members of a single species, differ genetically to a much greater degree than do different varieties of a sexually reproducing organism such as a plant or animal.
+One E.
+coli strain may possess many hundreds of genes that are absent from another, and the two strains could have as little as 50% of their genes in common.
+The standard laboratory strain
+
+E.
+coli K-12 has a genome of approximately 4.6 million nucleotide pairs, contained in a single circular molecule of DNA that codes for about 4300 different kinds of proteins (Figure 1–24).
+In molecular terms, we know more about E.
+coli than about any other living organism.
+Most of our understanding of the fundamental mechanisms of life— for example, how cells replicate their DNA, or how they decode the instructions represented in the DNA to direct the synthesis of specific proteins—initially came from studies of E.
+coli.
+The basic genetic mechanisms have turned out to be highly conserved throughout evolution: these mechanisms are essentially the same in our own cells as in E.
+coli.
+Thus, while bacteria and archaea are separated by perhaps 3.5 billion years of evolution, vertebrates and insects are separated by about 700 million years, fish and mammals by about 450 million years, and the different species of flowering plants by only about 150 million years.
+Because of the close evolutionary relationship between all flowering plants, we can, once again, get insight into the cell and molecular biology of this whole class of organisms by focusing on just one or a few species for detailed analysis.
+studies in Drosophila Provide a key to vertebrate development
+
+The fruit fly Drosophila melanogaster (Figure 1–40) has been used as a model genetic organism for longer than any other; in fact, the foundations of classical genetics were built to a large extent on studies of this insect.
+Once these Drosophila genes were sequenced, the genomes of vertebrates could be scanned for homologs.
+These were found, and their functions in vertebrates were then tested by analyzing mice in which the genes had been mutated.
+The results, as we see later in the book, reveal an astonishing degree of similarity in the molecular mechanisms that govern insect and vertebrate development (discussed in Chapter 21).
+The majority of all named species of living organisms are insects.
+Even if Drosophila had nothing in common with vertebrates, but only with insects, it would still be an important model organism.
+But if understanding the molecular genetics of vertebrates is the goal, why not simply tackle the problem head-on?
+Why sidle up to it obliquely, through studies in Drosophila?
+Drosophila requires only 9 days to progress from a fertilized egg to an adult; it is vastly easier and cheaper to breed than any vertebrate, and its genome is much smaller—about 200 million nucleotide pairs, compared with 3200 million for a human.
+This genome codes for about 15,000 proteins, and mutants can now be obtained for essentially any gene.
+But there is also another, deeper reason why genetic mechanisms that are hard to discover in a vertebrate are often readily revealed in the fly.
+This relates, as we now explain, to the frequency of gene duplication, which is substantially greater in vertebrate genomes than in the fly genome and has probably been crucial in making vertebrates the complex and subtle creatures that they are.
+The vertebrate Genome Is a Product of Repeated duplications
+
+Almost every gene in the vertebrate genome has paralogs—other genes in the same genome that are unmistakably related and must have arisen by gene duplication.
+In many cases, a whole cluster of genes is closely related to similar clusters present elsewhere in the genome, suggesting that genes have been duplicated in linked groups rather than as isolated individuals.
+According to one hypothesis, at an early stage in the evolution of the vertebrates, the entire genome underwent duplication twice in succession, giving rise to four copies of every gene.
+The precise course of vertebrate genome evolution remains uncertain, because many further evolutionary changes have occurred since these ancient events.
+Figure 1–40 Drosophila melanogaster.
+molecular genetic studies on this fly have provided the main key to understanding how all animals develop from a fertilized egg into an adult.
+(From e.B.
+lewis, Science 221:cover, 1983.
+With permission from AAAs.)
+
+Figure 1–41 Giant chromosomes from salivary gland cells of Drosophila.
+Because many rounds of dnA replication have occurred without an intervening cell division, each of the chromosomes in these unusual cells contains over 1000 identical dnA molecules, all aligned in register.
+This makes them easy to see in the light microscope, where they display a characteristic and reproducible banding pattern.
+specific bands can be identified as the locations of specific genes: a mutant fly with a region of the banding pattern missing shows a phenotype reflecting loss of the genes in that region.
+With permission from elsevier.)
+
+Genes that were once identical have diverged; many of the gene copies have been lost through disruptive mutations; some have undergone further rounds of local duplication; and the genome, in each branch of the vertebrate family tree, has suffered repeated rearrangements, breaking up most of the original gene orderings.
+Comparison of the gene order in two related organisms, such as the human and the mouse, reveals that—on the time scale of vertebrate evolution—chromosomes frequently fuse and fragment to move large blocks of DNA sequence around.
+Indeed, it is possible, as discussed in Chapter 4, that the present state of affairs is the result of many separate duplications of fragments of the genome, rather than duplications of the genome as a whole.
+The Frog and the Zebrafish Provide Accessible models for vertebrate development
+
+Frogs have long been used to study the early steps of embryonic development in vertebrates, because their eggs are big, easy to manipulate, and fertilized outside of the animal, so that the subsequent development of the early embryo is easily followed (Figure 1–43).
+Xenopus laevis, in particular, continues to be an important model organism, even though it is poorly suited for genetic analysis (Movie 1.6 and see Movie 21.1).
+The zebrafish Danio rerio has similar advantages, but without this drawback.
+Its genome is compact—only half as big as that of a mouse or a human—and it has a generation time of only about three months.
+Many mutants are known, and genetic engineering is relatively easy.
+The zebrafish has the added virtue that it is transparent for the first two weeks of its life, so that one can watch the behavior of individual cells in the living organism (see Movie 21.2).
+All this has made it an increasingly important model vertebrate (Figure 1–44).
+The mouse Is the Predominant mammalian model organism
+
+Mammals have typically two times as many genes as Drosophila, a genome that is 16 times larger, and millions or billions of times as many cells in their adult bodies.
+In terms of genome size and function, cell biology, and molecular mechanisms, mammals are nevertheless a highly uniform group of organisms.
+Even anatomically, the differences among mammals are chiefly a matter of size and proportions; it is hard to think of a human body part that does not have a counterpart in elephants and mice, and vice versa.
+Evolution plays freely with quantitative features, but it does not readily change the logic of the structure.
+Figure 1–42 Two species of the frog genus Xenopus.
+X.
+tropicalis, above, has an ordinary diploid genome; X.
+laevis, below, has twice as much dnA per cell.
+The mouse, being small, hardy, and a rapid breeder, has become the foremost model organism for experimental studies of vertebrate molecular genetics.
+Many naturally occurring mutations are known, often mimicking the effects of corresponding mutations in humans (Figure 1–46).
+Methods have been developed, moreover, to test the function of any chosen mouse gene, or of any noncoding portion of the mouse genome, by artificially creating mutations in it, as we explain later in the book.
+Just one made-to-order mutant mouse can provide a wealth of information for the cell biologist.
+It reveals the effects of the chosen mutation in a host of different contexts, simultaneously testing the action of the gene in all the different kinds of cells in the body that could in principle be affected.
+As humans, we have a special interest in the human genome.
+We want to know the full set of parts from which we are made, and to discover how they work.
+But even
+
+Figure 1–44 Zebrafish as a model for studies of vertebrate development.
+These small, hardy tropical fish are convenient for genetic studies.
+4:12, 2009.)
+
+Figure 1–45 Times of divergence of different vertebrates.
+The scale on the left shows the estimated date and geological era of the last common ancestor of each specified pair of animals.
+each time estimate is based on comparisons of the amino acid sequences of orthologous proteins; the longer the animals of a pair have had to evolve independently, the smaller the percentage of amino acids that remain identical.
+Barley ChlamydomonasParameciumNematode Clam Insect Earthworm Goldfsh Frog Salamander Cobra Chicken Rabbit Whale Cat Human Cow LotusAlfalfaBeanVERTEBRATES INVERTEBRATES PROTOZOA PLANTS 1–11 When plant hemoglobin genes were first discovered in legumes, it was so surprising to find a gene typical of animal blood that it was hypothesized that the plant gene arose by horizontal transfer from an animal.
+Many more hemoglobin genes have now been sequenced, and a phylogenetic tree based on some of these sequences is shown in Figure Q1–2.
+A.
+Does this tree support or refute the hypothesis that the plant hemoglobins arose by horizontal gene transfer?
+b.
+Supposing that the plant hemoglobin genes were originally derived from a parasitic nematode, for example, what would you expect the phylogenetic tree to look like?
+Vertebrates receive virtually all of their nitrogen from their dietary intake of proteins and nucleic acids.
+In the body, these macromolecules are broken down to amino acids and the components of nucleotides, and the nitrogen they contain is used to produce new proteins and nucleic acids—or other molecules.
+About half of the 20 amino acids found in proteins are essential amino acids for vertebrates (Figure 2–62), which means that they cannot be synthesized from other ingredients of the diet.
+The other amino acids can be so synthesized, using a variety of raw materials, including intermediates of the citric acid cycle.
+The essential amino acids are made by plants and other organisms, usually by long and energetically expensive pathways that have been lost in the course of vertebrate evolution.
+The nucleotides needed to make RNA and DNA can be synthesized using specialized biosynthetic pathways.
+All of the nitrogens in the purine and pyrimidine bases (as well as some of the carbons) are derived from the plentiful amino acids glutamine, aspartic acid, and glycine, whereas the ribose and deoxyribose sugars are derived from glucose.
+There are no “essential nucleotides” that must be provided in the diet.
+Amino acids not used in biosynthesis can be oxidized to generate metabolic energy.
+Figure 3–10 shows an example—the Src protein kinase, which functions in signaling pathways inside vertebrate cells (Src is pronounced “sarc”).
+This protein stripe of hydrophobic helices wrap around each other to minimize exposure of hydrophobic amino acid side chains to aqueous environment 0.5 nm
+
+Figure 3–8 Two types of β sheet structures.
+(A) An antiparallel β sheet (see Figure 3–7C).
+(B) A parallel β sheet.
+Both of these structures are common in proteins.
+Figure 3–9 a coiled-coil.
+(A) A single α helix, with successive amino acid side chains labeled in a sevenfold sequence, “abcdefg” (from bottom to top).
+Amino acids “a” and “d” in such a sequence lie close together on the cylinder surface, forming a “stripe” (green) that winds slowly around the α helix.
+Proteins that form coiled-coils typically have nonpolar amino acids at positions “a” and “d.” Consequently, as shown in (B), the two α helices can wrap around each other with the nonpolar side chains of one α helix interacting with the nonpolar side chains of the other.
+(C) The atomic structure of a coiled-coil determined by x-ray crystallography.
+The genome sequences also reveal that vertebrates have inherited nearly all of their protein domains from invertebrates—with only 7% of identified human domains being vertebrate-specific.
+Each of our proteins is on average more complicated, however (Figure 3–17).
+Domain shuffling during vertebrate evolution has given rise to many novel
+
+Figure 3–17 Domain structure of a group of evolutionarily related proteins that are thought to have a similar function.
+In general, there is a tendency for the proteins in more complex organisms, such as humans, to contain additional domains—as is the case for the DNA-binding protein compared here.
+A surprisingly large fraction of proteins have the potential to form such structures, because the short segment of the polypeptide chain that forms the spine of the fibril can have a variety of different sequences and follow one of several different paths (Figure 3–32).
+However, very few proteins will actually form this structure inside cells.
+In normal humans, the quality control mechanisms governing proteins gradually decline with age, occasionally permitting normal proteins to form pathological aggregates.
+The protein aggregates may be released from dead cells and accumulate as amyloid in the extracellular matrix.
+In extreme cases, the accumulation of such amyloid fibrils in the cell interior can kill the cells and damage tissues.
+Illustrated here is the cross-beta spine of the amyloid fibril that is formed by a peptide of seven amino acids from the protein Sup35, an extensively studied yeast prion.
+Consisting of the sequence glycine-asparagine-asparagine-glutamine-glutamine-asparaginetyrosine (GNNQQNY), its structure was determined by X-ray crystallography.
+Although the cross-beta spines of other amyloids are similar, being composed of two long β sheets held together by a “steric zipper,” different detailed structures are observed depending on the short peptide sequence involved.
+(A) One half  of the spine is illustrated.
+Here, a standard parallel β-sheet structure (see p.
+(B) The complete cross-beta spine.
+A second, identical β-sheet is paired with the first one to form a two-sheet motif that runs the entire length of the fibril.
+(C) View of the complete spine in (B) from the top.
+The closely interdigitated side chains form a tight, water-free junction known as a steric zipper.
+(Courtesy of David Eisenberg and Michael Sawaya, UCLA; based on R.
+Nelson et al., Nature 435:773–778, 2005.
+With permission from Macmillan Publishers Ltd.) tissue containing the protein aggregate.
+A set of closely related diseases—scrapie in sheep, Creutzfeldt–Jakob disease (CJD) in humans, Kuru in humans, and bovine spongiform encephalopathy (BSE) in cattle—are caused by a misfolded, aggregated form of a particular protein called PrP (for prion protein).
+Only the cross-beta spine of an amyloid fibril resembles the structure shown in Figure 3–31.
+(B) A cut-away view of a structure proposed for the amyloid fibril that can be formed in a test tube by the enzyme ribonuclease A, illustrating how the core of the fibril—formed by a short segment— relates to the rest of the structure.
+Electron micrograph of amyloid fibrils.
+(A, from L.
+Esposito, C.
+Pedone and
+
+L.
+Vitagliano, Proc.
+Natl Acad.
+Sci.
+USA 103:11533–11538, 2006; B, from S.
+Sambashivan et al., Nature 437:266–269, 2005; C, courtesy of David Eisenberg.)
+
+Figure 3–33 The special protein aggregates that cause prion diseases.
+(A) Schematic illustration of the type of conformational change in the PrP protein (prion protein) that produces material for an amyloid fibril.
+(B) The self-infectious nature of the protein aggregation that is central to prion diseases.
+PrP is highly unusual because the misfolded version of the protein, called PrP*, induces the normal PrP protein it contacts to change its conformation, as shown.
+Amyloid fibrils were initially studied because they cause disease.
+But the same type of structure is now known to be exploited by cells for useful purposes.
+protein with low-complexity domain weak cross-beta spine binding site for other proteins with repeated sequences or for RNA molecules
+
+Figure 3–36 One type of complex that is formed by reversible amyloids.
+The structure shown is based on the observed interaction of RNA polymerase with a low-complexity domain of a protein that regulates DNA transcription.
+(Adapted from
+
+I.
+Kwon et al., Cell 155:1049–1060, 2013.)
+
+A protein molecule’s amino acid sequence determines its three-dimensional conformation.
+Noncovalent interactions between different parts of the polypeptide chain stabilize its folded structure.
+The amino acids with hydrophobic side chains tend to cluster in the interior of the molecule, and local hydrogen-bond interactions between neighboring peptide bonds give rise to α helices and β sheets.
+Regions of amino acid sequence known as domains are the modular units from which many proteins are constructed.
+Such domains generally contain 40–350 amino acids, often folded into a globular shape.
+Small proteins typically consist of only a single domain, while large proteins are formed from multiple domains linked together by various lengths of polypeptide chain, some of which can be relatively disordered.
+As proteins have evolved, domains have been modified and combined with other domains to construct large numbers of new proteins.
+Proteins are brought together into larger structures by the same noncovalent forces that determine protein folding.
+Proteins with binding sites for their own surface can assemble into dimers, closed rings, spherical shells, or helical polymers.
+The amyloid fibril is a long unbranched structure assembled through a repeating aggregate of β sheets.
+Although some mixtures of proteins and nucleic acids can assemble spontaneously into complex structures in a test tube, not all structures in the cell are capable of spontaneous reassembly after they have been dissociated into their component parts, because many biological assembly processes involve assembly factors that are not present in the final structure.
+We have seen that each type of protein consists of a precise sequence of amino acids that allows it to fold up into a particular three-dimensional shape, or conformation.
+But proteins are not rigid lumps of material.
+They often have precisely engineered moving parts whose mechanical actions are coupled to chemical events.
+It is this coupling of chemistry and movement that gives proteins the extraordinary capabilities that underlie the dynamic processes in living cells.
+In this section, we explain how proteins bind to other selected molecules and how a protein’s activity depends on such binding.
+We show that the ability to bind to other molecules enables proteins to act as catalysts, signal receptors, switches, motors, or tiny pumps.
+The examples we discuss in this chapter by no means exhaust the vast functional repertoire of proteins.
+You will encounter the specialized functions of many other proteins elsewhere in this book, based on similar principles.
+All Proteins Bind to Other Molecules
+
+A protein molecule’s physical interaction with other molecules determines its biological properties.
+Thus, antibodies attach to viruses or bacteria to mark them for destruction, the enzyme hexokinase binds glucose and ATP so as to catalyze a reaction between them, actin molecules bind to each other to assemble into actin filaments, and so on.
+Indeed, all proteins stick, or bind, to other molecules.
+In some cases, this binding is very tight; in others it is weak and short-lived.
+But the binding always shows great specificity, in the sense that each protein molecule can usually bind just one or a few molecules out of the many thousands of different types it encounters.
+The substance that is bound by the protein—whether it is an ion, a small molecule, or a macromolecule such as another protein—is referred to as a ligand for that protein (from the Latin word ligare, meaning “to bind”).
+The ability of a protein to bind selectively and with high affinity to a ligand depends on the formation of a set of weak noncovalent bonds—hydrogen bonds, electrostatic attractions, and van der Waals attractions—plus favorable hydrophobic interactions (see Panel 2–3, pp.
+94–95).
+Because each individual bond is weak, effective binding occurs only when many of these bonds form simultaneously.
+Such binding is possible only if the surface contours of the ligand molecule fit very closely to the protein, matching it like a hand in a glove (Figure 3–37).
+The region of a protein that associates with a ligand, known as the ligand’s binding site, usually consists of a cavity in the protein surface formed by a particular arrangement of amino acids.
+These amino acids can belong to different portions of the polypeptide chain that are brought together when the protein folds (Figure 3–38).
+Separate regions of the protein surface generally provide binding sites for different ligands, allowing the protein’s activity to be regulated, as we shall see later.
+And other parts of the protein act as a handle to position the protein in the cell—an example is the SH2 domain discussed previously, which often moves a protein containing it to particular intracellular sites in response to signals.
+Although the atoms buried in the interior of the protein have no direct contact with the ligand, they form the framework that gives the surface its contours and its chemical and mechanical properties.
+Even small changes to the amino acids in the interior of a protein molecule can change its three-dimensional shape enough to destroy a binding site on the surface.
+The Surface Conformation of a Protein Determines Its Chemistry
+
+The impressive chemical capabilities of proteins often require that the chemical groups on their surface interact in ways that enhance the chemical reactivity of one or more amino acid side chains.
+These interactions fall into two main categories.
+First, the interaction of neighboring parts of the polypeptide chain may restrict the access of water molecules to that protein’s ligand-binding sites.
+Because water molecules readily form hydrogen bonds that can compete with ligands for sites
+
+Figure 3–37 The selective binding of a protein to another molecule.
+Many weak bonds are needed to enable a protein to bind tightly to a second molecule, or ligand.
+A ligand must therefore fit precisely into a protein’s binding site, like a hand into a glove, so that a large number of noncovalent bonds form between the protein and the ligand.
+(A) Schematic; (B) space-filling model.
+(PDB code: 1G6N.)
+
+Figure 3–38 The binding site of a protein.
+(A) The folding of the polypeptide chain typically creates a crevice or cavity on the protein surface.
+This crevice contains a set of amino acid side chains disposed in such a way that they can form noncovalent bonds only with certain ligands.
+(B) A close-up of an actual binding site, showing the hydrogen bonds and electrostatic interactions formed between a protein and its ligand.
+In this example, a molecule of cyclic AMP is the bound ligand.
+on the protein surface, a ligand will form tighter hydrogen bonds (and electrostatic interactions) with a protein if water molecules are kept away.
+It might be hard to imagine a mechanism that would exclude a molecule as small as water from a protein surface without affecting the access of the ligand itself.
+However, because of the strong tendency of water molecules to form water–water hydrogen bonds, water molecules exist in a large hydrogen-bonded network (see Panel 2–2, pp.
+92–93).
+In effect, a protein can keep a ligand-binding site dry, increasing that site's reactivity, because it is energetically unfavorable for individual water molecules to break away from this network—as they must do to reach into a crevice on a protein’s surface.
+Second, the clustering of neighboring polar amino acid side chains can alter their reactivity.
+If protein folding forces together a number of negatively charged side chains against their mutual repulsion, for example, the affinity of the site for a positively charged ion is greatly increased.
+In addition, when amino acid side chains interact with one another through hydrogen bonds, normally unreactive groups (such as the –CH2OH on the serine shown in Figure 3–39) can become reactive, enabling them to be used to make or break selected covalent bonds.
+The surface of each protein molecule therefore has a unique chemical reactivity that depends not only on which amino acid side chains are exposed, but also on their exact orientation relative to one another.
+For this reason, two slightly different conformations of the same protein molecule can differ greatly in their chemistry.
+(2005) Structure of the cross-β spine of amyloid-like fibrils.
+Nature 435, 773–778.
+Nomura M (1973) Assembly of bacterial ribosomes.
+Science 179, 864–873.
+Oldfield CJ & Dunker AK (2014) Intrinsically disordered proteins and intrinsically disordered protein regions.
+Annu.
+Rev.
+Biochem.
+83, 553–584.
+Orengo CA & Thornton JM (2005) Protein families and their evolution—a structural perspective.
+Annu.
+Rev.
+Biochem.
+74, 867–900.
+Pauling L & Corey RB (1951) Configurations of polypeptide chains with favored orientations around single bonds: two new pleated sheets.
+Proc.
+Natl Acad.
+Sci.
+USA 37, 729–740.
+Pauling L, Corey RB & Branson HR (1951) The structure of proteins: two hydrogen-bonded helical configurations of the polypeptide chain.
+Proc.
+Natl Acad.
+Sci.
+USA 37, 205–211.
+Prusiner SB (1998) Prions.
+Proc.
+Natl Acad.
+Sci.
+USA 95, 13363–13383.
+Toyama BH & Weissman JS (2011) Amyloid structure: conformational diversity and consequences.
+Annu.
+Rev.
+Biochem.
+80, 557–585.
+Zhang C & Kim SH (2003) Overview of structural genomics: from structure to function.
+Curr.
+Opin.
+Chem.
+Biol.
+7, 28–32.
+Alberts B (1998) The cell as a collection of protein machines: preparing the next generation of molecular biologists.
+Cell 92, 291–294.
+Benkovic SJ (1992) Catalytic antibodies.
+Annu.
+Rev.
+Biochem.
+61, 29–54.
+Berg OG & von Hippel PH (1985) Diffusion-controlled macromolecular interactions.
+Annu.
+Rev.
+Biophys.
+Biophys.
+Chem.
+14, 131–160.
+Bourne HR (1995) GTPases: a family of molecular switches and clocks.
+Philos.
+Trans.
+R.
+Soc.
+Lond.
+B Biol.
+Sci.
+349, 283–289.
+Costanzo M, Baryshnikova A, Bellay J et al.
+(2010) The genetic landscape of a cell.
+Science 327, 425–431.
+Deshaies RJ & Joazeiro CAP (2009) RING domain E3 ubiquitin ligases.
+Annu.
+Rev.
+Biochem.
+78, 399–434.
+Dickerson RE & Geis I (1983) Hemoglobin: Structure, Function, Evolution, and Pathology.
+Menlo Park, CA: Benjamin Cummings.
+Fersht AR (1999) Structure and Mechanism in Protein Science: A Guide to Enzyme Catalysis and Protein Folding.
+New York: WH Freeman.
+Haucke V, Neher E & Sigrist SJ (2011) Protein scaffolds in the coupling of synaptic exocytosis and endocytosis.
+Nat.
+Rev.
+Notable exceptions are the specialized lampbrush chromosomes of vertebrate oocytes and the polytene chromosomes in the giant secretory cells of insects.
+Studies of these two types of interphase chromosomes suggest that each long DNA molecule in a chromosome is divided into a large number of discrete domains organized as loops of chromatin that are compacted by further folding.
+When genes contained in a loop are expressed, the loop unfolds and allows the cell’s machinery access to the DNA.
+Interphase chromosomes occupy discrete territories in the cell nucleus; that is, they are not extensively intertwined.
+Euchromatin makes up most of interphase chromosomes and, when not being transcribed, it probably exists as tightly folded fibers of compacted nucleosomes.
+However, euchromatin is interrupted by stretches of heterochromatin, in which the nucleosomes are subjected to additional packing that usually renders the DNA resistant to gene expression.
+This remarkable discovery has led scientists to conclude that we understand much less about the cell biology of vertebrates than we had thought.
+Certainly, there are enormous opportunities for new discoveries, and we should expect many more surprises ahead.
+genome Alterations Are Caused by Failures of the Normal mechanisms for Copying and maintaining DNA, as well as by Transposable DNA Elements
+
+Evolution depends on accidents and mistakes followed by nonrandom survival.
+Most of the genetic changes that occur result simply from failures in the normal mechanisms by which genomes are copied or repaired when damaged, although the movement of transposable DNA elements (discussed below) also plays an important part.
+As we will explain in Chapter 5, the mechanisms that maintain DNA sequences are remarkably precise—but they are not perfect.
+For much more distantly related vertebrates, such as chicken and human, the number of breakage-and-rejoining events has been much greater and the regions of synteny are much shorter; in addition, they are often hard to discern because of the divergence of the DNA sequences that they contain.
+An unexpected conclusion from a detailed comparison of the complete mouse and human genome sequences, confirmed by subsequent comparisons between the genomes of other vertebrates, is that small blocks of DNA sequence are being deleted from and added to genomes at a surprisingly rapid rate.
+The Size of a vertebrate genome Reflects the Relative Rates of DNA Addition and DNA loss in a lineage
+
+In more distantly related vertebrates, genome size can vary considerably, apparently without a drastic effect on the organism or its number of genes.
+Thus, the chicken genome, at one billion nucleotide pairs, is only about one-third the size 200,000 bases
+
+Figure 4–67 Synteny between human and mouse chromosomes.
+In this diagram, the human chromosome set is shown above, with each part of each chromosome colored according to the mouse chromosome with which it is syntenic.
+The color coding used for each mouse chromosome is shown below.
+Heterochromatic highly repetitive regions (such as centromeres) that are difficult to sequence cannot be mapped in this way; these are colored black.
+(Adapted from
+
+E.E.
+Eichler and D.
+Sankoff, Science 301:793–797, 2003.
+with permission  from AAAS.)
+
+Figure 4–68 Comparison of a syntenic portion of mouse and human genomes.
+About 90% of the two genomes can be aligned in this way.
+Note that while there is an identical order of the matched index sequences (red marks), there has been a net loss of DNA in the mouse lineage that is interspersed throughout the entire region.
+This type of net loss is typical for all such regions, and it accounts for the fact that the mouse genome contains 14% less DNA than does the human genome.
+(Adapted from mouse genome Sequencing Consortium, Nature 420:520–562, 2002.
+with permission from macmillan Publishers ltd.) 10,000 nucleotide pairs of the mammalian genome.
+An extreme example is the puffer fish, Fugu rubripes (Figure 4–70), which has a tiny genome for a vertebrate (0.4 billion nucleotide pairs compared to 1 billion or more for many other fish).
+The small size of the Fugu genome is largely due to the small size of its introns.
+Specifically, Fugu introns, as well as other noncoding segments of the Fugu genome, lack the repetitive DNA that makes up a large portion of the genomes of most well-studied vertebrates.
+Nevertheless, the positions of the Fugu introns between the exons of each gene are almost the same as in mammalian genomes (Figure 4–71).
+While initially a mystery, we now have a simple explanation for such large differences in genome size between similar organisms: because all vertebrates experience a continuous process of DNA loss and DNA addition, the size of a genome merely depends on the balance between these opposing processes acting over millions of years.
+Suppose, for example, that in the lineage leading to Fugu, the rate of DNA addition happened to slow greatly.
+Over long periods of time, this would result in a major “cleansing” from this fish genome of those DNA sequences whose loss could be tolerated.
+The result is an unusually compact genome, relatively free of junk and clutter, but retaining through purifying selection the vertebrate DNA sequences that are functionally important.
+mutations in the DNA Sequences That Control gene Expression Have Driven many of the Evolutionary Changes in vertebrates
+
+The vast hoard of genomic sequence data now being accumulated can be explored in many other ways to reveal events that happened even hundreds of millions of years ago.
+For example, one can attempt to trace the origins of the regulatory elements in DNA that have played critical parts in vertebrate evolution.
+One such study began with the identification of nearly 3 million noncoding sequences, averaging 28 base pairs in length, that have been conserved in recent vertebrate evolution while being absent in more ancient ancestors.
+Each of these special non-coding sequences is likely to represent a functional innovation peculiar to a particular branch of the vertebrate family tree, and most of them are thought to consist of regulatory DNA that governs the expression of a neighboring gene.
+Conserved regulatory elements that originated early in vertebrate evolution—that is, more than about 300 million years ago, which is when the mammalian lineage split from the lineage leading to birds and reptiles—seem to be mostly associated with genes that code for transcription regulator proteins and for proteins with roles in organizing embryonic development.
+Then came an era when the regulatory DNA innovations arose next to genes coding for receptors for extracellular signals.
+One possible interpretation is that the logic—the circuit diagram—of the gene regulatory network in vertebrates was established early, and that more recent evolutionary change has mainly occurred through the tuning of quantitative parameters.
+This could help to explain why, among the mammals, for example, the basic body plan—the topology of the tissues and organs—has been largely conserved.
+gene Duplication Also Provides an Important Source of genetic Novelty During Evolution
+
+Evolution depends on the creation of new genes, as well as on the modification of those that already exist.
+How does this occur?
+When we compare organisms that seem very different—a primate with a rodent, for example, or a mouse with a fish—we rarely encounter genes in the one species that have no homolog in the reception of extracellular signals HUMAN 500 400 300 200 100 0 millions of years before present
+
+Figure 4–74 The types of changes in gene regulation inferred to have predominated during the evolution of our vertebrate ancestors.
+To produce the information summarized in this plot, wherever possible the type of gene regulated by each conserved noncoding sequence was inferred from the identity of its closest protein-coding gene.
+The fixation time for each conserved sequence was then used to derive the conclusions shown.
+(based on C.b.
+lowe et al., Science 333:1019–1024, 2011.
+with permission from AAAS.) other.
+Genes without homologous counterparts are relatively scarce even when we compare such divergent organisms as a mammal and a worm.
+On the other hand, we frequently find gene families that have different numbers of members in different species.
+To create such families, genes have been repeatedly duplicated, and the copies have then diverged to take on new functions that often vary from one species to another.
+Gene duplication occurs at high rates in all evolutionary lineages, contributing to the vigorous process of DNA addition discussed previously.
+In a detailed study of spontaneous duplications in yeast, duplications of 50,000 to 250,000 nucleotide pairs were commonly observed, most of which were tandemly repeated.
+The one-chain globin present in some primitive vertebrates represents an intermediate in the evolution of the four-chain globin.
+with oxygen bound it exists as a monomer; without oxygen it dimerizes.
+copies have remained active.
+In many cases, the most obvious functional difference between the duplicated genes is that they are expressed in different tissues or at different stages of development.
+One attractive theory to explain such an end result imagines that different, mildly deleterious mutations occur quickly in both copies of a duplicated gene set.
+For example, one copy might lose expression in a particular tissue as a result of a regulatory mutation, while the other copy loses expression in a second tissue.
+Following such an occurrence, both gene copies would be required to provide the full range of functions that were once supplied by a single gene; hence, both copies would now be protected from loss through inactivating mutations.
+Over a longer period, each copy could then undergo further changes through which it could acquire new, specialized features.
+The Evolution of the globin gene Family Shows How DNA Duplications Contribute to the Evolution of Organisms
+
+The globin gene family provides an especially good example of how DNA duplication generates new proteins, because its evolutionary history has been worked out particularly well.
+The unmistakable similarities in amino acid sequence and structure among the present-day globins indicate that they all must derive from a common ancestral gene, even though some are now encoded by widely separated genes in the mammalian genome.
+We can reconstruct some of the past events that produced the various types of oxygen-carrying hemoglobin molecules by considering the different forms of the protein in organisms at different positions on the tree of life.
+A molecule like hemoglobin was necessary to allow multicellular animals to grow to a large size, since large animals cannot simply rely on the diffusion of oxygen through the body surface to oxygenate their tissues adequately.
+The hemoglobin molecule in more complex vertebrates, however, is composed of two kinds of globin chains.
+In retrospect, this type of variation is not surprising, given the prominent role of DNA addition and DNA loss in vertebrate evolution.
+The intraspecies variations that have been most extensively characterized, however, are single-nucleotide polymorphisms (SNPs).
+These are simply points in the genome sequence where one large fraction of the human population has one nucleotide, while another substantial fraction has another.
+To qualify as
+
+Figure 4–78 How founder effects determine the set of genetic variants in a population of individuals belonging to the same species.
+This example illustrates how a rare allele (red) can become established in an isolated population, even though the mutation that produced it has no selective advantage—or is mildly deleterious.
+Figure 4–79 Tracing the course of human history by analyses of genome sequences.
+Future experiments characterizing its functions should teach us many new lessons about vertebrate biology.
+Other sequence comparisons show that a great deal of the genetic complexity of present-day organisms is due to the expansion of ancient gene families.
+Vertebrate cells, for example, have about 20 repeated gene sets, most containing the genes that encode all five histones (H1, H2A, H2B, H3, and H4).
+Unlike most proteins, which are made continuously, histones are synthesized mainly in S phase, when the level of histone mRNA increases about fiftyfold as a result of both increased transcription and decreased mRNA degradation.
+The major histone mRNAs are degraded within minutes when DNA synthesis stops at the end of S phase.
+The mechanism depends on special properties of the 3ʹends of these mRNAs, as discussed in Chapter 7.
+In contrast, the histone proteins themselves are remarkably stable and may survive for the entire life of a cell.
+(B) About 3% of the C nucleotides in vertebrate DNAs are methylated to help in controlling gene expression (discussed in Chapter 7).
+When these 5-methyl C nucleotides are accidentally deaminated, they form the natural nucleotide T.
+However, this T will be paired with a G on the opposite strand, forming a mismatched base pair.
+produces G, which cannot be formed from A by spontaneous deamination, and whose deamination product (xanthine) is likewise unique.
+As discussed in Chapter 6, RNA is thought, on an evolutionary time scale, to have served as the genetic material before DNA, and it seems likely that the genetic code was initially carried in the four nucleotides A, C, G, and U.
+This raises the question of why the U in RNA was replaced in DNA by T (which is 5-methyl U).
+We have seen that the spontaneous deamination of C converts it to U, but that this event is rendered relatively harmless by uracil DNA glycosylase.
+However, if DNA contained U as a natural base, the repair system would not be able to distinguish a deaminated C from a naturally occurring U.
+A special situation occurs in vertebrate DNA, in which selected C nucleotides are methylated at specific CG sequences that are associated with inactive genes (discussed in Chapter 7).
+The accidental deamination of these methylated C nucleotides produces the natural nucleotide T (Figure 5–43B) in a mismatched base pair with a G on the opposite DNA strand.
+To help in repairing deaminated methylated C nucleotides, a special DNA glycosylase recognizes a mismatched base pair involving T in the sequence T-G and removes the T.
+This DNA repair mechanism must be relatively ineffective, however, because methylated C nucleotides are exceptionally common sites for mutations in vertebrate DNA.
+It is striking that, even though only about 3% of the C nucleotides in human DNA are methylated, mutations in these methylated nucleotides account for about one-third of the single-base mutations that have been observed in inherited human diseases.
+If a cell’s DNA suffers heavy damage, the repair mechanisms that we have discussed are often insufficient to cope with it.
+In these cases, a different strategy is called into play, one that entails some risk to the cell.
+The highly accurate replicative DNA polymerases stall when they encounter damaged DNA, and in emergencies cells employ versatile, but less accurate, backup polymerases, known as translesion polymerases, to replicate through the DNA damage.
+Human cells have seven translesion polymerases, some of which can recognize a specific type of DNA damage and correctly add the nucleotide required to restore the initial sequence.
+Others make only “good guesses,” especially when the template base has been extensively damaged.
+These enzymes are not as accurate as the normal replicative polymerases when they copy a normal DNA sequence.
+For one thing, the translesion polymerases lack exonucleolytic proofreading activity; in addition, many are much less discriminating than the replicative polymerase in choosing which nucleotide to incorporate initially.
+Presumably for this reason, each such translesion polymerase is given a chance to add only one or a few nucleotides before the highly accurate replicative polymerase resumes DNA synthesis.
+Despite their usefulness in allowing heavily damaged DNA to be replicated, these translesion polymerases do, as noted above, pose risks to the cell.
+They are probably responsible for most of the base-substitution and single-nucleotide deletion mutations that accumulate in genomes; although they generally produce mutations when copying damaged DNA (see Figure 5–40), they probably also create mutations—at a low level—on undamaged DNA.
+vertebrates, catalyzing the DNA rearrangements that produce antibody and T cell receptor diversity.
+Known as V(D)J recombination, this process will be discussed in Chapter 24.
+Found only in vertebrates, V(D)J recombination is a relatively recent evolutionary novelty, but it is believed to be derived from the much more ancient cut-and-paste transposons.
+A Large Fraction of the Human Genome Is Composed of Nonretroviral Retrotransposons
+
+A significant fraction of many vertebrate chromosomes is made up of repeated DNA sequences.
+In human chromosomes, these repeats are mostly mutated and truncated versions of nonretroviral retrotransposons, the third major type of transposon (see Table 5–4).
+Phase variation helps protect the bacterial population against the immune response of its vertebrate host.
+If the host makes antibodies against one type of flagellin, a few bacteria whose flagellin has been altered by gene inversion will still be able to survive and multiply.
+Like many of the mechanisms used by cells and viruses, site-specific recombination has been put to work by scientists to study a wide variety of problems.
+To decipher the roles of specific genes and proteins in complex multicellular organisms, genetic engineering techniques are used to produce worms, flies, and mice carrying a gene encoding a site-specific recombination enzyme plus a carefully designed target DNA with the DNA sites that this enzyme recognizes.
+The blue histogram indicates the extent to which portions of the human genome are conserved with other vertebrate species.
+It is likely that additional genes, currently unrecognized, also lie within this portion of the human genome.
+Genes whose mutation causes an inherited human condition are indicated by red brackets.
+The Abcd1 gene codes for a protein that imports fatty acids into the peroxisome; mutations in the gene cause demylination of nerves which can result in cognition and movement disorders.
+Consequently, Cajal bodies appear dispensible in many types of cells but are absolutely required in situations where cells must proliferate rapidly, such as in early vertebrate development.
+Here, protein synthesis (which depends on RNA splicing) must be especially rapid, and delays can be lethal.
+This type of molecular chaperone is also known as a chaperonin; it is designated as hsp60 in mitochondria, TCP1 in the cytosol of vertebrate cells, and GroEL in bacteria.
+(B) The structure of GroEL bound to its GroES cap, as determined by x-ray crystallography.
+On the left is shown the outside of the barrel-like structure, and on the right a cross section through its center.
+(B, adapted from B.
+Bukau and A.L.
+Horwich, Cell 92:351–366, 1998.
+With permission from Elsevier.) 10 nm
+
+Although our discussion focuses on only two types of chaperones, the cell has a variety of others.
+The enormous diversity of proteins in cells presumably requires a wide range of chaperones with versatile surveillance and correction capabilities.
+If radioactive amino acids are added to cells for a brief period, the newly synthesized proteins can be followed as they mature into their final functional forms.
+This type of experiment demonstrates that the hsp70 proteins act first, beginning when a protein is still being synthesized on a ribosome, and the hsp60-like proteins act only later to help fold completed proteins.
+We have seen that the cell distinguishes misfolded proteins, which require additional rounds of ATP-catalyzed refolding, from those with correct structures through the recognition of hydrophobic surfaces.
+Usually, if a protein has a sizable exposed patch of hydrophobic amino acids on its surface, it is abnormal: it has either failed to fold correctly after leaving the ribosome, suffered an accident that partly unfolded it at a later time, or failed to find its normal partner subunit in a larger protein complex.
+Such a protein is not merely useless to the cell, it can be dangerous.
+Proteins that rapidly fold correctly on their own do not display such patterns and generally bypass the chaperones.
+For the others, the chaperones can carry out “protein repair” by giving them additional chances to fold while, at the same time, preventing their aggregation.
+Figure 6–82 outlines all of the quality-control choices that a cell makes for a difficult-to-fold, newly synthesized protein.
+As indicated, when attempts to refold a protein fail, an additional mechanism is called into play that completely destroys the protein by proteolysis.
+patterns of DnA Methylation Can Be inherited when vertebrate Cells Divide
+
+In vertebrate cells, the methylation of cytosine provides a mechanism through which gene expression patterns can be passed on to progeny cells.
+The methylated form of cytosine, 5-methyl cytosine (5-methyl C), has the same relation to cytosine that thymine has to uracil, and the modification likewise has no effect on base-pairing (Figure 7–43).
+DNA methylation in vertebrate DNA occurs on cytosine (C) nucleotides largely in the sequence CG, which is base-paired to exactly the same sequence (in opposite orientation) on the other strand of the DNA helix.
+Consequently, a simple mechanism permits the existing pattern of DNA methylation to be inherited directly by the daughter DNA strands.
+An enzyme called maintenance methyl transferase acts preferentially on those CG sequences that are base-paired with a CG sequence that is already methylated.
+As a result, the pattern of DNA methylation on the parental DNA strand serves as a template for the methylation of the daughter DNA strand, causing this pattern to be inherited directly following DNA replication (Figure 7–44).
+Although DNA methylation patterns can be maintained in differentiated cells by the mechanism shown in Figure 7–44, methylation patterns are dynamic during mammalian development.
+Shortly after fertilization, there is a genome-wide wave of demethylation, when the vast majority of methyl groups are lost from the DNA.
+This demethylation may occur either by suppression of maintenance DNA methyl transferase activity, resulting in the passive loss of methyl groups during each round of DNA replication, or by demethylating enzymes (discussed below).
+Later in development, new methylation patterns are established by several de novo DNA methyl transferases that are directed to DNA by sequence
+
+Figure 7–43 Formation of 5-methyl cytosine occurs by methylation of a cytosine base in the DNA double helix.
+in vertebrates, this event is largely confined to selected cytosine (C) nucleotides located in the sequence CG.
+CG sequences are sometimes denoted as CpG sequences, where the p indicates a phosphate linkage to distinguish it from a CG base pair.
+in this chapter, we will continue to use the simpler nomenclature CG to indicate this dinucleotide.
+Figure 7–44 How DNA methylation patterns are faithfully inherited.
+in vertebrate DnA, a large fraction of the cytosine nucleotides in the sequence CG is methylated (see figure 7–43).
+Because of the existence of a methyl-directed methylating enzyme (the maintenance methyl transferase), once a pattern of DnA methylation is established, that pattern of methylation is inherited in the progeny DnA, as shown.
+specific DNA-binding proteins.
+Once the new patterns of methylation are established, they can be propagated through rounds of DNA replication by the maintenance methyl transferases.
+DNA methylation has several uses in the vertebrate cell.
+A very important role is to work in conjunction with other gene expression control mechanisms to establish a particularly efficient form of gene repression.
+This combination of mechanisms ensures that unneeded eukaryotic genes can be repressed to very high degrees.
+For example, the rate at which a vertebrate gene is transcribed can vary 106-fold between one tissue and another.
+The unexpressed vertebrate genes are much less “leaky” in terms of transcription than bacterial genes, in which the largest known differences in transcription rates between expressed and unexpressed gene states are about 1000-fold.
+DNA methylation helps to repress transcription in several ways.
+The methyl groups on methylated cytosines lie in the major groove of DNA and interfere directly with the binding of proteins (transcription regulators as well as the general transcription factors) required for transcription initiation.
+In addition, the cell contains a repertoire of proteins that bind specifically to methylated DNA.The best characterized of these associate with histone modifying enzymes, leading to a repressive chromatin state where chromatin structure and DNA methylation act synergistically (Figure 7–45).
+One reflection of the importance of DNA methylation to humans is the widespread involvement of “incorrect” DNA methylation patterns in cancer progression (discussed in Chapter 20).
+CG-rich islands Are Associated with Many Genes in Mammals
+
+Because of the way in which DNA repair enzymes work, methylated C nucleotides in the vertebrate genome tend to be eliminated in the course of evolution.
+Accidental deamination of an unmethylated C gives rise to U (see Figure 5–38), which is not normally present in DNA and thus is recognized easily by the DNA repair enzyme uracil DNA glycosylase, excised, and then replaced with a C (as discussed in Chapter 5).
+But accidental deamination of a 5-methyl C cannot be repaired in this way, for the deamination product is a T and so is indistinguishable from the other, nonmutant T nucleotides in the DNA.
+Although a special repair system exists to remove these mutant T nucleotides, many of the deaminations escape detection, so that those C nucleotides in the genome that are methylated tend to mutate to T over evolutionary time.
+406 Chapter 7:  Control of Gene expression
+
+Figure 7–45 Multiple mechanisms contribute to stable gene repression.
+in this schematic example, histone reader and writer proteins (discussed in Chapter 4), under the direction of transcription regulators, establish a repressive form of chromatin.
+During the course of evolution, more than three out of every four CGs have been lost in this way, leaving vertebrates with a remarkable deficiency of this dinucleotide.
+The CG sequences that remain are very unevenly distributed in the genome; they are present at 10 times their average density in selected regions, called CG islands, which average 1000 nucleotide pairs in length.
+The human genome contains roughly 20,000 CG islands and they usually include promoters of genes.
+Figure 7–47 A mechanism to explain both the marked overall deficiency of CG sequences and their clustering into CG islands in vertebrate genomes.
+White lines mark the location of CG dinucleotides in the DnA sequences, while red circles indicate the presence of a methyl group on the CG dinucleotide.
+CG sequences that lie in regulatory sequences of genes that are transcribed in germ cells are unmethylated and therefore tend to be retained in evolution.
+Methylated CG sequences, on the other hand, tend to be lost through deamination of 5-methyl C to t, unless the CG sequence is critical for survival.
+Figure 7–46 The CG islands surrounding the promoter in three mammalian housekeeping genes.
+the yellow boxes show the extent of each island.
+As for most genes in mammals, the exons (dark red) are very short relative to the introns (light red).
+(Adapted from A.p.
+Bird, Trends Genet.
+3:342–347, 1987.
+In vertebrates, it is restricted to placental mammals, and many of the imprinted genes are involved in fetal development.
+One idea is that imprinting reflects a middle ground in the evolutionary struggle between males to produce larger offspring and females to limit offspring size.
+Whatever its purpose might be, imprinting provides startling evidence that features of DNA other than its sequence of nucleotides can be inherited.
+We have seen that DNA methylation and certain types of chromatin structure can be heritable, preserving patterns of gene expression across cell generations.
+Perhaps the most striking example of this effect occurs in mammals, in which an alteration in the chromatin structure of an entire chromosome can modulate the levels of expression of most genes on that chromosome.
+Figure 7–49 Mechanisms of imprinting.
+On chromosomes inherited from the female, a protein called CtCf binds to an insulator (see figure 7–24), blocking communication between cis-regulatory sequences (green) and the Igf2 gene (orange).
+Igf2 is therefore not expressed from the maternally inherited chromosome.
+Because of imprinting, the insulator on the male-derived chromosome is methylated (red circles); this inactivates the insulator by blocking the binding of the CtCf protein, and allows the cis-regulatory sequences to activate transcription of the Igf2 gene.
+in other examples of imprinting, methylation simply blocks gene expression by interfering with the binding of proteins required for a gene’s transcription.
+imprinting of the mouse Kcnq1 gene.
+On the maternally derived chromosome, synthesis of the lncrnA is blocked by methylation of the DnA (red circles), and the Kcnq1 gene is expressed.
+On the paternally derived chromosome, the lncrnA is synthesized, remains in place, and by directing alterations in chromatin structure blocks expression of the Kcnq1 gene.
+Although shown as directly binding to lncrnA, the histone-modifying enzymes are likely to be recruited indirectly, through additional proteins.
+Males and females differ in their sex chromosomes.
+Females have two X chromosomes, whereas males have one X and one Y chromosome.
+As a result, female cells contain twice as many copies of X-chromosome genes as do male cells.
+In mammals, the X and Y sex chromosomes differ radically in gene content: the X chromosome is large and contains more than a thousand genes, whereas the Y chromosome is small and contains less than 100 genes.
+Mammals have evolved a dosage compensation mechanism to equalize the dosage of X-chromosome gene products between males and females.
+The correct ratio of X chromosome to auto-some (non-sex chromosome) gene products is carefully controlled, and mutations that interfere with this dosage compensation are generally lethal.
+Mammals achieve dosage compensation by the transcriptional inactivation of one of the two X chromosomes in female somatic cells, a process known as X-inactivation.
+As a result of X-inactivation, two X chromosomes can coexist within the same nucleus, exposed to the same diffusible transcription regulators, yet differ entirely in their expression.
+Most vertebrate cells stop dividing after a finite number of cell divisions in culture, a process called replicative cell senescence (discussed in Chapter 17).
+Normal human fibroblasts, for example, typically divide only 25–40 times in culture before they stop.
+In these cells, the limited proliferation capacity reflects a progressive shortening and uncapping of the cell’s telomeres, the repetitive DNA sequences and associated proteins that cap the ends of each chromosome (discussed in Chapter 5).
+Human somatic cells in the body have turned off production of the enzyme, called telomerase, that normally maintains the telomeres, which is why their telomeres shorten with each cell division.
+Human fibroblasts can often be coaxed to proliferate indefinitely by providing them with the gene that encodes the catalytic subunit of telomerase; in this case, they can be propagated as an “immortalized” cell line.
+Some human cells, however, cannot be immortalized by this trick.
+Although their telomeres remain long, they still stop dividing after a limited number of divisions because culture conditions cause excessive mitogenic stimulation, which activates a poorly understood protective mechanism (discussed in Chapter 17) that stops cell division—a process sometimes called “culture shock.” To immortalize these cells, one has to do more than introduce telomerase.
+One must also inactivate the protective mechanisms, which can be done by introducing certain cancer-promoting oncogenes (discussed in Chapter 20).
+Unlike human cells, most rodent cells do not turn off production of telomerase and therefore their telomeres do not shorten with each cell division.
+Therefore, if culture shock can be avoided, some rodent cell types will divide indefinitely in culture.
+In addition, rodent cells often undergo spontaneous genetic changes in culture that inactivate their protective mechanisms, thereby producing immortalized cell lines.
+Cell lines can often be most easily generated from cancer cells, but these cultures—referred to as transformed cell lines—differ from those prepared from normal cells in several ways.
+Transformed cell lines often grow without attaching to a surface, for example, and they can proliferate to a much higher density in a culture dish.
+Similar properties can be induced experimentally in normal cells by transforming them with a tumor-inducing virus or chemical.
+The resulting transformed cell lines can usually cause tumors if injected into a susceptible animal.
+As the cellular organization of the zebrafish retina is similar to that of all vertebrates, the study of such mutants should also provide insights into visual processing in humans.
+Because defects in genes that are required for fundamental cell processes— RNA synthesis and processing or cell-cycle control, for example—are usually lethal, the functions of these genes are often studied in individuals with
+
+Figure 8–44 Insertional mutant of the snapdragon, Antirrhinum.
+A mutation in a single gene coding for a regulatory protein causes leafy shoots (left) to develop in place of flowers, which occur in the normal plant (right).
+The mutation causes cells to adopt a character that would be appropriate to a different part of the normal plant, so instead of a flower, the cells produce a leafy shoot.
+(Courtesy of Enrico Coen and Rosemary Carpenter.)
+
+Figure 8–45 A behavioral phenotype detected in a genetic screen.
+(A) Wild-type C.
+elegans engage in social feeding.
+The worms migrate around until they encounter their neighbors and commence feeding on bacteria.
+(B) Mutant animals feed by themselves.
+(Courtesy of Cornelia Bargmann, Cell 94: cover, 1998.
+antibodies Can Be Used to Detect specific Molecules
+
+Antibodies are proteins produced by the vertebrate immune system as a defense against infection (discussed in Chapter 24).
+a dye, whose fluorescence changes with the calcium concentration, reveals active synapses (yellow) on the dendritic spines (red) that change as a function of time; in this case, there is a day between each image.
+(Courtesy of thomas oertner and karel svoboda.) confocal pinhole at the detector remain strictly in register.
+Variations in design now allow the rapid collection of data at video rates.
+Retinal is vitamin A in its aldehyde form and is identical to the chromophore found in rhodopsin of the photoreceptor cells of the vertebrate eye (discussed in Chapter 15).
+For example, rhodopsin in rod cells of the vertebrate retina and many cell-surface receptor proteins that bind extracellular signal molecules are also built from seven transmembrane α helices.
+These proteins function as signal transducers rather than as transporters: each responds to an extracellular signal by activating a GTP-binding protein (G protein) inside the cell and they are therefore called G-protein-coupled receptors (GPCRs), as we discuss in Chapter 15 (see Figure 15–6B).
+Although the structures of bacteriorhodopsins and GPCRs are strikingly similar, they show no sequence similarity and thus probably belong to two evolutionarily distant branches of an ancient protein family.
+A related class of membrane proteins, the channelrhodopsins that green algae use to detect light, form ion channels when they absorb a photon.
+In most vertebrate cells, an ABC transporter in the endoplasmic reticulum (ER) membrane (named transporter associated with antigen processing, or TAP transporter) actively pumps a wide variety of peptides from the cytosol into the ER lumen.
+These peptides are produced by protein degradation in proteasomes (discussed in Chapter 6).
+Usually one long axon conducts signals away from the cell body toward distant
+
+Figure 11–28 a typical vertebrate neuron.
+Using genetic engineering techniques, channelrhodopsin can be expressed in virtually any cell type in vertebrates and invertebrates.
+Myelination Increases the Speed and Efficiency of Action Potential Propagation in Nerve Cells
+
+The axons of many vertebrate neurons are insulated by a myelin sheath, which greatly increases the rate at which an axon can conduct an action potential.
+Glutamate, for instance, mediates most of the excitatory signaling in the vertebrate brain.
+We have already discussed how the opening of Na+ or Ca2+ channels depolarizes a membrane.
+The opening of K+ channels has the opposite effect because the K+ concentration gradient is in the opposite direction—high concentration inside the cell, low outside.
+This synapse has been intensively investigated because it is readily accessible to electrophysiological study, unlike most of the synapses in the central nervous system, that is, the brain and spinal cord in vertebrates.
+Some vertebrate neurons, for example, have acetylcholine-gated ion channels that differ from those of muscle cells in that they are formed from two subunits of one type and three of another; but there are at least nine genes coding for different versions of the first type of subunit and at least three coding for different versions of the second.
+Reflecting the high degree of internal symmetry, each nucleoporin is present in multiple copies, resulting in 500–1000 protein molecules in the fully assembled NPC, with an estimated mass of 66 million daltons in yeast and 125 million daltons in vertebrates (Figure 12–8).
+Most nucleoporins are composed of repetitive protein domains of only a few different types, which have evolved through extensive gene duplication.
+Some of the scaffold nucleoporins (see Figure 12–8) are structurally related to vesicle coat protein complexes, such as clathrin and COPII coatomer (discussed in Chapter 13), which shape transport vesicles; and one protein is used as a common building block in both NPCs and vesicle coats.
+(a) in a vertebrate npC, nucleoporins are arranged with striking eightfold rotational symmetry.
+In yeast, for example, the central pore of the NPC has a diameter of 35 nm and is 30 nm long, which is somewhat smaller than its vertebrate counterpart.
+Even so, it is large enough to accommodate virtually all components of the cytosol.
+A similar pathway found in phagocytic cells, such as macrophages and neutrophils in vertebrates, is dedicated to the engulfment, or phagocytosis, of large particles and microorganisms to form phagosomes.
+Caveolae, sometimes seen in the electron microscope as deeply invaginated flasks, are present in the plasma membrane of most vertebrate cell types (Figure 13–49).
+animal Mitochondria Contain the Simplest Genetic Systems Known
+
+Comparisons of DNA sequences in different organisms reveal that, in vertebrates (including ourselves), the mutation rate during evolution has been roughly 100 times greater in the mitochondrial genome than in the nuclear genome.
+This difference is likely to be due to lower fidelity of mitochondrial DNA replication,
+
+Figure 14–63 A model for mitochondrial division.
+Dynamin-1 (yellow) exists as dimers in the cytosol, which form larger oligomeric structures in a process that requires Gtp hydrolysis.
+Dynamin assemblies interact with the outer mitochondrial membrane through special adaptor proteins, forming a spiral of Gtp-dynamin around the mitochondrion that causes a constriction.
+a concerted Gtp-hydrolysis event in the dynamin subunits is then thought to produce the conformational changes that result in fission.
+(adapted from S.
+hoppins, L.
+Lackner and J.
+Nunnari, Annu.
+Rev.
+Biochem.
+76:751–780, 2007.) inefficient DNA repair, or both, given that the mechanisms that perform these processes in the organelle are relatively simple compared with those in the nucleus.
+As discussed in Chapter 4, the relatively high rate of evolution of animal mitochondrial genes makes a comparison of mitochondrial DNA sequences especially useful for estimating the dates of relatively recent evolutionary events, such as the steps in primate evolution.
+There are 13 protein-encoding genes in human mitochondrial DNA (Figure 14–65).
+Yet UGA, which is a stop codon elsewhere, is read as tryptophan in the mitochondria of mammals, fungi, and invertebrates.
+Similarly, the codon AGG normally codes for arginine, but it codes for stop in the mitochondria of mammals and codes for serine in the mitochondria of Drosophila (see Table 14–3).
+Such variation suggests that a random drift can occur in the genetic code in mitochondria.
+Presumably, the unusually small number of proteins encoded by the mitochondrial genome makes an occasional change in the meaning of a rare codon tolerable, whereas such a change in a larger genome would alter the function of many proteins and thereby destroy the cell.
+Interestingly, in many species, one or two tRNAs for mitochondrial protein synthesis are encoded in the nucleus.
+Some parasites, for example trypanosomes, have not retained any tRNA genes in their mitochondrial DNA.
+Instead, the required tRNAs are all produced in the cytosol and are thought to be imported into the mitochondrion by special tRNA translocases that are distinct from the mitochondrial protein import system.
+Figure 14–66 Comparison of various sizes of mitochondrial genomes with the genome of bacterial ancestors.
+the complete DNa sequences for thousands of mitochondrial genomes have been determined.
+Clayton Da (2000) Vertebrate mitochondrial DNa—a circle of surprises.
+Exp.
+Cell Res.
+255, 4–9.
+Daley DO & Whelan J (2005) Why genes persist in organelle genomes.
+Genome Biol.
+6, 110.
+de Duve C (2007) the origin of eukaryotes: a reappraisal.
+Nat.
+Rev.
+Genet.
+8, 395–403.
+Dyall SD, Brown Mt & Johnson pJ (2004) ancient invasions: from endosymbionts to organelles.
+Science 304, 253–257.
+Falkenberg M, Larsson NG & Gustafsson CM (2007) DNa replication and transcription in mammalian mitochondria.
+Annu.
+Rev.
+Biochem.
+76, 679–699.
+harel a, Bromberg y, Falkowski pG & Bhattacharya D (2014) Evolutionary history of redox metal-binding domains across the tree of life.
+Proc.
+Natl Acad.
+Sci.
+USA 111, 7042–47.
+hoppins S, Lackner L & Nunnari J (2007) the machines that divide and fuse mitochondria.
+Annu.
+Rev.
+Biochem.
+76, 751–780.
+Larsson NG (2010) Somatic mitochondrial DNa mutations in mammalian aging.
+Annu.
+Rev.
+Biochem.
+79, 683–706.
+Ma h, Xu h & O’Farrell ph (2014) transmission of mitochondrial mutations and action of purifying selection in Drosophila melanogaster.
+Nat.
+Genet.
+46, 393–97.
+Neupert W & herrmann JM (2007) translocation of proteins into mitochondria.
+Annu.
+Rev.
+Biochem.
+76, 723–749.
+rawi a, Louvet-Vallee SS, Djeddi D et al.
+(2011) postfertilization autophagy of sperm organelles prevents paternal mitochondrial DNa transmission.
+Science 334, 1144–47.
+taylor rW, Barron MJ, Borthwick GM et al.
+An important example is the primary cilium that projects like an antenna from the surface of most vertebrate cells (discussed in Chapter 16).
+It is usually short and nonmotile and has micro-tubules in its core, and a number of surface receptors and signaling proteins are concentrated there.
+We shall see later that light and smell receptors are also highly concentrated in specialized cilia.
+The Relationship Between Signal and Response Varies in Different Signaling Pathways
+
+The function of an intracellular signaling system is to detect and measure a specific stimulus in one location of a cell and then generate an appropriately timed and measured response at another location.
+The system accomplishes this task by sending information in the form of molecular “signals” from the sensor to the target, often through a series of intermediaries that do not simply pass the signal along but process it in various ways.
+All signaling systems do not work in precisely the same way: each has evolved specialized behaviors that produce a response that is appropriate for the cell function that system controls.
+In the following paragraphs, we list some of these behaviors and describe how they vary in different systems, as a foundation for more detailed discussions later.
+1.
+Response timing varies dramatically in different signaling systems, according to the speed required for the response.
+In some cases, such as synaptic signaling (see Figure 15–2C), the response can occur within milliseconds.
+In other cases, as in the control of cell fate by morphogens during development, a full response can require hours or days.
+2.
+Sensitivity to extracellular signals can vary greatly.
+The GPCR superfamily includes rhodopsin, the light-activated protein in the vertebrate eye, as well as the large number of olfactory receptors in the vertebrate nose.
+Other family members are found in unicellular organisms: the receptors in yeasts that recognize secreted mating factors are an example.
+It is likely that the GPCRs that mediate cell–cell signaling in multicellular organisms evolved from the sensory receptors in their unicellular eukaryotic ancestors.
+It is remarkable that almost half of all known drugs work through GPCRs or the signaling pathways GPCRs activate.
+Of the many hundreds of genes in the human genome that encode GPCRs, about 150 encode orphan receptors, for which the ligand is unknown.
+Many of them are likely targets for new drugs that remain to be discovered.
+When an extracellular signal molecule binds to a GPCR, the receptor undergoes a conformational change that enables it to activate a trimeric GTP-binding protein (G protein), which couples the receptor to enzymes or ion channels in the membrane.
+In some cases, the G protein is physically associated with the receptor before the receptor is activated, whereas in others it binds only after receptor activation.
+Most vertebrate cell types make eicosanoids, including prostaglandins, which have many biological activities.
+They participate
+
+RETICULUMPI 4,5-bisphosphate [PI(4,5)P2] inositol 1,4,5-trisphosphate (IP3)
+
+Figure 15–28 The hydrolysis of PI(4,5) P2 by phospholipase C-β.
+Two second messengers are produced directly from the hydrolysis of PI(4,5)P2: inositol 1,4,5-trisphosphate (IP3), which diffuses through the cytosol and releases Ca2+ from the endoplasmic reticulum, and diacylglycerol, which remains in the membrane and helps to activate protein kinase C (PKC; see Figure 15–29).
+There are several classes of phospholipase
+
+C: these include the β class, which is activated by GPCRs; as we see later, the γ class is activated by a class of enzyme-coupled receptors called receptor tyrosine kinases (RTKs).
+CaM-kinase II activation can thereby serve as a memory trace of a prior Ca2+ pulse, and it seems to have a role in some types of memory and learning in the vertebrate nervous system.
+A different set of GPCRs acts in a similar way in some vertebrates to mediate responses to pheromones, chemical signals detected in a different part of the nose that are used in communication between members of the same species.
+Humans, however, are thought to lack functional pheromone receptors.
+Vertebrate vision employs a similarly elaborate, highly sensitive, signal-detection process.
+Cyclic-nucleotide-gated ion channels are also involved, but the crucial cyclic nucleotide is cyclic GMP (Figure 15–37) rather than cAMP.
+As with cAMP, a continuous rapid synthesis (by guanylyl cyclase) and rapid degradation (by cyclic GMP phosphodiesterase) controls the concentration of cyclic GMP in the cytosol.
+In visual transduction responses, which are the fastest G-protein-mediated responses known in vertebrates, the receptor activation stimulated by light causes a fall rather than a rise in the level of the cyclic nucleotide.
+The pathway has been especially well studied in rod photoreceptors (rods) in the vertebrate retina.
+Rods are responsible for noncolor vision in dim light, whereas cone photoreceptors (cones) are responsible for color vision in bright light.
+A primary cilium extends from the surface of most vertebrate cells, where it serves as a signaling organelle.
+Rhodopsin is a member of the GPCR family, but the activating extracellular signal is not a molecule but a photon of light.
+500 G-protein (transducin) molecules are activated 500 cyclic GMP phosphodiesterase molecules are activated 105 cyclic GMP molecules are hydrolyzed 106–107 Na+ ions per second are prevented from entering the cell for a period of ~1 second membrane potential is altered by 1 mV
+
+Figure 15–41 Amplification in the light-induced catalytic cascade in vertebrate rods.
+The red arrows indicate the steps where amplification occurs, with the thickness of the arrow roughly indicating the magnitude of the amplification.
+Figure 15–42 The roles of GPCR kinases (GRKs) and arrestins in GPCR desensitization.
+A GRK phosphorylates only activated receptors because it is the activated GPCR that activates the GRK.
+The binding of an arrestin to the phosphorylated receptor prevents the receptor from binding to its G protein and also directs its endocytosis (not shown).
+Mice that are deficient in one form of arrestin fail to desensitize in response to morphine, for example, attesting to the importance of arrestins for desensitization.
+As with rhodopsin, once a receptor has been phosphorylated by a GRK, it binds with high affinity to a member of the arrestin family of proteins (Figure 15–42).
+The bound arrestin can contribute to the desensitization process in at least two ways.
+First, it prevents the activated receptor from interacting with G proteins.
+Second, it serves as an adaptor protein to help couple the receptor to the clathrin-dependent endocytosis machinery (discussed in Chapter 13), inducing receptor-mediated endocytosis.
+The fate of the internalized GPCR–arrestin complex depends on other proteins in the complex.
+It also plays a key part in promoting the survival and growth of many cell types in both invertebrates and vertebrates, as we now discuss.
+Both are secreted signal molecules, which act as local mediators and morphogens in many developing invertebrate and vertebrate tissues.
+Both proteins are modified by covalently attached lipids, depend on secreted or cell-surface-bound heparan sulfate proteoglycans (discussed in Chapter 19) for their action, and activate latent transcription regulators by inhibiting their degradation.
+They both trigger a switch from transcriptional repression to transcriptional activation, and excessive signaling along either pathway in adult cells can lead to cancer.
+They even use some of the same intracellular signaling proteins and sometimes collaborate to mediate a response.
+The Hedgehog proteins were discovered in Drosophila, where this protein family has only one member.
+Mutation of the Hedgehog gene produces a larva covered with spiky processes (denticles), like a hedgehog.
+At least three genes encode Hedgehog proteins in vertebrates—Sonic, Desert, and Indian hedgehog.
+The active forms of all Hedgehog proteins are covalently coupled to cholesterol, as well as to a fatty acid chain.
+The cholesterol is added during an unusual processing step, in which a precursor protein cleaves itself to produce a smaller, cholesterol-containing signal protein.
+Most of what we know about the Hedgehog signaling pathway came initially from genetic studies in flies, and it is the fly pathway that we summarize here.
+The effects of Hedgehog are mediated by a latent transcription regulator called Cubitus interruptus (Ci), the regulation of which is reminiscent of the regulation of β-catenin by Wnts.
+In the absence of a Hedgehog signal, Ci is ubiquitylated and proteolytically cleaved in proteasomes.
+Instead of being completely degraded, however, Ci is processed to form a smaller fragment, which accumulates in the nucleus, where it acts as a transcriptional repressor, helping to keep Hedgehog-responsive genes silent.
+The proteolytic processing of the Ci protein depends on its phosphorylation by three protein kinases—PKA and two kinases also used in the Wnt pathway, namely GSK3 and CK1.
+As in the Wnt pathway, the proteolytic processing occurs in a multiprotein complex.
+The complex includes the protein kinase Fused and a scaffold protein Costal2, which stably associates with Ci, recruits the three other kinases, and binds the complex to microtubules, thereby keeping unprocessed Ci out of the nucleus (Figure 15–61A).
+Patched inactive Smoothened microtubule Costal2 Fused large Ci protein PHOSPHORYLATION OF Ci BY PKA, GSK3, AND CK1 iHog Ig-like domain fbronectin-type-III-like domain vesicle cleaved Ci protein in complex with co-repressor
+
+Hedgehog functions by blocking the proteolytic processing of Ci, thereby changing it into a transcriptional activator.
+It does this by a convoluted signaling process that depends on three transmembrane proteins: Patched, iHog, and Smoothened.
+Even less is known about the more complex Hedgehog pathway in vertebrate cells.
+In addition to there being at least three types of vertebrate Hedgehog proteins, there are three Ci-like transcription regulator proteins (Gli1, Gli2, and Gli3) downstream of Smoothened.
+Gli2 and Gli3 are most similar to Ci in structure and function, and Gli3 has been shown to undergo proteolytic processing like Ci and to act as either a transcriptional repressor or a transcriptional activator.
+Moreover, in vertebrates, Smoothened, upon activation, becomes localized to the surface of the primary cilium (discussed in Chapter 16), where the Gli proteins are also concentrated, thereby increasing the speed and efficiency of signaling.
+Hedgehog signaling can promote cell proliferation, and excessive Hedgehog signaling can lead to cancer.
+Toll receptors in Drosophila and Toll-like receptors in vertebrates, for example, recognize pathogens and activate this pathway in triggering innate immune responses (discussed in Chapter 24).
+The receptors for tumor necrosis factor α (TNFα) and interleukin-1 (IL1), which are vertebrate cytokines especially important in inducing inflammatory responses, also activate this signaling pathway.
+The Toll, Toll-like, and IL1 receptors belong to the same family of proteins, whereas TNF receptors belong to a different family; all of them, however, act in similar ways to activate NFκB.
+Steroid hormones—which include cortisol, the steroid sex hormones, vitamin D (in vertebrates), and the molting hormone ecdysone (in insects)—are all made from cholesterol.
+The thyroid hormones, which are made from the amino acid tyrosine, act to increase the metabolic rate of many cell types, while the retinoids, such as retinoic acid, are made from vitamin A and have important roles as local mediators in vertebrate development.
+Small variations in actin amino acid sequence can cause significant functional differences: In vertebrates, for example, there are three isoforms of actin, termed α, β, and γ, that differ slightly in their amino acid sequences and have distinct functions.
+In a non-muscle vertebrate cell, actin half-life in filaments is only 30 seconds, demonstrating that cellular factors modify the dynamic behavior of actin filaments.
+Actin-binding proteins dramatically alter actin filament dynamics and organization through spatial and temporal control of monomer availability, filament nucleation, elongation, and depolymerization.
+In the following sections, we describe the ways in which these accessory proteins modify actin function in the cell.
+In most non-muscle vertebrate cells, approximately 50% of the actin is in filaments and 50% is soluble—and yet the soluble monomer concentration is 50–200 μM, well above the critical concentration.
+Why does so little of the actin polymerize into filaments?
+The reason is that the cell contains proteins that bind to the actin monomers and make polymerization much less favorable (an action similar to that of the drug latrunculin).
+A small protein called thymosin is the most abundant of these proteins.
+Actin monomers bound to thymosin are in a locked state, where they cannot associate with either the plus or minus ends of actin filaments and can neither hydrolyze nor exchange their bound nucleotide.
+How do cells recruit actin monomers from this buffered storage pool and use them for polymerization?
+The answer depends on another monomer-binding protein called profilin.
+Profilin binds to the face of the actin monomer opposite the ATP-binding cleft, blocking the side of the monomer that would normally associate with the filament minus end, while leaving exposed the site on the monomer that binds to the plus end (Figure 16–15).
+When the profilin–actin complex binds a free plus end, a conformational change in actin reduces its affinity for profilin and the profilin falls off, leaving the actin filament one subunit longer.
+Profilin competes with thymosin for binding to individual actin monomers.
+Thus, by regulating the local activity of profilin, cells can control the movement of actin subunits from the sequestered thymosin-bound pool onto filament plus ends.
+Several mechanisms regulate profilin activity, including profilin phosphorylation and profilin binding to inositol phospholipids.
+These mechanisms can define the sites where profilin acts.
+Close relatives of spectrin are found in the cortex of most other vertebrate cell types, where they also help to shape and stiffen the surface membrane.
+A particularly striking example of spectrin’s role
+
+Figure 16–23 The formation of two types of actin filament bundles.
+(A) Fimbrin cross-links actin filaments into tight bundles, which exclude the motor protein myosin II from participating in the assembly.
+In contrast, α-actinin, which is a homodimer, cross-links actin filaments into loose bundles, which allow myosin (not shown) to incorporate into the bundle.
+Fimbrin and α-actinin tend to exclude one another because of the very different spacing of the actin filament bundles that they form.
+(B) Electron micrograph of purified α-actinin molecules.
+In vertebrates, running, walking, swimming, and flying all depend on the rapid contraction of skeletal muscle on its scaffolding of bone, while involuntary
+
+Figure 16–28 Direct evidence for the motor activity of the myosin head.
+In this experiment, purified myosin heads were attached to a glass slide, and then actin filaments labeled with fluorescent phalloidin were added and allowed to bind to the myosin heads.
+(A) When ATP was added, the actin filaments began to glide along the surface, owing to the many individual steps taken by each of the dozens of myosin heads bound to each filament.
+The video frames shown in this sequence were recorded about 0.6 second apart; the two actin filaments shown (one red and one green) were moving in opposite directions at a rate of about 4 μm/sec.
+(B) Diagram of the experiment.
+The large red arrows indicate the direction of actin filament movement (Movie 16.2).
+(A, courtesy of James Spudich.)
+
+ATTACHED At the start of the cycle shown in this fgure, plus a myosin head lacking a bound nucleotide is locked end tightly onto an actin flament in a rigor confguration (so named because it is responsible for rigor mortis, the rigidity of death).
+It consists of a long, repeated chain of tiny contractile units— called sarcomeres, each about 2.2 μm long—which give the vertebrate myofibril its striated appearance (Figure 16–32).
+Each sarcomere is formed from a miniature, precisely ordered array of parallel and partly overlapping thin and thick filaments.
+The thin filaments are composed of actin and associated proteins, and they are attached at their plus ends to a Z disc at each end of the sarcomere.
+Unlike their vertebrate counterparts, these myosin filaments have a hollow center, as seen in the enlargement on the right.
+The geometry of the hexagonal lattice is slightly different in vertebrate muscle.
+(From J.
+Auber,
+
+J.
+de Microsc.
+8:197–232, 1969.
+With permission from Societé Française de Microscopie Électronique.) plus end minus end of actin nebulin actin (thin flament)
+
+Opposing pairs of an even longer template protein, called titin, position the thick filaments midway between the Z discs.
+Titin acts as a molecular spring, with a long series of immunoglobulin-like domains that can unfold one by one as stress is applied to the protein.
+elegans, whose sarcomeres are longer than those in vertebrates, titin is longer as well, suggesting that it serves also as a molecular ruler, determining in this case the overall length of each sarcomere.
+The Ca2+-dependence of vertebrate skeletal muscle contraction, and hence its dependence on commands transmitted via nerves, is due entirely to a set of specialized accessory proteins that are closely associated with the actin thin filaments.
+Some myosins are found only in plants, and some are found only in vertebrates.
+Similarly, the rod and cone cells of the vertebrate retina possess a primary cilium equipped with an expanded tip called the outer segment, which is specialized for converting light into a neural signal (see Figure 15–38).
+Maintenance of the outer segment requires continuous IFT-mediated transport of large quantities of lipids and proteins into the cilium, at rates of up to 2000 molecules per minute.
+The links between cilia function and the senses of sight and smell are underscored by Bardet-Biedl syndrome, a set of disorders associated with defects in IFT, the cilium, or the basal body.
+But the third major type of cytoskeletal protein, the intermediate filament, forms a cytoplasmic filament only in some metazoans—including vertebrates, nematodes, and mollusks.
+Intermediate filaments are particularly prominent in the cytoplasm of cells that are subject to mechanical stress and are generally not found in animals that have rigid exoskeletons, such as arthropods and echinoderms.
+It seems that intermediate filaments impart mechanical strength to tissues for the squishier animals.
+Members of another family of intermediate filaments, called neurofilaments, are found in high concentrations along the axons of vertebrate neurons (Figure 16–70).
+Thus, although plectin may not be necessary for the initial formation and assembly of intermediate filaments, its cross-linking action is required to provide cells with the strength they need to withstand the mechanical stresses inherent to vertebrate life.
+GTP-binding proteins called septins serve as an additional filament system in all eukaryotes except terrestrial plants.
+Septins assemble into nonpolar filaments that form rings and cagelike structures, which act as scaffolds to compartmentalize membranes into distinct domains, or recruit and organize the actin and microtubule cytoskeletons.
+First identified in budding yeast, septin filaments localize to the neck between a dividing yeast mother cell and its growing bud (Figure 16–73A).
+At this location, septins block the movement of proteins from one side of the bud neck to the other, thereby concentrating cell growth preferentially within the bud.
+Septins also recruit the actin–myosin machinery that forms the contractile ring required for cytokinesis.
+In animal cells, septins function in cell division, migration, and vesicle trafficking.
+In vertebrates, neural crest cells are remarkable for their long-distance migrations from their site of origin in the neural tube to a variety of sites throughout the embryo (see Movie 21.5).
+Long-distance crawling is fundamental to the construction of the entire nervous system: it is in this way that the actin-rich growth cones at the advancing tips of developing axons travel to their eventual synaptic targets, guided by combinations of soluble signals and signals bound to cell surfaces and extracellular matrix along the way.
+The adult animal also seethes with crawling cells.
+Although poorly understood, this two-way mechanical interaction between cells and their physical environment is thought to help vertebrate tissues organize themselves.
+Cell Polarization Is Controlled by Members of the Rho Protein Family
+
+Cell migration requires long-distance communication and coordination between one end of a cell and the other.
+During directed migration, it is important that the front end of the cell remain structurally and functionally distinct from the back end.
+The mechanisms that generate cell polarity in vertebrates are only beginning to be explored.
+In all known cases, however, the cytoskeleton has a central role, and many of the molecular components have been evolutionarily conserved.
+The establishment of many kinds of cell polarity depends on the local regulation of the actin cytoskeleton by external signals.
+Many of these signals seem to converge inside the cell on a group of closely related monomeric GTPases that are members of the Rho protein family—Cdc42, Rac, and Rho.
+Like other monomeric GTPases, the Rho proteins act as molecular switches that cycle between an active GTP-bound state and an inactive GDP-bound state (see Figure 3–66).
+In vertebrate cells, by contrast, there are four Cdks.
+Two interact with G1-cyclins, one with G1/Sand S-cyclins, and one with Sand M-cyclins.
+In this chapter, we simply refer to the different cyclin–Cdk complexes as G1-Cdk, G1/S-Cdk, S-Cdk, and M-Cdk.
+Table 17–1 lists the names of the individual Cdks and cyclins.
+How do different cyclin–Cdk complexes trigger different cell-cycle events?
+The answer, at least in part, seems to be that the cyclin protein does not simply activate its Cdk partner but also directs it to specific target proteins.
+As a result, each cyclin–Cdk complex phosphorylates a different set of substrate proteins.
+The same cyclin–Cdk complex can also induce different effects at different times in the cycle, probably because the accessibility of some Cdk substrates changes during the cell cycle.
+Certain proteins that function in mitosis, for example, may become available for phosphorylation only in G2.
+Figure 17–11 Cyclin–Cdk complexes of the cell-cycle control system.
+The concentrations of the three major cyclin types oscillate during the cell cycle, while the concentrations of Cdks (not shown) do not change and exceed cyclin amounts.
+In late g1, rising g1/s-cyclin levels lead to the formation of g1/s-Cdk complexes that trigger progression through the start transition.
+dephosphorylation activates m-Cdk at the Onset of mitosis
+
+M-Cdk activation begins with the accumulation of M-cyclin (cyclin B in vertebrate cells; see Table 17–1).
+In embryonic cell cycles, the synthesis of M-cyclin is constant throughout the cell cycle, and M-cyclin accumulation results from the high stability of the protein in interphase.
+In most cell types, however, M-cyclin synthesis increases during G2 and M, owing primarily to an increase in M-cyclin gene transcription.
+The increase in M-cyclin protein leads to a corresponding accumulation of M-Cdk (the complex of Cdk1 and M-cyclin) as the cell approaches mitosis.
+Some cells—notably the cells of higher plants and the oocytes of many vertebrates—do not have centrosomes, and microtubule-dependent motor proteins and other proteins associate with microtubule minus ends to organize and focus the spindle poles.
+Figure 17–23 The metaphase mitotic spindle in an animal cell.
+The plus ends of the microtubules project away from the spindle pole, while the minus ends are anchored at the spindle poles, which in this example are organized by centrosomes.
+kinetochore microtubules connect the spindle poles with the kinetochores of sister chromatids, while interpolar microtubules from the two poles interdigitate at the spindle equator.
+astral microtubules radiate out from the poles into the cytoplasm.
+The function of the mitotic spindle depends on numerous microtubule-dependent motor proteins.
+As discussed in Chapter 16, these proteins belong to two families—the kinesin-related proteins, which usually move toward the plus end of microtubules, and dyneins, which move toward the minus end.
+In vertebrate cells, the chromosomes then oscillate gently at the metaphase plate, awaiting the signal for the sister chromatids to separate.
+The signal is produced, with a predictable lag time, after the bi-oriented attachment of the last of the chromosomes.
+multiple Forces act on Chromosomes in the spindle
+
+Multiple mechanisms generate the forces that move chromosomes back and forth after they are attached to the spindle, and produce the tension that is so important for the stabilization of correct attachments.
+In anaphase, similar forces pull the separated chromatids to opposite ends of the spindle.
+Three major spindle forces are particularly critical, although their strength and importance vary at different stages of mitosis.
+The first major force pulls the kinetochore and its associated chromatid along the kinetochore microtubule toward the spindle pole.
+It is produced by proteins at the kinetochore itself.
+By an uncertain mechanism, depolymerization at the plus end of the microtubule generates a force that pulls the kinetochore poleward.
+This force pulls on chromosomes during prometaphase and metaphase but is particularly important for moving sister chromatids toward the poles after they separate in anaphase.
+Interestingly, this kinetochore-generated poleward force does not require ATP or motor proteins.
+This might seem implausible at first, but it has been shown that purified kinetochores in a test tube, with no ATP present, can remain attached to depolymerizing microtubules and thereby move.
+The energy that drives the movement is stored in the microtubule and is released when the microtubule depolymerizes; it ultimately comes from the hydrolysis of GTP that occurs after a tubulin subunit adds to the end of a microtubule (discussed in Chapter 16).
+Figure 17–34 How tension might increase microtubule attachment to the kinetochore.
+These diagrams illustrate one speculative mechanism by which bi-orientation might increase microtubule attachment to the kinetochore.
+a single kinetochore is shown for clarity; the spindle pole is on the right.
+(a) When a sisterchromatid pair is unattached to the spindle or attached to just one spindle pole, there is little tension between the outer and inner kinetochores.
+The protein kinase aurora-B is tethered to the inner kinetochore and phosphorylates the microtubule attachment sites, including the ndc80 complex (blue), in the outer kinetochore as shown, thereby reducing the affinity of microtubule binding.
+microtubules therefore associate and dissociate rapidly, and attachment is unstable.
+(B) When bi-orientation is achieved, the forces pulling the kinetochore toward the spindle pole are resisted by forces pulling the other sister kinetochore toward the opposite pole, and the resulting tension pulls the outer kinetochore away from the inner kinetochore.
+as a result, aurora-B is unable to reach the outer kinetochore, and microtubule attachment sites are not phosphorylated.
+microtubule binding affinity is therefore increased, resulting in the stable attachment of multiple microtubules to both kinetochores.
+The dephosphorylation of outer kinetochore proteins depends on a phosphatase that is not shown here.
+How does plus-end depolymerization drive the kinetochore toward the pole?
+One of the most striking aspects of mitosis in vertebrate cells is the continuous oscillatory movement of the chromosomes in prometaphase and metaphase.
+The relative importance of these two forces during anaphase varies in different cell types: in embryonic cells, chromosome movement depends mainly on microtubule flux, for example, whereas movement in yeast and vertebrate somatic cells results primarily from forces generated at the kinetochore.
+Studies of the fertilized eggs of marine invertebrates first revealed the importance of spindle microtubules in determining the placement of the contractile ring.
+After fertilization, these embryos cleave rapidly without intervening periods of growth.
+In this way, the original egg is progressively divided into smaller and smaller cells.
+elegans and Drosophila have identified some of the proteins required for such asymmetric divisions, and some of these proteins seem to have a similar role in vertebrates.
+In the developing vertebrate nervous system, for example, more than half of many types of nerve cells normally die soon after they are formed.
+It seems remarkably wasteful for so many cells to die, especially as the vast majority are perfectly healthy at the time they kill themselves.
+What purposes does this massive cell death serve?
+Striking examples occur in the vertebrate adaptive immune system, where apoptosis eliminates developing T and B lymphocytes that either fail to produce potentially useful antigen-specific receptors or produce self-reactive receptors that make the cells potentially dangerous (discussed in Chapter 24); it also eliminates most of the lymphocytes activated by an infection, after they have helped destroy the responsible microbes.
+In adult tissues that are neither growing nor shrinking, cell death and cell division must be tightly regulated to ensure that they are exactly in balance.
+In vertebrate cells, these responses are governed by the intrinsic, or mitochondrial, pathway of apoptosis, which depends on the release into the cytosol of mitochondrial proteins that normally reside in the intermembrane space of these organelles (see Figure 12–19).
+Some of the released proteins activate a caspase proteolytic cascade in the cytoplasm, leading to apoptosis.
+A key protein in the intrinsic pathway is cytochrome c, a water-soluble component of the mitochondrial electron-transport chain.
+When released into the cytosol (Figure 18–6), it takes on a new function: it binds to an adaptor protein called Apaf1 (apoptotic protease activating factor-1), causing the Apaf1 to oligomerize into a wheel-like heptamer called an apoptosome.
+The Apaf1 proteins in the apoptosome then recruit initiator caspase-9 proteins, which are thought to be activated by proximity in the apoptosome, just as caspase-8 is activated in the DISC.
+The activated caspase-9 molecules then activate downstream executioner caspases to induce apoptosis (Figure 18–7).
+Bcl2 proteins regulate the Intrinsic pathway of Apoptosis
+
+The intrinsic pathway of apoptosis is tightly regulated to ensure that cells kill themselves only when it is appropriate.
+A major class of intracellular regulators of the intrinsic pathway is the Bcl2 family of proteins, which, like the caspase family, has been conserved in evolution from worms to humans; a human Bcl2 protein, for example, can suppress apoptosis when expressed in the worm Caenorhabditis elegans.
+Figure 18–5 The extrinsic pathway of apoptosis activated through Fas death receptors.
+Other extracellular signal molecules that stimulate apoptosis are especially important during vertebrate development: a surge of thyroid hormone in the bloodstream, for example, signals cells in the tadpole tail to undergo apoptosis at metamorphosis.
+In mice, locally produced signal proteins stimulate cells between developing fingers and toes to kill themselves (see Figure 18–2).
+Here, however, we focus on extracellular signal molecules that inhibit apoptosis, which are collectively called survival factors.
+Most animal cells require continuous signaling from other cells to avoid apoptosis.
+This surprising arrangement apparently helps ensure that cells survive only when and where they are needed.
+Nerve cells, for example, are produced in excess in the developing nervous system and then compete for limited amounts of survival factors that are secreted by the target cells that they normally connect to (see Figure 21–81).
+Nerve cells that receive enough survival signals live, while the others die.
+The diagram shows the typical arrangement of junctions in a simple columnar epithelium such as the lining of the small intestine of a vertebrate.
+Here, a single layer of tall cells stands on a basal lamina, with the cells’ uppermost surface, or apex, free and exposed to the extracellular medium.
+On their sides, or lateral surfaces, the cells make junctions with one another.
+Two types of anchoring junctions link the cytoskeletons of adjacent cells: adherens junctions are anchorage sites for actin filaments; desmosomes are anchorage sites for intermediate filaments.
+Two additional types of anchoring junctions link the cytoskeleton of the epithelial cells to the basal lamina: actin-linked cell–matrix junctions anchor actin filaments to the matrix, while hemidesmosomes anchor intermediate filaments to it.
+Figure 19–1 Two main ways in which animal cells are bound together.
+adherens junction connects actin flament bundle in one cell with that in the next cell desmosome connects intermediate flaments in one cell to those in the next cell gap junction allows the passage of small water-soluble molecules from cell to cell
+
+Figure 19–2 A summary of the various cell junctions found in a vertebrate epithelial cell, classified according to their primary functions.
+In the most apical portion of the cell, the relative positions of the junctions are the same in nearly all vertebrate epithelia.
+the tight junction occupies the most apical position, followed by the adherens junction (adhesion belt) and then by a special parallel row of desmosomes; together these form a structure called a junctional complex.
+Gap junctions and additional desmosomes are less regularly organized.
+two types of cell-matrix anchoring junctions tether the basal surface of the cell to the basal lamina.
+In the classical cadherins of vertebrates there are 5 of these domains, and in desmogleins and desmocollins there are  4 or 5, but some nonclassical cadherins have more than 30.
+the intracellular portions are more varied, reflecting interactions with a wide variety of intracellular ligands, including signaling molecules and adaptor proteins that connect the cadherin to the cytoskeleton.
+In the vertebrate embryo, for example, changes in cadherin expression are seen when the neural tube forms and pinches off from the overlying ectoderm: neural tube cells lose E-cadherin and acquire other cadherins, including N-cadherin, while the cells in the overlying ectoderm continue to express E-cadherin (Figure 19–8A and B).
+Figure 19–8 Changing patterns of cadherin expression during construction of the vertebrate nervous system.
+an example is the formation of the neural tube in early vertebrate development (see Figure 19–8).
+Figure 19–15 Remodeling of cell–cell adhesions in embryonic Drosophila epithelium.
+Depicted at left is a group of cells in the outer epithelium of a Drosophila embryo.
+During germ-band extension, cells converge toward each other (middle) on the dorsal–ventral axis and then extend (right) along the anterior–posterior axis.
+the result is intercalation: cells that were originally far apart along the dorsal–ventral axis (dark green) are inserted between the cells (light green) that separated them.
+With permission from aaaS.) in vertebrates but are not found, for example, in Drosophila.
+They are present in most mature vertebrate epithelia and are particularly plentiful in tissues that are subject to high levels of mechanical stress, such as heart muscle and the epidermis, the epithelium that forms the outer layer of the skin.
+Figure 19–16A shows the general structure of a desmosome, and Figure 19–16B shows some of the proteins that form it.
+Connexins are the predominant gap-junction proteins in vertebrates, with 21 isoforms in humans.
+Innexins are found in the gap junctions of invertebrates.
+Gap junctions have a pore size of about 1.4 nm, which allows the exchange of inorganic ions and other small water-soluble molecules, but not of macromolecules such as proteins or nucleic acids (Figure 19–24).
+An electric current injected into one cell through a microelectrode causes an electrical disturbance in the neighboring cell, due to the flow of ions carrying electric charge through gap junctions.
+In vertebrates, for example, electrical coupling through gap junctions synchronizes the contractions of heart muscle cells as well as those of the smooth muscle cells responsible for the peristaltic movements of the intestine.
+Gap junctions also occur in many tissues whose cells are not electrically excitable.
+In principle, the sharing of small metabolites and ions provides a mechanism for coordinating the activities of individual cells in such tissues and for smoothing out random fluctuations in small-molecule concentrations in different cells.
+a Gap-Junction Connexon Is Made of Six transmembrane Connexin Subunits
+
+Connexins are four-pass transmembrane proteins, six of which assemble to form a hemichannel, or connexon.
+Their main role, in vertebrates at least, is in governing the traffic of white blood cells into normal lymphoid organs and any inflamed tissues.
+In this section, we describe the major features of the extracellular matrix in animal tissues, with an emphasis on vertebrates.
+We begin with an overview of the major classes of macromolecules in the matrix, after which we turn to the structure and function of the basal lamina, the thin layer of specialized extracellular matrix that lies beneath all epithelial cells.
+In the sections that follow, we then describe the varied types of cell–matrix junctions through which cells are connected to the matrix.
+the Extracellular Matrix Is Made and Oriented by the Cells Within It
+
+The macromolecules that constitute the extracellular matrix are mainly produced locally by cells in the matrix.
+As we discuss later, these cells also help to organize the matrix: the orientation of the cytoskeleton inside the cell can control the orientation of the matrix produced outside.
+In most connective tissues, the matrix macromolecules are secreted by cells called fibroblasts (Figure 19–30).
+this ubiquitous molecule in vertebrates consists of a single long chain of up to 25,000 sugar monomers.
+Note the absence of sulfate groups.
+95% carbohydrate by weight, mostly in the form of long, unbranched GAG chains, each typically about 80 sugars long.
+In principle, proteoglycans have the potential for almost limitless heterogeneity.
+Even a single type of core protein can carry highly variable numbers and types of attached GAG chains.
+Moreover, the underlying repeating sequence of disaccharides in each GAG can be modified by a complex pattern of sulfate groups.
+The core proteins, too, are diverse, though many of them share some characteristic domains such as the LINK domain, involved in binding to GAGs.
+Proteoglycans can be huge.
+With permission from academic press.)
+
+Many vertebrate tissues, such as skin, blood vessels, and lungs, need to be both strong and elastic in order to function.
+A network of elastic fibers in the extracellular matrix of these tissues gives them the resilience to recoil after transient stretch (Figure 19–44).
+Elastic fibers are at least five times more extensible than a rubber band of the same cross-sectional area.
+The best-understood member of this class of matrix proteins is fibronectin, a large glycoprotein found in all vertebrates and important for many cell– matrix interactions.
+This repeat is among the most common of all protein domains in vertebrates.
+Fibronectin Binds to Integrins
+
+One way to analyze a complex multifunctional protein molecule such as fibronectin is to synthesize individual regions of the protein and test their ability to bind other proteins.
+By these and other methods, it was possible to show that one region of fibronectin binds to collagen, another to proteoglycans, and another to specific integrins on the surface of various types of cells (see Figure 19–47B).
+Synthetic peptides corresponding to different segments of the integrin-binding domain were then used to show that binding depends on a specific tripeptide sequence (Arg-Gly-Asp, or RGD) that is found in one of the type III repeats (see Figure 19–47C).
+Even very short peptides containing this RGD sequence can compete with fibronectin for the binding site on cells, thereby inhibiting the attachment of the cells to a fibronectin matrix.
+Several extracellular proteins besides fibronectin also have an RGD sequence that mediates cell-surface binding.
+In vertebrates, the basal lamina that surrounds the muscle cell separates the nerve and muscle cell plasma membranes at the synapse, and the synaptic region of the lamina has a distinctive chemical character,
+
+Figure 19–53 A model of the molecular structure of a basal lamina.
+(a) the basal lamina is formed by specific interactions (B) between the proteins laminin, type IV collagen, and nidogen, and the proteoglycan perlecan.
+Arrows in (B) connect molecules that can bind directly to each other.
+there are various isoforms of type IV collagen and laminin, each with a distinctive tissue distribution.
+The largest group, with about 50 members in vertebrates, is the matrix metalloproteases, which depend on bound Ca2+ or Zn2+ for activity.
+The second group is the serine proteases, which have a highly reactive serine in their active site.
+The β1 subunit forms dimers with at least 12 distinct α subunits and is found on almost all vertebrate cells: α5β1 is a fibronectin receptor and α6β1 is a laminin
+
+Figure 19–56 Hemidesmosomes.
+(a) hemidesmosomes spot-weld epithelial cells to the basal lamina, linking laminin outside the cell to keratin filaments inside it.
+(B) Molecular components of a hemidesmosome.
+a specialized integrin (α6β4 integrin) spans the membrane, attaching to keratin filaments intracellularly via adaptor proteins called plectin and Bp230, and to laminin extracellularly.
+the adhesive complex also contains, in parallel with the integrin, an unusual collagen family member known as collagen type XVII; this has a membrane-spanning domain attached to its extracellular collagenous portion.
+v-Src was unmistakably similar, but not identical, to a gene—c-Src—that was discovered in the normal vertebrate genome.
+c-Src had evidently been caught up accidentally by the retrovirus from the genome of a previously infected host cell, and it had undergone mutation in the process to become an oncogene (v-Src).
+This Nobel Prize-winning finding was followed by a flood of discoveries of other viral oncogenes carried by retroviruses that cause cancer in nonhuman animals.
+Each such oncogene turned out to have a counterpart proto-oncogene in the normal vertebrate genome.
+As was the case for Src, these other oncogenes generally differed from their normal counterparts, either in structure or in level of expression.
+But how did this relate to typical human cancers, most of which are not infectious and in which retroviruses play no part?
+Figure 20–17 Cancer-critical mutations fall into two readily distinguishable categories, dominant and recessive.
+In this diagram, activating mutations are represented by solid red boxes, inactivating mutations by hollow red boxes.
+(A) Oncogenes act in a dominant manner: a gain-of-function mutation in a single copy of the cancer-critical gene can drive a cell toward cancer.
+(B) Mutations in tumor suppressor genes, on the other hand, generally act in a recessive manner: the function of both alleles of the cancer-critical gene must be lost to drive a cell toward cancer.
+Although in this diagram the second allele of the tumor suppressor gene is inactivated by mutation, it is often inactivated instead by loss of the second chromosome.
+Not shown is the fact that mutation of some tumor suppressor genes can have an effect even when only one of the two gene copies is damaged.
+Remarkably, however, research in the past 30 years has revealed that much of the basic machinery of development is essentially the same in all animals—not just in all vertebrates, but in all the major phyla of invertebrates too.
+Recognizably similar, evolutionarily related molecules define the specialized animal cell types, mark the differences between body regions, and help create the animal body pattern.
+Homologous proteins are often functionally interchangeable between very different species.
+Thus, a human protein produced artificially in a fly, for example, can perform the same function as the fly’s own version of that protein (Figure 21–2).
+Thanks to an underlying unity of mechanisms, developmental biologists have been making great strides toward a coherent understanding of animal development.
+We begin this chapter with an overview of some of the basic mechanisms that operate in animal development.
+We then discuss, in sequence, how cells in the embryo diversify to form patterns in space, how the timing of developmental events is controlled, how cell movements contribute to morphogenesis, and how the size of an animal is regulated.
+We end by considering the most challenging aspect of development—the mechanisms that enable a highly complex nervous system to form.
+Thus, despite their remarkable diversity, animals as different as worms, mollusks, insects, and vertebrates share anatomical features that are fundamental to this way of life.
+Some parts of the developmental machinery revealed in this way are conserved between flies and vertebrates, some parts not.
+But the logic of the experimental approach and the general strategies of genetic control that it revealed have transformed our understanding of multicellular development in general.
+Like the eggs of other insects, but unlike most vertebrates, the Drosophila egg—shaped like a cucumber—begins its development with an extraordinarily rapid series of nuclear divisions without cell division, producing multiple nuclei in a common cytoplasm—a syncytium.
+The nuclei then migrate to the cell cortex, forming a structure called the syncytial blastoderm.
+(Curiously, Drosophila Toll and vertebrate Toll-like proteins also operate in innate immune responses, as discussed in Chapter 24).
+The localized activation of Toll controls the distribution of Dorsal, a transcription regulator of the NFκB family discussed in Chapter 15.
+The Toll-regulated activity of Dorsal, like that of NFκB, depends on the translocation of Dorsal from the cytosol, where it is held in an inactive form, to the nucleus, where it regulates gene expression (see Figure 15–62).
+In the newly laid egg, both Dorsal mRNA and protein are distributed uniformly in the cytosol.
+After the nuclei in the syncytial blastoderm have migrated to the surface of the embryo, but before cellularization (see Figure 21–15), Toll receptor activation on the ventral side induces a remarkable redistribution of the Dorsal protein.
+a hierarchy of Inductive Interactions Subdivides the Vertebrate embryo
+
+The molecular genetic analysis of Drosophila development has uncovered how a cascade of transcription regulators and signaling pathways subdivides the embryo.
+The same principle of progressive pattern refinement is used during the development of all animal embryos, including vertebrates.
+Remarkably, conservation is not restricted to the general strategy of pattern formation, but also extends to many of the molecules involved.
+As mentioned previously, the earliest phases of vertebrate development are surprisingly variable, even between closely related species, and it is even hard to say precisely how the axes of an early fly embryo correspond to those of an early frog or mouse embryo.
+In the following pages, we discuss how vertebrate embryos are patterned by the interplay of signaling molecules and transcription regulators.
+We begin by discussing the formation and patterning of the embryonic axes in amphibians, taking the frog Xenopus as our example.
+The discovery of this signaling center, called the Organizer, led the way to a pioneering analysis of the chain of inductive interactions that establish the framework of the vertebrate body.
+In contrast to the Drosophila syncytial embryo, the fertilized frog egg undergoes rapid cleavage divisions that result in an embryo consisting of thousands of cells.
+Patterning must therefore be mediated by extracellular signal molecules
+
+Figure 21–28 Blastula fate map in a frog embryo.
+the endoderm derives  from the most vegetal blastomeres (yellow), the ectoderm from the most animal (blue), and the mesoderm from a middle set (green) that contributes also to endoderm and ectoderm.
+Different cell types derive from different positions along the dorsoventral axis.
+Figure 21–29 Induction of a secondary axis by the Organizer.
+an amphibian embryo receives a graft of a small cluster of cells taken from a specific site, called the Organizer region, on the dorsal side of another embryo at the same stage.
+Signals from the graft organize the behavior of neighboring cells of the host embryo, causing development of a pair of conjoined (Siamese) twins.
+See Movie 21.4.
+[after
+
+J.
+holtfreter and V.
+hamburger, in analysis of Development (B.h.
+Willier, p.a.
+Weiss and V.
+hamburger, eds), pp.
+230–296.
+philadelphia: Saunders, 1955.] 1168 Chapter 21: Development of Multicellular Organisms that diffuse through the embryo from cell to cell, not by transcription regulators that move through the cytoplasm of a syncytium.
+Not surprisingly, the Organizer is now known to be a major source of secreted protein signals.
+a competition Between Secreted Signaling proteins patterns the Vertebrate embryo
+
+The signal molecules that pattern the frog embryo along the animal-vegetal (A-V) axis belong to the TGFβ family: they are secreted by a signaling center at the vegetal pole and form concentration gradients along the A-V axis.
+Knowing the signals that specify the three germ layers and various tissue types of the vertebrate body, one can reproduce this specification in a culture dish.
+the Insect Dorsoventral axis corresponds to the Vertebrate Ventral-Dorsal axis
+
+The signaling systems that pattern the D-V axis in Drosophila and in vertebrates are similar.
+In Drosophila, as we saw, Dpp and its inhibitor Sog are responsible, whereas in vertebrates, BMP and its inhibitors Chordin and Noggin do the job.
+Dpp is a member of the BMP family, while Sog is a homolog of Chordin.
+These and other molecular parallels strongly suggest that this aspect of body patterning has been conserved in evolution from insects to vertebrates.
+Curiously, however, the axis is inverted: dorsal in the fly corresponds to ventral in the vertebrate (Figure 21–31).
+At some point in evolution, it seems that the ancestor of one of these classes of animals took to living life upside-down.
+Hox Genes control the Vertebrate a-p axis
+
+The conservation of developmental mechanisms between Drosophila and vertebrates extends beyond the D-V signaling system.
+Hox genes are found in almost every animal species studied, where they are often grouped in complexes similar to the insect Hox complex.
+In mice and humans, for example, there are four such complexes—called the HoxA, HoxB, HoxC, and HoxD complexes—each on a different chromosome.
+Individual genes in each complex can be recognized by their sequences as counterparts of specific members of the Drosophila set.
+Indeed, mammalian Hox genes can function in Drosophila as partial replacements for the corresponding Drosophila Hox genes.
+The ordering of the genes within each vertebrate Hox complex is essentially the same as in the insect Hox complex, suggesting that all four vertebrate complexes originated by duplications of a single primordial complex and have preserved its basic organization.
+Most tellingly, when the expression patterns of the Hox genes are examined in the vertebrate embryo, it turns out that the members of each complex are expressed in a head-to-tail series along the axis of the body, just as they are in Drosophila.
+As in Drosophila, vertebrate Hox gene expression patterns are often aligned with vertebrate segments.
+The products of the vertebrate Hox genes, the Hox proteins, specify positional values that control the A-P pattern of parts in the hindbrain, neck, and trunk (as well as some other parts of the body).
+As in Drosophila, when a posterior Hox gene is artificially expressed in an anterior region, it can convert the anterior tissue to
+
+Figure 21–31 The vertebrate body plan as a dorsoventral inversion of the insect body plan.
+Note the correspondence with regard to the circulatory system as well as the gut and nervous system.
+Unlike vertebrates, insects have no system of capillary vessels to contain the blood as it percolates through the tissues.
+Nevertheless, heart development depends on homologous genes in vertebrates and insects, reinforcing the relationship between the two body plans.
+(after e.L.
+Ferguson, Curr.
+Opin.
+Genet.
+Dev.
+6:424–431, 1996.
+With permission from elsevier.)
+
+Bcd, Lab Pb a posterior character.
+Conversely, loss of posterior Hox genes allows the posterior tissue where they are normally expressed to adopt an anterior character (Figure 21–33).
+Because of a redundancy between genes in the four Hox gene clusters, the transformations observed in mouse Hox mutants are not always so straightforward as those in the fly, and they are often incomplete.
+the complexes are thought to have evolved as follows: first, in some common ancestor of worms, flies, and vertebrates, a single primordial homeotic selector gene underwent repeated duplication to form a series of such genes in tandem—the ancestral Hox complex.
+In the Drosophila sublineage, this single complex became split into separate Antennapedia and Bithorax complexes.
+Meanwhile, in the lineage leading to the mammals, the whole complex was repeatedly duplicated to give four Hox complexes.
+the parallelism is not perfect because apparently some individual genes have been duplicated and others lost.
+Still others have been co-opted for different purposes (genes in parentheses in the top line) over the time that has elapsed since the complexes diverged.
+(Based on a diagram courtesy of William McGinnis.)
+
+Hox gain of function Hox loss of function family of transcription regulators that we encountered in Chapter 7.
+Moreover, loss of the Eyeless homolog Pax6 in vertebrates likewise leads to loss of eye structures.
+(a,B) a normal mouse (wild type) has about 65 vertebrae, differing in structure according to their position along the body axis: 7 cervical (neck), 13 thoracic (with ribs), 6 lumbar [bracketed by yellow asterisks in (B)], 4 sacral [bracketed by red asterisks in (B)], and about 35 caudal (tail).
+shows a side view and (B) shows a dorsal view; for clarity, the limbs have been removed in each picture.
+the HoxA10 gene is normally expressed in the lumbar region (together with its paralogs HoxC10 and HoxD10); here it has been artificially expressed in the developing vertebral tissue all along the body axis.
+as a result, the cervical and thoracic vertebrae are all converted to a lumbar character.
+(D) conversely, when HoxA10 is removed along with HoxC10 and HoxD10, vertebrae that should normally have a lumbar or sacral character take on a thoracic character instead.
+(a and c, from M.
+carapuço et al., Genes Dev.
+19:2116–2121, 2005.
+With permission from cold Spring harbor Laboratory  press; B and D, from D.M.
+Wellik and
+
+M.r.
+The process is best understood in Drosophila, although there are many hints that something similar occurs also in vertebrate neurogenesis.
+When we compare animal species with similar basic body plans—different vertebrates, for example, such as fish, birds, and mammals—we find that corresponding genes usually have similar sets of regulatory elements: the regulatory DNA sequences have been well conserved and are recognizably homologous in the different animals.
+The same is true if we compare different species of nematode worms or insects.
+But, when we compare vertebrate regulatory regions with those of worms or flies, it is hard to see any such resemblance.
+Marine sticklebacks extend sharp spines from their pelvic skeleton.
+These spines are thought to help protect the fish from soft-mouthed fish predators.
+In contrast, several populations of freshwater sticklebacks have lost these spines, usually in lakes that lack such predators.
+The different morphologies reflect differences in control of the expression of a transcription regulator called Pitx1.
+(a–D) pelvic spines are present in marine (a) but not in freshwater (c) populations.
+correspondingly, Pitx1 is expressed in the pelvic area in marine (B) but not in freshwater (D) fish.
+the lack of expression in the pelvic area of freshwater populations is caused by mutations in an enhancer element.
+Other enhancers and sites of expression for Pitx1 are the same in marine and freshwater sticklebacks.
+(courtesy of Michael D.
+Shapiro.)
+
+Sog.
+This creates a gradient of Dpp activity that helps refine the assignment of different characters to cells at different positions along the D-V axis.
+In Xenopus, the polarity of the egg and the site of sperm entry set up the embryonic axes.
+A gradient generated by the TGFβ-family protein Nodal induces different fates along the animal-vegetal axis, whereas BMP and Chordin—proteins homologous to Drosophila Dpp and Sog, respectively—control the patterning of the D-V axis.
+This axis is inverted, so that dorsal in the fly corresponds to ventral in the frog.
+Transcription regulators control the formation of specific cell types.
+Nevertheless, the timing of gene switching plays a fundamental part in developmental timing, as illustrated in an especially clear and striking way by a gene-expression oscillator that controls the segmentation of the vertebrate body axis, as we now explain.
+a Gene-expression Oscillator acts as a clock to control Vertebrate Segmentation
+
+The main body axis of all vertebrates has a repetitive, periodic structure, seen in the series of vertebrae, ribs, and segmental muscles of the neck, trunk, and tail.
+These segmental structures originate from the mesoderm that lies as a long slab on either side of the embryonic midline.
+This slab becomes broken up into a regular repetitive series of separate blocks, or somites—cohesive groups of cells, separated by clefts (Figure 21–38A).
+The somites form (as bilateral pairs) one after another, in a regular rhythm, starting in the region of the head and ending in the tail.
+Depending on the species, the final number of somites ranges from less than 40 (in a frog or a zebrafish) to more than 300 (in a snake).
+The posterior, most immature part of the mesodermal slab, called the presomitic mesoderm, supplies the required cells: as the cells proliferate, this mesoderm of oscillation cycle of oscillation cycle tail moves back as new somites form
+
+Figure 21–38 Somite formation in the chick embryo.
+(a) a chick embryo at 40 hours of incubation.
+(B) how the temporal oscillation of gene expression in the presomitic mesoderm becomes converted into a spatial alternating pattern of gene expression in the formed somites.
+In the posterior part of the presomitic mesoderm, each cell oscillates with a cycle time of 90 minutes.
+as cells mature and emerge from the presomitic region, their oscillation is gradually slowed down and finally brought to a halt, leaving them in a state that depends on the phase of the cycle they happen to be in at the critical moment.
+In this way, a temporal oscillation of gene expression traces out an alternating spatial pattern.
+(a, from Y.J.
+Jiang, L.
+Smithers and
+
+J.
+Lewis, Curr.
+Biol.
+8:r868–r871, 1998.
+With permission from elsevier.) retreats tailward, extending the embryo (Figure 21–38B).
+In the process, it deposits a trail of somites formed from cells that group together into blocks as they emerge from the anterior end of the presomitic region.
+The special character of the presomitic mesoderm is maintained by a combination of fibroblast growth factor (FGF) and Wnt signals, produced by a signaling center at the tail end of the embryo, and the range of these signals seems to define the length of the presomitic mesoderm.
+The somites emerge with clocklike timing, but what determines the rhythm of the process?
+In the posterior part of the presomitic mesoderm, the expression of certain genes oscillates in time.
+Snapshots of gene expression taken by fixing embryos for analysis at different times in the oscillation cycle reveal what is happening, and the oscillations can now also be observed in time-lapse movies of embryos containing fluorescent reporters of individual oscillating genes.
+One new somite pair is formed in each oscillation cycle, and, in mutants where the oscillations fail to occur, somite segmentation is disrupted: the cells may still break up, belatedly, into separate clusters, but they do so in a haphazard, irregular way.
+The gene-expression oscillator controlling regular segmentation is called the segmentation clock.
+The length of one complete oscillation cycle depends on the species: it is 30 minutes in a zebrafish, 90 minutes in a chick, 120 minutes in a mouse.
+As cells emerge from the presomitic mesoderm to form somites—in other words, as they escape from the influence of the FGF and Wnt signals—their oscillation stops.
+Some become arrested in one state, some in another, according to the phase of the oscillation cycle at the time they leave the presomitic region.
+In this way, the temporal oscillation of gene expression in the presomitic mesoderm leaves its trace in a spatially periodic pattern of gene expression in the maturing mesoderm; this in turn dictates how the tissue will break up into physically separate blocks, through effects on the pattern of cell–cell adhesion (see Figure 21–38B).
+How does the segmentation clock work?
+The first somite oscillator genes to be discovered were Hes genes, which are key components of the Notch signaling pathway.
+They are directly regulated by the activated form of Notch, and they code for inhibitory transcription regulators that inhibit the expression of other genes, including Delta.
+As well as regulating other genes, the products of Hes genes can directly regulate their own expression, creating a remarkably simple negative feedback loop.
+Autoregulation of certain specific Hes genes (depending on species) is thought to be the basic generator of the oscillations of the somite clock.
+Although the machinery has been modified in various ways in different species, the underlying principle seems to be conserved.
+When the key Hes gene is transcribed, the amount of Hes protein product builds up until it is sufficient to block Hes gene transcription; synthesis of the protein ceases; the protein then decays, permitting transcription to begin again; and so on, cyclically (Figure 21–39).
+The period of oscillation, which determines the size of each somite, depends on the delay in the feedback loop.
+This leads to gross deformity of the vertebral column—an extraordinary display of the consequences of the noisy temporal control of gene expression at the single-cell level, writ large in the structure of the vertebrate body as a whole.
+Intracellular Developmental programs can help Determine the time-course of a cell’s Development
+
+Although signaling between cells plays an essential part in driving the progress of development, this does not mean that cells always need signals from other cells to prod them into changing their character as development proceeds.
+Some of these changes are intrinsic to the cell (like the ticking of the segmentation clock) and depend on intracellular developmental programs that can operate even when the cell is removed from its normal environment.
+During vertebrate segmentation, for example, expression of the Hes genes oscillates, and one new pair of somites is formed during each oscillation cycle.
+Hes genes encode transcription repressor proteins that can act back on expression of the Hes genes themselves.
+This negative feedback generates oscillations with a period that reflects the delay in the autoregulatory gene switching loop.
+The period of oscillation of this “segmentation clock” controls the sizes of the somites.
+Notch signaling between neighboring cells synchronizes their oscillations: when Notch signaling fails, the cells drift out of synchrony because of genetic noise in their individual clocks, and the segmental organization of the vertebral column is disrupted.
+Timing does not always depend on cell–cell interactions; many developing animal cells have intrinsic developmental programs that play out even in isolated cells in culture.
+Studies in both vertebrates and invertebrates show that such programs are rarely governed by the timing of cell division and can unfold even when cell division is blocked.
+MicroRNAs produced at critical moments sharpen developmental transitions by blocking the translation and promoting the degradation of specific sets of mRNAs.
+Among the most important sets of migrant cells in the vertebrate embryo are those of the neural crest.
+Similarly, in the inner ear of a vertebrate, each mechanosensory hair cell has a precisely oriented asymmetric bundle of actin-filled, rodlike protrusions called stereocilia sticking up from its apical plasma membrane as a detector of sound and of forces such as gravity.
+Tilting the bundle in one direction causes ion channels in the membrane to open, electrically activating the cell; tilting in the opposite direction has the opposite effect.
+Essentially the same system of proteins controls planar cell polarity in vertebrates; mice deficient in homologs of the Drosophila planar polarity genes have a variety of defects, including incorrectly oriented hair cells in the inner ear, making them deaf (Figure 21–51).
+Animals require specialized types of epithelial surfaces for many functions, including excretion, absorption of nutrients, and gas exchange.
+Where large surfaces are required, they are often organized as branching tubular structures.
+Hypoxia and HIFs have similar roles in vertebrates, especially in the development of blood vessels, as we shall see in the next chapter.
+Figure 21–54 Branching morphogenesis of airways in a fly.
+(a) Drosophila embryonic tracheal system.
+(B) FGF (produced in Drosophila by the Branchless gene) signals from surrounding cells to the tracheal epithelium and activates its FGF receptors, leading to filopodia formation and tube elongation.
+[a, from G.
+Manning and M.a.
+Krasnow, in the Development of Drosophila (a.
+Martinez-arias and M.
+Bate, eds), Vol.
+1, pp.
+609–685.
+The vertebrate neural tube, which we discuss in the last section of this chapter, originates in this way.
+sheet of epithelial cells
+
+INVAGINATION OF EPITHELIAL SHEET CAUSED BY AN ORGANIZED TIGHTENING ALONGadhesion belt with ADHESION BELTS IN SELECTED REGIONS OFassociated actin flaments CELL SHEET
+
+Figure 21–56 Bending of an epithelial sheet to form a tube.
+contraction of apical bundles of actin filaments linked from cell to cell via adherens junctions causes the epithelial cells to narrow at their apex.
+Depending on whether the contraction is oriented along one axis of the sheet or is equal in all directions, the epithelium will either roll up into a tube or invaginate to form a vesicle.
+(a) Diagram showing how an apical contraction along one axis of an epithelial sheet can cause the sheet to form a tube.
+(B) Scanning electron micrograph of a cross section through the trunk of a two-day chick embryo, showing the formation of the neural tube by the process diagrammed in (a).
+(B, courtesy of Jean-paul revel.)
+
+Animal development involves dramatic cell movements, including the guided migration of individual cells, the adhesion and repulsion of groups of cells, and the complex extension, branching, or rolling up of epithelial tissues.
+It was discovered in Drosophila, but it operates in vertebrates as well.
+It inhibits growth both by promoting cell death (by blocking an apoptosis inhibitor) and by inhibiting cell-cycle progression (by inhibiting the expression of the cell-cycle gene Cyclin E).
+Some components of the pathway in Drosophila are shown in Figure 21–64.
+The organs of animals that are abnormally resistant to Hippo repression can grow to a monstrous size (Figure 21–65).
+It is important to note that in all species nutritional conditions also play a fundamental part in regulating the pace and extent of growth, and in animals they do so through hormonal signal networks that are highly conserved between vertebrates and invertebrates.
+Although we do not have space for details here, genetic experiments, especially in Drosophila, have begun to unravel the logic of these controls, and to indicate how they may operate alongside other machinery, such as the Hippo pathway, to determine final size.
+The sizes of animals and their organs vary widely and largely depend on total cell mass.
+This in turn depends on the size and number of cells, which are increased through cell growth and cell division, respectively.
+Cell numbers are reduced by programmed cell death.
+Each of these processes depends on both intracellular and
+
+Figure 21–65 Overcoming Hippo repression increases organ size.
+hippo, a protein kinase, limits growth by phosphorylation and activation of the kinase Warts, which in turn phosphorylates and inactivates the transcriptional coactivator Yorkie (called Yap in vertebrates).
+When unphosphorylated, Yorkie/Yap drives tissue growth: it activates the transcription of the growth-promoting gene Myc, the cell-cycle progression gene Cyclin E, the antiapoptotic gene Diap, and the microrNa Bantam.
+hippo-induced phosphorylation of Yorkie/Yap blocks this effect.
+extracellular signals.
+The mystery is how these processes are regulated and coordinated to produce and maintain the characteristic final size of the adult organ or animal.
+Some signals such as survival factors, growth factors, and mitogens stimulate growth by promoting cell survival, cell growth, and cell division, respectively, while other signal molecules do the opposite.
+In the final phase, which continues into adult life, the synaptic connections are adjusted and refined through mechanisms that usually depend on synaptic signaling between the cells involved terminal branches of axon make 25 µm synapses on target cells
+
+Figure 21–66 A typical neuron of a vertebrate.
+We turn now to vertebrates.
+The vertebrate spinal cord, the brain, and the retina of the eye together constitute the central nervous system (CNS).
+This mechanism also seems to operate in vertebrate neurogenesis.
+In the developing spinal cord of a vertebrate, for example, a large number of neurons send their axonal growth cones ventrally toward the floor plate (the same structure that we encountered earlier as a source of the morphogen Sonic hedgehog—see Figure 21–69).
+(a) the pathway taken by commissural axons in the embryonic spinal cord of a vertebrate.
+(B) attraction to the midline.
+the growth cone is first attracted to the floor plate by Netrin, which is secreted by the floor-plate cells and acts on the receptor Dcc in the axonal membrane.
+(c) repulsion from the midline after crossing it.
+as the growth cone crosses the floor plate, Slit comes into play: it binds to its receptors robo1 and robo2 and acts as a repellent to keep the growth cone from re-entering the floor plate.
+In addition, it blocks responsiveness to the attractant Netrin.
+Their main site of termination, in most vertebrates other than mammals, is the optic tectum—a broad expanse of cells in the midbrain.
+These are the DSCAM proteins in Drosophila and the protocadherins in vertebrates.
+As described in Chapter 7, DSCAM proteins are extraordinary for the number of isoforms that can be generated by alternative RNA splicing—more than 30,000 variants for DSCAM1 (see Figure 7–57).
+Diversity arises from alternative exons that code for three highly variable extracellular immunoglobulin domains.
+Each DSCAM1 isoform engages in homophilic binding (see Figure 19–5), but remarkably, all the variable domains need to be identical for this to occur.
+Thus, one cell surface will bind to another via DSCAM only when the two cell surfaces express identical isoforms.
+The result of binding is repulsion, although the detailed mechanisms are poorly understood.
+Vertebrate neurons use a similar self-avoidance strategy to pattern their axons and dendrites, but instead of DSCAMs, they use protocadherins for self/non-self discrimination.
+Thus, although insect DSCAM and vertebrate protocadherin proteins share no sequence homology, they mediate similar self-avoidance strategies.
+Many types of vertebrate neurons are produced in excess; up to 50% or more of some of them die soon after they reach their target, even though they appear perfectly normal and healthy up to the time of their death.
+Two main classes of synapses are found in vertebrates; those made with muscle cells and those made with other neurons.
+The phenomenon of activity-dependent synapse elimination is encountered in almost every part of the developing vertebrate nervous system (Figure 21–84).
+Other cell-surface molecules such as DSCAM proteins in Drosophila and protocadherins in vertebrates mediate self-avoidance between the branches arising from a single neuron, helping the cell spread out its processes.
+21–14 The segmentation of somites in vertebrate embryos is thought to depend on oscillations in the expression of the Hes7 gene.
+Mathematical modeling explains these oscillations in terms of the delays in production of the unstable Hes7 protein, which acts as a transcription regulator to shut off its own expression.
+Once Hes7 decays, with a half-life of about 20 minutes, its transcription resumes.
+To test this model, you decide to reduce the total delay by removing one, two, or all three of the introns from the Hes7 gene in mice.
+Why do you expect that intron removal would reduce the delay?
+What would you predict would happen to the oscillation time, and somite formation, if the model were correct?
+21–15 The oscillatory clock that drives somite formation in vertebrates involves three essential components Her7 (an unstable repressor of its own synthesis), Delta (a transmembrane signaling molecule), and Notch (a trans-membrane receptor for Delta).
+Notch is bound by Delta on neighboring cells, activating the Notch signaling pathway, which then activates Her7 transcription.
+Normally, this system works flawlessly to create sharply defined somites (Figure Q21–2A).
+In the absence of Delta, however, only the first five somites form normally, and the rest are poorly defined (Figure Q21–2B).
+If a pulse of Delta is supplied later, somite formation returns to normal in the regions where Delta was present (Figure Q21–2C).
+A diagram of the connections between the components of the clock and how they interact in adjacent cells is shown in Figure Q21–2D.
+In the absence of Delta, why do the cells become unsynchronized?
+What is it about the presence of Delta that keeps adjacent cells oscillating in synchrony?
+21–16 The extracellular protein factor Decapentaplegic (Dpp) is critical for proper wing development in Drosophila (Figure Q21–3A).
+It is normally expressed in a narrow stripe in the middle of the wing, along the anterior–posterior boundary.
+Flies that are defective for Dpp form stunted “wings” (Figure Q21–3B).
+If an additional copy of the gene is placed under control of a promoter that is active in the anterior part of the wing, or in the posterior
+
+Figure Q21–2 Somite formation in zebrafish embryos (problem 21–15).
+(a) Wild-type embryos with normal somites.
+(B) Somite formation in embryos lacking Delta.
+the bracket indicates normal-looking somites where they initially form.
+(c) Somite formation in embryos lacking Delta, but receiving a pulse of Delta expression at the time indicated by the right-hand bracket.
+(D) Interactions among components of the oscillatory clock in adjacent cells.
+(adapted from c.
+Soza-ried et al., Development 141:1780–1788, 2014.
+With permission from the company of Biologists.) carroll SB (2006) endless Forms Most Beautiful: the New Science of evo Devo.
+New York: W.W.
+Norton & co., Inc.
+Gilbert SF (2013) Developmental Biology, 10th ed.
+Sunderland, Ma: Sinauer associates, Inc.
+Wolpert L & tickle c (2010) principles of Development, 3rd ed.
+Oxford, UK: Oxford University press.
+Overview of Development
+
+Gurdon JB (2013) the egg and the nucleus: a battle for supremacy (Nobel Lecture).
+Angew.
+Chem.
+Int.
+Ed.
+Engl.
+52, 13890–13899.
+Istrail S & Davidson eh (2005) Logic functions of the genomic cisregulatory code.
+Proc.
+Natl Acad.
+Sci.
+USA 102, 4954–4959.
+Levine M (2010) transcriptional enhancers in animal development and evolution.
+Curr.
+Biol.
+20, r754–r763.
+Lewis J (2008) From signals to patterns: space, time, and mathematics in developmental biology.Science 322, 399–403.
+Meinhardt h & Gierer a (2000) pattern formation by local self-activation and lateral inhibition.
+Bioessays 22, 753–760.
+rogers KW & Schier aF (2011) Morphogen gradients: from generation to interpretation.
+Annu.
+Rev.
+Cell Dev.
+Biol.
+27, 377–407.
+Shubin N, tabin c & carroll S (2009) Deep homology and the origins of evolutionary novelty.
+Nature 457, 818–823.
+Figure Q21–3 effects of Dpp expression on wing development in Drosophila (problem 21–16).
+(a) Normal Dpp expression.
+(B) absence of Dpp expression.
+(c) additional anterior Dpp expression.
+(D) additional posterior Dpp expression.
+(From M.
+Zecca, K.
+Basler  and G.
+Struhl, Development 121:2265–2278, 1995.
+With permission from the company of Biologists.) part of the wing, a large mass of wing tissue composed of normal-looking cells is produced at the site of Dpp expression (Figure Q21–3C and D).
+Does Dpp stimulate cell division, cell growth, or both?
+How can you tell?
+How is this accomplished in vertebrates?
+Mechanisms of Pattern Formation andrey G & Duboule D (2014) SnapShot: hox gene regulation.
+Cell 156, 856–856.e1.
+Baker Ne (2011) proximodistal patterning in the Drosophila leg: models and mutations.
+Genetics 187, 1003–1010.
+chan YF, Marks Me, Jones Fc et al.
+(2010) adaptive evolution of pelvic reduction in sticklebacks by recurrent deletion of a pitx1 enhancer.
+Science 327, 302–305.
+Davis rL, Weintraub h & Lassar aB (1987) expression of a single transfected cDNa converts fibroblasts to myoblasts.
+Cell 51, 987–1000.
+De robertis eM (2006) Spemann’s organizer and self-regulation in amphibian embryos.
+Nat.
+Rev.
+Mol.
+Cell Biol.
+4, 296–302.
+pourquié O (2011) Vertebrate segmentation: from cyclic gene networks to scoliosis.
+Cell 145, 650–663.
+Song J, Irwin J & Dean c (2013) remembering the prolonged cold of winter.Curr.
+Biol.
+23, r807–r811.
+Wightman B, ha I & ruvkun G (1993) posttranscriptional regulation of the heterochronic gene lin-14 by lin-4 mediates temporal pattern formation in C.
+elegans.
+Cell 75, 855–862.
+Green aa, Kennaway Jr, hanna aI et al.
+(2010) Genetic control of organ shape and tissue polarity.
+PLoS Biol.
+8, e1000537.
+Le Douarin NM & Kalcheim c (1999) the Neural crest, 2nd ed.
+cambridge, UK: cambridge University press.
+Matis M & axelrod JD (2013) regulation of pcp by the fat signaling pathway.
+Genes Dev.
+27, 2207–20.
+Ochoa-espinosa a & affolter M (2012) Branching morphogenesis:  from cells to organs and back.
+Cold Spring Harb.
+Perspect.
+Biol.
+4, pii: a008243.
+raz e & reichman-Fried M (2006) attraction rules: germ cell migration in zebrafish.
+Curr.
+Opin.
+Genet.
+Dev.
+16, 355–359.
+revenu c & Gilmour De (2009) Mt2.0: shaping epithelia through collective migration.
+Curr.
+Opin.
+Genet.
+Dev.
+19, 338–342.
+Simons M & Mlodzik M (2008) planar cell polarity signaling: from fly development to human disease.
+Annu.
+Rev.
+Genet.
+42, 517–540.
+Solnica-Krezel L & Sepich DS (2012) Gastrulation: making and shaping germ layers.
+Annu.
+Rev.
+Cell Dev.
+Biol.
+28, 687–717.
+takeichi M (2011) Self-organization of animal tissues: cadherinmediated processes.
+Dev.
+Cell 21, 24–26.
+Walck-Shannon e & hardin J (2014) cell intercalation from top to bottom.
+Nature 15, 34–48.
+andersen DS, colombani J & Léopold p (2013) coordination of organ growth: principles and outstanding questions from the world of insects.
+Trends Cell Biol.
+23, 336–344.
+enderle L & McNeill h (2013) hippo gains weight: added insights and complexity to pathway control.
+Sci.
+Signal.
+6, re7.
+hariharan IK & Bilder D (2006) regulation of imaginal disc growth by tumor-suppressor genes in Drosophila.
+Annu.
+Rev.
+Genetics 40, 335–61.
+Johnston La (2009) competitive interactions between cells: death, growth, and geography.
+Science 324, 1679–1682.
+Lawrence pa & casal J (2013) the mechanisms of planar cell polarity, growth and the hippo pathway: some known unknowns.
+Dev.
+Biol.
+377, 1–8.
+pan D (2010) the hippo signaling pathway in development and cancer.
+Dev.
+Cell 19, 491–505.
+restrepo S, Zartman JJ & Basler K (2014) coordination of patterning and growth by the morphogen Dpp.
+Curr.
+Biol.
+24, r245–r255.
+Dessaud e, McMahon ap & Briscoe J (2008) pattern formation in the vertebrate neural tube: a sonic hedgehog morphogen-regulated transcriptional network.
+Development 135, 2489–2503.
+(a) low-magnification scanning electron micrograph of trabecular bone in a vertebra of an adult man.
+the soft marrow tissue has been dissolved away.
+myoblasts Fuse to Form new Skeletal muscle Fibers
+
+During development, certain cells, originating from the somites of a vertebrate embryo at a very early stage, become determined as myoblasts, the precursors of skeletal muscle fibers.
+(a, courtesy of terence partridge.)
+
+Skeletal muscle fibers are one of four main categories of vertebrate cells specialized for contraction, and they are responsible for all voluntary movement.
+Almost every cell, in almost every tissue of a vertebrate, is located within 50–100 μm of a blood capillary.
+The amount of apoptosis in the vertebrate hematopoietic system is enormous: billions of neutrophils die in this way each day in an adult human, for example.
+Among the invertebrates, there are some species that can even regenerate all the tissues of the body from a single somatic cell.
+It has an epidermis, a gut, 0.2 mm pharynx a brain, a pair of primitive eyes, a peripheral nervous system, musculature, and excretory and reproductive organs—most of the basic body parts familiar in other animals, although all relatively simple by vertebrate standards and built from about 20–25 distinct differentiated cell types.
+For more than a century, planarians such as Schmidtea have intrigued biologists because of their extraordinary capacity for regeneration: a small tissue fragment taken from almost any part of the body will reorganize itself and grow to form a complete new animal.
+This property goes with another: when the animal is starved, it gets smaller and smaller, by reducing its cell numbers while maintaining essentially normal body proportions.
+This behavior is called degrowth, and it can continue until the animal is as little as one-twentieth or even a smaller fraction of its full size.
+Supplied with food, it will grow back to full size again.
+Cycles of degrowth and growth can be repeated indefinitely, without impairing survival or fertility.
+Underlying this behavior is a process of continual cell turnover.
+Along with the differentiated cells, which do not divide, there is a population of small, apparently undifferentiated dividing cells called neoblasts.
+The neoblasts constitute about 20% of the cells in the body and are widely distributed within it; by cell division, they serve as stem cells for the production of new differentiated cells.
+Differentiated cells, meanwhile, are continually dying by apoptosis, allowing their corpses to be phagocytosed and digested by neighboring cells.
+Through this cell cannibalism, the constituents of the dying cells can be efficiently recycled.
+Cell birth continues in a dynamic balance with cell death and cell cannibalism, no matter whether the animal is fed or starved.
+In conditions of starvation, the balance is evidently tilted toward cell cannibalism, and in conditions of plenty, toward cell birth.
+A high dose of x-rays halts all cell division, puts a stop to cell turnover, and destroys the capacity for regeneration.
+The result is death after a delay of several weeks.
+The animal can be rescued, however, by injecting into it a single neoblast isolated from an unirradiated donor (Figure 22–36).
+In a certain proportion of cases, the injected cell divides to form a clone of progeny that eventually repopulate the entire body, creating a healthy regenerative individual with an apparently complete set of differentiated cell types as well as dividing neoblasts.
+Genetic markers prove that these are all derived from the single neoblast that was injected.
+It follows that at least some neoblasts are totipotent (or at least highly pluripotent) stem cells; that is, cells able to give rise to all (or at least almost all) of the cell types that make up the body of a flatworm, including more neoblasts like themselves.
+One might think that such powers of regeneration would be a prerogative of small, simple, primitive animals.
+But some vertebrates, too, especially fish and amphibians, show remarkable regenerative abilities.
+A newt, for example, can regenerate
+
+Figure 22–35 The planarian worm, Schmidtea mediterranea.
+(a) external view.
+(b) immunostaining with three different antibodies, revealing the internal anatomy.
+(a, courtesy of a.
+Sánchez alvarado; b, from a.
+Sánchez alvarado, BMC Biol.
+10:88, 2012.) injection of a single regeneration of healthy neoblast complete animal a whole amputated limb.
+In this process, differentiated cells seem to revert to an embryonic character by first forming on the amputation stump a blastema—a small bud resembling an embryonic limb bud.
+The blastema then grows and its cells differentiate to form a correctly patterned replacement for the limb that has been lost, in what looks like a recapitulation of embryonic limb development (Figure 22–37).
+The cells in the adult vertebrate body are, after all, less adaptable than the cells of the flatworm: by working in concert, they can replace the lost structure, but each cell type is far from totipotent.
+Why a newt can regenerate a whole limb—as well as many other body parts— but a mammal cannot remains a profound mystery.
+buckingham m (2006) myogenic progenitor cells and skeletal myogenesis in vertebrates.
+Curr.
+Opin.
+Genet.
+Dev.
+16, 525–532.
+Collins Ca, olsen i, Zammit pS et al.
+By contrast, the closely related bacterium Salmonella enterica, which is a common cause of food poisoning in humans, can also infect other vertebrates, including chickens and turtles.
+Receptors need not be proteins, however: an envelope protein of herpes simplex virus, for example, binds to heparan sulfate proteoglycans (discussed in Chapter 19) on the surface of certain vertebrate host cells, and simian virus 40 (SV40) binds to a glycolipid.
+The specificity of virus-receptor interactions often serves as a barrier preventing the spread of a virus from one species to another.
+Acquiring the ability to bind to a new receptor often requires multiple changes in a virus, but it can be crucial in allowing the cross-species transmission that can result in new disease outbreaks.
+Invertebrates use a variety of defense strategies, including protective barriers, toxic molecules, restriction factors, and phagocytic cells that ingest and destroy invading pathogens.
+Vertebrates, too, depend on such innate immune responses, but they can also harness more sophisticated and specific mechanisms, called adaptive immune responses.
+In this chapter, we focus on vertebrate immune responses and the features that distinguish them from other kinds of cell responses.
+In vertebrates, pathogens, together with the innate immune responses they activate, also stimulate adaptive immune responses, which then work together with innate immune responses to help fight the infection.
+The INNATe IMMUNe SYSTeM
+
+Adaptive immune responses are slow to develop when a vertebrate first encounters a new pathogen.
+Vertebrates, therefore, rely on their innate immune system to defend them against infection during the first critical hours and days of exposure to a new pathogen.
+Plants and invertebrates lack adaptive immune systems and therefore rely entirely on innate immunity for protection against pathogens.
+epithelial Surfaces Serve as Barriers to Infection
+
+In vertebrates, the first encounters with infectious organisms are typically at the epithelial surfaces that form the skin and line the respiratory, digestive, urinary, and reproductive tracts.
+In addition, epithelial cells in all tissues, including those in plants and invertebrates, secrete antimicrobial molecules called defensins.
+Wilson, Science 309:581–585, 2006; pDB: 1ZIW.) 0.2 mm membrane of Gram-negative bacteria; TLR5 recognizes the protein that forms the bacterial flagellum; and TLR9 recognizes short, unmethylated sequences of bacterial, viral, or protozoan DNA, called CpG motifs, which are uncommon in vertebrate DNA.
+In addition to TLRs, vertebrates use several other families of PRRs to detect pathogens.
+One is the large family of NOD-like receptors (NLRs).
+Like TLRs, NLRs have leucine-rich repeat motifs, but they are exclusively cytoplasmic and recognize a distinct set of bacterial molecules.
+Macrophages are long-lived phagocytes that reside in most vertebrate tissues; they are among the first cells to encounter invading microbes, whose PAMPs activate the macrophages to secrete pro-inflammatory signal molecules.
+The special cell-surface proteins recognized are called class I MHC proteins, because they are encoded by genes in the major histocompatibility complex; almost all nucleated cells in vertebrates express these genes, and we discuss them in detail later.
+Cytotoxic T cells use both T cell receptors (TCRs) and co‑receptors to recognize peptide fragments of viral proteins bound to class I MHC proteins on the surface of virus-infected host cells and then induce the infected cells to kill themselves.
+By contrast, NK cells have cell-surface inhibitory receptors that monitor the level of class I MHC proteins on the surface of other host cells: the high levels of these MHC proteins normally present on healthy cells engage these receptors and thereby inhibit the killing activity of the NK cells.
+The NK cells thus focus primarily on host cells expressing abnormally low levels of class I MHC proteins and induce them to kill themselves; these are mainly virus-infected cells and some cancer cells (Figure 24–9).
+NK cell killing activity is stimulated when various activating receptors on the NK cell surface recognize specific proteins that are greatly increased on the surface of virus-infected cells and some cancer cells.
+Figure 24–9 A natural killer (NK) cell attacking a cancer cell.
+This scanning electron micrograph was taken shortly after the NK cell attached to the cancer cell, but before it induced the cell to die by apoptosis.
+(courtesy of J.c.
+hiserodt, in Mechanisms of cytotoxicity by Natural Killer cells [r.B.
+herberman and D.
+callewaert, eds.].
+New York: Academic press, 1995.)
+
+The reason that class I MHC protein levels are often low on virus-infected cells is that many viruses have developed a variety of mechanisms to inhibit the expression of these proteins on the surface of the host cells they infect, in order to avoid detection by cytotoxic T cells: some viruses encode proteins that block class I MHC gene transcription; others block the intracellular assembly of pep-tide–MHC complexes; still others block the transport of these complexes to the cell surface.
+By evading recognition by cytotoxic T cells in these ways, however, a virus incurs the wrath of NK cells, which recognize the infected cells as being different—both because the infected cells express little class I MHC protein and because they express large amounts of other surface proteins that are recognized by the activating receptors on the NK cells (Figure 24–10).
+They are a heterogeneous class of cells that are widely distributed in the tissues and organs of vertebrates.
+In vertebrates, these innate defense responses can also
+
+Figure 24–10 How an NK cell recognizes its target.
+An NK cell preferentially attacks infected host cells and cancer cells because these cells have on their surface both activating proteins and, in some cases, abnormally low levels of class I Mhc proteins.
+(A) The high levels of class I Mhc proteins found on normal host cells activate inhibitory receptors on the NK cell that suppress the killing activity of the NK cell.
+(B) In contrast, the activating proteins on infected cells and cancer cells bind to activating receptors on the NK cell and stimulate the killing activity of the cell.
+In vertebrates, some PRRs are secreted and can activate complement when they bind microbial PAMPs.
+OVerVIeW OF The ADApTIVe IMMUNe SYSTeM
+
+A dramatic “big bang” in immune defense mechanisms occurred when jawed vertebrates evolved and acquired an adaptive immune system.
+However, because the genetic rearrangement process produces both receptors that can bind to self molecules as well as receptors that can bind to foreign molecules, vertebrates have had to evolve special mechanisms to ensure that B and T cells do not react against the host’s own molecules and cells—a process called immunological self‑tolerance.
+Vertebrates inevitably die of infection if they are unable to make antibodies.
+In addition to the various classes and subclasses of heavy chains, higher vertebrates have two types of light chains, κ and λ, which seem to be functionally indistinguishable.
+Either type of light chain may be associated with any of the heavy chains, but an individual Ig molecule always contains identical light chains and identical heavy chains: an IgG molecule, for instance, may have either κ or λ light chains, but not one of each.
+Like antibody responses, T-cell-mediated immune responses are exquisitely antigen-specific, and they are at least as important as antibodies in defending vertebrates against infection.
+The genes encoding class I and class II MHC proteins (see Figure 24–37) are the most polymorphic known in higher vertebrates: in the human population, for example, there are more than 2000 allelic variants of these genes.
+The corresponding variations in the MHC proteins are concentrated in the floor and walls of the peptide-binding grooves and allow MHC molecules in different individuals to bind different arrays of peptides.
+It is thought that infectious diseases have been an important driving force for generating this remarkable MHC polymorphism.
+In both vertebrates and invertebrates, many proteins in the Ig superfamily are also found outside immune systems, where they often function in cell–cell recognition and adhesion processes, both during development and in adult tissues.
+It seems likely that the entire gene superfamily evolved from a primordial gene coding for a single Ig-like domain, similar to that encoding β2-microglobulin (see Figure 24–36).
+In present-day family members, a separate exon usually encodes the amino acids in each Ig-like domain, consistent with the likelihood that new family members arose during evolution by exon and gene duplications.
+There are three main functionally distinct classes of T cells.
+Cytotoxic T cells (TC cells) directly kill infected cells by secreting perforins and granzymes that induce the infected cells to undergo apoptosis.
+Whereas class I MHC proteins are expressed on almost all nucleated vertebrate cells, class II MHC proteins are normally restricted to APCs, including dendritic cells, macrophages, and B lymphocytes.
+Both classes of MHC proteins have a single peptide‑binding groove, which binds a large set of small peptide fragments produced intracellularly by normal protein‑degradation processes: class I MHC proteins mainly bind fragments produced in the cytosol, whereas class II MHC proteins mainly bind fragments produced in endocytic compartments.
+The peptide–MHC complexes are transported to the cell surface, where complexes that contain a peptide derived from a foreign protein are recognized by TCRs, which interact with both the peptide and the walls of the peptide‑binding groove.
+T cells also express CD4 or CD8 co‑receptors, which recognize invariant regions of MHC proteins: TH cells and Treg cells express CD4, which recognizes class II MHC proteins; TC cells express CD8, which recognizes class I MHC proteins.
+A combination of positive and negative selection operates during T cell development in the thymus to help ensure that only T cells with potentially useful TCRs survive, mature, and emigrate, while all of the others die by apoptosis.
+The naïve TH and TC cells that leave the thymus constantly receive survival signals when their TCRs recognize self‑peptide–MHC complexes, but they can only be activated when their TCRs encounter foreign peptides in the grooves of MHC proteins on an activated dendritic cell.
+adaptive immune system   System of lymphocytes providing highly specific and long-lasting defense against pathogens in vertebrates.
+Found in most animal cells but is especially abundant at synapses in the brain, and is involved in some forms of synaptic plasticity in vertebrates.
+(Figure 15–34) cancer stem cells    Rare cancer cells capable of dividing indefinitely.
+cancer-critical genes Genes whose alteration contributes to the causation or evolution of cancer by driving tumorigenesis.
+capsid   Protein coat of a virus, formed by the self-assembly of one or more types of protein subunit into a geometrically regular structure.
+CG island Region of DNA in vertebrate genomes with a greater than average density of CG sequences; these regions generally remain unmethylated.
+channel (membrane channel) Transmembrane protein complex that allows inorganic ions or other small molecules to diffuse passively across the lipid bilayer.
+(Figure 11–3) channelrhodopsin   Photosensitive protein forming a cation channel across the membrane that opens in response to light.
+Found on the surface of almost all vertebrate cell types, where it can present foreign peptides derived from a pathogen such as a virus to cytotoxic  T cells.
+(Figures 24–35 and 24–36A) class II MHC protein One of two classes of major histocompatibility complex (MHC) protein.
+cone photoreceptor (cone) Photoreceptor cell in the vertebrate retina that is responsible for color vision in bright light.
+erythrocyte Small hemoglobin-containing blood cell of vertebrates that transports oxygen to, and carbon dioxide from, tissues.
+(Figure 17–4)
+
+G1-Cdk Cyclin–Cdk complex formed in vertebrate cells by a G1-cyclin and the corresponding cyclin-dependent kinase (Cdk).
+(Table 17–1, p.
+969)
+
+G1-cyclin   Cyclin present in the G1 phase of the eukaryotic cell cycle.
+Forms complexes with Cdks that help govern the activity of the G1/S-cyclins, which control progression to S phase.
+G1/S-Cdk Cyclin–Cdk complex formed in vertebrate cells by a G1/S-cyclin and the corresponding cyclin-dependent kinase (Cdk).
+(Figure 17–11 and Table 17–1, p.
+969)
+
+G1/S-cyclin Cyclin that activates Cdks in late G1 of the eukaryotic cell cycle and thereby helps trigger progression through Start, resulting in a commitment to cell-cycle entry.
+Its level falls at the start of S phase.
+(Figure 17–11)
+
+G2 phase Gap 2 phase of the eukaryotic cell-division cycle, between the end of DNA synthesis and the beginning of mitosis.
+Includes oligodendrocytes and astrocytes in the vertebrate central nervous system and Schwann cells in the peripheral nervous system.
+glycogen Polysaccharide composed exclusively of glucose units.
+Used to store energy in animal cells.
+M-Cdk (M-phase Cdk) Cyclin-Cdk complex formed in vertebrate cells by an M-cyclin and the corresponding cyclindependent kinase (Cdk).
+(Figure 17–11 and Table 17–1, p.
+969)
+
+M-cyclin   A cyclin found in all eukaryotic cells that promotes the events of mitosis.
+(Figures 20–1 and 20–16)
+
+MHC complex (major histocompatibility complex) Cluster of genes in one vertebrate chromosome (chromosome 6 in humans) that code for a set of highly polymorphic cell-surface glycoproteins (MHC proteins).
+(Figure 24–37) microbiome The combined genomes of the various species of a defined microbiota.
+microbiota   The collective of microorganisms that reside in or on an organism.
+(Figure 17–61) myelin sheath Insulating layer of specialized cell membrane wrapped around vertebrate axons.
+neural crest   Collection of cells located along the line where the neural tube pinches off from the surrounding epidermis in the vertebrate embryo.
+neural tube   Tube of ectoderm that will form the brain and spinal cord in a vertebrate embryo.
+oligodendrocyte Glial cell in the vertebrate central nervous system that forms a myelin sheath around axons.
+Compare Schwann cell.
+oncogene   An altered gene whose product can act in a dominant fashion to help make a cell cancerous.
+Typically, an oncogene is a mutant form of a normal gene (proto-oncogene) involved in the control of cell growth or division.
+(Figure 20–17) open reading frame (ORF) A continuous nucleotide sequence free from stop codons in at least one of the three reading frames (and thus with the potential to code for protein).
+Prominent in carnivorous cells, such as Amoeba proteus, and in vertebrate macrophages and neutrophils.
+From Greek phagein, to eat.
+phagosome Large intracellular membrane-enclosed vesicle that is formed as a result of phagocytosis.
+Contains ingested extracellular material.
+(Figure 13–58) red blood cell Small hemoglobin-containing blood cell of vertebrates that transports oxygen to, and carbon dioxide from, tissues.
+854) rhodopsin   Seven-span membrane protein of the GPCR family that acts as a light sensor in rod photoreceptor cells in the vertebrate retina.
+Contains the light-sensitive prosthetic group retinol.
+(Figure 15–39) ribosomal RNA (rRNA) Any one of a number of specific RNA molecules that form part of the structure of a ribosome and participate in the synthesis of proteins.
+Often distinguished by their sedimentation coefficient (e.g., 28S rRNA, 5S rRNA).
+ribosome Particle composed of rRNAs and ribosomal proteins that catalyzes the synthesis of protein using information provided by mRNA.
+(Figure 6–64) ribozyme   An RNA molecule with catalytic activity.
+RNA (ribonucleic acid) Polymer formed from covalently linked ribonucleotide monomers.
+See also messenger RNA, ribosomal RNA, transfer RNA.
+(Figure 6–4)
+
+RNA editing   Type of RNA processing that alters the nucleotide sequence of an RNA transcript after it is synthesized by inserting, deleting, or altering individual nucleotides.
+RNA interference (RNAi) As originally described, mechanism by which an experimentally introduced double-stranded RNA induces sequence-specific destruction of complementary mRNAs.
+The term RNAi is often used to include the inhibition of gene expression by microRNAs (miRNAs) and piwi RNAs (piRNAs), which are encoded in the cell’s own genome.
+RNA polymerase Enzyme that catalyzes the synthesis of an RNA molecule on a DNA template from ribonucleoside triphosphate precursors.
+(Figure 6–9)
+
+RNA primer   Short stretch of RNA synthesized on a DNA template.
+It is required by DNA polymerases to start their DNA synthesis.
+RNA processing control Regulation by a cell of gene expression by controlling the processing of RNA transcripts, which includes their splicing.
+RNA splicing   Process in which intron sequences are excised from RNA transcripts.
+A major process in the nucleus of eukaryotic cells leading to formation of messenger RNAs (mRNAs).
+RNA transport and localization control Regulation by a cell of gene expression by selecting which completed mRNAs are exported from the nucleus to the cytosol and determining where in the cytosol they are localized.
+rod photoreceptor (rod) Photoreceptor cell in the vertebrate retina that is responsible for noncolor vision in dim light.
+rough endoplasmic reticulum (rough ER) Endoplasmic reticulum with ribosomes on its cytosolic surface.
+Involved in the synthesis of secreted and membrane-bound proteins.
+rRNA gene Gene that specifies a ribosomal RNA (rRNA).
+ryanodine receptor   A regulated Ca2+ channel in the ER membrane that opens in response to rising Ca2+ levels and thus amplifies the Ca2+ signal.
+SAM complex   Protein translocator that helps β-barrel proteins to fold properly in the outer mitochondrial membrane.
+Sar1 protein   Monomeric GTPase responsible for regulating COPII coat assembly at the endoplasmic reticulum membrane.
+sarcoma Cancer of connective tissue.
+scaffold protein   Protein that binds groups of intracellular signaling proteins into a signaling complex, often anchoring the complex at a specific location in the cell.
+(Figure 15–10) scanning electron microscope   Type of electron microscope that produces an image of the surface of an object.
+(Figure 9–50)
+
+S-Cdk Cyclin–Cdk complex formed in vertebrate cells by an S-cyclin and the corresponding cyclin-dependent kinase (Cdk).
+(Figure 17–11 and Table 17–1, p.
+969)
+
+SCF Family of ubiquitin ligases formed as a complex of several different proteins.
+One is involved in regulating the eukaryotic cell cycle, directing the destruction of inhibitors of S-Cdks in late G1 and thus promoting the activation of S-Cdks and DNA replication.
+(Figures 3–71 and 17–15)
+
+Schwann cell   Glial cell responsible for forming myelin sheaths in the peripheral nervous system.
+Compare oligodendrocyte.
+(Figure 11–33)
+
+S-cyclin Member of a class of cyclins that accumulate during late G1 phase and bind Cdks soon after progression through Start; they help stimulate DNA replication and chromosome duplication.
+Levels remain high until late mitosis, after which these cyclins are destroyed.
+(Figure 17–11)
+
+Sec61 complex   Three-subunit core of the protein translocator that transfers polypeptide chains across the endoplasmic reticulum membrane.
+second messenger (small intracellular mediator) Small intracellular signaling molecule that is formed or released for action in response to an extracellular signal and helps to relay the signal within the cell.
+Examples include cyclic AMP, cyclic GMP, IP3, Ca2+, and diacylglycerol.
+secondary cell wall Permanent rigid cell wall that is laid down underneath the thin primary cell wall in certain plant cells that have completed their growth.
+(Figure 21–19) segmentation clock   The gene-expression oscillator controlling regular segmentation during vertebrate embryonic development.
+segmentation genes   Genes expressed by subsets of cells in the embryo that refine the pattern of gene expression so as to define the boundaries and ground plan of the individual body segments.
+somite   One of a series of paired blocks of mesoderm that form during early development and lie on either side of the notochord in a vertebrate embryo.
+They give rise to the segments of the body axis, including the vertebrae, muscles, and associated connective tissue.
+The repeat is among the most common of all protein domains in vertebrates.

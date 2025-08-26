@@ -1,0 +1,940 @@
+For example, enzymes and polypeptide hormones direct and regulate metabolism in the body, whereas contractile proteins in muscle permit movement.
+For example, hormone-mediated phosphorylation of glycogen phosphorylase (an enzyme that degrades glycogen) increases activity, whereas phosphorylation of glycogen synthase (an enzyme that synthesizes glycogen) decreases activity (see p.
+132).
+C.
+Enzyme synthesis
+
+The regulatory mechanisms described above modify the activity of existing enzyme molecules.
+However, cells can also regulate the amount of enzyme present by altering the rate of enzyme degradation or, more typically, the rate of enzyme synthesis.
+The increase (induction) or decrease (repression) of enzyme synthesis leads to an alteration in the total population of active sites.
+Enzymes subject to regulation of synthesis are often those that are needed at only one stage of development or under selected physiologic conditions.
+Regulatory signals that inform an individual cell of the metabolic state of the body as a whole include hormones, neurotransmitters, and the availability of nutrients.
+These, in turn, influence signals generated within the cell (Fig.
+8.5).
+A.
+Intracellular communication
+
+The rate of a metabolic pathway can respond to regulatory signals that arise from within the cell.
+For example, the rate may be influenced by the availability of substrates, product inhibition, or alterations in the levels of allosteric activators or inhibitors.
+These intracellular signals typically elicit rapid responses and are important for the moment-to-moment regulation of metabolism.
+B.
+Intercellular communication
+
+The ability to respond to intercellular signals is essential for the development and survival of organisms.
+Signaling between cells provides for long-range integration of metabolism and usually results in a response, such as a change in gene expression, that is slower than is seen with intracellular signals.
+Communication between cells can be mediated, for example, by surface-to-surface contact and, in some tissues, by formation of gap junctions, allowing direct communication between the cytoplasms of adjacent cells.
+However, for energy metabolism, the most important route of communication is chemical signaling between cells by blood-borne hormones or by neurotransmitters.
+C.
+Second messenger systems
+
+Hormones and neurotransmitters can be thought of as signals and their receptors as signal detectors.
+Receptors respond to a bound ligand by initiating a series of reactions that ultimately result in specific intracellular responses.
+Second messenger molecules, so named because they intervene between the original extracellular messenger (the neurotransmitter or hormone) and the ultimate intracellular effect, are part of the cascade of events that converts (transduces) ligand binding into a response.
+Two of the most widely recognized second messenger systems are the calcium/phosphatidylinositol system (see p.
+205) and the adenylyl cyclase (adenylate cyclase) system, which is particularly important in regulating the pathways of intermediary metabolism.
+The chemical signals are most often hormones or neurotransmitters, each of which binds to a unique type of GPCR.
+Therefore, tissues that respond to more than one signal must have several different GPCR, each of which can be linked to AC.
+1.
+Guanosine triphosphate–dependent regulatory proteins: The effect of the activated, occupied GPCR on second messenger formation is indirect, mediated by specialized trimeric proteins (α, β, and γ subunits) of the cell membrane.
+These proteins, referred to as G proteins because the α subunit binds guanosine di-or triphosphates (GDP or GTP), form a link in the chain of communication between the receptor and AC.
+In the inactive form of a G protein, the α subunit is bound to GDP (Fig.
+8.7).
+Ligand binding causes a conformational change in the receptor, triggering replacement of this GDP with GTP.
+The GTP-bound form of the α subunit dissociates from the βγ subunits and moves to AC, affecting enzyme activity.
+Many molecules of active Gα protein are formed by one activated receptor.
+[Note: The ability of a hormone or neurotransmitter to stimulate or inhibit AC depends on the type of Gα protein that is linked to the receptor.
+One type, designated Gs, stimulates AC (see Fig.
+8.7), whereas another type, designated Gi, inhibits the enzyme (not shown).] The actions of the Gα–GTP complex are short-lived because Gα has an inherent GTPase activity, resulting in the rapid hydrolysis of GTP to GDP.
+This causes inactivation of Gα, its dissociation from AC, and its reassociation with the βγ dimer.
+Toxins from Vibrio cholerae (cholera) and Bordetella pertussis (whooping cough) cause inappropriate activation of AC through covalent modification (ADP-ribosylation) of different G proteins.
+With cholera, the GTPase activity of Gαs is inhibited in intestinal cells.
+Therefore, the effects of neurotransmitter-or hormone-mediated increases of cAMP are rapidly terminated if the extracellular signal is removed.
+[Note: cAMP phosphodiesterase is inhibited by caffeine, a methylxanthine derivative.]
+
+III.
+GLYCOLYSIS OVERVIEW
+
+The glycolytic pathway is used by all tissues for the oxidation of glucose to provide energy (as ATP) and intermediates for other metabolic pathways.
+Glycolysis is at the hub of carbohydrate metabolism because virtually all sugars, whether arising from the diet or from catabolic reactions in the body, can ultimately be converted to glucose (Fig.
+8.9A).
+Pyruvate is the end product of glycolysis in cells with mitochondria and an adequate supply of O2.
+This series of ten reactions is called aerobic glycolysis because O2 is required to reoxidize the NADH formed during the oxidation of glyceraldehyde 3-phosphate (Fig.
+8.9B).
+Aerobic glycolysis sets the stage for the oxidative decarboxylation of pyruvate to acetyl CoA, a major fuel of the TCA cycle.
+Alternatively, pyruvate is reduced to lactate as NADH is oxidized to NAD+ (Fig.
+8.9C).
+This conversion of glucose to lactate is called anaerobic glycolysis because it can occur without the participation of O2.
+The primary route of this communication is chemical signaling (for example, by hormones or neurotransmitters).
+Second messenger molecules transduce a chemical signal (hormone or neurotransmitter binding) to appropriate intracellular responders.
+Adenylyl cyclase (AC) is a cell membrane enzyme that synthesizes cyclic adenosine monophosphate (cAMP) in response to chemical signals, such as the hormones glucagon and epinephrine.
+Following binding of a hormone to its cell-surface G protein–coupled receptor, a guanosine triphosphate–dependent regulatory protein (G protein) is activated that, in turn, activates AC.
+The cAMP produced activates protein kinase A, which phosphorylates a variety of enzymes, causing their activation or deactivation.
+Phosphorylation is reversed by phosphatases.
+Aerobic glycolysis, in which pyruvate is the end product, occurs in cells with mitochondria and an adequate supply of oxygen ([O2],
+
+Fig.
+8.25).
+Anaerobic glycolysis, in which lactic acid is the end product, occurs in cells that lack mitochondria and in cells deprived of sufficient O2.
+Glucose is passively transported across membranes by 1 of 14 glucose transporter (GLUT) isoforms.
+[Note: Hormonal control of the glucoregulatory system is presented in Chapter 23.]
+
+This peptide hormone from pancreatic islet α cells (see p.
+313) stimulates gluconeogenesis by three mechanisms.
+1.
+[Note: Cortisol (a glucocorticoid) also increases expression of the gene, whereas insulin decreases expression.]
+
+B.
+Substrate availability
+
+The availability of gluconeogenic precursors, particularly glucogenic amino acids, significantly influences the rate of glucose synthesis.
+Transcription of its gene is increased by glucagon and cortisol and decreased by insulin.
+Fructose 1,6-bisphosphate is converted to fructose 6phosphate by fructose 1,6-bisphosphatase.
+This enzyme is inhibited by a high adenosine monophosphate (AMP)/ATP ratio.
+It is also inhibited by fructose 2,6-bisphosphate, the primary allosteric activator of glycolysis.
+Glucose 6-phosphate is dephosphorylated to glucose by glucose 6phosphatase.
+This enzyme of the endoplasmic reticular membrane catalyzes the final step in gluconeogenesis and in glycogen degradation.
+Its deficiency results in severe, fasting hypoglycemia.
+dioxide.
+Choose the ONE best answer.
+0.1.
+Which one of the following statements concerning gluconeogenesis is correct?
+A.
+It is an energy-producing (exergonic) process.
+B.
+Covalent activation of glycogenolysis
+
+The binding of hormones, such as glucagon or epinephrine, to plasma membrane G protein–coupled receptors ([GPCR] see p.
+The large number of sequential steps serves to amplify the effect of the hormonal signal (that is, a few hormone molecules binding to their GPCR result in a number of PKA molecules being activated that can each activate many phosphorylase kinase molecules).
+This causes the production of many active glycogen phosphorylase a molecules that can degrade glycogen.
+5.
+Phosphorylated state maintenance: The phosphate groups added to phosphorylase kinase and phosphorylase in response to cAMP are maintained because the enzyme that hydrolytically removes the phosphate, protein phosphatase-1 (PP1), is inactivated by inhibitor proteins that are also phosphorylated and activated in response to cAMP (see Fig.
+11.9).
+This allosteric regulation allows a rapid response to the needs of a cell and can override the effects of hormone-mediated covalent regulation.
+[Note: The “a” and “b” forms of the allosteric enzymes of glycogen metabolism are each in an equilibrium between the R (relaxed, more active) and T (tense, less active) conformations (see p.
+28).
+The binding of effectors shifts the equilibrium and alters enzymic activity without directly altering the covalent modification.] 1.
+It is αlactalbumin, and its synthesis is stimulated by the peptide hormone prolactin.
+Protein B forms a complex with the enzyme, protein A, changing the specificity of that transferase (by decreasing the Km for glucose) so that lactose, rather than
+
+N-acetyllactosamine, is produced (see Fig.
+12.7).
+V.
+CHAPTER SUMMARY
+
+The major source of fructose is the disaccharide sucrose, which, when cleaved, releases equimolar amounts of fructose and glucose (Fig.
+12.8).
+The enzyme has two subunits, protein A (which is a galactosyltransferase found in most cells where it synthesizes N-acetyllactosamine) and protein B (α-lactalbumin, which is found only in lactating mammary glands, and whose synthesis is stimulated by the peptide hormone prolactin).
+When both subunits are present, the transferase produces lactose.
+Choose the ONE best answer.
+2.1.
+A nursing female with classic galactosemia is on a galactose-free diet.
+the enzyme affected in galactosemia is activated by a hormone produced in the mammary gland.
+Correct answer = B.
+Uridine diphosphate (UDP)-glucose is converted to UDPgalactose by UDP-hexose 4-epimerase, thereby providing the appropriate form of galactose for lactose synthesis.
+Isomerization of fructose to galactose does not occur in the human body.
+Galactose is not converted to galactose 1phosphate by hexokinase.
+A galactose-free diet provides no galactose.
+Galactosemia is the result of an enzyme (galactose 1-phosphate uridylyltransferase) deficiency.
+2.2.
+A 5-month-old boy is brought to his physician because of vomiting, night sweats, and tremors.
+α-Lactalbumin (protein B) expression is increased by the hormone prolactin.
+Uridine diphosphate–galactose is the form used by the galactosyltransferase (protein A).
+Protein A is also involved in the synthesis of the amino sugar N-acetyllactosamine.
+Protein B decreases the Michaelis constant (Km) and, so, increases the affinity of protein A for glucose.
+2.4.
+A 3-month-old girl is developing cataracts.
+Other than not having a social smile or being able to track objects visually, all other aspects of the girl’s examination are normal.
+Tests on the baby’s urine are positive for reducing sugar but negative for glucose.
+Which enzyme is most likely deficient in this girl?
+A.
+Aldolase B
+
+B.
+Fructokinase
+
+C.
+Galactokinase
+
+D.
+Galactose 1-phosphate uridylyltransferase
+
+Correct answer = C.
+The girl is deficient in galactokinase and is unable to appropriately phosphorylate galactose.
+186); in the testes, ovaries, placenta, and adrenal cortex for the NADPH-dependent biosynthesis of steroid hormones (see p.
+221), and steroid hormone (see p.
+237) synthesis.
+B.
+Hydrogen peroxide reduction
+
+Hydrogen peroxide (H2O2) is one of a family of reactive oxygen species (ROS) that are formed from the partial reduction of molecular oxygen ([O2], Fig.
+13.5A).
+These compounds are formed continuously as byproducts of aerobic metabolism, through reactions with drugs and environmental toxins, or when the level of antioxidants is diminished, all creating the condition of oxidative stress.
+These highly reactive oxygen intermediates can cause serious chemical damage to DNA, proteins, and unsaturated lipids and can lead to cell death.
+ROS have been implicated in a number of pathologic processes, including reperfusion injury, cancer, inflammatory disease, and aging.
+The cell has several protective mechanisms that minimize the toxic potential of these compounds.
+Mitochondrial system An important function of the CYP monooxygenase system found associated with the inner mitochondrial membrane is the biosynthesis of steroid hormones.
+In steroidogenic tissues, such as the placenta, ovaries, testes, and adrenal cortex, it is used to hydroxylate intermediates in the conversion of cholesterol to steroid hormones, a process that makes these hydrophobic compounds more water soluble (see p.
+237).
+NADPH is a source of reducing equivalents in reductive biosynthesis, such as the production of fatty acids in liver, adipose tissue, and the mammary gland; cholesterol in the liver; and steroid hormones in the placenta, ovaries, testes, and adrenal cortex.
+NADPH provides reducing equivalents for the mitochondrial cytochrome P450 monooxygenase system, which is used in steroid hormone synthesis in steroidogenic tissue, bile acid synthesis in the liver, and vitamin D activation in the liver and kidneys.
+The microsomal system uses NADPH to detoxify foreign compounds (xenobiotics), such as drugs and a variety of pollutants.
+NADPH provides the reducing equivalents for phagocytes in the process of eliminating invading microorganisms.
+NADPH oxidase uses molecular oxygen (O2) and electrons from NADPH to produce superoxide radicals, which, in turn, can be converted to peroxide by superoxide dismutase.
+Myeloperoxidase catalyzes the formation of bactericidal hypochlorous acid from peroxide and chloride ions.
+Membrane-bound glycoproteins participate in a broad range of cellular phenomena, including cell-surface recognition (by other cells, hormones, and viruses), cell-surface antigenicity (such as the blood group antigens), and as components of the ECM and of the mucins of the gastrointestinal and urogenital tracts, where they act as protective biologic lubricants.
+Membrane-bound glycoproteins participate in a broad range of cellular phenomena, including cell-surface recognition (by other cells, hormones, and viruses), cell-surface antigenicity (such as the blood group antigens), and as components of the ECM and of the mucins of the gastrointestinal and urogenital tracts, where they act as protective biologic lubricants.
+Lipids serve additional functions in the body (for example, some fat-soluble vitamins have regulatory or coenzyme functions, and the prostaglandins and steroid hormones play major roles in the control of the body’s homeostasis).
+Deficiencies or imbalances of lipid metabolism can lead to some of the major clinical problems encountered by physicians, such as atherosclerosis, diabetes, and obesity.
+II.
+DIGESTION, ABSORPTION, SECRETION, AND UTILIZATION
+
+The average daily intake of lipids by U.S.
+Cells in the mucosa of the lower duodenum and jejunum produce the peptide hormone cholecystokinin (CCK), in response to the presence of lipids and partially digested proteins entering these regions of the upper small intestine.
+Other intestinal cells produce another peptide hormone, secretin, in response to the low pH of the chyme entering the intestine from the stomach.
+The peptide hormone secretin causes the gallbladder to contract and release bile.
+D.
+Cholecystokinin is the hormone that causes contraction of the gallbladder and release of stored bile, and secretin causes release of bicarbonate.
+Chylomicron formation requires synthesis of apolipoprotein B-48.
+5.2.
+Which one of the following statements about lipid absorption from the intestine is correct?
+A.
+Dietary triacylglycerol must be completely hydrolyzed to free fatty acids and glycerol before absorption.
+B.
+Fatty acids are also precursors of the hormone-like prostaglandins (see p.
+213).
+Esterified fatty acids, in the form of TAG stored in white adipose tissue (WAT), serve as the major energy reserve of the body.
+Alterations in fatty acid metabolism are associated with obesity and diabetes.
+Figure 16.1 illustrates the metabolic pathways of fatty acid synthesis and degradation and their relationship to carbohydrate metabolism.
+II.
+FATTY ACID STRUCTURE
+
+A fatty acid consists of a hydrophobic hydrocarbon chain with a terminal carboxyl group that has a pKa (see p.
+6) of ~4.8 (Fig.
+16.2).
+At physiologic pH, the terminal carboxyl group (–COOH) ionizes, becoming –COO−.
+[Note: When the pH is above the pK, the deprotonated form predominates (see p.
+7).] This anionic group has an affinity for water, giving the fatty acid its amphipathic nature (having both a hydrophilic and a hydrophobic region).
+However, for longchain-length fatty acids (LCFA), the hydrophobic portion is predominant.
+These molecules are highly water insoluble and must be transported in the circulation in association with protein.
+Thus, in the presence of counterregulatory hormones, such as epinephrine and glucagon, ACC is phosphorylated and inactive (Fig.
+16.8).
+It is initiated by adipose triglyceride lipase (ATGL), which generates a diacylglycerol that is the preferred substrate for hormone-sensitive lipase (HSL).
+The monoacylglycerol (MAG) product of HSL is acted upon by MAG lipase.
+1.
+Hormone-sensitive lipase regulation: HSL is active when phosphorylated by PKA, a cAMP-dependent protein kinase.
+cAMP is produced in the adipocyte when catecholamines (such as epinephrine) bind to cell membrane β-adrenergic receptors and activate adenylyl cyclase (Fig.
+16.15).
+The process is similar to that of the activation of glycogen phosphorylase (see Fig.
+11.9, p.
+131).
+[Note: Because ACC is inhibited by hormone-directed phosphorylation, when the cAMP-mediated cascade is activated (see Fig.
+When fatty acids are required for energy, hormone-sensitive lipase (activated by epinephrine, and inhibited by insulin), along with other lipases, degrades triacylglycerol (TAG) stored in adipocytes.
+The cleavage of PIP2 by phospholipase C occurs in response to the binding of various neurotransmitters, hormones, and growth factors to G protein–coupled receptors (GPCR), such as the α1 adrenergic receptor, on the cell membrane and activation of the Gq α-subunit (Fig.
+17.8).
+The products of this cleavage, inositol 1,4,5-trisphosphate (IP3) and DAG, mediate the mobilization of intracellular calcium and the activation of protein kinase
+
+C, which act synergistically to evoke specific cellular responses.
+Signal transduction across the membrane is, thus, accomplished.
+2.
+Role in membrane protein anchoring: Specific proteins can be covalently attached through a carbohydrate bridge to membrane-bound PI (Fig.
+17.9).
+For example, lipoprotein lipase, an enzyme that degrades triacylglycerol in lipoprotein particles (see p.
+162) and steroid hormone catabolism (see p.
+240).] An overview of the synthesis of sphingolipids is shown in Figure 17.18.
+C.
+Glycosphingolipid degradation
+
+Glycosphingolipids are internalized by phagocytosis as described for the glycosaminoglycans (see p.
+163).
+All of the enzymes required for the degradative process are present in lysosomes, which fuse with the phagosomes.
+The lysosomal enzymes hydrolytically and irreversibly cleave specific bonds in the glycosphingolipid.
+As seen with the glycosaminoglycans and glycoproteins (see p.
+170), degradation is a sequential process following the rule “last on, first off,” in which the last group added during synthesis is the first group removed in degradation.
+Therefore, defects in the degradation of the polysaccharide chains in these three glycoconjugates result in lysosomal storage diseases.
+D.
+Sphingolipidoses
+
+In a normal individual, synthesis and degradation of glycosphingolipids are balanced, so that the amount of these compounds present in membranes is constant.
+If a specific lysosomal acid hydrolase required for degradation is partially or totally missing, a sphingolipid accumulates.
+Lysosomal lipid storage diseases caused by these deficiencies are called sphingolipidoses.
+Although they have been compared to hormones in terms of their actions, eicosanoids differ from endocrine hormones in that they are produced in very small amounts in almost all tissues rather than in specialized glands and act locally rather than after transport in the blood to distant sites.
+Eicosanoids are not stored, and they have an extremely short half-life, being rapidly metabolized to inactive products.
+For example, cortisol (a steroidal anti-inflammatory agent) inhibits phospholipase A2 activity (see Fig.
+17.23) and, therefore, arachidonic acid, the substrate for PG and TX synthesis, is not released from membrane phospholipids.
+Aspirin, indomethacin, and phenylbutazone (all nonsteroidal anti-inflammatory drugs [NSAID]) inhibit both COX-1 and COX-2 and, thus, prevent the synthesis of the parent molecule, PGH2.
+[Note: LT synthesis is inhibited by cortisol and not by NSAID.
+This compound is degraded by phospholipase C in response to the binding of various neurotransmitters, hormones, and growth factors to membrane G protein– coupled receptors.
+The products of this degradation, inositol 1,4,5trisphosphate (IP3) and DAG, mediate the mobilization of intracellular calcium and the activation of protein kinase C, which act synergistically to evoke cellular responses.
+Specific proteins can be covalently attached via a carbohydrate bridge to membrane-bound PI, forming a glycosyl phosphatidylinositol (GPI) anchor.
+A deficiency in GPI synthesis in hematopoietic cells results in the hemolytic disease paroxysmal nocturnal hemoglobinuria.
+Arachidonic acid is released from the phospholipid by phospholipase A2 (inhibited by cortisol).
+Synthesis of the PG and TX begins with the oxidative cyclization of free arachidonic acid to yield PGH2 by PGH2 synthase (or, prostaglandin endoperoxide synthase), an endoplasmic reticular membrane protein that has two catalytic activities: fatty acid cyclooxygenase (COX) and peroxidase.
+There are two isozymes of PGH2 synthase: COX-1 (constitutive) and COX-2 (inducible).
+Aspirin irreversibly inhibits both.
+Opposing effects of PGI2 and TXA2 limit clot formation.
+Their synthesis is inhibited by cortisol and not by aspirin.
+glycosphingolipids, and eicosanoids.
+PLA2 = phospholipase A2; = sulfate ion; NSAID = nonsteroidal anti-inflammatory drugs.
+Choose the ONE best answer.
+7.1.
+For example, cholesterol is a structural component of all cell membranes, modulating their fluidity, and, in specialized tissues, cholesterol is a precursor of bile acids, steroid hormones, and vitamin D.
+Therefore, it is critically important that the cells of the body be assured an appropriate supply of cholesterol.
+To meet this need, a complex series of transport, biosynthetic, and regulatory mechanisms has evolved.
+[Note: Exercise and estrogen raise HDL levels.] RCT involves efflux of cholesterol from peripheral cells to HDL, esterification of the cholesterol by LCAT, binding of the cholesteryl ester–rich HDL (HDL2) to liver (and, perhaps, steroidogenic cells), selective transfer of the cholesteryl esters into these cells, and release of lipid-depleted HDL (HDL3).
+The efflux of cholesterol from peripheral cells is mediated primarily by the transport protein ABCA1.
+STEROID HORMONES
+
+Cholesterol is the precursor of all classes of steroid hormones: glucocorticoids (for example, cortisol), mineralocorticoids (for example, aldosterone), and the sex hormones (that is, androgens, estrogens, and progestins), as shown in Figure 18.24.
+[Note: Glucocorticoids and mineralocorticoids are collectively called corticosteroids.] Synthesis and secretion occur in the adrenal cortex (cortisol, aldosterone, and androgens), ovaries and placenta (estrogens and progestins), and testes (testosterone).
+Steroid hormones are transported by the blood from their sites of synthesis to their target organs.
+However, specific steroid-carrier plasma proteins bind the steroid hormones more tightly than does albumin (for example, corticosteroid-binding globulin, or transcortin, is responsible for transporting cortisol).
+A number of genetic diseases are caused by deficiencies in specific steps in the biosynthesis of steroid hormones.
+Some representative diseases are described in Figure 18.25.
+A.
+Synthesis
+
+Synthesis involves shortening the hydrocarbon chain of cholesterol and hydroxylating the steroid nucleus.
+The initial and rate-limiting reaction converts cholesterol to the 21-carbon pregnenolone.
+It is catalyzed by the cholesterol side-chain cleavage enzyme, a cytochrome P450 (CYP) mixed function oxidase of the inner mitochondrial membrane (see p.
+149) that is also known as P450scc and desmolase.
+NADPH and O2 are required for the reaction.
+The cholesterol substrate can be newly synthesized, taken up from lipoproteins, or released by an esterase from cholesteryl esters stored in the cytosol of steroidogenic tissues.
+The cholesterol moves to the outer mitochondrial membrane.
+An important control point is the subsequent movement from the outer to the inner mitochondrial membrane.
+This process is mediated by StAR (steroidogenic acute regulatory) protein.
+Pregnenolone is the parent compound for all steroid hormones (see Fig.
+18.25).
+It is oxidized and then isomerized to progesterone, which is further modified to the other steroid hormones by CYP protein–catalyzed hydroxylation reactions in the SER and mitochondria.
+A defect in the activity or amount of an enzyme in this pathway can lead to a deficiency in the synthesis of hormones beyond the affected step and to an excess in the hormones or metabolites before that step.
+Because all members of the pathway have potent biologic activity, serious metabolic imbalances occur with enzyme deficiencies (see Fig.
+18.25).
+Adrenal cortical steroid hormones
+
+Steroid hormones are synthesized and secreted in response to hormonal signals.
+Cortisol: Its production in the middle layer (zona fasciculata) of the adrenal cortex is controlled by the hypothalamus, to which the pituitary gland is attached (Fig.
+18.26).
+In response to severe stress (for example, infection), corticotropin-releasing hormone (CRH), produced by the hypothalamus, travels through capillaries to the anterior lobe of the pituitary, where it induces the production and secretion of adrenocorticotropic hormone (ACTH), a peptide.
+ACTH stimulates the adrenal cortex to synthesize and secrete the glucocorticoid cortisol, the stress hormone.
+[Note: ACTH binds to a membrane G protein–coupled receptor, resulting in cyclic AMP (cAMP) production and activation of protein kinase A ([PKA] see p.
+94).
+PKA phosphorylates and activates both the esterase that converts cholesteryl ester to free cholesterol and StAR protein.] Cortisol allows the body to respond to stress through its effects on intermediary metabolism (for example, increased gluconeogenesis) and the inflammatory and immune responses (which are decreased).
+As cortisol levels rise, the release of CRH and ACTH is inhibited.
+[Note: The reduction of cortisol in CAH results in a rise in ACTH that causes adrenal hyperplasia.] 2.
+Aldosterone: Its production in the outer layer (zona glomerulosa) of the adrenal cortex is induced by a decrease in the plasma Na+/potassium (K+) ratio and by the hormone angiotensin II (Ang-II).
+Although adrenal androgens themselves are weak, they are converted by aromatase (CYP19) to testosterone, a stronger androgen, in the testes and to estrogens in the ovaries (primarily) of premenopausal women.
+[Note: Postmenopausal women produce estrogen at extragonadal sites such as the breast.
+Aromatase inhibitors are used in the treatment of estrogen-responsive breast cancer in these women.]
+
+C.
+Gonadal steroid hormones
+
+The testes and ovaries (gonads) synthesize hormones necessary for sexual differentiation and reproduction.
+A single hypothalamic-releasing factor, gonadotropin-releasing hormone, stimulates the anterior pituitary to release the glycoproteins luteinizing hormone (LH) and follicle-stimulating hormone (FSH).
+Like ACTH, LH and FSH bind to surface receptors and cause an increase in cAMP.
+LH stimulates the testes to produce testosterone and the ovaries to produce estrogens and progesterone (see Fig.
+18.27).
+FSH regulates the growth of ovarian follicles and stimulates testicular spermatogenesis.
+D.
+Mechanism
+
+Each steroid hormone diffuses across the plasma membrane of its target cell and binds to a specific cytosolic or nuclear receptor.
+These receptor–ligand complexes accumulate in the nucleus, dimerize, and bind to specific regulatory DNA sequences (hormone response elements [HRE]) in association with coactivator proteins, thereby causing increased transcription of targeted genes (Fig.
+18.28).
+An HRE is found in the promoter or an enhancer element (see p.
+440) for genes that respond to a specific steroid hormone, thus insuring coordinated regulation of these genes.
+Hormone–receptor complexes can also inhibit transcription in association with corepressors.
+[Note: The binding of a hormone to its receptor causes a conformational change in the receptor that uncovers its DNA-binding domain, allowing the complex to interact through a zinc finger motif with the appropriate DNA sequence.
+Receptors for the steroid hormones, plus those for thyroid hormone, retinoic acid (see p.
+386), and 1,25-dihydroxycholecalciferol (vitamin D; see p.
+390), are members of a superfamily of structurally related gene regulators that function in a similar way.]
+
+E.
+Further metabolism
+
+Steroid hormones are generally converted into inactive metabolic excretion products in the liver.
+Reactions include reduction of unsaturated bonds and the introduction of additional hydroxyl groups.
+The resulting structures are made more soluble by conjugation with glucuronic acid or sulfate (from 3′phosphoadenosyl-5′-phosphosulfate; see p.
+162).
+These conjugated metabolites are fairly water soluble and do not need protein carriers.
+They are eliminated in feces and urine.
+VIII.
+CHAPTER SUMMARY
+
+Cholesterol is a hydrophobic compound, with a single hydroxyl group located at carbon 3 of the A ring, to which a fatty acid (FA) can be attached, producing an even more hydrophobic cholesteryl ester.
+Cholesterol is the precursor of all classes of steroid hormones, which include glucocorticoids, mineralocorticoids, and the sex hormones (androgens, estrogens, and progestins).
+Synthesis, using primarily cytochrome P450 mixed function oxidases, occurs in the adrenal cortex (cortisol in the zona fasciculata, aldosterone in the zona glomerulosa, and androgens in the zona reticularis), ovaries and placenta (estrogens and progestins), and testes (testosterone).
+The initial and rate-limiting step is the conversion of cholesterol to pregnenolone by the side-chain cleavage enzyme P450scc.
+Each steroid hormone diffuses across the plasma membrane of its target cell and binds to a specific intracellular receptor.
+These receptor–hormone complexes accumulate in the nucleus, dimerize, and bind to specific regulatory DNA sequences (hormone response elements) in association with coactivator proteins, thereby causing increased transcription of targeted genes.
+In association with corepressors, transcription is decreased.
+lipoproteins; TAG = triacylglycerol; NADPH = nicotinamide adenine dinucleotide phosphate; C = carbon.
+Choose the ONE best answer.
+8.1.
+Mice were genetically engineered to contain hydroxymethylglutaryl coenzyme A reductase in which serine 871, a phosphorylation site, was replaced by alanine.
+Which of the following statements concerning the modified form of the enzyme is most likely to be correct?
+A.
+The enzyme is nonresponsive to ATP depletion.
+B.
+The enzyme is nonresponsive to statin drugs.
+C.
+The enzyme is nonresponsive to the sterol response element–sterol response element–binding protein system.
+D.
+The enzyme is unable to be degraded by the ubiquitin–proteasome system.
+Correct answer = A.
+The reductase is regulated by covalent phosphorylation and dephosphorylation.
+Depletion of ATP results in a rise in adenosine monophosphate (AMP), which activates AMP kinase (AMPK), thereby phosphorylating and inactivating the reductase.
+In the absence of the serine, a common phosphorylation site, the enzyme cannot be phosphorylated by AMPK.
+The enzyme is also regulated physiologically through changes in transcription and degradation and pharmacologically by statin drugs (competitive inhibitors), but none of these depends on serine phosphorylation.
+8.2.
+Classic 21-α-hydroxylase deficiency causes mineralocorticoids (aldosterone) and glucocorticoids (cortisol) to be virtually absent.
+Because aldosterone increases blood pressure, and cortisol increases blood glucose, their deficiencies result in a decrease in blood pressure and blood glucose, respectively.
+Cortisol normally feeds back to inhibit adrenocorticotropic hormone (ACTH) release by the pituitary, and, so, its absence results in an elevation in ACTH.
+The loss of 21-α-hydroxylase pushes progesterone and pregnenolonetoandrogensynthesisand,therefore,causesandrostenedionelevelstorise.With17-α-hydroxylasedeficiency,sexhormonesynthesiswouldbedecreased.Mineralocorticoidproductionwouldbeincreased,leadingtohypertension.
+UNIT IV Nitrogen Metabolism Amino Acids: Nitrogen Disposal 19
+
+Unlike fats and carbohydrates, amino acids are not stored by the body.
+That is, no protein exists whose sole function is to maintain a supply of amino acids for future use.
+Therefore, amino acids must be obtained from the diet, synthesized de novo, or produced from the degradation of body protein.
+Any amino acids in excess of the biosynthetic needs of the cell are rapidly degraded.
+The first phase of catabolism involves the removal of the α-amino groups (usually by transamination and subsequent oxidative deamination), forming ammonia and the corresponding α-keto acids, the carbon skeletons of amino acids.
+A portion of the free ammonia is excreted in the urine, but most is used in the synthesis of urea (Fig.
+19.1), which is quantitatively the most important route for disposing of nitrogen from the body.
+In the second phase of amino acid catabolism, described in Chapter 20, the carbon skeletons of the α-keto acids are converted to common intermediates of energy-producing metabolic pathways.
+These compounds can be metabolized to carbon dioxide (CO2) and water (H2O), glucose, fatty acids, or ketone bodies by the central pathways of metabolism described in Chapters 8–13 and 16.
+II.
+OVERALL NITROGEN METABOLISM
+
+Amino acid catabolism is part of the larger process of the metabolism of nitrogen-containing molecules.
+Nitrogen enters the body in a variety of compounds present in food, the most important being amino acids contained in dietary protein.
+Nitrogen leaves the body as urea, ammonia, and other products derived from amino acid metabolism (such as creatinine, see p.
+287).
+The role of body proteins in these transformations involves two important concepts: the amino acid pool and protein turnover.
+A.
+[Note: Bicarbonate (HCO3−), secreted by the pancreas in response to the intestinal hormone secretin, raises the intestinal pH.] 1.
+Specificity: Each of these enzymes has a different specificity for the amino acid R-groups adjacent to the susceptible peptide bond (Fig.
+19.5).
+For example, trypsin cleaves only when the carbonyl group of the peptide bond is contributed by arginine or lysine.
+These enzymes, like pepsin described above, are synthesized and secreted as inactive zymogens.
+2.
+Zymogen release: The release and activation of the pancreatic zymogens are mediated by the secretion of cholecystokinin, a polypeptide hormone of the small intestine (see p.
+176).
+3.
+Amines: Amines obtained from the diet and monoamines that serve as hormones or neurotransmitters give rise to ammonia by the action of monoamine oxidase (see p.
+286).
+4.
+Purines and pyrimidines: In the catabolism of purines and pyrimidines, amino groups attached to the ring atoms are released as ammonia (see Fig.
+22.15 on p.
+300).
+B.
+These molecules include porphyrins, neurotransmitters, hormones, purines, and pyrimidines.
+[Note: See p.
+151 for the synthesis of nitric oxide from arginine.]
+
+II.
+PORPHYRIN METABOLISM
+
+Porphyrins are cyclic compounds that readily bind metal ions, usually ferrous (Fe2+) or ferric (Fe3+) iron.
+The most prevalent metalloporphyrin in humans is heme, which consists of one Fe2+ coordinated in the center of the tetrapyrrole ring of protoporphyrin IX (see p.
+279).
+Heme is the prosthetic group for hemoglobin (Hb), myoglobin, the cytochromes, the cytochrome P450 (CYP) monooxygenase system, catalase, nitric oxide synthase, and peroxidase.
+These hemeproteins are rapidly synthesized and degraded.
+The disease is associated with severe deficiency of UROD, but clinical expression of the deficiency is influenced by various factors, such as hepatic iron overload, exposure to sunlight, alcohol ingestion, estrogen therapy, and the presence of hepatitis B or C or HIV infections.
+[Note: Mutations to UROD are found in only 20% of affected individuals.
+Inheritance is AD.] Clinical onset is typically during the fourth or fifth decade of life.
+Function: Outside the CNS, NE and its methylated derivative, epinephrine, are hormone regulators of carbohydrate and lipid metabolism.
+Communication between tissues is mediated by the nervous system, by the availability of circulating substrates, and by variation in the levels of plasma hormones (Fig.
+23.1).
+The integration of energy metabolism is controlled primarily by the actions of two peptide hormones, insulin and glucagon (secreted in response to changing substrate levels in the blood), with the catecholamines epinephrine and norepinephrine (secreted in response to neural signals) playing a supporting role.
+Changes in the circulating levels of these hormones allow the body to store energy when food is abundant or to make stored energy available such as during survival crises (for example, famine, severe injury, and “fight-or-flight” situations).
+This chapter describes the structure, secretion, and metabolic effects of the two hormones that most profoundly affect energy metabolism.
+II.
+INSULIN
+
+Insulin is a peptide hormone produced by the β cells of the islets of Langerhans, which are clusters of cells embedded in the endocrine portion of the pancreas (Fig.
+23.2).
+Insulin is the most important hormone coordinating the use of fuels by tissues.
+Its metabolic effects are anabolic, favoring, for example, synthesis of glycogen, triacylglycerol (TAG), and protein.
+A.
+Biosynthesis involves production of two inactive precursors, preproinsulin and proinsulin, which are sequentially cleaved to form the active hormone plus the connecting or C-peptide in a 1:1 ratio (see Fig.
+23.4).
+This short duration of action permits rapid changes in circulating levels of the hormone.
+C.
+Secretion regulation
+
+Secretion of insulin is regulated by bloodborne fuels and hormones.
+1.
+In particular, insulin secretion is increased by glucose, amino acids, and gastrointestinal peptide hormones.
+a.
+Gastrointestinal peptide hormones: The intestinal peptides glucagonlike peptide-1 (GLP-1) and gastric inhibitory polypeptide ([GIP] also called glucose-dependent insulinotropic peptide) increase the sensitivity of β cells to glucose.
+Effects on lipid metabolism: A rise in insulin rapidly causes a significant reduction in the release of FA from adipose tissue by inhibiting the activity of hormone-sensitive lipase, a key enzyme of TAG degradation in adipocytes.
+Receptor regulation: Binding of insulin is followed by internalization of the hormone–receptor complex.
+GLUCAGON
+
+Glucagon is a peptide hormone secreted by the α cells of the pancreatic islets of Langerhans.
+Glucagon, along with epinephrine, norepinephrine, cortisol, and growth hormone (the counterregulatory hormones), opposes many of the actions of insulin (Fig.
+23.10).
+Metabolic effects
+
+Glucagon is a catabolic hormone that promotes the maintenance of blood glucose levels.
+Glucagon also plays a role in lipolysis in adipocytes, but the major activators of hormone-sensitive lipase (via phosphorylation by protein kinase A) are the catecholamines.
+The most important hormone changes in combating hypoglycemia are increased secretion of glucagon and the catecholamines, combined with decreased insulin secretion.
+A.
+Symptoms
+
+The symptoms of hypoglycemia can be divided into two categories.
+The hypothalamic glucoreceptors can trigger both the secretion of catecholamines (mediated by the sympathetic division of the autonomic nervous system) and release of adrenocorticotropic hormone (ACTH) and growth hormone by the anterior pituitary (see Fig.
+23.13).
+[Note: ACTH increases cortisol synthesis and secretion in the adrenal cortex (see p.
+239).] Glucagon, the catecholamines, cortisol, and growth hormone are sometimes called the counterregulatory hormones because each opposes the action of insulin on glucose use.
+1.
+Glucagon and epinephrine: Secretion of these counterregulatory hormones is most important in the acute, short-term regulation of blood glucose levels.
+Cortisol and growth hormone: These counterregulatory hormones are less important in the short-term maintenance of blood glucose concentrations.
+They do, however, play a role in the long-term (transcriptional) management of glucose metabolism.
+C.
+Changes in the circulating levels of these hormones allow the body to store energy when food is abundant or to make stored energy available in times of physiologic stress (for example, during survival crises, such as famine).
+Insulin is a peptide hormone produced by the β cells of the islets of Langerhans of the pancreas.
+It consists of disulfide-linked A and B chains.
+Insulin increases glucose uptake (by glucose transporters (GLUT-4) in muscle and adipose tissue) and the synthesis of glycogen, protein, and triacylglycerol: It is an anabolic hormone.
+These actions are mediated by binding to its membrane tyrosine kinase receptor.
+Glucagon is a monomeric peptide hormone produced by the α cells of the pancreatic islets (both insulin and glucagon synthesis involve formation of inactive precursors that are cleaved to form the active hormones).
+Glucagon, along with epinephrine, norepinephrine, cortisol, and growth hormone (the counterregulatory hormones), opposes many of the actions of insulin.
+Glucagon increases glycogenolysis, gluconeogenesis, fatty acid oxidation, ketogenesis, and amino acid uptake: It is a catabolic hormone.
+It is a peptide hormone secreted by pancreatic cells.
+B.
+A patient is diagnosed with an insulinoma, a rare neuroendocrine tumor, the cells of which are derived primarily from pancreatic β cells.
+Insulin, as an anabolic hormone, results in weight gain.
+3.5.
+132), and hormone-sensitive lipase (HSL) (see p.
+189), which are inactive in their dephosphorylated form.
+[Note: Both hormones affect gene transcription.]
+
+III.
+In the absence of food, plasma levels of glucose, amino acids, and TAG fall, triggering a decline in insulin secretion and an increase in glucagon, epinephrine, and cortisol secretion.
+The decreased insulin/counterregulatory hormone ratio and the decreased availability of circulating substrates make the postabsorptive period of nutrient deprivation a catabolic period characterized by degradation of TAG, glycogen, and protein.
+These hormones, which are secreted from the sympathetic nerve endings in adipose tissue and/or from the adrenal medulla, are physiologically important activators of HSL (Fig.
+24.14, ).
+2.
+The decreased insulin/counterregulatory hormone ratio and the decreased availability of circulating substrates make the fasting state a catabolic period.
+Hormone-sensitive lipase F.
+Phosphofructokinase-1
+
+G.
+Pyruvate dehydrogenase
+
+Correct answer = E.
+Hormone-sensitive lipase of adipocytes is phosphorylated and activated by protein kinase A in response to epinephrine.
+Choices A, B, C, and F are not regulated covalently.
+Choices D and G are regulated covalently but are inactive if phosphorylated.
+4.4.
+In normal individuals, hypoglycemia triggers a compensatory secretion of counterregulatory hormones, most notably glucagon and epinephrine, which promote hepatic production of glucose (see p.
+315).
+However, patients with T1D also develop a deficiency of glucagon secretion.
+This higher insulin concentration compensates for the diminished effect of the hormone (as a result of insulin resistance) and produces blood glucose levels similar to those observed in lean individuals (Fig.
+25.7B).
+2.
+Decreased activity of hormone-sensitive lipase
+
+B.
+Decreased gluconeogenesis from lactate
+
+C.
+Decreased glycogenolysis
+
+D.
+Increased formation of 3-hydroxybutyrate
+
+E.
+Increased glycogenesis
+
+Correct answer = D.
+Low insulin levels favor the liver producing ketone bodies, using acetyl coenzyme A generated by β-oxidation of the fatty acids provided by hormone-sensitive lipase (HSL) in adipose tissue (not liver).
+Endocrine function: White adipose tissue, once thought to be a passive reservoir of TAG, is now known to play an active role in body weight regulatory systems.
+For example, the adipocyte is an endocrine cell that secretes a number of protein regulators (adipokines), such as the hormones leptin and adiponectin.
+Leptin regulates appetite as well as metabolism (see p.
+352).
+[Note: Most obese humans have elevated leptin levels but are resistant to the appetite-regulating effects of this hormone.]
+
+B.
+Environmental and behavioral contributions
+
+The epidemic of obesity occurring over the last several decades cannot be simply explained by changes in genetic factors, which are stable on this short time scale.
+Leptin: Leptin is an adipocyte peptide hormone that is made and secreted in proportion to the size of fat stores.
+In the absence of food intake (between meals), the stomach produces ghrelin, an orexigenic (appetite-stimulating) hormone that drives hunger.
+As food is consumed, GI hormones, including cholecystokinin and peptide YY, among others, induce satiety (an anorexigenic effect), thereby terminating eating, through actions on gastric emptying and neural signals to the hypothalamus.
+Within the hypothalamus, neuropeptides (such as orexigenic neuropeptide Y [NPY] and anorexigenic α-melanocyte–stimulating hormone [α-MSH]) and neurotransmitters (such as anorexigenic serotonin and dopamine) are important in regulating hunger and satiety.
+Long-term and short-term signals interact, insofar as leptin increases secretion of α-MSH and decreases secretion of NPY.
+Thus, there are many complex regulatory loops that control the size and number of meals in relationship to the status of body fat stores.
+[Note: α-MSH, a cleavage product of proopiomelanocortin, binds to the melanocortin-4 receptor (MC4R).
+Appetite is influenced by afferent, or incoming, signals (that is, neural signals, circulating hormones such as leptin, and metabolites) that are integrated by the hypothalamus.
+These diverse signals prompt release of hypothalamic peptides (such as neuropeptide Y and α-melanocyte– stimulating hormone) and activate outgoing, efferent neural signals.
+Obesity is correlated with an increased risk of death and is also a risk factor for a number of chronic conditions.
+Weight reduction is achieved best with negative energy balance, that is, by decreasing caloric intake and increasing physical activity.
+Virtually all diets that limit particular groups of foods or macronutrients lead to short-term weight loss.
+Long-term maintenance of weight loss is difficult to achieve.
+Modest reduction in food intake occurs with pharmacologic treatment.
+Surgical procedures, such as gastric bypass, designed to limit food intake are an option for the severely obese patient who has not responded to other treatments.
+Choose the ONE best answer.
+For Questions 26.1 and 26.2, use the following scenario.
+An intracellular retinol-binding protein carries retinol to sites in the nucleus where the vitamin regulates transcription in a manner analogous to that of steroid hormones.
+D.
+Retinoic acid mechanism of action
+
+Retinol is oxidized to retinoic acid.
+Retinoic acid binds with high affinity to specific receptor proteins (retinoic acid receptors [RAR]) present in the nucleus of target tissues such as epithelial cells (Fig.
+28.20).
+The activated retinoic acid–RAR complex binds to response elements on DNA and recruits activators or repressors to regulate retinoid-specific RNA synthesis, resulting in control of the production of specific proteins that mediate several physiologic functions.
+For example, retinoids control the expression of the gene for keratin in most epithelial tissues of the body.
+[Note: The RAR proteins are part of the superfamily of transcriptional regulators that includes the nuclear receptors for steroid and thyroid hormones and vitamin D, all of which function in a similar way (see p.
+240).]
+
+E.
+Functions 1.
+Visual cycle: Vitamin A is a component of the visual pigments of rod and cone cells.
+VITAMIN D
+
+The D vitamins are a group of sterols that have a hormone-like function.
+The active molecule, 1,25-dihydroxycholecalciferol ([1,25-diOH-D3], or calcitriol), binds to intracellular receptor proteins.
+25
+
+Hydroxycholecalciferol 1-hydroxylase activity is increased directly by low serum PO43− or indirectly by low serum Ca2+ , which triggers the secretion of parathyroid hormone (PTH) from the chief cells of the parathyroid gland.
+PTH upregulates the 1-hydroxylase.
+Thus, hypocalcemia caused by insufficient dietary Ca2+ results in elevated levels of serum 1,25-diOH-D3.
+[Note: 1,25-diOH-D3 inhibits expression of PTH, forming a negative feedback loop.
+It also inhibits activity of the 1-hydroxylase.]
+
+C.
+Function
+
+The overall function of calcitriol is to maintain adequate serum levels of Ca2+ .
+Thus, the mechanism of action of 1,25-diOH-D3 is typical of steroid hormones (see p.
+240).
+2.
+It opposes the effect of parathyroid hormone.
+Correct answer = D.
+Its effects are synergistic with parathyroid hormone.
+8.8.
+Why might a deficiency of vitamin B6 result in a fasting hypoglycemia?
+Deficiency of what other vitamin could also result in hypoglycemia?
+Vitamin B6 is required for glycogen degradation by glycogen phosphorylase.
+A deficiency would result in fasting hypoglycemia.
+Additionally, a deficiency of biotin (required by pyruvate carboxylase of gluconeogenesis) would also result in fasting hypoglycemia.
+Micronutrients: Minerals 29
+
+For additional ancillary materials related to this chapter, please visit thePoint.
+I.
+OVERVIEW
+
+Minerals are inorganic substances (elements) required in small amounts by the body.
+Hypercalcemia (elevated serum Ca2+) can result from overproduction of parathyroid hormone (PTH).
+[Note: High serum Pi increases PTH and decreases calcitriol.] A third hormone, calcitonin (from the C cells of the thyroid gland), responds to elevated serum Ca2+ levels by promoting bone mineralization and increasing renal excretion of Ca2+ (and Pi).
+B.
+Ingestion of Na+ stimulates thirst centers in the brain and secretion of antidiuretic hormone from the pituitary, leading to water retention.
+Iodine
+
+I is utilized in the synthesis of the thyroid hormones triiodothyronine (T3) and thyroxine (T4) that are required for development, growth, and metabolism.
+Under normal conditions, ~90% of secreted thyroid hormone is T4 that is carried by transthyretin.
+[Note:
+
+Thyroid hormone production is controlled by thyrotropin (thyroid-stimulating hormone ([TSH]) from the anterior pituitary.
+TSH secretion is itself controlled by thyrotropin-releasing hormone (TRH) from the hypothalamus.] 1.
+If hormone deficiency occurs during fetal and infant development (congenital hypothyroidism), irreversible intellectual disability (formerly called “cretinism”), hearing loss, spasticity, and short stature can result.
+In the United States, dairy products, seafood, and meat are the primary sources of I.
+The use of iodized salt has greatly reduced dietary I deficiency.
+Hyperthyroidism: This condition is the result of overproduction of thyroid hormone.
+Although it can be caused by overingestion of I-containing supplements (UL = 1.1 g/day for adults), the most common cause of hyperthyroidism is Graves disease, in which an antibody that mimics the effect of TSH is produced, resulting in dysregulated production of thyroid hormone.
+297); and deiodinases that remove I from thyroid hormones.
+Meat, dairy products, and grains are important dietary sources.
+Keshan disease, first identified in China, is a cardiomyopathy caused by eating foods produced from Se-deficient soil.
+Toxicity (selenosis) caused by overingestion of supplements causes brittle nails and hair.
+Which mineral is a constituent of some amino acids found in proteins involved in antioxidant defense, thyroid hormone metabolism, and redox reactions?
+9.5.
+Which mineral is required for the formation of a supersecondary protein structure that allows binding to DNA?
+(Its deficiency can result in a dermatitis.) 9.6.
+Thyroid hormones are iodinated tyrosines released by proteolytic digestion of thyroglobulin.
+Underingestion of iodine causes enlargement of the thyroid in an attempt to increase hormone synthesis.
+[Note: Goiter can also result if too much hormone is made, as in Graves disease, or if too little is made, as in Hashimoto disease.
+Both are autoimmune diseases.] Thyroid hormone increases the resting metabolic rate.
+9.8.
+Which one of the following is an expected clinical consequence of the deficiency in parathyroid hormone?
+A.
+Parathyroid hormone (PTH) increases bone resorption (demineralization) resulting in the release of calcium and phosphate.
+STF bind to promoter proximal elements to regulate the frequency of transcription initiation and to distal elements to mediate the response to signals such as hormones (see p.
+472) and regulate which genes are expressed at a given point in time.
+A typical protein-coding eukaryotic gene has binding sites for many such factors.
+STF have two binding domains.
+One is a DNA-binding domain, the other is a transcription activation domain that recruits the GTF to the core promoter as well as coactivator proteins such as the HAT enzymes involved in chromatin modification.
+[Note: Mediator, a multisubunit coactivator of RNA pol II–catalyzed transcription, binds the polymerase, the GTF, and the STF and regulates transcription initiation.]
+
+Transcriptional activators bind DNA through a variety of motifs, such as the helix-loop-helix, zinc finger, and leucine zipper (see p.
+18).
+d.
+Role of enhancers: Enhancers are special DNA sequences that increase the rate of initiation of transcription by RNA pol II.
+Enhancers are typically on the same chromosome as the gene whose transcription they stimulate (Fig.
+31.13B).
+However, they can 1) be located upstream (to the 5′-side) or downstream (to the 3′-side) of the transcription start site, 2) be close to or thousands of base pairs away from the promoter (Fig.
+31.14), and 3) occur on either strand of the DNA.
+Enhancers contain DNA sequences called response elements that bind STF.
+By bending or looping the DNA, STF can interact with other TF bound to a promoter and with RNA pol II, thereby stimulating transcription (see Fig.
+31.13B).
+Mediator also binds enhancers.
+[Note: Although silencers are similar to enhancers in that they also can act over long distances, they reduce gene expression.] e.
+RNA polymerase II inhibitor: α-Amanitin, a potent toxin produced by the poisonous mushroom Amanita phalloides (sometimes called the “death cap”), binds RNA pol II tightly and slows its movement, thereby inhibiting mRNA synthesis.
+3.
+RNA polymerase III: This enzyme synthesizes tRNA, 5S rRNA, and some snRNA and snoRNA.
+V.
+Specific transcription factors (transcriptional activators) and Mediator complex bind these elements and regulate the frequency of transcription initiation, the response to signals such as hormones, and which genes are expressed at any given time.
+Eukaryotic transcription requires that the chromatin be relaxed (decondensed) in a process known as chromatin remodeling.
+This is known as combinatorial control.] Examples of coordinate regulation in eukaryotes include the galactose circuit and the hormone response system.
+1.
+Galactose circuit: This regulatory scheme allows for the use of galactose when glucose is not available.
+In yeast, a unicellular organism, the genes required to metabolize galactose are on different chromosomes.
+Coordinated expression is mediated by the protein Gal4 (Gal = galactose), a STF that binds to a short regulatory DNA sequence upstream of each of the genes.
+The sequence is called the upstream activating sequence Gal (UASGal).
+Binding of Gal4 to UASGal through zinc fingers in its DBD occurs in both the absence and presence of galactose.
+When the sugar is absent, the regulatory protein Gal80 binds Gal4 at its TAD, thereby inhibiting gene transcription (Fig.
+33.9A).
+When present, galactose activates the Gal3 protein.
+Gal3 binds Gal80, thereby allowing Gal4 to activate transcription (Fig.
+33.9B).
+[Note: Glucose prevents the use of galactose by inhibting expression of Gal4 protein.]
+
+B.
+presence of galactose.
+[Note: Target genes, whether on the same or a different chromosome, each have an upstream activating sequence galactose (UASGal).] TAD = transcription activation domain; DBD = DNA-binding domain; mRNA = messenger RNA.
+2.
+Hormone response system: Hormone response elements (HRE) are DNA sequences that bind trans-acting proteins and regulate gene expression in response to hormonal signals in multicellular organisms.
+Hormones bind to either intracellular (nuclear) receptors (for example, steroid hormones; see p.
+240) or cell-surface receptors (for example, the peptide hormone glucagon; see p.
+314).
+a.
+Intracellular receptors: Members of the nuclear receptor superfamily, which includes the steroid hormone (glucocorticoids, mineralocorticoids, androgens, and estrogens), vitamin D, retinoic acid, and thyroid hormone receptors, function as STF.
+In addition to domains for DNA-binding and transcriptional activation, these receptors also contain a ligand-binding domain.
+For example, the steroid hormone cortisol (a glucocorticoid) binds intracellular receptors at the ligand-binding domain (Fig.
+33.10).
+Binding causes a conformational change in the receptor that activates it.
+The receptor– hormone complex enters the nucleus, dimerizes, and binds via a zinc finger motif to DNA at a regulatory element, the glucocorticoid response element (GRE) that is an example of a HRE.
+Binding allows recruitment of coactivators to the TAD and results in expression of cortisol-responsive genes, each of which is under the control of its own GRE.
+Binding of the receptor–hormone complex to the GRE allows coordinate expression of a group of target genes, even though these genes are on different chromosomes.
+The GRE can be located upstream or downstream of the genes it regulates and at great distances from them.
+The GRE, then, can function as a true enhancer (see p.
+440).
+[Note: If associated with repressors, hormone–receptor complexes inhibit transcription.] b.
+Glucagon, for example, is a peptide hormone that binds its G protein–coupled plasma membrane receptor on glucagon-responsive cells.
+This extracellular signal is then transduced to intracellular cAMP, a second messenger (Fig.
+33.11; also see Fig.
+8.7 on p.
+95), which can affect protein expression (and activity) through protein kinase A–mediated phosphorylation.
+In response to a rise in cAMP, a trans-acting factor (cAMP response element–binding [CREB] protein) is phosphorylated and activated.
+Active CREB protein binds via a leucine zipper motif to a cis-acting regulatory element, the cAMP response element (CRE), resulting in transcription of target genes with CRE in their promoters.
+[Note: The genes for phosphoenolpyruvate carboxykinase and glucose 6phosphatase, key enzymes of gluconeogenesis (see p.
+122), are examples of genes upregulated by the cAMP/CRE/CREB system.]
+
+B.
+Messenger RNA processing and use
+
+Eukaryotic mRNA undergoes several processing events before it is exported from the nucleus to the cytoplasm for use in protein synthesis.
+Capping at the 5′-end (see p.
+441), polyadenylation at the 3′-end (see p.
+442), and splicing (see p.
+442) are essential for the production of a functional eukaryotic messenger from most pre-mRNA.
+Variations in splicing and polyadenylation can affect gene expression.
+In addition, messenger stability also affects gene expression.
+1.
+Alternative splicing: Tissue-specific protein isoforms can be made from the same pre-mRNA through alternative splicing, which can involve exon skipping (loss), intron retention, and use of alternative splice-donor or -acceptor sites (Fig.
+33.12).
+For example, the pre-mRNA for tropomyosin (TM) undergoes tissue-specific alternative splicing to yield a number of TM isoforms (see p.
+443).
+[Note: Over 90% of all human genes undergo alternative splicing.] 2.
+Alternative polyadenylation: Some pre-mRNA transcripts have more than one site for cleavage and polyadenylation.
+Alternative polyadenylation (APA) generates mRNA with different 3′-ends, altering the untranslated region (UTR) or the coding (translated) sequence.
+[Note: APA is involved in the production of the membrane-bound and secreted forms of immunoglobulin M.]
+
+The use of alternative splicing and polyadenylation sites, as well as alternative transcription start sites explains, at least in part, how the ~20,000 to 25,000 genes in the human genome can give rise to well over 100,000 proteins.
+3.
+Messenger RNA editing: Even after mRNA has been fully processed, it may undergo an additional posttranscriptional modification in which a base in the mRNA is altered.
+This is known as RNA editing.
+An important example in humans occurs with the transcript for apolipoprotein (apo) B, an essential component of chylomicrons (see p.
+228) and very-low-density lipoproteins ([VLDL] see p.
+230).
+In multicellular organisms, hormones can cause coordinated regulation, either through the binding of the hormone receptor–hormone complex to the DNA (as with steroid hormones) or through the binding of a protein that is activated in response to a second messenger (as with glucagon).
+In each case, binding to DNA is mediated through structural motifs such as the zinc finger.
+Co-and posttranscriptional regulation is also seen in eukaryotes and includes alternative mRNA splicing and polyadenylation, mRNA editing, and variations in mRNA stability as seen with transferrin receptor synthesis and with RNA interference.
+Regulation at the translational level can be caused by the phosphorylation and inhibition of eukaryotic initiation factor 2.
+Gene expression in eukaryotes is also influenced by accessibility of DNA to the transcriptional apparatus (as seen with epigenetic changes to histone proteins), the amount of DNA, and the arrangement of the DNA.
+reticulum.
+Choose the ONE best answer.
+3.1.
+Which of the following mutations is most likely to result in reduced expression of the lac operon?
+A.
+cya− (no adenylyl cyclase made)
+
+B.
+i− (no repressor protein made)
+
+C.
+Oc (operator cannot bind repressor protein)
+
+D.
+One resulting in impaired glucose uptake
+
+Correct answer = A.
+In the absence of glucose, adenylyl cyclase makes cyclic adenosine monophosphate (cAMP), which forms a complex with the catabolite activator protein (CAP).
+The cAMP–CAP complex binds the CAP site on the DNA, causing RNA polymerase to bind more efficiently to the lac operon promoter, thereby increasing expression of the operon.
+With cya− mutations, adenylyl cyclase is not made, and so the operon is unable to be maximally expressed even when glucose is absent and lactose is present.
+The absence of a repressor protein or decreased ability of the repressor to bind the operator results in constitutive (essentially constant) expression of the lac operon.
+3.2.
+Which of the following is best described as cis-acting?
+A.
+Cyclic adenosine monophosphate response element–binding protein
+
+B.
+Operator
+
+C.
+Repressor protein
+
+D.
+Thyroid hormone nuclear receptor
+
+Correct answer = B.
+The operator is part of the DNA itself, and so is cis-acting.
+The cyclic adenosine monophosphate response element–binding protein, repressor protein, and thyroid hormone nuclear receptor protein are molecules that diffuse (transit) to the DNA, bind, and affect the expression of that DNA and so are trans-acting.
+3.3.
+Which of the following is the basis for the intestine-specific expression of apolipoprotein B-48?
+A.
+Patients with estrogen receptor–positive (hormone responsive) breast cancer may be treated with the drug tamoxifen, which binds the estrogen nuclear receptor without activating it.
+Which of the following is the most logical outcome of tamoxifen use?
+A.
+Increased acetylation of estrogen-responsive genes
+
+B.
+Increased growth of estrogen receptor–positive breast cancer cells
+
+C.
+Increased production of cyclic adenosine monophosphate
+
+D.
+Inhibition of the estrogen operon
+
+E.
+Inhibition of transcription of estrogen-responsive genes
+
+Correct answer = E.
+Tamoxifen competes with estrogen for binding to the estrogen nuclear receptor.
+Tamoxifen fails to activate the receptor, preventing its binding to DNA sequences that upregulate expression of estrogen-responsive genes.
+Tamoxifen, then, blocks the growth-promoting effects of these genes and results in growth inhibition of estrogen-dependent breast cancer cells.
+Acetylation increases transcription by relaxing the nucleosome.
+A giant mouse called “Supermouse” was produced in this way by injecting the gene for rat growth hormone into a fertilized mouse egg.
+[Note: Transgenic animals have been designed that produce therapeutic human proteins in their milk, a process called “pharming.” Antithrombin, an anticlotting protein (see online Chapter 35), was produced by transgenic goats and approved for clinical use in 2009.] If the functional transgene undergoes targeted (not random) insertion, a knockin (KI) mouse that expresses the gene is created.
+Targeted insertion of a nonfunctional version of the transgene creates a knockout (KO) mouse that does not express the gene.
+Such genetically engineered animals can serve as models for the study of a corresponding human disease.
+XI.
+CHAPTER SUMMARY
+
+Restriction endonucleases are bacterial enzymes that cleave double-stranded DNA (dsDNA) into smaller fragments.
+Each enzyme cleaves at a specific 4–8 base-pair sequence (a restriction site), producing DNA segments called restriction fragments.
+The sequences that are recognized are palindromic.
+Restriction enzymes form either staggered cuts (sticky ends) or blunt-end cuts on the DNA.
+Bacterial DNA ligases can join two DNA fragments from different sources if they have been cut by the same restriction endonuclease.
+This hybrid combination of two fragments is called a recombinant DNA molecule.
+Introduction of a foreign DNA molecule into a replicating cell permits the amplification (production of many copies) of the DNA, a process called cloning.
+A vector is a molecule of DNA to which the fragment of DNA to be cloned is joined.
+Vectors must be capable of autonomous replication within the host cell, must contain at least one specific nucleotide sequence recognized by a restriction endonuclease, and must carry at least one gene that confers the ability to select for the vector such as an antibiotic resistance gene.
+Prokaryotic organisms normally contain small, circular, extrachromosomal DNA molecules called plasmids that can serve as vectors.
+They can be readily isolated from the bacterium (or artificially constructed), joined with the DNA of interest, and reintroduced into the bacterium, which will replicate, thus making multiple copies of the hybrid plasmid.
+A DNA library is a collection of cloned restriction fragments of the DNA of an organism.
+A genomic library is a collection of fragments of dsDNA obtained by digestion of the total DNA of the organism with a restriction endonuclease and subsequent ligation to an appropriate vector.
+It ideally contains a copy of every DNA nucleotide sequence in the genome.
+In contrast, complementary DNA (cDNA) libraries contain only those DNA sequences that are complementary to processed messenger RNA (mRNA) molecules present in a cell and differ according to cell type and environmental conditions.
+Because cDNA has no introns, it can be cloned into an expression vector for the synthesis of human proteins by bacteria or eukaryotes.
+Cloned, then purified, fragments of DNA can be sequenced, for example, using the Sanger dideoxy chain termination method.
+A probe is a small piece of RNA or single-stranded DNA (usually labeled with a radioisotope, such as 32P, or another identifiable compound, such as biotin or a fluorescent dye) that has a nucleotide sequence complementary to the DNA molecule of interest (target DNA).
+Probes can be used to identify which clone of a library or which band on a gel contains the target DNA.
+Southern blotting is a technique that can be used to detect specific sequences present in DNA.
+The DNA is cleaved using a restriction endonuclease, after which the pieces are separated by gel electrophoresis and are denatured and transferred (blotted) to a nitrocellulose membrane for analysis.
+The fragment of interest is detected using a probe.
+The human genome contains many thousands of polymorphisms (DNA sequence variations at a given locus).
+Polymorphisms can arise from single-base changes and from tandem repeats.
+A polymorphism can serve as a genetic marker that can be followed through families.
+A restriction fragment length polymorphism (RFLP) is a genetic variant that can be observed by cleaving the DNA into restriction fragments using a restriction enzyme.
+A base substitution in one or more nucleotides at a restriction site can render the site unrecognizable by a particular restriction endonuclease.
+A new restriction site also can be created by the same mechanism.
+In either case, cleavage with the endonuclease results in fragments of lengths differing from the normal that can be detected by hybridization with a probe.
+[Note: Women with FV Leiden are at even greater risk of thrombosis during pregnancy or when taking estrogen.]
+
+Thrombophilia (hypercoagulability) can result from deficiencies of proteins C, S, and ATIII; from the presence of FV Leiden and antiphospholipid antibodies; and from excess production of FII (G20210A mutation).
+reduce cholesterol by increasing steroid hormone and vitamin D synthesis.
+RQ3.
+Statins are competitive inhibitors of HMG CoA reductase.
+Which of the following statements about competitive inhibitors is correct?
+A.
+Competitive inhibitors are examples of irreversible inhibitors.
+B.
+Competitive inhibitors increase both the apparent Michaelis constant (Km) and the apparent maximal velocity (Vmax).
+C.
+Competitive inhibitors increase the apparent Km and have no effect on the Vmax.
+D.
+Competitive inhibitors decrease both the apparent Km and the apparent
+
+Vmax.
+E.
+Competitive inhibitors have no effect on the Km and decrease the apparent Vmax.
+RQ4.
+hormone-sensitive lipase is dephosphorylated and inactive, and fatty acid substrates for gluconeogenesis cannot be generated.
+D.
+CYP proteins of the smooth endoplasmic reticular membrane are involved in the synthesis of steroid hormones, bile acids, and calcitriol.
+D.
+ROS such as hydrogen peroxide generated by CYP2E1 can be oxidized by glutathione peroxidase.
+E.
+The pentose phosphate pathway is an important source of the nicotinamide adenine dinucleotide phosphate (NADPH) that provides the reducing equivalents needed for activity of CYP proteins and the regeneration of functional glutathione.
+RQ3.
+Steroid hormones are synthesized from cholesterol, and vitamin D is synthesized in skin from an intermediate (7dehydrocholesterol) in the cholesterol biosynthetic pathway.
+Therefore, inhibition of cholesterol synthesis would be expected to decrease their production as well.
+RQ3.Answer = C.
+Competitive inhibitors bind to the same site as the substrate (S) and prevent the S from binding.
+This results in an increase in the apparent Km (Michaelis constant, or that S concentration that gives one half of the maximal velocity [Vmax]).
+However, because the inhibition can be reversed by adding additional substrate, the Vmax is unchanged (see figure at right).
+It is noncompetitive inhibitors that decrease the apparent Vmax and have no effect on Km.
+RQ4.Answer = F.
+Tissue plasminogen activator (TPA) converts plasminogen to plasmin that degrades fibrin (fibrinolysis), thereby degrading the clot (thrombolysis).
+Epinephrine is also released and leads to phosphorylation and activation of hormone-sensitive lipase.
+However, typical fatty acids (FA) cannot serve as substrates for gluconeogenesis.
+Vitamin D is a fat-soluble vitamin that functions as a steroid hormone.
+TQ3.Glucagon, a peptide hormone released from pancreatic α cells in hypoglycemia, binds its plasma membrane G protein–coupled receptor on hepatocytes.
+The αs subunit of the associated trimeric G protein is activated (guanosine diphosphate is replaced by guanosine triphosphate), separates from the β and γ subunits, and activates adenylyl cyclase that generates cyclic adenosine monophosphate (cAMP) from ATP.
+cAMP activates protein kinase A (PKA) that phosphorylates and activates glycogen phosphorylase kinase, which phosphorylates and activates glycogen phosphorylase.
+The phosphorylase degrades glycogen, generating glucose 1-phosphate that is converted to glucose 6-phosphate.
+With glucose 6-phosphatase deficiency, the degradative process stops here (see figure below).
+In response to physiologic stress (for example, a urinary tract infection), secretion of counterregulatory hormones (such as the catecholamines) results in a rise in blood glucose.
+Glucose is a reducing sugar.
+Lipolysis occurs when the insulin/counterregulatory hormone ratio decreases.
+Acetyl CoA, the product of FA β-oxidation, inhibits the pyruvate dehydrogenase (PDH) complex through activation of PDH kinase and activates pyruvate carboxylase.
+Acetyl CoA, then, pushes pyruvate to gluconeogenesis.
+β-Oxidation generates reduced nicotinamide adenine dinucleotide (NADH), the reducing equivalent required for gluconeogenesis.
+Lipolysis is activated in fasting as a consequence of the fall in insulin and the rise in catecholamines that result in activation of hormone-sensitive lipase.
+RQ2.Answer = E.
+The irreversible, oxidative portion of the pentose phosphate pathway provides the nicotinamide adenine dinucleotide phosphate (NADPH) that supplies the reducing equivalents needed for activity of cytochrome P450 (CYP) proteins and for the regeneration of functional (reduced) glutathione.
+It is also an important source of NADPH for reductive biosynthetic processes in the cytosol, such as FA and cholesterol synthesis.
+[Note: Malic enzyme is another source.] CYP proteins are monooxygenases (mixed-function oxidases).
+They incorporate one O atom from O2 into the substrate as the other is reduced to water.
+It is the CYP proteins of the smooth endoplasmic reticular membrane that are involved in detoxification reactions.
+Those of the inner mitochondrial membrane are involved in the synthesis of steroid hormones, bile acids, and vitamin D.
+Reactive oxygen species are reduced by glutathione peroxidase as glutathione is oxidized.
+RQ3.Answer = C.
+The endocrine pancreas secretes the peptide hormones insulin and glucagon.
+NE functions as a neurotransmitter and a hormone.
+B.
+They are initiated by autophosphorylation of select tyrosine residues in their receptors.
+C.
+It is also released from the adrenal medulla and, along with epinephrine, functions as a counterregulatory hormone that results in mobilization of stored fuels (for example, glucose and triacylglycerols).
+These actions are mediated by the binding of NE to adrenergic receptors, which are G protein–coupled receptors of the plasma membrane, and not to nuclear receptors like those of steroid hormones or membrane tyrosine kinase receptors like that of insulin.
+The NADPH is used in reductive processes such as fatty acid synthesis (not oxidation) as well as steroid hormone and cholesterol synthesis.
+Answer = A.
+The result is pulmonary and gastrointestinal problems such as respiratory infection and impaired exocrine and endocrine pancreatic functions (pancreatic insufficiency).
+Impaired endocrine pancreatic function can result in diabetes with associated hyperglycemia.
+The genetic testing technique described, and one used in the diagnosis of CF, is the use of allele-specific oligonucleotides (ASO).
+Some mutations do result in increased degradation of the CF transmembrane conductance regulator (CFTR) protein, but degradation is initiated by tagging the protein with ubiquitin.
+Frameshift mutations alter the reading frame through the addition or deletion of nucleotides by a number not divisible by three.
+Because the ∆F509 mutation is caused by the loss of three nucleotides that code for phenylalanine (F) at position 509 in the CFTR protein, it is not a frameshift mutation.
+Answer = A.
+In individuals with milder (partial) deficiencies in the enzymes of the urea cycle, hyperammonemia may be triggered by physiologic stress (for example, an illness or prolonged fasting) that decreases the insulin/counterregulatory hormone ratio.

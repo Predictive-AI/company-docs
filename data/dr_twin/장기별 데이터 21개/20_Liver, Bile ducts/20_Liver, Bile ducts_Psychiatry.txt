@@ -1,0 +1,1112 @@
+294.11 (F02.81) With behavioral disturbance 294.10 (F02.80) Without behavioral disturbance 331.83 (631.84) Mild Neurocognitive Disorder Due to Multiple Etiologiesa 799.59 (R419) Unspecified Neurocognitive Disordera 301.0 (F60.0) Paranoid Personality Disorder (649) 301.20 (F60.1) Schizoid Personality Disorder (652) 301.22 (F21) Schizotypal Personality Disorder (655) 301.7 (F602) Antisocial Personality Disorder (659) 301.83 (F603) Borderline Personality Disorder (663) 301.50 (F60.4) Histrionic Personality Disorder (667) 301.81 (F60.81) Narcissistic Personality Disorder (669) 301.82 (F606) 301.6 (F60.7) 301.4 (F60.5) 310.1 (F07.0) 301.89 (F60.89) 301.9 (F609)
+
+Personality Change Due to Another Medical Condition (682)
+
+Specify whether: Labile type, Disinhibited type, Aggressive type, Apathetic type, Paranoid type, Other type, Combined type, Unspecified type
+
+The following specifier applies to Paraphilic Disorders where indicated: aSpeczfy if: In a controlled environment, In full remission 302.82 (F65.3) 302.4 (F652) 302.89 (F65.81) 302.83 (F65.51) 302.84 (F6552) 302.2 (F65.4) 302.81 (F65.0) 302.3 (F65.1) 302.89 (F6589)
+
+Specify whether: Sexually aroused by exposing genitals to prepubertal children, Sexually aroused by exposing genitals to physically mature individuals, Sexually aroused by exposing genitals to prepubertal chil- dren and to physically mature individuals
+
+Specify if: With asphyxiophilia
+
+Specify whether: Exclusive type, Nonexclusive type
+
+Specify if: Sexually attracted to males, Sexually attracted to females, Sexu- ally attracted to both
+
+Specify if: Limited to incest
+
+Specify: Body part(s), Nonliving object(s), Other
+
+Specify if: With fetishism, With autogynephilia 302.9 (F65.9) Unspecified Paraphilic Disorder (705) 294.8 (F06.8) Other Specified Mental Disorder Due to Another Medical 294.9 (F09) Unspecified Mental Disorder Due to Another Medical Condition 300.9 (F99) Other Specified Mental Disorder (708) 300.9 (F99) Unspecified Mental Disorder (708)
+
+Other Adverse Effects of Medication (709) 332.1 (621.11) 332.1 (621.19) 333.92 (621.0) 333.72 (624.02) 333.99 (625.71) 333.85 (624.01) 333.72 (624.09) 333.99 (625.71) 333.1 (625.1) 333.99 (625.79) 995.29 (T43.205A) 995.29 (T43.205D) 995.29 (T432058) _._ (7._) 995.20 (T50.905A) 995.20 (T50.905D) 995.20 (T509055)
+
+Other Adverse Effect of Medication (714)
+
+Problems Related to Family Upbringing (715)
+
+V61.20 (262.820)
+
+V61.8 (262.891)
+
+V61.8 (262.29)
+
+V61.29 (262.898)
+
+Other Problems Related to Primary Support Group (716)
+
+V61.10 (263.0)
+
+V61.03 (263.5)
+
+V61.8 (263.8)
+
+V6282 (263.4)
+
+Disruption of Family by Separation or Divorce (716)
+
+Child Physical Abuse, Confirmed (717) 995.54 (T 74.12XA) Initial encounter 995.54 (T 74.12XD) Subsequent encounter
+
+Child Physical Abuse, Suspected (717) 995.54 (T 76.12XA) Initial encounter 995.54 (T 76.1 2XD) Subsequent encounter
+
+Other Circumstances Related to Child Physical Abuse (718)
+
+V61.21 (269.010) Encounter for mental health services for victim of child abuse
+
+V61.21 (269.020) Encounter for mental health services for Victim of nonparental
+
+V15.41 (262.810) Personal history (past history) of physical abuse in childhood
+
+V61 .22 (269.011) Encounter for mental health services for perpetrator of parental
+
+V62.83 (269.021) Encounter for mental health services for perpetrator of
+
+Child Sexual Abuse, Confirmed (718) 995.53 (T74.22XA) Initial encounter 995.53 (T 74.22XD) Subsequent encounter
+
+Child Sexual Abuse, Suspected (718) 995.53 (T76.22XA) Initial encounter 995.53 (T76.22XD) Subsequent encounter
+
+Other Circumstances Related to Child Sexual Abuse (718)
+
+V61.21 (269.010) Encounter for mental health services for victim of child sexual
+
+V61.21 (269.020) Encounter for mental health services for victim of nonparental
+
+V15.41 (262.810) Personal history (past history) of sexual abuse in childhood
+
+V61 .22 (269.01 1) Encounter for mental health services for perpetrator of parental
+
+V62.83 (269.021) Encounter for mental health services for perpetrator of
+
+Child Neglect, Confirmed (718) 995.52 (T74.02XA) Initialencounter 995.52 (T74.02XD) Subsequent encounter
+
+Child Neglect, Suspected (719) 995.52 (T 76.02XA) Initial encounter 995.52 (T 76.02XD) Subsequent encounter
+
+Other Circumstances Related to Child Neglect (719)
+
+V61.21 (269.010) Encounter for mental health services for victim of child neglect
+
+V61.21 (269.020) Encounter for mental health services for victim of nonparental
+
+V15.42 (262.812) Personal history (past history) of neglect in childhood
+
+V61.22 (269.011) Encounter for mental health services for perpetrator of parental
+
+V62.83 (269.021) Encounter for mental health services for perpetrator of
+
+Child Psychological Abuse, Confirmed (719) 995.51 (T 74.32XA) Initial encounter 995.51 (T 74.32XD) Subsequent encounter
+
+Child Psychological Abuse, Suspected (719) 995.51 (T 76.32XA) Initial encounter 995.51 (T 76.32XD) Subsequent encounter
+
+Other Circumstances Related to Child Psychological Abuse (719)
+
+V61.21 (269.010) Encounter for mental health services for victim of child
+
+V61.21 (269.020) Encounter for mental health services for victim of nonparental
+
+V15.42 (262.811) Personal history (past history) of psychological abuse in
+
+V61 .22 (269.011) Encounter for mental health services for perpetrator of parental
+
+V62.83 (269.021) Encounter for mental health services for perpetrator of
+
+Spouse or Partner Violence, Physical (720)
+
+Spouse or Partner Violence, Physical, Confirmed (720) 995.81 (T 74.1 1 XA) Initial encounter 995.81 (T 74.11XD) Subsequent encounter
+
+Spouse or Partner Violence, Physical, Suspected (720) 995.81 (T 76.1 1 XA) Initial encounter 995.81 (T76.11XD) Subsequent encounter
+
+Other Circumstances Related to Spouse or Partner Violence, Physical (720)
+
+V61.11 (269.11) Encounter for mental health services for victim of spouse or partner violence, physical
+
+V15.41 (291.410) Personal history (past history) of spouse or partner violence,
+
+V61.12 (269.12) Encounter for mental health services for perpetrator of spouse or partner violence, physical
+
+Spouse or Partner Violence, Sexual (720)
+
+Spouse or Partner Violence, Sexual, Confirmed (720) 995.83 (T 74.21 XA) Initial encounter 995.83 (T 74.21XD) Subsequent encounter
+
+Spouse or Partner Violence, Sexual, Suspected (720) 995.83 (T 76.21 XA) Initial encounter 995.83 (T 76.21 XD) Subsequent encounter
+
+Other Circumstances Related to Spouse 0r Partner Violence, Sexual (720)
+
+V61.11 (269.81) Encounter for mental health services for Victim of spouse or partner violence, sexual
+
+V15.41 (291.410) Personal history (past history) of spouse or partner violence,
+
+V61.12 (269.12) Encounter for mental health services for perpetrator of spouse or partner violence, sexual
+
+Spouse or Partner, Neglect (721)
+
+Spouse or Partner Neglect, Confirmed (721) 995.85 (T74.01XA) Initial encounter 995.85 (T 74.01 XD) Subsequent encounter
+
+Spouse or Partner Neglect, Suspected (721) 995.85 (T 76.01 XA) Initial encounter 995.85 (T76.01XD) Subsequent encounter
+
+Other Circumstances Related to Spouse or Partner Neglect (721)
+
+V61.11 (269.11) Encounter for mental health services for victim of spouse or
+
+V15.42 (291.412) Personal history (past history) of spouse or partner neglect
+
+V61.12 (269.12) Encounter for mental health services for perpetrator of spouse
+
+Spouse or Partner Abuse, Psychological (721)
+
+Spouse or Partner Abuse, Psychological, Confirmed (721) 995.82 (T 74.31XA) Initial encounter 995.82 (T 74.31XD) Subsequent encounter
+
+Spouse or Partner Abuse, Psychological, Suspected (721) 995.82 (T 76.31XA) Initial encounter 995.82 (T76.31XD) Subsequent encounter
+
+Other Circumstances Related to Spouse or Partner Abuse, Psychological (721)
+
+V61.11 (269.11) Encounter for mental health services for victim of spouse or
+
+V15.42 (291.411) Personal history (past history) of spouse or partner
+
+V61.12 (269.12) Encounter for mental health services for perpetrator of spouse
+
+Adult Physical Abuse by Nonspouse or Nonpartner, Confirmed (722) 995.81 (T74.11XA) Initial encounter 995.81 (T74.11XD) Subsequent encounter
+
+Adult Physical Abuse by Nonspouse or Nonpartner, Suspected (722) 995.81 (T76.1 1 XA) Initial encounter 995.81 (T76.11XD) Subsequent encounter
+
+Adult Sexual Abuse by Nonspouse or Nonpartner, Confirmed (722) 995.83 (T74.21XA) Initial encounter 995.83 (T 74.21 XD) Subsequent encounter
+
+Adult Sexual Abuse by Nonspouse or Nonpartner, Suspected (722) 995.83 (T 76.21 XA) Initial encounter 995.83 (T76.21XD) Subsequent encounter
+
+Adult Psychological Abuse by Nonspouse or Nonpartner, Confirmed (722) 995.82 (T 74.31 XA) Initial encounter 995.82 (T 74.31 XD) Subsequent encounter
+
+Adult Psychological Abuse by Nonspouse or Nonpartner, Suspected (722) 995.82 (T 76.31 XA) Initial encounter 995.82 (T 76.31 XD) Subsequent encounter
+
+Other Circumstances Related to Adult Abuse by Nonspouse or Nonpartner (722)
+
+V65.49 (269.81) Encounter for mental health services for victim of nonspousal
+
+V62.83 (269.82) Encounter for mental health services for perpetrator of
+
+V62.3 (255.9) Academic or Educational Problem (723)
+
+V62.21 (256.82) Problem Related to Current Military Deployment Status (723)
+
+V62.29 (256.9) Other Problem Related to Employment (723)
+
+V60.0 (259.0) Homelessness (723)
+
+V60.1 (259.1) Inadequate Housing (723)
+
+V60.89 (259.2) Discord With Neighbor, Lodger, or Landlord (723)
+
+V60.6 (259.3) Problem Related to Living in a Residential Institution (724)
+
+V60.2 (259.4) Lack of Adequate Food or Safe Drinking Water (724)
+
+V60.2 (259.5) Extreme Poverty (724)
+
+V60.2 (259.6) Low Income (724)
+
+V60.2 (259.7) Insufficient Social Insurance or Welfare Support (724)
+
+V60.9 (259.9) Unspecified Housing or Economic Problem (724)
+
+Other Problems Related to the Social Environment (724)
+
+V62.89 (260.0) Phase of Life Problem (724)
+
+V60.3 (260.2) Problem Related to Living Alone (724)
+
+V62.4 (260.3) Acculturation Difficulty (724)
+
+V62.4 (260.4) Social Exclusion or Rejection (724)
+
+V62.4 (260.5) Target of (Perceived) Adverse Discrimination or Persecution (724)
+
+V62.9 (260.9) Unspecified Problem Related to Social Environment (725)
+
+Problems Related to Crime or Interaction With the Legal System (725)
+
+V62.89 (265.4) Victim of Crime (725)
+
+V62.5 (265.0) Conviction in Civil or Criminal Proceedings Without
+
+V62.5 (265.1) Imprisonment or Other Incarceration (725)
+
+V62.5 (265.2) Problems Related to Release From Prison (725)
+
+V62.5 (265.3) Problems Related to Other Legal Circumstances (725)
+
+V65.49 (270.9) Sex Counseling (725)
+
+V65.40 (271.9) Other Counseling or Consultation (725)
+
+Problems Related to Other Psychosocial, Personal, and Environmental
+
+V62.89 (265.8) Religious or Spiritual Problem (725)
+
+V61.7 (264.0) Problems Related to Unwanted Pregnancy (725)
+
+V61.5 (264.1) Problems Related to Multiparity (725)
+
+V62.89 (264.4) Discord With Social Service Provider, Including Probation
+
+Officer, Case Manager, or Social Services Worker (725)
+
+V62.89 (265.4) Victim of Terrorism or Torture (725)
+
+V62.22 (265.5) Exposure to Disaster, War, or Other Hostilities (725)
+
+V62.89 (265.8) Other Problem Related to Psychosocial Circumstances (725)
+
+V62.9 (265.9) Unspecified Problem Related to Unspecified Psychosocial
+
+Other Circumstances of Personal History (726) v15.49 (291.49) v15.59 (291.5)
+
+V62.22 (291.82) v15.89 (291.89) ve9.9 (272.9) v71.o1 (272.811)
+
+V71.02 (272.810)
+
+Other Personal History of Psychological Trauma (726)
+
+Personal History of Self-Harm (726)
+
+Personal History of Military Deployment (726)
+
+Problem Related to Lifestyle (726)
+
+Problems Related to Access to Medical and Other Health Care (726)
+
+V63.9 (275.3)
+
+V63.8 (275.4)
+
+Unavailability or Inaccessibility of Health Care Facilities (726)
+
+Unavailability or Inaccessibility of Other Helping Agencies (726)
+
+Nonadherence to Medical Treatment (726)
+
+V15.81 (291.19) 278.00 (E669)
+
+V65.2 (276.5)
+
+V40.31 (291.83)
+
+V62.89 (R4133)
+
+Nonadherence to Medical Treatment (726)
+
+The American Psychiatric Association’s Diagnostic and Statistical Manual of
+
+Mental Disorders (DSM) is a classification of mental disorders with associated criteria de- signed to facilitate more reliable diagnoses of these disorders.
+Perinatal causes include a variety of labor and delivery-related events leading to neonatal encephalopathy.
+Often loses things necessary for tasks or activities (e.g., school materials, pen- cils, books, tools, wallets, keys, paperwork, eyeglasses, mobile telephones).
+h.
+Is often easily distracted by extraneous stimuli (for older adolescents and adults, may include unrelated thoughts).
+i.
+ls often forgetful in daily activities (e.g., doing chores, running errands; for older adolescents and adults, returning calls, paying bills, keeping appointments).
+2.
+Hyperactivity and impulsivity: Six (or more) of the following symptoms have per- sisted for at least 6 months to a degree that is inconsistent with developmental level and that negatively impacts directly on social and academic/occupational activities:
+
+Note: The symptoms are not solely a manifestation of oppositional behavior, defi- ance, hostility, or a failure to understand tasks or instructions.
+For older adolescents and adults (age 17 and older), at least five symptoms are required.
+a.
+Often fidgets with or taps hands or feet or squirms in seat.
+b.
+Often leaves seat in situations when remaining seated is expected (e.g., leaves his or her place in the classroom, in the office or other workplace, or in other situations that require remaining in place).
+0.
+Often runs about or climbs in situations where it is inappropriate.
+(Note: In ad- olescents or adults, may be limited to feeling restless.) d.
+Often unable to play or engage in leisure activities quietly.
+6.
+Is often “on the go," acting as if “driven by a motor” (e.g., is unable to be or un- comfortable being still for extended time, as in restaurants, meetings; may be experienced by others as being restless or difficult to keep up with).
+f.
+Often talks excessively.
+g.
+Often blurts out an answer before a question has been completed (e.g., com- pletes people’s sentences; cannot wait for turn in conversation).
+h.
+Often has difficulty waiting his or her turn (e.g., while waiting in line).
+i.
+Often interrupts or intrudes on others (e.g., butts into conversations.
+games, or mission; for adolescents and adults, may intrude into or take over what others are doing).
+.
+These include neurological conditions (e.g., neoplasms, cerebrovascular disease, Huntington‘s disease, multiple sclerosis, epilepsy, auditory or visual nerve injury or impairment, deafness, migraine, central nervous system infections), endocrine conditions (e.g., hyper- and hypo- thyroidism, hyper- and hypoparathyroidism, hyper- and hypoadrenocorticism), metabolic conditions (e.g., hypoxia, hypercarbia, hypoglycemia), ﬂuid or electrolyte imbalances, hepatic or renal diseases, and autoimmune disorders with central nervous system involve- ment (e.g., systemic lupus erythematosus).
+The associated physical examination findings, laboratory findings, and patterns of prevalence or onset reﬂect the etiological medical condition.
+Coding note: Include the name of the medical condition in the name of the mental disor- der (e.g., 293.89 [F06.1]) catatonic disorder due to hepatic encephalopathy).
+The other medical condition should be coded and listed separately immediately before the cata- tonic disorder due to the medical condition (e.g., 572.2 [K7190] hepatic encephalopathy; 293.89 [F06.1] catatonic disorder due to hepatic encephalopathy).
+The essential feature of catatonic disorder due to another medical condition is the presence of catatonia that is judged to be attributed to the physiological effects of another medical condition.
+A variety of medical conditions may cause catatonia, especially neurological conditions (e.g., neoplasms, head trauma, cerebrovascular disease, encephalitis) and metabolic con- ditions (e.g., hypercalcemia, hepatic encephalopathy, homocystinuria, diabetic ketoacido- sis).
+The associated physical examination findings, laboratory findings, and patterns of prevalence and onset reﬂect those of the etiological medical condition.
+See criteria for catatonia asso- ciated with a mental disorder in the chapter “Schizophrenia Spectrum and Other
+
+Psychotic Disorders.“
+
+With peripartum onset: This specifier can be applied to the current or, if the full crite- ria are not currently met for a mood episode, most recent episode of mania, hypoma- nia, or major depression in bipolar | or bipolar II disorder if onset of mood symptoms occurs during pregnancy or in the 4 weeks following delivery.
+Note: Mood episodes can have their onset either during pregnancy or postpartum.
+Although the estimates differ according to the period of Iollow-up after delivery, be- tween 3% and 6% of women will experience the onset of a major depressive epi- sode during pregnancy or in the weeks or months following delivery.
+Fifty percent of “postpartum" major depressive episodes actually begin prior to delivery.
+Thus, these episodes are referred to collectively as peripartum episodes.
+Women with attacks.
+Prospective studies have demonstrated that mood and anxiety symptoms during pregnancy, as well as the “baby blues," increase the risk for a postpartum major depressive episode.
+Peripartum-onset mood episodes can present either with or without psychotic featuresx Infanticide is most often associated with postpartum psychotic episodes that are characterized by command hallucinations to kill the infant or delusions that the infant is possessed, but psychotic symptoms can also occur in severe postpar- tum mood episodes without such specific delusions or hallucinations.
+Postpartum mood (major depressive or manic) episodes with psychotic features appear to occur in from 1 in 500 to 1 in 1,000 deliveries and may be more common in primiparous women.
+The risk of postpartum episodes with psychotic features is particularly increased for women with prior postpartum mood episodes but is also elevated for those with a prior history of a depressive or bipolar disorder (especially bipolar | disorder) and those with a family history of bipolar disorders.
+Once a woman has had a postpartum episode with psychotic features, the risk of recurrence with each subsequent delivery is between 30% and 50%.
+Postpartum episodes must be differentiated from delirium occurring in the postpartum period, which is distinguished by a fluctuating level of awareness or attention.
+With peripartum onset: This specifier can be applied to the current or, it full criteria are not currently met for a major depressive episode, most recent episode of major de- pression if onset of mood symptoms occurs during pregnancy or in the 4 weeks follow- ing delivery.
+Note: Mood episodes can have their onset either during pregnancy or postpartum.
+Although the estimates differ according to the period of Iollow-up after delivery, be- tween 3% and 6% of women will experience the onset of a major depressive epi- sode during pregnancy or in the weeks or months following delivery.
+Fifty percent of “postpartum" major depressive episodes actually begin prior to delivery.
+Thus, these episodes are referred to collectively as peripartum episodes.
+Women with attacks.
+Prospective studies have demonstrated that mood and anxiety symptoms during pregnancy, as well as the “baby blues," increase the risk for a postpartum major depressive episode.
+Peripartum-onset mood episodes can present either with or without psychotic features.
+Infanticide is most often associated with postpartum psychotic episodes that are characterized by command hallucinations to kill the infant or delusions that the infant is possessed, but psychotic symptoms can also occur in severe postpar- tum mood episodes without such specific delusions or hallucinations.
+Postpartum mood (major depressive or manic) episodes with psychotic features appear to occur in from 1 in 500 to 1 in 1,000 deliveries and may be more common in primiparous women.
+The risk of postpartum episodes with psychotic features is particularly increased for women with prior postpartum mood episodes but is also elevated for those with a prior history of a depressive or bipolar disorder (especially bipolar | disorder) and those with a family history of bipolar disorders.
+Once a woman has had a postpartum episode with psychotic features, the risk of recurrence with each subsequent delivery is between 30% and 50%.
+Postpartum episodes must be differentiated from delirium occurring in the postpartum period, which is distinguished by a fluctuating level of awareness or attention.
+Marked tear or anxiety about two (or more) of the following five situations:
+
+Using public transportation (e.g., automobiles, buses, trains, ships, planes).
+Being in open spaces (e.g., parking lots, marketplaces, bridges).
+Being in enclosed places (e.g., shops, theaters, cinemas).
+Standing in line or being in a crowd.
+5.
+Being outside of the home alone.
+?WNT‘
+
+B.
+The diagnosis re- quires endorsement of symptoms occurring in at least two of the following five situations: 1) using public transporation, such as automobiles, buses, trains, ships, or planes; 2) being in open spaces, such as parking lots, marketplaces, or bridges; 3) being in enclosed spaces, such as shops, theaters, or cinemas; 4) standing in line or being in a crowd; or 5) being out- side of the home alone.
+Avoidance can be behavioral (e.g., changing daily routines, choosing a job nearby to avoid using public transportation, arranging for food delivery to avoid entering shops and supermarkets) as well as cognitive (e.g., using distraction to getthrough agoraphobic situations) in nature.
+The avoidance can become so severe that the person is completely homebound.
+Hepatic enzyme levels may be elevated.
+Hypo- magnesemia, hypozincemia, hypophosphatemia, and hyperamylasemia are occasionally observed.
+Self-induced vomiting may lead to metabolic alkalosis (elevated serum bicarbon- ate), hypochloremia, and hypokalernia; laxative abuse may cause a mild metabolic acidosis.
+Evidence of pulmonary hypertension and right heart failure (e.g., cor pulmo- nale, ankle edema, hepatic congestion) are rare in obstructive sleep apnea hypopnea and pulmonary comorbidities.
+However, cases of unlocking doors and even operating machinery (driving an automobile) have been reported.
+Sleepwalking can also include inappropriate behavior (e.g., commonly, urinating in a closet or waste- basket).
+Most episodes last for several minutes to a half hour but may be more protracted.
+Inasmuch as sleep is a state of relative analgesia, painful injuries sustained during sleep- walking may not be appreciated until awakening after the fact.
+There are two ”specialized” forms of Sleepwalking: sleep-related eating behavior and sleep-related sexual behavior (sexsomnia or sleep sex).
+Individuals with sleep-reluted eating experience unwanted recurrent episodes of eating with varying degrees of amnesia, rang- ing from no awareness to full awareness without the ability to not eat.
+During these epi- sodes, inappropriate foods may be ingested.
+Individuals with sleep-related eating disorder may find evidence of their eating only the next morning.
+In sexsomnia, varying degrees of sexual activity (e.g., masturbation, fondling, groping, sexual intercourse) occur as complex behaviors arisin from sleep without conscious awareness.
+This condition is more common consequences.
+During a typical episode of sleep terrors, there is often a sense of overwhelming dread, with a compulsion to escape.
+Although fragmentary vivid dream images may occur, a story- like dream sequence (as in nightmares) is not reported.
+Most commonly, the individual does not awaken fully, but returns to sleep and has amnesia for the episode on awakening the next morning.
+Usually only one episode will occur on any one night.
+Occasionally several episodes may occur at intervals throughout the night.
+These events rarely arise during daytime naps.
+Isolated or infrequent NREM sleep arousal disorders are very common in the general pop- ulation.
+From 10% to 30% of children have had at least one episode of sleepwalking, and 2%—3% sleepwalk often.
+The prevalence of sleepwalking disorder, marked by repeated ep- isodes and impairment or distress, is much lower, probably in the range of 1%—5%.
+The prevalence of sleepwalking episodes (not sleepwalking disorder) is 10%—7.0% among adults, with weekly to monthly episodes occurring in 0.5%—0.7%.
+RLS associated with pregnancy peaks during the third trimester and improves or resolves in most cases soon after delivery.
+The gender difference in prevalence of RLS is explained at least in part by parity, with nullipa- rous females being at the same risk of RLS as age—matched males.
+Polysomnography demonstrates significant abnormalities in RLS, commonly increased latency to sleep, and higher arousal index.
+Polysomnography with a preceding immobili- zation test may provide an indicator of the motor sign of RLS, periodic limb movements, under standard conditions of sleep and during quiet resting, both of which can provoke RLS symptoms.
+Functionai Consequences of Restless Legs Syndrome
+
+Forms of RLS severe enough to significantly impair functioning or associated with mental dis- orders, including depression and anxiety, occur in approximately 2%—3% of the population.
+Although the impact of milder symptoms is less well characterized, individuals with
+
+RLS complain of disruption in at least one activity of daily living, with up to 50% reporting a negative impact on mood, and 476% reporting a lack of energy.
+The most common conse- quences of RLS are sleep disturbance, including reduced sleep time, sleep fragmentation, and overall distuibance; depression, generalized anxiety disorder, panic disorder, and post- traumatic stress disorder; and quality-of-life impairments.
+RLS can result in daytime sleep- iness or fatigue and is frequently accompanied by significant distress or impairment in affective, social, occupational, educational, academic, behavioral, or cognitive functioning.
+The same amount and duration of consumption of a given substance may lead to highly different sleep-related outcomes in males and females based on, for example, gender-specific differences in hepatic functioning.
+Each of the substance/medication-induced sleep disorders produces electroencephalo- graphic sleep patterns that are associated with, but cannot be considered diagnostic of, other disorders.
+The electroencephalographic sleep profile for each substance is related to the stage of use, whether intake/ intoxication, chronic use, or withdrawal following discontinu- ation of the substance.
+All—night polysomnography can help define the severity of insomnia complaints, while the multiple sleep latency test provides information about the severity of daytime sleepiness.
+Monitoring of nocturnal respiration and periodic limb movements with havior.
+Sleep diaries for 2 weeks and actigraphy are considered helpful in confirming the presence of substance/medication-induced sleep disorder.
+Drug screening can be of use when the individual is not aware or unwilling to relate information about substance intake.
+While there are many functional consequences associated with sleep disorders, the only unique consequence for substance/medication-induced sleep disorder is increased risk for relapse.
+The degree of sleep disturbance during alcohol withdrawal (e.g., REM sleep rebound predicts risk of relapse of drinking).
+Monitoring of sleep quality and daytime whether an individual is at increased risk for relapse.
+Substance intoxication or substance withdrawal.
+Sleep disturbances are commonly en- countered in the context of substance intoxication or substance discontinuation/with- drawal.
+A diagnosis of substance/ medication-induced sleep disorder should be made instead of a diagnosis of substance intoxication or substance withdrawal only when the sleep disturbance is predominant in the clinical picture and is sufficiently severe to war- rant independent clinical attention.
+Delirium.
+The individual may use alcohol in physically hazardous circumstances (e.g., driving an automobile, swimming, operating machinery while intoxicated).
+Finally, individuals with an alcohol use disorder may con- tinue to consume alcohol despite the knowledge that continued consumption poses sig- nificant physical (e.g., blackouts, liver disease), psychological (e.g., depression), social, or interpersonal problems (e.g., violent arguments with spouse while intoxicated, child abuse).
+Alcohol use disorder is often associated with problems similar to those associated with other substances (e.g., cannabis; cocaine; heroin; amphetamines; sedatives, hypnotics, or anxiolytics).
+Alcohol may be used to alleviate the unwanted effects of these other substances or to substitute for them when they are not available.
+Symptoms of conduct problems, depression, anxiety, and insomnia frequently accompany heavy drinking and sometimes precede it.
+Gastrointestinal effects include gastritis, stomach or duodenal ulcers, and, in about 15% of individuals who use alcohol heavily, liver cirrhosis and/ or pancreatitis.
+Age-related physical changes in older individuals result in increased brain suscep- tibility to the depressant effects of alcohol; decreased rates of liver metabolism of a variety of substances, including alcohol; and decreased percentages of body water.
+These changes can cause older people to develop more severe intoxication and subsequent problems at lower levels of consumption.
+Alcohol-related problems in older people are also especially likely to be associated with other medical complications.
+Environmental.
+Environmental risk and prognostic factors may include cultural atti- tudes toward drinking and intoxication, the availability of alcohol (including price), acquired personal experiences with alcohol, and stress levels.
+Additional potential medi- ators of how alcohol problems develop in predisposed individuals include heavier peer substance use, exaggerated positive expectations of the effects of alcohol, and suboptimal ways of coping with stress.
+Genetic and physiological.
+Alcohol use disorder runs in families, with 40%-60% of the variance of risk explained by genetic inﬂuences.
+The rate of this condition is three to four times higher in close relatives of individuals with alcohol use disorder, with values highest for individuals with a greater number of affected relatives, closer genetic relationships to the affected person, and higher severity of the alcohol-related problems in those relatives.
+A significantly higher rate of alcohol use disorders exists in the monozygotic twin than in the dizygotic twin of an individual with the condition.
+A three- to fourfold increase in risk has been observed in children of individuals with alcohol use disorder, even when these have the disorder.
+Recent advances in our understanding of genes that operate through intermediate characteristics (or phenotypes) to affect the risk of alcohol use disorder can help to identify individuals who might be at particularly low or high risk for alcohol use disorder.
+Females who drink heavily may also be more vulnerable than males to some of the physical consequences associated with alcohol, in- cluding liver disease.
+results likely to be seen with regular heavier drinking.
+These measures do not establish a diagnosis of an alcohol-related disorder but can be useful in highlighting individuals for whom more information should be gathered.
+Liver function tests (e.g., alanine aminotransferase [ALT] and alkaline phos- phatase) can reveal liver injury that is a consequence of heavy drinking.
+For example, dyspepsia, nausea, and bloat— ing can accompany gastritis, and hepatomegaly, esophageal varices, and hemorrhoids may reﬂect alcohol-induced changes in the liver.
+Other physical signs of heavy drinking include tremor, unsteady gait, insomnia, and erectile dysfunction.
+When alcohol withdrawal delirium develops, it is likely that a clinically relevant medical condition may be present (e.g., liver failure, pneumonia, gastrointestinal bleeding, sequelae of head trauma, hypoglycemia, an electrolyte imbalance, postoperative status).
+It is estimated that approximately 50% of middle-class, highly functional individuals with alcohol use disorder have ever experienced a full alcohol withdrawal syndrome.
+Among individuals with alcohol use disorder who are hospitalized or homeless, the rate of al- cohol withdrawal may be greater than 80%.
+Less than 10% of individuals in withdrawal ever demonstrate alcohol withdrawal delirium or withdrawal seizures.
+Acute alcohol withdrawal occurs as an episode usually lasting 4—5 days and only after extended periods of heavy drinking.
+Because most cannabinoids, including delta-9—tetrahydrocannabinol (delta-9-THC), are fat soluble, the effects of canna- bis or hashish may occasionally persist or reoccur for 12—24 hours because of the slow re- lease of psychoactive substances from fatty tissue or to enterohepatic circulation.
+The prevalence of actual episodes of cannabis intoxication in the general population is un- known.
+However, it is probable that most cannabis users would at some time meet criteria for cannabis intoxication.
+Given this, the prevalence of cannabis users and the prevalence of individuals experiencing cannabis intoxication are likely similar.
+Functional Consequences of Cannabis Intoxication
+
+Impairment from cannabis intoxication may have serious consequences, including dys- function at work or school, social indiscretions, failure to fulfill role obligations, traffic ac- cidents, and having unprotected sex.
+In rare cases, cannabis intoxication may precipitate a psychosis that may vary in duration.
+Note that if the clinical presentation includes hallucinations in the absence of intact reality testing, a diagnosis of substance/medication-induced psychotic disorder should be con- sidered.
+Other substance intoxication.
+Cannabis intoxication may resemble intoxication with other types of substances.
+However, in contrast to cannabis intoxication, alcohol intoxica- tion and sedative, hypnotic, or anxiolytic intoxication frequently decrease appetite, in- crease aggressive behavior, and produce nystagmus or ataxia.
+Hallucinogens in low doses may cause a clinical picture that resembles cannabis intoxication.
+Phencyclidine, like can— nabis, can be smoked and also causes perceptual changes, but phencyclidine intoxication is much more likely to cause ataxia and aggressive behavior.
+Other cannabis-induced disorders.
+Cannabis intoxication is distinguished from the other cannabis-induced disorders (e.g., cannabis-induced anxiety disorder, with onset during intoxication) because the symptoms in these latter disorders predominate the clinical pre- sentation and are severe enough to warrant independent clinical attention.
+Diagnostic Criteria 292.0 (F12.288)
+
+A.
+Cessation of cannabis use that has been heavy and prolonged (i.e., usually daily or almost daily use over a period of at least a few months).
+B.
+Three (or more) of the following signs and symptoms develop within approximately 1 week after Criterion A:
+
+Irritability, anger, or aggression.
+Nervousness or anxiety.
+Sleep difficulty (e.g., insomnia, disturbing dreams).
+Decreased appetite or weight loss.
+Restlessness.
+Depressed mood.
+At least one of the following physical symptoms causing significant discomfort: ab- dominal pain, shakiness/tremors, sweating, fever, chills, or headache.
+.‘IP’S’IPPNT‘
+
+C.
+The signs or symptoms in Criterion B cause clinically significant distress or impairment in social, occupational, or other important areas of functioning.
+D.
+The signs or symptoms are not attributable to another medical condition and are not better explained by another mental disorder, including intoxication or withdrawal from another substance.
+Coding note: The |CD-9-CM code is 292.0.
+The |CD-10-CM code for cannabis withdrawal is F12.288.
+Note that the |CD-10-CM code indicates the comorbid presence of a moderate or severe cannabis use disorder, reflecting the fact that cannabis withdrawal can only oc- cur in the presence of a moderate or severe cannabis use disorder.
+It is not permissible to code a comorbid mild cannabis use disorder with cannabis withdrawal.
+The essential feature of cannabis withdrawal is the presence of a characteristic withdrawal syndrome that develops after the cessation of or substantial reduction in heavy and pro- longed cannabis use.
+In addition to the symptoms in Criterion B, the following may also be observed postabstinence: fatigue, yawning, difficulty concentrating, and rebound periods of increased appetite and hypersomnia that follow initial periods of loss of appetite and in- somnia.
+For the diagnosis, withdrawal symptoms must cause clinically significant distress or impairment in social, occupational, or other important areas of functioning (Criterion
+
+C).
+Many cannabis users report smoking cannabis or taking other substances to help re- lieve withdrawal symptoms, and many report that withdrawal symptoms make quitting difficult or have contributed to relapse.
+The symptoms typically are not of sufficient se- verity to require medical attention, but medication or behavioral strategies may help alle— viate symptoms and improve prognosis in those trying to quit using cannabis.
+Cannabis withdrawal is commonly observed in individuals seeking treatment for can- nabis use as well as in heavy cannabis users who are not seeking treatment.
+Among indi- viduals who have used cannabis regularly during some period of their lifetime, up to one- third report having experienced cannabis withdrawal.
+Among adults and adolescents en— rolled in treatment or heavy cannabis users, 50%—95% report cannabis withdrawal.
+These findings indicate that cannabis withdrawal occurs among a substantial subset of regular cannabis users who try to quit.
+The amount, duration, and frequency of cannabis smoking that is required to produce an associated withdrawal disorder during a quit attempt are unknown.
+Most symptoms have their onset within the first 24—72 hours of cessation, peak within the first week, and last approximately 1—2 weeks.
+Sleep difficulties may last more than 30 days.
+Cannabis with- drawal has been documented among adolescents and adults.
+Withdrawal tends to be more common and severe among adults, most likely related to the more persistent and greater frequency and quantity of use among adults.
+Environmental.
+\Most likely, the prevalence and severity of cannabis withdrawal are greater among heavier cannabis users, and particularly among those seeking treatment for cannabis use disorders.
+Recurrent phencyclidine use in situations in which it is physically hazardous (e.g., driving an automobile or operating a machine when impaired by a phencyclidine).
+Phencyclidine use is continued despite knowledge of having a persistent or recur- rent physical or psychological problem that is likely to have been caused or exac- erbated by the phencyclidine.
+Tolerance, as defined by either of the following: a.
+A need for markedly increased amounts of the phencyclidine to achieve intoxi- cation or desired effect.
+b.
+A markedly diminished effect with continued use of the same amount of the phencyclidine.
+Note: Withdrawal symptoms and signs are not established for phencyclidines, and so this criterion does not apply.
+Recurrent hallucinogen use in situations in which it is physically hazardous (e.g., driving an automobile or operating a machine when impaired by the hallucinogen).
+9.
+Hallucinogen use is continued despite knowledge of having a persistent or recur- rent physical or psychological problem that is likely to have been caused or exac- erbated by the hallucinogen.
+10.
+Tolerance, as defined by either of the following: a.
+A need for markedly increased amounts of the hallucinogen to achieve intoxi- cation or desired effect.
+b.
+A markedly diminished effect with continued use of the same amount of the hal- lucinogen.
+Note: Withdrawal symptoms and signs are not established for hallucinogens, and so this criterion does not apply.
+Specify the particular hallucinogen.
+The perceptual distur- bances and impaired judgment associated with other hallucinogen intoxication can result in injuries or fatalities from automobile crashes, physical fights, or unintentional self- injury (e.g., attempts to ”ﬂy” from high places).
+Environmental factors and the personality and expectations of the individual using the hallucinogen may contribute to the nature of and severity of hallucinogen intoxication.
+Individuals with inhalant use disorder may present with symptoms of hepatic or renal damage, rhabdomyolysis, methemoglobinemia, or symp- toms of other gastrointestinal, cardiovascular, or pulmonary diseases.
+A history of little or no inhalant use helps to exclude inhalant use disorder as the source of such medical problems.
+Individuals with inhalant use disorder receiving clinical care often have numerous other substance use disorders.
+Inhalant use disorder commonly co-occurs with adolescent con- duct disorder and adult antisocial personality disorder.
+Adult inhalant use and inhalant use disorder also are strongly associated with suicidal ideation and suicide attempts.
+A.
+Recent intended or unintended short-term, high-dose exposure to inhalant sub- stances, including volatile hydrocarbons such as toluene or gasoline.
+B.
+Clinically significant problematic behavioral or psychological changes (e.g., belliger- ence, assaultiveness, apathy, impaired judgment) that developed during, or shortly af- ter, exposure to inhalants.
+C.
+Two (or more) of the following signs or symptoms developing during, or shortly after, inhalant use or exposure:
+
+Dizziness.
+Nystagmus.
+Incoordination.
+Slurred speech.
+Unsteady gait.
+Lethargy.
+Depressed reflexes.
+Psychomotor retardation.
+9.
+Tremor.
+10.
+Mildly elevated liver function test results are common, either as a result of resolving hepatitis or from toxic injury to the liver due to contaminants that have been mixed with the injected opioid.
+Sub- served for up to 6 months following opioid detoxification.
+Similar to the risk generally observed for all substance use disorders, opioid use disorder is associated with a heightened risk for suicide attempts and completed suicides.
+Particu- larly notable are both accidental and deliberate opioid overdoses.
+Some suicide risk factors overlap with risk factors for an opioid use disorder.
+In addition, repeated opioid intoxica- tion or withdrawal may be associated with severe depressions that, although temporary, can be intense enough to lead to suicide attempts and completed suicides.
+Available data suggest that nonfatal accidental opioid overdose (which is common) and attempted sui- cide are distinct clinically significant problems that should not be mistaken for each other.
+Recurrent sedative, hypnotic, or anxiolytic use in situations in which it is physically hazardous (e.g., driving an automobile or operating a machine when impaired by sedative, hypnotic, or anxiolytic use).
+9.
+Sedative.
+hypnotic, or anxiolytic use is continued despite knowledge of having a persistent or recurrent physical or psychological problem that is likely to have been caused or exacerbated by the sedative, hypnotic, or anxiolytic.
+10.
+Tolerance, as defined by either of the following: a.
+A need for markedly increased amounts of the sedative, hypnotic, or anxiolytic to achieve intoxication or desired effect.
+b.
+A markedly diminished effect with continued use of the same amount of the sed- ative, hypnotic, or anxiolytic.
+Note: This criterion is not considered to be met for individuals taking sedatives, hypnotics, or anxiolytics under medical supervision.
+11.
+Withdrawal, as manifested by either of the following: a.
+The characteristic withdrawal syndrome for sedatives, hypnotics, or anxiolytics (refer to Criteria A and B of the criteria set for sedative.
+hypnotic, or anxiolytic withdrawal, pp.
+557—558).
+D.
+Sedatives, hypnotics, or anxiolytics (or a closely related substance, such as al- cohol) are taken to relieve or avoid withdrawal symptoms.
+Note: This criterion is not considered to be met for individuals taking sedatives, hypnotics, or anxiolytics under medical supervision.
+Limiting contact with family or friends, avoiding work or school, or stop- ping participation in hobbies, sports, or games (Criterion A7) and recurrent sedative, hypnotic, or anxiolytic use when driving an automobile or operating a machine when im- paired by sedative, hypnotic, or anxiolytic use (Criterion A8) are also seen in sedative, hypnotic, or anxiolytic use disorder.
+Very significant levels of tolerance and withdrawal can develop to the sedative, hyp- notic, or anxiolytic.
+There may be evidence of tolerance and withdrawal in the absence of a diagnosis of a sedative, hypnotic, or anxiolytic use disorder in an individual who has abruptly discontinued use of benzodiazepines that were taken for long periods of time at prescribed and therapeutic doses.
+In these cases, an additional diagnosis of sedative, hyp— notic, or anxiolytic use disorder is made only if other criteria are met.
+That is, sedative, hypnotic, or anxiolytic medications may be prescribed for appropriate medical purposes, and depending on the dose regimen, these drugs may then produce tolerance and with-
+
+Sedative, Hypnotic, or Anxiolytic Use Disorder 553 drawal.
+If these drugs are prescribed or recommended for appropriate medical purposes, and if they are used as prescribed, the resulting tolerance or withdrawal does not meet the criteria for diagnosing a substance use disorder.
+However, it is necessary to determine whether the drugs were appropriately prescribed and used (e.g., falsifying medical symp- toms to obtain the medication; using more medication than prescribed; obtaining the med— ication from several doctors without informing them of the others’ involvement).
+Given the unidimensional nature of the symptoms of sedative, hypnotic, or anxiolytic use disorder, severity is based on the number of criteria endorsed.
+Sedative, hypnotic, or anxiolytic use disorder is often associated with other substance use dis- orders (e.g., alcohol, cannabis, opioid, stimulant use disorders).
+Sedatives are often used to al- leviate the unwanted effects of these other substances.
+With repeated use of the substance, tolerance develops to the sedative effects, and a progressively higher dose is used.
+Acute intoxication can result in accidental injuries and automobile accidents.
+For elderly individuals, even short—term use of these sedating medications at prescribed doses can be as- sociated with an increased risk for cognitive problems and falls.
+The disinhibiting effects of these agents, like alcohol, may potentially contribute to overly aggressive behavior, with sub- sequent interpersonal and legal problems.
+Accidental or deliberate overdoses, similar to those observed for alcohol use disorder or repeated alcohol intoxication, can occur.
+In contrast to their wide margin of safety when used alone, benzodiazepines taken in combination with al- cohol can be particularly dangerous, and accidental overdoses are reported commonly.
+Acci- and other nonbenzodiazepine sedatives (e.g., methaqualone), but since these agents are much less available than the benzodiazepines, the frequency of overdosing is low in most settings.
+Other mental disorders or medical conditions.
+Individuals with sedative-, hypnotic-, or anxiolytic-induced disorders may present with symptoms (e.g., anxiety) that resemble primary mental disorders (e.g., generalized anxiety disorder vs.
+sedative-, hypnotic-, or anxiolytic-induced anxiety disorder, with onset during withdrawal).
+The slurred speech, incoordination, and other associated features characteristic of sedative, hypnotic, or anx- iolytic intoxication could be the result of another medical condition (e.g., multiple sclero- sis) or of a prior head trauma (e.g., a subdural hematoma).
+Alcohol use disorder.
+Sedative, hypnotic, or anxiolytic use disorder must be differenti- ated from alcohol use disorder.
+Clinically appropriate use of sedative, hypnotic, or anxiolytic medications.
+Individuals may continue to take benzodiazepine medication according to a physician’s direction for a legitimate medical indication over extended periods of time.
+Even if physiological signs of tolerance or withdrawal are manifested, many of these individuals do not develop symp- toms that meet the criteria for sedative, hypnotic, or anxiolytic use disorder because they are not preoccupied with obtaining the substance and its use does not interfere with their performance of usual social or occupational roles.
+Nonmedical use of sedative, hypnotic, or anxiolytic agents is associated with alcohol use disorder, tobacco use disorder, and, generally, illicit drug use.
+There may also be an over- lap between sedative, hypnotic, or anxiolytic use disorder and antisocial personality dis- order; depressive, bipolar, and anxiety disorders; and other substance use disorders, such as alcohol use disorder and illicit drug use disorders.
+Antisocial behavior and antisocial personality disorder are especially associated with sedative, hypnotic, or anxiolytic use disorder when the substances are obtained illegally.
+Sedative, Hypnotic, or Anxiolytic Intoxication
+
+A.
+Recent use of a sedative, hypnotic, or anxiolytic.
+B.
+Clinically significant maladaptive behavioral or psychological changes (e.g., inappro- priate sexual or aggressive behavior, mood lability, impaired judgment) that developed during, or shortly after, sedative, hypnotic, or anxiolytic use.
+C.
+One (or more) of the following signs or symptoms developing during.
+or shortly after, sedative, hypnotic.
+or anxiolytic use:
+
+Slurred speech.
+Incoordination.
+Unsteady gait.
+Nystagmus.
+Impairment in cognition (e.g., attention, memory).
+6.
+Stupor or coma.
+W959i“?
+D.
+The signs or symptoms are not attributable to another medical condition and are not better explained by another mental disorder, including intoxication with another sub- stance.
+Coding note: The lCD-9-CM code is 292.89.
+The |CD-10-CM code depends on whether there is a comorbid sedative, hypnotic, or anxiolytic use disorder.
+It a mild sedative, hyp- notic, or anxiolytic use disorder is comorbid, the ICD-10-CM code is F13.129, and if a mod- erate or severe sedative, hypnotic, or anxiolytic use disorder is comorbid, the |CD-10-CM code is F13.229.
+If there is no comorbid sedative, hypnotic, or anxiolytic use disorder, then the |CD-10-CM code is F13.929.
+Note: For information on Development and Course; Risk and Prognostic Factors; Culture-
+
+Related Diagnostic Issues; Diagnostic Markers; Functional Consequences of Sedative,
+
+Hypnotic, or Anxiolytic Intoxication; and Comorbidity, see the corresponding sections in sedative, hypnotic, or anxiolytic use disorder.
+The essential feature of sedative, hypnotic, or anxiolytic intoxication is the presence of clini- cally significant maladaptive behavioral or psychological changes (e.g., inappropriate sexual or aggressive behavior, mood lability, impaired judgment, impaired social or occupational functioning) that develop during, or shortly after, use of a sedative, hypnotic, or anxiolytic (Criteria A and B).
+As with other brain depressants, such as alcohol, these behaviors may be ac- companied by slurred speech, incoordination (at levels that can interfere with driving abilities and with performing usual activities to the point of causing falls or automobile accidents), an unsteady gait, nystagmus, impairment in cognition (e.g., attentional or memory problems), and stupor or coma (Criterion C).
+Memory impairment is a prominent feature of sedative, hyp- notic, or anxiolytic intoxication and is most often characterized by an anterograde amnesia that resembles ”alcoholic blackouts,” which can be disturbing to the individual.
+The symptoms must not be attributable to another medical condition and are not better explained by another
+
+Sedative, Hypnotic, or Anxiolytic Withdrawal 557 mental disorder (Criterion D).
+Intoxication may occur in individuals who are receiving these substances by prescription, are borrowing the medication from friends or relatives, or are de- liberately taking the substance to achieve intoxication.
+Associated features include taking more medication than prescribed, taking multiple dif— ferent medications, or mixing sedative, hypnotic, or anxiolytic agents with alcohol, which can markedly increase the effects of these agents.
+Mildly elevated liver function tests can be present in cocaine injectors or users with con- comitant alcohol use.
+Cocaine use is associated with irregularities in placental blood ﬂow, abruptio placentae, premature labor and delivery, and an increased prevalence of infants with very low birth weights.
+Individuals with stimulant use disorder may become involved in theft, prostitution, or drug dealing in order to acquire drugs or money for drugs.
+Coding note: Include the name of the other medical condition in the name of the delirium (e.g., 293.0 [F05] delirium due to hepatic encephalopathy).
+The other med- delirium due to another medical condition (e.g..
+572.2 [K7290] hepatic encepha- lopathy; 293.0 [F05] delirium due to hepatic encephalopathy).
+293.0 (F05) Delirium due to multiple etiologies: There is evidence from the history, physical examination, or laboratory findings that the delirium has more than one etiol- ogy (e.g., more than one etiological medical condition; another medical condition plus substance intoxication or medication side effect).
+Coding note: Use multiple separate codes reﬂecting specific delirium etiologies (e.g..
+572.2 [K7290] hepatic encephalopathy, 293.0 [F05] delirium due to hepatic failure; 291.0 [F10.231] alcohol withdrawal delirium).
+In addition, for alcohol—induced NCD, long-term nutri— tional deficiencies, liver disease, vascular risk factors, and cardiovascular and cerebrovas- cular disease may contribute to risk.
+These conditions include structural lesions (e.g., primary or secondary brain tumors, subdural hematoma, slowly progressive or normal-pressure hydrocephalus), hypoxia related to hy- poperfusion from heart failure, endocrine conditions (e.g., hypothyroidism, hypercalce- mia, hypoglycemia), nutritional conditions (e.g., deficiencies of thiamine or niacin), other infectious conditions (e.g., neurosyphilis, cryptococcosis), immune disorders (e.g., tempo- ral arteritis, systemic lupus erythematosus), hepatic or renal failure, metabolic conditions (e.g., Kufs’ disease, adrenoleukodystrophy, metachromatic leukodystrophy, other storage diseases of adulthood and childhood), and other neurological conditions (e.g., epilepsy, multiple sclerosis).
+Although they may appear to be objective, rational, and unemotional, they more often display a labile range of affect, with hostile, stubborn, and sarcastic expressions predominating.
+Their combative and suspicious nature may elicit a hostile response in others, which then serves to confirm their original expectations.
+Because individuals with paranoid personality disorder lack trust in others, they have an excessive need to be self-sufficient and a strong sense of autonomy.
+They also need to have a high degree of control over those around them.
+They are often rigid, critical of oth- ers, and unable to collaborate, although they have great difficulty accepting criticism them- selves.
+They may blame others for their own shortcomings.
+Because of their quickness to counterattack in response to the threats they perceive around them, they may be litigious and frequently become involved in legal disputes.
+Specify whether:
+
+Labile type: If the predominant feature is affective lability.
+Disinhibited type: If the predominant feature is poor impulse control as evidenced by sexual indiscretions, etc.
+Aggressive type: If the predominant feature is aggressive behavior.
+Apathetic type: If the predominant feature is marked apathy and indifference.
+Paranoid type: It the predominant feature is suspiciousness or paranoid ideation.
+Other type: If the presentation is not characterized by any of the above subtypes.
+Combined type: If more than one feature predominates in the clinical picture.
+Coding note: Include the name of the other medical condition (e.g., 310.1 [FO7.0] person- ality change due to temporal lobe epilepsy).
+The other medical condition should be coded and listed separately immediately before the personality disorder due to another medical condition (e.g., 345.40 [640.209] temporal lobe epilepsy; 310.1 [FO7.0] personality change due to temporal lobe epilepsy).
+Personality Change Due to Another Medical Condition 683
+
+The particular personality change can be specified by indicating the symptom presenta— tion that predominates in the clinical presentation.
+The essential feature of a personality change due to another medical condition is a persis- tent personality disturbance that is judged to be due to the direct pathophysiological ef- fects of a medical condition.
+The personality disturbance represents a change from the individual’s previous characteristic personality pattern.
+In children, this condition may be manifested as a marked deviation from normal development rather than as a change in a stable personality pattern (Criterion A).
+There must be evidence from the history, physical examination, or laboratory findings that the personality change is the direct physiological consequence of another medical condition (Criterion B).
+The diagnosis is not given if the disturbance is better explained by another mental disorder (Criterion C).
+The diagnosis is not given if the disturbance occurs exclusively during the course of a delirium (Criterion
+
+D).
+The disturbance must also cause clinically significant distress or impairment in social, occupational, or other important areas of functioning (Criterion E).
+Common manifestations of the personality change include affective instability, poor impulse control, outbursts of aggression or rage grossly out of proportion to any precipi- tating psychosocial stressor, marked apathy, suspiciousness, or paranoid ideation.
+The phenomenology of the change is indicated using the subtypes listed in the criteria set.
+An individual with the disorder is often characterized by others as ”not himself [or herself].”
+
+Although it shares the term “personality” with the other personality disorders, this diag— nosis is distinct by virtue of its specific etiology, different phenomenology, and more vari- able onset and course.
+The clinical presentation in a given individual may depend on the nature and localiza- tion of the pathological process.
+For example, injury to the frontal lobes may yield symp- toms such as lack of judgment or foresight, facetiousness, disinhibition, and euphoria.
+delivery.
+16.
+Have you been concerned about this and is
+
+Probe details as needed (e.g., ”In what way?").
+there anything that we can do to provide
+
+Address possible barriers to care or concerns about You With the care You need?
+the clinic and the clinician-patient relationship raised previously.
+The CFI—Inforniant Version collects collateral information from an informant who is knowledgeable about the clinical problems and life circumstances of the identified indi- vidual.
+This version can be used to supplement information obtained from the core CFI or can be used instead of the core CFI when the individual is unable to provide information— as might occur, for example, with children or adolescents, ﬂoridly psychotic individuals, or persons with cognitive impairment.
+GUIDE TO INTERVIEWER ITALICIZED.
+The following questions aim to clarify key aspects of INTRODUCTION FOR THE INFORMANT: the presenting clinical problemfrom the infor- I would like to understand the problems that mant’s point ofview.
+This includes the problem’s bring your family member/friend here so meaning, potential sources ofhelp, “"d exaecta- that I can help you and him/her more effec- tions for services.
+tively.
+I want to know about your experience and ideas.
+I will ask some questions about what is going on and how you and your fam- ily member/friend are dealing with it.
+There are no right or wrong answers.
+Clarify the informant’s relationship with the indi- 1.
+How would you describe your relationship vidual and/or the individual'sfamily.
+to [INDIVIDUAL OR TO FAMILY]?
+Elicit possible concerns about the clinic or the clini— cian—patient relationship, including perceived rac— ism, language barriers, or cultural differences that may undermine goodwill, communication, or care delivery.
+Probe details as needed (e.g., "In what way?”).
+Address possible barriers to care or concerns about the clinic and the clinician-patient relationship raised previously.
+stand each other because they come from expectations.
+17.
+Have you been concerned about this, and is there anything that we can do to provide [INDIVIDUAL] with the care he/she needs?
+Cultural Concepts of Distress
+
+Cultural concepts of distress refers to ways that cultural groups experience, understand, and communicate suffering, behavioral problems, or troubling thoughts and emotions.
+Three main types of cultural concepts may be distinguished.
+Cultural syndromes are clusters of symptoms and attributions that tend to co-occur among individuals in specific cultural groups, communities, or contexts and that are recognized locally as coherent patterns of experience.
+Cultural idioms of distress are ways of expressing distress that may not involve specific symptoms or syndromes, but that provide collective, shared ways of experiencing and talking about personal or social concerns.
+For example, everyday talk about ”nerves” or ”depression” may refer to widely varying forms of suffering without mapping onto a discrete set of symptoms, syndrome, or disorder.
+Cultural explanations or perceived causes are labels, attributions, or features of an explanatory model that indicate culturally recog- nized meaning or etiology for symptoms, illness, or distress.
+These three concepts—syndromes, idioms, and explanations—are more relevant to clinical practice than the older formulation culture-bound syndrome.
+Specifically, the term culture-bound syndrome ignores the fact that clinically important cultural differences often involve explanations or experience of distress rather than culturally distinctive configura- tions of symptoms.
+Furthermore, the term culture-bound overemphasizes the local partic- ularity and limited distribution of cultural concepts of distress.
+The current formulation acknowledges that all forms of distress are locally shaped, including the DSM disorders.
+Functional Consequences of Suicidal Behavior Disorder
+
+Medical conditions (e.g., lacerations or skeletal trauma, cardiopulmonary instability, in- halation of vomit and suffocation, hepatic failure consequent to use of paracetamol) can occur as a consequence of suicidal behavior.
+Suicidal behavior is seen in the context of a variety of mental disorders, most commonly bipo— lar disorder, major depressive disorder, schizophrenia, schizoaffective disorder, anxiety dis- orders (in particular, panic disorders associated with catastrophic content and PTSD ﬂashbacks), substance use disorders (especially alcohol use disorders), borderline personality disorder, antisocial personality disorder, eating disorders, and adjustment disorders.
+It is rarely manifested by individuals with no discernible pathology, unless it is undertaken be- cause of a painful medical condition with the intention of drawing attention to martyrdom for political or religious reasons, or in partners in a suicide pact, both of which are excluded from this diagnosis, or when thiId-party informants wish to conceal the nature of the behavior.
+A.
+labile Abnormal variability in affect with repeated, rapid, and abrupt shifts in af- fective expression.
+restricted or constricted Mild reduction in the range and intensity of emotional ex- pression.
+affective blunting See AFFECT.
+agitation (psychomotor) See PSYCHOMOTOR AGITATION.
+agnosia Loss of ability to recognize objects, persons, sounds, shapes, or smells that occurs in the absence of either impairment of the specific sense or significant memory loss.
+alogia An impoverishment in thinking that is inferred from observing speech and lan- guage behavior.
+There may be brief and concrete replies to questions and restriction in the amount of spontaneous speech (termed poverty of speech).
+Sometimes the speech is adequate in amount but conveys little information because it is overconcrete, overab— stract, repetitive, or stereotyped (termed poverty of content).
+amnesia An inability to recall important autobiographical information that is inconsis- tent with ordinary forgetting.
+anhedonia Lack of enjoyment from, engagement in, or energy for life’s experiences; def- icits in the capacity to feel pleasure and take interest in things.
+Anhedonia is a facet of the broad personality trait domain DETACHMENT.
+anosognosia A condition in which a person with an illness seems unaware of the exis- tence of his or her illness.
+antagonism Behaviors that put an individual at odds with other people, such as an ex- aggerated sense of self—importance with a concomitant expectation of Special treat— ment, as well as a callous antipathy toward others, encompassing both unawareness of others’ needs and feelings, and a readiness to use others in the service of self-enhance- ment.
+Antagonism is one of the five broad PERSONALITY TRAIT DOMAINS defined in Sec- tion 111 ”Alternative DSM-S Model for Personality Disorders.”
+
+SMALL CAPS indicate term found elsewhere in this glossary.
+Glossary definitions were informed by
+
+DSM-5 Work Groups, publicly available Internet sources, and previously published glossaries for mental disorders (World Health Organization and American Psychiatric Association).
+818 Glossary of Technical Terms antidepressant discontinuation syndrome A set of symptoms that can occur after abrupt cessation, or marked reduction in dose, of an antidepressant medication that had been taken continuously for at least 1 month.
+anxiety The apprehensive anticipation of future danger or misfortune accompanied by a feeling of worry, distress, and / or somatic symptoms of tension.
+The focus of antici- pated danger may be internal or external.
+Oliver Stroeh, M.D.
+Russell Tobe, M.D.
+Meghan Tomb, Ph.D.
+Michelle Tricamo, M.D.
+Angel A.
+Caraballo, M.D.
+Erica M.
+Chin, Ph.D.
+Daniel T.
+Chrzanowski, M.D.
+Tess Daugherty, B.A.
+Stephanie Hundt, M.A.
+Moira A.
+Rynn, M.D.
+Deborah Stedge, RN.
+Weill Cornell Medical College, Payne Whitney and Westchester Divisions
+
+Archana Basu, Ph.D.
+Shannon M.
+Bennett, M.D.
+Maria De Pena-Nowak, M.D.
+Jill Feldman, L.M.S.W.
+Dennis Gee, M.D.
+Io R.
+Hariton, Ph.D.
+Lakshmi P.
+Reddy, M.D.
+Margaret Yoon, M.D.
+Margo Benjamin, M.D.
+Vanessa Bobb, M.D.
+Elizabeth Bochtler, M.D.
+Katie Cave, L.C.S.W.
+Maalobeeka Gangopadhyay, M.D.
+Jodi Gold, M.D.
+Tejal Kaur, M.D.
+Aaron Krasner, M.D.
+Amy Miranda, L.C.S.W.
+Cynthia Pfeffer, M.D.
+James Rebeta, Ph.D.
+Sharon Skariah, M.D.
+Jeremy Stone, Ph.D.
+Dirk Winter, M.D.
+Oliver, B.S., M.S., Ph.D.
+Robert 0.
+Olsen, M.D.
+Amy O'Neill, M.D.
+Oscar H.
+00, Psy.D., A.B.P.P.
+Laurie Orlando, I.D., M.A.
+Jill Osborne, M.S., Ed.S.
+Kimberly Overlie, M.S.
+L.
+Kola Oyewumi, Ph.D.
+Zachary I.
+Pacha, M.S.W.
+Suzette R.
+Papadakis, M.S.
+Amanda C.
+Parsons, M.A., L.P.C.C.
+Lee R.
+Pate, B.A., M.A.
+Eric L.
+Patterson, L.P.C.
+Sherri Paulson, M.Ed., L.S.C.W.
+Peter Dennis Pautz, B.A., M.S.W.
+Malinda I.
+Perkins, M.S.W., L.C.S.W.
+Eleanor F.
+Perlman, M.S.W.
+Deborah K.
+Perry, M.S.W.
+Amanda Peterman, L.M.F.T.
+Shawn Pﬂugardt, Psy.D.
+Robert I.
+Dean Phillips, M.S.
+Laura Pieper, M.S.W., L.C.S.W.
+Lori D.
+Pink, M.S.W., B.C.D
+
+Michae16.
+Pipich, M.S., L.M.F.T.
+Cynthia 6.
+Pizzulli, M.S.W., Ph.D.
+Kathy C.
+Points, M.A.
+Marya E.
+Pollack, M.D., M.P.H.
+Sanford E.
+Pomerantz, M.D.
+Eva Ponder, M.S.W., Psy.D.
+Ernest Poortinga, M.D.
+David Post, M.D.
+Laura L.
+Post, M.D., Ph.D., ].D.
+Patrick W.
+Powell, Ed.D.
+Beth M.
+Prewett, Psy.D.
+Robert Price, D.C.C., M.Ed.
+John Pruett, M.D.
+Aneita S.
+Radov, M.A.
+Dawn M.
+Raffa, Ph.D.
+Kavitha Raja, M.D.
+Ranjit Ram, M.D.
+Mohamed Ibrahim Ramadan, M.D., MS.
+Christopher S.
+Randolph, M.D.
+Nancy Rappaport, M.Ed.
+John Moir Rauenhorst, M.D.
+Laurel Jean Rebenstock, L.M.S.W.
+Edwin Renaud, Ph.D.
+Heather ].
+Rhodes, M.A.
+Jennifer S.
+Ritchie-Goodline, Psy.D.
+Daniel G.
+Roberts, M.A.
+Brenda Rohren, M.A., M.P.S., L.I.M.H.P.,
+
+L.A.D.C., M.A.C.
+Donna 6.
+Rolin-Kenny, Ph.D., A.P.R.N.,
+
+P.M.H.C.N.S.-B.C.
+Sylvia E.
+Rosario, M.Ed.
+Mindy S.
+Rosenbloom, M.D.
+Harvey A.
+Rosenstock, M.D.
+Thalia Ross, M.S.S.W.
+Fernando Rosso, M.D.
+Barry H.
+Roth, M.D.
+Thomas S.
+Rue, M.A., L.M.H.C.
+Elizabeth Ruegg, L.C.S.W.
+Diane Rullo, Ph.D.
+Angie Rumaldo, Ph.D.
+Eric Rutberg, M.A., D.H.Ed.
+Joseph A.
+Sabella, L.M.H.C.
+Kemal Sagduyu, M.D.
+Adam H.
+Saltz, M.S.W.
+Jennifer A.
+Samardak, L.I.S.W.-S.
+George R.
+Samuels, M.A., M.S.W.
+Carmen Sanjurjo, M.A.
+John S.
+Saroyan, Ed.D.
+Brigid Kathleen Sboto, M.A., M.F.T.
+Lori Cluff Schade, M.S.
+Joan E.
+Schaper, M.S.N.
+Rae ].
+Schilling, Ph.D.
+Larry Schor, Ph.D.
+Donna J.
+Schwartz, M.S.W., L.I.C.S.W.
+Amy J.
+Schwarzenbart, P.M.H.-C.N.S., B.C.,
+
+A.P.N.P.
+John V.
+Scialli, M.D.
+Chad Scott, Ph.D., L.P.CC.
+Sabine Sell, M.F.T.
+Mina] Shah, N.S., N.C.C., L.P.C.
+Lynn Shell, M.S.N.
+Dharmesh Navin Sheth, M.D.
+S.
+Christopher Shim, M.D.
+Marta M.
+Shinn, Ph.D.
+Andreas Sidiropoulos, M.D., Ph.D.
+Michael Siegell, M.D.
+Michael G.
+Simonds, Psy.D.
+Gagandeep Singh, M.D.
+Melissa Rae Skrzypchak, M.S.S.W., L.C.S.W.
+Paula Slater, M.D.
+William Bill Slaughter, M.D., M.A.
+Aki Smith, Ph.D.
+Deborah L.
+Smith, Ed.M.
+Diane E.
+Smith, M.A., L.M.F.T.
+James S.
+Sommer, MS.
+J.
+Richard Spatafora, M.D.
+Judy Splittgerber, M.S.N., 6.5., N.P.
+Thiruneermalai T.G.
+Sriram, M.D.
+Martha W.
+St.
+John, M.D.
+Sybil Stafford, Ph.D.
+Timothy Stambaugh, M.A.
+Laura A.
+Stamboni, M.S.W.
+Carol L.
+R.
+Stark, M.D.
+Stephanie Steinman, M.S.
+Claudia M.
+Stevens, M.S.W.
+Jennifer Boyer Stevens, Psy.D.
+Dominique Stevens-Young, M.S.W., L.C.S.W.
+Kenneth Stewart, Ph.D.
+Daniel Storch, M.D.
+Suzanne Straebler, A.P.R.N.
+Dawn Stremel, M.A., L.M.F.T.
+Emel Stroup, Psy.D.
+John W.
+Stump, M.S., L.M.F.T.
+Thomas 6.
+Suk, M.A.
+Elizabeth Sunzeri, M.S.
+Linnea Swanson, M.A., Psy.D.
+Patricia Swanson, M.A.
+Fereidoon Taghizadeh, M.D.
+Bonnie L.
+Tardif, L.M.H.C., N.C.C., B.C.P.C.C.
+Joan Tavares, M.S.W.
+Ann Taylor, M.S.W.
+Dawn O'Dwyer Taylor, Ph.D.
+Chanel V.
+Tazza, L.M.H.C.
+Martha H.
+Teater, M.A.
+Clark D.
+Terrell, M.D.
+Mark R.
+Thelen, Psy.D.
+Norman E.
+Thibault, M.S., Ph.D.
+Tojuana L.
+Thomason, Ph.D.
+Paula Thomson, Psy.D.
+D.
+Chadwick Thompson, M.A.
+Susan Thome-Devin, A.M.
+Jean Eva Thumm, M.A.P.C., M.A.T., L.M.F.T.,
+
+B.C.C.
+James E.
+Tille, Ph.D., D.Min.
+Iacalyn 6.
+Tippey, Ph.D.
+Saraswathi Tirumalasetty, M.D.
+Jacqueline A.
+Torrance, M.S.
+Terrence Trobaugh, MS.
+Louisa V.
+Troemel, Psy.D., L.M.F.T.
+Susan Ullman, M.S.W.
+Jennifer M.
+Underwood, M.S.W., L.C.S.W.
+Rodney Dale Veldhuizen, M.A.
+Michelle Voegels, B.S.N., M.S.N., B.C.
+Wess Vogt, M.D.
+R.
+Christopher Votolato, Psy.D.
+John W.
+Waid, Ph.D.
+Christa A.
+Wallis, M.A.
+Dominique Walmsley, M.A.
+Bhupinder Singh Waraich, M.D.
+Joseph Ward, N.C.C., L.P.C.
+M.Ed.
+Robert Ward, M.S.W.
+Marilee L.
+M.
+Wasell, Ph.D.
+Gannon 1.
+Watts, L.P.C.-S., L.A.C., N.C.C.,
+
+N.C.S.C., A.A.D.C., I.C.A.A.D.C.
+Sheila R.
+Webster, M.A., M.S.S.A.
+Burton Weiss, M.D.
+Dennis V.
+Weiss, M.D.
+Jonathan S.
+Weiss, MD.
+Richard Wendel, Ph.D.
+Paul L.
+West, Ed.D.
+Kris Sandra Wheatley, M.A., L.P.C., N.C.C.
+Leneigh White, M.A.
+Danny R.
+Whitehead, L.I.C.S.W.
+Jean Whitinger, M.A.
+Peter D.
+Wilk, M.D.
+Vanessa Wilkinson, L.P.C.
+Tim F.
+Willia, M.S., M.A.Ed., L.P.C.
+Cathy E.
+Willis, M.A., L.M.F.T., C.A.D.C.
+Jeffery John Wilson, M.D.
+Jacquie Wilson, M.Ed.
+David D.
+Wines, M.S.W.
+Barbara A.
+Wirebaugh, M.S.W.
+Daniel L.
+Wise, Ph.D.
+Christina Wong, M.S.W., L.C.S.W.
+Susanna Wood, M.S.W., L.C.S.W.
+Linda L.
+Woodall, M.D.
+Leoneen Woodard-Faust, M.D.
+Sheryl E.
+Woodhouse, L.M.F.T.
+Gregory I.
+Worthington, Psy.D.
+Tanya Wozniak, M.D.
+Kimberly Isaac Wright, M.A.
+Peter Yamamoto, M.D.
+Maria Ruiza Ang Yee, M.D.
+Michael B.
+Zafrani, M.D.
+Jafet E.
+Gonzalez Zakarchenco, M.D.
+John Zibert, Ph.D.
+Karen 2ilberstein, M.S.W.
+Cathi 2illmann, C.P.N.P., N.P.P.
+Gerald A.
+Zimmerman, Ph.D.
+Michele Zimmerman, M.A., P.M.H.C.N.S.-B.C.
+Judith A.
+link, M.A.
+Paul Harris, Ph.D.
+Sudah Kashyap, B.E.
+Ion Scherdin, M.A.
+Rob Taylor, M.A.
+Janey Wang, MS.

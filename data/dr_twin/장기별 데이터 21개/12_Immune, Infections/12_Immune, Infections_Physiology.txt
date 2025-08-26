@@ -1,0 +1,457 @@
+Cell recognition through the use of cell surface antigens.
+Depending on the cell these glycolipids and glycoproteins may be involved in cell recognition (e.g., cell surface antigens) and formation of cell-cell interactions (e.g., attachment of neutrophils to vascular endothelial cells).
+Endocytosis is the process whereby a piece of the plasma membrane pinches off and
+
+Cystic fibrosis isanautosomalrecessivediseasecharacterizedbychroniclunginfections,pancreaticinsufficiency,andinfertilityinboysandmen.Deathusuallyoccursbecauseofrespiratoryfailure.Itismostprevalentinwhitepeopleandisthemostcommonlethalgeneticdiseaseinthispopulation,occurringin1per3000livebirths.Itisaresultofmutationsinageneonchromosome7thatcodesforanABCtransporter.Todate,morethan1000mutationsinthegenehavebeenidentified.Themostcommonmutationisadeletionofaphenylalanineatposition508(F508del).Becauseofthisdeletion,degradationoftheproteinbytheendoplasmicreticuluminenhanced,and,asaresult,thetransporterdoesnotreachtheplasmamembrane.Thistransporter,calledcystic fibrosis transmembrane conductance regulator (CFTR), normallyfunctionsasaCl− channelandalsoregulatesothermembranetransporters(e.g.,theepithelialNa+ channel[ENaC]).Thusinindividualswithcysticfibrosis,epithelialtransportisdefective,whichisresponsibleforthepathophysiologicprocess.Forexample,inpatientsnotaffectedbycysticfibrosis,theepithelialcellsthatlinetheairwayofthelungarecoveredwithalayerofmucusthatentrapsinhaledparticulatesandbacteria.Ciliaontheepithelialcellsthentransporttheentrappedmaterialoutofthelung,aprocesstermedmucociliary transport (see formoredetails).Inpatientswithcysticfibrosis,theinabilitytosecreteCl− ,Na+ ,andH2Oresultsinanincreaseintheviscosityoftheairwaysurfacemucus;thustheciliacannottransporttheentrappedbacteriaandotherpathogensoutofthelung.Thisinturnleadstorecurrentandchroniclunginfections.Theinflammatoryprocessthataccompaniestheseinfectionsultimatelydestroysthelungtissue,causingrespiratoryfailureanddeath.In2015,the
+
+U.S.FoodandDrugAdministrationapprovedlumacaftor/ivacaftor(Orkambi),adrugthatincreasestheamountofF508delCFTRintheplasmamembraneoflungepithelialcells.
+This process is an important characteristic of cells in the immune system (e.g., neutrophils and macrophages).
+Often, but not always, phagocytosis is a receptor-mediated process.
+When bacteria invade the body they are often coated with antibody, a process called opsonization.
+These bacteria then attach to the membrane of macrophages via the fragment crystallizable (Fc) portion of the immunoglobulin, undergo phagocytosis, and are destroyed inside the cell.
+The third mechanism of endocytosis is receptor-mediated endocytosis, which allows the uptake of specific molecules into the cell.
+In this form of endocytosis, molecules bind to receptors on the surface of the cell.
+Endocytosis involves a number of accessory proteins, including adaptin, clathrin, and the GTPase dynamin (
+
+Fig.
+1.5
+
+Exocytosis can be either constitutive or regulated.
+For example, trastuzumab (Herceptin) is a monoclonal antibody used to treat metastatic breast cancer in women who overexpress HER2/neu, a member of the family of epidermal growth factor (EGF) receptors, which stimulate cell growth and differentiation.
+Cetuximab (Erbitux) and bevacizumab (Avastin) are monoclonal antibodies that are used to treat metastatic colorectal cancer and cancers of the head and neck.
+These antibodies bind to and inhibit the EGF receptor and thereby inhibit EGF-induced cell growth in cancer cells.
+Contact-dependent signaling, in which a membrane-bound signaling molecule of one cell binds directly to a plasma membrane receptor of another cell, is important during development, in immune responses, and in cancer (see
+
+Fig.
+3.3A ).
+Molecules that are released and act locally are called paracrine (see
+
+Fig.
+3.3B
+
+Fig.
+In Alzheimer’s disease, regulated intramembrane proteolysis of amyloid β-protein precursor (APP) causes the accumulation of amyloid β-protein (Aβ), which forms amyloid plaques that contribute to the pathogenesis of Alzheimer’s disease.
+APP is a type I transmembrane protein (i.e., its spans the membrane only once).
+After ectodomain shedding, its sequential proteolysis by β-secretase and γ-secretase produces the Aβ40 and Aβ42 peptides that are normally produced throughout life but accumulate in individuals with Alzheimer’s disease.
+Missense mutations in presenilins, proteins that regulate γ-secretase protease activity, enhance the production of Aβ42, which is more hydrophobic and prone to aggregation into amyloid fibrils than is the more abundant Aβ40 protein.
+Intracellular signaling molecules—so-called second messengers (the first messenger of the signal is the ligand that binds to the receptor)—include small molecules such as cAMP, cGMP, Ca++, and diacylglycerol.
+Signaling pathways often include dozens of small molecules that form complicated networks within the cell (Fig.
+3.7 ).
+Some proteins in the intracellular signaling pathways relay the signal by passing the message directly to another protein (e.g., by phosphorylating a target, or by binding and causing an allosteric change).
+Such intracellular signaling proteins act as reversible molecular switches: When a signal is received, they switch from an inactive to an active form or vice versa, until another signaling molecule reverses the process.
+This principle of reversibility is central to many signaling pathways.
+Receptors in this class bind several cytokines, including interleukin-6, a proinflammatory cytokine that is necessary for resistance to bacterial infections, and erythropoietin, which stimulates the production of red blood cells.
+Tyrosine kinase–associated receptor subunits assemble into homodimers (αα), heterodimers (αβ), or heterotrimers (αβγ) when ligands bind.
+Subunit assembly enhances the binding of tyrosine kinases, which induces kinase activity and thereby phosphorylates tyrosine residues on the kinases, as well as on the receptor.
+Most polypeptide growth factors bind to tyrosine-kinase-associated receptors.
+Certainvirusesandtoxinscanbeconveyedbyaxonaltransportalongperipheralnerves.Forexample,herpeszoster,thevirusofchickenpox,invadesdorsalrootganglioncells.Thevirusmaybeharboredbytheseneuronsformanyyears.However,eventuallythevirusmaybecomeactivebecauseofachangeinimmunestatus.Thevirusmaythenbetransportedalongthesensoryaxonstotheskin,causingshingles,averypainfuldisease.Anotherexampleistheaxonaltransportoftetanustoxin.Clostridium tetani bacteriamaygrowinadirtywound,andifthepersonhadnotbeenvaccinatedagainsttetanustoxin,thetoxincanbetransportedretrogradelyintheaxonsofmotorneurons.Thetoxincanescapeintotheextracellularspaceofthespinalcordventralhornandblockthesynapticreceptorsforinhibitoryaminoacids.Thisprocesscanresultintetanicconvulsions.
+They play an important role in immune responses within the CNS.
+When the CNS is damaged, microglia help remove the cellular products of the damage by phagocytosis.
+They are assisted by other glia and by other phagocytes that invade the CNS from the circulation.
+In addition to their role in immune responses, recent evidence suggests they are also active in healthy brain tissue and may have important roles in normal brain development and function, including pruning of excess synapses that are formed during development and synaptic plasticity.
+Myastheniagravisisanautoimmunediseaseinwhichantibodiesbindtoacetylcholinereceptorsattheneuromuscularjunction,therebydisruptingtheirfunctionalityandcausingthemtobemorerapidlydegraded.Thisreductioninreceptorsleadstosevereweaknessandultimatelyparalysis.Theweaknessischaracterizedbyrapidtiringofthemusclewithrepeateduse.Rapidtiringoccursbecausethenumberofpresynapticvesiclesavailableforreleasedropsduringthehigh-frequencytrainofmotorneuronactionpotentialsthatgeneratessuchcontractions.Normally,becauseofthehighsafetyfactoroftheneuromuscularjunction,smallerbutstillsuprathresholdEPPswouldstillbegeneratedandmaintainmusclecontractionduringrepeateduse.Inpeoplewithmyastheniagravis,thesafetyfactorissoreducedbythelossofacetylcholinereceptorsthatthedecreaseinreleaseofacetylcholinewithrepeatedactivityleadstoEPPsthatfailtotriggerspikes,andthusmuscularcontractionfails.Standardtreatmentsincludeanticholinesterases,whichallowagreaterconcentrationofacetylcholinetopartiallyovercomethedeficitcausedbythereducednumberoffunctionalpostsynapticreceptors,andimmunosuppressivetherapiesandplasmaexchange,whichreducelevelsofautoantibodiesagainsttheacetylcholinereceptor.Thesetherapiesareallrelativelynonspecificandcanthereforehavemanysideeffects.PotentialfuturetherapiesarebeingdevelopedandincludeinducingtolerancetotheacetylcholinereceptorandselectivedestructionoftheBcellsthatmakeantibodiesagainstthereceptor.
+Acetylcholine is synthesized from acetyl coenzyme A and choline by the enzyme choline acetyltransferase, which is located in the cytoplasm of cholinergic presynaptic terminals.
+After synthesis, acetylcholine is concentrated in vesicles.
+After release, the action of acetylcholine is terminated by the enzyme acetylcholinesterase, which is highly concentrated in the synaptic cleft.
+Acetylcholinesterase hydrolyzes acetylcholine into acetate and choline.
+The choline is then taken up by an Na+ symporter in the presynaptic membrane for the resynthesis of acetylcholine.
+Shinglesistheresultofreactivationoftheherpeszostervirus,whichtypicallycauseschickenpoxduringtheinitialinfection.Duringtheinitialinfectionthevirusinfectsdorsalroot(andcranialnerve)ganglioncells,whereitcanremainlatentforyearstodecades.Whenthevirusreactivates,thecellsofthatparticulardorsalrootganglionbecomeinfected,andthevirustravelsalongtheperipheralaxonbranchesandgivesrisetoapainfuloritchyrashthatisconfinedtoonesideofthebody(endsatthemidline)inadermatomal,belt-likedistributionortothedistributionofacranialnerve.
+Within the dorsal roots, fibers are not randomly distributed.
+Rather the large myelinated primary afferent fibers assume a medial position in the dorsal root, whereas the small myelinated and unmyelinated fibers are more lateral.
+The large medially placed afferent fibers enter the dorsal column, where they bifurcate into rostrally and caudally directed branches.
+These branches give off collaterals that terminate in several neighboring segments.
+The rostral branch also ascends to the medulla as part of the dorsal column–medial lemniscus pathway.
+If fluid collects in the middle ear, as during an infection, the eustachian tube may become blocked.
+Chagas disease istheresultofinfectionbytheparasiteTrypanosoma cruzi.
+About18millionpeopleareinfectedworldwide,andapproximately50,000dieeachyearasaresultofcomplicationsfromthedisease.Themostseriousformsinvolveenlargementoftheesophagus,colon,andheart.Lossofparasympatheticcontrolisasignificantcomponentoftheinitialstagesofthedisease;shortlyaftertheinitialinfection,theparasympatheticneuronsinnervatingtheheart,esophagus,andcolonaredestroyed,whichleadstoarrhythmias(andpotentiallysuddendeath)andaperistalsis.Chroniccardiomyopathy(malfunctionoftheheartmuscle)thatcanleadtodeathoccursinapproximately30%ofthoseinfected.Althoughthepathogenesisofthecardiomyopathyisnotfullyunderstood,oneleadingideainvolvesautoimmunity.Antibodiesagainsttheparasiticantigenshavebeenfoundtobindtotheβ-adrenergicandM2acetylcholinereceptorsintheheart.Theseantibodiesnotonlytriggerautoimmuneresponsesthatdestroyheartmusclebutalsoactasagonistsatthesereceptorsandcauseinappropriateresponsesofthecardiovascularsystemtochangingexternaldemands.
+These circumstances frequently lead to urinary infections.
+Fever,whichaccompaniessomeinfections,canbethoughtofasanelevationofthesetpointforbodytemperature.Thiselevationcanbecausedbythereleaseofpyrogens bymicroorganismsorbycellsmediatingtheinflammatoryresponse.Thepyrogen’seffecttoraisethesetpointismediatedprimarilybytheactionofprostaglandinPGE2’sbindingtoEP3receptorsonneuronsinthepreopticarea.PGE2isreleasedbyperipheraltissuesandbybloodvesselssupplyingthepreopticarea.ThebindingofPGE2toEP3receptorscausesareductionintheactivityofpreopticneurons.ThisreductioninneuronalactivityleadstoincreasedheatproductionthroughshiveringandBATthermogenesisandtoheatconservationbycutaneousvasoconstriction,thecombinedeffectofwhichistoraisebodytemperature.EvidenceofthismechanismoffeverproductionincludesstudiesinwhichinjectionofPGE2intothepreopticareainducedfeverandothersinwhichselectivedeletionoftheEP3receptorfrompreopticneuronsabolishedtheabilityofPGE2injectionstoinducefever.
+Regulation of Feeding and Body Weight
+
+Energy homeostasis is crucial for the survival of the animal.
+The challenge is that most cells need a continuous supply of nutrients to function, but most animals do not constantly eat; instead, they have periodic meals.
+Thus to achieve energy homeostasis, feeding behavior is controlled by many factors, which operate both on a short-term basis to control ingestion and on a long-term basis to control body weight in order to ensure sufficient energy stores.
+Both hedonic and homeostatic factors are involved; however, in this chapter, the focus is on the latter because of the central role that the hypothalamus plays in energy homeostasis.
+In the short run, eating is controlled by a number of mechanisms.
+Neural Influences on the Immune System
+
+Environmentalstresscancauseimmunosuppression,inwhich the number of helper T cells and the activity of natural killer cells are reduced.
+Immunosuppression can even be the result of classical conditioning.
+One mechanism for such an effect involves the release of corticotropin-releasing factor from the hypothalamus.
+The immune system may also influence neural activity.
+1.
+Familial cardiomyopathic hypertrophy (FCH) occursinapproximately0.2%ofthegeneralpopulationbutisaleadingcauseofsuddendeathinotherwisehealthyadults.Ithasbeenlinkedtogeneticdefectsinavarietyofproteinsincardiacsarcomeres,includingmyosin,troponin,tropomyosin,andmyosin-bindingproteinC,astructuralproteinlocatedinthemiddleoftheAbandofthesarcomere.FCHisanautosomaldominantdisease,andtransgenicstudiesindicatethatexpressionofonlyasmallamountofthemutatedproteincanresultindevelopmentofthecardiomyopathicphenotype.Moreover,mutationofasingleaminoacidinthemyosinmoleculeissufficienttoproducecardiomyopathichypertrophy.ThepathogenesisofFCH,however,isvariable,evenwithinafamilywithasinglegenedefect,intermsofbothonsetandseverity;thisvariabilitysuggeststhepresenceofmodifyingloci.
+Atherosclerosis isadiseasecharacterizedbylesionslocatedinthewallofbloodvessels.Thelesionsareinducedbydisordersthatinjuretheendothelium,suchashypertension,diabetes,andsmoking.Threeformedelements(monocytes,Tlymphocytes,andplatelets)thatcirculateinthebloodstreamactonthedamagedvascularendothelium.There,theygeneratechemotacticfactorsandmitogensthatmodifythestructureofthesurroundingsmoothmusclecells.ThelatterlosemostoftheirthickandthinfilamentsanddevelopanextensiveroughendoplasmicreticulumandGolgicomplex.Thesecellsmigratetothesubendothelialspace(i.e.,thetunicamediaoftheartery),proliferate,andparticipateinformationofthefattylesionsorthefibrousplaquesthatcharacterizeatherosclerosis.InhibitionordownregulationofRhokinase(ROK)hasbeenshowntopromoteregressionofatherosclerotic-likelesionsinananimalmodel.ThemechanismormechanismsunderlyingthisbeneficialeffectofROKinhibitionareunclearbutmayberelatedtoregulationofbothendothelialpermeabilityandmonocytemigrationbyROK.Thatis,hyperactivityofROKhasbeenimplicatedinvariouspathologicalconditions,includingincreasedtransendothelialpermeability(perhapssecondarytoincreasedactomyosinactivity),whereasinhibitionofROKhasbeenshowntodecreasetransendothelialmigrationofmonocytesandneutrophils.
+They then migrate into tissues, where they phagocytose foreign material and present antigens to lymphocytes to initiate the adaptive immune response.
+Macrophages also release certain monokines that modulate temperature regulation, intermediary metabolism, hormone secretion, and the immune system.
+Interactions of Positive and Negative Feedback Mechanisms
+
+Hemorrhage provokes a multitude of circulatory and metabolic derangements.
+Some of these changes are compensatory, and others are decompensatory.
+Some of these feedback mechanisms possess high gain and others possess low gain.
+Furthermore, the gain of any specific mechanism varies with the severity of the hemorrhage.
+The ostia are readily obstructed by nasal edema (swelling), and retention of secretions and secondary infection (sinusitis) can result.
+Also, the nasopharynx contains small masses of lymphoid tissue (adenoids), also known as pharyngeal tonsils, which fight infections.
+This network of structures provides a means of fighting infections but also is a common location for infections in the head.
+The soft palate separates the nasopharynx and the oropharynx, which ends at the epiglottis.
+The laryngopharynx begins at the epiglottis and ends at the esophagus.
+With some infections, these structures can become edematous and contribute significantly to airflow resistance.
+Fluid can also enter this space and create a pleural effusion or, in the case of severe infection, an empyema.
+•Fig.
+Theconductingairwaysareinvolvedinseveralmajorpulmonarydiseasescollectivelyreferredtoasobstructive pulmonary disease, includingasthma,bronchiolitis,chronicbronchitis,andcysticfibrosis.Obstructionofairflowthroughtheairwaysiscommonlycausedbyincreasedamountsofmucus,airwayinflammation,andsmoothmuscleconstriction.Asthma isachronicinflammatorydiseaseofthelargeandsmallairways,mediatedpredominantlybylymphocytesandeosinophils,andisassociatedwithincreasedamountsofmucusintheairwaysandwithreversibleconstrictionoftheairwaysmoothmuscle(bronchospasm).Bronchiolitis isadiseaseofthebronchiolesthatusuallyoccurinyounginfantsandiscausedbyviruses,primarilyrespiratory syncytial virus.
+Chronic bronchitis, adiseasetypicallyofpeoplewhosmoke,isassociatedwithamarkedincreaseinmucus-secretingcellsintheairwaysandanincreaseinmucusproduction.Cystic fibrosis isanautosomalrecessivegeneticdiseasecausedbymutationsintheCl− ionchannelofthecysticfibrosistransmembraneconductanceregulator(CFTR).MutationsintheCFTR genecauseareductioninchlorideandwatersecretionintothemucusoverlyingtheepitheliacells,whichincreasestheviscosityofmucus.Thissituationresultsinmucusaccumulationandchronicpulmonaryinfections,primarilybyPseudomonas aeruginosa.
+Notallimportantobstructivelungdiseasesinvolvetheairwaysdirectly.Emphysema isanirreversible,obstructivelungdiseasecommoninpeoplewhosmoke.Thepathogenesisinvolvesaprogressivedestructionoftheelastictissuesinthelungwithalossofalveolar/capillarystructure.Themechanismsoftissuedestructionareunclearbutmayinvolveproteolyticenzymesandothertoxiccompoundsincigarettesmoke.Emphysemaalsooccursinnonsmokingindividualswiththegeneticdisorderα1-antitrypsin deficiency, causedbytheinabilitytoregulateproteolyticenzymes,particularlyelastase.
+The erosion of inflamed tissue into these vessels as a result of bacterial infection is responsible for the hemoptysis (coughing up blood) that can occur in this disease.
+Surfactant is readily inactivated by hypoxia, infection, and edema fluid, which results in a decrease in lung compliance.
+The alveolar lining layer: a review of studies on its role in pulmonary mechanics and in the pathogenesis of atelectasis, by Mary Ellen Avery, MD, Pediatrics, 1962:30:324330.
+Pediatrics.
+1998;102(S1):234235.
+Agents such as histamine, acetylcholine, thromboxane A2, prostaglandin F2, and leukotrienes (LTB4, LTC4, and LTD4) are released by resident cells (e.g., mast cells, airway epithelial cells) and recruited cells (e.g., neutrophils, eosinophils) in response to various triggers such as allergens and viral infections.
+Thesymptomsofsuchanepisodevary,dependingonthesiteoftheobstruction(e.g.,inthebrain,stroke;inthelungs,pulmonaryinfarction)andarecommonlyassociatedwithintensepain.Thespleenisacommonsiteofobstruction/infarction,andtheensuingtissuedamagecompromisestheimmunecapabilitiesofaffectedindividualsandrendersthemsusceptibletorecurrentinfections.Inthehomozygousform,thisconditionislife-shortening;however,individualswiththeheterozygousformareresistanttomalaria.Thusanindividualwithheterozygousalleleshasasurvivaladvantageinregionsoftheworldwheremalariaisprevalent,whichmayexplainwhythesicklecellmutationhasbeenpreservedthroughevolution.TheincreasedaffinityofHgbFforO2confersadvantagestoindividualswithsicklecelldiseaseinthatthecellsdonotdesaturateasmuchwhenO2isreleasedfromHgbtothetissueandthusarelesslikelytobecomedeformedinthesickleshape.SicklecelldiseaseismostprevalentamongindividualsofAfricanAmericandescent,butitisalsoobservedinHispanic,Turkish,Asian,andotherethnicgroups.
+Hgb for O2 decreases, which enhances O2 dissociation.
+This results in decreased Hgb binding to O2 at a given PO2, which causes the P50 to increase.
+When the affinity of Hgb for O2 increases, the curve is shifted to the left, which causes the P50 to decrease.
+Compare and contrast the mucosal and systemic immune responses.
+5.
+Describe unique features of immunoglobulin A and why it is well suited for the mucosal environment and protection.
+6.
+Compare and contrast adaptive and innate immune cells in the respiratory system.
+7.
+To cope with the inhalation of foreign substances, the respiratory system and, in particular, the conducting airways have developed unique structural features: the mucociliary clearance system and specialized adaptive and innate immune response mechanisms.
+The mucociliary clearance system protects the conducting airways by trapping and removing inhaled pathogenic viruses and bacteria, in addition to nontoxic and toxic particulates (e.g., pollen, ash, mineral dust, mold spores, and organic particles), from the lungs.
+These particulates are inhaled with each breath and must be removed.
+Because the mucus layer is in direct contact with air, it entraps inhaled substances, including pathogens.
+The mucus layer is predominantly water (95% to 97%), 5 to 10 µm thick and exists as a discontinuous blanket (i.e., islands of mucus).
+Cystic fibrosis (CF)isthemostcommonlethalinheriteddiseaseamongwhitepeople.ItisanautosomalrecessivediseasecausedbymutationsintheCFTR gene.Itischaracterizedbychronicbacteriallunginfection,progressivedeclineinlungfunction,andprematuredeathatanaverageageof38years.Morethan1000mutationsoftheCFTR genehavebeendescribed,but70%ofaffectedindividualshaveadeletionofphenylalanineatcodon508(ΔF508-CFTR)inatleastoneallele.ThismutationresultsinalackofCl− secretionandanincreaseinENaC-mediatedNa+ reabsorption,whichinturnresultsinareductioninthevolumeofthepericiliaryfluid.
+In the presence of infection or cigarette smoke or in patients with chronic bronchitis, goblet cells can increase in size and number, extend above the 12th division of the tracheobronchial tree, and secrete copious amounts of mucus.
+Injury and infection increase the viscosity of the mucus secreted by goblet cells, which reduces mucociliary clearance of inhaled particles and pathogens.
+They beat at approximately
+
+Sputumisexpectoratedmucus.However,inadditiontomucus,sputumcontainsserumproteins,lipids,electrolytes,Ca++ ,DNAfromdegeneratedwhitebloodcells(collectivelyknownasbronchial secretions),andextrabronchialsecretions;includingnasal,oral,lingual,pharyngeal,andsalivarysecretions.Thecolorofsputumismorecloselycorrelatedwiththeamountoftimethatithasbeenpresentinthelowerrespiratorytractthanwiththepresenceofinfection.Althoughnotpreciselyidentifiablewithdiseasediagnosis,thecolorofsputumcanbeinformativeinhelpingleadtoadiagnosisandstageofdisease.Mucushasmanycolors:white,yellow,green,red,pink,brown,gray,andblack.Thecolorationiscommonlyduetothetypeofcellpresentintheairways(inflammatorycells,suchasneutrophilsoreosinophils,orredbloodcells)andhowlongtheyhavebeenthere.Clearorcloudywhite thinmucusisconsiderednormal;however,ifamountsandthicknessareincreased,itmayrepresentanearlysignofinfection.Thickwhitemucuscanbetheonlyidentifiablefeatureofgastroesophagealrefluxdiseasecausedbygastricacidrefluxintotheairways.Yellow andgreen colorationofmucusisduetothepresenceandbreakdownofneutrophilsandeosinophilsininfectiousandallergicdiseases.Yellowistypicallyassociatedwithmoreacutedisease(infection,allergy)andgreenusuallyindicatesamorechronicstagewiththepresenceofbacteria(chronicbronchitis,bronchiectasis,cysticfibrosis,andlungabscess).Red mucusindicatesthepresenceofredbloodcellsintheairwaysandisassociatedwithpneumococcalpneumonia,lungcancer,tuberculosis,andpulmonaryemboli.Pink mucusistypicallyassociatedwiththebreakdownofeosinophilsinindividualswithallergies.Gray,brown,andblackmucusisoftenassociatedwithcigaretteormarijuanasmoking,cocaineuse,airpollution(workplaceenvironment,suchascoalmines),andoldblood.
+1000 strokes per minute, with a power forward stroke and a slow return or recovery stroke.
+During their power forward stroke, the tips of the cilia extend upward into the viscous mucus layer and thereby move it and the entrapped particles.
+On the reverse beat, the cilia release the mucus and withdraw completely into the sol layer.
+Cilia in the nasopharynx beat in the direction that propels the mucus into the pharynx, whereas cilia in the trachea propel mucus upward toward the pharynx, where it is swallowed.
+Mucosal Immune System: Adaptive and Innate Immunity
+
+In nonmucosal tissues (e.g., spleen, liver, kidney), the body’s primary defense is the classical proinflammatory adaptive, antigen-specific immune response orchestrated in the local draining lymph nodes with afferent and efferent lymph flow.
+The major adaptive immune cells in the systemic immune system are T lymphocytes with αβ T cell receptors (TCRαβ T cells) for specific antigen recognition and plasma B cells that synthesize immunoglobulin M (IgM) and immunoglobulin G (IgG) complement–binding antibodies, which can induce inflammation.
+Accordingly, mucosal tissues have developed specialized “noninflammatory” defense mechanisms, which form the basis of the mucosal immune system and can function independently of the systemic immune system.
+The mucosal immune system contains both specialized innate lymphoid cells (macrophages, natural killer cells, dendritic cells [DCs]) and adaptive T lymphocytes with γδ T cell receptors (TCRγδ T cells) and plasma B cells that synthesize immunoglobulin A (IgA), a nonclassical complement-binding antibody.
+These innate and unique adaptive responses can prevent or limit responses to foreign nonpathological agents while eliminating pathological agents/substances with little or no inflammation.
+In addition, if this front-line defense system fails or is bypassed, the lungs do have a classical adaptive immune response system in which lymphatic drainage is via the mediastinal lymph node located in the upper region of the thoracic cavity adjacent to the main left-right lung bifurcation.
+A distinctive feature of the mucosal immune system is that antigens are processed through lymphoid aggregates rather than through a true lymph node.
+The systemic immune system and MALT/BALT may work independently of each other, and the fact that one is sensitized may not be true of the other.
+This may serve as a defense mechanism in limiting sensitization only to mucosal tissue.
+Lymphocytes also cluster in smaller numbers and density in what is referred to as tertiary ectopic lymphoid tissue (TELT), in which they can also process antigens (see
+
+Fig.
+26.2, A ).
+Another prominent feature is a diffuse submucosal and intraepithelial network of solitary lymphocytes and innate lymphoid cells scattered throughout the respiratory tract.
+Because inhaled particles are broadly dispersed throughout the respiratory tract, each type of lymphoid cell and tissue (BALT, TELT, and solitary lymphocytes) play important and unique roles in the overall defense of the lungs.
+One of the specialized features of MALT, GALT, and BALT is a unique antibody system in which specialized features • Fig.
+26.2 Representation of Bronchus-Associated Lymphoid Tissue (BALT)/Tertiary Ectopic Lymphoid Tissue (TELT), M Cells, and Immunoglobulin a (IgA) Synthesis.A, M cells located in mucosal epithelium endocytose antigen in the lumen and transport it for processing to loosely organized submucosal pockets of lymphoid cells, predominantly lymphocytes and macrophages (TELT).
+B, Diagram of a mucous membrane, showing secretion of IgA antibodies in response to antigen endocytosed by M cells.
+Activated B cells differentiate into IgA-producing plasma cells (lymphocytes) and migrate from the densely organized lymphoid follicle (in bronchus-associated lymphoid tissue [BALT]) to the nearby submucosa, where they secret IgA.
+of the IgA antibody (non–complement-fixing, J chain for transport, and dimeric structure for stability in the airway lumen) are used.
+The IgA-antigen immune complex does not bind complement in the same classical manner as do other immune complexes, and thus its proinflammatory properties are limited.
+The IgA-antibody system is very effective in binding particulates and viruses to form a large complex, which promotes its removal via the mucociliary clearance system, before they invade epithelial cells.
+Most classical adaptive immune T lymphocytes are CD3+ cells with TCRs that are composed of α and β chains (TCRαβ T cells).
+The classical activation of TCRαβ cells requires antigen processing/ presentation, typically via the major histocompatibility complex, in a DC, usually to induce an inflammatory response.
+CD3+ T lymphocytes with TCRs expressing γ and δ chains (TCRγδ T cells) also mature in the thymus, but the majority of these cells egress to mucosal tissues (i.e., lung, intestines, and skin) and represent only a minority of T cells in the peripheral blood and systemic lymphoid tissues.
+TCRγδ T cells, often referred to as intraepithelial lymphocytes, preferentially localize to submucosal sites and
+
+BALT,bronchus-associatedlymphoidtissue;IFN-γ,interferonγ;IgA,IgE,IgG,andIgM,immunoglobulinsA,E,G,andM;IL-10,interleukin10;iNKT,invariantnaturalkillerT;NK,naturalkiller;TCR,Tcellreceptor;TELT,tertiaryectopiclymphoidtissue;Th1andTh2,Thelper1andThelper2.
+epithelium and are considered a first line of defense of epithelial surfaces.
+In contrast to TCRαβ T cells, the classical antigen activation of TCRγδ T cells does not require antigen processing or presentation by DCs.
+Of interest is that TCRγδ T cells have been shown to be capable of responding to antigen either in the manner of an innate cellular response, via pathogen-associated molecular patterns (PAMPs, described later in this chapter), or, in some circumstances, in the manner of a classical TCRαβ T cell response.
+Because these cells express this unique duality, they are considered to be a link between adaptive and innate immune responses.
+Furthermore, TCRγδ cells can respond immediately to antigen and generally do not demonstrate memory.
+In contrast to the typical TCRαβ T cell proinflammatory response, TCRγδ T cells can provide protection without inducing inflammation.
+TCRγδ T cells have been shown to expand in response to viral and bacterial infections and synthesize either proinflammatory cytokines (interleukin [IL]–17, interferon [IFN]–γ) or regulatory/ suppressive cytokines (transforming growth factor β [TGFβ], lymphocyte-activation gene 3).
+TCRγδ T cells also suppress the immunoglobulin E (IgE) response to inhaled antigen, further preventing allergen-induced inflammation.
+ILCs are distinctively different from adaptive immune cells by their lack of “antigen” specificity for the offending agents and their ability to distinguish self from non-self through recognition of PAMPs present on the pathogens.
+Since most inhaled substances are nonpathogenic, the body has developed a specialized recognition system to identify harmful pathogenic substances and organisms.
+Rather than specific antigen recognition, this system enables discrimination of self from non-self material through the recognition of PAMPs on the pathogenic organisms/substances, which are then recognized by a family of receptors on host defense cells (i.e., ILCs) called pattern recognition receptors (PRRs).
+PAMPs are common distinguishing features on many pathogens and are composed of peptidoglycans, lipopolysaccharides, and unmethylated 5′-C-phosphate-G-3′ (CpG) DNA, which bind to their corresponding PPRs on ILCs.
+The TLRs are a family of transmembrane proteins with different specificities for various pathogens.
+TLR-2 is specific for lipoteichoic acids associated with gram-positive bacteria, whereas TLR-4 is specific for lipopolysaccharide (endotoxin), a product of gram-negative bacteria.
+Perhaps the most unique and intriguing aspect of this specialized mucosal defense system is the ability of ILCs to respond to pathogens immediately, as opposed to the days or weeks it takes to mount a classical TCRαβ T cell adaptive immune response with clonal expansion and memory.
+The fast response, and the lack thereof for innocuous substances, are highly advantageous in the mucosal tissues, which are common sites for parasitic invasion and toxic chemical exposure.
+In addition, many of the ILCs demonstrate plasticity, meaning that they can be induced by the environment (i.e., cytokines) to alter their functionality to either a proinflammatory or regulatory (suppressive) phentoype.
+Conventional DCs reside in the submucosa of lung and other mucosa tissues and are considered the major antigen-presenting cells.
+They are usually in a resting immature state in which they function as sentinels to capture and process antigen, after which they mature and migrate to the local draining lymph node (mediastinal node for the lungs).
+At this node, they present antigen to T cells, which initiates an adaptive immune response, either proinflammatory or suppressive, depending on the antigen and DC.
+CD103+ DCs have been shown to induce regulatory/suppressor T cells by means of their synthesis and secretion of TGF-β and indoleamine dioxygenase.
+Plasmacytoid DCs are located in similar submucosal areas but function more in an antiviral role, as opposed to antigen presentation; upon viral activation, they rapidly secrete the antiviral cytokine IFN-γ.
+Macrophages and DCs commonly synthesize and secrete many similar cytokines, depending on the stimulus; such cytokines include IL-1β (which activates vascular endothelium and lymphocytes), IL-6 (which activates lymphocytes and enhances antibody production), IL-12 (which activates NK cells, CD4 T cells to Th1 T cells), tumor necrosis factor α (which activates vascular endothelium and increases permeability), IL-8 (which recruits neutrophis, basophils, and T cells), and IFN-γ (which has antiviral effects).
+NK cells are a major component of the body’s innate immune system of defense against invading pathogens such as herpesviruses, various bacterial infections, and tumor cells.
+NK cells can be activated by interferons (IFN-α and IFN-β) and other macrophage-derived cytokines (IL-12 and IL-18), which enhances their killing capabilities.
+The mechanism of killing is through the release of granular enzymes (granzymes, perforins, and serine esterases), which create holes or pores within the target cell membranes and thereby cause cell death.
+In addition, NK cells can synthesize IFN-γ, which is capable of inhibiting viral infections and stimulating CD4 and CD8 T cell responses.
+NK cells have a complicated set of receptors to recognize a wide array of infectious bacteria and viruses.
+Individuals who lack NK cells are very prone to herpesvirus infections and often have recurrent infection.
+The iNKT cells belong to a category of lymphoid cells termed innate-like lymphocytes, reside together with TCRγδ cells in mucosal tissues, and have antigen receptors with limited diversity, unlike the adaptive immune cells.
+These types of cells are thought to be links between innate and adaptive immunity.
+A critical aspect of the link is that these cells can respond must faster than cells of the classical adaptive immune response, limiting early damage until the adaptive response can mobilize a stronger defense.
+The iNKT cells have an invariant T cell receptor α chain and, on activation, secrete the regulatory cytokines IL-10 and IFN-γ.
+Epithelial Cells and Commensal Microbiota Protect the Lumen of the Airways
+
+Airway epithelial cells can produce and secret both antibacterial enzymes and amphipathic (hydrophilic–positively charged) antimicrobial peptides, which generally target and disrupt cell wall components of the bacteria, which leads to cell death.
+Lysozyme, elastase, hydrolases, and secretory phospholipase A2 are examples of antibacterial enzymes targeted at various pathogens.
+Antimicrobial peptides are typically cationic peptides synthesized as propeptides and activated through cleavage of an anionic propiece.
+Peptides secreted from epithelial cells and alveolar macrophages usually enter the mucosal fluid, whereas peptides secreted from submucosal macrophages typically stay within the local tissue.
+There are three classes of antimicrobial peptides: defensins, cathelicidins, and histatins.
+Defensins, which are categorized as α and β can disrupt cell membranes within minutes and are very effective on bacteria, fungi, and viruses.
+β–Defensins are synthesized in alveolar type II cells, are stored in lamellar bodies, and are a component of surfactant.
+α–Defensins are synthesized and stored within epithelial cells, macrophages, and neutrophils.
+Cathelicidins are stored in secondary granules and activated intracellularly by fusion of the phagosomes with the granule or also directly by elastase.
+Histatins are present mainly in the oral cavity and are more specific for pathogenic fungi.
+An experimental study in mice showed an improvement in asthma when Proteobacteria organisms were replaced with Bacteriodetes organisms, which coincided with an increase in regulatory T cells and suppression of the Th2 proinflammatory cytokines prominent in the pathogenesis of asthma.
+From a therapeutic standpoint, the use of probiotics to maintain a “normal” microbiome has proved useful in treating infectious diseases in the gut, and the use of probiotic therapy in patients with chronic lung infections (e.g., cystic fibrosis, upper respiratory tract infections) have been promising.
+In addition, it has been shown that ILCs can play a role in influencing the microbiome through their ability to bind to receptors on epithelial cells, thus altering the interaction of the epithelium with the microorganisms and possibly promoting colonization of either pathogenic or nonpathogenic microorganisms.
+One of the most common drug allergens is penicillin, which can bind to many endogenous proteins and also alter their antigenicity.
+As previously described, the predominant antibody response in MALT is IgA; however, in an allergic response, IgE is the predominant antibody.
+It is generated by a switchover mechanism induced by the synthesis of IL-4 from Th2-primed CD4 T cells.
+The IL-4 induces the antibody-producing B cells to switch over from synthesizing IgG antibodies to IgE.
+IgE binds to the surface of mast cells in the submucosa through its crystallizable fragment (constant) region of the antibody molecule.
+Upon reexposure to the inhaled antigen and its subsequent migration from the airway lumen to the submucosa, the allergen then binds to the antigen-binding fragment region of the IgE molecule, which forms an immune complex (IgE-Ag) on the surface of the mast cell.
+The final step is that IgE-Ag complexes must crosslink with other IgE-Ag complexes on the surface of the mast cell, which induce intracellular signaling pathways to initiate degranulation and immediate release of preformed Th2 mediators (histamine, heparin, prostaglandins, leukotrienes, IL-4, IL-5, IL-13, proteases).
+The respiratory system has developed unique structural (mucociliary transport system) and immunological (mucosal immune system) features to cope with the constant environmental exposure to foreign substances; these features limit or inhibit inflammation.
+2.
+The three components of the mucociliary transport system are the sol phase (periciliary fluid), the gel phase (mucus), and cilia.
+3.
+The depth of the periciliary fluid layer is maintained by the balance between Cl− secretion and Na+ absorption and is essential to normal ciliary beating.
+4.
+Mucus is a complex macromolecule composed of glycoproteins, proteins, electrolytes, and water.
+It has low viscosity and high elastic mechanical properties.
+5.
+Goblet cells, Clara cells, and the mucous and serous cells residing in the tracheobronchial glands produce mucus.
+6.
+The respiratory system is part of the mucosal immune system, which is composed of the intestinal (GALT), the respiratory (BALT), and urinary tract systems.
+The nonciliated lymphoepithelium of BALT establishes a break in the mucociliary blanket that acts as a drain to facilitate the collection and immune processing of foreign particulates throughout the conducting airways.
+9.
+TCRγδ T cells, IgA synthesizing plasma cells, NK cells, and alveolar macrophages are highly specialized innate and adaptive immune cells unique to the anti-inflammatory defense system in the lung and other mucosal tissues.
+Cua DJ, Tato CM.
+Innate IL-17–producing cells: the sentinels of the immune system.
+Nat Rev Immunol.
+2010;10:479-489.
+Dickson RP, Erb-Downward JR, Martinez FJ, Huffnagle GB.
+Innate immunity in the lungs.
+Proc Am Thorac Soc.
+2005;2:403-411.
+McKenize AN, Spits H, Eberl G.
+Innate lymphoid cells in inflammation and immunity.
+Immunity.
+2014;41:366-374.
+Monticelli LA, Sonnenberg GF, Abt MC, et al.
+Innate lymphoid cells promote lung-tissue homeostasis after infection with influenza virus.
+Nat Immunol.
+2011;12:1045-1054.
+Olsson B, Bondesson E, Borgström L, et al.
+The inbetweeners: innate-like lymphocytes.
+Six of the best: unique contributions of γδ T cells to immunology.
+Nat Rev Immunol.
+2014;13:88-100.
+Wine JJ.
+Parasympathetic control of airway submucosal glands: central reflexes and the airway intrinsic nervous system.
+To protect itself the GI tract possesses a complex system of defenses consisting of immune cells and other nonspecific defense mechanisms.
+In fact the GI tract represents the largest immune organ of the body.
+This chapter provides an overview of the functional anatomy and general principles of regulation in the GI system.
+The structure of the GI tract varies greatly from region to region, but there are common features in the overall organization of the tissue.
+It can be congenital or develop as part of an autoimmune process.
+The decrease in secretion reduces the pH in the oral cavity, which causes tooth decay and is associated with esophageal erosions.
+Reduced secretion also causes difficulty swallowing.
+The ability to measure and monitor a wide range of molecular components that are indicative of overall health is useful in diagnosis and monitoring.
+Saliva is easy to access, and collection of it is noninvasive.
+It is used to identify individuals with disease (presence of biomarkers) and to monitor the progress of affected individuals under treatment.
+Viral infections such as human immunodeficiency virus (HIV), herpes, hepatitis C, and Epstein-Barr virus infection can be detected by polymerase chain reaction (PCR) techniques.
+Bacterial infections, such as Helicobacter pylori, can likewise be detected in saliva, and saliva is also used for monitoring drug levels.
+prevent reflux of food into the nasopharynx and open a narrow passage through which food moves into the pharynx.
+2.
+The vocal cords are pulled together and the larynx is moved forward and upward against the epiglottis; these actions prevent food from entering the trachea and help open the upper esophageal sphincter (UES).
+3.
+The UES relaxes to receive the bolus of food.
+4.
+Additionally, H+ ions are important for preventing invasion and colonization of the gut by bacteria and other pathogens that may be ingested with food.
+An aggressive regimen of antibiotic treatment, sometimes in combination with an H+,K+-ATPase inhibitor, can often eliminate the infection, after which the gastritis and ulcer symptoms improve.
+Cysticfibrosis(CF)isageneticdiseasethataffectsthefunctionofavarietyofepithelialorgans,includingthelung,intestine,biliarysystem,andpancreas.Previouslythediseasewasalmostuniformlyfatalduringadolescenceasaresultofsevererespiratoryinfections.However,improvedantibiotics,drugsthatimproveclearanceofmucusfromthelungs,correctionofpancreaticinsufficiencyandundernutrition,andrecentUSFoodandDrugAdministration(FDA)approvalofdrugssuchasivacaftor(Kalydeco)andlumacaftor/ivacaftor(Orkambi)nowextendlifeintothefifthdecadeorlaterinsomepatients.CFiscausedbyamutationinCFTR, whichinthegutimpairstheabilitytohydrateandalkalinizetheluminalcontents.IntheGIsystemspecifically,thiscanresultinintestinalobstruction,duodenalmucosalinjury,anddamagetotheliverandbiliarysystemaswellasthepancreas.InmanyCFpatientstheendocrinepancreasisdysfunctional,andtheymustbegivendigestiveenzymesupplementstomaintainadequatenutrientdigestion.Inotherpatientswithmildermutations,pancreatitismaydeveloplaterinlifeintheabsenceofotherclassicCFsymptoms,presumablybecauseofretentionofdigestiveenzymesinthepancreas.Ineithercase,improvedrecognitionandtreatmentofthepulmonarycomplicationsofCFmeanthatGIsymptomssuchasliverfailure,reducedbileflow,pancreatitis,obstruction,andmaldigestion/malabsorptionofnutrientsareacquiringincreasedimportanceasfacetsofthediseasethatmustbemanagedinadults,oftenbymultidisciplinaryteamsofphysiciansandotherhealthcareprofessionals.
+CCK is the product of I cells, which are also localized in the small intestinal epithelium.
+In addition the microbiota can detoxify xenobiotics (substances originating outside the body, such as drugs) and protect the colonic epithelium from infection by invasive pathogens.
+Quantitatively, fluid absorption by the
+
+Irritable bowel syndrome isthenamegiventoaheterogeneouscollectionoffunctionaldisorderswhosesuffererscomplainofdiarrhea,constipation,oralternatingpatternsofboth,oftenwithaccompanyingpainanddistention.Theetiologyofthesedisordersisstillnotfullyunderstoodbutmayinvolveinpartaconditionofvisceral hypersensitivity inwhichtheindividualperceivesnormalsignalsoriginatingfromthebowel(e.g.,inresponsetodistention)aspainful.Thishypersensitivitymaybeattheleveloftheentericorcentralnervoussystem(orboth)andcanbetriggeredbyavarietyoffactorssuchaspreviousinfections,childhoodabuse,orpsychiatricdisorders.Mosttreatmentsfocusonsymptomaticrelief,butthereisthepromiseofmoreeffectivetherapiesaswelearnmoreabouttheunderlyingcausesofthecondition.Treatmentofpatientswithirritableboweldisorders,whichareoftenrefractorytotherapy,formsamajorpartofthepracticeofmanygastroenterologists.
+More drastic perturbations in the microbiota can be provoked by antibiotics or introduction of an aggressive pathogen and may then take considerable time to resolve.
+The enteric bacterial ecosystem contributes to GI physiology in a surprising number of ways.
+Diarrhealdiseasesareamajorcauseofinfantmortalityworldwideandareusuallytheresultofinadequateaccesstocleanfoodandwater.Evenindevelopedcountries,diarrhealdiseasescausesubstantialsufferingandoccasionalwell-publicizeddeathsandcarryasubstantialeconomicburdenbecauseoftheirprevalence.Infectiousdiarrheaiscausedbyanumberoforganisms,withseveral(e.g.,choleraorpathogenicstrainsofEscherichia coli)capableofelaboratingtoxinsthattriggerexcessiveincreasesinactiveCl− secretionbysmallandlargeintestinalepithelialcells.Diarrheacanalsoresultwhennutrientsarenotappropriatelydigestedandabsorbedinthesmallintestine(e.g.,lactoseintolerance)orasaresultofcolonicinflammation.Inmostdiarrhealdiseases,colonicNaClandNa+ absorptionaredownregulatedatthesametimeCl− secretionmaybestimulated,thusfurtherworseningfluidloss.Ontheotherhand,nutrient-linkedNa+ absorptiveprocessestypicallyremainintact.Thisprovidestherationalefortheeffectivenessoforalrehydrationsolutions,whichareprepackagedmixturesofsaltandglucose.UptakeofNa+ andglucosefromthesesolutions,mediatedbySGLT1(see ),restoresfluidabsorption.Thesesolutionssavelivesinareaswherediarrheaisprevalentandtheabilitytorehydratepatientswithsterileintravenoussolutionsislimitedorabsent.
+However, in such animals the mucosal immune system is immature, and intestinal epithelial cells differentiate more slowly.
+Commensal microorganisms also play a critical role in limiting the growth or invasion (or both) of pathogenic microorganisms.
+They fulfill this antimicrobial role via a number of different mechanisms—by synthesizing and secreting compounds that inhibit the growth of competitor organisms or that are microbicidal, by functioning as a physical barrier to prevent attachment of pathogens and their subsequent entry into colonic epithelial cells, and by triggering patterns of gene expression in the epithelium that counteract the adverse effects of pathogens on epithelial function.
+These mechanisms provide a basis for understanding why patients who have received broad-spectrum antibiotics, which temporarily disrupt the colonic microbiota, are susceptible to overgrowth of pathogenic organisms and associated intestinal and systemic infections.
+They may also shed light on the efficacy of probiotics, commensal bacteria selected for their resistance to gastric acid and proteolysis that are intentionally ingested to prevent or treat a variety of digestive disorders.
+Atoxinknownasheat-stable toxin of E.
+The colon maintains a lifelong mutually beneficial relationship with a vast microbial ecosystem that metabolizes endogenous substances, nutrients, and drugs and protects the host from infection with pathogens.
+5.
+Human nutrition, the gut microbiome and the immune system.
+Nature.
+2011;474:327-336.
+Kendig DM, Grider JR.
+Infectionoftheliverwithcertainvirusesoroverexposuretotoxicsubstancessuchasalcoholkillshepatocytesandactivateshepaticstellatecells,whichsynthesizeexcessiveamountsofcollagenthatresultinthehistologicappearanceoffibrosis.Iftheinsultischronic,thefibrosiseventuallybecomesirreversible,aconditionknownascirrhosis.
+When hepatocytes are killed by necrotic responses to inflammation or infection, for example, they release enzymes that include alanine aminotransferase (ALT) and aspartate aminotransferase (AST).
+Ammonia and its role in the pathogenesis of hepatic encephalopathy.
+Urinary tract infections (8.3 million visits annually), urolithiasis (i.e., kidney and urinary tract stones; 1.3 million visits annually), interstitial cystitis (i.e., inflammation of the urinary bladder; 700,000 patients), and urinary incontinence (13 million adults affected, mostly older than 65) are also major health care problems.
+J Am Soc Nephrol 2002;13:3005.)
+
+Mesangial cells are involved in development of immune complex–mediated glomerular disease.
+Because the glomerular basement membrane does not completely surround all glomerular capillaries (see
+
+Fig.
+33.9 ), some immune complexes can escape the blood and enter the mesangium without crossing the glomerular basement membrane.
+Accumulation of immune complexes induces mesangial infiltration of inflammatory cells and promotes local proinflammatory cytokine and autocoid production.
+These cytokines and autocoids enhance the immune complex– initiated inflammatory response, which can ultimately lead to mesangial expansion, scarring, and obliteration of the glomerulus.
+Ultrastructure of the Juxtaglomerular Apparatus
+
+The juxtaglomerular apparatus is one component of an important feedback mechanism, the tubuloglomerular feedback mechanism, described later in this chapter.
+Structures that make up the juxtaglomerular apparatus (see
+
+Fig.
+33.5 ) include: 1.
+the macula densa of the thick ascending limb 2.
+3.
+It occurs more commonly after head trauma and with brain neoplasms or infections.
+Individuals with central diabetes insipidus have a urine-concentrating defect that can be corrected by administration of exogenous AVP.
+SIADH can be caused by infections and neoplasms of the brain, drugs (e.g., antitumor drugs), pulmonary diseases, and carcinoma of the lung.
+Many of these conditions stimulate AVP secretion by altering neural input to the AVP secretory cells.
+In addition, cytokines released during inflammatory or immune responses, or both, directly regulate the release of hypothalamic releasing hormones and pituitary hormones.
+Additional work is required of cells when the human body is engaged in a variety of activities, including (but not limited to) manual labor, exercise, and outdoor play; body growth spurt and maturation of the reproductive systems at puberty; pregnancy and breastfeeding; combating a serious infection or cancer; and the healing of damaged tissues/organs (e.g., a broken bone or healing from surgery).
+On average the resting metabolic rate of a relaxed, awake, stationary, healthy adult human accounts for about 70% of their total energy expenditure each day (
+
+Fig.
+39.1
+
+To perform this work, cells need fuels, along with the capability to convert fuels into potential chemical energy in the form of adenosine triphosphate (ATP).
+Cells then convert the energy within ATP into chemical and mechanical work (see
+
+Fig.
+39.1 ).
+This means that the need for ATP is immediate and unending, and consequently all living cells must continually synthesize ATP.
+In fact, humans produce about the equivalent of their body weight in ATP daily.
+This places a demand on the body to continually supply fuel in some form to all cells.
+All fuel originates from the diet, but humans do not eat in a nonstop manner all day long.
+Thus the constant cellular demand for fuels to make ATP and perform work is paired with an intermittent intake of fuels.
+Diet-derived fuels are oxidized for ATP, but some are also stored for future use, and some are converted to other fuels that can be used by other cell types, depending on the metabolic phase, type of fuel, and cell type in question.
+In trying to make sense of energy metabolism, it is important to organize one’s thinking around the following: 1.
+Metabolic phases.
+For example, in women suffering from anorexia nervosa, leptin levels are extremely low and result in low ovarian steroids, amenorrhea (lack of menstrual bleeding), anemia from low red blood cell production, and immune dysfunction.
+Structure, Synthesis, and Secretion
+
+Leptin, a 16-kDa protein secreted by mature adipocytes, is structurally related to cytokines.
+HighHSLandlowLPLaremajorfactorsinthedyslipidemiaassociatedwithinsulinresistanceanddiabetes.AlthoughthefactorsthatresisttheactionsofinsulinonHSLandLPLarenotcompletelyunderstood,thereisevidenceforincreasedproductionofparacrinediabetogenicfactorsinadiposetissue,suchasTNF-α.ThedyslipidemiaischaracterizedashypertriglyceridemiawithlargeTG-richVLDLparticlesproducedbytheliver.BecauseoftheirhighTGcontent,largeVLDLsandIDLsaredigestedveryefficiently,therebygivingrisetosmall,denseLDLparticlesthatareveryatherogenic.Inaddition,HDLtakesonexcessTGinexchangeforcholesterolesters,whichappearstoshortenthecirculatinghalf-lifeofHDLandApoAproteins.ThustherearelowerlevelsofHDLparticles,whichnormallyplayaprotectiveroleagainstvasculardisease.T1DM ischaracterizedbydestructionofbetacells,almost alwaysbyanautoimmunemechanism.T1DMisalsotermedinsulin-dependent diabetes mellitus.
+CharacteristicsofT1DMare: 1.
+Isletcellautoantibodiesarefrequentlypresentaroundthetimeofonset.IfT1DMisinducedbyavirus,theautoantibodiesaretransient.Occasionallyantibodieswillpersistlongterm,particularlyiftheyareassociatedwithotherautoimmunedisorders.About50%ofT1DMisrelatedtoproblemswiththemajorhistocompatibilitycomplexonchromosome6.Itiscorrelatedwithanincreasedfrequencyofcertainhumanleukocyteantigen(HLA)alleles.TheHLAtypesDR3andDR4aremostcommonlyassociatedwithdiabetes.
+who received poor nutrition and into a life that meant chronic undernourishment.
+A measure of adiposity is the body mass index (BMI).
+The BMI of an individual is calculated as:
+
+Equation 38.1
+
+The BMI of healthy lean individuals ranges from 20 to 25.
+A BMI greater than 25 indicates that the individual is overweight, whereas a BMI higher than 30 indicates obesity.
+DiscoveryoftheRANK/RANKL/OPGsystemhaspresentednewtherapeuticopportunitiesfortreatingosteoporosis.AbiologicalantiresorptivedrugbasedonahumanizedantibodydirectedagainstRANKLisnowavailablefortreatmentofpostmenopausalosteoporosis.Thishasproventobeaneffectivetreatmentthatimprovesbonedensityandreducestheriskoffracture.
+short-term (e.g., various stress/infections) or long-term (e.g., onset of reproductive function at puberty) inputs.
+3rded.Philadelphia:Mosby;2007.)UV light Keratinocytes in skin Melanocytes in skin PKA Pituitary corticotrope POMC expression ACTH secretion ACTH (physiological levels) Cortisol Diverse physiological effects ACTH (supraphysiological levels) In particular ° Blood glucose ˛ Inflammatory response High affinity binding to MC2R Low affinity binding to MC1R • Loss of feedback in Addison’s disease Physiological, high affinity PKA Steroidogenesis Cell growth ˝-MSH ° POMC expression Skin darkening Release of CRH at median eminence CRH neurons Cortisol (−) Cortisol (−) CRH CRH-R1 Adrenal cortex PKA ° Melanin synthesis and dispersal (e.g., infection), stimulate ACTH.
+The stress effects are mediated through CRH and ADH via the CNS.
+Because cortisol has profound effects on the immune system (see ), the HPA axis and the immune system are closely coupled.
+Moreover, cytokines—particularly interleukin (IL)-1, IL-2, and IL-6—stimulate the HPA axis.
+This includes physical stress, starvation, and infection.
+Itoccursmostfrequentlybetweentheagesof20and50andis10timesmorecommoninwomenthaninmen.GravesdiseaseisanautoimmunedisorderinwhichactivatingautoantibodiesareproducedagainsttheTSHreceptor.Hyperthyroidismdrivenbytheantibodyisoftenaccompaniedbyadiffusegoiterasaresultofhyperplasiaandhypertrophyofthegland.Thefollicularepithelialcellsbecometallcolumnarcells,andthecolloidshowsascallopedperipheryindicativeofrapidturnover.
+ThisiscausedbyautoantibodybindingtotheTSHreceptorexpressedonorbitalfibrocytes,leadingtoproductionofinflammatorycytokines.
+HypothyroidisminadultswhoarenotiodidedeficientmostoftenresultsfromanotherautoimmunedisorderknownasHashimoto’s disease (formerlycalledlymphocytic thyroiditis).IncontrasttothestimulatoryeffectofautoantibodiesseeninGravesdisease,thyroidautoantibodiesinHashimoto’sdisease(againstTPO,thyroglobulin,orTSHreceptor)causeapoptosisofthyroidcellsanddestructionofthyroidfollicles.Theseantibodiesfixcomplementandpromotelysisofthyroidcells,causingreleaseofthyroglobulinintothecirculation.ThethyroidglandbecomesinfiltratedbybothBandTlymphocytes,whichmaycauseenlargementofthegland.
+Stress is also a major secretagogue of the longer-acting steroid hormone cortisol, which regulates glucose utilization, immune and inflammatory homeostasis, and numerous other processes.
+Cortisol protects the body against the self-injurious effects of unbridled inflammatory and immune responses.
+Inflammation and immune responses are often part of the response to stress.
+However, inflammation and immune responses have the potential for significant harm and may cause death if they are not held in homeostatic balance.
+As a stress hormone, cortisol plays an important role in maintaining immune homeostasis.
+Cortisol will also contribute to providing energy for the incipient inflammatory and immune response to this stress, but will also protect the individual from the potential damage of unregulated inflammation.
+Cortisol inhibits the immune response, and for this reason glucocorticoid analogues have been used as immunosuppressants in organ transplants.
+High cortisol levels decrease the number of circulating T lymphocytes (particularly helper T lymphocytes) and reduce their ability to migrate to the site of antigenic stimulation.
+Although corticosteroids inhibit cellular-mediated immunity, antibody production by B lymphocytes is not impaired.
+43.15 Steroidogenicpathwaysinthezonaglomerulosa.Thefirstcommonreactioninthepathway,conversionofcholesteroltopregnenolonebyCYP11A1,isnotshown.NotethatthelastthreereactionsarecatalyzedbyCYP11B2.(ModifiedfromWhiteBA,PorterfieldSP.EndocrineandReproductivePhysiol-ogy.4thed.Philadelphia:Mosby;2013.)CH3 CH3 CH3 Pregnenolone C O 3˜-HSD CH3 CH3 CH3 Progesterone C O CYP21B HO CH3 CH3 CH2OH 11-Deoxycorticosterone (DOC) C O CYP11B2 CH3 CH3 CH2OH Corticosterone C O CYP11B2 O HO HO CH3 CH3 CH2OH 18(OH) Corticosterone C O CYP11B2 O HO CH3 CH2OH Aldosterone C O O O CH
+
+Addison’s disease isdefinedbyprimary adrenal insufficiency, withbothmineralocorticoidsandglucocorticoidsusuallybeingdeficient.InNorthAmericaandEurope,themostprevalentcauseofAddison’sdiseaseisautoimmune destruction of the adrenal cortex.
+Increasedcortisolsecretioncausesweightgainwithacharacteristiccentripetalfatdistributionanda“buffalohump.”
+
+Thefaceappearsrounded(fatdeposition),andthecheeksmaybereddened,inpartbecauseofthepolycythemia.Thelimbsarethinowingtoskeletalmusclewasting(fromincreasedproteolysis),andmuscleweaknessisevident(frommuscleproteolysisandhypokalemia).Proximalmuscleweaknessisapparent,sothepatientmayhavedifficultyclimbingstairsorrisingfromasittingposition.Theabdominalfataccumulationcoupledwithatrophyoftheabdominalmusclesandthinningoftheskinproducesalargeprotrudingabdomen.Purpleabdominalstriaeareseenasaresultofdamagetotheskinbytheprolongedproteolysis,increasedintraabdominalfat,andlossofabdominalmuscletone.Capillaryfragilityoccursbecauseofdamagetotheconnectivetissuesupportingthecapillaries.Patientsarelikelytoshowsignsofosteoporosisandpoorwoundhealing.Theyhavemetabolicdisturbancesthatincludeglucoseintolerance,hyperglycemia,andinsulinresistance(see
+
+Fig.43.10 ).Prolongedhypercortisolismcanleadtomanifestationsofdiabetesmellitus.Becauseofsuppressionoftheimmunesystemcausedbyglucocorticoids,patientsaremoresusceptibletoinfection.Themineralocorticoidactivitiesofglucocorticoidsandthepossibleincreaseinaldosteronesecretionproducesaltretentionandsubsequentwaterretentionthatresultinhypertension.Excessiveandrogensecretioninwomencanproducehirsutism,malepatternbaldness,andclitoralenlargement(adrenogenitalsyndrome).
+Philadelphia: Churchill Livingstone; 2005.)
+
+The presence of the seminiferous tubules creates two compartments within each lobule: an intratubular compartment, which is composed of the avascular seminiferous epithelium of the seminiferous tubule, and a peritubular compartment, which is composed of neurovascular elements, connective tissue cells, immune cells, and the interstitial cells of Leydig, whose main function is to produce testosterone (
+
+Fig.
+44.3).
+The seminiferous tubule is lined by a complex seminiferous epithelium composed of two cell types: sperm cells in various stages of spermatogenesis and the Sertoli cell, which is a “nurse cell” in intimate contact with all sperm cells (Fig.
+44.4
+
+Spermatogenesis involves the processes of mitosis and meiosis.
+Stem cells called spermatogonia reside at the basal level of the seminiferous epithelium (see
+
+Fig.
+44.4,
+
+SA and SB).
+Spermatogonia divide mitotically to generate daughter spermatogonia (spermatocytogenesis).
+One or more spermatogonia remain within the stem cell population, firmly adherent to the basal lamina.
+However, the majority of these daughter spermatogonia enter meiotic division, which results in haploid spermatozoa on completion of meiosis.
+These divisions are accompanied by incomplete cytokinesis such that all daughter cells remain interconnected by a cytoplasmic bridge.
+This configuration contributes to the synchrony of development of a clonal population of sperm cells.
+Spermatogonia migrate apically away from the basal lamina as they enter the first meiotic prophase.
+At this time they are called primary spermatocytes (see
+
+Fig.
+44.4 , S1).
+During the first meiotic prophase the hallmark processes of sexual reproduction involving chromosomal reduplication, synapsis, crossing over, and homologous recombination take place.
+Completion of the first meiotic division gives rise to secondary spermatocytes, which quickly (i.e., within 20 minutes) complete the second meiotic division.
+The initial products of meiosis are haploid spermatids (see
+
+Fig.
+44.4,
+
+S3).
+Spermatids are small round cells that undergo a remarkable metamorphosis called spermiogenesis (
+
+Fig.
+44.5).
+The products of spermiogenesis are the streamlined spermatozoa see
+
+Fig.
+44.4 , S4).
+As the spermatid matures into a spermatozoon the size of the nucleus decreases and a prominent tail is formed.
+The tail contains microtubular structures that propel sperm, similar to a flagellum.
+The chromatin material in the sperm nucleus condenses, and most of the cytoplasm is lost.
+Prostate-specific antigen (PSA) is a serine protease that liquefies coagulated semen after a few minutes.
+PSA can be detected in blood under conditions of prostatic infection, benign prostatic hypertrophy, and prostatic carcinoma and is currently used as one indicator of prostatic health.
+The predominant buffers in semen are phosphate and bicarbonate.
+A third accessory gland, the bulbourethral glands (also called Cowper’s glands), empty into the penile urethra in response to sexual excitement before emission and ejaculation.
+This secretion is high in mucus, which lubricates, cleanses, and buffers the urethra.
+Average sperm counts are between 60 and 100 million/mL semen.
+Men with sperm counts below 20 million/mL, less than 50% motile sperm, or less than 60% normally conformed sperm are usually infertile.
+4.
+Erection, penetration, and ejaculation.
+Several paracrine factors (endothelin, monocyte chemotactic protein-1) from immune and vascular cells are likely to play a role in the demise and removal of granulosa lutein cells.
+The reproductive function of the menstrual cycle is the collective orchestration by ovarian hormones of the functions of the hypothalamus, pituitary, uterus, oviduct, cervix, and vagina—and even the ovary itself—to: (1) produce a fertilizable gamete (egg), (2) provide a supportive environment for intercourse, reception of sperm, fertilization of egg and early embryogenesis, (3) prepare the uterine lining for implantation, placentation and pregnancy, and (4) minimize the possibility of a superimplantation (i.e., a second implantation) from occurring, and/or prevent an ascending infection from moving up to the uterus from the vagina.
+During the luteal phase the endocervical canal impedes passage of sperm and microbes, thereby inhibiting superimplantation of a second embryo or ascending infection into the placenta, fetal membranes, and fetus.
+The cervix physically supports the weight of the growing fetus.
+This inhibits infection by noncommensal bacteria and fungi.
+Progesterone increases the desquamation of epithelial cells.
+The structures of the vulva serve the functions of sexual arousal and climax, directing the flow of urine, and partially covering the opening of the vagina, thereby inhibiting entry of pathogens.
+The clitoris is the embryological homologue of the penis and is composed of two corpora cavernosa, which attach the clitoris to the ischiopubic rami, and a glans.
+These structures are composed of erectile tissue and undergo the process of erection in essentially the same manner as the penis.
+Unlike the penis, clitoral tissue is completely separate from the urethra.
+Thus the clitoris is involved in sexual arousal and climax at orgasm.
+The vagina is likewise involved in sexual satisfaction but also serves as the copulatory organ and birth canal.
+Hormonal Regulation During the Menstrual Cycle
+
+The structures of the vulva do not show marked changes during the menstrual cycle.
+However, the health and function of these structures are dependent on hormonal support.
+Ectopic implantation referstoimplantationofanembryoatasiteotherthantheuterus,andectopic pregnancy referstoadevelopingembryoatasiteofectopicimplantation.Mostectopicpregnancies(>90%)occurwithintheoviducts(calledtubal pregnancies),buttheycanalsooccurintheovaryandabdominalcavity.Implantationintheoviductsisoftenassociatedwithlong-terminfectionandinflammation(calledpelvic inflammatory disease)andobstructionofthetube.Inatubalpregnancythehighlyinvasivenatureofthehumansyncytiotrophoblast,whichisnormallymoderatedbytheuterinedecidualresponse,usuallyleadstoburrowingoftheimplantedembryothroughthewalloftheoviduct.Althoughabdominalpregnanciescanproceedtoterm,undetectedoviductalpregnanciesusuallyleadtoruptureoftheoviductalwall.Theresultinginternalhemorrhagecanbecatastrophictothemotherandrequiresimmediatesurgicalintervention.
